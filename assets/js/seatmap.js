@@ -552,6 +552,7 @@ function setCommittees(committees) {
 }
 
 function showDetailsPanel({
+  detailType = "person",
   badgeText,
   badgeColor,
   badgeTextColor,
@@ -568,9 +569,14 @@ function showDetailsPanel({
     "emptyState"
   ).hidden = true;
 
-  document.getElementById(
-    "personDetails"
-  ).hidden = false;
+  const details =
+    document.getElementById(
+      "personDetails"
+    );
+
+  // Steuert per CSS, welche Angaben der Monitor bereits übernimmt.
+  details.dataset.detailType = detailType;
+  details.hidden = false;
 
   const badge =
     document.getElementById(
@@ -613,7 +619,11 @@ function showDetailsPanel({
  * Zentraler Informationsbildschirm
  */
 
-function showPersonInMonitor(person, faction) {
+function showPersonInMonitor(
+  person,
+  faction,
+  detailType = "person"
+) {
   if (
     window.matchMedia(
       "(max-width: 600px)"
@@ -656,6 +666,9 @@ function showPersonInMonitor(person, faction) {
     document.getElementById(
       "monitorFactionAccent"
     );
+
+  monitorDetails.dataset.detailType =
+    detailType;
 
   factionLabel.textContent =
     faction.shortName;
@@ -715,7 +728,8 @@ function showFactionInMonitor(faction) {
       office: `${faction.seats} ${uiText("details.membersLabel", "Mitglieder")}`,
       roles: []
     },
-    faction
+    faction,
+    "faction"
   );
 }
 
@@ -762,6 +776,9 @@ function showOfficialInMonitor(official) {
     document.getElementById(
       "monitorFactionAccent"
     );
+
+  monitorDetails.dataset.detailType =
+    "person";
 
   categoryLabel.textContent =
     officialCategory(official.type);
@@ -876,11 +893,15 @@ function showFaction(faction, areaNode) {
   areaNode.setAttribute("aria-pressed", "true");
 
   showDetailsPanel({
+    detailType: "faction",
     badgeText: faction.shortName,
     badgeColor: faction.color,
     badgeTextColor: faction.textColor,
     name: faction.name,
-    detailText: "Fraktionsbereich im Sitzungssaal",
+    detailText: uiText(
+      "details.factionAreaText",
+      "Fraktionsbereich im Sitzungssaal"
+    ),
     seatLabel: uiText("details.membersLabel", "Mitglieder"),
     seat: String(faction.seats),
     categoryLabel: uiText("details.factionLabel", "Fraktion"),

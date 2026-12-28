@@ -389,6 +389,21 @@ h1 {
   fill: #80796f;
 }
 
+/* Fraktionen: Name und Mitgliederzahl als Primärinformation */
+
+.monitor-person-details[data-detail-type="faction"] .monitor-detail-name {
+  font-size: 25px;
+}
+
+.monitor-person-details[data-detail-type="faction"] .monitor-detail-office {
+  font-size: 24px;
+  font-weight: 800;
+}
+
+.monitor-person-details[data-detail-type="faction"] .monitor-detail-hint {
+  font-size: 14px;
+}
+
 /* Stadtratssitze */
 
 .faction-area {
@@ -523,6 +538,8 @@ h1 {
 .info-panel h3 {
   margin: 12px 0 6px;
   font-size: 1.6rem;
+  line-height: 1.25;
+  overflow-wrap: break-word;
 }
 
 .info-panel p {
@@ -568,6 +585,16 @@ dd {
   margin: 0;
   font-weight: 750;
   text-align: right;
+}
+
+dl div[hidden] {
+  display: none;
+}
+
+/* Das Fraktionskürzel steht bereits im Badge. */
+
+#personDetails[data-detail-type="faction"] #detailCategoryRow {
+  display: none;
 }
 
 .primary-button {
@@ -699,6 +726,29 @@ code {
     width: 44px;
     height: 44px;
     font-size: 1.2rem;
+  }
+
+  /*
+   * Name und Mitgliederzahl zeigt hier der Monitor. Im Panel bleiben sie
+   * für Screenreader erhalten, da nur das Panel Änderungen ankündigt.
+   */
+  #personDetails[data-detail-type="faction"] {
+    position: relative;
+  }
+
+  #personDetails[data-detail-type="faction"] h3,
+  #personDetails[data-detail-type="faction"] dl {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: 0;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+
+  #personDetails[data-detail-type="faction"] #detailRole {
+    margin: 12px 0 18px;
   }
 
   dl {

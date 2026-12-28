@@ -33,6 +33,7 @@
     "placeLabel": "Platz",
     "factionLabel": "Fraktion",
     "areaLabel": "Bereich",
+    "factionAreaText": "Fraktionsbereich im Sitzungssaal",
     "committeesLabel": "Ausschüsse",
     "profileLink": "Zum Ratsinformationssystem",
     "unassignedName": "Nicht besetzt"

@@ -592,3 +592,126 @@ test("setzt mobil den unteren Detailbereich zurück", async ({
   await expect(page.locator("#emptyState")).toBeVisible();
   await expect(page.locator("#centralDisplayFrame")).toBeHidden();
 });
+
+test.describe("Informationshierarchie der Fraktionsdetails", () => {
+  const longestFaction = {
+    name: "Sozialdemokratische Partei Deutschlands",
+    seats: "6"
+  };
+
+  async function selectLongestFaction(page, viewport) {
+    await page.setViewportSize(viewport);
+    await page.goto("/");
+    await page
+      .getByRole("button", { name: new RegExp(longestFaction.name) })
+      .click();
+  }
+
+  // Visuell versteckte Elemente sind für Playwright "visible",
+  // deshalb wird die tatsächliche Größe geprüft.
+  async function expectVisuallyHidden(locator) {
+    const box = await locator.boundingBox();
+    expect(box.width).toBeLessThanOrEqual(1);
+    expect(box.height).toBeLessThanOrEqual(1);
+  }
+
+  for (const viewport of [
+    { width: 901, height: 800 },
+    { width: 1024, height: 768 },
+    { width: 1440, height: 900 }
+  ]) {
+    test(`teilt Monitor und Seitenpanel bei ${viewport.width}px auf`, async ({
+      page
+    }) => {
+      await selectLongestFaction(page, viewport);
+
+      await expect(page.locator("#monitorPersonOffice")).toHaveText(
+        `${longestFaction.seats} Mitglieder`
+      );
+
+      // Mindestens 12 px auf dem Bildschirm und innerhalb des Displays.
+      const monitor = await page.evaluate(() => {
+        const scale = document
+          .querySelector("#seatmap")
+          .getScreenCTM().a;
+        const screen = document
+          .querySelector(".central-display-screen")
+          .getBoundingClientRect();
+
+        return ["monitorPersonName", "monitorPersonOffice"].map((id) => {
+          const element = document.getElementById(id);
+          const box = element.getBoundingClientRect();
+
+          return {
+            size:
+              parseFloat(getComputedStyle(element).fontSize) * scale,
+            fits:
+              box.left >= screen.left &&
+              box.right <= screen.right &&
+              box.bottom <= screen.bottom
+          };
+        });
+      });
+
+      for (const { size, fits } of monitor) {
+        expect(size).toBeGreaterThanOrEqual(12);
+        expect(fits).toBe(true);
+      }
+
+      await expectVisuallyHidden(page.locator("#detailName"));
+      await expectVisuallyHidden(page.locator("#personDetails dl"));
+
+      // Für Screenreader bleiben die Angaben im Panel erhalten.
+      await expect(
+        page.getByRole("heading", { name: longestFaction.name })
+      ).toHaveCount(1);
+
+      await expect(page.locator("#detailFactionBadge")).toHaveText("SPD");
+      await expect(page.locator("#detailLink")).toBeInViewport();
+    });
+  }
+
+  for (const viewport of [
+    { width: 320, height: 568 },
+    { width: 390, height: 844 },
+    { width: 844, height: 390 },
+    { width: 768, height: 1024 }
+  ]) {
+    test(`zeigt bei ${viewport.width}px alle Angaben unter dem Plan`, async ({
+      page
+    }) => {
+      await selectLongestFaction(page, viewport);
+
+      const name = page.locator("#detailName");
+      await expect(name).toHaveText(longestFaction.name);
+      expect((await name.boundingBox()).height).toBeGreaterThan(16);
+
+      const seats = page.locator("#detailSeat");
+      await expect(seats).toHaveText(longestFaction.seats);
+      expect((await seats.boundingBox()).height).toBeGreaterThan(12);
+
+      await expect(page.locator("#detailCategoryRow")).toBeHidden();
+      await expect(page.locator("#detailCommitteesRow")).toBeHidden();
+      await expect(page.locator("#detailLink")).toBeVisible();
+
+      const overflow = await page.evaluate(
+        () =>
+          document.documentElement.scrollWidth -
+          document.documentElement.clientWidth
+      );
+      expect(overflow).toBeLessThanOrEqual(0);
+    });
+  }
+
+  test("zeigt offizielle Plätze auf Desktop weiterhin vollständig", async ({
+    page
+  }) => {
+    await selectLongestFaction(page, { width: 1280, height: 800 });
+    await page.locator("#officialsLayer .official").first().click();
+
+    expect(
+      (await page.locator("#detailName").boundingBox()).height
+    ).toBeGreaterThan(16);
+    await expect(page.locator("#detailCategoryRow")).toBeVisible();
+  });
+});

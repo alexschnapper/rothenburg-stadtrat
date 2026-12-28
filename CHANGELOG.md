@@ -20,12 +20,14 @@ Die Versionsnummern folgen [Semantic Versioning](https://semver.org/lang/de/).
 - der zentrale Monitor bietet mehr Platz für lange Fraktionsnamen
 - Smartphone-Ansichten zeigen Details unterhalb des Plans ohne Innenmonitor
 - ausgewählte Fraktionsbereiche erhalten eine eindeutige Häkchen-Markierung
+- Desktop-Ansichten zeigen Fraktionsname und Mitgliederzahl groß im zentralen Monitor, das Seitenpanel nur ergänzende Angaben
 - Fraktionsauswahl und Detailaktualisierung besitzen verbesserte Screenreader-Semantik
 
 ### Fixed
 
 - Link zum Ratsinformationssystem in der Fraktionsdetailansicht wiederhergestellt
 - leere Überschrift im Detailbereich vor der ersten Auswahl behoben (WAVE-Bericht)
+- leere Zeile „Ausschüsse“ in der Detailansicht ausgeblendet
 
 ## [0.3.0] - 2026-08-01
 
