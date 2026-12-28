@@ -958,7 +958,7 @@ test.describe("Fraktionsknöpfe", () => {
       await page.goto("/");
 
       const buttons = page.locator(".legend-button");
-      await expect(buttons).toHaveCount(5);
+      await expect(buttons).toHaveCount(8);
 
       for (const button of await buttons.all()) {
         const box = await button.boundingBox();
@@ -980,4 +980,34 @@ test.describe("Fraktionsknöpfe", () => {
       expect(overflow).toBeLessThanOrEqual(0);
     });
   }
+});
+
+test("Knöpfe der Stadtspitze wählen denselben Platz wie der Plan", async ({
+  page
+}) => {
+  await page.goto("/");
+
+  const buttons = page
+    .getByRole("group", { name: "Stadtspitze auswählen" })
+    .getByRole("button");
+
+  await expect(buttons).toHaveText([
+    /Christoph Rösch\s*Oberbürgermeister/,
+    /Michaela Ebner\s*Zweite Bürgermeisterin/,
+    /Peter Wack\s*Dritter Bürgermeister/
+  ]);
+
+  const seat = page.locator(".official.lord-mayor");
+
+  await buttons.first().click();
+  await expect(buttons.first()).toHaveAttribute("aria-pressed", "true");
+  await expect(seat).toHaveAttribute("aria-pressed", "true");
+  await expect(page.locator("#detailName")).toHaveText("Christoph Rösch");
+
+  await page.locator(".faction-area").first().click();
+  await expect(buttons.first()).toHaveAttribute("aria-pressed", "false");
+  await expect(seat).toHaveAttribute("aria-pressed", "false");
+
+  await seat.click();
+  await expect(buttons.first()).toHaveAttribute("aria-pressed", "true");
 });

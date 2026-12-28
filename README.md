@@ -41,7 +41,7 @@ Als Referenz dient der Sitzungssaal des Stadtrats Rothenburg ob der Tauber.
 - Fraktionsdetails mit Name, Mitgliederliste und Link zum Ratsinformationssystem
 - Desktop: Name und Mitgliederzahl im zentralen Monitor, Mitgliederliste im Seitenpanel
 - Tablet und Smartphone: vollständige Details unterhalb des Plans
-- große Fraktionsknöpfe unter dem Plan als Alternative zu den Flächen im Plan
+- große Knöpfe für Fraktionen und Stadtspitze unter dem Plan als Alternative zu den Flächen im Plan
 - Bedienung per Maus, Touch und Tastatur (Enter, Leertaste, Escape)
 - Screenreader-Semantik für Auswahl und Detailaktualisierung
 - automatisierte Tests mit Vitest und Playwright
