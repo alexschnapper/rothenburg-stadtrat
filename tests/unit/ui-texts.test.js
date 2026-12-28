@@ -68,6 +68,7 @@ describe("UI-Texte", () => {
       "details.placeLabel",
       "details.factionLabel",
       "details.areaLabel",
+      "details.factionAreaText",
       "details.committeesLabel",
       "details.profileLink",
       "details.unassignedName",
