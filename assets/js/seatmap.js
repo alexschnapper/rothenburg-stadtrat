@@ -215,6 +215,21 @@ function buildOfficialDisplayData(official, person) {
  * Legende
  */
 
+// Teilt "Christoph Rösch" in Vornamen (mit Leerzeichen) und Nachnamen.
+function splitFullName(name) {
+  const index = name.lastIndexOf(" ") + 1;
+
+  return [name.slice(0, index), name.slice(index)];
+}
+
+function createTextSpan(className, text) {
+  const span = document.createElement("span");
+  span.className = className;
+  span.textContent = text;
+
+  return span;
+}
+
 function createLegendButton({
   color,
   textColor,
@@ -310,6 +325,28 @@ function renderLeadershipLegend(officials, people) {
         detail: official.office,
         onSelect: () => showOfficial(official)
       });
+
+      // Auf Smartphones sind nur Nachname und Kürzel sichtbar. Vorname
+      // und Amt bleiben für Screenreader Teil der Beschriftung.
+      const [givenNames, surname] = splitFullName(official.name);
+      const shortLabel = createTextSpan(
+        "legend-short",
+        official.shortLabel
+      );
+      shortLabel.setAttribute("aria-hidden", "true");
+
+      button
+        .querySelector("strong")
+        .replaceChildren(
+          createTextSpan("legend-full", givenNames),
+          surname
+        );
+      button
+        .querySelector(".legend-detail")
+        .replaceChildren(
+          createTextSpan("legend-full", official.office),
+          shortLabel
+        );
 
       button.dataset.officialId = official.id;
 

@@ -10,7 +10,7 @@ Die Versionsnummern folgen [Semantic Versioning](https://semver.org/lang/de/).
 ### Added
 
 - Mitgliederliste je Fraktion mit Fraktionsvorsitz
-- große Knöpfe für Fraktionen und Stadtspitze unter dem Plan anstelle der bisherigen Legende
+- große Knöpfe für Fraktionen und Stadtspitze unter dem Plan anstelle der bisherigen Legende; auf Smartphones steht die Stadtspitze kompakt in einer Reihe
 - auf Tablet und Smartphone scrollt die Seite nach dem Antippen bei Bedarf zu den Details; „Zurück zur Auswahl“ führt wieder nach oben
 - Kurzanzeige der Auswahl in der Planmitte auf Smartphones
 - Namen des Oberbürgermeisters, der Zweiten Bürgermeisterin und des Dritten Bürgermeisters im Plan
