@@ -5,7 +5,51 @@
 
 const YEAR_FIGURES = ["tradeTax", "stateGrants", "districtLevy", "personnel"];
 
-function renderComparisonTable(entries) {
+const DOCUMENT_OFFSETS = { draft: 0, plan: 1, result: 2 };
+
+/*
+ * Vorhaben eines Jahres. Entwurf, Plan und Ergebnis stehen in drei
+ * aufeinanderfolgenden Haushalten jeweils in einer anderen Spalte.
+ */
+function yearProjects({ documents }, year, kind) {
+  const offset = DOCUMENT_OFFSETS[kind];
+  const { projects } = documents.find(
+    (document) => document.year === year + offset
+  );
+
+  return rankProjects(projects, [2 - offset]);
+}
+
+function renderYearInvestments(projects, documentYear) {
+  const largest = projects.slice(0, INVESTMENT_COUNT);
+  const remaining = document.getElementById("budgetInvestmentsRest");
+
+  document.getElementById("budgetInvestments").append(
+    ...largest.map(({ name, income, expenses }) =>
+      budgetElement(
+        "li",
+        "area project",
+        createAreaHead({
+          name,
+          income,
+          expenses,
+          maximum: largest[0].expenses,
+          incomeText: describeGrants(income)
+        })
+      )
+    )
+  );
+  remaining.textContent = describeRemaining(projects);
+  remaining.after(
+    createProjectTable(
+      "Alle Vorhaben: Beträge in Euro",
+      projects,
+      documentYear
+    )
+  );
+}
+
+function renderComparisonTable(entries, investments) {
   const header = document.getElementById("budgetYearHead");
   const body = document.getElementById("budgetYearRows");
   const total = (entry, part) => entry[part].expenses.total;
@@ -13,6 +57,11 @@ function renderComparisonTable(entries) {
     ["Gesamthaushalt", "beide Teile zusammen", (entry) => total(entry, "operating") + total(entry, "capital")],
     ["Verwaltungshaushalt", "laufender Betrieb", (entry) => total(entry, "operating")],
     ["Vermögenshaushalt", "vor allem Investitionen", (entry) => total(entry, "capital")],
+    [
+      "Investitionen",
+      "bauen, kaufen und Zuschüsse dafür",
+      ({ year, kind }) => sumExpenses(yearProjects(investments, year, kind))
+    ],
     ...YEAR_FIGURES.map((id) => [...KEY_FIGURES[id], ({ figures }) => figures[id]])
   ];
 
@@ -108,7 +157,7 @@ function renderYearEnd({ yearEnds }, year) {
   document.getElementById("budgetYearEnd").hidden = false;
 }
 
-function renderBudgetYear(budget) {
+function renderBudgetYear(budget, investments) {
   const year = Number(document.body.dataset.budgetYear);
   // Von links nach rechts: Entwurf, Plan, Ergebnis
   const entries = entriesOfYear(budget, year).filter(
@@ -121,9 +170,13 @@ function renderBudgetYear(budget) {
   }
 
   renderTotals(latest);
-  renderComparisonTable(entries);
+  renderComparisonTable(entries, investments);
   renderYearAreas(entries);
+  renderYearInvestments(
+    yearProjects(investments, year, latest.kind),
+    year + DOCUMENT_OFFSETS[latest.kind]
+  );
   renderYearEnd(budget, year);
 }
 
-loadBudget("../data/budget.json", renderBudgetYear);
+loadBudget("../data", renderBudgetYear);

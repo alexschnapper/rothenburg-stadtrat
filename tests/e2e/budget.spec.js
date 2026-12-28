@@ -81,6 +81,27 @@ test.describe("Haushaltsseite", () => {
     expect(Math.abs(bar - zero)).toBeLessThanOrEqual(2);
   });
 
+  test("zeigt die größten Investitionen mit Einzelposten", async ({ page }) => {
+    await open(page);
+
+    const projects = page.locator("#budgetInvestments .area");
+    await expect(projects).toHaveCount(10);
+
+    // Eine interne Buchung von 6,3 Mio. Euro darf nicht oben stehen.
+    await expect(page.locator("#budgetInvestments")).not.toContainText(
+      "Wohnungsbauförderung"
+    );
+
+    const hall = projects.filter({ hasText: "Reichsstadthalle" });
+    await expect(hall).toContainText("Ausgaben 2,85\u00a0Mio.\u00a0€");
+    await hall.locator("summary").click();
+    await expect(hall.locator(".chart-bar")).toHaveCount(6);
+    await expect(
+      hall.getByRole("row", { name: /StBauF - Ausführung/ })
+    ).toContainText("1.050.000");
+    await expect(hall.locator(".budget-legend li")).toHaveCount(3);
+  });
+
   test("meldet fehlende Daten", async ({ page }) => {
     await page.route("**/data/budget.json", (route) =>
       route.fulfill({ status: 500 })
@@ -168,6 +189,22 @@ test.describe("Seiten der Haushaltsjahre", () => {
       });
     });
   }
+
+  test("nennen die Investitionen des Jahres", async ({ page }) => {
+    await page.goto("/haushalt/2025.html");
+
+    const projects = page.locator("#budgetInvestments .project");
+    await expect(projects).toHaveCount(10);
+    await expect(projects.first()).toContainText("Grundschule");
+    await expect(
+      page.getByRole("row", { name: /^Investitionen/ }).getByRole("cell")
+    ).toHaveCount(3);
+
+    await page.getByText("Alle Vorhaben als Tabelle").click();
+    await expect(
+      page.getByRole("columnheader", { name: "Seite im PDF 2027" })
+    ).toBeVisible();
+  });
 
   test("passen auf schmale Bildschirme", async ({ page }) => {
     await page.setViewportSize({ width: 320, height: 700 });

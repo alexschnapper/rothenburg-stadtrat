@@ -298,6 +298,42 @@ Haushaltsplänen. Die Datei ist versioniert.
 - `keyFigures` vergleicht den Plan des Vorjahres mit dem Haushaltsjahr. `page`
   ist die Seite im jüngsten PDF.
 
+## investments.json
+
+Vorhaben aus dem Investitionsprogramm jedes Haushaltsplans, vom selben Import
+erzeugt.
+
+```json
+{
+  "documents": [
+    {
+      "year": 2027,
+      "projects": [
+        {
+          "id": "7621",
+          "name": "Reichsstadthalle",
+          "page": 644,
+          "spending": [570000, 3722000, 2846420, 420, 420, 420],
+          "grants": [233000, 2759698, 2900710, 410000, 0, 0],
+          "items": [
+            { "type": "spending", "label": "Hochbaumaßnahmen StBauF - Ausführung", "amounts": [128547, 2110000, 1050000, 0, 0, 0] }
+          ]
+        }
+      ]
+    }
+  ]
+}
+```
+
+- Die sechs Beträge sind: Ergebnis vor zwei Jahren, Plan des Vorjahres,
+  Entwurf und drei Jahre Finanzplanung.
+- `id` ist der Unterabschnitt. Er gilt nur innerhalb eines Haushalts, weil die
+  Stadt Nummern für andere Vorhaben wiederverwendet.
+- `spending` umfasst Käufe, Baumaßnahmen und Zuschüsse an andere.
+  Erschließungsbeiträge (Gruppierung 9328) fehlen: Die Stadt zahlt sie an sich
+  selbst, sie würden doppelt zählen.
+- `items` gibt es nur im jüngsten Haushalt.
+
 ## ui-texts.json
 
 Enthält die redaktionellen Texte, gegliedert nach Oberflächenbereichen:

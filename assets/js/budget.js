@@ -90,6 +90,79 @@ function renderAreas(timeline, budget) {
     .append(createArea(FINANCE_AREA, timeline, budget));
 }
 
+function createProject(project, columns, budget, maximum) {
+  const { name, expenses, income, items, page } = project;
+
+  return budgetElement(
+    "li",
+    "",
+    budgetElement(
+      "details",
+      "area",
+      createAreaSummary({
+        name,
+        income,
+        expenses,
+        maximum,
+        incomeText: describeGrants(income)
+      }),
+      budgetElement(
+        "div",
+        "area-content",
+        createKindLegend(columns.map(({ kind }) => kind)),
+        createColumnChart(
+          "Ausgaben je Jahr",
+          columns.map(({ year, kind }, column) => ({
+            year,
+            columns: [{ kind, value: project.spending[column] }]
+          })),
+          budget.year
+        ),
+        createTable(
+          `${name}: Beträge in Euro, PDF-Seite ${page}`,
+          ["Posten", ...columns.map(({ year, kind }) => `${year} (${KIND_LABELS[kind]})`)],
+          ["spending", "grant"].flatMap((type) =>
+            items
+              .filter((item) => item.type === type)
+              .map(({ label, amounts }) => [
+                `${type === "grant" ? "Zuschuss" : "Ausgabe"}: ${label}`,
+                ...amounts.map((amount) => formatNumber(amount))
+              ])
+          )
+        )
+      )
+    )
+  );
+}
+
+function renderInvestments(budget, { documents }) {
+  const { projects } = documents.at(-1);
+  const columns = ["result", "plan", "draft", "forecast", "forecast", "forecast"]
+    .map((kind, index) => ({ kind, year: budget.year - 2 + index }));
+  // Ab dem aktuellen Haushalt bis zum Ende der Finanzplanung
+  const ranked = rankProjects(projects, [2, 3, 4, 5]);
+  const largest = ranked.slice(0, INVESTMENT_COUNT);
+
+  document
+    .getElementById("budgetInvestments")
+    .append(
+      ...largest.map((project) =>
+        createProject(project, columns, budget, largest[0].expenses)
+      )
+    );
+  document.getElementById("budgetInvestmentsRest").textContent =
+    describeRemaining(ranked);
+  document
+    .getElementById("budgetInvestmentsRest")
+    .after(
+      createProjectTable(
+        `Alle Vorhaben ${budget.year} bis ${budget.year + 3}: Beträge in Euro`,
+        ranked,
+        budget.year
+      )
+    );
+}
+
 function renderComparison(entries) {
   const container = document.getElementById("budgetComparison");
   const pairs = entries
@@ -155,7 +228,7 @@ function renderDocuments({ documents }) {
   );
 }
 
-function renderBudget(budget) {
+function renderBudget(budget, investments) {
   // Je Jahr ein Wert: Ergebnis, sonst Plan, Entwurf oder Finanzplanung.
   const years = [...new Set(budget.entries.map(({ year }) => year))].sort();
   const timeline = years.map((year) => entriesOfYear(budget, year).at(-1));
@@ -167,8 +240,9 @@ function renderBudget(budget) {
   renderTotals(timeline.find(({ year }) => year === budget.year));
   renderKeyFigures(budget.keyFigures);
   renderAreas(timeline, budget);
+  renderInvestments(budget, investments);
   renderComparison(budget.entries);
   renderDocuments(budget);
 }
 
-loadBudget("data/budget.json", renderBudget);
+loadBudget("data", renderBudget);

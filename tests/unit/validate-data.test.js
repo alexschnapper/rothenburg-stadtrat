@@ -34,6 +34,18 @@ describe("Datenprüfung", () => {
       "Summe stimmt nicht"
     ],
     [
+      "falsche Summen bei Investitionen",
+      (data) => {
+        data.investments.documents.at(-1).projects[0].spending[2] += 1;
+      },
+      "Summe der Posten stimmt nicht"
+    ],
+    [
+      "fehlende Haushaltsjahre bei Investitionen",
+      (data) => data.investments.documents.pop(),
+      "Haushaltsjahre passen nicht"
+    ],
+    [
       "fehlende Eckwerte im Haushalt",
       (data) => delete data.budget.entries[0].figures.personnel,
       "Eckwerte sind unvollständig"
