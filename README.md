@@ -52,8 +52,8 @@ Mitgliederlisten je Fraktion sind geplant
 
 ## Projektstatus
 
-- **v0.4.0:** Benutzerfreundlichkeit und Darstellung, in Arbeit
-- **v0.5.0:** konfigurierbarer Raum und Fraktionsbereiche
+- **v0.4.0:** Benutzerfreundlichkeit und Darstellung, aktuelle Version
+- **v0.5.0:** konfigurierbarer Raum und Mitgliederlisten, als Nächstes geplant
 
 Den aktuellen Stand zeigen die
 [Milestones](https://github.com/alexschnapper/rothenburg-stadtrat-sitzplan/milestones).
