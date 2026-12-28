@@ -899,3 +899,85 @@ test("zeigt die Namen der Stadtspitze", async ({
     await expect(page.locator("#detailLink")).toBeHidden();
   }
 });
+
+test.describe("Fraktionsknöpfe", () => {
+  function factionButton(page, name) {
+    return page
+      .getByRole("group", { name: "Fraktion auswählen" })
+      .getByRole("button", { name });
+  }
+
+  test("wählen dieselbe Fraktion wie der Bereich im Plan", async ({
+    page
+  }) => {
+    await page.goto("/");
+
+    const button = factionButton(page, /^SPD/);
+    const area = page.locator('.faction-area[data-faction-id="spd"]');
+
+    await button.click();
+    await expect(button).toHaveAttribute("aria-pressed", "true");
+    await expect(area).toHaveAttribute("aria-pressed", "true");
+    await expect(page.locator("#detailName")).toHaveText(
+      "Sozialdemokratische Partei Deutschlands"
+    );
+
+    // Umgekehrt übernimmt der Knopf die Auswahl aus dem Plan.
+    await page.locator('.faction-area[data-faction-id="csu"]').click();
+    await expect(factionButton(page, /^CSU/)).toHaveAttribute(
+      "aria-pressed",
+      "true"
+    );
+    await expect(button).toHaveAttribute("aria-pressed", "false");
+
+    await page.locator(".official").first().click();
+    await expect(
+      page.locator('.legend-button[aria-pressed="true"]')
+    ).toHaveCount(0);
+  });
+
+  test("lassen sich mit der Tastatur bedienen und zurücksetzen", async ({
+    page
+  }) => {
+    await page.goto("/");
+
+    const button = factionButton(page, /^UR/);
+
+    await button.focus();
+    await page.keyboard.press("Space");
+    await expect(button).toHaveAttribute("aria-pressed", "true");
+
+    await page.keyboard.press("Escape");
+    await expect(button).toHaveAttribute("aria-pressed", "false");
+    await expect(button).toBeFocused();
+  });
+
+  for (const width of [320, 390, 768, 1280]) {
+    test(`sind bei ${width}px groß genug`, async ({ page }) => {
+      await page.setViewportSize({ width, height: 800 });
+      await page.goto("/");
+
+      const buttons = page.locator(".legend-button");
+      await expect(buttons).toHaveCount(5);
+
+      for (const button of await buttons.all()) {
+        const box = await button.boundingBox();
+        expect(box.width).toBeGreaterThanOrEqual(44);
+        expect(box.height).toBeGreaterThanOrEqual(44);
+
+        // Die Beschriftung muss vollständig in den Knopf passen.
+        const label = await button.locator(".legend-label").boundingBox();
+        expect(label.x + label.width).toBeLessThanOrEqual(
+          box.x + box.width - 4
+        );
+      }
+
+      const overflow = await page.evaluate(
+        () =>
+          document.documentElement.scrollWidth -
+          document.documentElement.clientWidth
+      );
+      expect(overflow).toBeLessThanOrEqual(0);
+    });
+  }
+});

@@ -216,29 +216,47 @@ function buildOfficialDisplayData(official, person) {
  */
 
 function renderLegend(factions) {
-  const legend =
-    document.getElementById("legend");
-
   const seatsLabel = uiText(
     "legend.seatsLabel",
     "Sitze"
   );
 
-  legend.innerHTML = factions
-    .map(
-      (faction) => `
-        <span class="legend-item">
-          <span
-            class="legend-dot"
-            style="background:${faction.color}"
-          ></span>
+  const buttons = factions.map((faction) => {
+    const button = document.createElement("button");
+    button.type = "button";
+    button.className = "legend-button";
+    button.dataset.factionId = faction.id;
+    button.setAttribute("aria-pressed", "false");
+    button.setAttribute("aria-controls", "personDetails");
 
-          <strong>${faction.shortName}</strong>
-          ${faction.seats} ${seatsLabel}
-        </span>
-      `
-    )
-    .join("");
+    // Das Häkchen erscheint per CSS nur im ausgewählten Zustand.
+    const marker = document.createElement("span");
+    marker.className = "legend-marker";
+    marker.style.background = faction.color;
+    marker.style.color = faction.textColor;
+    marker.setAttribute("aria-hidden", "true");
+    marker.textContent = "✓";
+
+    const name = document.createElement("strong");
+    name.textContent = faction.shortName;
+
+    const count = document.createElement("span");
+    count.className = "legend-count";
+    count.textContent = `${faction.seats} ${seatsLabel}`;
+
+    const label = document.createElement("span");
+    label.className = "legend-label";
+    label.append(name, " ", count);
+
+    button.append(marker, label);
+    button.addEventListener("click", () => showFaction(faction));
+
+    return button;
+  });
+
+  document
+    .getElementById("legend")
+    .replaceChildren(...buttons);
 }
 
 /*
@@ -314,7 +332,7 @@ function setSvgTextLines(
 
 function clearSelectedElements() {
   document
-    .querySelectorAll(".faction-area, .official")
+    .querySelectorAll(".faction-area, .legend-button, .official")
     .forEach((element) => {
       element.setAttribute("aria-pressed", "false");
     });
@@ -896,10 +914,17 @@ function showOfficialInMonitor(official) {
  * Auswahl von Fraktionen und Officials
  */
 
-function showFaction(faction, areaNode) {
+function showFaction(faction) {
   clearSelectedElements();
 
-  areaNode.setAttribute("aria-pressed", "true");
+  // Bereich im Plan und Knopf darunter zeigen denselben Zustand.
+  document
+    .querySelectorAll("[data-faction-id]")
+    .forEach((element) => {
+      if (element.dataset.factionId === faction.id) {
+        element.setAttribute("aria-pressed", "true");
+      }
+    });
 
   showDetailsPanel({
     detailType: "faction",
@@ -1084,6 +1109,7 @@ function renderFactionAreas(factions, factionAreas) {
 
       const group = svgEl("g", {
         class: "faction-area",
+        "data-faction-id": faction.id,
         tabindex: "0",
         role: "button",
         "aria-label": `${faction.name}, ${faction.seats} Mitglieder`,
@@ -1160,7 +1186,7 @@ function renderFactionAreas(factions, factionAreas) {
       title.textContent = `${faction.name} – ${faction.seats} Mitglieder`;
       group.append(label, selection, title);
 
-      const selectArea = () => showFaction(faction, group);
+      const selectArea = () => showFaction(faction);
       group.addEventListener("click", selectArea);
       group.addEventListener("keydown", (event) => {
         if (event.key === "Enter" || event.key === " ") {
