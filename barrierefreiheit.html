@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1"
+  >
+
+  <meta
+    name="description"
+    content="Informationen zur Barrierefreiheit des interaktiven Sitzplans"
+  >
+
+  <title>
+    Barrierefreiheit – Sitzplan Stadtrat Rothenburg ob der Tauber
+  </title>
+
+  <link
+    rel="stylesheet"
+    href="assets/css/seatmap.css"
+  >
+</head>
+
+<!--
+  Bei Änderungen an Bedienung, Darstellung oder Prüfstand diese Seite
+  und das Datum am Ende mitaktualisieren.
+-->
+<body>
+  <main class="page-shell text-page">
+    <p>
+      <a href="index.html">Zurück zum Sitzplan</a>
+    </p>
+
+    <h1>Barrierefreiheit</h1>
+
+    <p class="lead">
+      Der Sitzplan soll für möglichst viele Menschen nutzbar sein. Diese
+      Seite erklärt, wie du ihn bedienst, was schon funktioniert und wo es
+      noch Barrieren gibt.
+    </p>
+
+    <p>
+      Der Sitzplan ist ein Testprojekt. Er wurde bisher nicht vollständig
+      auf Barrierefreiheit geprüft, auch nicht rechtlich.
+    </p>
+
+    <h2>Bedienung mit der Tastatur</h2>
+
+    <ul>
+      <li>
+        <kbd>Tab</kbd> springt zum nächsten Element,
+        <kbd>Umschalt</kbd> + <kbd>Tab</kbd> zum vorherigen. Auf die
+        Schaltfläche „Auswahl zurücksetzen“ folgen Stadtspitze, Verwaltung und
+        Gäste, dann die Fraktionen.
+      </li>
+      <li>
+        <kbd>Enter</kbd> oder die <kbd>Leertaste</kbd> wählt einen Platz oder
+        eine Fraktion aus und zeigt die Details.
+      </li>
+      <li>
+        <kbd>Escape</kbd> hebt die Auswahl auf. Das geht auch mit
+        „Auswahl zurücksetzen“.
+      </li>
+    </ul>
+
+    <h2>Bedienung mit einem Screenreader</h2>
+
+    <ul>
+      <li>
+        Plätze und Fraktionen sind als Schaltflächen ausgezeichnet. Bei
+        Fraktionen gehören Name und Mitgliederzahl zur Beschriftung.
+      </li>
+      <li>Der Auswahlzustand wird als „gedrückt“ übermittelt.</li>
+      <li>
+        Nach einer Auswahl werden die Details zusammenhängend zur Ansage
+        bereitgestellt. Der Fokus bleibt dabei auf dem gewählten Element.
+      </li>
+    </ul>
+
+    <h2>Darstellung</h2>
+
+    <ul>
+      <li>
+        Fraktionen sind nicht nur an der Farbe erkennbar, sondern auch an
+        Kürzel und Mitgliederzahl.
+      </li>
+      <li>
+        Eine ausgewählte Fraktion trägt zusätzlich ein Häkchen. Der
+        Tastaturfokus erscheint als gestrichelter Rahmen.
+      </li>
+      <li>
+        Auf kleinen Bildschirmen stehen alle Details unter dem Plan. Die
+        Legende nennt alle Fraktionen auch als normalen Text.
+      </li>
+      <li>
+        Ist im Gerät „Bewegung reduzieren“ eingestellt, entfällt die
+        Einblendung im Monitor.
+      </li>
+    </ul>
+
+    <h2>Bekannte Einschränkungen</h2>
+
+    <ul>
+      <li>
+        <strong>Kleine Schrift im Plan:</strong> Auf Smartphones sind die
+        Beschriftungen im Plan kaum lesbar. Nutze dort die Legende und die
+        Details unter dem Plan oder vergrößere die Ansicht.
+      </li>
+      <li>
+        <strong>Kleine Berührungsflächen:</strong> Auf schmalen Smartphones
+        sind einige Plätze und Fraktionen weniger als 24 Pixel breit und
+        dadurch schwer zu treffen.
+      </li>
+      <li>
+        <strong>Geringer Kontrast:</strong> Die weiße Schrift auf dem Grün der
+        Fraktion Grüne und einige kleine Beschriftungen erreichen das
+        empfohlene Verhältnis von 4,5 zu 1 nicht.
+      </li>
+      <li>
+        <strong>Schwacher Fokusrahmen:</strong> Der blaue Rahmen hebt sich von
+        einigen Fraktionsfarben und vom Tisch nur wenig ab.
+      </li>
+    </ul>
+
+    <h2>Stand der Prüfung</h2>
+
+    <p>
+      Automatisierte Tests in Chromium prüfen bei jeder Änderung die
+      Tastaturbedienung, die Auszeichnung für Screenreader und die Darstellung
+      in mehreren Bildschirmgrößen. Farbkontraste und Größen wurden
+      stichprobenartig gemessen.
+    </p>
+
+    <p>Noch nicht geprüft wurden:</p>
+
+    <ul>
+      <li>die Nutzung mit echten Screenreadern</li>
+      <li>die Bedienung auf echten Smartphones und Tablets</li>
+      <li>alle Farbkontraste und Berührungsflächen</li>
+    </ul>
+
+    <p>
+      Die offenen Prüfungen stehen im
+      <a href="https://github.com/alexschnapper/rothenburg-stadtrat-sitzplan/issues/59">GitHub-Issue 59</a>.
+    </p>
+
+    <h2>Barriere melden</h2>
+
+    <p>
+      Du bist auf ein Hindernis gestoßen? Beschreibe es bitte in einem
+      <a href="https://github.com/alexschnapper/rothenburg-stadtrat-sitzplan/issues/new/choose">neuen Issue auf GitHub</a>.
+      Hilfreich sind Angaben zu Gerät, Browser und Hilfsmittel. Du brauchst
+      dafür ein GitHub-Konto, und deine Meldung ist öffentlich sichtbar.
+    </p>
+
+    <h2>Weiterentwicklung</h2>
+
+    <p>
+      Barrierefreiheit wird bei neuen Funktionen mitgeprüft. Wer am Projekt
+      mitarbeitet, aktualisiert diese Seite, sobald sich Bedienung,
+      Einschränkungen oder Prüfstand ändern.
+    </p>
+
+    <p>
+      Stand: <time datetime="2026-12-28">28. Dezember 2026</time>
+    </p>
+  </main>
+
+  <footer class="site-footer">
+    <a href="index.html">Zurück zum Sitzplan</a>
+
+    <a href="https://github.com/alexschnapper/rothenburg-stadtrat-sitzplan">
+      Projekt auf GitHub
+    </a>
+  </footer>
+</body>
+</html>

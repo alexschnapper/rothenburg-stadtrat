@@ -64,6 +64,7 @@ Weitere Ausbaustufen stehen in der [Roadmap](ROADMAP.md), alle Änderungen im
 
 ```text
 index.html                  Seite mit SVG-Grundgerüst
+barrierefreiheit.html       Informationen zur Barrierefreiheit
 assets/
 ├── css/seatmap.css
 └── js/seatmap.js

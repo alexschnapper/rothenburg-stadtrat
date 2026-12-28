@@ -12,6 +12,7 @@ Die Versionsnummern folgen [Semantic Versioning](https://semver.org/lang/de/).
 - Footer mit aktueller Versionsnummer und Link zum GitHub-Repository
 - automatisch erzeugte Buildnummer und Build-Datum im Footer
 - konfigurierbare Fraktionsbereiche in der Raumgeometrie
+- Seite zur Barrierefreiheit mit Bedienhinweisen und bekannten Einschränkungen
 
 ### Changed
 

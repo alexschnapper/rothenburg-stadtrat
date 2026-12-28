@@ -60,6 +60,7 @@
       "buildLabel": "Build",
       "buildDateLabel": "Stand",
       "localBuildHint": "Lokale Entwicklung",
+      "accessibilityLink": "Barrierefreiheit",
       "repositoryLink": "Projekt auf GitHub"
     },
     "errors": {

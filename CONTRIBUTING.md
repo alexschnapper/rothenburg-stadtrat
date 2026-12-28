@@ -210,6 +210,10 @@ Interaktive Änderungen sollen mindestens folgende Anforderungen berücksichtige
 - keine ausschließlich farbliche Informationsvermittlung,
 - Screenreader-kompatible Status- und Detailausgaben.
 
+Die Seite `barrierefreiheit.html` beschreibt Bedienung, bekannte
+Einschränkungen und Prüfstand. Sie muss bei relevanten Änderungen zusammen mit
+dem Datum am Seitenende aktualisiert werden.
+
 ## Generierte Dateien
 
 Folgende Dateien und Verzeichnisse werden nicht eingecheckt:
