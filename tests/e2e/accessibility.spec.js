@@ -1,0 +1,65 @@
+import AxeBuilder from "@axe-core/playwright";
+import { expect, test } from "@playwright/test";
+
+/*
+ * Automatische Prüfung nach WCAG 2.2 A/AA und bewährten Regeln. Sie findet
+ * nur einen Teil möglicher Barrieren und ersetzt keine manuelle Prüfung.
+ */
+async function expectNoViolations(page) {
+  const { violations } = await new AxeBuilder({ page })
+    .withTags([
+      "wcag2a",
+      "wcag2aa",
+      "wcag21a",
+      "wcag21aa",
+      "wcag22aa",
+      "best-practice"
+    ])
+    .analyze();
+
+  const summary = violations.map(({ id, help, nodes }) => ({
+    id,
+    help,
+    elements: nodes.map(({ target }) => target.join(" "))
+  }));
+
+  expect(summary).toEqual([]);
+}
+
+test.describe("Automatische Prüfung auf Barrieren", () => {
+  test.beforeEach(async ({ page }) => {
+    // Ohne Animationen misst axe die endgültigen Farben.
+    await page.emulateMedia({ reducedMotion: "reduce" });
+  });
+
+  test("Startansicht", async ({ page }) => {
+    await page.goto("/");
+    await expect(page.locator(".faction-area")).toHaveCount(5);
+    await expectNoViolations(page);
+  });
+
+  test("ausgewählte Fraktionen", async ({ page }) => {
+    await page.goto("/");
+
+    const areas = page.locator(".faction-area");
+    await expect(areas).toHaveCount(5);
+
+    for (const area of await areas.all()) {
+      await area.click();
+      await expect(area).toHaveAttribute("aria-pressed", "true");
+      await expectNoViolations(page);
+    }
+  });
+
+  test("ausgewählte Stadtspitze", async ({ page }) => {
+    await page.goto("/");
+    await page.locator(".official.lord-mayor").click();
+    await expect(page.locator("#personDetails")).toBeVisible();
+    await expectNoViolations(page);
+  });
+
+  test("Seite zur Barrierefreiheit", async ({ page }) => {
+    await page.goto("/barrierefreiheit.html");
+    await expectNoViolations(page);
+  });
+});

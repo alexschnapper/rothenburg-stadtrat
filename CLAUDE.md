@@ -22,10 +22,10 @@ npm run test:all         # lint:html + validate:data + unit + e2e
 # Single tests
 npx vitest run tests/unit/room.test.js -t "ViewBox"
 npx playwright test -g "Fraktionsbereiche" --project=desktop-chromium
-npx playwright install chromium   # once, if the browser is missing
+npx playwright install chromium webkit   # once, if the browsers are missing
 ```
 
-Playwright projects are `desktop-chromium` and `mobile-chromium` (Pixel 7); every e2e test runs in both unless it skips itself.
+Playwright projects are `desktop-chromium`, `mobile-chromium` (Pixel 7), and `mobile-webkit` (iPhone 15); every e2e test runs in all three unless it skips itself. `touch.spec.js` uses real taps and skips desktop; `accessibility.spec.js` runs axe. Accessible names must contain the visible text.
 
 ## Architecture
 

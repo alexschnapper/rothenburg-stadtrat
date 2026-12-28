@@ -39,6 +39,13 @@ export default defineConfig({
       use: {
         ...devices["Pixel 7"]
       }
+    },
+    {
+      // WebKit ist die Browser-Engine von Safari.
+      name: "mobile-webkit",
+      use: {
+        ...devices["iPhone 15"]
+      }
     }
   ]
 });
