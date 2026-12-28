@@ -161,6 +161,29 @@ function factionFor(id, factions) {
   );
 }
 
+/*
+ * Ergänzt jede Fraktion um ihre sortierten Mitglieder. Die Mitgliederzahl
+ * wird daraus abgeleitet und nicht zusätzlich gespeichert.
+ */
+function withMembers(factions, councilMembers, people) {
+  return factions.map((faction) => {
+    const members = councilMembers
+      .filter((member) => member.factionId === faction.id)
+      .sort((first, second) => first.sortOrder - second.sortOrder)
+      .map((member) => ({
+        name: personFor(member.personId, people)?.name ?? "",
+        office: member.office
+      }))
+      .filter((member) => member.name);
+
+    return {
+      ...faction,
+      members,
+      seats: members.length
+    };
+  });
+}
+
 function personFor(personId, people) {
   if (!personId) {
     return null;
@@ -172,43 +195,12 @@ function personFor(personId, people) {
   );
 }
 
-function councilSeatFor(seatId, councilSeats) {
-  return (
-    councilSeats.find(
-      (assignment) => assignment.seat === seatId
-    ) ?? null
-  );
-}
-
 /*
  * Anzeigeobjekte
  *
  * people.json enthält die Stammdaten.
- * council-seats.json und officials.json enthalten die jeweilige
- * Zuordnung beziehungsweise Funktion.
+ * officials.json enthält Platz und Funktion.
  */
-
-function buildCouncilDisplayData(assignment, person) {
-  return {
-    id: assignment.id,
-    seat: assignment.seat,
-    name:
-      person?.name ||
-      uiText(
-        "details.unassignedName",
-        "Nicht besetzt"
-      ),
-    office: assignment.office || "",
-    roles: Array.isArray(assignment.roles)
-      ? assignment.roles
-      : [],
-    committees: Array.isArray(assignment.committees)
-      ? assignment.committees
-      : [],
-    profileUrl: person?.profileUrl || "",
-    photo: person?.photo || ""
-  };
-}
 
 function buildOfficialDisplayData(official, person) {
   return {
@@ -322,7 +314,7 @@ function setSvgTextLines(
 
 function clearSelectedElements() {
   document
-    .querySelectorAll(".seat, .faction-area, .official")
+    .querySelectorAll(".faction-area, .official")
     .forEach((element) => {
       element.setAttribute("aria-pressed", "false");
     });
@@ -578,6 +570,39 @@ function setCommittees(committees) {
   committeesRow.hidden = true;
 }
 
+function setMembers(members) {
+  const section =
+    document.getElementById("detailMembers");
+
+  document.getElementById("detailMembersTitle").textContent =
+    `${members.length} ${uiText("details.membersLabel", "Mitglieder")}`;
+
+  const entries = members.map((member) => {
+    const entry = document.createElement("li");
+    const name = document.createElement("span");
+
+    name.className = "member-name";
+    name.textContent = member.name;
+    entry.append(name);
+
+    if (member.office) {
+      const office = document.createElement("span");
+
+      office.className = "member-office";
+      office.textContent = member.office;
+      entry.append(" ", office);
+    }
+
+    return entry;
+  });
+
+  document
+    .getElementById("detailMembersList")
+    .replaceChildren(...entries);
+
+  section.hidden = members.length === 0;
+}
+
 function showDetailsPanel({
   detailType = "person",
   badgeText,
@@ -590,6 +615,7 @@ function showDetailsPanel({
   categoryLabel,
   categoryValue,
   committees = [],
+  members = [],
   profileUrl = ""
 }) {
   document.getElementById(
@@ -639,6 +665,7 @@ function showDetailsPanel({
   ).textContent = categoryValue;
 
   setCommittees(committees);
+  setMembers(members);
   setDetailLink(profileUrl);
 }
 
@@ -866,53 +893,8 @@ function showOfficialInMonitor(official) {
 }
 
 /*
- * Auswahl von Ratsmitgliedern und Officials
+ * Auswahl von Fraktionen und Officials
  */
-
-function showPerson(
-  person,
-  faction,
-  seatNode
-) {
-  clearSelectedElements();
-
-  seatNode.setAttribute(
-    "aria-pressed",
-    "true"
-  );
-
-  const detailParts = [];
-
-  if (person.office) {
-    detailParts.push(person.office);
-  }
-
-  if (
-    Array.isArray(person.roles) &&
-    person.roles.length > 0
-  ) {
-    detailParts.push(...person.roles);
-  }
-
-  showDetailsPanel({
-    badgeText: faction.shortName,
-    badgeColor: faction.color,
-    badgeTextColor: faction.textColor,
-    name: person.name,
-    detailText: detailParts.join(" · "),
-    seat: person.seat,
-    categoryLabel: uiText(
-      "details.factionLabel",
-      "Fraktion"
-    ),
-    categoryValue: faction.name,
-    committees: person.committees,
-    profileUrl: person.profileUrl
-  });
-
-  showPersonInMonitor(person, faction);
-  updateMobileMonitorHint(true);
-}
 
 function showFaction(faction, areaNode) {
   clearSelectedElements();
@@ -933,6 +915,7 @@ function showFaction(faction, areaNode) {
     seat: String(faction.seats),
     categoryLabel: uiText("details.factionLabel", "Fraktion"),
     categoryValue: faction.shortName,
+    members: faction.members,
     profileUrl: faction.informationUrl
   });
 
@@ -1071,153 +1054,8 @@ function updateMobileMonitorHint(
 }
 
 /*
- * Stadtratssitze
+ * Fraktionsbereiche
  */
-
-function renderCouncilSeats(
-  people,
-  councilSeats,
-  factions,
-  seatPositions
-) {
-  const layer =
-    document.getElementById(
-      "seatsLayer"
-    );
-
-  if (!layer) {
-    throw new Error(
-      "Das SVG-Element #seatsLayer wurde nicht gefunden."
-    );
-  }
-
-  if (!Array.isArray(seatPositions)) {
-    throw new Error(
-      "room.seatPositions muss ein Array sein."
-    );
-  }
-
-  layer.replaceChildren();
-
-  seatPositions.forEach((position) => {
-    const assignment =
-      councilSeatFor(
-        position.seat,
-        councilSeats
-      );
-
-    if (!assignment) {
-      console.warn(
-        `Keine Sitzzuordnung für ${position.seat} gefunden.`
-      );
-
-      return;
-    }
-
-    const person =
-      personFor(
-        assignment.personId,
-        people
-      );
-
-    const faction =
-      factionFor(
-        assignment.factionId,
-        factions
-      );
-
-    if (!faction) {
-      console.warn(
-        `Keine Fraktion für Sitz ${position.seat} gefunden.`
-      );
-
-      return;
-    }
-
-    const displayData =
-      buildCouncilDisplayData(
-        assignment,
-        person
-      );
-
-    const group = svgEl("g", {
-      class: "seat",
-      transform:
-        `translate(${position.x} ${position.y})`,
-      tabindex: "0",
-      role: "button",
-      "aria-label":
-        `${displayData.name}, ${faction.name}, Sitz ${displayData.seat}`,
-      "aria-pressed": "false",
-      "aria-controls": "personDetails"
-    });
-
-    const hitArea = svgEl("circle", {
-      class: "seat-hit-area",
-      r: "32",
-      fill: "transparent"
-    });
-
-    const visibleCircle =
-      svgEl("circle", {
-        r: "21",
-        fill: faction.color
-      });
-
-    const text = svgEl("text", {
-      fill: faction.textColor,
-      y: "1"
-    });
-
-    text.textContent =
-      faction.shortName === "Grüne"
-        ? "GR"
-        : faction.shortName;
-
-    const title = svgEl("title");
-
-    title.textContent =
-      `${displayData.name} – ${faction.shortName}`;
-
-    group.append(
-      hitArea,
-      visibleCircle,
-      text,
-      title
-    );
-
-    group.addEventListener(
-      "click",
-      () => {
-        showPerson(
-          displayData,
-          faction,
-          group
-        );
-      }
-    );
-
-    group.addEventListener(
-      "keydown",
-      (event) => {
-        if (
-          event.key === "Enter" ||
-          event.key === " "
-        ) {
-          event.preventDefault();
-
-          showPerson(
-            displayData,
-            faction,
-            group
-          );
-        }
-      }
-    );
-
-    layer.appendChild(group);
-  });
-}
 
 function renderFactionAreas(factions, factionAreas) {
   const layer = document.getElementById("seatsLayer");
@@ -1342,9 +1180,9 @@ function renderFactionAreas(factions, factionAreas) {
 async function init() {
   try {
     const [
-      factions,
+      factionData,
       people,
-      councilSeats,
+      councilMembers,
       officials,
       room,
       loadedUiTexts,
@@ -1353,7 +1191,7 @@ async function init() {
     ] = await Promise.all([
       loadJson("data/factions.json"),
       loadJson("data/people.json"),
-      loadJson("data/council-seats.json"),
+      loadJson("data/council-members.json"),
       loadJson("data/officials.json"),
       loadJson("data/room.json"),
       loadJson("data/ui-texts.json"),
@@ -1365,6 +1203,12 @@ async function init() {
     applyUiTexts(uiTexts);
     applyProjectMetadata(projectMetadata, buildInfo);
 
+    const factions = withMembers(
+      factionData,
+      councilMembers,
+      people
+    );
+
     renderLegend(factions);
 
     renderOfficials(
@@ -1372,16 +1216,7 @@ async function init() {
       people
     );
 
-    if (Array.isArray(room.factionAreas)) {
-      renderFactionAreas(factions, room.factionAreas);
-    } else {
-      renderCouncilSeats(
-        people,
-        councilSeats,
-        factions,
-        room.seatPositions
-      );
-    }
+    renderFactionAreas(factions, room.factionAreas);
 
     document
       .getElementById(

@@ -38,16 +38,16 @@ Playwright projects are `desktop-chromium` and `mobile-chromium` (Pixel 7); ever
 
 Entities are joined by ID at runtime:
 
-- `room.json`: geometry only (viewBox, `factionAreas`, `seatPositions`)
-- `factions.json`: names, colors, seat count, info URL
+- `room.json`: geometry only (viewBox, `factionAreas`)
+- `factions.json`: names, colors, info URL (member counts are derived, not stored)
 - `people.json`: personal master data
-- `council-seats.json`: person ↔ seat ↔ faction, roles, committees
+- `council-members.json`: person ↔ faction, office, roles, committees, `sortOrder` within the faction
 - `officials.json`: mayors, administration, guests; still includes its own `x`/`y`/`radius` (planned to move to `room.json`)
 - `ui-texts.json`: all editorial UI strings
 
-The project is mid-migration from individual seats to faction areas. If `room.factionAreas` exists, `renderFactionAreas` runs; otherwise the legacy `renderCouncilSeats` path uses `seatPositions` and `council-seats.json`. The live data uses faction areas, so the seat path is currently not displayed, but unit tests still enforce the legacy data's consistency (24 seats, matching IDs, no overlaps). `docs/faction-area-data-model.md` describes the target and migration steps; its `council-members.json` does not exist yet.
+`withMembers()` joins members into each faction and derives `seats`. Individual members have no seat position; IDs like `person-l04` are leftovers of the old seat model. `docs/faction-area-data-model.md` records the architecture decision.
 
-`validate:data` (`scripts/validate-data.mjs`) checks the files the app loads: required fields, unique IDs, references, and faction member counts. Errors exit non-zero; placeholder names in `people.json` are only warnings.
+`validate:data` (`scripts/validate-data.mjs`) checks the files the app loads: required fields, unique IDs, references, and that every faction has members and an area. Errors exit non-zero; placeholder names in `people.json` are only warnings.
 
 Data conventions: empty text is `""`, missing references are `null`, lists are always arrays.
 

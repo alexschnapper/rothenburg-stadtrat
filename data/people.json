@@ -36,15 +36,6 @@
     "phone": ""
   },
   {
-    "id": "person-l05",
-    "name": "test",
-    "partyId": null,
-    "photo": "",
-    "profileUrl": "",
-    "email": "",
-    "phone": ""
-  },
-  {
     "id": "person-l06",
     "name": "Gerhard Rohn",
     "partyId": null,
@@ -154,7 +145,7 @@
   },
   {
     "id": "person-r03",
-    "name": "Gabi Müllender",
+    "name": "Gabriele Müllender",
     "partyId": null,
     "photo": "",
     "profileUrl": "",
@@ -199,7 +190,7 @@
   },
   {
     "id": "person-r08",
-    "name": "test",
+    "name": "Michaela Ebner",
     "partyId": null,
     "photo": "",
     "profileUrl": "",

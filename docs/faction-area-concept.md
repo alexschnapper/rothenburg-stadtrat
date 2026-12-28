@@ -1,6 +1,6 @@
 # Fraktionsbereiche im Sitzungssaal
 
-Status: umgesetzt bis auf die Mitgliederliste (#60); Konzept aus Issue #57  
+Status: umgesetzt; einzelne Mitglieder sind nicht separat auswählbar. Konzept aus Issue #57  
 Übergeordnet: #56
 
 ## Ziel

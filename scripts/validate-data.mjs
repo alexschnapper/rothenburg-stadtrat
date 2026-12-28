@@ -6,7 +6,7 @@ const isText = (value) => isString(value) && value.trim().length > 0;
 const isStringOrNull = (value) => value === null || isString(value);
 const isStringList = (value) =>
   Array.isArray(value) && value.every(isString);
-const isCount = (value) => Number.isInteger(value) && value > 0;
+const isPositiveInteger = (value) => Number.isInteger(value) && value > 0;
 
 // Pflichtfelder je Datei mit der jeweils erwarteten Form.
 const schemas = {
@@ -25,17 +25,16 @@ const schemas = {
     shortName: isText,
     color: isText,
     textColor: isText,
-    informationUrl: isString,
-    seats: isCount
+    informationUrl: isString
   },
-  councilSeats: {
+  councilMembers: {
     id: isText,
-    seat: isText,
     personId: isText,
     factionId: isText,
     office: isString,
     roles: isStringList,
-    committees: isStringList
+    committees: isStringList,
+    sortOrder: isPositiveInteger
   },
   officials: {
     id: isText,
@@ -54,7 +53,7 @@ const schemas = {
 const fileNames = {
   people: "people.json",
   factions: "factions.json",
-  councilSeats: "council-seats.json",
+  councilMembers: "council-members.json",
   officials: "officials.json",
   room: "room.json"
 };
@@ -108,18 +107,26 @@ export function validateData(data) {
   const personIds = new Set(data.people.map(({ id }) => id));
   const factionIds = new Set(data.factions.map(({ id }) => id));
 
-  for (const seat of data.councilSeats) {
-    if (!personIds.has(seat.personId)) {
+  for (const member of data.councilMembers) {
+    if (!personIds.has(member.personId)) {
       errors.push(
-        `council-seats.json: ${seat.id}: unbekannte personId "${seat.personId}"`
+        `council-members.json: ${member.id}: unbekannte personId "${member.personId}"`
       );
     }
 
-    if (!factionIds.has(seat.factionId)) {
+    if (!factionIds.has(member.factionId)) {
       errors.push(
-        `council-seats.json: ${seat.id}: unbekannte factionId "${seat.factionId}"`
+        `council-members.json: ${member.id}: unbekannte factionId "${member.factionId}"`
       );
     }
+  }
+
+  for (const personId of findDuplicates(
+    data.councilMembers.map((member) => member.personId)
+  )) {
+    errors.push(
+      `council-members.json: personId "${personId}" ist mehrfach zugeordnet`
+    );
   }
 
   for (const official of data.officials) {
@@ -138,15 +145,29 @@ export function validateData(data) {
     }
   }
 
-  for (const faction of data.factions) {
-    const assigned = data.councilSeats.filter(
-      ({ factionId }) => factionId === faction.id
-    ).length;
+  const visibleFactionIds = new Set(
+    (data.room.factionAreas ?? []).map(({ factionId }) => factionId)
+  );
 
-    if (assigned !== faction.seats) {
+  for (const faction of data.factions) {
+    const members = data.councilMembers.filter(
+      ({ factionId }) => factionId === faction.id
+    );
+
+    if (members.length === 0) {
+      errors.push(`factions.json: ${faction.id}: hat keine Mitglieder`);
+    }
+
+    if (!visibleFactionIds.has(faction.id)) {
+      errors.push(`room.json: Bereich für Fraktion ${faction.id} fehlt`);
+    }
+
+    for (const sortOrder of findDuplicates(
+      members.map((member) => member.sortOrder)
+    )) {
       errors.push(
-        `factions.json: ${faction.id}: seats ist ${faction.seats}, ` +
-        `zugeordnet sind ${assigned} Personen`
+        `council-members.json: ${faction.id}: sortOrder ${sortOrder} ` +
+        "ist mehrfach vergeben"
       );
     }
   }

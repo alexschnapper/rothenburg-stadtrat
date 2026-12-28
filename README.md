@@ -23,7 +23,7 @@ Referenzimplementierung für den Stadtrat Rothenburg ob der Tauber.
 | [CONTRIBUTING.md](CONTRIBUTING.md) | Lokale Entwicklung |
 | [docs/data-model.md](docs/data-model.md) | Datenmodell und Architektur |
 | [docs/faction-area-concept.md](docs/faction-area-concept.md) | Konzept der Fraktionsbereiche |
-| [docs/faction-area-data-model.md](docs/faction-area-data-model.md) | Zielmodell und Migration der Fraktionsbereiche |
+| [docs/faction-area-data-model.md](docs/faction-area-data-model.md) | Architekturentscheidung zu Fraktionsbereichen |
 | [docs/build-information.md](docs/build-information.md) | Versions- und Buildinformationen |
 
 ## Ziel des Projekts
@@ -38,22 +38,21 @@ Als Referenz dient der Sitzungssaal des Stadtrats Rothenburg ob der Tauber.
 
 - interaktiver Plan des Sitzungssaals mit fünf Fraktionsbereichen
 - konfigurierbare Plätze für Stadtspitze, Verwaltung und Gäste
-- Fraktionsdetails mit Name, Mitgliederzahl und Link zum Ratsinformationssystem
-- Desktop: Name und Mitgliederzahl im zentralen Monitor, ergänzende Angaben im Seitenpanel
+- Fraktionsdetails mit Name, Mitgliederliste und Link zum Ratsinformationssystem
+- Desktop: Name und Mitgliederzahl im zentralen Monitor, Mitgliederliste im Seitenpanel
 - Tablet und Smartphone: vollständige Details unterhalb des Plans
 - Bedienung per Maus, Touch und Tastatur (Enter, Leertaste, Escape)
 - Screenreader-Semantik für Auswahl und Detailaktualisierung
 - automatisierte Tests mit Vitest und Playwright
 - automatische Veröffentlichung über GitHub Actions
 
-Die Standardansicht zeigt Fraktionsbereiche statt einzelner Personensitze.
-Mitgliederlisten je Fraktion sind geplant
-([#60](https://github.com/alexschnapper/rothenburg-stadtrat-sitzplan/issues/60)).
+Die Ansicht zeigt Fraktionsbereiche statt einzelner Personensitze. Die
+Mitgliederliste sagt nichts über den genauen Sitzplatz aus.
 
 ## Projektstatus
 
 - **v0.4.0:** Benutzerfreundlichkeit und Darstellung, aktuelle Version
-- **v0.5.0:** konfigurierbarer Raum und Mitgliederlisten, als Nächstes geplant
+- **v0.5.0:** konfigurierbarer Raum und Mitgliederlisten, in Arbeit
 
 Den aktuellen Stand zeigen die
 [Milestones](https://github.com/alexschnapper/rothenburg-stadtrat-sitzplan/milestones).
@@ -72,7 +71,7 @@ data/
 ├── room.json               Raumgeometrie und Fraktionsbereiche
 ├── factions.json           Fraktionen
 ├── people.json             Personen
-├── council-seats.json      Zuordnung von Personen und Sitzen
+├── council-members.json    Zuordnung von Personen und Fraktionen
 ├── officials.json          Stadtspitze, Verwaltung und Gäste
 └── ui-texts.json           Texte der Oberfläche
 docs/                       Konzepte und Datenmodell

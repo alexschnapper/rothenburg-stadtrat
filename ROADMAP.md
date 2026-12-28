@@ -15,7 +15,7 @@ Dort stehen die zugehörigen Issues und ihr aktueller Stand.
 
 ## v0.5.0 – Konfigurierbarer Raum
 
-- Mitgliederlisten je Fraktion anzeigen
+- Mitgliederlisten je Fraktion anzeigen (umgesetzt)
 - Tischgeometrie, Monitor und Funktionsplätze nach `room.json` auslagern
 - Gästebereich realitätsnäher darstellen
 - manuelle Prüfung der Barrierefreiheit

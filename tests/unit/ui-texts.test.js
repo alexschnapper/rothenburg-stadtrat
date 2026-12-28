@@ -72,7 +72,7 @@ describe("UI-Texte", () => {
       "details.factionAreaText",
       "details.committeesLabel",
       "details.profileLink",
-      "details.unassignedName",
+      "details.membersLabel",
 
       "categories.administration",
       "categories.leadership",
@@ -97,8 +97,7 @@ describe("UI-Texte", () => {
       "errors.dataLoadTitle",
       "errors.dataLoadText",
       "errors.missingOfficialsLayer",
-      "errors.missingSeatsLayer",
-      "errors.invalidSeatPositions"
+      "errors.missingSeatsLayer"
     ];
 
     const invalidPaths = requiredTextPaths.filter(

@@ -88,7 +88,6 @@ test("zeigt fünf Fraktionsbereiche", async ({ page }) => {
   await page.goto("/");
 
   await expect(page.locator(".faction-area")).toHaveCount(5);
-  await expect(page.locator(".seat")).toHaveCount(0);
 });
 
 test("öffnet Fraktionsdetails nach Auswahl eines Bereichs", async ({
@@ -257,8 +256,8 @@ test("kündigt Fraktionsdetails als zusammenhängende Aktualisierung an", async 
   await expect(panel.locator("#detailName")).not.toHaveText(
     "Details zur Auswahl"
   );
-  await expect(panel.locator("#detailSeatLabel")).toHaveText(
-    "Mitglieder"
+  await expect(panel.locator("#detailMembersTitle")).toHaveText(
+    /^\d+ Mitglieder$/
   );
 });
 
@@ -659,7 +658,7 @@ test.describe("Informationshierarchie der Fraktionsdetails", () => {
       }
 
       await expectVisuallyHidden(page.locator("#detailName"));
-      await expectVisuallyHidden(page.locator("#personDetails dl"));
+      await expect(page.locator("#detailMembersList")).toBeVisible();
 
       // Für Screenreader bleiben die Angaben im Panel erhalten.
       await expect(
@@ -667,7 +666,7 @@ test.describe("Informationshierarchie der Fraktionsdetails", () => {
       ).toHaveCount(1);
 
       await expect(page.locator("#detailFactionBadge")).toHaveText("SPD");
-      await expect(page.locator("#detailLink")).toBeInViewport();
+      await expect(page.locator("#detailLink")).toBeVisible();
     });
   }
 
@@ -686,9 +685,10 @@ test.describe("Informationshierarchie der Fraktionsdetails", () => {
       await expect(name).toHaveText(longestFaction.name);
       expect((await name.boundingBox()).height).toBeGreaterThan(16);
 
-      const seats = page.locator("#detailSeat");
-      await expect(seats).toHaveText(longestFaction.seats);
-      expect((await seats.boundingBox()).height).toBeGreaterThan(12);
+      await expect(page.locator("#detailMembersTitle")).toHaveText(
+        `${longestFaction.seats} Mitglieder`
+      );
+      await expect(page.locator("#detailMembersTitle")).toBeVisible();
 
       await expect(page.locator("#detailCategoryRow")).toBeHidden();
       await expect(page.locator("#detailCommitteesRow")).toBeHidden();
@@ -829,3 +829,51 @@ for (const { width, visible, hidden } of [
     }
   });
 }
+
+test.describe("Mitgliederliste", () => {
+  test("zeigt Mitglieder mit dem Fraktionsvorsitz zuerst", async ({
+    page
+  }) => {
+    await page.goto("/");
+    await page
+      .getByRole("button", { name: /Bündnis 90\/Die Grünen/ })
+      .click();
+
+    const list = page.getByRole("region", { name: "3 Mitglieder" });
+
+    await expect(list.getByRole("listitem")).toHaveText([
+      /Beate Junkersfeld\s*Fraktionsvorsitzende/,
+      /Dr\. Thomas Gerlach/,
+      /Gabriele Müllender/
+    ]);
+  });
+
+  test("passt für jede Fraktion zur Zahl im Plan", async ({ page }) => {
+    await page.goto("/");
+
+    const areas = page.locator(".faction-area");
+    await expect(areas).toHaveCount(5);
+
+    for (let index = 0; index < 5; index += 1) {
+      await areas.nth(index).click();
+
+      const label = await areas.nth(index).getAttribute("aria-label");
+      const count = Number(label.match(/(\d+) Mitglieder/)[1]);
+
+      await expect(
+        page.locator("#detailMembersList li")
+      ).toHaveCount(count);
+    }
+  });
+
+  test("ist bei Stadtspitze und Verwaltung ausgeblendet", async ({
+    page
+  }) => {
+    await page.goto("/");
+    await page.locator(".faction-area").first().click();
+    await expect(page.locator("#detailMembers")).toBeVisible();
+
+    await page.locator(".official").first().click();
+    await expect(page.locator("#detailMembers")).toBeHidden();
+  });
+});

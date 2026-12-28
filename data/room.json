@@ -9,17 +9,6 @@
     "width": 1040,
     "height": 920
   },
-  "seatRows": {
-    "left": {
-      "count": 10
-    },
-    "bottom": {
-      "count": 5
-    },
-    "right": {
-      "count": 9
-    }
-  },
   "factionAreas": [
     {
       "id": "faction-area-csu",
@@ -61,37 +50,5 @@
         { "x": 821, "y": 224, "width": 68, "height": 263, "radius": 24 }
       ]
     }
-  ],
-  "seatPositions": [
-    { "seat": "L01", "x": 185, "y": 190 },
-    { "seat": "L02", "x": 185, "y": 237 },
-    { "seat": "L03", "x": 185, "y": 284 },
-    { "seat": "L04", "x": 185, "y": 331 },
-    { "seat": "L05", "x": 185, "y": 378 },
-    { "seat": "L06", "x": 185, "y": 425 },
-    { "seat": "L07", "x": 185, "y": 472 },
-    { "seat": "L08", "x": 185, "y": 519 },
-    { "seat": "L09", "x": 185, "y": 566 },
-    { "seat": "L10", "x": 185, "y": 613 },
-
-    { "seat": "U01", "x": 340, "y": 705 },
-    { "seat": "U02", "x": 430, "y": 705 },
-    { "seat": "U03", "x": 520, "y": 705 },
-    { "seat": "U04", "x": 610, "y": 705 },
-    { "seat": "U05", "x": 700, "y": 705 },
-
-    { "seat": "R01", "x": 855, "y": 613 },
-    { "seat": "R02", "x": 855, "y": 566 },
-    { "seat": "R03", "x": 855, "y": 519 },
-    { "seat": "R04", "x": 855, "y": 472 },
-    { "seat": "R05", "x": 855, "y": 425 },
-    { "seat": "R06", "x": 855, "y": 378 },
-    { "seat": "R07", "x": 855, "y": 331 },
-    { "seat": "R08", "x": 855, "y": 284 },
-    { "seat": "R09", "x": 855, "y": 237 }
-  ],
-  "notes": [
-    "Erste Version des Raummodells.",
-    "Die 24 Stadtratssitze werden über seatPositions positioniert."
   ]
 }

@@ -24,7 +24,7 @@ describe("Datenprüfung", () => {
     ],
     [
       "falsche Typen",
-      (data) => { data.councilSeats[0].roles = "Stadtratsmitglied"; },
+      (data) => { data.councilMembers[0].roles = "Stadtratsmitglied"; },
       "roles hat einen ungültigen Wert"
     ],
     [
@@ -34,7 +34,7 @@ describe("Datenprüfung", () => {
     ],
     [
       "unbekannte Personen",
-      (data) => { data.councilSeats[0].personId = "unbekannt"; },
+      (data) => { data.councilMembers[0].personId = "unbekannt"; },
       'unbekannte personId "unbekannt"'
     ],
     [
@@ -43,9 +43,21 @@ describe("Datenprüfung", () => {
       'unbekannte factionId "unbekannt"'
     ],
     [
-      "abweichende Mitgliederzahlen",
-      (data) => { data.factions[0].seats += 1; },
-      "zugeordnet sind"
+      "doppelt zugeordnete Personen",
+      (data) => {
+        data.councilMembers[1].personId = data.councilMembers[0].personId;
+      },
+      "ist mehrfach zugeordnet"
+    ],
+    [
+      "doppelte Sortierung innerhalb einer Fraktion",
+      (data) => { data.councilMembers[1].sortOrder = 1; },
+      "sortOrder 1 ist mehrfach vergeben"
+    ],
+    [
+      "Fraktionen ohne sichtbaren Bereich",
+      (data) => { data.room.factionAreas.pop(); },
+      "Bereich für Fraktion spd fehlt"
     ]
   ])("meldet %s", (_description, change, message) => {
     expect(errorsAfter(change).join("\n")).toContain(message);
