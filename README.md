@@ -6,6 +6,13 @@
 ![Playwright](https://img.shields.io/badge/Tested%20with-Playwright-45ba4b)
 ![Vitest](https://img.shields.io/badge/Unit%20tests-Vitest-6e9f18)
 
+Referenzimplementierung für den Stadtrat Rothenburg ob der Tauber.
+
+> [!NOTE]
+> Dies ist ein Testprojekt in aktiver Entwicklung. Die
+> [Demo auf GitHub Pages](https://alexschnapper.github.io/rothenburg-stadtrat-sitzplan/)
+> zeigt den aktuellen Stand von `main`.
+
 ## Dokumentation
 
 | Dokument | Inhalt |
@@ -15,9 +22,9 @@
 | [CHANGELOG.md](CHANGELOG.md) | Änderungen je Version |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | Lokale Entwicklung |
 | [docs/data-model.md](docs/data-model.md) | Datenmodell und Architektur |
+| [docs/faction-area-concept.md](docs/faction-area-concept.md) | Konzept der Fraktionsbereiche |
+| [docs/faction-area-data-model.md](docs/faction-area-data-model.md) | Zielmodell und Migration der Fraktionsbereiche |
 | [docs/build-information.md](docs/build-information.md) | Versions- und Buildinformationen |
-
-Referenzimplementierung für den Stadtrat Rothenburg ob der Tauber.
 
 ## Ziel des Projekts
 
@@ -27,73 +34,51 @@ Dieses Projekt verfolgt das Ziel, eine moderne, interaktive und barrierearme Dar
 
 Als Referenz dient der Sitzungssaal des Stadtrats Rothenburg ob der Tauber.
 
-## Aktueller Schwerpunkt
+## Funktionen
 
-Der aktuelle Entwicklungsstand orientiert sich an den GitHub-Milestones.
-
-### 🎨 v0.4.x
-Verbesserung der Benutzerfreundlichkeit und Darstellung.
-
-### 🏛️ v0.5.x
-Trennung von Datenmodell und Raumkonfiguration (`room.json`).
-
-➡️ [Milestones ansehen](https://github.com/alexschnapper/rothenburg-stadtrat-sitzplan/milestones)
-
-## Projektstatus und Projektentwicklung
-
-Die geplanten Ausbaustufen stehen in der [Roadmap](ROADMAP.md).  
-Änderungen werden im [Changelog](CHANGELOG.md) dokumentiert.  
-Eine ausführliche Beschreibung der lokalen Entwicklung findest du in [CONTRIBUTING.md](CONTRIBUTING.md).
-
-🚧 Dieses Projekt befindet sich in aktiver Entwicklung.
-
-Bereits umgesetzt:
-
-- Interaktiver Sitzplan
-- Responsive Darstellung
-- GitHub Pages
-- Automatisierte Tests
-- GitHub Actions
-- Konfigurierbare Stadtspitze
-
-Geplant:
-
-- Verbesserte Informationsfläche
-- JavaScript-Widget
-- WordPress-Integration
-
-## Inhalt des MVP
-MVP (Minimum Viable Product)
-
-Der aktuelle Stand des Projekts umfasst:
-
-- interaktive Darstellung des Sitzungssaals
-- 24 Sitzplätze mit Fraktionszuordnung
-- Detailinformationen zu Ratsmitgliedern
-- responsive Darstellung für Desktop und Smartphone
-- GitHub Pages Demo
+- interaktiver Plan des Sitzungssaals mit fünf Fraktionsbereichen
+- konfigurierbare Plätze für Stadtspitze, Verwaltung und Gäste
+- Fraktionsdetails mit Name, Mitgliederzahl und Link zum Ratsinformationssystem
+- Desktop: Name und Mitgliederzahl im zentralen Monitor, ergänzende Angaben im Seitenpanel
+- Tablet und Smartphone: vollständige Details unterhalb des Plans
+- Bedienung per Maus, Touch und Tastatur (Enter, Leertaste, Escape)
+- Screenreader-Semantik für Auswahl und Detailaktualisierung
 - automatisierte Tests mit Vitest und Playwright
-- Datenvalidierung
+- automatische Veröffentlichung über GitHub Actions
+
+Die Standardansicht zeigt Fraktionsbereiche statt einzelner Personensitze.
+Mitgliederlisten je Fraktion sind geplant
+([#60](https://github.com/alexschnapper/rothenburg-stadtrat-sitzplan/issues/60)).
+
+## Projektstatus
+
+- **v0.4.0:** Benutzerfreundlichkeit und Darstellung, in Arbeit
+- **v0.5.0:** konfigurierbarer Raum und Fraktionsbereiche
+
+Den aktuellen Stand zeigen die
+[Milestones](https://github.com/alexschnapper/rothenburg-stadtrat-sitzplan/milestones).
+Weitere Ausbaustufen stehen in der [Roadmap](ROADMAP.md), alle Änderungen im
+[Changelog](CHANGELOG.md).
 
 ## Projektstruktur
 
 ```text
-data/
-├── factions.json
-├── people.json
-├── council-seats.json
-├── officials.json
-└── room.json
-
-docs/
-├── data-model.md
-├── CONTRIBUTING.md
-├── ROADMAP.md
-└── CHANGELOG.md
-
+index.html                  Seite mit SVG-Grundgerüst
 assets/
-tests/
+├── css/seatmap.css
+└── js/seatmap.js
+data/
+├── room.json               Raumgeometrie und Fraktionsbereiche
+├── factions.json           Fraktionen
+├── people.json             Personen
+├── council-seats.json      Zuordnung von Personen und Sitzen
+├── officials.json          Stadtspitze, Verwaltung und Gäste
+└── ui-texts.json           Texte der Oberfläche
+docs/                       Konzepte und Datenmodell
+scripts/                    Datenprüfung und Buildinformationen
+tests/                      Unit- und Browser-Tests
 ```
+
 ## Architekturprinzipien
 
 Dieses Projekt folgt einigen einfachen Grundsätzen:
@@ -116,18 +101,30 @@ npm ci
 
 npm run serve
 ```
-## Geplante Ausbaustufen
 
-- JavaScript Widget
-- WordPress Plugin
-- Web Component
-- Unterstützung weiterer Sitzungssäle
-- Erweiterte Raumkonfiguration (`room.json`)
+Die Seite ist danach unter <http://localhost:8080> erreichbar. Ein lokaler
+Server ist nötig, weil die Daten per `fetch` geladen werden.
 
-## iFrame Einbindung
+```bash
+npm test                          # Unit-Tests
+npx playwright install chromium   # einmalig vor den Browser-Tests
+npm run test:e2e                  # Browser-Tests
+npm run test:all                  # HTML-Prüfung, Unit- und Browser-Tests
+```
+
+Mehr dazu in [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## Einbindung per iFrame
+
+```html
 <iframe
   src="https://alexschnapper.github.io/rothenburg-stadtrat-sitzplan/"
   width="100%"
   height="900"
   loading="lazy"
 ></iframe>
+```
+
+## Lizenz
+
+[MIT](LICENSE)
