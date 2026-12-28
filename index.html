@@ -26,56 +26,58 @@
 
 <body>
   <main class="page-shell">
-    <header class="intro">
-      <p
-        class="eyebrow"
-        data-ui-text="page.eyebrow"
-      >
-        Kommunalpolitik verständlich dargestellt
-      </p>
-      <h1 data-ui-text="page.title">
-        Sitzordnung des Rothenburger Stadtrats
-      </h1>
-      <p
-        class="lead"
-        data-ui-text="page.lead"
-      >
-        Die Darstellung orientiert sich am tatsächlichen Sitzungssaal
-        aus Sicht der Besuchertribüne. Einen Fraktionsbereich anklicken
-        oder mit der Tastatur auswählen, um Details anzuzeigen.
-      </p>
-    </header>
+    <div class="page-top">
+      <header class="intro">
+        <p
+          class="eyebrow"
+          data-ui-text="page.eyebrow"
+        >
+          Kommunalpolitik verständlich dargestellt
+        </p>
+        <h1 data-ui-text="page.title">
+          Sitzordnung des Rothenburger Stadtrats
+        </h1>
+        <p
+          class="lead"
+          data-ui-text="page.lead"
+        >
+          Die Darstellung orientiert sich am tatsächlichen Sitzungssaal
+          aus Sicht der Besuchertribüne. Einen Fraktionsbereich anklicken
+          oder mit der Tastatur auswählen, um Details anzuzeigen.
+        </p>
+      </header>
 
-    <!-- Erscheint nur, wenn künftige Termine geladen wurden -->
-    <section
-      id="nextMeeting"
-      class="next-meeting"
-      aria-labelledby="nextMeetingTitle"
-      hidden
-    >
-      <div class="next-meeting-head">
-        <h2 id="nextMeetingTitle">Nächste Stadtratssitzung</h2>
-        <p id="nextMeetingCountdown" class="next-meeting-countdown"></p>
-      </div>
-
-      <p class="next-meeting-date"><time id="nextMeetingDate"></time></p>
-      <p id="nextMeetingSubject" class="next-meeting-subject"></p>
-      <p id="nextMeetingLocation"></p>
-
-      <a
-        id="nextMeetingAgenda"
-        class="next-meeting-link"
-        target="_blank"
-        rel="noopener"
-        data-ui-text="meetings.agendaLink"
+      <!-- Erscheint nur, wenn künftige Termine geladen wurden -->
+      <section
+        id="nextMeeting"
+        class="next-meeting"
+        aria-labelledby="nextMeetingTitle"
         hidden
       >
-        Tagesordnung im Ratsinformationssystem
-      </a>
+        <div class="next-meeting-head">
+          <h2 id="nextMeetingTitle">Nächste Stadtratssitzung</h2>
+          <p id="nextMeetingCountdown" class="next-meeting-countdown"></p>
+        </div>
 
-      <p id="earlierMeeting" class="next-meeting-earlier"></p>
-      <p id="nextMeetingUpdated" class="next-meeting-updated"></p>
-    </section>
+        <p class="next-meeting-date"><time id="nextMeetingDate"></time></p>
+        <p id="nextMeetingSubject" class="next-meeting-subject"></p>
+        <p id="nextMeetingLocation"></p>
+
+        <a
+          id="nextMeetingAgenda"
+          class="next-meeting-link"
+          target="_blank"
+          rel="noopener"
+          data-ui-text="meetings.agendaLink"
+          hidden
+        >
+          Tagesordnung im Ratsinformationssystem
+        </a>
+
+        <p id="earlierMeeting" class="next-meeting-earlier"></p>
+        <p id="nextMeetingUpdated" class="next-meeting-updated"></p>
+      </section>
+    </div>
 
     <section
       class="seatmap-card"

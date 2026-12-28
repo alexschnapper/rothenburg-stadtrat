@@ -95,6 +95,29 @@ test.describe("Nächste Sitzung", () => {
     await expect(page.locator("#earlierMeeting")).toBeHidden();
   });
 
+  for (const { width, beside } of [
+    { width: 1280, beside: true },
+    { width: 901, beside: true },
+    { width: 900, beside: false }
+  ]) {
+    test(`steht bei ${width}px ${beside ? "neben" : "unter"} der Überschrift`, async ({
+      page
+    }) => {
+      await page.setViewportSize({ width, height: 800 });
+      await open(page, "2027-01-10T12:00:00Z");
+
+      const intro = await page.locator(".intro").boundingBox();
+      const box = await page.locator("#nextMeeting").boundingBox();
+
+      if (beside) {
+        expect(box.x).toBeGreaterThanOrEqual(intro.x + intro.width);
+        expect(box.y).toBeLessThan(intro.y + intro.height);
+      } else {
+        expect(box.y).toBeGreaterThanOrEqual(intro.y + intro.height);
+      }
+    });
+  }
+
   test("zeigt ohne Stadtratstermin das nächste Gremium", async ({ page }) => {
     await open(page, "2027-01-10T12:00:00Z", [committee]);
 
