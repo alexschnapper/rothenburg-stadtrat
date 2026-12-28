@@ -31,7 +31,7 @@
     "seat": "L04",
     "personId": "person-l04",
     "factionId": "csu",
-    "office": "",
+    "office": "Fraktionsvorsitzender",
     "roles": ["Stadtratsmitglied"],
     "committees": []
   },
@@ -67,7 +67,7 @@
     "seat": "L08",
     "personId": "person-l08",
     "factionId": "ur",
-    "office": "",
+    "office": "Fraktionsvorsitzender",
     "roles": ["Stadtratsmitglied"],
     "committees": []
   },
@@ -112,7 +112,7 @@
     "seat": "U03",
     "personId": "person-u03",
     "factionId": "frv",
-    "office": "",
+    "office": "Fraktionsvorsitzende",
     "roles": ["Stadtratsmitglied"],
     "committees": []
   },
@@ -148,7 +148,7 @@
     "seat": "R02",
     "personId": "person-r02",
     "factionId": "gruene",
-    "office": "",
+    "office": "Fraktionsvorsitzende",
     "roles": ["Stadtratsmitglied"],
     "committees": []
   },
@@ -211,7 +211,7 @@
     "seat": "R09",
     "personId": "person-r09",
     "factionId": "spd",
-    "office": "",
+    "office": "Fraktionsvorsitzender",
     "roles": ["Stadtratsmitglied"],
     "committees": []
   }

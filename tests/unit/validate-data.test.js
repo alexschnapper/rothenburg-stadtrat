@@ -1,0 +1,63 @@
+import { describe, expect, test } from "vitest";
+import {
+  loadData,
+  validateData
+} from "../../scripts/validate-data.mjs";
+
+function errorsAfter(change) {
+  const data = loadData();
+  change(data);
+
+  return validateData(data).errors;
+}
+
+describe("Datenprüfung", () => {
+  test("akzeptiert die aktiven Daten", () => {
+    expect(validateData(loadData()).errors).toEqual([]);
+  });
+
+  test.each([
+    [
+      "fehlende Felder",
+      (data) => delete data.people[0].email,
+      "email fehlt"
+    ],
+    [
+      "falsche Typen",
+      (data) => { data.councilSeats[0].roles = "Stadtratsmitglied"; },
+      "roles hat einen ungültigen Wert"
+    ],
+    [
+      "doppelte IDs",
+      (data) => { data.officials[1].id = data.officials[0].id; },
+      "ist mehrfach vergeben"
+    ],
+    [
+      "unbekannte Personen",
+      (data) => { data.councilSeats[0].personId = "unbekannt"; },
+      'unbekannte personId "unbekannt"'
+    ],
+    [
+      "unbekannte Fraktionen in der Raumkonfiguration",
+      (data) => { data.room.factionAreas[0].factionId = "unbekannt"; },
+      'unbekannte factionId "unbekannt"'
+    ],
+    [
+      "abweichende Mitgliederzahlen",
+      (data) => { data.factions[0].seats += 1; },
+      "zugeordnet sind"
+    ]
+  ])("meldet %s", (_description, change, message) => {
+    expect(errorsAfter(change).join("\n")).toContain(message);
+  });
+
+  test("meldet Platzhalternamen nur als Warnung", () => {
+    const data = loadData();
+    data.people[0].name = "Name ergänzen";
+
+    const { errors, warnings } = validateData(data);
+
+    expect(errors).toEqual([]);
+    expect(warnings.join("\n")).toContain(data.people[0].id);
+  });
+});

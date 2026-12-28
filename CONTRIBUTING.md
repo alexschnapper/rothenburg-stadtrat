@@ -69,14 +69,13 @@ npm run test:all
 Dieser Befehl führt nacheinander aus:
 
 1. HTML-Prüfung mit HTMLHint
-2. Unit-Tests mit Vitest
-3. Browser-Tests mit Playwright
-
-Die CI führt zusätzlich `npm run validate:data` aus.
+2. Validierung der Daten
+3. Unit-Tests mit Vitest
+4. Browser-Tests mit Playwright
 
 ### Einzelne Prüfungen ausführen
 
-Personendaten im alten Format validieren:
+Daten validieren:
 
 ```bash
 npm run validate:data
@@ -159,7 +158,7 @@ Bei Änderungen unter `data/` gilt:
 - Verweise wie `personId` und `factionId` zeigen auf vorhandene Einträge.
 - Alle Felder sind vorhanden; leere Texte sind `""`, fehlende Zuordnungen `null`.
 - Listenfelder sind Arrays.
-- `npm test` ist erfolgreich.
+- `npm run validate:data` und `npm test` sind erfolgreich.
 
 Ein Eintrag in `data/people.json` besitzt folgende Struktur:
 
@@ -175,9 +174,9 @@ Ein Eintrag in `data/people.json` besitzt folgende Struktur:
 }
 ```
 
-`data/persons.json` ist ein Altbestand, den die Anwendung nicht lädt.
-`npm run validate:data` prüft derzeit nur diese Datei. Maßgeblich für die
-aktiven Daten sind deshalb die Unit-Tests.
+`npm run validate:data` prüft Pflichtfelder, eindeutige Kennungen, Verweise und
+Mitgliederzahlen. Fehler brechen die Prüfung ab; Platzhalternamen erscheinen nur
+als Warnung.
 
 ## Responsive Änderungen
 

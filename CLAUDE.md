@@ -14,10 +14,10 @@ UI texts, docs, test names, and code comments/error messages are in German. Comm
 npm ci
 npm run serve            # python3 http.server on :8080 (needed: the app fetches JSON, file:// won't work)
 npm run lint:html        # htmlhint on index.html
-npm run validate:data    # see caveat under "Data model"
+npm run validate:data    # checks the live data files
 npm test                 # Vitest unit tests
 npm run test:e2e         # Playwright; starts or reuses the server on :8080
-npm run test:all         # lint:html + unit + e2e (does not run validate:data; CI does)
+npm run test:all         # lint:html + validate:data + unit + e2e
 
 # Single tests
 npx vitest run tests/unit/room.test.js -t "ViewBox"
@@ -47,7 +47,7 @@ Entities are joined by ID at runtime:
 
 The project is mid-migration from individual seats to faction areas. If `room.factionAreas` exists, `renderFactionAreas` runs; otherwise the legacy `renderCouncilSeats` path uses `seatPositions` and `council-seats.json`. The live data uses faction areas, so the seat path is currently not displayed, but unit tests still enforce the legacy data's consistency (24 seats, matching IDs, no overlaps). `docs/faction-area-data-model.md` describes the target and migration steps; its `council-members.json` does not exist yet.
 
-`persons.json` is a legacy file the app does **not** load; `people.json` is the live one. `validate:data` only checks `persons.json`, and it logs missing fields without a non-zero exit code, so a pass says nothing about the live data. The unit tests are the real data validation.
+`validate:data` (`scripts/validate-data.mjs`) checks the files the app loads: required fields, unique IDs, references, and faction member counts. Errors exit non-zero; placeholder names in `people.json` are only warnings.
 
 Data conventions: empty text is `""`, missing references are `null`, lists are always arrays.
 

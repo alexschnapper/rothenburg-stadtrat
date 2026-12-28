@@ -17,7 +17,6 @@ Das Zielmodell und die Migrationsschritte stehen in
 | `ui-texts.json` | Texte und Beschriftungen der Benutzeroberfläche | aktiv |
 | `people.json` | Stammdaten der Personen | geladen; Ratsmitglieder derzeit nicht angezeigt |
 | `council-seats.json` | Zuordnung Person ↔ Sitz ↔ Fraktion | geladen; Übergangsformat |
-| `persons.json` | früheres Personenformat | Altbestand, wird nicht geladen |
 
 Enthält `room.json` das Feld `factionAreas`, zeichnet die Anwendung die
 Fraktionsbereiche. Andernfalls verwendet sie `seatPositions` zusammen mit
