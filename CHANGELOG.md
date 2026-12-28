@@ -7,9 +7,24 @@ Die Versionsnummern folgen [Semantic Versioning](https://semver.org/lang/de/).
 
 ## [Unreleased]
 
+### Added
+
+- Mitgliederliste je Fraktion mit Fraktionsvorsitz
+- Namen des Oberbürgermeisters, der Zweiten Bürgermeisterin und des Dritten Bürgermeisters im Plan
+
 ### Changed
 
+- `council-members.json` ersetzt die sitzbezogene Zuordnung; die Mitgliederzahl wird daraus abgeleitet
+- Namen und Zuordnungen der Ratsmitglieder aktualisiert
 - der Hinweis im Monitor nennt, wo weitere Angaben stehen: neben oder unter dem Plan
+
+### Fixed
+
+- Link zum Ratsinformationssystem erscheint nur noch, wenn eine Adresse hinterlegt ist
+
+### Removed
+
+- alte Sitzdaten und nicht mehr genutzte Einzelsitzansicht
 
 ## [0.4.0] - 2026-12-28
 

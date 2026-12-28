@@ -6,7 +6,6 @@
     "color": "#202326",
     "textColor": "#ffffff",
     "informationUrl": "https://ratsinfo.rothenburg.de/fraktionen",
-    "seats": 7,
     "partyIds": [
       "csu"
     ]
@@ -17,8 +16,7 @@
     "shortName": "UR",
     "color": "#55717f",
     "textColor": "#ffffff",
-    "informationUrl": "https://ratsinfo.rothenburg.de/fraktionen",
-    "seats": 3
+    "informationUrl": "https://ratsinfo.rothenburg.de/fraktionen"
   },
   {
     "id": "frv",
@@ -26,8 +24,7 @@
     "shortName": "FRV",
     "color": "#b78b2e",
     "textColor": "#1c1608",
-    "informationUrl": "https://ratsinfo.rothenburg.de/fraktionen",
-    "seats": 5
+    "informationUrl": "https://ratsinfo.rothenburg.de/fraktionen"
   },
   {
     "id": "gruene",
@@ -35,8 +32,7 @@
     "shortName": "Grüne",
     "color": "#3b7f24",
     "textColor": "#ffffff",
-    "informationUrl": "https://ratsinfo.rothenburg.de/fraktionen",
-    "seats": 3
+    "informationUrl": "https://ratsinfo.rothenburg.de/fraktionen"
   },
   {
     "id": "spd",
@@ -44,7 +40,6 @@
     "shortName": "SPD",
     "color": "#e3000f",
     "textColor": "#ffffff",
-    "informationUrl": "https://ratsinfo.rothenburg.de/fraktionen",
-    "seats": 6
+    "informationUrl": "https://ratsinfo.rothenburg.de/fraktionen"
   }
 ]

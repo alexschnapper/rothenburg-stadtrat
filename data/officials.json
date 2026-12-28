@@ -36,13 +36,16 @@
     "radius": 22
   },
   {
-    "id": "official-bm01",
+    "id": "official-bm03",
     "seat": "H04",
-    "personId": null,
-    "shortLabel": "1. BM",
-    "office": "Erster Bürgermeister",
+    "personId": "person-peter-wack",
+    "shortLabel": "3. BM",
+    "office": "Dritter Bürgermeister",
     "type": "mayor",
-    "roles": [],
+    "roles": [
+      "Stadtratsmitglied",
+      "parteilos (CSU-Liste)"
+    ],
     "x": 415,
     "y": 110,
     "radius": 24
@@ -50,12 +53,13 @@
   {
     "id": "official-ob",
     "seat": "H05",
-    "personId": null,
+    "personId": "person-christoph-roesch",
     "shortLabel": "OB",
     "office": "Oberbürgermeister",
     "type": "lord-mayor",
     "roles": [
-      "Vorsitzender des Stadtrats"
+      "Vorsitzender des Stadtrats",
+      "SPD"
     ],
     "x": 520,
     "y": 110,
@@ -64,11 +68,14 @@
   {
     "id": "official-bm02",
     "seat": "H06",
-    "personId": null,
+    "personId": "person-r08",
     "shortLabel": "2. BM",
     "office": "Zweite Bürgermeisterin",
     "type": "mayor",
-    "roles": [],
+    "roles": [
+      "Stadtratsmitglied",
+      "SPD-Fraktion"
+    ],
     "x": 625,
     "y": 110,
     "radius": 24

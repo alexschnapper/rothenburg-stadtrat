@@ -21,10 +21,6 @@ const requiredFields = [
 ];
 
 describe("Personenstammdaten", () => {
-  test("enthält genau 24 Personen", () => {
-    expect(people).toHaveLength(24);
-  });
-
   test("jede Personen-ID ist eindeutig", () => {
     const ids = people.map((person) => person.id);
 

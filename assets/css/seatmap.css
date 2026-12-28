@@ -423,7 +423,7 @@ h1 {
   font-size: 14px;
 }
 
-/* Stadtratssitze */
+/* Fraktionsbereiche */
 
 .faction-area {
   cursor: pointer;
@@ -486,46 +486,6 @@ h1 {
 .faction-area[aria-pressed="true"] .faction-area-selection {
   visibility: visible;
   opacity: 1;
-}
-
-.seat {
-  cursor: pointer;
-  outline: none;
-}
-
-.seat-hit-area {
-  pointer-events: all;
-}
-
-.seat circle:not(.seat-hit-area) {
-  stroke: rgba(255, 255, 255, 0.92);
-  stroke-width: 4;
-  transition:
-    transform 0.16s ease,
-    filter 0.16s ease,
-    stroke-width 0.16s ease;
-  transform-box: fill-box;
-  transform-origin: center;
-}
-
-.seat text {
-  pointer-events: none;
-  text-anchor: middle;
-  dominant-baseline: middle;
-  font-size: 12px;
-  font-weight: 850;
-}
-
-.seat:hover circle:not(.seat-hit-area),
-.seat:focus circle:not(.seat-hit-area),
-.seat[aria-pressed="true"] circle:not(.seat-hit-area) {
-  transform: scale(1.15);
-  filter: drop-shadow(0 5px 6px rgba(0, 0, 0, 0.22));
-  stroke-width: 7;
-}
-
-.seat:focus-visible circle:not(.seat-hit-area) {
-  stroke: var(--focus);
 }
 
 /* Besuchertribüne */
@@ -603,10 +563,44 @@ dl div[hidden] {
   display: none;
 }
 
-/* Das Fraktionskürzel steht bereits im Badge. */
+/* Badge und Mitgliederliste enthalten diese Angaben bereits. */
 
-#personDetails[data-detail-type="faction"] #detailCategoryRow {
+#personDetails[data-detail-type="faction"] dl {
   display: none;
+}
+
+/* Mitgliederliste */
+
+#detailMembers {
+  margin: 18px 0;
+}
+
+#detailMembers h4 {
+  margin: 0 0 8px;
+  font-size: 1.05rem;
+}
+
+#detailMembersList {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+#detailMembersList li {
+  padding: 9px 0;
+  border-top: 1px solid var(--line);
+  line-height: 1.35;
+  overflow-wrap: break-word;
+}
+
+.member-name {
+  font-weight: 700;
+}
+
+.member-office {
+  display: block;
+  color: var(--muted);
+  font-size: 0.9rem;
 }
 
 .primary-button {
@@ -614,6 +608,10 @@ dl div[hidden] {
   background: var(--ink);
   color: #ffffff;
   text-decoration: none;
+}
+
+.primary-button[hidden] {
+  display: none;
 }
 
 /* Legende */
@@ -786,15 +784,14 @@ code {
   }
 
   /*
-   * Name und Mitgliederzahl zeigt hier der Monitor. Im Panel bleiben sie
-   * für Screenreader erhalten, da nur das Panel Änderungen ankündigt.
+   * Den Namen zeigt hier der Monitor. Im Panel bleibt er für Screenreader
+   * erhalten, da nur das Panel Änderungen ankündigt.
    */
   #personDetails[data-detail-type="faction"] {
     position: relative;
   }
 
-  #personDetails[data-detail-type="faction"] h3,
-  #personDetails[data-detail-type="faction"] dl {
+  #personDetails[data-detail-type="faction"] h3 {
     position: absolute;
     width: 1px;
     height: 1px;

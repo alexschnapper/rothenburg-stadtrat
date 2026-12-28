@@ -1,0 +1,266 @@
+[
+  {
+    "id": "council-member-person-l04",
+    "personId": "person-l04",
+    "factionId": "csu",
+    "office": "Fraktionsvorsitzender",
+    "roles": [
+      "Stadtratsmitglied"
+    ],
+    "committees": [],
+    "sortOrder": 1
+  },
+  {
+    "id": "council-member-person-l07",
+    "personId": "person-l07",
+    "factionId": "csu",
+    "office": "",
+    "roles": [
+      "Stadtratsmitglied"
+    ],
+    "committees": [],
+    "sortOrder": 2
+  },
+  {
+    "id": "council-member-person-l03",
+    "personId": "person-l03",
+    "factionId": "csu",
+    "office": "",
+    "roles": [
+      "Stadtratsmitglied"
+    ],
+    "committees": [],
+    "sortOrder": 3
+  },
+  {
+    "id": "council-member-person-l01",
+    "personId": "person-l01",
+    "factionId": "csu",
+    "office": "",
+    "roles": [
+      "Stadtratsmitglied"
+    ],
+    "committees": [],
+    "sortOrder": 4
+  },
+  {
+    "id": "council-member-person-l06",
+    "personId": "person-l06",
+    "factionId": "csu",
+    "office": "",
+    "roles": [
+      "Stadtratsmitglied"
+    ],
+    "committees": [],
+    "sortOrder": 5
+  },
+  {
+    "id": "council-member-person-l02",
+    "personId": "person-l02",
+    "factionId": "csu",
+    "office": "",
+    "roles": [
+      "Stadtratsmitglied"
+    ],
+    "committees": [],
+    "sortOrder": 6
+  },
+  {
+    "id": "council-member-person-l08",
+    "personId": "person-l08",
+    "factionId": "ur",
+    "office": "Fraktionsvorsitzender",
+    "roles": [
+      "Stadtratsmitglied"
+    ],
+    "committees": [],
+    "sortOrder": 1
+  },
+  {
+    "id": "council-member-person-l10",
+    "personId": "person-l10",
+    "factionId": "ur",
+    "office": "",
+    "roles": [
+      "Stadtratsmitglied"
+    ],
+    "committees": [],
+    "sortOrder": 2
+  },
+  {
+    "id": "council-member-person-l09",
+    "personId": "person-l09",
+    "factionId": "ur",
+    "office": "",
+    "roles": [
+      "Stadtratsmitglied"
+    ],
+    "committees": [],
+    "sortOrder": 3
+  },
+  {
+    "id": "council-member-person-u03",
+    "personId": "person-u03",
+    "factionId": "frv",
+    "office": "Fraktionsvorsitzende",
+    "roles": [
+      "Stadtratsmitglied"
+    ],
+    "committees": [],
+    "sortOrder": 1
+  },
+  {
+    "id": "council-member-person-u05",
+    "personId": "person-u05",
+    "factionId": "frv",
+    "office": "",
+    "roles": [
+      "Stadtratsmitglied"
+    ],
+    "committees": [],
+    "sortOrder": 2
+  },
+  {
+    "id": "council-member-person-u01",
+    "personId": "person-u01",
+    "factionId": "frv",
+    "office": "",
+    "roles": [
+      "Stadtratsmitglied"
+    ],
+    "committees": [],
+    "sortOrder": 3
+  },
+  {
+    "id": "council-member-person-u02",
+    "personId": "person-u02",
+    "factionId": "frv",
+    "office": "",
+    "roles": [
+      "Stadtratsmitglied"
+    ],
+    "committees": [],
+    "sortOrder": 4
+  },
+  {
+    "id": "council-member-person-u04",
+    "personId": "person-u04",
+    "factionId": "frv",
+    "office": "",
+    "roles": [
+      "Stadtratsmitglied"
+    ],
+    "committees": [],
+    "sortOrder": 5
+  },
+  {
+    "id": "council-member-person-r02",
+    "personId": "person-r02",
+    "factionId": "gruene",
+    "office": "Fraktionsvorsitzende",
+    "roles": [
+      "Stadtratsmitglied"
+    ],
+    "committees": [],
+    "sortOrder": 1
+  },
+  {
+    "id": "council-member-person-r01",
+    "personId": "person-r01",
+    "factionId": "gruene",
+    "office": "",
+    "roles": [
+      "Stadtratsmitglied"
+    ],
+    "committees": [],
+    "sortOrder": 2
+  },
+  {
+    "id": "council-member-person-r03",
+    "personId": "person-r03",
+    "factionId": "gruene",
+    "office": "",
+    "roles": [
+      "Stadtratsmitglied"
+    ],
+    "committees": [],
+    "sortOrder": 3
+  },
+  {
+    "id": "council-member-person-r09",
+    "personId": "person-r09",
+    "factionId": "spd",
+    "office": "Fraktionsvorsitzender",
+    "roles": [
+      "Stadtratsmitglied"
+    ],
+    "committees": [],
+    "sortOrder": 1
+  },
+  {
+    "id": "council-member-person-r07",
+    "personId": "person-r07",
+    "factionId": "spd",
+    "office": "",
+    "roles": [
+      "Stadtratsmitglied"
+    ],
+    "committees": [],
+    "sortOrder": 2
+  },
+  {
+    "id": "council-member-person-r08",
+    "personId": "person-r08",
+    "factionId": "spd",
+    "office": "Zweite Bürgermeisterin, Platz bei der Stadtspitze",
+    "roles": [
+      "Stadtratsmitglied"
+    ],
+    "committees": [],
+    "sortOrder": 3
+  },
+  {
+    "id": "council-member-person-r06",
+    "personId": "person-r06",
+    "factionId": "spd",
+    "office": "",
+    "roles": [
+      "Stadtratsmitglied"
+    ],
+    "committees": [],
+    "sortOrder": 4
+  },
+  {
+    "id": "council-member-person-r05",
+    "personId": "person-r05",
+    "factionId": "spd",
+    "office": "",
+    "roles": [
+      "Stadtratsmitglied"
+    ],
+    "committees": [],
+    "sortOrder": 5
+  },
+  {
+    "id": "council-member-person-r04",
+    "personId": "person-r04",
+    "factionId": "spd",
+    "office": "",
+    "roles": [
+      "Stadtratsmitglied"
+    ],
+    "committees": [],
+    "sortOrder": 6
+  },
+  {
+    "id": "council-member-person-peter-wack",
+    "personId": "person-peter-wack",
+    "factionId": null,
+    "office": "Dritter Bürgermeister",
+    "roles": [
+      "Stadtratsmitglied"
+    ],
+    "committees": [],
+    "sortOrder": 1
+  }
+]

@@ -154,7 +154,7 @@ Für Feature- und Fix-Branches wird derzeit bevorzugt `Squash and merge` verwend
 Das [Datenmodell](docs/data-model.md) beschreibt alle Dateien und Felder.
 Bei Änderungen unter `data/` gilt:
 
-- IDs, Sitz- und Platzkennungen bleiben eindeutig.
+- IDs und Platzkennungen bleiben eindeutig.
 - Verweise wie `personId` und `factionId` zeigen auf vorhandene Einträge.
 - Alle Felder sind vorhanden; leere Texte sind `""`, fehlende Zuordnungen `null`.
 - Listenfelder sind Arrays.
@@ -175,7 +175,7 @@ Ein Eintrag in `data/people.json` besitzt folgende Struktur:
 ```
 
 `npm run validate:data` prüft Pflichtfelder, eindeutige Kennungen, Verweise und
-Mitgliederzahlen. Fehler brechen die Prüfung ab; Platzhalternamen erscheinen nur
+die Zuordnung der Mitglieder. Fehler brechen die Prüfung ab; Platzhalternamen erscheinen nur
 als Warnung.
 
 ## Responsive Änderungen

@@ -36,8 +36,7 @@
     "areaLabel": "Bereich",
     "factionAreaText": "Fraktionsbereich im Sitzungssaal",
     "committeesLabel": "Ausschüsse",
-    "profileLink": "Zum Ratsinformationssystem",
-    "unassignedName": "Nicht besetzt"
+    "profileLink": "Zum Ratsinformationssystem"
   },
   "categories": {
     "administration": "Stadtverwaltung",
@@ -68,7 +67,6 @@
       "dataLoadTitle": "Hinweis:",
       "dataLoadText": "Die Daten konnten nicht geladen werden. Starte die Seite über einen lokalen Webserver oder GitHub Pages.",
       "missingOfficialsLayer": "Das SVG-Element #officialsLayer wurde nicht gefunden.",
-      "missingSeatsLayer": "Das SVG-Element #seatsLayer wurde nicht gefunden.",
-      "invalidSeatPositions": "room.seatPositions muss ein Array sein."
+      "missingSeatsLayer": "Das SVG-Element #seatsLayer wurde nicht gefunden."
     }
 }

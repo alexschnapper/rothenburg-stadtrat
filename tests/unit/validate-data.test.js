@@ -1,4 +1,5 @@
 import { describe, expect, test } from "vitest";
+import { readFileSync } from "node:fs";
 import {
   loadData,
   validateData
@@ -24,7 +25,7 @@ describe("Datenprüfung", () => {
     ],
     [
       "falsche Typen",
-      (data) => { data.councilSeats[0].roles = "Stadtratsmitglied"; },
+      (data) => { data.councilMembers[0].roles = "Stadtratsmitglied"; },
       "roles hat einen ungültigen Wert"
     ],
     [
@@ -34,7 +35,7 @@ describe("Datenprüfung", () => {
     ],
     [
       "unbekannte Personen",
-      (data) => { data.councilSeats[0].personId = "unbekannt"; },
+      (data) => { data.councilMembers[0].personId = "unbekannt"; },
       'unbekannte personId "unbekannt"'
     ],
     [
@@ -43,12 +44,40 @@ describe("Datenprüfung", () => {
       'unbekannte factionId "unbekannt"'
     ],
     [
-      "abweichende Mitgliederzahlen",
-      (data) => { data.factions[0].seats += 1; },
-      "zugeordnet sind"
+      "doppelt zugeordnete Personen",
+      (data) => {
+        data.councilMembers[1].personId = data.councilMembers[0].personId;
+      },
+      "ist mehrfach zugeordnet"
+    ],
+    [
+      "doppelte Sortierung innerhalb einer Fraktion",
+      (data) => { data.councilMembers[1].sortOrder = 1; },
+      "sortOrder 1 ist mehrfach vergeben"
+    ],
+    [
+      "fraktionslose Mitglieder ohne Funktionsplatz",
+      (data) => { data.councilMembers[0].factionId = null; },
+      "ohne Fraktion und ohne Platz in officials.json"
+    ],
+    [
+      "Fraktionen ohne sichtbaren Bereich",
+      (data) => { data.room.factionAreas.pop(); },
+      "Bereich für Fraktion spd fehlt"
     ]
   ])("meldet %s", (_description, change, message) => {
     expect(errorsAfter(change).join("\n")).toContain(message);
+  });
+
+  test("Mitgliederzahl passt zur Angabe auf der Seite", () => {
+    const uiTexts = JSON.parse(
+      readFileSync("data/ui-texts.json", "utf8")
+    );
+    const { councilMembers } = loadData();
+
+    expect(uiTexts.seatmap.summary).toContain(
+      `${councilMembers.length} gewählte Stadtratsmitglieder`
+    );
   });
 
   test("meldet Platzhalternamen nur als Warnung", () => {

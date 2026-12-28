@@ -4,10 +4,11 @@ Status: Architekturentscheidung für Issue #58
 Übergeordnet: #56  
 Visuelles Konzept: #57
 
-> **Umsetzungsstand:** `room.json` enthält `factionAreas` und
-> `schemaVersion: 2`, und die Anwendung zeigt die Fraktionsbereiche an.
-> `council-members.json` existiert noch nicht. Bis dahin stammt die
-> Mitgliederzahl aus `factions.json`, und das Übergangsformat bleibt erhalten.
+> **Umsetzungsstand:** Die Migration ist mit #60 abgeschlossen. Die alten
+> Sitzdaten (`seatRows`, `seatPositions` und `council-seats.json`) sind entfernt.
+> Eigene Bereiche für fraktionslose Mitglieder (`factionId: null`) sind noch
+> nicht umgesetzt; diese erscheinen bisher nur über einen Platz in
+> `officials.json`.
 
 ## Entscheidung
 
