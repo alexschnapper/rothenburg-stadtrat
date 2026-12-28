@@ -13,6 +13,7 @@ Die Versionsnummern folgen [Semantic Versioning](https://semver.org/lang/de/).
 - lesbare Tagesordnung unter dem Plan mit Beschlussvorschlägen, Kosten und Sachverhalt zum Aufklappen, zuerst für die Stadtratssitzung vom 26.11.2026
 - Import der Tagesordnung aus dem Sitzungspaket der Stadt (PDF)
 - eigene Seite zum Haushalt mit Überblick zum Entwurf 2027, zehn Aufgabenbereichen von 2019 bis 2030 und Vergleich von Plan und Ergebnis
+- eigene Seiten für die Haushalte 2021 bis 2027 mit Entwurf, Plan und Ergebnis im Vergleich
 - Import der Haushaltszahlen aus den Haushaltsplänen der Stadt (PDF) mit Summenprüfung
 - täglicher Abruf der Sitzungstermine aus dem Kalender der Stadt
 

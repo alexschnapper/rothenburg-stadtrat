@@ -116,7 +116,16 @@ function validateAgenda({ meeting, exportedAt, sourceUrl, items }) {
   return errors;
 }
 
-function validateBudget({ year, status, asOf, sourceUrl, keyFigures, entries }) {
+function validateBudget({
+  year,
+  status,
+  asOf,
+  sourceUrl,
+  documents,
+  keyFigures,
+  yearEnds,
+  entries
+}) {
   const errors = [];
   const check = (isValid, message) => {
     if (!isValid) {
@@ -134,8 +143,36 @@ function validateBudget({ year, status, asOf, sourceUrl, keyFigures, entries }) 
     "sourceUrl ist ungültig"
   );
 
-  if (!Array.isArray(entries) || !Array.isArray(keyFigures)) {
-    return [...errors, "budget.json: entries oder keyFigures fehlt"];
+  if (![documents, keyFigures, yearEnds, entries].every(Array.isArray)) {
+    return [
+      ...errors,
+      "budget.json: documents, keyFigures, yearEnds oder entries fehlt"
+    ];
+  }
+
+  for (const document of documents) {
+    check(
+      [
+        document.year,
+        document.page,
+        document.financePage,
+        document.personnelPage
+      ].every(isPositiveInteger) &&
+        (document.url === null || document.url?.startsWith("https://")),
+      `Dokument ${document.year ?? "?"} ist unvollständig`
+    );
+  }
+
+  for (const yearEnd of yearEnds) {
+    check(
+      [
+        yearEnd.year,
+        yearEnd.reserves,
+        yearEnd.debt,
+        yearEnd.debtPerResident
+      ].every(Number.isFinite),
+      `Jahresende ${yearEnd.year ?? "?"} ist unvollständig`
+    );
   }
 
   check(
@@ -158,6 +195,13 @@ function validateBudget({ year, status, asOf, sourceUrl, keyFigures, entries }) 
       isPositiveInteger(entry.year) &&
         ["result", "plan", "draft", "forecast"].includes(entry.kind),
       `${name}: Jahr oder Art ist ungültig`
+    );
+    check(
+      entry.kind === "forecast" ||
+        ["tradeTax", "stateGrants", "districtLevy", "personnel"].every((id) =>
+          Number.isFinite(entry.figures?.[id])
+        ),
+      `${name}: Eckwerte sind unvollständig`
     );
 
     for (const part of ["operating", "capital"]) {

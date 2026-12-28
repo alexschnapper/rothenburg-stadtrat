@@ -112,3 +112,78 @@ test.describe("Haushaltsseite", () => {
     });
   }
 });
+
+test.describe("Seiten der Haushaltsjahre", () => {
+  test("sind über die Übersicht und untereinander erreichbar", async ({
+    page
+  }) => {
+    await open(page);
+
+    const years = page.getByRole("navigation", {
+      name: "Einzelne Haushaltsjahre"
+    });
+    await expect(years.getByRole("link")).toHaveCount(7);
+    await years.getByRole("link", { name: "2024" }).click();
+    await expect(page.locator("h1")).toHaveText("Haushalt 2024");
+    await expect(page.locator("[aria-current=page]")).toHaveText("2024");
+
+    await page.getByRole("link", { name: "Haushalt 2025" }).click();
+    await expect(page.locator("h1")).toHaveText("Haushalt 2025");
+
+    await page.getByRole("link", { name: "Zurück zur Haushaltsübersicht" }).click();
+    await expect(page.locator("h1")).toHaveText("Haushalt 2027");
+  });
+
+  test("vergleichen Entwurf, Plan und Ergebnis", async ({ page }) => {
+    await page.goto("/haushalt/2025.html");
+
+    const row = page.getByRole("row", { name: /Gewerbesteuer/ });
+    await expect(row.getByRole("cell")).toHaveText([
+      "8.900.000\u00a0€",
+      "10.900.000\u00a0€",
+      "17.386.449\u00a0€"
+    ]);
+    await expect(page.locator("#budgetYearEnd")).toContainText("1.465\u00a0€");
+    await expect(page.locator("#budgetAreas .area")).toHaveCount(9);
+  });
+
+  for (const [year, kinds, hasYearEnd] of [
+    [2021, ["Entwurf", "Plan", "Ergebnis"], false],
+    [2026, ["Entwurf", "Plan"], true],
+    [2027, ["Entwurf"], true]
+  ]) {
+    test(`zeigen für ${year} nur vorhandene Angaben`, async ({ page }) => {
+      await page.goto(`/haushalt/${year}.html`);
+      await expect(page.locator("#budgetContent")).toBeVisible();
+
+      await expect(page.locator("#budgetYearHead th")).toHaveText([
+        "Ausgaben und Eckwerte",
+        ...kinds
+      ]);
+      await expect(page.locator("#overviewTitle")).toHaveText(
+        `Überblick: ${kinds.at(-1)}`
+      );
+      await expect(page.locator("#budgetYearEnd")).toBeVisible({
+        visible: hasYearEnd
+      });
+    });
+  }
+
+  test("passen auf schmale Bildschirme", async ({ page }) => {
+    await page.setViewportSize({ width: 320, height: 700 });
+    await page.goto("/haushalt/2025.html");
+    await page.locator(".area > summary").first().click();
+
+    const { overflow, heights } = await page.evaluate(() => ({
+      overflow:
+        document.documentElement.scrollWidth -
+        document.documentElement.clientWidth,
+      heights: [...document.querySelectorAll(".budget-years a")].map(
+        (element) => element.getBoundingClientRect().height
+      )
+    }));
+
+    expect(overflow).toBeLessThanOrEqual(0);
+    expect(Math.min(...heights)).toBeGreaterThanOrEqual(44);
+  });
+});

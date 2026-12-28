@@ -61,6 +61,66 @@
   text-align: left;
 }
 
+/* Auswahl der Haushaltsjahre */
+
+.budget-years {
+  margin: 20px 0;
+}
+
+.budget-years h2 {
+  margin: 0 0 8px;
+  font-size: 1rem;
+}
+
+.budget-years ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.budget-page .budget-years a {
+  display: grid;
+  place-content: center;
+  min-width: 64px;
+  min-height: 44px;
+  padding: 0 14px;
+  font-weight: 750;
+  color: var(--ink);
+  background: var(--surface);
+  border: 1px solid #8a8378;
+  border-radius: 999px;
+  text-decoration: none;
+}
+
+.budget-page .budget-years a:hover {
+  text-decoration: underline;
+}
+
+.budget-page .budget-years a[aria-current] {
+  color: #ffffff;
+  background: var(--ink);
+}
+
+.budget-page a:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+}
+
+.budget-pager {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0 24px;
+  margin-top: 16px;
+}
+
+.budget-pager a {
+  padding: 10px 0;
+}
+
 /* Überblick */
 
 .budget-totals {

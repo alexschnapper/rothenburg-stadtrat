@@ -15,4 +15,6 @@ test("veröffentlicht alle HTML-Seiten im Hauptverzeichnis", () => {
   for (const page of pages) {
     expect(copyCommand.split(/\s+/)).toContain(page);
   }
+
+  expect(workflow).toMatch(/cp -R .*\bhaushalt\b.* _site\//);
 });

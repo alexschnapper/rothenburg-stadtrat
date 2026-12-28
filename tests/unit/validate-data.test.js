@@ -34,6 +34,11 @@ describe("Datenprüfung", () => {
       "Summe stimmt nicht"
     ],
     [
+      "fehlende Eckwerte im Haushalt",
+      (data) => delete data.budget.entries[0].figures.personnel,
+      "Eckwerte sind unvollständig"
+    ],
+    [
       "unvollständige Haushaltsjahre",
       (data) => data.budget.entries[0].capital.expenses.areas.pop(),
       "capital.expenses ist unvollständig"
