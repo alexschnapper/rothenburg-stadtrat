@@ -896,6 +896,30 @@ code {
 /* Desktop-Optimierung */
 
 @media (min-width: 901px) {
+  /* Nächste Sitzung rechts neben der Überschrift */
+  .page-top {
+    display: flex;
+    align-items: flex-start;
+    gap: 32px;
+    margin-bottom: 28px;
+  }
+
+  .page-top .intro {
+    flex: 1 1 0;
+    min-width: 0;
+    margin-bottom: 0;
+  }
+
+  .page-top .next-meeting {
+    flex: 0 0 clamp(340px, 36%, 460px);
+    margin-bottom: 0;
+    padding: 18px 22px;
+  }
+
+  .page-top .lead {
+    margin-bottom: 0;
+  }
+
   .monitor-detail-hint-below {
     display: none;
   }
