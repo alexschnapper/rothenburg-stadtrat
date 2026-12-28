@@ -11,6 +11,7 @@ Die Versionsnummern folgen [Semantic Versioning](https://semver.org/lang/de/).
 
 - Mitgliederliste je Fraktion mit Fraktionsvorsitz
 - große Knöpfe für Fraktionen und Stadtspitze unter dem Plan anstelle der bisherigen Legende
+- auf Tablet und Smartphone scrollt die Seite nach dem Antippen bei Bedarf zu den Details
 - Namen des Oberbürgermeisters, der Zweiten Bürgermeisterin und des Dritten Bürgermeisters im Plan
 
 ### Changed

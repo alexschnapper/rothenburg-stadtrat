@@ -248,7 +248,10 @@ function createLegendButton({
   label.append(nameElement, " ", detailElement);
 
   button.append(marker, label);
-  button.addEventListener("click", onSelect);
+  button.addEventListener("click", (event) => {
+    onSelect();
+    revealDetails(event);
+  });
 
   return button;
 }
@@ -573,8 +576,9 @@ function renderOfficials(officials, people) {
       title
     );
 
-    group.addEventListener("click", () => {
+    group.addEventListener("click", (event) => {
       showOfficial(displayOfficial);
+      revealDetails(event);
     });
 
     group.addEventListener(
@@ -1098,6 +1102,32 @@ function resetSelection() {
   updateMobileMonitorHint(false);
 }
 
+/*
+ * Holt die Details ins Bild, wenn sie unter dem Plan liegen und die
+ * Auswahl per Maus oder Touch erfolgte. Bei Tastaturbedienung bleibt die
+ * Ansicht stehen, damit das fokussierte Element sichtbar bleibt.
+ */
+function revealDetails(event) {
+  const isPointer = event.detail > 0;
+  const isStacked =
+    window.matchMedia("(max-width: 900px)").matches;
+
+  if (!isPointer || !isStacked) {
+    return;
+  }
+
+  const reducedMotion = window.matchMedia(
+    "(prefers-reduced-motion: reduce)"
+  ).matches;
+
+  // "nearest" scrollt nur so weit wie nötig und gar nicht, wenn die
+  // Details bereits vollständig sichtbar sind.
+  document.querySelector(".info-panel").scrollIntoView({
+    behavior: reducedMotion ? "auto" : "smooth",
+    block: "nearest"
+  });
+}
+
 function updateMobileMonitorHint(
   hasSelection
 ) {
@@ -1238,7 +1268,10 @@ function renderFactionAreas(factions, factionAreas) {
       group.append(label, selection, title);
 
       const selectArea = () => showFaction(faction);
-      group.addEventListener("click", selectArea);
+      group.addEventListener("click", (event) => {
+        selectArea();
+        revealDetails(event);
+      });
       group.addEventListener("keydown", (event) => {
         if (event.key === "Enter" || event.key === " ") {
           event.preventDefault();
