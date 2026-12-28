@@ -56,7 +56,8 @@ const fileNames = {
   councilMembers: "council-members.json",
   officials: "officials.json",
   room: "room.json",
-  agenda: "agenda.json"
+  agenda: "agenda.json",
+  budget: "budget.json"
 };
 
 const placeholderNames = ["test", "name ergänzen"];
@@ -115,12 +116,90 @@ function validateAgenda({ meeting, exportedAt, sourceUrl, items }) {
   return errors;
 }
 
+function validateBudget({ year, status, asOf, sourceUrl, keyFigures, entries }) {
+  const errors = [];
+  const check = (isValid, message) => {
+    if (!isValid) {
+      errors.push(`budget.json: ${message}`);
+    }
+  };
+  const cents = (value) => Math.round(value * 100);
+
+  // Die Seite nennt den Haushalt "Entwurf". Ein beschlossener braucht
+  // andere Texte, bevor hier ein weiterer Status erlaubt wird.
+  check(status === "draft", "status ist ungültig");
+  check(/^\d{4}-\d{2}-\d{2}$/.test(asOf ?? ""), "asOf ist ungültig");
+  check(
+    isString(sourceUrl) && sourceUrl.startsWith("https://"),
+    "sourceUrl ist ungültig"
+  );
+
+  if (!Array.isArray(entries) || !Array.isArray(keyFigures)) {
+    return [...errors, "budget.json: entries oder keyFigures fehlt"];
+  }
+
+  check(
+    entries.some((entry) => entry.year === year && entry.kind === "draft"),
+    `Entwurf ${year} fehlt`
+  );
+
+  for (const { id, page, previous, current } of keyFigures) {
+    check(
+      isText(id) && isPositiveInteger(page) &&
+        [previous, current].every(Number.isFinite),
+      `Eckwert ${id ?? "?"} ist unvollständig`
+    );
+  }
+
+  for (const entry of entries) {
+    const name = `${entry.year} (${entry.kind})`;
+
+    check(
+      isPositiveInteger(entry.year) &&
+        ["result", "plan", "draft", "forecast"].includes(entry.kind),
+      `${name}: Jahr oder Art ist ungültig`
+    );
+
+    for (const part of ["operating", "capital"]) {
+      for (const side of ["income", "expenses"]) {
+        const { total, areas } = entry[part]?.[side] ?? {};
+        const isComplete =
+          Number.isFinite(total) &&
+          Array.isArray(areas) &&
+          areas.length === 10 &&
+          areas.every(Number.isFinite);
+
+        check(isComplete, `${name}: ${part}.${side} ist unvollständig`);
+
+        if (isComplete) {
+          const sum = areas.reduce((result, value) => result + cents(value), 0);
+          check(
+            sum === cents(total),
+            `${name}: ${part}.${side}: Summe stimmt nicht`
+          );
+        }
+      }
+    }
+  }
+
+  for (const name of findDuplicates(
+    entries.map(({ year: entryYear, kind }) => `${entryYear} (${kind})`)
+  )) {
+    errors.push(`budget.json: ${name} ist mehrfach vorhanden`);
+  }
+
+  return errors;
+}
+
 /**
  * Prüft die von der Anwendung geladenen Daten.
  * Fehler machen die Daten ungültig, Warnungen nennen offene Angaben.
  */
 export function validateData(data) {
-  const errors = validateAgenda(data.agenda);
+  const errors = [
+    ...validateAgenda(data.agenda),
+    ...validateBudget(data.budget)
+  ];
   const warnings = [];
 
   for (const [key, schema] of Object.entries(schemas)) {

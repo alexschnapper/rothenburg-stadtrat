@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1"
+  >
+
+  <meta
+    name="description"
+    content="Der Haushalt der Stadt Rothenburg ob der Tauber verständlich dargestellt"
+  >
+
+  <title>
+    Haushalt 2027 – Rothenburg ob der Tauber
+  </title>
+
+  <link
+    rel="stylesheet"
+    href="assets/css/seatmap.css"
+  >
+  <link
+    rel="stylesheet"
+    href="assets/css/budget.css"
+  >
+</head>
+
+<!--
+  Zahlen und Diagramme kommen aus data/budget.json. Die Texte beziehen sich
+  auf den Entwurf 2027 und müssen mit einem neuen Haushalt geprüft werden.
+-->
+<body>
+  <main class="page-shell budget-page">
+    <p>
+      <a href="index.html">Zurück zum Sitzplan</a>
+    </p>
+
+    <header class="intro">
+      <p class="eyebrow">Haushalt der Stadt Rothenburg</p>
+      <h1>Haushalt 2027</h1>
+      <p class="lead">
+        Wofür will die Stadt Geld ausgeben, und wie hat sich das seit 2019
+        verändert?
+      </p>
+    </header>
+
+    <p class="budget-notice">
+      <strong>Das ist ein Entwurf.</strong>
+      Er hat den Stand <span id="budgetAsOf">17.12.2026</span>. Der Stadtrat
+      kann noch Änderungen beschließen.
+    </p>
+
+    <noscript>
+      <p class="budget-notice">
+        Für die Zahlen und Diagramme wird JavaScript benötigt.
+      </p>
+    </noscript>
+
+    <p id="budgetError" class="budget-notice" role="alert" hidden>
+      Die Haushaltsdaten konnten nicht geladen werden.
+    </p>
+
+    <div id="budgetContent" hidden>
+      <section class="budget-card" aria-labelledby="overviewTitle">
+        <h2 id="overviewTitle">Überblick</h2>
+
+        <dl id="budgetTotals" class="budget-totals"></dl>
+
+        <h3 id="changesTitle">Was sich gegenüber 2026 ändert</h3>
+
+        <!-- Die Rollen bleiben so auch in der Smartphone-Ansicht erhalten -->
+        <table
+          class="budget-table budget-changes"
+          role="table"
+          aria-labelledby="changesTitle"
+        >
+          <thead role="rowgroup">
+            <tr role="row">
+              <th scope="col" role="columnheader">Eckwert</th>
+              <th scope="col" role="columnheader">Plan 2026</th>
+              <th scope="col" role="columnheader">Entwurf 2027</th>
+              <th scope="col" role="columnheader">Änderung</th>
+            </tr>
+          </thead>
+          <tbody id="budgetKeyFigures" role="rowgroup"></tbody>
+        </table>
+      </section>
+
+      <section class="budget-card" aria-labelledby="areasTitle">
+        <h2 id="areasTitle">Wofür das Geld im laufenden Betrieb gedacht ist</h2>
+        <p>
+          Neun Aufgabenbereiche, sortiert nach den geplanten Ausgaben 2027.
+          Zum Verlauf von 2019 bis 2030 einen Bereich öffnen.
+        </p>
+
+        <ul class="budget-legend" role="list">
+          <li>
+            <span class="budget-swatch swatch-covered" aria-hidden="true"></span>
+            durch Einnahmen des Bereichs gedeckt, zum Beispiel Gebühren und
+            Zuschüsse
+          </li>
+          <li>
+            <span class="budget-swatch swatch-open" aria-hidden="true"></span>
+            aus allgemeinen Mitteln, zum Beispiel Steuern
+          </li>
+        </ul>
+
+        <ul id="budgetAreas" class="budget-areas" role="list"></ul>
+
+        <h3>Steuern, Umlagen und interne Buchungen</h3>
+        <p>
+          Der zehnte Bereich, die Allgemeine Finanzwirtschaft, steht getrennt, weil er keine Aufgabe wie Schulen
+          oder Straßen beschreibt. Hier landen die Steuern, und von hier gehen
+          die Umlagen an Landkreis und Staat ab. Auch Beträge, die nur
+          zwischen den beiden Teilen des Haushalts verschoben werden, stehen hier. Deshalb schwankt
+          er stark.
+        </p>
+        <ul id="budgetFinance" class="budget-areas" role="list"></ul>
+      </section>
+
+      <section class="budget-card" aria-labelledby="comparisonTitle">
+        <h2 id="comparisonTitle">Plan und Ergebnis im Vergleich</h2>
+        <p>
+          Was war geplant, und was stand am Jahresende in der Rechnung?
+          Gezeigt sind die gesamten Ausgaben.
+        </p>
+        <div id="budgetComparison" class="budget-charts"></div>
+      </section>
+
+      <section class="budget-card" aria-labelledby="termsTitle">
+        <h2 id="termsTitle">Begriffe</h2>
+        <dl class="budget-terms">
+          <dt>Verwaltungshaushalt</dt>
+          <dd>
+            Der laufende Betrieb: zum Beispiel Personal, Heizung, Zuschüsse und
+            Umlagen.
+          </dd>
+          <dt>Vermögenshaushalt</dt>
+          <dd>
+            Vor allem Investitionen wie Bauarbeiten und Fahrzeuge, dazu die
+            Tilgung von Krediten.
+          </dd>
+          <dt>Kreisumlage</dt>
+          <dd>
+            Geld, das die Stadt an den Landkreis Ansbach zahlt. Die Höhe hängt
+            von der Finanzkraft der Stadt und vom Umlagesatz des Kreises ab.
+          </dd>
+          <dt>Schlüsselzuweisung</dt>
+          <dd>
+            Geld vom Freistaat, das Unterschiede in der Steuerkraft der
+            Gemeinden ausgleichen soll.
+          </dd>
+          <dt>Rücklage</dt>
+          <dd>Das Ersparte der Stadt.</dd>
+          <dt>Finanzplanung</dt>
+          <dd>
+            Eine Vorausschau auf die nächsten Jahre. Sie wird jedes Jahr
+            angepasst.
+          </dd>
+        </dl>
+      </section>
+
+      <section class="budget-card" aria-labelledby="methodTitle">
+        <h2 id="methodTitle">Quellen und Hinweise</h2>
+        <ul class="budget-notes">
+          <li>
+            Dies ist kein offizielles Angebot der Stadt. Maßgeblich sind die
+            Originale im
+            <a
+              id="budgetSource"
+              href="https://ratsinfo.rothenburg.de/news"
+              target="_blank"
+              rel="noopener"
+            >Ratsinformationssystem</a>.
+          </li>
+          <li>
+            Ergebnisse stammen aus dem Haushalt zwei Jahre später, Planzahlen
+            aus dem Haushalt des Folgejahres.
+          </li>
+          <li>
+            Die Beträge sind nicht um die Inflation bereinigt.
+          </li>
+          <li>
+            Die Gesamtsummen enthalten Beträge, die zwischen Teilen der
+            Verwaltung verrechnet werden. Sie zählen dadurch doppelt.
+          </li>
+          <li>
+            Einzelne Ergebnisse im Vermögenshaushalt sind negativ. So stehen
+            sie im Original.
+          </li>
+          <li>Die Haushalte der Stiftungen sind nicht enthalten.</li>
+        </ul>
+
+        <h3>Verwendete Dokumente</h3>
+        <ul id="budgetDocuments" class="budget-notes"></ul>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <a href="index.html">Zurück zum Sitzplan</a>
+
+    <div class="footer-links">
+      <a href="barrierefreiheit.html">Barrierefreiheit</a>
+
+      <a href="https://github.com/alexschnapper/rothenburg-stadtrat-sitzplan">
+        Projekt auf GitHub
+      </a>
+    </div>
+  </footer>
+
+  <script
+    src="assets/js/budget.js"
+    defer
+  ></script>
+</body>
+</html>

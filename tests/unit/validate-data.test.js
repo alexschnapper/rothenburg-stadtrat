@@ -29,6 +29,16 @@ describe("Datenprüfung", () => {
       "Vorlage ist unvollständig"
     ],
     [
+      "falsche Haushaltssummen",
+      (data) => { data.budget.entries[0].operating.income.areas[3] += 1; },
+      "Summe stimmt nicht"
+    ],
+    [
+      "unvollständige Haushaltsjahre",
+      (data) => data.budget.entries[0].capital.expenses.areas.pop(),
+      "capital.expenses ist unvollständig"
+    ],
+    [
       "fehlende Felder",
       (data) => delete data.people[0].email,
       "email fehlt"

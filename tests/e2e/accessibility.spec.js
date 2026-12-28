@@ -58,6 +58,14 @@ test.describe("Automatische Prüfung auf Barrieren", () => {
     await expectNoViolations(page);
   });
 
+  test("Haushaltsseite mit geöffnetem Bereich", async ({ page }) => {
+    await page.goto("/haushalt.html");
+    await page.locator(".area > summary").first().click();
+    await page.locator(".area .budget-values > summary").first().click();
+    await expect(page.locator(".area .budget-table").first()).toBeVisible();
+    await expectNoViolations(page);
+  });
+
   test("Seite zur Barrierefreiheit", async ({ page }) => {
     await page.goto("/barrierefreiheit.html");
     await expectNoViolations(page);

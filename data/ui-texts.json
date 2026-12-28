@@ -80,6 +80,11 @@
   "audience": {
     "label": "BESUCHERTRIBÜNE · ZUHÖREN, KEIN REDERECHT WÄHREND DER SITZUNG"
     },
+    "budget": {
+      "title": "Haushalt 2027",
+      "text": "Wofür die Stadt Geld ausgeben will und wie sich das seit 2019 entwickelt hat. Grundlage ist der Entwurf für 2027.",
+      "link": "Haushalt ansehen"
+    },
     "explanation": {
       "overviewTitle": "Hinweise zum Sitzungssaal",
       "overviewText": "Stadtspitze, Verwaltung und geladene Gäste sitzen an der oberen Tischseite. Der zentrale Bildschirm zeigt Informationen zur Sitzordnung und zur aktuellen Auswahl."

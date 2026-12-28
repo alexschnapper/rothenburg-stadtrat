@@ -929,6 +929,25 @@ dl div[hidden] {
   color: var(--muted);
 }
 
+.budget-teaser {
+  margin-top: 24px;
+  padding: 24px 28px;
+  line-height: 1.55;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+}
+
+.budget-teaser h2,
+.budget-teaser p {
+  margin: 0;
+}
+
+.budget-teaser p {
+  max-width: 850px;
+  margin-bottom: 14px;
+}
+
 .explanation {
   margin-top: 16px;
 }
@@ -1318,6 +1337,11 @@ code {
 
   .legend-short {
     display: inline;
+  }
+
+  .budget-teaser {
+    margin: 20px 18px 0;
+    padding: 18px 16px;
   }
 
   .agenda {

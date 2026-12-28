@@ -66,10 +66,12 @@ Weitere Ausbaustufen stehen in der [Roadmap](ROADMAP.md), alle Änderungen im
 
 ```text
 index.html                  Seite mit SVG-Grundgerüst
+haushalt.html               Haushalt der Stadt in Zahlen und Diagrammen
 barrierefreiheit.html       Informationen zur Barrierefreiheit
 assets/
-├── css/seatmap.css
-└── js/                     seatmap.js (Plan), meetings.js (Termine), agenda.js (Tagesordnung)
+├── css/                    seatmap.css (gemeinsam), budget.css (Haushalt)
+└── js/                     seatmap.js (Plan), meetings.js (Termine), agenda.js (Tagesordnung),
+                            budget.js (Haushalt)
 data/
 ├── room.json               Raumgeometrie und Fraktionsbereiche
 ├── factions.json           Fraktionen
@@ -77,6 +79,7 @@ data/
 ├── council-members.json    Zuordnung von Personen und Fraktionen
 ├── officials.json          Stadtspitze, Verwaltung und Gäste
 ├── agenda.json             Tagesordnung, aus dem Sitzungspaket erzeugt
+├── budget.json             Haushaltszahlen, aus den Haushaltsplänen erzeugt
 └── ui-texts.json           Texte der Oberfläche
 docs/                       Konzepte und Datenmodell
 scripts/                    Datenprüfung, Sitzungstermine und Buildinformationen
@@ -144,6 +147,20 @@ Ratsinformationssystem automatische Abrufe dieser Seiten ablehnt:
 Übernommen werden nur der öffentliche Teil und die Texte öffentlicher Vorlagen,
 keine Anlagen. Das PDF selbst gehört nicht ins Repository.
 
+### Haushalt
+
+`data/budget.json` entsteht aus den Haushaltsplänen der Stadt. Die PDFs werden
+von Hand aus dem Ratsinformationssystem heruntergeladen und gehören nicht ins
+Repository. Beim Import immer alle Jahre ohne Lücke angeben:
+
+```bash
+npm run import:budget -- 2021.pdf 2022.pdf … 2027.pdf --source-url "https://ratsinfo.rothenburg.de/news"
+```
+
+Das Skript bricht ab, wenn eine Summe nicht zu den Einzelplänen passt. Ein neues
+Haushaltsjahr oder der beschlossene Haushalt braucht zusätzlich angepasste Texte
+in `haushalt.html` und `assets/js/budget.js`.
+
 ## Tests
 
 ```bash
@@ -187,6 +204,7 @@ npx playwright test tests/e2e/touch.spec.js
 | `tests/e2e/seatmap.spec.js` | Auswahl, Tastatur, Layout in mehreren Breiten, Größe der Tippflächen |
 | `tests/e2e/meetings.spec.js` | nächste Sitzung, Countdown, Zeitumstellung und fehlende Termine |
 | `tests/e2e/agenda.spec.js` | Tagesordnung vor, am und nach dem Sitzungstag |
+| `tests/e2e/budget.spec.js` | Haushaltsseite, Bereiche, Diagramme und Tabellen |
 | `tests/e2e/touch.spec.js` | Antippen, Scrollen zu den Details und zurück (nur Smartphone-Projekte) |
 | `tests/e2e/accessibility.spec.js` | automatische Prüfung mit [axe](https://github.com/dequelabs/axe-core) nach WCAG 2.2 A/AA |
 

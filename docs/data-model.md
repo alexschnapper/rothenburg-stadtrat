@@ -255,6 +255,41 @@ dem Sitzungspaket. Die Datei ist versioniert und enthält immer nur eine Sitzung
 Jeder Listeneintrag ist ein Absatz im Originaltext. `decision` ist der Vorschlag
 der Verwaltung, nicht das Ergebnis. Punkte ohne Vorlage haben `proposal: null`.
 
+## budget.json
+
+Haushaltszahlen der Stadt, erzeugt von `scripts/import-budget.mjs` aus den
+Haushaltsplänen. Die Datei ist versioniert.
+
+```json
+{
+  "year": 2027,
+  "status": "draft",
+  "asOf": "2026-12-17",
+  "sourceUrl": "https://ratsinfo.rothenburg.de/news",
+  "documents": [{ "year": 2027, "createdAt": "2026-12-17", "page": 37 }],
+  "keyFigures": [{ "id": "tradeTax", "page": 10, "previous": 12000000, "current": 13000000 }],
+  "entries": [
+    {
+      "year": 2027,
+      "kind": "draft",
+      "operating": {
+        "income": { "total": 49716063, "areas": ["… zehn Beträge"] },
+        "expenses": { "total": 49716063, "areas": ["… zehn Beträge"] }
+      },
+      "capital": { "income": {}, "expenses": {} }
+    }
+  ]
+}
+```
+
+- `kind`: `result` (Ergebnis), `plan`, `draft` (Entwurf) oder `forecast`
+  (Finanzplanung). Für ein Jahr kann es Plan und Ergebnis geben.
+- `operating` ist der Verwaltungshaushalt, `capital` der Vermögenshaushalt.
+- `areas` enthält die Einzelpläne 0 bis 9 in dieser Reihenfolge, in Euro. Die
+  Namen stehen in `assets/js/budget.js`.
+- `keyFigures` vergleicht den Plan des Vorjahres mit dem Haushaltsjahr. `page`
+  ist die Seite im jüngsten PDF.
+
 ## ui-texts.json
 
 Enthält die redaktionellen Texte, gegliedert nach Oberflächenbereichen:
@@ -266,6 +301,7 @@ Enthält die redaktionellen Texte, gegliedert nach Oberflächenbereichen:
 - `categories` für Bezeichnungen der Official-Typen
 - `legend` für die Knöpfe unter dem Plan
 - `audience` für den Besucherbereich
+- `budget` für den Hinweis auf die Haushaltsseite
 - `explanation` für die Hinweise unter dem Plan
 - `footer` für Version, Build und Repository-Link
 - `errors` für Fehlermeldungen
