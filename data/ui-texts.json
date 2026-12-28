@@ -22,7 +22,8 @@
     "description": "Informationen zur Sitzordnung",
     "defaultHint": "Bitte einen Fraktionsbereich auswählen",
     "mobileSelectionHint": "Details unterhalb des Sitzplans",
-    "detailHint": "Weitere Details im Informationsbereich"
+    "detailHintBeside": "Mehr dazu rechts neben dem Plan",
+    "detailHintBelow": "Mehr dazu unter dem Plan"
   },
   "details": {
     "emptyTitle": "Fraktion auswählen",

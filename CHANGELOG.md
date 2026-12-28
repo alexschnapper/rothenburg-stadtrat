@@ -7,6 +7,10 @@ Die Versionsnummern folgen [Semantic Versioning](https://semver.org/lang/de/).
 
 ## [Unreleased]
 
+### Changed
+
+- der Hinweis im Monitor nennt, wo weitere Angaben stehen: neben oder unter dem Plan
+
 ## [0.4.0] - 2026-12-28
 
 ### Added

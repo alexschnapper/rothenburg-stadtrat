@@ -59,7 +59,8 @@ describe("UI-Texte", () => {
       "display.description",
       "display.defaultHint",
       "display.mobileSelectionHint",
-      "display.detailHint",
+      "display.detailHintBeside",
+      "display.detailHintBelow",
 
       "details.emptyTitle",
       "details.emptyText",
