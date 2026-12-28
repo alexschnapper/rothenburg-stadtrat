@@ -1226,3 +1226,46 @@ test.describe("Zurück zur Auswahl", () => {
     await expect(page.locator("#backToSelection")).toBeHidden();
   });
 });
+
+test.describe("Kompakte Knöpfe der Stadtspitze", () => {
+  test("stehen auf Smartphones in einer Reihe", async ({ page }) => {
+    await page.setViewportSize({ width: 320, height: 568 });
+    await page.goto("/");
+
+    const buttons = page.locator("#leadershipLegend .legend-button");
+    await expect(buttons).toHaveCount(3);
+
+    const tops = await buttons.evaluateAll((elements) =>
+      elements.map((element) => element.getBoundingClientRect().top)
+    );
+    expect(new Set(tops).size).toBe(1);
+
+    await expect(buttons.first().locator(".legend-short")).toBeVisible();
+
+    // Screenreader erhalten weiterhin den vollen Namen und das Amt.
+    await expect(
+      page.getByRole("button", {
+        name: "Christoph Rösch Oberbürgermeister",
+        exact: true
+      })
+    ).toBeVisible();
+
+    await buttons.first().click();
+    await expect(
+      buttons.first().locator(".legend-marker")
+    ).toBeVisible();
+  });
+
+  test("zeigen auf Desktop Namen und Amt vollständig", async ({ page }) => {
+    await page.setViewportSize({ width: 1280, height: 800 });
+    await page.goto("/");
+
+    const button = page.locator("#leadershipLegend .legend-button").first();
+
+    await expect(button.locator(".legend-short")).toBeHidden();
+    await expect(button.locator(".legend-full").first()).toHaveCSS(
+      "position",
+      "static"
+    );
+  });
+});

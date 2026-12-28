@@ -717,6 +717,10 @@ dl div[hidden] {
   line-height: 1;
 }
 
+.legend-short {
+  display: none;
+}
+
 .legend-button[aria-pressed="false"] .legend-marker {
   color: transparent !important;
 }
@@ -1031,7 +1035,7 @@ code {
   }
 
   .legend-leadership:not([hidden]) {
-    grid-template-columns: 1fr;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 
   .legend-button {
@@ -1044,6 +1048,39 @@ code {
 
   .legend-detail {
     display: block;
+  }
+
+  /* Kompakte Stadtspitze: Nachname und Kürzel, Häkchen an der Ecke */
+
+  .legend-leadership .legend-button {
+    position: relative;
+    justify-content: center;
+    min-height: 52px;
+    padding: 6px;
+    text-align: center;
+  }
+
+  .legend-leadership .legend-marker {
+    position: absolute;
+    top: -9px;
+    right: -5px;
+  }
+
+  .legend-leadership [aria-pressed="false"] .legend-marker {
+    display: none;
+  }
+
+  .legend-full {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+
+  .legend-short {
+    display: inline;
   }
 
   .explanation {
