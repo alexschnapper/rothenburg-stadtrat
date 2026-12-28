@@ -21,7 +21,7 @@
       <text x="410" y="748" fill="#1c1608" font-size="14">5 Mitglieder</text>
     </g>
     <g>
-      <rect x="626" y="500" width="68" height="132" rx="24" fill="#46962b" stroke="#ffffff" stroke-width="3"/>
+      <rect x="626" y="500" width="68" height="132" rx="24" fill="#3b7f24" stroke="#ffffff" stroke-width="3"/>
       <text x="660" y="558" fill="#ffffff" font-size="16" font-weight="800">GRÜNE</text>
       <text x="660" y="584" fill="#ffffff" font-size="14">3</text>
     </g>
@@ -34,15 +34,15 @@
   <g font-family="system-ui, sans-serif">
     <rect x="268" y="238" width="284" height="214" rx="20" fill="#4d4a46"/>
     <rect x="284" y="254" width="252" height="182" rx="12" fill="#ffffff" stroke="#d7d1c8" stroke-width="2"/>
-    <rect x="284" y="254" width="10" height="182" rx="5" fill="#46962b"/>
-    <text x="316" y="306" font-size="15" font-weight="800" fill="#46962b">AUSGEWÄHLTE FRAKTION</text>
+    <rect x="284" y="254" width="10" height="182" rx="5" fill="#3b7f24"/>
+    <text x="316" y="306" font-size="15" font-weight="800" fill="#3b7f24">AUSGEWÄHLTE FRAKTION</text>
     <text x="316" y="350" font-size="25" font-weight="800" fill="#24211e">Bündnis 90/Die Grünen</text>
     <text x="316" y="386" font-size="16" fill="#625d56">3 Mitglieder</text>
     <text x="316" y="414" font-size="14" font-weight="700" fill="#8a691e">Mitglieder rechts anzeigen</text>
   </g>
   <g font-family="system-ui, sans-serif">
     <rect x="760" y="70" width="240" height="730" rx="24" fill="#ffffff" stroke="#ded7ca" stroke-width="2"/>
-    <text x="788" y="120" font-size="13" font-weight="800" fill="#46962b" letter-spacing="1">GRÜNE · 3 MITGLIEDER</text>
+    <text x="788" y="120" font-size="13" font-weight="800" fill="#3b7f24" letter-spacing="1">GRÜNE · 3 MITGLIEDER</text>
     <text x="788" y="160" font-size="22" font-weight="800" fill="#24211e">Fraktionsmitglieder</text>
     <g fill="#24211e" font-size="16">
       <text x="788" y="210">Mitglied 1</text>

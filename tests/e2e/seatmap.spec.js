@@ -774,3 +774,26 @@ test.describe("Seite zur Barrierefreiheit", () => {
     });
   }
 });
+
+for (const selector of [".faction-area", ".official"]) {
+  test(`zeigt den Fokusrahmen auch bei Auswahl: ${selector}`, async ({
+    page
+  }) => {
+    await page.goto("/");
+
+    const element = page.locator(selector).first();
+    const ring = element.locator(".focus-ring").first();
+
+    await expect(ring).toBeHidden();
+
+    // Tastatureingabe, damit :focus-visible sicher greift.
+    await element.focus();
+    await page.keyboard.press("Enter");
+
+    await expect(element).toHaveAttribute("aria-pressed", "true");
+    await expect(ring).toBeVisible();
+
+    await page.keyboard.press("Tab");
+    await expect(ring).toBeHidden();
+  });
+}

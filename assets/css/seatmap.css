@@ -7,6 +7,7 @@
   --wood: #9c653d;
   --wood-light: #bf8557;
   --focus: #005fcc;
+  --focus-dark: #00264d;
 }
 
 * {
@@ -223,9 +224,27 @@ h1 {
   stroke-width: 4;
 }
 
-.official:focus-visible .official-marker {
-  stroke: var(--focus);
-  stroke-width: 5;
+/* Fokusrahmen für Funktionsplätze und Fraktionsbereiche */
+
+.focus-ring {
+  visibility: hidden;
+  fill: none;
+  pointer-events: none;
+}
+
+.focus-ring-base {
+  stroke: #ffffff;
+  stroke-width: 12;
+}
+
+.focus-ring-line {
+  stroke: var(--focus-dark);
+  stroke-width: 6;
+}
+
+.official:focus-visible .focus-ring,
+.faction-area:focus-visible .focus-ring {
+  visibility: visible;
 }
 
 /* Monitorzustände */
@@ -458,16 +477,9 @@ h1 {
   stroke-width: 5;
 }
 
-.faction-area:focus-visible .faction-area-segment {
-  stroke: var(--focus);
-  stroke-dasharray: 10 5;
-  stroke-width: 6;
-}
-
 .faction-area[aria-pressed="true"] .faction-area-segment {
   filter: drop-shadow(0 7px 8px rgba(0, 0, 0, 0.3));
   stroke: #ffffff;
-  stroke-dasharray: none;
   stroke-width: 8;
 }
 
