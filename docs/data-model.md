@@ -57,7 +57,7 @@ classDiagram
     class CouncilMember {
         +String id
         +String personId
-        +String factionId
+        +String|null factionId
         +String office
         +String[] roles
         +String[] committees
@@ -79,7 +79,7 @@ classDiagram
 
     Room *-- FactionArea
     Faction "1" <-- "0..*" FactionArea : factionId
-    Faction "1" <-- "0..*" CouncilMember : factionId
+    Faction "0..1" <-- "0..*" CouncilMember : factionId
     Person "1" <-- "0..*" CouncilMember : personId
     Person "0..1" <-- "0..*" Official : personId
 ```
@@ -159,8 +159,9 @@ Beschreibt Personen unabhängig von Fraktion und Raum.
 
 ## council-members.json
 
-Ordnet jede Person genau einer Fraktion zu. Die Datei enthält keine Angaben
-zum Sitzplatz.
+Ordnet jede Person höchstens einer Fraktion zu. Die Datei enthält keine Angaben
+zum Sitzplatz. Bei Mitgliedern ohne Fraktion ist `factionId` `null`; sie
+benötigen einen Platz in `officials.json`, damit sie im Plan erscheinen.
 
 ```json
 {

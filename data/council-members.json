@@ -212,7 +212,7 @@
     "id": "council-member-person-r08",
     "personId": "person-r08",
     "factionId": "spd",
-    "office": "Bürgermeisterin, Platz bei der Stadtspitze",
+    "office": "Zweite Bürgermeisterin, Platz bei der Stadtspitze",
     "roles": [
       "Stadtratsmitglied"
     ],
@@ -251,5 +251,16 @@
     ],
     "committees": [],
     "sortOrder": 6
+  },
+  {
+    "id": "council-member-person-peter-wack",
+    "personId": "person-peter-wack",
+    "factionId": null,
+    "office": "Dritter Bürgermeister",
+    "roles": [
+      "Stadtratsmitglied"
+    ],
+    "committees": [],
+    "sortOrder": 1
   }
 ]

@@ -877,3 +877,24 @@ test.describe("Mitgliederliste", () => {
     await expect(page.locator("#detailMembers")).toBeHidden();
   });
 });
+
+test("zeigt die Namen der stellvertretenden Bürgermeister", async ({
+  page
+}) => {
+  await page.goto("/");
+
+  for (const { name, office } of [
+    { name: "Michaela Ebner", office: "Zweite Bürgermeisterin" },
+    { name: "Peter Wack", office: "Dritter Bürgermeister" }
+  ]) {
+    await page
+      .getByRole("button", { name: `${name}, ${office}` })
+      .click();
+
+    await expect(page.locator("#detailName")).toHaveText(name);
+    await expect(page.locator("#detailRole")).toContainText(office);
+
+    // Ohne hinterlegte Profiladresse darf kein leerer Link erscheinen.
+    await expect(page.locator("#detailLink")).toBeHidden();
+  }
+});

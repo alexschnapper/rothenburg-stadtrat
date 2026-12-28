@@ -6,8 +6,9 @@ Visuelles Konzept: #57
 
 > **Umsetzungsstand:** Die Migration ist mit #60 abgeschlossen. Die alten
 > Sitzdaten (`seatRows`, `seatPositions` und `council-seats.json`) sind entfernt.
-> Bereiche für fraktionslose Mitglieder (`factionId: null`) sind noch nicht
-> umgesetzt.
+> Eigene Bereiche für fraktionslose Mitglieder (`factionId: null`) sind noch
+> nicht umgesetzt; diese erscheinen bisher nur über einen Platz in
+> `officials.json`.
 
 ## Entscheidung
 

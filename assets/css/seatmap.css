@@ -610,6 +610,10 @@ dl div[hidden] {
   text-decoration: none;
 }
 
+.primary-button[hidden] {
+  display: none;
+}
+
 /* Legende */
 
 .legend {

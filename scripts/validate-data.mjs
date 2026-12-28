@@ -30,7 +30,7 @@ const schemas = {
   councilMembers: {
     id: isText,
     personId: isText,
-    factionId: isText,
+    factionId: isStringOrNull,
     office: isString,
     roles: isStringList,
     committees: isStringList,
@@ -107,6 +107,10 @@ export function validateData(data) {
   const personIds = new Set(data.people.map(({ id }) => id));
   const factionIds = new Set(data.factions.map(({ id }) => id));
 
+  const officialPersonIds = new Set(
+    data.officials.map(({ personId }) => personId)
+  );
+
   for (const member of data.councilMembers) {
     if (!personIds.has(member.personId)) {
       errors.push(
@@ -114,7 +118,15 @@ export function validateData(data) {
       );
     }
 
-    if (!factionIds.has(member.factionId)) {
+    // Ohne Fraktion ist eine Person nur über einen Funktionsplatz sichtbar.
+    if (member.factionId === null) {
+      if (!officialPersonIds.has(member.personId)) {
+        errors.push(
+          `council-members.json: ${member.id}: ohne Fraktion und ` +
+          "ohne Platz in officials.json"
+        );
+      }
+    } else if (!factionIds.has(member.factionId)) {
       errors.push(
         `council-members.json: ${member.id}: unbekannte factionId "${member.factionId}"`
       );

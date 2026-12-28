@@ -205,5 +205,14 @@
     "profileUrl": "",
     "email": "",
     "phone": ""
+  },
+  {
+    "id": "person-peter-wack",
+    "name": "Peter Wack",
+    "partyId": null,
+    "photo": "",
+    "profileUrl": "",
+    "email": "",
+    "phone": ""
   }
 ]
