@@ -819,8 +819,13 @@ for (const { width, visible, hidden } of [
     ).toBeHidden();
 
     // Der Hinweis muss zur tatsächlichen Lage des Detailbereichs passen.
-    const plan = await page.locator(".map-wrap").boundingBox();
-    const panel = await page.locator(".info-panel").boundingBox();
+    // Beide im selben Moment messen, weil die Seite noch scrollen kann.
+    const { plan, panel } = await page.evaluate(() => {
+      const box = (selector) =>
+        document.querySelector(selector).getBoundingClientRect().toJSON();
+
+      return { plan: box(".map-wrap"), panel: box(".info-panel") };
+    });
 
     if (visible === "beside") {
       expect(panel.x).toBeGreaterThanOrEqual(plan.x + plan.width - 1);

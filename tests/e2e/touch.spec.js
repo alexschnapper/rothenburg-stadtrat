@@ -26,6 +26,9 @@ test.describe("Touch-Bedienung", () => {
   });
 
   test("trifft Plätze auch am Rand der Tippfläche", async ({ page }) => {
+    // Ohne weiches Scrollen bleiben die gemessenen Positionen gültig.
+    await page.emulateMedia({ reducedMotion: "reduce" });
+
     const seats = page.locator(".official");
     await expect(seats).toHaveCount(9);
 
