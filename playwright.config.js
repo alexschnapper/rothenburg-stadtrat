@@ -22,7 +22,7 @@ export default defineConfig({
   },
 
   webServer: {
-    command: "python3 -m http.server 8080",
+    command: "node scripts/serve.mjs",
     url: "http://127.0.0.1:8080",
     reuseExistingServer: true
   },

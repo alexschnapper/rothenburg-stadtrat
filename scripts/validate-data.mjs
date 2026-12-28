@@ -57,7 +57,8 @@ const fileNames = {
   officials: "officials.json",
   room: "room.json",
   agenda: "agenda.json",
-  budget: "budget.json"
+  budget: "budget.json",
+  investments: "investments.json"
 };
 
 const placeholderNames = ["test", "name ergänzen"];
@@ -235,6 +236,69 @@ function validateBudget({
   return errors;
 }
 
+function validateInvestments({ documents }, budget) {
+  const errors = [];
+  const check = (isValid, message) => {
+    if (!isValid) {
+      errors.push(`investments.json: ${message}`);
+    }
+  };
+  const isAmounts = (value) =>
+    Array.isArray(value) && value.length === 6 && value.every(Number.isFinite);
+  const years = (list) => (list ?? []).map(({ year }) => year).join();
+
+  check(
+    years(documents) === years(budget.documents),
+    "Haushaltsjahre passen nicht zu budget.json"
+  );
+
+  for (const [index, { year, projects }] of (documents ?? []).entries()) {
+    for (const { id, name, page, spending, grants, items } of projects) {
+      const label = `${year}: ${id ?? "?"}`;
+
+      check(
+        isText(id) && isText(name) && isPositiveInteger(page) &&
+          isAmounts(spending) && isAmounts(grants),
+        `${label} ist unvollständig`
+      );
+
+      if (index < documents.length - 1) {
+        continue;
+      }
+
+      // Nur der jüngste Haushalt enthält Einzelposten.
+      const isComplete =
+        Array.isArray(items) &&
+        items.every(
+          (item) =>
+            ["spending", "grant"].includes(item.type) &&
+            isText(item.label) &&
+            isAmounts(item.amounts)
+        );
+      check(isComplete, `${label}: Posten sind unvollständig`);
+
+      if (isComplete && isAmounts(spending)) {
+        check(
+          spending.every(
+            (amount, column) =>
+              amount ===
+              items
+                .filter(({ type }) => type === "spending")
+                .reduce((sum, item) => sum + item.amounts[column], 0)
+          ),
+          `${label}: Summe der Posten stimmt nicht`
+        );
+      }
+    }
+
+    for (const id of findDuplicates(projects.map((project) => project.id))) {
+      errors.push(`investments.json: ${year}: ${id} ist mehrfach vorhanden`);
+    }
+  }
+
+  return errors;
+}
+
 /**
  * Prüft die von der Anwendung geladenen Daten.
  * Fehler machen die Daten ungültig, Warnungen nennen offene Angaben.
@@ -242,7 +306,8 @@ function validateBudget({
 export function validateData(data) {
   const errors = [
     ...validateAgenda(data.agenda),
-    ...validateBudget(data.budget)
+    ...validateBudget(data.budget),
+    ...validateInvestments(data.investments, data.budget)
   ];
   const warnings = [];
 

@@ -12,7 +12,7 @@ UI texts, docs, test names, and code comments/error messages are in German. Comm
 
 ```bash
 npm ci
-npm run serve            # python3 http.server on :8080 (needed: the app fetches JSON, file:// won't work)
+npm run serve            # scripts/serve.mjs on :8080 (needed: the app fetches JSON, file:// won't work)
 npm run lint:html        # htmlhint on all HTML pages
 npm run validate:data    # checks the live data files
 npm test                 # Vitest unit tests
@@ -61,7 +61,7 @@ Data conventions: empty text is `""`, missing references are `null`, lists are a
 
 ### Budget
 
-`haushalt.html` (`assets/js/budget.js`) and `haushalt/<year>.html` (`assets/js/budget-year.js`) share `budget-common.js` and `assets/css/budget.css` and render `data/budget.json`, which `npm run import:budget -- <pdf>… --source-url <url>` generates from the PDFs the user downloads (pass every year without gaps; never commit the PDFs). Every total is checked against its ten areas. The year pages and the year list in `haushalt.html` are generated: edit the template in `scripts/generate-budget-pages.mjs`, then run `npm run generate:budget-pages`; a unit test fails if they are stale. The page's own texts live in the HTML and JS, not in `ui-texts.json`, and refer to the 2027 draft: review them when the year or status changes. Each chart is `aria-hidden` and needs a table with the same values.
+`haushalt.html` (`assets/js/budget.js`) and `haushalt/<year>.html` (`assets/js/budget-year.js`) share `budget-common.js` and `assets/css/budget.css` and render `data/budget.json`, which `npm run import:budget -- <pdf>… --source-url <url>` generates from the PDFs the user downloads (pass every year without gaps; never commit the PDFs). Every total is checked against its ten areas. The year pages and the year list in `haushalt.html` are generated: edit the template in `scripts/generate-budget-pages.mjs`, then run `npm run generate:budget-pages`; a unit test fails if they are stale. The page's own texts live in the HTML and JS, not in `ui-texts.json`, and refer to the 2027 draft: review them when the year or status changes. The same import writes `data/investments.json` (parser: `scripts/budget-investments.mjs`). Project IDs are reused for different projects, so never join them across budgets; group 9328 is excluded because the city pays it to itself. Each chart is `aria-hidden` and needs a table with the same values.
 
 ### UI texts
 

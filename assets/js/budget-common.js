@@ -178,7 +178,7 @@ function createKindLegend(kinds) {
   const legend = budgetElement(
     "ul",
     "budget-legend",
-    ...kinds
+    ...[...new Set(kinds)]
       .filter((kind) => kind !== "draft")
       .map((kind) => {
         const swatch = budgetElement("span", `budget-swatch bar-${kind}`);
@@ -230,14 +230,16 @@ function createTable(caption, headings, rows) {
   return wrap;
 }
 
-function createValueTable(...content) {
-  return budgetElement(
+const createDisclosure = (label, content) =>
+  budgetElement(
     "details",
     "budget-values",
-    budgetElement("summary", "", "Werte als Tabelle"),
-    createTable(...content)
+    budgetElement("summary", "", label),
+    content
   );
-}
+
+const createValueTable = (...content) =>
+  createDisclosure("Werte als Tabelle", createTable(...content));
 
 // Zeile einer Tabelle, die auf Smartphones untereinander steht. Die Rollen
 // bleiben so erhalten, "columns" enthält Spaltenname und Wert.
@@ -306,28 +308,33 @@ function createAreaBar(income, expenses, maximum) {
   return bar;
 }
 
-// Kopfzeile eines Bereichs. Ohne "maximum" entfällt der Balken.
-function createAreaSummary({ name, examples, income, expenses, maximum }) {
+// Kopf eines Bereichs oder Vorhabens. Ohne "maximum" entfällt der Balken.
+function createAreaHead({
+  name,
+  examples,
+  income,
+  expenses,
+  maximum,
+  incomeText = `Einnahmen ${formatMillions(income)}`
+}) {
   return budgetElement(
-    "summary",
-    "",
+    "span",
+    "area-head",
+    budgetElement("span", "area-name", name),
+    " ",
+    ...(examples ? [budgetElement("span", "area-examples", examples), " "] : []),
     budgetElement(
       "span",
-      "area-head",
-      budgetElement("span", "area-name", name),
-      " ",
-      budgetElement("span", "area-examples", examples),
-      " ",
-      budgetElement(
-        "span",
-        "area-amounts",
-        budgetElement("strong", "", `Ausgaben ${formatMillions(expenses)}`),
-        ` · Einnahmen ${formatMillions(income)}`
-      ),
-      ...(maximum ? [createAreaBar(income, expenses, maximum)] : [])
-    )
+      "area-amounts",
+      budgetElement("strong", "", `Ausgaben ${formatMillions(expenses)}`),
+      ` · ${incomeText}`
+    ),
+    ...(maximum ? [createAreaBar(income, expenses, maximum)] : [])
   );
 }
+
+const createAreaSummary = (content) =>
+  budgetElement("summary", "", createAreaHead(content));
 
 // Nummern der Aufgabenbereiche nach Ausgaben, ohne die Finanzwirtschaft.
 function sortedAreas(areas) {
@@ -337,19 +344,85 @@ function sortedAreas(areas) {
     .sort((first, second) => areas[second] - areas[first]);
 }
 
+/* Investitionen */
+
+const INVESTMENT_COUNT = 10;
+
+/*
+ * Vorhaben mit Summen über die angegebenen Spalten, die teuersten zuerst.
+ * Nummern gelten nur innerhalb eines Haushalts, weil die Stadt sie später
+ * für andere Vorhaben wieder verwendet.
+ */
+function rankProjects(projects, columns) {
+  const sum = (values) =>
+    columns.reduce((result, column) => result + values[column], 0);
+
+  return projects
+    .map((project) => ({
+      ...project,
+      expenses: sum(project.spending),
+      income: sum(project.grants)
+    }))
+    .filter(({ expenses }) => Math.round(expenses) !== 0)
+    .sort((first, second) => second.expenses - first.expenses);
+}
+
+const sumExpenses = (projects) =>
+  projects.reduce((sum, { expenses }) => sum + expenses, 0);
+
+const describeGrants = (income) =>
+  Math.round(income) === 0
+    ? "keine Zuschüsse"
+    : `Zuschüsse ${formatMillions(income)}`;
+
+function describeRemaining(projects) {
+  const remaining = projects.slice(INVESTMENT_COUNT);
+  const hasNegative = remaining.some(({ expenses }) => expenses < 0);
+
+  return (
+    `Dazu kommen ${remaining.length} weitere Vorhaben mit zusammen ` +
+    `${formatMillions(sumExpenses(remaining))}.` +
+    (hasNegative
+      ? " Einzelne Beträge sind im Original negativ und verringern die Summe."
+      : "")
+  );
+}
+
+// Alle Vorhaben, auch die kleinen, mit Fundstelle.
+function createProjectTable(caption, projects, documentYear) {
+  const table = createTable(
+    caption,
+    ["Vorhaben", "Ausgaben", "Zuschüsse", `Seite im PDF ${documentYear}`],
+    projects.map(({ name, expenses, income, page }) => [
+      name,
+      formatNumber(expenses),
+      formatNumber(income),
+      String(page)
+    ])
+  );
+
+  return createDisclosure("Alle Vorhaben als Tabelle", table);
+}
+
 /*
  * Lädt die Daten und zeigt die Seite an. Der Pfad ist relativ, damit die
  * Seite auch in einem Unterverzeichnis wie bei GitHub Pages funktioniert.
  */
-async function loadBudget(path, render) {
+async function loadBudget(directory, render) {
   try {
-    const response = await fetch(path);
+    const [budget, investments] = await Promise.all(
+      ["budget.json", "investments.json"].map(async (file) => {
+        const response = await fetch(`${directory}/${file}`);
 
-    if (!response.ok) {
-      throw new Error(`${path}: ${response.status}`);
-    }
+        if (!response.ok) {
+          throw new Error(`${file}: ${response.status}`);
+        }
 
-    render(await response.json());
+        return response.json();
+      })
+    );
+
+    render(budget, investments);
     document.getElementById("budgetContent").hidden = false;
   } catch (error) {
     console.error("Haushaltsdaten konnten nicht geladen werden:", error);

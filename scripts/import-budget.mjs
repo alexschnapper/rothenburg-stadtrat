@@ -1,6 +1,7 @@
 import { writeFile } from "node:fs/promises";
 import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
+import { parseInvestments } from "./budget-investments.mjs";
 import { writeBudgetPages } from "./generate-budget-pages.mjs";
 import { readPages } from "./import-agenda.mjs";
 
@@ -8,12 +9,11 @@ import { readPages } from "./import-agenda.mjs";
  * Erzeugt data/budget.json aus den Haushaltsplänen der Stadt (PDF). Jeder
  * Plan enthält das Ergebnis des Vorvorjahres, den Ansatz des Vorjahres und
  * den neuen Ansatz. Der jüngste liefert zusätzlich Finanzplan, Eckwerte und
- * die Stände am Jahresende. Danach entstehen die Jahresseiten neu.
+ * die Stände am Jahresende. data/investments.json enthält die Vorhaben aus
+ * dem Investitionsprogramm. Danach entstehen die Jahresseiten neu.
  */
 const SOURCE_PREFIX = "https://ratsinfo.rothenburg.de/";
 const AREA_COUNT = 10;
-// Die Finanzwirtschaft (Unterabschnitt 9000) endet vor dieser Seite.
-const LAST_PAGE = 400;
 // Direkte Adressen der PDFs, soweit bekannt.
 const DOCUMENT_URLS = {
   2027: "https://ratsinfo.rothenburg.de/sdnetrim/UGhVM0hpd2NXNFdFcExjZarB1sNAtwJYAnZh7juZPaxo8hUJ0xhQyFCYgiP081ee/Haushaltsentwurf_2027.pdf"
@@ -338,6 +338,37 @@ export function buildBudget(documents, sourceUrl) {
   };
 }
 
+// Nur der jüngste Haushalt enthält die Einzelposten der Vorhaben.
+export function buildInvestments(documents) {
+  const plans = documents
+    .map((pages) => ({ year: parsePlan(pages).year, pages }))
+    .sort((first, second) => first.year - second.year);
+
+  return {
+    documents: plans.map(({ year, pages }) => ({
+      year,
+      projects: parseInvestments(pages, year, year === plans.at(-1).year)
+    }))
+  };
+}
+
+async function writeData(name, data) {
+  const path = resolve(
+    dirname(fileURLToPath(import.meta.url)),
+    "../data",
+    name
+  );
+  // Zahlenreihen bleiben in einer Zeile, damit Änderungen lesbar sind.
+  const json = JSON.stringify(data, null, 2).replace(
+    /\[\s+(-?[\d.]+(?:,\s+-?[\d.]+)*)\s+\]/g,
+    (_, values) => `[${values.replace(/\s+/g, " ")}]`
+  );
+
+  await writeFile(path, `${json}\n`, "utf8");
+
+  return path;
+}
+
 async function importBudget(args = process.argv.slice(2)) {
   const position = args.indexOf("--source-url");
   const paths = position === -1 ? args : args.slice(0, position);
@@ -351,20 +382,12 @@ async function importBudget(args = process.argv.slice(2)) {
   const documents = [];
 
   for (const path of paths) {
-    documents.push(await readPages(resolve(path), LAST_PAGE));
+    documents.push(await readPages(resolve(path)));
   }
 
   const budget = buildBudget(documents, args[position + 1]);
-  const outputPath = resolve(
-    dirname(fileURLToPath(import.meta.url)),
-    "../data/budget.json"
-  );
-  // Zahlenreihen bleiben in einer Zeile, damit Änderungen lesbar sind.
-  const json = JSON.stringify(budget, null, 2).replace(
-    /\[\s+(-?[\d.]+(?:,\s+-?[\d.]+)*)\s+\]/g,
-    (_, values) => `[${values.replace(/\s+/g, " ")}]`
-  );
-  await writeFile(outputPath, `${json}\n`, "utf8");
+  const outputPath = await writeData("budget.json", budget);
+  await writeData("investments.json", buildInvestments(documents));
   await writeBudgetPages(budget);
 
   console.log(

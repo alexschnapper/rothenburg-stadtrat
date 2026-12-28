@@ -330,6 +330,15 @@
   padding: 6px 0 20px;
 }
 
+.project {
+  display: flex;
+  padding: 14px 0;
+}
+
+#budgetInvestmentsRest {
+  margin: 14px 0 0;
+}
+
 /* Säulendiagramme */
 
 .budget-charts {
