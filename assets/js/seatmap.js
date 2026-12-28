@@ -1039,7 +1039,7 @@ function updateMobileMonitorHint(
       )
     : uiText(
         "display.defaultHint",
-        "Bitte einen Sitz auswählen"
+        "Bitte einen Fraktionsbereich auswählen"
       );
 }
 

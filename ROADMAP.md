@@ -1,17 +1,31 @@
 # Roadmap
 
-## v0.4.0 – Visual & Interaction Redesign
+Die Versionen entsprechen den
+[GitHub-Milestones](https://github.com/alexschnapper/rothenburg-stadtrat-sitzplan/milestones).
+Dort stehen die zugehörigen Issues und ihr aktueller Stand.
 
-- ausgewählte Person in der Monitorfläche anzeigen
-- zentrale Informationsfläche im SVG gestalten
-- Zustand ohne Auswahl überarbeiten
-- aktive und fokussierte Sitze deutlicher darstellen
-- Proportionen des Ratssaals verfeinern
-- Sitzpositionen in eine eigene Raumkonfiguration auslagern
-- Desktop-, Tablet- und Mobilverhalten abstimmen
-- Playwright-Tests für Auswahl und Zurücksetzen ergänzen
+## v0.4.0 – Darstellung und Bedienung (MVP)
 
-## v0.5.0 – JavaScript-Widget
+Umgesetzt:
+
+- Fraktionsbereiche statt fester Personensitze
+- zentrale Informationsfläche im SVG
+- deutliche Fokus- und Auswahlzustände
+- abgestimmtes Desktop-, Tablet- und Mobilverhalten
+- Browser-Tests für Auswahl und Zurücksetzen
+
+Offen:
+
+- Informationsseite zur Barrierefreiheit
+
+## v0.5.0 – Konfigurierbarer Raum
+
+- Mitgliederlisten je Fraktion anzeigen
+- Tischgeometrie, Monitor und Funktionsplätze nach `room.json` auslagern
+- Gästebereich realitätsnäher darstellen
+- manuelle Prüfung der Barrierefreiheit
+
+## v0.6.0 – Wiederverwendbares Widget
 
 - Sitzplan ohne iFrame einbetten
 - konfigurierbare Datenquelle
@@ -19,19 +33,18 @@
 - dokumentierte Einbindungs-API
 - Beispielintegration
 
-## v0.6.0 – WordPress-Integration
+## v0.7.0 – WordPress-Plugin
 
 - Shortcode
 - Gutenberg-Block
 - konfigurierbare Höhe und Datenquelle
 - optionale iFrame- oder Widget-Einbindung
 
-## v0.7.0 – Wiederverwendbare Kommunalversion
+## v0.8.0 – Mehrere Gremien und Kommunen
 
-- Raumdaten von Rothenburg-spezifischen Inhalten trennen
-- mehrere Datensätze unterstützen
-- allgemeine Dokumentation für andere Kommunen
-- Beispielkonfigurationen
+- verschiedene Sitzungssäle und Datensätze unterstützen
+- Besetzung je Gremium und Sitzung abbilden
+- allgemeine Dokumentation und Beispielkonfigurationen für andere Kommunen
 
 ## v1.0.0 – Erste stabile Version
 

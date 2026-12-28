@@ -22,6 +22,11 @@ Die Versionsnummern folgen [Semantic Versioning](https://semver.org/lang/de/).
 - ausgewählte Fraktionsbereiche erhalten eine eindeutige Häkchen-Markierung
 - Desktop-Ansichten zeigen Fraktionsname und Mitgliederzahl groß im zentralen Monitor, das Seitenpanel nur ergänzende Angaben
 - Fraktionsauswahl und Detailaktualisierung besitzen verbesserte Screenreader-Semantik
+- Dokumentation und Roadmap an Fraktionsbereiche und Milestones angepasst
+
+### Removed
+
+- doppelte Vitest-Konfiguration und ungenutztes Prüfskript
 
 ### Fixed
 
