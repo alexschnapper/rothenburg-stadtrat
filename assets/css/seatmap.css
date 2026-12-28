@@ -73,6 +73,70 @@ h1 {
   color: var(--muted);
 }
 
+/* Nächste Sitzung */
+
+.next-meeting {
+  margin-bottom: 24px;
+  padding: 20px 28px;
+  line-height: 1.5;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-left: 6px solid var(--wood);
+  border-radius: 18px;
+}
+
+.next-meeting [hidden],
+.next-meeting[hidden] {
+  display: none;
+}
+
+.next-meeting p {
+  margin: 0;
+}
+
+.next-meeting-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 16px;
+  margin-bottom: 6px;
+}
+
+.next-meeting h2 {
+  margin: 0;
+  font-size: 1.25rem;
+}
+
+.next-meeting-countdown {
+  padding: 0.25rem 0.8rem;
+  font-weight: 800;
+  color: #ffffff;
+  background: var(--ink);
+  border-radius: 999px;
+}
+
+.next-meeting-date {
+  font-size: 1.12rem;
+  font-weight: 750;
+}
+
+.next-meeting-link {
+  display: inline-block;
+  padding: 10px 0;
+  color: #004a9f;
+}
+
+.next-meeting-earlier {
+  padding-top: 10px;
+  border-top: 1px solid var(--line);
+}
+
+.next-meeting-updated {
+  margin-top: 6px;
+  font-size: 0.875rem;
+  color: var(--muted);
+}
+
 .seatmap-card {
   overflow: hidden;
   background: rgba(255, 255, 255, 0.92);
@@ -991,6 +1055,20 @@ code {
   .lead {
     font-size: 1rem;
     line-height: 1.55;
+  }
+
+  .next-meeting {
+    margin: 0 18px 20px;
+    padding: 14px 16px;
+    line-height: 1.4;
+  }
+
+  .next-meeting-date {
+    font-size: 1rem;
+  }
+
+  .next-meeting-earlier {
+    font-size: 0.9375rem;
   }
 
   .seatmap-card {

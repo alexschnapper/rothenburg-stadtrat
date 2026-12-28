@@ -3,4 +3,5 @@ playwright-report/
 test-results/
 coverage/
 data/build-info.json
+data/meetings.json
 .DS_Store

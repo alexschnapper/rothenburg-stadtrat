@@ -31,6 +31,7 @@ describe("UI-Texte", () => {
         "explanation",
         "footer",
         "legend",
+        "meetings",
         "page",
         "seatmap"
       ].sort()
@@ -44,6 +45,17 @@ describe("UI-Texte", () => {
       "page.eyebrow",
       "page.title",
       "page.lead",
+
+      "meetings.councilTitle",
+      "meetings.otherTitle",
+      "meetings.today",
+      "meetings.tomorrow",
+      "meetings.inDays",
+      "meetings.hourLabel",
+      "meetings.earlierLabel",
+      "meetings.agendaLink",
+      "meetings.updatedLabel",
+      "meetings.sourceNotice",
 
       "seatmap.title",
       "seatmap.summary",

@@ -199,6 +199,32 @@ Beschreibt die Plätze der Stadtspitze, der Verwaltung und der Gäste.
 | `x`, `y` | Number | SVG-Position |
 | `radius` | Number | Radius des sichtbaren Kreises |
 
+## meetings.json
+
+Künftige Sitzungen, erzeugt von `scripts/update-meetings.mjs` aus dem
+iCal-Kalender der Stadt. Die Datei wird nicht von Hand gepflegt und nicht
+versioniert. Fehlt sie, bleibt der Terminbereich ausgeblendet.
+
+```json
+{
+  "updatedAt": "2026-12-28T03:17:00.000Z",
+  "meetings": [
+    {
+      "id": "2027012788",
+      "type": "council",
+      "title": "Stadtrat",
+      "start": "2027-01-28T18:00:00.000Z",
+      "end": "2027-01-28T21:00:00.000Z",
+      "location": "Rathaus, 91541 Rothenburg ob der Tauber, Sitzungssaal",
+      "agendaUrl": "https://ratsinfo.rothenburg.de/tops/?__=…"
+    }
+  ]
+}
+```
+
+`type` ist `council` für den Stadtrat und sonst `other`. Zeiten stehen in UTC,
+die Anzeige rechnet sie in `Europe/Berlin` um. `agendaUrl` kann `null` sein.
+
 ## ui-texts.json
 
 Enthält die redaktionellen Texte, gegliedert nach Oberflächenbereichen:

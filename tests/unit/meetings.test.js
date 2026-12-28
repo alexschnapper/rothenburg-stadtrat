@@ -1,0 +1,149 @@
+import { afterEach, describe, expect, test, vi } from "vitest";
+import {
+  createMeetings,
+  loadMeetings
+} from "../../scripts/update-meetings.mjs";
+
+const NOW = new Date("2027-01-10T12:00:00Z");
+
+function calendar(...events) {
+  return [
+    "BEGIN:VCALENDAR",
+    ...events.flatMap((event) => [
+      "BEGIN:VEVENT",
+      ...Object.entries(event).map(([key, value]) => `${key}:${value}`),
+      "END:VEVENT"
+    ]),
+    "END:VCALENDAR"
+  ].join("\r\n");
+}
+
+const council = {
+  DTSTART: "20270128T180000Z",
+  DTEND: "20270128T210000Z",
+  SUMMARY: "Stadtrat - Verabschiedung HH",
+  DESCRIPTION: "Link zur Tagesordnung: https://ratsinfo.rothenburg.de/tops/?__=abc",
+  UID: "1",
+  LOCATION: "Rathaus\\, Sitzungssaal"
+};
+
+afterEach(() => {
+  vi.restoreAllMocks();
+  vi.unstubAllGlobals();
+});
+
+describe("Sitzungskalender", () => {
+  test("übernimmt alle Angaben einer Sitzung", () => {
+    expect(createMeetings(calendar(council), NOW)).toEqual({
+      updatedAt: "2027-01-10T12:00:00.000Z",
+      meetings: [
+        {
+          id: "1",
+          type: "council",
+          title: "Stadtrat – Verabschiedung Haushalt",
+          start: "2027-01-28T18:00:00.000Z",
+          end: "2027-01-28T21:00:00.000Z",
+          location: "Rathaus, Sitzungssaal",
+          agendaUrl: "https://ratsinfo.rothenburg.de/tops/?__=abc"
+        }
+      ]
+    });
+  });
+
+  test("sortiert Termine und lässt vergangene und abgesagte weg", () => {
+    const { meetings } = createMeetings(
+      calendar(
+        council,
+        { ...council, UID: "alt", DTSTART: "20270105T180000Z", DTEND: "20270105T210000Z" },
+        { ...council, UID: "ab", SUMMARY: "Stadtrat - abgesagt" },
+        { ...council, UID: "st", STATUS: "CANCELLED" },
+        {
+          ...council,
+          UID: "2",
+          SUMMARY: "Ausschuss für Kultur",
+          DTSTART: "20270118T170000Z",
+          DTEND: "20270118T190000Z"
+        }
+      ),
+      NOW
+    );
+
+    expect(meetings.map(({ id, type }) => [id, type])).toEqual([
+      ["2", "other"],
+      ["1", "council"]
+    ]);
+  });
+
+  test("setzt umbrochene Zeilen zusammen", () => {
+    const text = calendar(council).replace(
+      "Verabschiedung",
+      "Verab\r\n schiedung"
+    );
+
+    expect(createMeetings(text, NOW).meetings[0].title).toContain(
+      "Verabschiedung"
+    );
+  });
+
+  test("nimmt ohne brauchbares Ende vier Stunden an", () => {
+    const { meetings } = createMeetings(
+      calendar({ ...council, DTEND: council.DTSTART }),
+      NOW
+    );
+
+    expect(meetings[0].end).toBe("2027-01-28T22:00:00.000Z");
+  });
+
+  test("verwirft Links zu fremden Seiten", () => {
+    const { meetings } = createMeetings(
+      calendar({ ...council, DESCRIPTION: "https://example.com/" }),
+      NOW
+    );
+
+    expect(meetings[0].agendaUrl).toBeNull();
+  });
+
+  test("meldet leere und ungültige Kalender", () => {
+    expect(() => createMeetings(calendar(), NOW)).toThrow(
+      "keine künftigen Sitzungen"
+    );
+    expect(() => createMeetings("<html></html>", NOW)).toThrow(
+      "kein iCal-Kalender"
+    );
+  });
+});
+
+describe("Abruf", () => {
+  const failed = { ok: false, status: 403 };
+
+  test("bricht ohne Ersatzadresse ab", async () => {
+    vi.stubGlobal("fetch", vi.fn().mockResolvedValue(failed));
+
+    await expect(loadMeetings()).rejects.toThrow("Status 403");
+  });
+
+  test("übernimmt sonst die veröffentlichten Termine", async () => {
+    vi.spyOn(console, "warn").mockImplementation(() => {});
+    const published = { updatedAt: "2027-01-09T03:00:00Z", meetings: [] };
+    vi.stubGlobal(
+      "fetch",
+      vi
+        .fn()
+        .mockResolvedValueOnce(failed)
+        .mockResolvedValueOnce({ ok: true, json: async () => published })
+    );
+
+    await expect(
+      loadMeetings({ fallbackUrl: "https://example.com/meetings.json" })
+    ).resolves.toEqual(published);
+  });
+
+  test("kommt auch ganz ohne Termine aus", async () => {
+    vi.spyOn(console, "warn").mockImplementation(() => {});
+    vi.stubGlobal("fetch", vi.fn().mockResolvedValue(failed));
+
+    await expect(
+      loadMeetings({ fallbackUrl: "https://example.com/meetings.json" })
+    ).resolves.toBeNull();
+  });
+});

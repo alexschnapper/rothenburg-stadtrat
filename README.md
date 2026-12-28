@@ -42,6 +42,7 @@ Als Referenz dient der Sitzungssaal des Stadtrats Rothenburg ob der Tauber.
 - Desktop: Name und Mitgliederzahl im zentralen Monitor, Mitgliederliste im Seitenpanel
 - Tablet und Smartphone: vollständige Details unterhalb des Plans
 - große Knöpfe für Fraktionen und Stadtspitze unter dem Plan als Alternative zu den Flächen im Plan
+- nächste Stadtratssitzung mit Countdown und Link zur Tagesordnung
 - Bedienung per Maus, Touch und Tastatur (Enter, Leertaste, Escape)
 - Screenreader-Semantik für Auswahl und Detailaktualisierung
 - automatisierte Tests für Desktop, Android und iPhone, siehe [Tests](#tests)
@@ -67,7 +68,7 @@ index.html                  Seite mit SVG-Grundgerüst
 barrierefreiheit.html       Informationen zur Barrierefreiheit
 assets/
 ├── css/seatmap.css
-└── js/seatmap.js
+└── js/                     seatmap.js (Plan) und meetings.js (Termine)
 data/
 ├── room.json               Raumgeometrie und Fraktionsbereiche
 ├── factions.json           Fraktionen
@@ -76,7 +77,7 @@ data/
 ├── officials.json          Stadtspitze, Verwaltung und Gäste
 └── ui-texts.json           Texte der Oberfläche
 docs/                       Konzepte und Datenmodell
-scripts/                    Datenprüfung und Buildinformationen
+scripts/                    Datenprüfung, Sitzungstermine und Buildinformationen
 tests/                      Unit- und Browser-Tests
 ```
 
@@ -107,6 +108,20 @@ Die Seite ist danach unter <http://localhost:8080> erreichbar. Ein lokaler
 Server ist nötig, weil die Daten per `fetch` geladen werden.
 
 Mehr dazu in [CONTRIBUTING.md](CONTRIBUTING.md).
+
+### Sitzungstermine
+
+Die Termine stammen aus dem öffentlichen Kalender-Abo der Stadt. GitHub Actions
+ruft ihn täglich und bei jedem Deployment ab und veröffentlicht daraus
+`data/meetings.json`. Die Datei liegt nicht im Repository, lokal fehlt der
+Terminbereich deshalb zunächst. Für eine Vorschau:
+
+```bash
+npm run update:meetings
+```
+
+GitHub schaltet geplante Abrufe in öffentlichen Repositories nach 60 Tagen ohne
+Aktivität ab. Sie lassen sich unter **Actions** wieder einschalten.
 
 ## Tests
 
@@ -147,8 +162,9 @@ npx playwright test tests/e2e/touch.spec.js
 | Ort | Inhalt |
 |-----|--------|
 | `scripts/validate-data.mjs` | Pflichtfelder, eindeutige IDs und Verweise in den Daten |
-| `tests/unit/` | Daten, UI-Texte, Raumkonfiguration und Buildinformationen |
+| `tests/unit/` | Daten, UI-Texte, Raumkonfiguration, Kalenderimport und Buildinformationen |
 | `tests/e2e/seatmap.spec.js` | Auswahl, Tastatur, Layout in mehreren Breiten, Größe der Tippflächen |
+| `tests/e2e/meetings.spec.js` | nächste Sitzung, Countdown, Zeitumstellung und fehlende Termine |
 | `tests/e2e/touch.spec.js` | Antippen, Scrollen zu den Details und zurück (nur Smartphone-Projekte) |
 | `tests/e2e/accessibility.spec.js` | automatische Prüfung mit [axe](https://github.com/dequelabs/axe-core) nach WCAG 2.2 A/AA |
 

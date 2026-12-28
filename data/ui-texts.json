@@ -6,6 +6,18 @@
     "title": "Sitzordnung des Rothenburger Stadtrats",
     "lead": "Die Darstellung orientiert sich am tatsächlichen Sitzungssaal aus Sicht der Besuchertribüne. Einen Fraktionsbereich anklicken oder mit der Tastatur auswählen, um Details anzuzeigen."
   },
+  "meetings": {
+    "councilTitle": "Nächste Stadtratssitzung",
+    "otherTitle": "Nächste Sitzung",
+    "today": "Heute um {time} Uhr",
+    "tomorrow": "Morgen",
+    "inDays": "Noch {days} Tage",
+    "hourLabel": "Uhr",
+    "earlierLabel": "Davor:",
+    "agendaLink": "Tagesordnung im Ratsinformationssystem",
+    "updatedLabel": "Stand",
+    "sourceNotice": "Maßgeblich sind die Angaben im Ratsinformationssystem."
+  },
   "seatmap": {
     "title": "Großer Sitzungssaal",
     "summary": "24 gewählte Stadtratsmitglieder · schematische 2D-Draufsicht",
