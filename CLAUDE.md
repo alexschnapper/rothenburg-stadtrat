@@ -1,0 +1,71 @@
+# CLAUDE.md
+
+This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
+
+## Project
+
+Interactive, accessible SVG seating plan for the Rothenburg ob der Tauber city council. It is a static site (vanilla JS, no framework, no bundler, no build step) deployed to GitHub Pages, intended to become reusable for other municipalities.
+
+UI texts, docs, test names, and code comments/error messages are in German. Commit messages are preferably in English.
+
+## Commands
+
+```bash
+npm ci
+npm run serve            # python3 http.server on :8080 (needed: the app fetches JSON, file:// won't work)
+npm run lint:html        # htmlhint on index.html
+npm run validate:data    # see caveat under "Data model"
+npm test                 # Vitest unit tests
+npm run test:e2e         # Playwright; starts or reuses the server on :8080
+npm run test:all         # lint:html + unit + e2e (does not run validate:data; CI does)
+
+# Single tests
+npx vitest run tests/unit/room.test.js -t "ViewBox"
+npx playwright test -g "Fraktionsbereiche" --project=desktop-chromium
+npx playwright install chromium   # once, if the browser is missing
+```
+
+Playwright projects are `desktop-chromium` and `mobile-chromium` (Pixel 7); every e2e test runs in both unless it skips itself.
+
+## Architecture
+
+- `index.html` contains the static SVG scaffold (tables, central monitor, empty layers `#seatsLayer` and `#officialsLayer`) and the details panel.
+- `assets/js/seatmap.js` is a single classic script. `init()` fetches all data files plus `package.json` in parallel, then renders the layers. Selecting something updates two places: the details panel (`showDetailsPanel`) and the central SVG monitor (`show*InMonitor`).
+- At `max-width: 600px` the central monitor is hidden and only the details panel is used. This breakpoint is duplicated in the JS `matchMedia` calls and in `assets/css/seatmap.css`; keep them in sync.
+- Interactive SVG groups are `role="button"` with `tabindex`, `aria-pressed`, `aria-controls`, and Enter/Space handling; Escape resets the selection. New interactive elements must follow this pattern, and their class must be added to `clearSelectedElements()`.
+
+### Data model
+
+Entities are joined by ID at runtime:
+
+- `room.json`: geometry only (viewBox, `factionAreas`, `seatPositions`)
+- `factions.json`: names, colors, seat count, info URL
+- `people.json`: personal master data
+- `council-seats.json`: person ↔ seat ↔ faction, roles, committees
+- `officials.json`: mayors, administration, guests; still includes its own `x`/`y`/`radius` (planned to move to `room.json`)
+- `ui-texts.json`: all editorial UI strings
+
+The project is mid-migration from individual seats to faction areas. If `room.factionAreas` exists, `renderFactionAreas` runs; otherwise the legacy `renderCouncilSeats` path uses `seatPositions` and `council-seats.json`. The live data uses faction areas, so the seat path is currently not displayed, but unit tests still enforce the legacy data's consistency (24 seats, matching IDs, no overlaps). `docs/faction-area-data-model.md` describes the target and migration steps; its `council-members.json` does not exist yet.
+
+`persons.json` is a legacy file the app does **not** load; `people.json` is the live one. Some docs (`docs/data-model.md`, `CONTRIBUTING.md`) still say `persons.json`. `validate:data` only checks `persons.json`, and it logs missing fields without a non-zero exit code, so a pass says nothing about the live data. The unit tests are the real data validation.
+
+Data conventions: empty text is `""`, missing references are `null`, lists are always arrays.
+
+### UI texts
+
+Static markup binds to `ui-texts.json` through `data-ui-text` / `data-ui-aria-label` attributes holding a dot path; JS uses `uiText("path", "fallback")`. The text in `index.html` is a fallback, so change both. Required keys are listed in `tests/unit/ui-texts.test.js`.
+
+### Version and build info
+
+`package.json` is the source of the release version. The footer fallback in `index.html` and the assertions in `tests/e2e/seatmap.spec.js` hardcode it too, so update them on a version bump.
+
+`data/build-info.json` is gitignored and generated during deployment; without it the footer shows "Lokale Entwicklung". To preview locally: `npm run generate:build-info -- --build-number 42`. Delete it afterwards, since it makes the e2e test for the local footer fail.
+
+The deploy workflow (push to `main`) copies only `index.html`, `package.json`, `assets/`, and `data/`. Any new top-level runtime file must be added to `.github/workflows/deploy-pages.yml`.
+
+## Contribution conventions
+
+- Branch prefixes: `feature/`, `fix/`, `docs/`, `refactor/`, `test/`. PRs go to `main` and are squash-merged; the PR template is in German.
+- Record notable changes in `CHANGELOG.md` under `[Unreleased]` (Keep a Changelog, in German).
+- For layout or SVG changes, check 320×568, 375×667, 390×844, 768×1024, 844×390, and desktop: no horizontal overflow, no clipped text, all targets reachable. Include screenshots in the PR.
+- Information must not be conveyed by color alone.
