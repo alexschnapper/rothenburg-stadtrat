@@ -7,8 +7,15 @@ Die Versionsnummern folgen [Semantic Versioning](https://semver.org/lang/de/).
 
 ## [Unreleased]
 
+## [0.4.0] - 2026-12-28
+
 ### Added
 
+- zentraler Informationsbildschirm im Plan mit Details zur Auswahl
+- Raumkonfiguration in `room.json`
+- zentrale Texte der Oberfläche in `ui-texts.json`
+- automatische HTML-Prüfung
+- Verhaltenskodex
 - Footer mit aktueller Versionsnummer und Link zum GitHub-Repository
 - automatisch erzeugte Buildnummer und Build-Datum im Footer
 - konfigurierbare Fraktionsbereiche in der Raumgeometrie
@@ -16,6 +23,9 @@ Die Versionsnummern folgen [Semantic Versioning](https://semver.org/lang/de/).
 
 ### Changed
 
+- Tischform und Raumproportionen orientieren sich stärker am Sitzungssaal
+- Personenstammdaten und Sitzzuordnungen sind getrennte Dateien
+- optimiertes Desktop-Layout
 - GitHub Pages wird über einen eigenen Deployment-Workflow veröffentlicht
 - die Standardansicht zeigt Fraktionsbereiche statt fest zugeordneter Personensitze
 - der zentrale Monitor bietet mehr Platz für lange Fraktionsnamen

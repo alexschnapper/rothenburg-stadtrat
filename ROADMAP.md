@@ -4,9 +4,7 @@ Die Versionen entsprechen den
 [GitHub-Milestones](https://github.com/alexschnapper/rothenburg-stadtrat-sitzplan/milestones).
 Dort stehen die zugehörigen Issues und ihr aktueller Stand.
 
-## v0.4.0 – Darstellung und Bedienung (MVP)
-
-Umgesetzt:
+## v0.4.0 – Darstellung und Bedienung (MVP, umgesetzt)
 
 - Fraktionsbereiche statt fester Personensitze
 - zentrale Informationsfläche im SVG
