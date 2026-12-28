@@ -32,8 +32,8 @@ jobs:
       - name: Unit-Tests ausführen
         run: npm test
 
-      - name: Chromium für Playwright installieren
-        run: npx playwright install --with-deps chromium
+      - name: Browser für Playwright installieren
+        run: npx playwright install --with-deps chromium webkit
 
       - name: Browser-Tests ausführen
         run: npm run test:e2e

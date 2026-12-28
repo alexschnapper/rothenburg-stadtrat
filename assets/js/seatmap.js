@@ -497,7 +497,8 @@ function officialTextColor(type) {
 }
 
 function buildOfficialAriaLabel(official) {
-  const parts = [];
+  // Beginnt mit dem sichtbaren Kürzel, damit Sprachsteuerung es findet.
+  const parts = [official.shortLabel].filter(Boolean);
 
   if (official.name) {
     parts.push(official.name);
@@ -1293,7 +1294,9 @@ function renderFactionAreas(factions, factionAreas) {
         "data-faction-id": faction.id,
         tabindex: "0",
         role: "button",
-        "aria-label": `${faction.name}, ${faction.seats} Mitglieder`,
+        // Beginnt mit dem sichtbaren Text, damit Sprachsteuerung ihn findet.
+        "aria-label":
+          `${faction.shortName} ${faction.seats} Sitze, ${faction.name}`,
         "aria-pressed": "false",
         "aria-controls": "personDetails"
       });
@@ -1358,7 +1361,8 @@ function renderFactionAreas(factions, factionAreas) {
         dy: "22"
       });
       count.textContent = `${faction.seats} Sitze`;
-      label.append(shortName, count);
+      // Ohne Leerzeichen läse sich der Text für Hilfsmittel als „CSU6 Sitze“.
+      label.append(shortName, " ", count);
 
       const selectionX = segment.x + segment.width - 10;
       const selectionY = segment.y + 15;

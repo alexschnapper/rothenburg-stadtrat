@@ -189,7 +189,7 @@ test("stellt Fraktionsbereiche als zugängliche Schaltflächen bereit", async ({
     );
     await expect(area).toHaveAttribute(
       "aria-label",
-      /.+, \d+ Mitglieder/
+      /.+ \d+ Sitze, .+/
     );
   }
 });
@@ -858,7 +858,7 @@ test.describe("Mitgliederliste", () => {
       await areas.nth(index).click();
 
       const label = await areas.nth(index).getAttribute("aria-label");
-      const count = Number(label.match(/(\d+) Mitglieder/)[1]);
+      const count = Number(label.match(/(\d+) Sitze/)[1]);
 
       await expect(
         page.locator("#detailMembersList li")
@@ -1268,4 +1268,22 @@ test.describe("Kompakte Knöpfe der Stadtspitze", () => {
       "static"
     );
   });
+});
+
+test("Beschriftungen passen in die Fraktionsflächen", async ({ page }) => {
+  await page.goto("/");
+
+  const areas = page.locator(".faction-area");
+  await expect(areas).toHaveCount(5);
+
+  for (const area of await areas.all()) {
+    const { label, segment } = await area.evaluate((element) => ({
+      label: element.querySelector(".faction-area-label").getBBox().width,
+      segment: element
+        .querySelector(".faction-area-segment")
+        .getBBox().width
+    }));
+
+    expect(label).toBeLessThanOrEqual(segment);
+  }
 });

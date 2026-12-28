@@ -44,7 +44,7 @@ Als Referenz dient der Sitzungssaal des Stadtrats Rothenburg ob der Tauber.
 - große Knöpfe für Fraktionen und Stadtspitze unter dem Plan als Alternative zu den Flächen im Plan
 - Bedienung per Maus, Touch und Tastatur (Enter, Leertaste, Escape)
 - Screenreader-Semantik für Auswahl und Detailaktualisierung
-- automatisierte Tests mit Vitest und Playwright
+- automatisierte Tests für Desktop, Android und iPhone, siehe [Tests](#tests)
 - automatische Veröffentlichung über GitHub Actions
 
 Die Ansicht zeigt Fraktionsbereiche statt einzelner Personensitze. Die
@@ -106,14 +106,61 @@ npm run serve
 Die Seite ist danach unter <http://localhost:8080> erreichbar. Ein lokaler
 Server ist nötig, weil die Daten per `fetch` geladen werden.
 
+Mehr dazu in [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## Tests
+
 ```bash
-npm test                          # Unit-Tests
-npx playwright install chromium   # einmalig vor den Browser-Tests
-npm run test:e2e                  # Browser-Tests
-npm run test:all                  # HTML- und Datenprüfung, Unit- und Browser-Tests
+npx playwright install chromium webkit   # einmalig, lädt die Testbrowser
+
+npm run test:all        # alle Prüfungen nacheinander
+npm run lint:html       # nur HTML
+npm run validate:data   # nur Daten
+npm test                # nur Unit-Tests
+npm run test:e2e        # nur Browser-Tests
+npm run test:report     # letzten Bericht der Browser-Tests öffnen
 ```
 
-Mehr dazu in [CONTRIBUTING.md](CONTRIBUTING.md).
+GitHub Actions führt alle Prüfungen bei jedem Pull Request und bei jedem Push
+auf `main` aus. Den Bericht der Browser-Tests gibt es dort als Artefakt
+`playwright-report`.
+
+### Geräte
+
+Jeder Browser-Test läuft in drei Projekten, sofern er dort sinnvoll ist:
+
+| Projekt | Simuliertes Gerät | Browser-Engine |
+|---------|-------------------|----------------|
+| `desktop-chromium` | Desktop | Chromium |
+| `mobile-chromium` | Pixel 7 | Chromium |
+| `mobile-webkit` | iPhone 15 | WebKit, die Engine von Safari |
+
+Einzelne Projekte oder Dateien lassen sich gezielt starten:
+
+```bash
+npx playwright test --project=mobile-webkit
+npx playwright test tests/e2e/touch.spec.js
+```
+
+### Was geprüft wird
+
+| Ort | Inhalt |
+|-----|--------|
+| `scripts/validate-data.mjs` | Pflichtfelder, eindeutige IDs und Verweise in den Daten |
+| `tests/unit/` | Daten, UI-Texte, Raumkonfiguration und Buildinformationen |
+| `tests/e2e/seatmap.spec.js` | Auswahl, Tastatur, Layout in mehreren Breiten, Größe der Tippflächen |
+| `tests/e2e/touch.spec.js` | Antippen, Scrollen zu den Details und zurück (nur Smartphone-Projekte) |
+| `tests/e2e/accessibility.spec.js` | automatische Prüfung mit [axe](https://github.com/dequelabs/axe-core) nach WCAG 2.2 A/AA |
+
+### Grenzen
+
+- Die Smartphones sind simuliert. WebKit verhält sich ähnlich wie Safari, ist
+  aber nicht identisch.
+- axe findet nur einen Teil möglicher Barrieren. Tests mit VoiceOver, TalkBack
+  und echten Geräten bleiben nötig
+  ([Issue 59](https://github.com/alexschnapper/rothenburg-stadtrat-sitzplan/issues/59)).
+- Es gibt keinen automatischen Bildvergleich. Layoutänderungen bitte zusätzlich
+  ansehen.
 
 ## Einbindung per iFrame
 

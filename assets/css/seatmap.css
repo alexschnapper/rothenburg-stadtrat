@@ -964,10 +964,7 @@ code {
     font-size: 15px;
   }
 
-  .faction-area-label {
-    font-size: 17px;
-  }
-
+  .faction-area-label,
   .faction-area-count,
   .official text,
   .official.lord-mayor text {

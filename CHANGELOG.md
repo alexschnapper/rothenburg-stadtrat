@@ -13,6 +13,7 @@ Die Versionsnummern folgen [Semantic Versioning](https://semver.org/lang/de/).
 - große Knöpfe für Fraktionen und Stadtspitze unter dem Plan anstelle der bisherigen Legende; auf Smartphones steht die Stadtspitze kompakt in einer Reihe
 - auf Tablet und Smartphone scrollt die Seite nach dem Antippen bei Bedarf zu den Details; „Zurück zur Auswahl“ führt wieder nach oben
 - Kurzanzeige der Auswahl in der Planmitte auf Smartphones
+- Browser-Tests mit simuliertem iPhone (WebKit), Touch-Eingaben und automatischer Prüfung auf Barrieren mit axe
 - Namen des Oberbürgermeisters, der Zweiten Bürgermeisterin und des Dritten Bürgermeisters im Plan
 
 ### Changed
@@ -23,6 +24,7 @@ Die Versionsnummern folgen [Semantic Versioning](https://semver.org/lang/de/).
 
 ### Fixed
 
+- Screenreader-Namen im Plan enthalten den sichtbaren Text, damit Sprachsteuerung die Flächen findet
 - Plätze und Fraktionen im Plan sind auf Smartphones größer und besser antippbar
 - graue Beschriftungen im Plan und im Monitor sind dunkler und besser lesbar
 - Link zum Ratsinformationssystem erscheint nur noch, wenn eine Adresse hinterlegt ist
