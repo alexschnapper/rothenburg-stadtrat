@@ -27,7 +27,7 @@
   },
   "details": {
     "emptyTitle": "Fraktion auswählen",
-    "emptyText": "Einen Fraktionsbereich auswählen, um Informationen zur Fraktion anzuzeigen.",
+    "emptyText": "Einen Bereich im Plan oder einen der Knöpfe darunter auswählen, um die Fraktion und ihre Mitglieder anzuzeigen.",
     "selectionTitle": "Details zur Auswahl",
     "seatLabel": "Sitz",
     "membersLabel": "Mitglieder",
@@ -45,7 +45,7 @@
     "officialsFallback": "Stadtspitze und Verwaltung"
   },
   "legend": {
-    "ariaLabel": "Fraktionslegende",
+    "ariaLabel": "Fraktion auswählen",
     "seatsLabel": "Sitze"
   },
   "audience": {
