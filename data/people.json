@@ -214,5 +214,14 @@
     "profileUrl": "",
     "email": "",
     "phone": ""
+  },
+  {
+    "id": "person-christoph-roesch",
+    "name": "Christoph Rösch",
+    "partyId": null,
+    "photo": "",
+    "profileUrl": "",
+    "email": "",
+    "phone": ""
   }
 ]

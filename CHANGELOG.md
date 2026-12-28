@@ -10,7 +10,7 @@ Die Versionsnummern folgen [Semantic Versioning](https://semver.org/lang/de/).
 ### Added
 
 - Mitgliederliste je Fraktion mit Fraktionsvorsitz
-- Namen der Zweiten Bürgermeisterin und des Dritten Bürgermeisters im Plan
+- Namen des Oberbürgermeisters, der Zweiten Bürgermeisterin und des Dritten Bürgermeisters im Plan
 
 ### Changed
 

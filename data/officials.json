@@ -53,12 +53,13 @@
   {
     "id": "official-ob",
     "seat": "H05",
-    "personId": null,
+    "personId": "person-christoph-roesch",
     "shortLabel": "OB",
     "office": "Oberbürgermeister",
     "type": "lord-mayor",
     "roles": [
-      "Vorsitzender des Stadtrats"
+      "Vorsitzender des Stadtrats",
+      "SPD"
     ],
     "x": 520,
     "y": 110,

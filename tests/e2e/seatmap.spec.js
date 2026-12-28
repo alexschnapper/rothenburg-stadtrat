@@ -878,12 +878,13 @@ test.describe("Mitgliederliste", () => {
   });
 });
 
-test("zeigt die Namen der stellvertretenden Bürgermeister", async ({
+test("zeigt die Namen der Stadtspitze", async ({
   page
 }) => {
   await page.goto("/");
 
   for (const { name, office } of [
+    { name: "Christoph Rösch", office: "Oberbürgermeister" },
     { name: "Michaela Ebner", office: "Zweite Bürgermeisterin" },
     { name: "Peter Wack", office: "Dritter Bürgermeister" }
   ]) {
