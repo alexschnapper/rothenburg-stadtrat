@@ -5,6 +5,41 @@
 
 const YEAR_FIGURES = ["tradeTax", "stateGrants", "districtLevy", "personnel"];
 
+function renderYearFacilities(facilities, year, residents) {
+  const entries = entriesOfYear(facilities, year).filter(
+    ({ kind }) => kind !== "forecast"
+  );
+
+  renderFacilityLists(
+    facilities,
+    entries.at(-1),
+    residents,
+    ({ id, name }, hasSurplus) => {
+      const rows = [
+        ["Einnahmen", ([income]) => income],
+        ["Ausgaben", ([, expenses]) => expenses],
+        hasSurplus
+          ? ["Einnahmen minus Ausgaben", ([income, expenses]) => income - expenses]
+          : ["Ausgaben minus Einnahmen", ([income, expenses]) => expenses - income]
+      ];
+
+      return [
+        createTable(
+          `${name}: Beträge in Euro`,
+          ["Angabe", ...entries.map(({ kind }) => KIND_LABELS[kind])],
+          rows.map(([label, value]) => [
+            label,
+            // Neue Einrichtungen fehlen in älteren Haushalten.
+            ...entries.map(({ values }) =>
+              values[id] ? formatNumber(value(values[id])) : "keine Angabe"
+            )
+          ])
+        )
+      ];
+    }
+  );
+}
+
 const DOCUMENT_OFFSETS = { draft: 0, plan: 1, result: 2 };
 
 /*
@@ -157,7 +192,7 @@ function renderYearEnd({ yearEnds }, year) {
   document.getElementById("budgetYearEnd").hidden = false;
 }
 
-function renderBudgetYear(budget, investments) {
+function renderBudgetYear(budget, investments, facilities) {
   const year = Number(document.body.dataset.budgetYear);
   // Von links nach rechts: Entwurf, Plan, Ergebnis
   const entries = entriesOfYear(budget, year).filter(
@@ -172,6 +207,11 @@ function renderBudgetYear(budget, investments) {
   renderTotals(latest);
   renderComparisonTable(entries, investments);
   renderYearAreas(entries);
+  renderYearFacilities(
+    facilities,
+    year,
+    budget.yearEnds.find((entry) => entry.year === year)?.residents
+  );
   renderYearInvestments(
     yearProjects(investments, year, latest.kind),
     year + DOCUMENT_OFFSETS[latest.kind]

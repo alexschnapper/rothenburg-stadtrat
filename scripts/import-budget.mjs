@@ -1,6 +1,7 @@
 import { writeFile } from "node:fs/promises";
 import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
+import { buildFacilities } from "./budget-facilities.mjs";
 import { parseInvestments } from "./budget-investments.mjs";
 import { writeBudgetPages } from "./generate-budget-pages.mjs";
 import { readPages } from "./import-agenda.mjs";
@@ -10,7 +11,7 @@ import { readPages } from "./import-agenda.mjs";
  * Plan enthält das Ergebnis des Vorvorjahres, den Ansatz des Vorjahres und
  * den neuen Ansatz. Der jüngste liefert zusätzlich Finanzplan, Eckwerte und
  * die Stände am Jahresende. data/investments.json enthält die Vorhaben aus
- * dem Investitionsprogramm. Danach entstehen die Jahresseiten neu.
+ * dem Investitionsprogramm, data/facilities.json die Einrichtungen. Danach entstehen die Jahresseiten neu.
  */
 const SOURCE_PREFIX = "https://ratsinfo.rothenburg.de/";
 const AREA_COUNT = 10;
@@ -193,7 +194,7 @@ export function parseYearEnds(pages) {
   for (const { text } of pages.flat()) {
     const reserves = text.match(/^(20\d\d) (\d{1,3}(?:\.\d{3})+)$/);
     const debt = text.match(
-      /^(20\d\d) ([\d.]+,\d\d) [\d.]+ ([\d.]+,\d\d)$/
+      /^(20\d\d) ([\d.]+,\d\d) ([\d.]+) ([\d.]+,\d\d)$/
     );
 
     if (reserves) {
@@ -205,13 +206,14 @@ export function parseYearEnds(pages) {
       years[debt[1]] = {
         ...years[debt[1]],
         debt: parseAmounts(debt[2])[0],
-        debtPerResident: parseAmounts(debt[3])[0]
+        residents: parseAmounts(debt[3])[0],
+        debtPerResident: parseAmounts(debt[4])[0]
       };
     }
   }
 
   return Object.entries(years).map(([year, values]) => {
-    if (Object.keys(values).length !== 3) {
+    if (Object.keys(values).length !== 4) {
       throw new Error(`Stand am Jahresende ${year} ist unvollständig.`);
     }
 
@@ -338,12 +340,13 @@ export function buildBudget(documents, sourceUrl) {
   };
 }
 
-// Nur der jüngste Haushalt enthält die Einzelposten der Vorhaben.
-export function buildInvestments(documents) {
-  const plans = documents
+const sortDocuments = (documents) =>
+  documents
     .map((pages) => ({ year: parsePlan(pages).year, pages }))
     .sort((first, second) => first.year - second.year);
 
+// Nur der jüngste Haushalt enthält die Einzelposten der Vorhaben.
+export function buildInvestments(plans) {
   return {
     documents: plans.map(({ year, pages }) => ({
       year,
@@ -387,7 +390,9 @@ async function importBudget(args = process.argv.slice(2)) {
 
   const budget = buildBudget(documents, args[position + 1]);
   const outputPath = await writeData("budget.json", budget);
-  await writeData("investments.json", buildInvestments(documents));
+  const plans = sortDocuments(documents);
+  await writeData("investments.json", buildInvestments(plans));
+  await writeData("facilities.json", buildFacilities(plans, budget.entries));
   await writeBudgetPages(budget);
 
   console.log(

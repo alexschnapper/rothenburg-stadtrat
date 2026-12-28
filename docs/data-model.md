@@ -270,7 +270,7 @@ Haushaltsplänen. Die Datei ist versioniert.
     { "year": 2027, "createdAt": "2026-12-17", "page": 37, "financePage": 360, "personnelPage": 81, "url": "https://…" }
   ],
   "keyFigures": [{ "id": "tradeTax", "page": 10, "previous": 12000000, "current": 13000000 }],
-  "yearEnds": [{ "year": 2027, "reserves": 1636090, "debt": 22838611, "debtPerResident": 2015.59 }],
+  "yearEnds": [{ "year": 2027, "reserves": 1636090, "debt": 22838611, "residents": 11331, "debtPerResident": 2015.59 }],
   "entries": [
     {
       "year": 2027,
@@ -290,7 +290,7 @@ Haushaltsplänen. Die Datei ist versioniert.
   (Finanzplanung). Für ein Jahr kann es Entwurf, Plan und Ergebnis geben. Der
   Plan stammt aus der Vorjahresspalte des folgenden Haushalts.
 - `figures` enthält Eckwerte des Jahres, bei `forecast` fehlen sie.
-- `yearEnds` nennt Rücklage und Schulden zum 31.12. laut jüngstem Vorbericht.
+- `yearEnds` nennt Rücklage, Schulden und Einwohnerzahl zum 31.12. laut jüngstem Vorbericht.
 - `documents[].url` ist `null`, wenn keine direkte Adresse bekannt ist.
 - `operating` ist der Verwaltungshaushalt, `capital` der Vermögenshaushalt.
 - `areas` enthält die Einzelpläne 0 bis 9 in dieser Reihenfolge, in Euro. Die
@@ -333,6 +333,27 @@ erzeugt.
   Erschließungsbeiträge (Gruppierung 9328) fehlen: Die Stadt zahlt sie an sich
   selbst, sie würden doppelt zählen.
 - `items` gibt es nur im jüngsten Haushalt.
+
+## facilities.json
+
+Einnahmen und Ausgaben städtischer Einrichtungen im Verwaltungshaushalt, vom
+selben Import erzeugt.
+
+```json
+{
+  "facilities": [{ "id": "3210", "name": "RothenburgMuseum" }],
+  "entries": [
+    { "year": 2027, "kind": "draft", "values": { "3210": [75970, 545405] } }
+  ]
+}
+```
+
+- `id` ist der Anfang der Unterabschnitte: `464` fasst 4641 bis 4648 zusammen.
+- `values` enthält je Einrichtung Einnahmen und Ausgaben in Euro. Fehlt eine
+  Einrichtung in einem älteren Haushalt, fehlt auch ihr Eintrag.
+- `entries` hat dieselben Jahre und Arten wie `budget.json`. Beim Import müssen
+  alle Unterabschnitte zusammen die Einzelpläne ergeben.
+- Die Auswahl folgt der Liste „Öffentliche Einrichtungen“ im Vorbericht 2027.
 
 ## ui-texts.json
 

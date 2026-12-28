@@ -34,6 +34,18 @@ describe("Datenprüfung", () => {
       "Summe stimmt nicht"
     ],
     [
+      "fehlende Jahreswerte bei Einrichtungen",
+      (data) => data.facilities.entries.pop(),
+      "Jahreswerte passen nicht"
+    ],
+    [
+      "unbekannte Einrichtungen",
+      (data) => {
+        data.facilities.entries[0].values["9999"] = [1, 2];
+      },
+      "2019 (result) ist unvollständig"
+    ],
+    [
       "falsche Summen bei Investitionen",
       (data) => {
         data.investments.documents.at(-1).projects[0].spending[2] += 1;

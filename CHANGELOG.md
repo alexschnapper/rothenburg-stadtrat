@@ -15,6 +15,7 @@ Die Versionsnummern folgen [Semantic Versioning](https://semver.org/lang/de/).
 - eigene Seite zum Haushalt mit Überblick zum Entwurf 2027, zehn Aufgabenbereichen von 2019 bis 2030 und Vergleich von Plan und Ergebnis
 - eigene Seiten für die Haushalte 2021 bis 2027 mit Entwurf, Plan und Ergebnis im Vergleich
 - größte Investitionen bis 2030 mit Einzelposten auf der Haushaltsübersicht und die größten Vorhaben je Jahr auf den Jahresseiten
+- Kosten und Überschüsse von 22 städtischen Einrichtungen, auch je Einwohner, mit Verlauf von 2019 bis 2030 und auf den Jahresseiten
 - Import der Haushaltszahlen aus den Haushaltsplänen der Stadt (PDF) mit Summenprüfung
 - täglicher Abruf der Sitzungstermine aus dem Kalender der Stadt
 

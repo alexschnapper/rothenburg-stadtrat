@@ -135,6 +135,50 @@ function createProject(project, columns, budget, maximum) {
   );
 }
 
+function renderFacilities(budget, facilities) {
+  // Dieselbe Auswahl wie im Verlauf der Bereiche, je Jahr ein Wert
+  const years = [...new Set(facilities.entries.map(({ year }) => year))].sort();
+  const timeline = years.map((year) => entriesOfYear(facilities, year).at(-1));
+  const { residents } = budget.yearEnds.find(({ year }) => year === budget.year);
+
+  renderFacilityLists(
+    facilities,
+    timeline.find(({ year }) => year === budget.year),
+    residents,
+    ({ id, name }, hasSurplus) => {
+      const entries = timeline.filter(({ values }) => values[id]);
+      const balance = ([income, expenses]) =>
+        hasSurplus ? income - expenses : expenses - income;
+      const label = hasSurplus
+        ? "Einnahmen minus Ausgaben"
+        : "Ausgaben minus Einnahmen";
+
+      return [
+        createKindLegend(entries.map(({ kind }) => kind)),
+        createColumnChart(
+          label,
+          entries.map(({ year, kind, values }) => ({
+            year,
+            columns: [{ kind, value: balance(values[id]) }]
+          })),
+          budget.year,
+          { unit: "in Tausend Euro", divisor: 1000, format: formatEuro }
+        ),
+        createValueTable(
+          `${name}: Beträge in Euro`,
+          ["Jahr", "Einnahmen", "Ausgaben", label],
+          entries.map(({ year, kind, values }) => [
+            `${year} (${KIND_LABELS[kind]})`,
+            ...[...values[id], balance(values[id])].map((value) =>
+              formatNumber(value)
+            )
+          ])
+        )
+      ];
+    }
+  );
+}
+
 function renderInvestments(budget, { documents }) {
   const { projects } = documents.at(-1);
   const columns = ["result", "plan", "draft", "forecast", "forecast", "forecast"]
@@ -228,7 +272,7 @@ function renderDocuments({ documents }) {
   );
 }
 
-function renderBudget(budget, investments) {
+function renderBudget(budget, investments, facilities) {
   // Je Jahr ein Wert: Ergebnis, sonst Plan, Entwurf oder Finanzplanung.
   const years = [...new Set(budget.entries.map(({ year }) => year))].sort();
   const timeline = years.map((year) => entriesOfYear(budget, year).at(-1));
@@ -240,6 +284,7 @@ function renderBudget(budget, investments) {
   renderTotals(timeline.find(({ year }) => year === budget.year));
   renderKeyFigures(budget.keyFigures);
   renderAreas(timeline, budget);
+  renderFacilities(budget, facilities);
   renderInvestments(budget, investments);
   renderComparison(budget.entries);
   renderDocuments(budget);

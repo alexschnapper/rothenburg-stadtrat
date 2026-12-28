@@ -104,36 +104,42 @@
       "year": 2022,
       "reserves": 3835027,
       "debt": 18924146,
+      "residents": 11367,
       "debtPerResident": 1664.83
     },
     {
       "year": 2023,
       "reserves": 6211358,
       "debt": 17414748,
+      "residents": 11409,
       "debtPerResident": 1526.4
     },
     {
       "year": 2024,
       "reserves": 4132883,
       "debt": 15904955,
+      "residents": 11365,
       "debtPerResident": 1399.47
     },
     {
       "year": 2025,
       "reserves": 5624095,
       "debt": 16599612,
+      "residents": 11331,
       "debtPerResident": 1464.97
     },
     {
       "year": 2026,
       "reserves": 5624095,
       "debt": 22639441,
+      "residents": 11365,
       "debtPerResident": 1998.01
     },
     {
       "year": 2027,
       "reserves": 1636090,
       "debt": 22838611,
+      "residents": 11331,
       "debtPerResident": 2015.59
     }
   ],

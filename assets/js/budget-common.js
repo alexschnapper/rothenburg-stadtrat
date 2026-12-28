@@ -87,11 +87,17 @@ function niceMaximum(value) {
     .find((step) => step >= value);
 }
 
+const MILLIONS = {
+  unit: "Ausgaben in Mio. Euro",
+  divisor: 1e6,
+  format: (value) => formatMillions(value)
+};
+
 /*
  * Säulen je Jahr. "groups" enthält pro Jahr eine oder mehrere Säulen.
  * Zeigen oder Antippen nennt den Wert in der Zeile über dem Diagramm.
  */
-function createColumnChart(title, groups, initialYear) {
+function createColumnChart(title, groups, initialYear, scale = MILLIONS) {
   const values = groups.flatMap(({ columns }) =>
     columns.map(({ value }) => value)
   );
@@ -108,15 +114,23 @@ function createColumnChart(title, groups, initialYear) {
     readout.textContent =
       `${group.year}: ` +
       group.columns
-        .map(({ kind, value }) => `${KIND_LABELS[kind]} ${formatMillions(value)}`)
+        .map(({ kind, value }) => `${KIND_LABELS[kind]} ${scale.format(value)}`)
         .join(" · ");
   };
 
-  for (const value of [maximum, maximum / 2, 0]) {
+  const step = maximum / 2;
+  const lines = [maximum, step, 0];
+
+  // Auch unter der Nulllinie beschriften, zum Beispiel bei einem Defizit.
+  for (let value = -step; value >= minimum; value -= step) {
+    lines.push(value);
+  }
+
+  for (const value of lines) {
     const line = budgetElement(
       "span",
       "chart-line",
-      budgetElement("span", "", formatNumber(value / 1e6, value && maximum < 1e7 ? 2 : 0))
+      budgetElement("span", "", formatNumber(value / scale.divisor, value && maximum < 10 * scale.divisor ? 2 : 0))
     );
     line.style.bottom = percent(value - minimum);
     plot.append(line);
@@ -165,7 +179,7 @@ function createColumnChart(title, groups, initialYear) {
     "div",
     "chart-block",
     budgetElement("h3", "", title),
-    budgetElement("p", "chart-unit", "Ausgaben in Mio. Euro"),
+    budgetElement("p", "chart-unit", scale.unit),
     chart
   );
 }
@@ -315,7 +329,8 @@ function createAreaHead({
   income,
   expenses,
   maximum,
-  incomeText = `Einnahmen ${formatMillions(income)}`
+  mainText = `Ausgaben ${formatMillions(expenses)}`,
+  incomeText = ` · Einnahmen ${formatMillions(income)}`
 }) {
   return budgetElement(
     "span",
@@ -326,8 +341,8 @@ function createAreaHead({
     budgetElement(
       "span",
       "area-amounts",
-      budgetElement("strong", "", `Ausgaben ${formatMillions(expenses)}`),
-      ` · ${incomeText}`
+      budgetElement("strong", "", mainText),
+      incomeText
     ),
     ...(maximum ? [createAreaBar(income, expenses, maximum)] : [])
   );
@@ -342,6 +357,65 @@ function sortedAreas(areas) {
     .map((_, area) => area)
     .filter((area) => area !== FINANCE_AREA)
     .sort((first, second) => areas[second] - areas[first]);
+}
+
+/* Einrichtungen */
+
+/*
+ * Verteilt Einrichtungen nach dem Saldo eines Jahres auf zwei Listen: was die
+ * Stadt trägt und was einen Überschuss bringt, jeweils das Größte zuerst.
+ */
+function renderFacilityLists({ facilities }, entry, residents, createContent) {
+  const rows = facilities
+    .filter(({ id }) => entry.values[id])
+    .map((facility) => {
+      const [income, expenses] = entry.values[facility.id];
+
+      return { ...facility, income, expenses, cost: expenses - income };
+    })
+    .filter(({ cost }) => Math.round(cost) !== 0)
+    .sort((first, second) => Math.abs(second.cost) - Math.abs(first.cost));
+  const maximum = Math.max(...rows.map(({ cost }) => Math.abs(cost)));
+
+  for (const [elementId, hasSurplus] of [
+    ["budgetFacilities", false],
+    ["budgetSurplus", true]
+  ]) {
+    const list = document.getElementById(elementId);
+    const matches = rows.filter(({ cost }) => cost < 0 === hasSurplus);
+
+    list.append(
+      ...matches.map((row) => {
+        const { name, income, expenses, cost } = row;
+        const amount = Math.abs(cost);
+        const perResident = residents
+          ? ` · ${formatNumber(amount / residents, 2)}\u00a0€ je Einwohner`
+          : "";
+
+        return budgetElement(
+          "li",
+          "",
+          budgetElement(
+            "details",
+            "area",
+            createAreaSummary({
+              name,
+              examples: `Ausgaben ${formatEuro(expenses)}, Einnahmen ${formatEuro(income)}`,
+              // Ein einfarbiger Balken in Höhe des Saldos
+              income: amount,
+              expenses: amount,
+              maximum,
+              mainText: `${hasSurplus ? "Überschuss" : "Die Stadt trägt"} ${formatEuro(amount)}`,
+              incomeText: perResident
+            }),
+            budgetElement("div", "area-content", ...createContent(row, hasSurplus))
+          )
+        );
+      })
+    );
+    // Ohne Einträge entfällt auch die Überschrift.
+    list.parentElement.hidden = matches.length === 0;
+  }
 }
 
 /* Investitionen */
@@ -372,8 +446,8 @@ const sumExpenses = (projects) =>
 
 const describeGrants = (income) =>
   Math.round(income) === 0
-    ? "keine Zuschüsse"
-    : `Zuschüsse ${formatMillions(income)}`;
+    ? " · keine Zuschüsse"
+    : ` · Zuschüsse ${formatMillions(income)}`;
 
 function describeRemaining(projects) {
   const remaining = projects.slice(INVESTMENT_COUNT);
@@ -410,8 +484,8 @@ function createProjectTable(caption, projects, documentYear) {
  */
 async function loadBudget(directory, render) {
   try {
-    const [budget, investments] = await Promise.all(
-      ["budget.json", "investments.json"].map(async (file) => {
+    const [budget, investments, facilities] = await Promise.all(
+      ["budget.json", "investments.json", "facilities.json"].map(async (file) => {
         const response = await fetch(`${directory}/${file}`);
 
         if (!response.ok) {
@@ -422,7 +496,7 @@ async function loadBudget(directory, render) {
       })
     );
 
-    render(budget, investments);
+    render(budget, investments, facilities);
     document.getElementById("budgetContent").hidden = false;
   } catch (error) {
     console.error("Haushaltsdaten konnten nicht geladen werden:", error);

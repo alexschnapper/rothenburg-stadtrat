@@ -82,6 +82,7 @@ data/
 ├── agenda.json             Tagesordnung, aus dem Sitzungspaket erzeugt
 ├── budget.json             Haushaltszahlen, aus den Haushaltsplänen erzeugt
 ├── investments.json        Investitionen, aus den Haushaltsplänen erzeugt
+├── facilities.json         Einrichtungen, aus den Haushaltsplänen erzeugt
 └── ui-texts.json           Texte der Oberfläche
 docs/                       Konzepte und Datenmodell
 scripts/                    Datenprüfung, Sitzungstermine und Buildinformationen
@@ -151,7 +152,7 @@ keine Anlagen. Das PDF selbst gehört nicht ins Repository.
 
 ### Haushalt
 
-`data/budget.json` und `data/investments.json` entstehen aus den Haushaltsplänen der Stadt. Die PDFs werden
+`data/budget.json`, `data/investments.json` und `data/facilities.json` entstehen aus den Haushaltsplänen der Stadt. Die PDFs werden
 von Hand aus dem Ratsinformationssystem heruntergeladen und gehören nicht ins
 Repository. Beim Import immer alle Jahre ohne Lücke angeben:
 
