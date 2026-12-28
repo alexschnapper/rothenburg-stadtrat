@@ -215,6 +215,44 @@ function buildOfficialDisplayData(official, person) {
  * Legende
  */
 
+function createLegendButton({
+  color,
+  textColor,
+  name,
+  detail,
+  onSelect
+}) {
+  const button = document.createElement("button");
+  button.type = "button";
+  button.className = "legend-button";
+  button.setAttribute("aria-pressed", "false");
+  button.setAttribute("aria-controls", "personDetails");
+
+  // Das Häkchen erscheint per CSS nur im ausgewählten Zustand.
+  const marker = document.createElement("span");
+  marker.className = "legend-marker";
+  marker.style.background = color;
+  marker.style.color = textColor;
+  marker.setAttribute("aria-hidden", "true");
+  marker.textContent = "✓";
+
+  const nameElement = document.createElement("strong");
+  nameElement.textContent = name;
+
+  const detailElement = document.createElement("span");
+  detailElement.className = "legend-detail";
+  detailElement.textContent = detail;
+
+  const label = document.createElement("span");
+  label.className = "legend-label";
+  label.append(nameElement, " ", detailElement);
+
+  button.append(marker, label);
+  button.addEventListener("click", onSelect);
+
+  return button;
+}
+
 function renderLegend(factions) {
   const seatsLabel = uiText(
     "legend.seatsLabel",
@@ -222,34 +260,15 @@ function renderLegend(factions) {
   );
 
   const buttons = factions.map((faction) => {
-    const button = document.createElement("button");
-    button.type = "button";
-    button.className = "legend-button";
+    const button = createLegendButton({
+      color: faction.color,
+      textColor: faction.textColor,
+      name: faction.shortName,
+      detail: `${faction.seats} ${seatsLabel}`,
+      onSelect: () => showFaction(faction)
+    });
+
     button.dataset.factionId = faction.id;
-    button.setAttribute("aria-pressed", "false");
-    button.setAttribute("aria-controls", "personDetails");
-
-    // Das Häkchen erscheint per CSS nur im ausgewählten Zustand.
-    const marker = document.createElement("span");
-    marker.className = "legend-marker";
-    marker.style.background = faction.color;
-    marker.style.color = faction.textColor;
-    marker.setAttribute("aria-hidden", "true");
-    marker.textContent = "✓";
-
-    const name = document.createElement("strong");
-    name.textContent = faction.shortName;
-
-    const count = document.createElement("span");
-    count.className = "legend-count";
-    count.textContent = `${faction.seats} ${seatsLabel}`;
-
-    const label = document.createElement("span");
-    label.className = "legend-label";
-    label.append(name, " ", count);
-
-    button.append(marker, label);
-    button.addEventListener("click", () => showFaction(faction));
 
     return button;
   });
@@ -257,6 +276,47 @@ function renderLegend(factions) {
   document
     .getElementById("legend")
     .replaceChildren(...buttons);
+}
+
+/*
+ * Knöpfe für die namentlich bekannte Stadtspitze: zuerst der
+ * Oberbürgermeister, danach nach Kürzel (2. BM, 3. BM).
+ */
+function renderLeadershipLegend(officials, people) {
+  const isLordMayor = (official) => official.type === "lord-mayor";
+
+  const buttons = officials
+    .filter(({ type }) => ["lord-mayor", "mayor"].includes(type))
+    .map((official) =>
+      buildOfficialDisplayData(
+        official,
+        personFor(official.personId, people)
+      )
+    )
+    .filter((official) => official.name)
+    .sort(
+      (first, second) =>
+        isLordMayor(second) - isLordMayor(first) ||
+        first.shortLabel.localeCompare(second.shortLabel, "de")
+    )
+    .map((official) => {
+      const button = createLegendButton({
+        color: officialColor(official.type),
+        textColor: officialTextColor(official.type),
+        name: official.name,
+        detail: official.office,
+        onSelect: () => showOfficial(official)
+      });
+
+      button.dataset.officialId = official.id;
+
+      return button;
+    });
+
+  const group = document.getElementById("leadershipLegend");
+
+  group.replaceChildren(...buttons);
+  group.hidden = buttons.length === 0;
 }
 
 /*
@@ -329,6 +389,17 @@ function setSvgTextLines(
 /*
  * Allgemeine Auswahl
  */
+
+// Element im Plan und Knopf darunter zeigen denselben Zustand.
+function markSelected(dataKey, id) {
+  document
+    .querySelectorAll(".faction-area, .legend-button, .official")
+    .forEach((element) => {
+      if (element.dataset[dataKey] === id) {
+        element.setAttribute("aria-pressed", "true");
+      }
+    });
+}
 
 function clearSelectedElements() {
   document
@@ -455,6 +526,7 @@ function renderOfficials(officials, people) {
 
     const group = svgEl("g", {
       class: `official ${displayOfficial.type}`,
+      "data-official-id": displayOfficial.id,
       transform:
         `translate(${displayOfficial.x} ${displayOfficial.y})`,
       tabindex: "0",
@@ -502,10 +574,7 @@ function renderOfficials(officials, people) {
     );
 
     group.addEventListener("click", () => {
-      showOfficial(
-        displayOfficial,
-        group
-      );
+      showOfficial(displayOfficial);
     });
 
     group.addEventListener(
@@ -517,10 +586,7 @@ function renderOfficials(officials, people) {
         ) {
           event.preventDefault();
 
-          showOfficial(
-            displayOfficial,
-            group
-          );
+          showOfficial(displayOfficial);
         }
       }
     );
@@ -916,15 +982,7 @@ function showOfficialInMonitor(official) {
 
 function showFaction(faction) {
   clearSelectedElements();
-
-  // Bereich im Plan und Knopf darunter zeigen denselben Zustand.
-  document
-    .querySelectorAll("[data-faction-id]")
-    .forEach((element) => {
-      if (element.dataset.factionId === faction.id) {
-        element.setAttribute("aria-pressed", "true");
-      }
-    });
+  markSelected("factionId", faction.id);
 
   showDetailsPanel({
     detailType: "faction",
@@ -948,16 +1006,9 @@ function showFaction(faction) {
   updateMobileMonitorHint(true);
 }
 
-function showOfficial(
-  official,
-  officialNode
-) {
+function showOfficial(official) {
   clearSelectedElements();
-
-  officialNode.setAttribute(
-    "aria-pressed",
-    "true"
-  );
+  markSelected("officialId", official.id);
 
   const detailParts = [];
 
@@ -1236,6 +1287,7 @@ async function init() {
     );
 
     renderLegend(factions);
+    renderLeadershipLegend(officials, people);
 
     renderOfficials(
       officials,

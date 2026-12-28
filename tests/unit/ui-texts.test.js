@@ -80,6 +80,7 @@ describe("UI-Texte", () => {
       "categories.officialsFallback",
 
       "legend.ariaLabel",
+      "legend.leadershipAriaLabel",
       "legend.seatsLabel",
 
       "audience.label",

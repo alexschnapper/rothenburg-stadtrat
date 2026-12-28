@@ -208,7 +208,7 @@ Enthält die redaktionellen Texte, gegliedert nach Oberflächenbereichen:
 - `display` für den zentralen Informationsbildschirm
 - `details` für den Informationsbereich
 - `categories` für Bezeichnungen der Official-Typen
-- `legend` für die Fraktionsknöpfe unter dem Plan
+- `legend` für die Knöpfe unter dem Plan
 - `audience` für den Besucherbereich
 - `explanation` für die Hinweise unter dem Plan
 - `footer` für Version, Build und Repository-Link
