@@ -52,8 +52,8 @@ Mitgliederliste sagt nichts über den genauen Sitzplatz aus.
 
 ## Projektstatus
 
-- **v0.4.0:** Benutzerfreundlichkeit und Darstellung, aktuelle Version
-- **v0.5.0:** konfigurierbarer Raum und Mitgliederlisten, in Arbeit
+- **v0.4.1:** Mitgliederlisten und bessere Bedienung auf Smartphones, aktuelle Version
+- **v0.5.0:** konfigurierbarer Raum, in Arbeit
 
 Den aktuellen Stand zeigen die
 [Milestones](https://github.com/alexschnapper/rothenburg-stadtrat-sitzplan/milestones).
