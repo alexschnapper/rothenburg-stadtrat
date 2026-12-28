@@ -715,3 +715,62 @@ test.describe("Informationshierarchie der Fraktionsdetails", () => {
     await expect(page.locator("#detailCategoryRow")).toBeVisible();
   });
 });
+
+test.describe("Seite zur Barrierefreiheit", () => {
+  test("ist per Tastatur über den Footer erreichbar", async ({ page }) => {
+    await page.goto("/");
+
+    const link = page
+      .getByRole("contentinfo")
+      .getByRole("link", { name: "Barrierefreiheit" });
+
+    await link.focus();
+    await page.keyboard.press("Enter");
+
+    await expect(page).toHaveURL(/\/barrierefreiheit\.html$/);
+    await expect(
+      page.getByRole("heading", { level: 1, name: "Barrierefreiheit" })
+    ).toBeVisible();
+
+    await page
+      .getByRole("main")
+      .getByRole("link", { name: "Zurück zum Sitzplan" })
+      .click();
+    await expect(page.locator("#seatmap")).toBeVisible();
+  });
+
+  test("nennt Bedienung, Einschränkungen und Meldeweg", async ({ page }) => {
+    await page.goto("/barrierefreiheit.html");
+
+    for (const name of [
+      "Bedienung mit der Tastatur",
+      "Bedienung mit einem Screenreader",
+      "Bekannte Einschränkungen",
+      "Stand der Prüfung",
+      "Barriere melden"
+    ]) {
+      await expect(
+        page.getByRole("heading", { level: 2, name })
+      ).toBeVisible();
+    }
+  });
+
+  for (const width of [320, 390, 768, 1280]) {
+    test(`passt bei ${width}px ohne horizontales Scrollen`, async ({
+      page
+    }) => {
+      await page.setViewportSize({ width, height: 800 });
+
+      for (const path of ["/", "/barrierefreiheit.html"]) {
+        await page.goto(path);
+
+        const overflow = await page.evaluate(
+          () =>
+            document.documentElement.scrollWidth -
+            document.documentElement.clientWidth
+        );
+        expect(overflow).toBeLessThanOrEqual(0);
+      }
+    });
+  }
+});

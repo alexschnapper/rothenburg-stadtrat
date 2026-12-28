@@ -675,6 +675,12 @@ dl div[hidden] {
   gap: 0.35rem;
 }
 
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.25rem;
+}
+
 .site-footer a {
   color: var(--ink);
   font-weight: 750;
@@ -683,6 +689,41 @@ dl div[hidden] {
 
 .site-footer a:hover {
   text-decoration-thickness: 2px;
+}
+
+/* Textseiten */
+
+.text-page {
+  max-width: 760px;
+  line-height: 1.6;
+}
+
+.text-page h1 {
+  font-size: clamp(1.8rem, 7vw, 3rem);
+  overflow-wrap: break-word;
+}
+
+.text-page h2 {
+  margin: 2rem 0 0.5rem;
+  line-height: 1.25;
+}
+
+.text-page li {
+  margin-bottom: 0.5rem;
+}
+
+.text-page a {
+  color: #004a9f;
+  text-underline-offset: 0.2em;
+}
+
+kbd {
+  padding: 0.1em 0.4em;
+  background: var(--surface);
+  border: 1px solid #8a8378;
+  border-radius: 5px;
+  font: inherit;
+  font-size: 0.9em;
 }
 
 code {
@@ -860,6 +901,11 @@ code {
 
   .explanation article {
     padding: 18px;
+  }
+
+  .text-page {
+    padding-right: 18px;
+    padding-left: 18px;
   }
 
   .site-footer {

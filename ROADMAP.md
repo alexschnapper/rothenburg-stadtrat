@@ -13,9 +13,6 @@ Umgesetzt:
 - deutliche Fokus- und Auswahlzustände
 - abgestimmtes Desktop-, Tablet- und Mobilverhalten
 - Browser-Tests für Auswahl und Zurücksetzen
-
-Offen:
-
 - Informationsseite zur Barrierefreiheit
 
 ## v0.5.0 – Konfigurierbarer Raum

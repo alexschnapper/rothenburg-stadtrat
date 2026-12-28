@@ -13,7 +13,7 @@ UI texts, docs, test names, and code comments/error messages are in German. Comm
 ```bash
 npm ci
 npm run serve            # python3 http.server on :8080 (needed: the app fetches JSON, file:// won't work)
-npm run lint:html        # htmlhint on index.html
+npm run lint:html        # htmlhint on index.html and barrierefreiheit.html
 npm run validate:data    # checks the live data files
 npm test                 # Vitest unit tests
 npm run test:e2e         # Playwright; starts or reuses the server on :8080
@@ -61,7 +61,7 @@ Static markup binds to `ui-texts.json` through `data-ui-text` / `data-ui-aria-la
 
 `data/build-info.json` is gitignored and generated during deployment; without it the footer shows "Lokale Entwicklung". To preview locally: `npm run generate:build-info -- --build-number 42`. Delete it afterwards, since it makes the e2e test for the local footer fail.
 
-The deploy workflow (push to `main`) copies only `index.html`, `package.json`, `assets/`, and `data/`. Any new top-level runtime file must be added to `.github/workflows/deploy-pages.yml`.
+The deploy workflow (push to `main`) copies only `index.html`, `barrierefreiheit.html`, `package.json`, `assets/`, and `data/`. Any new top-level runtime file must be added to `.github/workflows/deploy-pages.yml`.
 
 ## Contribution conventions
 
@@ -69,3 +69,4 @@ The deploy workflow (push to `main`) copies only `index.html`, `package.json`, `
 - Record notable changes in `CHANGELOG.md` under `[Unreleased]` (Keep a Changelog, in German).
 - For layout or SVG changes, check 320×568, 375×667, 390×844, 768×1024, 844×390, and desktop: no horizontal overflow, no clipped text, all targets reachable. Include screenshots in the PR.
 - Information must not be conveyed by color alone.
+- Update `barrierefreiheit.html` (including its date) when operation, known limitations, or test status change.
