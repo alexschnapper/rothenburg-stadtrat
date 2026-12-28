@@ -6,7 +6,7 @@
   "scripts": {
     "serve": "python3 -m http.server 8080",
     "generate:build-info": "node scripts/generate-build-info.mjs",
-    "validate:data": "node scripts/validate-persons.mjs",
+    "validate:data": "node scripts/validate-data.mjs",
     "lint:html": "htmlhint index.html",
     "test": "vitest run",
     "test:watch": "vitest",
@@ -14,7 +14,7 @@
     "test:e2e:headed": "playwright test --headed",
     "test:e2e:ui": "playwright test --ui",
     "test:report": "playwright show-report",
-    "test:all": "npm run lint:html && npm test && npm run test:e2e"
+    "test:all": "npm run lint:html && npm run validate:data && npm test && npm run test:e2e"
   },
   "repository": {
     "type": "git",

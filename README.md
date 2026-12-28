@@ -109,7 +109,7 @@ Server ist nötig, weil die Daten per `fetch` geladen werden.
 npm test                          # Unit-Tests
 npx playwright install chromium   # einmalig vor den Browser-Tests
 npm run test:e2e                  # Browser-Tests
-npm run test:all                  # HTML-Prüfung, Unit- und Browser-Tests
+npm run test:all                  # HTML- und Datenprüfung, Unit- und Browser-Tests
 ```
 
 Mehr dazu in [CONTRIBUTING.md](CONTRIBUTING.md).

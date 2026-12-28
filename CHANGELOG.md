@@ -23,13 +23,16 @@ Die Versionsnummern folgen [Semantic Versioning](https://semver.org/lang/de/).
 - Desktop-Ansichten zeigen Fraktionsname und Mitgliederzahl groß im zentralen Monitor, das Seitenpanel nur ergänzende Angaben
 - Fraktionsauswahl und Detailaktualisierung besitzen verbesserte Screenreader-Semantik
 - Dokumentation und Roadmap an Fraktionsbereiche und Milestones angepasst
+- die Datenprüfung umfasst alle aktiven Daten und schlägt bei Fehlern fehl
 
 ### Removed
 
+- nicht mehr geladene Datei `persons.json`
 - doppelte Vitest-Konfiguration und ungenutztes Prüfskript
 
 ### Fixed
 
+- Schreibfehler in einem Personennamen und fehlende Angaben zum Fraktionsvorsitz
 - Link zum Ratsinformationssystem in der Fraktionsdetailansicht wiederhergestellt
 - leere Überschrift im Detailbereich vor der ersten Auswahl behoben (WAVE-Bericht)
 - leere Zeile „Ausschüsse“ in der Detailansicht ausgeblendet
