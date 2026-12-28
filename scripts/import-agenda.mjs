@@ -344,7 +344,7 @@ function toLines(items, breaks) {
     });
 }
 
-async function readPages(path) {
+export async function readPages(path, lastPage = Infinity) {
   const { getDocument, OPS } = await import(
     "pdfjs-dist/legacy/build/pdf.mjs"
   );
@@ -354,8 +354,9 @@ async function readPages(path) {
   });
   const document = await task.promise;
   const pages = [];
+  const count = Math.min(document.numPages, lastPage);
 
-  for (let number = 1; number <= document.numPages; number += 1) {
+  for (let number = 1; number <= count; number += 1) {
     const page = await document.getPage(number);
     const { items } = await page.getTextContent();
     const operators = await page.getOperatorList();

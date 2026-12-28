@@ -13,7 +13,7 @@ UI texts, docs, test names, and code comments/error messages are in German. Comm
 ```bash
 npm ci
 npm run serve            # python3 http.server on :8080 (needed: the app fetches JSON, file:// won't work)
-npm run lint:html        # htmlhint on index.html and barrierefreiheit.html
+npm run lint:html        # htmlhint on all HTML pages
 npm run validate:data    # checks the live data files
 npm test                 # Vitest unit tests
 npm run test:e2e         # Playwright; starts or reuses the server on :8080
@@ -59,6 +59,10 @@ Data conventions: empty text is `""`, missing references are `null`, lists are a
 
 `data/agenda.json` is committed and holds one council meeting. Regenerate it with `npm run import:agenda -- <pdf> --source-url <url>` from the "Gesamtes Sitzungspaket" PDF the user downloads; never commit the PDF, and review the output for private data. `assets/js/agenda.js` renders it below the plan and labels it as past, today, or next by calendar day. Texts are the original wording and proposals, not results.
 
+### Budget
+
+`haushalt.html` with `assets/js/budget.js` and `assets/css/budget.css` renders `data/budget.json`, which `npm run import:budget -- <pdf>… --source-url <url>` generates from the PDFs the user downloads (pass every year without gaps; never commit the PDFs). Every total is checked against its ten areas. The page's own texts live in the HTML and JS, not in `ui-texts.json`, and refer to the 2027 draft: review them when the year or status changes. Each chart is `aria-hidden` and needs a table with the same values.
+
 ### UI texts
 
 Static markup binds to `ui-texts.json` through `data-ui-text` / `data-ui-aria-label` attributes holding a dot path; JS uses `uiText("path", "fallback")`. The text in `index.html` is a fallback, so change both. Required keys are listed in `tests/unit/ui-texts.test.js`.
@@ -69,7 +73,7 @@ Static markup binds to `ui-texts.json` through `data-ui-text` / `data-ui-aria-la
 
 `data/build-info.json` is gitignored and generated during deployment; without it the footer shows "Lokale Entwicklung". To preview locally: `npm run generate:build-info -- --build-number 42`. Delete it afterwards, since it makes the e2e test for the local footer fail.
 
-The deploy workflow (push to `main`) copies only `index.html`, `barrierefreiheit.html`, `package.json`, `assets/`, and `data/`. Any new top-level runtime file must be added to `.github/workflows/deploy-pages.yml`.
+The deploy workflow (push to `main`) copies only `index.html`, `haushalt.html`, `barrierefreiheit.html`, `package.json`, `assets/`, and `data/`. Any new top-level runtime file must be added to `.github/workflows/deploy-pages.yml`.
 
 ## Contribution conventions
 
