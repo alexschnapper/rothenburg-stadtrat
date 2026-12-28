@@ -1011,3 +1011,82 @@ test("Knöpfe der Stadtspitze wählen denselben Platz wie der Plan", async ({
   await seat.click();
   await expect(buttons.first()).toHaveAttribute("aria-pressed", "true");
 });
+
+test.describe("Scrollen zu den Details", () => {
+  test.use({ viewport: { width: 320, height: 568 } });
+
+  const scrollY = (page) => page.evaluate(() => window.scrollY);
+
+  test("zeigt den Namen nach Antippen eines Knopfs", async ({ page }) => {
+    await page.goto("/");
+
+    await page.locator('.legend-button[data-faction-id="csu"]').click();
+
+    await expect(page.locator("#detailName")).toBeInViewport({ ratio: 1 });
+  });
+
+  test("zeigt auch die Mitgliederliste vollständig", async ({ page }) => {
+    await page.setViewportSize({ width: 390, height: 844 });
+    await page.goto("/");
+
+    await page.locator('.legend-button[data-faction-id="gruene"]').click();
+
+    await expect(page.locator("#detailMembers")).toBeInViewport({
+      ratio: 1
+    });
+  });
+
+  test("zeigt den Namen nach Auswahl im Plan", async ({ page }) => {
+    await page.goto("/");
+
+    await page.locator('.faction-area[data-faction-id="csu"]').click();
+
+    await expect(page.locator("#detailName")).toBeInViewport({ ratio: 1 });
+  });
+
+  test("lässt bei Tastaturbedienung den Fokus im Bild", async ({
+    page
+  }) => {
+    await page.goto("/");
+
+    const button = page.locator('.legend-button[data-faction-id="csu"]');
+
+    await button.focus();
+    const before = await scrollY(page);
+
+    await page.keyboard.press("Enter");
+    await expect(button).toHaveAttribute("aria-pressed", "true");
+    await page.waitForTimeout(500);
+
+    expect(await scrollY(page)).toBe(before);
+    await expect(button).toBeInViewport();
+  });
+
+  test("scrollt nicht, wenn die Details schon sichtbar sind", async ({
+    page
+  }) => {
+    await page.setViewportSize({ width: 600, height: 2400 });
+    await page.goto("/");
+
+    await page.locator('.legend-button[data-faction-id="spd"]').click();
+    await page.waitForTimeout(500);
+
+    expect(await scrollY(page)).toBe(0);
+  });
+
+  test("scrollt nicht, wenn das Panel neben dem Plan steht", async ({
+    page
+  }) => {
+    await page.setViewportSize({ width: 1024, height: 768 });
+    await page.goto("/");
+
+    const button = page.locator('.legend-button[data-faction-id="csu"]');
+    await button.scrollIntoViewIfNeeded();
+    const before = await scrollY(page);
+
+    await button.click();
+    await page.waitForTimeout(500);
+
+    expect(await scrollY(page)).toBe(before);
+  });
+});
