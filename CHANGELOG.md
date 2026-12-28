@@ -7,6 +7,8 @@ Die Versionsnummern folgen [Semantic Versioning](https://semver.org/lang/de/).
 
 ## [Unreleased]
 
+## [0.4.1] - 2026-12-28
+
 ### Added
 
 - Mitgliederliste je Fraktion mit Fraktionsvorsitz
