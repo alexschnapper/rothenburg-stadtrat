@@ -797,3 +797,35 @@ for (const selector of [".faction-area", ".official"]) {
     await expect(ring).toBeHidden();
   });
 }
+
+for (const { width, visible, hidden } of [
+  { width: 1280, visible: "beside", hidden: "below" },
+  { width: 901, visible: "beside", hidden: "below" },
+  { width: 900, visible: "below", hidden: "beside" },
+  { width: 768, visible: "below", hidden: "beside" }
+]) {
+  test(`nennt im Monitor den Ort der Details bei ${width}px`, async ({
+    page
+  }) => {
+    await page.setViewportSize({ width, height: 900 });
+    await page.goto("/");
+    await page.locator(".faction-area").first().click();
+
+    await expect(
+      page.locator(`.monitor-detail-hint-${visible}`)
+    ).toBeVisible();
+    await expect(
+      page.locator(`.monitor-detail-hint-${hidden}`)
+    ).toBeHidden();
+
+    // Der Hinweis muss zur tatsächlichen Lage des Detailbereichs passen.
+    const plan = await page.locator(".map-wrap").boundingBox();
+    const panel = await page.locator(".info-panel").boundingBox();
+
+    if (visible === "beside") {
+      expect(panel.x).toBeGreaterThanOrEqual(plan.x + plan.width - 1);
+    } else {
+      expect(panel.y).toBeGreaterThanOrEqual(plan.y + plan.height - 1);
+    }
+  });
+}

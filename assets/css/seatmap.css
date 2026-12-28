@@ -747,6 +747,10 @@ code {
 /* Desktop-Optimierung */
 
 @media (min-width: 901px) {
+  .monitor-detail-hint-below {
+    display: none;
+  }
+
   .layout {
     grid-template-columns: minmax(0, 1fr) 280px;
   }
@@ -827,6 +831,10 @@ code {
 /* Tablet */
 
 @media (max-width: 900px) {
+  .monitor-detail-hint-beside {
+    display: none;
+  }
+
   .layout {
     grid-template-columns: 1fr;
   }
