@@ -27,6 +27,7 @@
   "details": {
     "emptyTitle": "Fraktion auswählen",
     "emptyText": "Einen Fraktionsbereich auswählen, um Informationen zur Fraktion anzuzeigen.",
+    "selectionTitle": "Details zur Auswahl",
     "seatLabel": "Sitz",
     "membersLabel": "Mitglieder",
     "placeLabel": "Platz",

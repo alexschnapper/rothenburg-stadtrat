@@ -10,6 +10,23 @@ test("lädt die Sitzplanseite", async ({ page }) => {
   ).toBeVisible();
 });
 
+test("enthält auch ohne Auswahl keine leeren Überschriften", async ({
+  page
+}) => {
+  await page.goto("/");
+  await expect(page.locator(".faction-area").first()).toBeVisible();
+
+  const emptyHeadings = await page
+    .locator("h1, h2, h3, h4, h5, h6")
+    .evaluateAll((headings) =>
+      headings
+        .filter((heading) => !heading.textContent.trim())
+        .map((heading) => heading.outerHTML)
+    );
+
+  expect(emptyHeadings).toEqual([]);
+});
+
 test("zeigt lokal Version und Entwicklungshinweis im Footer", async ({
   page
 }) => {
@@ -237,6 +254,9 @@ test("kündigt Fraktionsdetails als zusammenhängende Aktualisierung an", async 
   await page.locator(".faction-area").first().click();
 
   await expect(panel.locator("#detailName")).not.toBeEmpty();
+  await expect(panel.locator("#detailName")).not.toHaveText(
+    "Details zur Auswahl"
+  );
   await expect(panel.locator("#detailSeatLabel")).toHaveText(
     "Mitglieder"
   );

@@ -63,6 +63,7 @@ describe("UI-Texte", () => {
 
       "details.emptyTitle",
       "details.emptyText",
+      "details.selectionTitle",
       "details.seatLabel",
       "details.placeLabel",
       "details.factionLabel",
