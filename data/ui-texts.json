@@ -21,7 +21,8 @@
     "title": "Rothenburg ob der Tauber",
     "description": "Informationen zur Sitzordnung",
     "defaultHint": "Bitte einen Fraktionsbereich auswählen",
-    "mobileSelectionHint": "Details unterhalb des Sitzplans",
+    "mobileDefaultHint": "Fraktion oder Platz antippen",
+    "mobileSelectionHint": "Details unten ↓",
     "detailHintBeside": "Mehr dazu rechts neben dem Plan",
     "detailHintBelow": "Mehr dazu unter dem Plan"
   },
@@ -36,6 +37,7 @@
     "areaLabel": "Bereich",
     "factionAreaText": "Fraktionsbereich im Sitzungssaal",
     "committeesLabel": "Ausschüsse",
+    "backToSelection": "Zurück zur Auswahl",
     "profileLink": "Zum Ratsinformationssystem"
   },
   "categories": {

@@ -11,7 +11,8 @@ Die Versionsnummern folgen [Semantic Versioning](https://semver.org/lang/de/).
 
 - Mitgliederliste je Fraktion mit Fraktionsvorsitz
 - große Knöpfe für Fraktionen und Stadtspitze unter dem Plan anstelle der bisherigen Legende
-- auf Tablet und Smartphone scrollt die Seite nach dem Antippen bei Bedarf zu den Details
+- auf Tablet und Smartphone scrollt die Seite nach dem Antippen bei Bedarf zu den Details; „Zurück zur Auswahl“ führt wieder nach oben
+- Kurzanzeige der Auswahl in der Planmitte auf Smartphones
 - Namen des Oberbürgermeisters, der Zweiten Bürgermeisterin und des Dritten Bürgermeisters im Plan
 
 ### Changed
@@ -22,6 +23,7 @@ Die Versionsnummern folgen [Semantic Versioning](https://semver.org/lang/de/).
 
 ### Fixed
 
+- Plätze und Fraktionen im Plan sind auf Smartphones größer und besser antippbar
 - graue Beschriftungen im Plan und im Monitor sind dunkler und besser lesbar
 - Link zum Ratsinformationssystem erscheint nur noch, wenn eine Adresse hinterlegt ist
 

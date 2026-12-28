@@ -540,12 +540,13 @@ function renderOfficials(officials, people) {
       "aria-controls": "personDetails"
     });
 
-    const hitArea = svgEl("circle", {
+    // Füllt die Tischbreite aus, ohne Nachbarplätze zu überdecken.
+    const hitArea = svgEl("rect", {
       class: "official-hit-area",
-      r: String(
-        Math.max(displayOfficial.radius + 8, 30)
-      ),
-      fill: "transparent"
+      x: "-37",
+      y: "-52",
+      width: "74",
+      height: "108"
     });
 
     const visibleCircle = svgEl("circle", {
@@ -1007,7 +1008,11 @@ function showFaction(faction) {
   });
 
   showFactionInMonitor(faction);
-  updateMobileMonitorHint(true);
+  updateMobileSummary({
+    title: faction.shortName,
+    subtitle: `${faction.seats} ${uiText("details.membersLabel", "Mitglieder")}`,
+    color: faction.color
+  });
 }
 
 function showOfficial(official) {
@@ -1052,7 +1057,11 @@ function showOfficial(official) {
   });
 
   showOfficialInMonitor(official);
-  updateMobileMonitorHint(true);
+  updateMobileSummary({
+    title: official.name || official.office,
+    subtitle: official.name ? official.office : "",
+    color: officialColor(official.type)
+  });
 }
 
 /*
@@ -1099,7 +1108,15 @@ function resetSelection() {
     "true"
   );
 
-  updateMobileMonitorHint(false);
+  updateMobileSummary();
+}
+
+function scrollBehavior() {
+  return window.matchMedia(
+    "(prefers-reduced-motion: reduce)"
+  ).matches
+    ? "auto"
+    : "smooth";
 }
 
 /*
@@ -1116,47 +1133,93 @@ function revealDetails(event) {
     return;
   }
 
-  const reducedMotion = window.matchMedia(
-    "(prefers-reduced-motion: reduce)"
-  ).matches;
-
   // "nearest" scrollt nur so weit wie nötig und gar nicht, wenn die
   // Details bereits vollständig sichtbar sind.
   document.querySelector(".info-panel").scrollIntoView({
-    behavior: reducedMotion ? "auto" : "smooth",
+    behavior: scrollBehavior(),
     block: "nearest"
   });
 }
 
-function updateMobileMonitorHint(
-  hasSelection
-) {
-  if (
-    !window.matchMedia(
-      "(max-width: 600px)"
-    ).matches
-  ) {
-    return;
-  }
+/*
+ * Auf Smartphones ersetzt eine große Kurzanzeige den Monitor in der
+ * Planmitte. Ohne Auswahl fordert sie zum Antippen auf.
+ */
+function updateMobileSummary(selection = null) {
+  const title = selection
+    ? selection.title
+    : uiText(
+        "display.mobileDefaultHint",
+        "Fraktion oder Platz antippen"
+      );
+  const isShort = title.length <= 6;
+  const lines = splitText(title, 15);
+  const lineHeight = 54;
 
-  const hint =
-    document.getElementById(
-      "monitorDefaultHint"
+  const titleElement = document.getElementById("mobileSummaryTitle");
+  titleElement.classList.toggle("mobile-summary-title-short", isShort);
+  setSvgTextLines(
+    titleElement,
+    lines,
+    520,
+    390 - (lines.length - 1) * lineHeight / 2,
+    lineHeight
+  );
+
+  document.getElementById("mobileSummarySubtitle").textContent =
+    selection?.subtitle ?? "";
+
+  document.getElementById("mobileSummaryHint").textContent = selection
+    ? uiText("display.mobileSelectionHint", "Details unten ↓")
+    : "";
+
+  document.getElementById("mobileSummaryAccent").style.fill =
+    selection?.color ?? "transparent";
+}
+
+/*
+ * Schneidet auf Smartphones den leeren Rand um den Tisch ab, damit
+ * Plätze und Fraktionen größer erscheinen.
+ */
+function setupResponsiveViewBox({ width, height }) {
+  const seatmap = document.getElementById("seatmap");
+  const smallScreen = window.matchMedia("(max-width: 600px)");
+
+  const applyViewBox = () => {
+    seatmap.setAttribute(
+      "viewBox",
+      smallScreen.matches
+        ? "112 10 816 880"
+        : `0 0 ${width} ${height}`
+    );
+  };
+
+  applyViewBox();
+  smallScreen.addEventListener("change", applyViewBox);
+}
+
+/*
+ * Führt von den Details zurück zum ausgewählten Knopf oder, wenn es
+ * dafür keinen gibt, zum ausgewählten Platz im Plan.
+ */
+function returnToSelection() {
+  const button = document.querySelector(
+    '.legend-button[aria-pressed="true"]'
+  );
+  const target =
+    button ??
+    document.querySelector(
+      '#seatmap [role="button"][aria-pressed="true"]'
     );
 
-  if (!hint) {
-    return;
-  }
+  target?.focus({ preventScroll: true });
 
-  hint.textContent = hasSelection
-    ? uiText(
-        "display.mobileSelectionHint",
-        "Details unterhalb des Sitzplans"
-      )
-    : uiText(
-        "display.defaultHint",
-        "Bitte einen Fraktionsbereich auswählen"
-      );
+  document
+    .querySelector(button ? ".legend-area" : ".map-wrap")
+    .scrollIntoView({
+      behavior: scrollBehavior(),
+      block: "nearest"
+    });
 }
 
 /*
@@ -1196,6 +1259,22 @@ function renderFactionAreas(factions, factionAreas) {
         "aria-label": `${faction.name}, ${faction.seats} Mitglieder`,
         "aria-pressed": "false",
         "aria-controls": "personDetails"
+      });
+
+      // Größere Tippfläche: quer bis zur Tischkante, längs nur bis zur
+      // Mitte der Lücke zum Nachbarbereich.
+      area.segments.forEach((segment) => {
+        const isUpright = segment.height > segment.width;
+        const padX = isUpright ? 24 : 8;
+        const padY = isUpright ? 8 : 24;
+
+        group.appendChild(svgEl("rect", {
+          class: "faction-area-hit",
+          x: String(segment.x - padX),
+          y: String(segment.y - padY),
+          width: String(segment.width + 2 * padX),
+          height: String(segment.height + 2 * padY)
+        }));
       });
 
       area.segments.forEach((segment) => {
@@ -1328,6 +1407,12 @@ async function init() {
     );
 
     renderFactionAreas(factions, room.factionAreas);
+    setupResponsiveViewBox(room.viewBox);
+    updateMobileSummary();
+
+    document
+      .getElementById("backToSelection")
+      .addEventListener("click", returnToSelection);
 
     document
       .getElementById(

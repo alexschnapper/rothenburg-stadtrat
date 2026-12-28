@@ -58,6 +58,7 @@ describe("UI-Texte", () => {
       "display.title",
       "display.description",
       "display.defaultHint",
+      "display.mobileDefaultHint",
       "display.mobileSelectionHint",
       "display.detailHintBeside",
       "display.detailHintBelow",
@@ -71,6 +72,7 @@ describe("UI-Texte", () => {
       "details.areaLabel",
       "details.factionAreaText",
       "details.committeesLabel",
+      "details.backToSelection",
       "details.profileLink",
       "details.membersLabel",
 

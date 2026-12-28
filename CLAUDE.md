@@ -31,7 +31,7 @@ Playwright projects are `desktop-chromium` and `mobile-chromium` (Pixel 7); ever
 
 - `index.html` contains the static SVG scaffold (tables, central monitor, empty layers `#seatsLayer` and `#officialsLayer`) and the details panel.
 - `assets/js/seatmap.js` is a single classic script. `init()` fetches all data files plus `package.json` in parallel, then renders the layers. Selecting something updates two places: the details panel (`showDetailsPanel`) and the central SVG monitor (`show*InMonitor`).
-- At `max-width: 600px` the central monitor is hidden and only the details panel is used. This breakpoint is duplicated in the JS `matchMedia` calls and in `assets/css/seatmap.css`; keep them in sync. The same applies to `max-width: 900px`, below which the panel sits under the plan and `revealDetails()` scrolls to it after pointer selections.
+- At `max-width: 600px` the central monitor is hidden: the details panel holds all information, `#mobileSummary` shows a short text in the middle of the plan, and `setupResponsiveViewBox()` crops the empty margin. This breakpoint is duplicated in the JS `matchMedia` calls and in `assets/css/seatmap.css`; keep them in sync. The same applies to `max-width: 900px`, below which the panel sits under the plan and `revealDetails()` scrolls to it after pointer selections.
 - Interactive SVG groups are `role="button"` with `tabindex`, `aria-pressed`, `aria-controls`, and Enter/Space handling; Escape resets the selection. New interactive elements must follow this pattern, and their class must be added to `clearSelectedElements()`.
 
 ### Data model
