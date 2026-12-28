@@ -1090,3 +1090,139 @@ test.describe("Scrollen zu den Details", () => {
     expect(await scrollY(page)).toBe(before);
   });
 });
+
+test.describe("Plan auf Smartphones", () => {
+  for (const { width, minimum } of [
+    { width: 320, minimum: 27 },
+    { width: 390, minimum: 33 }
+  ]) {
+    test(`hat bei ${width}px ausreichend große Tippflächen`, async ({
+      page
+    }) => {
+      await page.setViewportSize({ width, height: 700 });
+      await page.goto("/");
+
+      const officials = page.locator(".official-hit-area");
+      const factions = page.locator(".faction-area-hit");
+      await expect(officials).toHaveCount(9);
+      await expect(factions).toHaveCount(5);
+
+      const boxes = [];
+
+      for (const area of await officials.all()) {
+        const box = await area.boundingBox();
+        expect(box.width).toBeGreaterThanOrEqual(minimum);
+        expect(box.height).toBeGreaterThanOrEqual(40);
+        boxes.push(box);
+      }
+
+      for (const area of await factions.all()) {
+        const box = await area.boundingBox();
+        expect(Math.min(box.width, box.height)).toBeGreaterThanOrEqual(43);
+        boxes.push(box);
+      }
+
+      // Keine Tippfläche darf eine andere überdecken.
+      for (const [index, first] of boxes.entries()) {
+        for (const second of boxes.slice(index + 1)) {
+          const overlapX =
+            Math.min(first.x + first.width, second.x + second.width) -
+            Math.max(first.x, second.x);
+          const overlapY =
+            Math.min(first.y + first.height, second.y + second.height) -
+            Math.max(first.y, second.y);
+
+          expect(overlapX > 0.5 && overlapY > 0.5).toBe(false);
+        }
+      }
+    });
+  }
+
+  test("zeigt die Auswahl groß in der Planmitte", async ({ page }) => {
+    await page.setViewportSize({ width: 320, height: 568 });
+    await page.goto("/");
+
+    const summary = page.locator("#mobileSummary");
+    await expect(summary).toBeVisible();
+    await expect(summary).toContainText("antippen");
+
+    for (const [selector, text] of [
+      ['.faction-area[data-faction-id="gruene"]', "3 Mitglieder"],
+      [".official.lord-mayor", "Oberbürgermeister"],
+      ['.official[data-official-id="official-bm02"]', "Zweite Bürgermeisterin"],
+      [".official.administration", "Stadtverwaltung"]
+    ]) {
+      await page.locator(selector).first().click();
+      await expect(summary).toContainText(text);
+      await expect(summary).toContainText("Details unten");
+
+      // Alle Zeilen müssen in die freie Tischmitte passen (540 Einheiten).
+      const widths = await summary
+        .locator("text")
+        .evaluateAll((elements) =>
+          elements.map((element) => element.getBBox().width)
+        );
+      expect(Math.max(...widths)).toBeLessThanOrEqual(530);
+    }
+
+    await page.keyboard.press("Escape");
+    await expect(summary).toContainText("antippen");
+  });
+
+  test("behält auf Desktop den vollständigen Plan", async ({ page }) => {
+    await page.setViewportSize({ width: 1280, height: 800 });
+    await page.goto("/");
+    await expect(page.locator(".faction-area")).toHaveCount(5);
+
+    await expect(page.locator("#mobileSummary")).toBeHidden();
+    await expect(page.locator("#seatmap")).toHaveAttribute(
+      "viewBox",
+      "0 0 1040 920"
+    );
+
+    await page.setViewportSize({ width: 390, height: 800 });
+    await expect(page.locator("#mobileSummary")).toBeVisible();
+    await expect(page.locator("#seatmap")).toHaveAttribute(
+      "viewBox",
+      "112 10 816 880"
+    );
+  });
+});
+
+test.describe("Zurück zur Auswahl", () => {
+  test("führt zum ausgewählten Knopf", async ({ page }) => {
+    await page.setViewportSize({ width: 320, height: 568 });
+    await page.goto("/");
+
+    const button = page.locator('.legend-button[data-faction-id="csu"]');
+    await button.click();
+    await expect(page.locator("#detailName")).toBeInViewport({ ratio: 1 });
+
+    await page.getByRole("button", { name: "Zurück zur Auswahl" }).click();
+
+    await expect(button).toBeInViewport({ ratio: 1 });
+    await expect(button).toBeFocused();
+    await expect(button).toHaveAttribute("aria-pressed", "true");
+  });
+
+  test("führt ohne passenden Knopf zum Platz im Plan", async ({ page }) => {
+    await page.setViewportSize({ width: 320, height: 568 });
+    await page.goto("/");
+
+    const seat = page.locator(".official.guest").first();
+    await seat.click();
+    await page.getByRole("button", { name: "Zurück zur Auswahl" }).click();
+
+    await expect(seat).toBeInViewport();
+    await expect(seat).toBeFocused();
+  });
+
+  test("ist auf Desktop ausgeblendet", async ({ page }) => {
+    await page.setViewportSize({ width: 1280, height: 800 });
+    await page.goto("/");
+    await page.locator(".legend-button").first().click();
+
+    await expect(page.locator("#personDetails")).toBeVisible();
+    await expect(page.locator("#backToSelection")).toBeHidden();
+  });
+});

@@ -423,7 +423,41 @@ h1 {
   font-size: 14px;
 }
 
+/* Kurzanzeige in der Planmitte, nur auf Smartphones */
+
+.mobile-summary {
+  display: none;
+  pointer-events: none;
+}
+
+.mobile-summary-title {
+  font-size: 46px;
+  font-weight: 850;
+  fill: var(--ink);
+}
+
+.mobile-summary-title-short {
+  font-size: 76px;
+}
+
+.mobile-summary-subtitle {
+  font-size: 34px;
+  font-weight: 700;
+  fill: #403b35;
+}
+
+.mobile-summary-hint {
+  font-size: 34px;
+  font-weight: 700;
+  fill: #625a50;
+}
+
 /* Fraktionsbereiche */
+
+.faction-area-hit {
+  fill: transparent;
+  pointer-events: all;
+}
 
 .faction-area {
   cursor: pointer;
@@ -612,6 +646,14 @@ dl div[hidden] {
 
 .primary-button[hidden] {
   display: none;
+}
+
+/* Nur nötig, wenn die Details unter Plan und Knöpfen stehen. */
+
+.back-button {
+  display: none;
+  min-height: 44px;
+  margin-top: 14px;
 }
 
 /* Knöpfe für Fraktionen und Stadtspitze */
@@ -885,6 +927,10 @@ code {
     grid-template-columns: 1fr;
   }
 
+  .back-button {
+    display: block;
+  }
+
   .info-panel {
     min-height: 250px;
     border-top: 1px solid var(--line);
@@ -903,6 +949,29 @@ code {
   #monitorDefault,
   #monitorPersonDetails {
     display: none;
+  }
+
+  .mobile-summary {
+    display: block;
+  }
+
+  .zone-label,
+  .audience text {
+    font-size: 15px;
+  }
+
+  .faction-area-label {
+    font-size: 17px;
+  }
+
+  .faction-area-count,
+  .official text,
+  .official.lord-mayor text {
+    font-size: 15px;
+  }
+
+  .official.mayor text {
+    font-size: 14px;
   }
 
   .page-shell {

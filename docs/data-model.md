@@ -220,7 +220,7 @@ Beispiel:
 {
   "display": {
     "defaultHint": "Bitte einen Fraktionsbereich auswählen",
-    "mobileSelectionHint": "Details unterhalb des Sitzplans"
+    "mobileSelectionHint": "Details unten ↓"
   }
 }
 ```

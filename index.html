@@ -341,6 +341,48 @@
               </text>
             </g>
 
+            <!--
+              Kurzanzeige für Smartphones. Für Screenreader ausgeblendet,
+              weil der Detailbereich dieselben Angaben ankündigt.
+            -->
+            <g
+              id="mobileSummary"
+              class="mobile-summary"
+              aria-hidden="true"
+            >
+              <rect
+                id="mobileSummaryAccent"
+                x="450"
+                y="286"
+                width="140"
+                height="12"
+                rx="6"
+                fill="transparent"
+              />
+
+              <text
+                id="mobileSummaryTitle"
+                class="mobile-summary-title"
+                text-anchor="middle"
+              ></text>
+
+              <text
+                id="mobileSummarySubtitle"
+                class="mobile-summary-subtitle"
+                x="520"
+                y="472"
+                text-anchor="middle"
+              ></text>
+
+              <text
+                id="mobileSummaryHint"
+                class="mobile-summary-hint"
+                x="520"
+                y="566"
+                text-anchor="middle"
+              ></text>
+            </g>
+
             <!-- Die Fraktionsbereiche werden per JavaScript erzeugt -->
             <g
               id="seatsLayer"
@@ -480,6 +522,15 @@
             >
               Zum Ratsinformationssystem
             </a>
+
+            <button
+              id="backToSelection"
+              class="secondary-button back-button"
+              type="button"
+              data-ui-text="details.backToSelection"
+            >
+              Zurück zur Auswahl
+            </button>
           </div>
         </aside>
       </div>
