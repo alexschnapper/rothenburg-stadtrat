@@ -392,7 +392,7 @@ h1 {
 /* Fraktionen: Name und Mitgliederzahl als Primärinformation */
 
 .monitor-person-details[data-detail-type="faction"] .monitor-detail-name {
-  font-size: 25px;
+  font-size: 23px;
 }
 
 .monitor-person-details[data-detail-type="faction"] .monitor-detail-office {
