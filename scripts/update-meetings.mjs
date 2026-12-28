@@ -1,0 +1,209 @@
+import { mkdir, writeFile } from "node:fs/promises";
+import { dirname, resolve } from "node:path";
+import { fileURLToPath } from "node:url";
+
+/*
+ * Erzeugt data/meetings.json aus dem öffentlichen Sitzungskalender der
+ * Stadt. Der Browser kann ihn mangels CORS-Freigabe nicht selbst laden.
+ */
+const CALENDAR_URL =
+  "https://ratsinfo.rothenburg.de/termine/ics/SD.NET_RIM.ics";
+const AGENDA_PREFIX = "https://ratsinfo.rothenburg.de/";
+const TIMEOUT_MS = 30_000;
+const FALLBACK_DURATION_MS = 4 * 60 * 60 * 1000;
+
+function parseUtcDate(value) {
+  const match = value.match(
+    /^(\d{4})(\d{2})(\d{2})T(\d{2})(\d{2})(\d{2})Z$/
+  );
+
+  if (!match) {
+    return null;
+  }
+
+  const [year, month, ...rest] = match.slice(1).map(Number);
+
+  return new Date(Date.UTC(year, month - 1, ...rest));
+}
+
+function unescapeText(value) {
+  return value
+    .replace(/\\([nN,;\\])/g, (_, character) =>
+      character.toLowerCase() === "n" ? " " : character
+    )
+    .trim();
+}
+
+function parseEvent(block) {
+  const properties = {};
+
+  for (const line of block.split(/\r?\n/)) {
+    const match = line.match(/^([A-Z-]+)(?:;[^:]*)?:(.*)$/);
+
+    if (match) {
+      properties[match[1]] = unescapeText(match[2]);
+    }
+  }
+
+  return properties;
+}
+
+function meetingType(title) {
+  return /^Stadtrat(?![\p{L}\p{N}])/u.test(title) ? "council" : "other";
+}
+
+function toMeeting(event) {
+  const start = parseUtcDate(event.DTSTART ?? "");
+  const title = (event.SUMMARY ?? "")
+    .replace(/\bHH\b/g, "Haushalt")
+    .replace(/ - /g, " – ");
+
+  if (!start || !title || !event.UID) {
+    return null;
+  }
+
+  // Ohne brauchbares Ende gilt eine Sitzung vier Stunden lang als aktuell.
+  const parsedEnd = parseUtcDate(event.DTEND ?? "");
+  const end =
+    parsedEnd && parsedEnd > start
+      ? parsedEnd
+      : new Date(start.getTime() + FALLBACK_DURATION_MS);
+
+  const url = event.DESCRIPTION?.match(/https:\/\/\S+/)?.[0] ?? "";
+
+  return {
+    id: event.UID,
+    type: meetingType(title),
+    title,
+    start: start.toISOString(),
+    end: end.toISOString(),
+    location: event.LOCATION ?? "",
+    agendaUrl: url.startsWith(AGENDA_PREFIX) ? url : null
+  };
+}
+
+export function createMeetings(calendar, now = new Date()) {
+  if (!calendar.includes("BEGIN:VCALENDAR")) {
+    throw new Error("Die Antwort ist kein iCal-Kalender.");
+  }
+
+  const unfolded = calendar.replace(/\r?\n[ \t]/g, "");
+  const events = [
+    ...unfolded.matchAll(/BEGIN:VEVENT\r?\n([\s\S]*?)END:VEVENT/g)
+  ].map(([, block]) => parseEvent(block));
+
+  const meetings = events
+    .filter(
+      (event) =>
+        event.STATUS !== "CANCELLED" &&
+        !/abgesagt|entfällt/i.test(event.SUMMARY ?? "")
+    )
+    .map((event) => {
+      const meeting = toMeeting(event);
+
+      if (!meeting) {
+        console.warn(
+          `Termin übersprungen: ${event.UID ?? "ohne UID"} ` +
+          `(${event.DTSTART ?? "ohne Beginn"})`
+        );
+      }
+
+      return meeting;
+    })
+    .filter((meeting) => meeting && new Date(meeting.end) > now)
+    .sort((first, second) => first.start.localeCompare(second.start));
+
+  if (meetings.length === 0) {
+    throw new Error("Der Kalender enthält keine künftigen Sitzungen.");
+  }
+
+  return { updatedAt: now.toISOString(), meetings };
+}
+
+async function fetchOk(url) {
+  const response = await fetch(url, {
+    signal: AbortSignal.timeout(TIMEOUT_MS)
+  });
+
+  if (!response.ok) {
+    throw new Error(`${url} antwortet mit Status ${response.status}.`);
+  }
+
+  return response;
+}
+
+/*
+ * Mit fallbackUrl werden bei einem Fehler die zuletzt veröffentlichten
+ * Termine übernommen. Ohne sie bricht der Lauf ab.
+ */
+export async function loadMeetings({ fallbackUrl = null } = {}) {
+  try {
+    const response = await fetchOk(CALENDAR_URL);
+
+    return createMeetings(await response.text());
+  } catch (error) {
+    if (!fallbackUrl) {
+      throw error;
+    }
+
+    console.warn(
+      `::warning::Sitzungskalender nicht aktualisiert: ${error.message}`
+    );
+  }
+
+  try {
+    const published = await (await fetchOk(fallbackUrl)).json();
+
+    if (!Array.isArray(published.meetings)) {
+      throw new Error("Die veröffentlichten Termine sind ungültig.");
+    }
+
+    return published;
+  } catch (error) {
+    console.warn(
+      `::warning::Keine veröffentlichten Termine übernommen: ${error.message}`
+    );
+
+    return null;
+  }
+}
+
+function optionValue(args, optionName) {
+  const index = args.indexOf(optionName);
+
+  return index === -1 ? null : args[index + 1] ?? null;
+}
+
+async function updateMeetingsFile(args = process.argv.slice(2)) {
+  const projectRoot = resolve(
+    dirname(fileURLToPath(import.meta.url)),
+    ".."
+  );
+  const outputPath = resolve(
+    projectRoot,
+    optionValue(args, "--output") ?? "data/meetings.json"
+  );
+
+  const data = await loadMeetings({
+    fallbackUrl: optionValue(args, "--fallback-url")
+  });
+
+  if (!data) {
+    return;
+  }
+
+  await mkdir(dirname(outputPath), { recursive: true });
+  await writeFile(
+    outputPath,
+    `${JSON.stringify(data, null, 2)}\n`,
+    "utf8"
+  );
+
+  console.log(
+    `${data.meetings.length} Sitzungstermine gespeichert: ${outputPath}`
+  );
+}
+
+if (process.argv[1] === fileURLToPath(import.meta.url)) {
+  await updateMeetingsFile();
+}

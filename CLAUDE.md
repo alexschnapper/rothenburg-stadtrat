@@ -51,6 +51,10 @@ Entities are joined by ID at runtime:
 
 Data conventions: empty text is `""`, missing references are `null`, lists are always arrays.
 
+### Meetings
+
+`scripts/update-meetings.mjs` turns the city's public iCal feed into the gitignored `data/meetings.json` (daily schedule and every deployment). `assets/js/meetings.js` renders the next meeting and is called from `init()`; without the file the section stays hidden. A failed scheduled fetch aborts the deployment so the published site stays; other runs reuse the published file. Do not scrape other ratsinfo pages: they reject automated requests. Preview locally with `npm run update:meetings`.
+
 ### UI texts
 
 Static markup binds to `ui-texts.json` through `data-ui-text` / `data-ui-aria-label` attributes holding a dot path; JS uses `uiText("path", "fallback")`. The text in `index.html` is a fallback, so change both. Required keys are listed in `tests/unit/ui-texts.test.js`.

@@ -1417,7 +1417,8 @@ async function init() {
       room,
       loadedUiTexts,
       projectMetadata,
-      buildInfo
+      buildInfo,
+      meetings
     ] = await Promise.all([
       loadJson("data/factions.json"),
       loadJson("data/people.json"),
@@ -1426,12 +1427,18 @@ async function init() {
       loadJson("data/room.json"),
       loadJson("data/ui-texts.json"),
       loadJson("package.json"),
-      loadOptionalJson("data/build-info.json")
+      loadOptionalJson("data/build-info.json"),
+      // Fehlende Termine dürfen den Sitzplan nicht verhindern.
+      loadOptionalJson("data/meetings.json").catch((error) => {
+        console.warn(error);
+        return null;
+      })
     ]);
 
     uiTexts = loadedUiTexts;
     applyUiTexts(uiTexts);
     applyProjectMetadata(projectMetadata, buildInfo);
+    setupMeetings(meetings);
 
     const factions = withMembers(
       factionData,
