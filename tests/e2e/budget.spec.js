@@ -81,6 +81,29 @@ test.describe("Haushaltsseite", () => {
     expect(Math.abs(bar - zero)).toBeLessThanOrEqual(2);
   });
 
+  test("zeigt Kosten und Überschüsse der Einrichtungen", async ({ page }) => {
+    await open(page);
+
+    const costs = page.locator("#budgetFacilities .area");
+    await expect(costs.first()).toContainText("Kindertagesstätten");
+
+    const museum = costs.filter({ hasText: "RothenburgMuseum" });
+    await expect(museum).toContainText("Die Stadt trägt 469.435\u00a0€");
+    await expect(museum).toContainText("41,43\u00a0€ je Einwohner");
+    await museum.locator("> summary").click();
+    await expect(museum.locator(".chart-bar")).toHaveCount(12);
+
+    const surplus = page.locator("#budgetSurplus .area");
+    await expect(surplus).toHaveCount(2);
+    await expect(surplus.first()).toContainText("Überschuss 1.321.449\u00a0€");
+
+    // Der Campus hatte früher ein Defizit: Achse auch unter null beschriftet
+    await surplus.last().locator("> summary").click();
+    await expect(
+      surplus.last().locator(".chart-line").filter({ hasText: "−150" })
+    ).toBeVisible();
+  });
+
   test("zeigt die größten Investitionen mit Einzelposten", async ({ page }) => {
     await open(page);
 
@@ -189,6 +212,23 @@ test.describe("Seiten der Haushaltsjahre", () => {
       });
     });
   }
+
+  test("nennen die Kosten der Einrichtungen", async ({ page }) => {
+    await page.goto("/haushalt/2025.html");
+
+    const library = page
+      .locator("#budgetFacilities .area")
+      .filter({ hasText: "Stadtbücherei" });
+    await expect(library).toContainText("Die Stadt trägt 248.507\u00a0€");
+    await library.locator("> summary").click();
+    await expect(library.getByRole("columnheader")).toHaveText([
+      "Angabe", "Entwurf", "Plan", "Ergebnis"
+    ]);
+
+    // 2022 lag auch der Campus im Minus, nur die Parkplätze im Plus.
+    await page.goto("/haushalt/2022.html");
+    await expect(page.locator("#budgetSurplus .area")).toHaveCount(1);
+  });
 
   test("nennen die Investitionen des Jahres", async ({ page }) => {
     await page.goto("/haushalt/2025.html");

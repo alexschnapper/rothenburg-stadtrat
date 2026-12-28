@@ -127,6 +127,7 @@ describe("Import des Haushalts", () => {
       year: 2027,
       reserves: 1636090,
       debt: 22838611,
+      residents: 11331,
       debtPerResident: 2015.59
     });
   });

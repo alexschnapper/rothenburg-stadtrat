@@ -58,7 +58,8 @@ const fileNames = {
   room: "room.json",
   agenda: "agenda.json",
   budget: "budget.json",
-  investments: "investments.json"
+  investments: "investments.json",
+  facilities: "facilities.json"
 };
 
 const placeholderNames = ["test", "name ergänzen"];
@@ -170,6 +171,7 @@ function validateBudget({
         yearEnd.year,
         yearEnd.reserves,
         yearEnd.debt,
+        yearEnd.residents,
         yearEnd.debtPerResident
       ].every(Number.isFinite),
       `Jahresende ${yearEnd.year ?? "?"} ist unvollständig`
@@ -231,6 +233,40 @@ function validateBudget({
     entries.map(({ year: entryYear, kind }) => `${entryYear} (${kind})`)
   )) {
     errors.push(`budget.json: ${name} ist mehrfach vorhanden`);
+  }
+
+  return errors;
+}
+
+function validateFacilities({ facilities, entries }, budget) {
+  const errors = [];
+  const check = (isValid, message) => {
+    if (!isValid) {
+      errors.push(`facilities.json: ${message}`);
+    }
+  };
+  const keys = (list) =>
+    (list ?? []).map(({ year, kind }) => `${year} ${kind}`).sort().join();
+  const ids = new Set((facilities ?? []).map(({ id }) => id));
+
+  check(
+    ids.size > 0 && ids.size === facilities.length &&
+      facilities.every(({ id, name }) => isText(id) && isText(name)),
+    "Einrichtungen sind unvollständig oder doppelt"
+  );
+  check(
+    keys(entries) === keys(budget.entries),
+    "Jahreswerte passen nicht zu budget.json"
+  );
+
+  for (const { year, kind, values } of entries ?? []) {
+    check(
+      Object.entries(values).every(
+        ([id, amounts]) =>
+          ids.has(id) && amounts.length === 2 && amounts.every(Number.isFinite)
+      ),
+      `${year} (${kind}) ist unvollständig`
+    );
   }
 
   return errors;
@@ -307,7 +343,8 @@ export function validateData(data) {
   const errors = [
     ...validateAgenda(data.agenda),
     ...validateBudget(data.budget),
-    ...validateInvestments(data.investments, data.budget)
+    ...validateInvestments(data.investments, data.budget),
+    ...validateFacilities(data.facilities, data.budget)
   ];
   const warnings = [];
 
