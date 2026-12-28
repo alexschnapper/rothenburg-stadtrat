@@ -74,7 +74,14 @@
           Tagesordnung im Ratsinformationssystem
         </a>
 
-        <p id="earlierMeeting" class="next-meeting-earlier"></p>
+        <a
+        id="agendaLink"
+        class="next-meeting-link"
+        href="#agenda"
+        hidden
+      ></a>
+
+      <p id="earlierMeeting" class="next-meeting-earlier"></p>
         <p id="nextMeetingUpdated" class="next-meeting-updated"></p>
       </section>
     </div>
@@ -569,6 +576,34 @@
       </div>
     </section>
 
+    <!-- Erscheint nur, wenn eine Tagesordnung geladen wurde -->
+    <section
+      id="agenda"
+      class="agenda"
+      aria-labelledby="agendaTitle"
+      tabindex="-1"
+      hidden
+    >
+      <h2 id="agendaTitle">Tagesordnung</h2>
+      <p id="agendaMeeting" class="agenda-meeting"></p>
+      <p id="agendaNotice"></p>
+
+      <!-- Die Nummern stehen im Text, weil es auch Unterpunkte gibt -->
+      <ul id="agendaList" class="agenda-list" role="list"></ul>
+
+      <p id="agendaUpdated" class="agenda-updated"></p>
+      <a
+        id="agendaSource"
+        class="next-meeting-link"
+        target="_blank"
+        rel="noopener"
+        data-ui-text="agenda.sourceLink"
+        hidden
+      >
+        Original im Ratsinformationssystem
+      </a>
+    </section>
+
     <section
       class="explanation"
       aria-labelledby="room-notes-title"
@@ -637,6 +672,10 @@
 
   <script
     src="assets/js/meetings.js"
+    defer
+  ></script>
+  <script
+    src="assets/js/agenda.js"
     defer
   ></script>
   <script

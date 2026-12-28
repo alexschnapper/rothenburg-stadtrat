@@ -1,0 +1,140 @@
+import AxeBuilder from "@axe-core/playwright";
+import { expect, test } from "@playwright/test";
+
+// Feste Beispieldaten, damit neue Tagesordnungen die Tests nicht brechen.
+const agenda = {
+  meeting: { date: "2027-01-28", time: "19:00", location: "Rathaus" },
+  exportedAt: "2027-01-22",
+  sourceUrl: "https://ratsinfo.rothenburg.de/tops/?__=abc",
+  items: [
+    { number: "1", title: "Genehmigung", reference: null, proposal: null },
+    {
+      number: "2",
+      title: "Antrag des VZV Westmittelfranken/Nordschwaben auf Erhöhung",
+      reference: "VL-1/2027",
+      proposal: {
+        kind: "Beschlussvorlage",
+        department: "Kämmerei",
+        background: ["Erster Absatz.", "Zweiter Absatz."],
+        costs: [],
+        decision: ["Der Stadtrat stimmt zu."]
+      }
+    },
+    { number: "2.1", title: "Unterpunkt", reference: null, proposal: null }
+  ]
+};
+
+async function open(page, now = "2027-01-25T12:00:00Z") {
+  await page.clock.install({ time: new Date(now) });
+  await page.route("**/data/agenda.json", (route) =>
+    route.fulfill({ json: agenda })
+  );
+  await page.route("**/data/meetings.json", (route) =>
+    route.fulfill({
+      json: {
+        updatedAt: "2027-01-25T03:17:00Z",
+        meetings: ["2027-01-28", "2027-02-18"].map((date) => ({
+          id: date,
+          type: "council",
+          title: "Stadtrat",
+          start: `${date}T18:00:00Z`,
+          end: `${date}T21:00:00Z`,
+          location: "Rathaus",
+          agendaUrl: null
+        }))
+      }
+    })
+  );
+  await page.goto("/");
+  await expect(page.locator("#agenda")).toBeVisible();
+}
+
+test.describe("Tagesordnung", () => {
+  for (const [name, now, title, notice, isToday] of [
+    ["vor der Sitzung", "2027-01-27T22:59:00Z", "Nächste Sitzung", "kann anders entscheiden", false],
+    ["am Sitzungstag", "2027-01-27T23:01:00Z", "Heute im Stadtrat", "kann anders entscheiden", true],
+    ["nach der Sitzung", "2027-01-28T23:01:00Z", "Letzte Sitzung", "steht hier nicht", false]
+  ]) {
+    test(`ist ${name} richtig beschriftet`, async ({ page }) => {
+      await open(page, now);
+
+      await expect(page.locator("#agendaTitle")).toContainText(title);
+      await expect(page.locator("#agendaNotice")).toContainText(notice);
+      await expect(page.locator("#agendaMeeting")).toContainText(
+        "Donnerstag, 28. Januar 2027"
+      );
+      await expect(page.locator(".agenda-today")).toHaveCount(
+        isToday ? 1 : 0
+      );
+    });
+  }
+
+  test("klappt Vorlagen per Tastatur auf", async ({ page }) => {
+    await open(page);
+
+    await expect(page.locator(".agenda-item")).toHaveCount(3);
+    await expect(page.locator("#agenda details")).toHaveCount(1);
+
+    const decision = page.getByText("Der Stadtrat stimmt zu.");
+    await expect(decision).toBeHidden();
+
+    await page.locator("#agenda summary").focus();
+    await page.keyboard.press("Enter");
+
+    await expect(decision).toBeVisible();
+    await expect(page.locator("#agenda details")).toContainText(
+      "Beschlussvorlage VL-1/2027 · Kämmerei"
+    );
+    // Leere Abschnitte erscheinen nicht.
+    await expect(page.getByText("Finanzielle Auswirkungen")).toHaveCount(0);
+  });
+
+  test("ist aus dem Terminbereich erreichbar", async ({ page }) => {
+    await open(page);
+
+    await page.getByRole("link", { name: "Tagesordnung hier lesen" }).click();
+    await expect(page.locator("#agendaTitle")).toBeInViewport();
+  });
+
+  test("fehlt ohne Daten, ohne den Plan zu stören", async ({ page }) => {
+    await page.route("**/data/agenda.json", (route) =>
+      route.fulfill({ status: 500 })
+    );
+    await page.goto("/");
+
+    await expect(page.locator(".faction-area")).toHaveCount(5);
+    await expect(page.locator("#agenda")).toBeHidden();
+    await expect(page.locator("#agendaLink")).toBeHidden();
+  });
+
+  test("ist barrierearm und passt auf schmale Bildschirme", async ({
+    page
+  }) => {
+    await page.setViewportSize({ width: 320, height: 700 });
+    await open(page, "2027-01-28T12:00:00Z");
+    await page.locator("#agenda summary").click();
+
+    const { violations } = await new AxeBuilder({ page })
+      .include("#agenda")
+      .analyze();
+    expect(violations.map(({ id }) => id)).toEqual([]);
+
+    const { overflow, summaryHeight, numberHeights } = await page.evaluate(
+      () => ({
+        overflow:
+          document.documentElement.scrollWidth -
+          document.documentElement.clientWidth,
+        summaryHeight: document
+          .querySelector("#agenda summary")
+          .getBoundingClientRect().height,
+        numberHeights: [...document.querySelectorAll(".agenda-number")].map(
+          (element) => element.getClientRects().length
+        )
+      })
+    );
+
+    expect(overflow).toBeLessThanOrEqual(0);
+    expect(summaryHeight).toBeGreaterThanOrEqual(44);
+    expect(numberHeights).toEqual([1, 1, 1]);
+  });
+});

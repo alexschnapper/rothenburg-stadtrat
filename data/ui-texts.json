@@ -18,6 +18,20 @@
     "updatedLabel": "Stand",
     "sourceNotice": "Maßgeblich sind die Angaben im Ratsinformationssystem."
   },
+  "agenda": {
+    "pastTitle": "Letzte Sitzung: Tagesordnung",
+    "todayTitle": "Heute im Stadtrat: Tagesordnung",
+    "nextTitle": "Nächste Sitzung: Tagesordnung",
+    "pastLink": "Tagesordnung der letzten Sitzung lesen",
+    "nextLink": "Tagesordnung hier lesen",
+    "pastNotice": "Die Beschlussvorschläge stammen aus der Zeit vor der Sitzung. Wie der Stadtrat entschieden hat, steht hier nicht.",
+    "nextNotice": "Die Beschlussvorschläge stammen von der Verwaltung. Der Stadtrat kann anders entscheiden.",
+    "decisionLabel": "Beschlussvorschlag der Verwaltung",
+    "costsLabel": "Finanzielle Auswirkungen",
+    "backgroundLabel": "Worum geht es?",
+    "sourceNotice": "Nur öffentlicher Teil, ohne Anlagen. Maßgeblich ist das Original.",
+    "sourceLink": "Original im Ratsinformationssystem"
+  },
   "seatmap": {
     "title": "Großer Sitzungssaal",
     "summary": "24 gewählte Stadtratsmitglieder · schematische 2D-Draufsicht",

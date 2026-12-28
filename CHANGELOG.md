@@ -10,6 +10,8 @@ Die Versionsnummern folgen [Semantic Versioning](https://semver.org/lang/de/).
 ### Added
 
 - nächste Stadtratssitzung mit Datum, Ort, Countdown und Link zur Tagesordnung; frühere Sitzungen anderer Gremien stehen darunter; auf dem Desktop steht der Bereich neben der Überschrift
+- lesbare Tagesordnung unter dem Plan mit Beschlussvorschlägen, Kosten und Sachverhalt zum Aufklappen, zuerst für die Stadtratssitzung vom 26.11.2026
+- Import der Tagesordnung aus dem Sitzungspaket der Stadt (PDF)
 - täglicher Abruf der Sitzungstermine aus dem Kalender der Stadt
 
 ## [0.4.1] - 2026-12-28

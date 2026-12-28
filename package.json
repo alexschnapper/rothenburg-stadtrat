@@ -6,6 +6,7 @@
   "scripts": {
     "serve": "python3 -m http.server 8080",
     "generate:build-info": "node scripts/generate-build-info.mjs",
+    "import:agenda": "node scripts/import-agenda.mjs",
     "update:meetings": "node scripts/update-meetings.mjs",
     "validate:data": "node scripts/validate-data.mjs",
     "lint:html": "htmlhint index.html barrierefreiheit.html",
@@ -39,6 +40,7 @@
     "@axe-core/playwright": "^4.14.1",
     "@playwright/test": "^1.62.1",
     "htmlhint": "^1.9.2",
+    "pdfjs-dist": "^6.5.438",
     "vitest": "^4.1.10"
   }
 }
