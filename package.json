@@ -1,6 +1,6 @@
 {
   "name": "rothenburg-stadtrat-sitzplan",
-  "version": "0.4.1",
+  "version": "0.5.0",
   "description": "Erster funktionsfähiger Prototyp einer interaktiven 2D-Sitzordnung des Stadtrats Rothenburg ob der Tauber.",
   "main": "index.js",
   "scripts": {
