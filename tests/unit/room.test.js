@@ -259,3 +259,28 @@ test("Raumpositionen und Sitzzuordnungen stimmen überein", () => {
     `Sitzzuordnungen ohne Position: ${assignmentsWithoutPosition.join(", ")}`
   ).toEqual([]);
 });
+
+function luminance(hexColor) {
+  const [red, green, blue] = [1, 3, 5]
+    .map((start) => parseInt(hexColor.slice(start, start + 2), 16) / 255)
+    .map((value) =>
+      value <= 0.04045
+        ? value / 12.92
+        : ((value + 0.055) / 1.055) ** 2.4
+    );
+
+  return 0.2126 * red + 0.7152 * green + 0.0722 * blue;
+}
+
+test("Schrift auf Fraktionsfarben erreicht einen Kontrast von 4,5:1", () => {
+  for (const faction of factions) {
+    const [dark, light] = [faction.color, faction.textColor]
+      .map(luminance)
+      .sort((first, second) => first - second);
+
+    expect(
+      (light + 0.05) / (dark + 0.05),
+      `${faction.id}: Kontrast ist zu gering`
+    ).toBeGreaterThanOrEqual(4.5);
+  }
+});

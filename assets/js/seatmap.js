@@ -394,6 +394,30 @@ function buildOfficialAriaLabel(official) {
   return parts.join(", ");
 }
 
+/*
+ * Zweifarbiger Fokusrahmen: dunkle Linie auf weißem Grund, damit er
+ * unabhängig von Fraktions- und Tischfarbe erkennbar bleibt.
+ */
+function createFocusRing(shape, attributes) {
+  const ring = svgEl("g", {
+    class: "focus-ring",
+    "aria-hidden": "true"
+  });
+
+  ring.append(
+    svgEl(shape, {
+      ...attributes,
+      class: "focus-ring-base"
+    }),
+    svgEl(shape, {
+      ...attributes,
+      class: "focus-ring-line"
+    })
+  );
+
+  return ring;
+}
+
 function renderOfficials(officials, people) {
   const layer = document.getElementById(
     "officialsLayer"
@@ -460,6 +484,9 @@ function renderOfficials(officials, people) {
     group.append(
       hitArea,
       visibleCircle,
+      createFocusRing("circle", {
+        r: String(displayOfficial.radius + 9)
+      }),
       text,
       title
     );
@@ -1235,6 +1262,18 @@ function renderFactionAreas(factions, factionAreas) {
           height: String(segment.height),
           rx: String(segment.radius),
           fill: faction.color
+        }));
+      });
+
+      const focusOffset = 8;
+
+      area.segments.forEach((segment) => {
+        group.appendChild(createFocusRing("rect", {
+          x: String(segment.x - focusOffset),
+          y: String(segment.y - focusOffset),
+          width: String(segment.width + 2 * focusOffset),
+          height: String(segment.height + 2 * focusOffset),
+          rx: String(segment.radius + focusOffset)
         }));
       });
 

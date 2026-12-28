@@ -34,6 +34,8 @@ Die Versionsnummern folgen [Semantic Versioning](https://semver.org/lang/de/).
 ### Fixed
 
 - Schreibfehler in einem Personennamen und fehlende Angaben zum Fraktionsvorsitz
+- Fokusrahmen im Plan ist auf allen Farben und auch bei ausgewählten Fraktionen sichtbar
+- dunkleres Grün für besser lesbare Schrift im Fraktionsbereich der Grünen
 - Link zum Ratsinformationssystem in der Fraktionsdetailansicht wiederhergestellt
 - leere Überschrift im Detailbereich vor der ersten Auswahl behoben (WAVE-Bericht)
 - leere Zeile „Ausschüsse“ in der Detailansicht ausgeblendet
