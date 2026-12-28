@@ -1,44 +1,45 @@
 # Datenmodell
 
+Dieses Dokument beschreibt die Daten, mit denen die Anwendung arbeitet. Die
+Standardansicht zeigt **Fraktionsbereiche**. Das ältere sitzbasierte Format ist
+noch vorhanden, wird aber nicht mehr angezeigt.
+
+Das Zielmodell und die Migrationsschritte stehen in
+[Fraktionsbereiche im Datenmodell](faction-area-data-model.md).
+
 ## Überblick
 
-Die Anwendung trennt bewusst zwischen Personen, Sitzzuordnungen,
-Fraktionen, Officials und Raumgeometrie. 
+| Datei | Aufgabe | Status |
+|-------|---------|--------|
+| `room.json` | Raumgeometrie, ViewBox und Fraktionsbereiche | aktiv |
+| `factions.json` | Namen, Farben, Mitgliederzahl und Info-Link der Fraktionen | aktiv |
+| `officials.json` | Stadtspitze, Verwaltung und Gäste einschließlich Position | aktiv |
+| `ui-texts.json` | Texte und Beschriftungen der Benutzeroberfläche | aktiv |
+| `people.json` | Stammdaten der Personen | geladen; Ratsmitglieder derzeit nicht angezeigt |
+| `council-seats.json` | Zuordnung Person ↔ Sitz ↔ Fraktion | geladen; Übergangsformat |
+| `persons.json` | früheres Personenformat | Altbestand, wird nicht geladen |
 
-Dieses Dokument beschreibt das logische Datenmodell.
-
-Es dokumentiert sowohl den aktuellen Stand als auch bereits
-beschlossene Zielstrukturen zukünftiger Versionen.
-
-Die beschlossene Zielstruktur für eine Darstellung nach Fraktionsbereichen
-ist in [Fraktionsbereiche im Datenmodell](faction-area-data-model.md)
-dokumentiert. Bis zu ihrer Implementierung beschreibt der folgende Abschnitt
-weiterhin das produktive sitzbasierte Modell.
-
-| Datei | Aufgabe |
-|-------|----------|
-| `factions.json` | Fraktionen und Farben |
-| `persons.json` | Stammdaten der Personen |
-| `council-seats.json` | Zuordnung Person ↔ Sitz ↔ Fraktion |
-| `officials.json` | Stadtspitze, Verwaltung und Gäste |
-| `room.json` | Räumliche Anordnung des Sitzungssaals |
-| `ui-texts.json` | Zentrale redaktionelle Texte und Beschriftungen der Benutzeroberfläche |
+Enthält `room.json` das Feld `factionAreas`, zeichnet die Anwendung die
+Fraktionsbereiche. Andernfalls verwendet sie `seatPositions` zusammen mit
+`council-seats.json`.
 
 ## Beziehungen der Datenquellen
 
-Das folgende Diagramm zeigt, wie die verschiedenen Datenquellen
-miteinander verbunden sind.
-
 ```mermaid
 classDiagram
-    class Person {
+    class Room {
+        +Metadata metadata
+        +ViewBox viewBox
+        +FactionArea[] factionAreas
+        +SeatRows seatRows
+        +SeatPosition[] seatPositions
+    }
+
+    class FactionArea {
         +String id
-        +String name
-        +String|null partyId
-        +String photo
-        +String profileUrl
-        +String email
-        +String phone
+        +String factionId
+        +Number order
+        +Segment[] segments
     }
 
     class Faction {
@@ -47,7 +48,18 @@ classDiagram
         +String shortName
         +String color
         +String textColor
+        +String informationUrl
         +Number seats
+    }
+
+    class Person {
+        +String id
+        +String name
+        +String|null partyId
+        +String photo
+        +String profileUrl
+        +String email
+        +String phone
     }
 
     class CouncilSeat {
@@ -68,30 +80,9 @@ classDiagram
         +String office
         +String type
         +String[] roles
-    }
-
-    class Room {
-        +Metadata metadata
-        +ViewBox viewBox
-        +SeatRows seatRows
-        +SeatPosition[] seatPositions
-    }
-
-    class Metadata {
-        +String id
-        +String name
-        +Number version
-    }
-
-    class ViewBox {
-        +Number width
-        +Number height
-    }
-
-    class SeatRows {
-        +Number left
-        +Number bottom
-        +Number right
+        +Number x
+        +Number y
+        +Number radius
     }
 
     class SeatPosition {
@@ -100,117 +91,104 @@ classDiagram
         +Number y
     }
 
-    Person "1" <-- "0..*" CouncilSeat : personId
+    Room *-- FactionArea
+    Room *-- SeatPosition : Übergangsformat
+    Faction "1" <-- "0..*" FactionArea : factionId
     Faction "1" <-- "0..*" CouncilSeat : factionId
+    Person "1" <-- "0..*" CouncilSeat : personId
     Person "0..1" <-- "0..*" Official : personId
-
-    Room *-- Metadata
-    Room *-- ViewBox
-    Room *-- SeatRows
-    Room *-- "24" SeatPosition : seatPositions
-
     SeatPosition "1" .. "1" CouncilSeat : gemeinsame Sitzkennung
-    Room ..> Official : geplante Platzkonfiguration
 ```
 
-## Vereinfachtes UML-Datenmodell
+## room.json
 
-> Die Sitzpositionen der 24 gewählten Mitglieder werden bereits aus
-> `room.json` geladen. Die Positionen der Officials, die Tischgeometrie
-> und der zentrale Informationsbildschirm werden in späteren Schritten
-> ebenfalls in die Raumkonfiguration überführt.
+`room.json` beschreibt ausschließlich die räumliche Konfiguration. Personen
+und politische Stammdaten werden hier nicht gespeichert.
 
-```mermaid
-classDiagram
-    class Person {
-        +String id
-        +String name
-        +String|null partyId
-        +String photo
-        +String profileUrl
-        +String email
-        +String phone
-    }
+### Metadaten und ViewBox
 
-    class Faction {
-        +String id
-        +String name
-        +String shortName
-        +String color
-        +String textColor
-        +Number seats
-    }
+`schemaVersion: 2` kennzeichnet das Format mit Fraktionsbereichen. Die ViewBox
+definiert das Koordinatensystem der SVG-Darstellung.
 
-    class CouncilSeat {
-        +String id
-        +String seat
-        +String personId
-        +String factionId
-        +String office
-        +String[] roles
-        +String[] committees
-    }
-
-    class Official {
-        +String id
-        +String seat
-        +String|null personId
-        +String shortLabel
-        +String office
-        +String type
-        +String[] roles
-    }
-
-    class Room {
-        +Metadata metadata
-        +ViewBox viewBox
-        +SeatRows seatRows
-    }
-
-    class Metadata {
-        +String id
-        +String name
-        +Number version
-    }
-
-    class ViewBox {
-        +Number width
-        +Number height
-    }
-
-    Person "1" <-- "0..*" CouncilSeat : personId
-    Faction "1" <-- "0..*" CouncilSeat : factionId
-    Person "0..1" <-- "0..*" Official : personId
-
-    Room *-- Metadata
-    Room *-- ViewBox
-    Room ..> CouncilSeat : definiert Positionen
-    Room ..> Official : definiert Plätze
+```json
+{
+  "metadata": {
+    "id": "rothenburg-grosser-sitzungssaal",
+    "name": "Großer Sitzungssaal",
+    "version": 1,
+    "schemaVersion": 2
+  },
+  "viewBox": {
+    "width": 1040,
+    "height": 920
+  }
+}
 ```
+
+### Fraktionsbereiche
+
+Jeder Eintrag in `factionAreas` verweist über `factionId` auf eine Fraktion und
+besteht aus mindestens einem abgerundeten Segment. `order` legt die
+Reihenfolge bei der Tastaturbedienung fest.
+
+```json
+{
+  "id": "faction-area-csu",
+  "factionId": "csu",
+  "order": 1,
+  "segments": [
+    { "x": 151, "y": 177, "width": 68, "height": 310, "radius": 24 }
+  ]
+}
+```
+
+### Sitzreihen und Sitzpositionen (Übergangsformat)
+
+`seatRows` und `seatPositions` beschreiben die 24 Einzelsitze der früheren
+Ansicht. Die Unit-Tests prüfen diese Daten weiterhin, bis sie entfernt werden.
+
+```json
+{
+  "seat": "L01",
+  "x": 185,
+  "y": 190
+}
+```
+
+### Noch nicht ausgelagert
+
+Die Tischgeometrie und der zentrale Bildschirm stehen fest in `index.html`,
+die Positionen der Stadtspitze in `officials.json`. Sie sollen später ebenfalls
+nach `room.json` verschoben werden.
 
 ## factions.json
 
-Beschreibt ausschließlich Fraktionen. Enthält beispielsweise:
+Beschreibt ausschließlich Fraktionen, keine Personen:
 
-- Name
-- Kurzname
-- Farben
-- Anzahl der Sitze
+- Name und Kurzname
+- Hintergrund- und Textfarbe
+- Mitgliederzahl (`seats`)
+- Link zum Ratsinformationssystem (`informationUrl`)
+- optional zugehörige Parteien (`partyIds`)
 
-Enthält keine Personen.
+## people.json
 
-## persons.json
+Beschreibt Personen unabhängig von Sitz, Fraktion und Raum.
 
-Beschreibt Personen unabhängig von ihrer Sitzposition.
-Enthält keine Koordinaten des Sitzungssaals.
+| Feld | Typ | Beschreibung |
+|---|---|---|
+| `id` | String | Eindeutige technische ID |
+| `name` | String | Anzeigename |
+| `partyId` | String oder null | Optionale Parteizugehörigkeit |
+| `photo` | String | Relativer Pfad zum Bild |
+| `profileUrl` | String | Öffentliche Profiladresse |
+| `email` | String | Öffentliche Kontaktadresse |
+| `phone` | String | Öffentliche Telefonnummer |
 
-## council-seats.json
+## council-seats.json (Übergangsformat)
 
-`council-seats.json` ordnet Personen einer Sitzkennung und einer Fraktion zu.
-
-Die Datei enthält keine geometrischen Informationen. Die Position eines Sitzes wird separat über dieselbe Sitzkennung in `room.json` definiert.
-
-Beispiel:
+Ordnet Personen einer Sitzkennung und einer Fraktion zu. Im Zielmodell ersetzt
+`council-members.json` diese Datei; sie existiert noch nicht.
 
 ```json
 {
@@ -224,166 +202,58 @@ Beispiel:
   ],
   "committees": []
 }
+```
 
 ## officials.json
 
-Beschreibt Plätze der Stadtspitze, Verwaltung und Gäste.
-Derzeit enthält die Datei zusätzlich Positionsinformationen.
-Diese werden künftig nach `room.json` verschoben.
-
-## room.json
-
-`room.json` beschreibt ausschließlich die räumliche Konfiguration des Sitzungssaals.
-
-Die Datei enthält derzeit:
-
-- Metadaten des Raums
-- die SVG-ViewBox
-- die Anzahl der Sitze je Sitzreihe
-- die konkreten SVG-Positionen der 24 Stadtratssitze
-
-Personenbezogene Informationen und politische Zuordnungen werden hier bewusst nicht gespeichert.
-
-### Metadaten
-
-```json
-{
-  "metadata": {
-    "id": "rothenburg-grosser-sitzungssaal",
-    "name": "Großer Sitzungssaal",
-    "version": 1
-  }
-}```
-
-### SVG-ViewBox
-
-Die ViewBox definiert das Koordinatensystem der SVG-Darstellung:
-
-```json
-{
-  "viewBox": {
-    "width": 1040,
-    "height": 760
-  }
-}```
-
-### Sitzreihen
-
-`seatRows` dokumentiert die Anzahl der Plätze in den drei Sitzreihen:
-
-```json
-{
-  "seatRows": {
-    "left": {
-      "count": 10
-    },
-    "bottom": {
-      "count": 5
-    },
-    "right": {
-      "count": 9
-    }
-  }
-}
-```
-Die Summe der Sitzreihen ergibt 24 Stadtratssitze.
-
-### Sitzpositionen
-
-Die konkreten Positionen der Stadtratssitze werden im Feld seatPositions definiert.
-
-Jeder Eintrag verbindet eine Sitzkennung mit einer SVG-Position:
-
-```json
-{
-  "seat": "L01",
-  "x": 185,
-  "y": 190
-}
-```
-Die Sitzkennung verweist auf den entsprechenden Eintrag in `council-seats.json`.
-
-Dadurch bleiben die Verantwortlichkeiten getrennt:
-
-* `room.json` definiert, wo sich ein Sitz befindet.
-* `council-seats.json` definiert, welche Person und Fraktion diesem Sitz zugeordnet sind.
-* `people.json` enthält die personenbezogenen Stammdaten.
-* `factions.json` enthält Fraktionsnamen und Darstellungsfarben.
-
-Die Anwendung lädt `room.json` beim Start und verwendet `seatPositions` für die Positionierung der 24 interaktiven Sitze.
-
-
-## Gemeinsame Personenfelder
+Beschreibt die Plätze der Stadtspitze, der Verwaltung und der Gäste.
 
 | Feld | Typ | Beschreibung |
 |---|---|---|
 | `id` | String | Eindeutige technische ID |
-| `seat` | String | Eindeutige Sitzkennung |
-| `name` | String | Anzeigename; darf bei wechselnden Plätzen leer sein |
-| `office` | String | Amt oder besondere Funktion |
-| `faction` | String oder null | Fraktions-ID |
-| `party` | String oder null | Optionale Parteizugehörigkeit |
-| `roles` | Array | Weitere Rollen |
-| `committees` | Array | Ausschüsse oder Gremien |
-| `photo` | String | Relativer Pfad zum Bild |
-| `profileUrl` | String | Öffentliche Profiladresse |
-| `email` | String | Öffentliche Kontaktadresse |
-| `phone` | String | Öffentliche Telefonnummer |
-
-## Officials-spezifische Felder
-
-| Feld | Typ | Beschreibung |
-|---|---|---|
-| `type` | String | Art des Platzes |
+| `seat` | String | Eindeutige Platzkennung |
+| `personId` | String oder null | Verweis auf `people.json` |
 | `shortLabel` | String | Kürzel im Sitzplan |
-| `x` | Number | Horizontale SVG-Position |
-| `y` | Number | Vertikale SVG-Position |
+| `office` | String | Amt oder Funktion |
+| `type` | String | `administration`, `mayor`, `lord-mayor` oder `guest` |
+| `roles` | Array | Weitere Rollen |
+| `x`, `y` | Number | SVG-Position |
 | `radius` | Number | Radius des sichtbaren Kreises |
-
-> Hinweis:
-> Diese Felder dienen derzeit der Darstellung.
-> Im Rahmen der Raumkonfiguration (room.json) werden sie künftig
-> aus officials.json ausgelagert.
 
 ## ui-texts.json
 
-`ui-texts.json` enthält zentrale redaktionelle Texte und
-Beschriftungen der Benutzeroberfläche.
-
-Die Datei ist nach Oberflächenbereichen gegliedert:
+Enthält die redaktionellen Texte, gegliedert nach Oberflächenbereichen:
 
 - `page` für Seitentitel und Einführung
 - `seatmap` für den Sitzplan und seine Bedienung
 - `display` für den zentralen Informationsbildschirm
 - `details` für den Informationsbereich
 - `categories` für Bezeichnungen der Official-Typen
-- `errors` für verständliche Fehlermeldungen
+- `legend` für die Fraktionslegende
+- `audience` für den Besucherbereich
+- `explanation` für die Hinweise unter dem Plan
+- `footer` für Version, Build und Repository-Link
+- `errors` für Fehlermeldungen
 
 Beispiel:
 
 ```json
 {
   "display": {
-    "defaultHint": "Bitte einen Sitz auswählen",
+    "defaultHint": "Bitte einen Fraktionsbereich auswählen",
     "mobileSelectionHint": "Details unterhalb des Sitzplans"
   }
 }
 ```
 
-Die Datei enthält ausschließlich Texte. Raumpositionen, Farben,
-Personendaten und Sitzzuordnungen gehören weiterhin in ihre jeweiligen
-Datenquellen.
-
-Die zentrale Verwaltung bereitet eine spätere Wiederverwendung für
-andere kommunale Gremien vor. Eine vollständige Mehrsprachigkeit oder
-ein Sprachumschalter sind derzeit nicht Bestandteil des Datenmodells.
-```
+Raumpositionen, Farben und Personendaten gehören in ihre jeweiligen
+Datenquellen. Mehrsprachigkeit ist derzeit nicht vorgesehen.
 
 ## Konventionen
 
 - Leere Texte werden als `""` gespeichert.
 - Nicht vorhandene Zuordnungen werden als `null` gespeichert.
 - Listen sind immer Arrays.
-- IDs und Sitzkennungen müssen eindeutig sein.
-- Sitzkennungen müssen zwischen `room.json` und `council-seats.json` übereinstimmen.
-- Jede Sitzzuordnung benötigt genau eine räumliche Sitzposition.
+- IDs, Sitz- und Platzkennungen müssen eindeutig sein.
+- Solange das Übergangsformat besteht, müssen die Sitzkennungen in `room.json`
+  und `council-seats.json` übereinstimmen.

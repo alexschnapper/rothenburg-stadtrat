@@ -47,7 +47,7 @@ Entities are joined by ID at runtime:
 
 The project is mid-migration from individual seats to faction areas. If `room.factionAreas` exists, `renderFactionAreas` runs; otherwise the legacy `renderCouncilSeats` path uses `seatPositions` and `council-seats.json`. The live data uses faction areas, so the seat path is currently not displayed, but unit tests still enforce the legacy data's consistency (24 seats, matching IDs, no overlaps). `docs/faction-area-data-model.md` describes the target and migration steps; its `council-members.json` does not exist yet.
 
-`persons.json` is a legacy file the app does **not** load; `people.json` is the live one. Some docs (`docs/data-model.md`, `CONTRIBUTING.md`) still say `persons.json`. `validate:data` only checks `persons.json`, and it logs missing fields without a non-zero exit code, so a pass says nothing about the live data. The unit tests are the real data validation.
+`persons.json` is a legacy file the app does **not** load; `people.json` is the live one. `validate:data` only checks `persons.json`, and it logs missing fields without a non-zero exit code, so a pass says nothing about the live data. The unit tests are the real data validation.
 
 Data conventions: empty text is `""`, missing references are `null`, lists are always arrays.
 

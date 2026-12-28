@@ -4,6 +4,11 @@ Status: Architekturentscheidung für Issue #58
 Übergeordnet: #56  
 Visuelles Konzept: #57
 
+> **Umsetzungsstand:** `room.json` enthält `factionAreas` und
+> `schemaVersion: 2`, und die Anwendung zeigt die Fraktionsbereiche an.
+> `council-members.json` existiert noch nicht. Bis dahin stammt die
+> Mitgliederzahl aus `factions.json`, und das Übergangsformat bleibt erhalten.
+
 ## Entscheidung
 
 Die Raumkonfiguration beschreibt künftig Fraktionsbereiche statt einzelner
@@ -27,7 +32,7 @@ Zielmodell.
 | --- | --- | --- |
 | `room.json` | ViewBox, Fraktionsbereiche und weitere Raumgeometrie | Personen, Mitgliederzahl, politische Stammdaten |
 | `factions.json` | Name, Kurzname und Darstellungsfarben einer Fraktion | Personen und Raumkoordinaten |
-| `persons.json` | Wiederverwendbare personenbezogene Stammdaten | Fraktionsbereich und Raumkoordinaten |
+| `people.json` | Wiederverwendbare personenbezogene Stammdaten | Fraktionsbereich und Raumkoordinaten |
 | `council-members.json` | Mitgliedschaft einer Person im Rat, Fraktion, Rollen und Sortierung | Sitzkennung und Raumkoordinaten |
 | `officials.json` | Stadtspitze, Verwaltung, Gäste und deren Funktionen | Fraktionsbereiche |
 | `ui-texts.json` | Redaktionelle Texte der Benutzeroberfläche | Raum- und Mitgliedsdaten |
@@ -171,7 +176,7 @@ Für das Version-2-Format gelten mindestens folgende Regeln:
 6. Der Radius ist nicht negativ und geometrisch zulässig.
 7. Eine gesetzte `factionId` existiert in `factions.json`.
 8. Bei `factionId: null` ist ein nichtleeres `label` vorhanden.
-9. Jede `personId` in `council-members.json` existiert in `persons.json`.
+9. Jede `personId` in `council-members.json` existiert in `people.json`.
 10. Eine Person kommt in derselben Ratszusammensetzung höchstens einmal vor.
 11. Eine gesetzte Mitglieds-`factionId` besitzt genau einen sichtbaren Bereich.
 12. Fraktionslose Mitglieder besitzen einen Bereich mit `factionId: null`.
@@ -207,4 +212,5 @@ ergänzt werden, ist aber keine Voraussetzung für die erste Umsetzung.
 - Mitgliederlisten und persönliche Details bleiben möglich.
 - Abwesenheiten oder sitzungsspezifische Besetzungen sind noch nicht Teil
   dieses Modells; sie werden im späteren Multi-Council-Issue #61 behandelt.
-- Die produktiven JSON-Dateien werden in diesem Issue noch nicht migriert.
+- Die Migration der produktiven JSON-Dateien erfolgt schrittweise; siehe
+  Umsetzungsstand oben.

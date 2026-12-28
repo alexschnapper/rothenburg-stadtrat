@@ -68,13 +68,15 @@ npm run test:all
 
 Dieser Befehl führt nacheinander aus:
 
-1. Validierung der Personendaten
+1. HTML-Prüfung mit HTMLHint
 2. Unit-Tests mit Vitest
 3. Browser-Tests mit Playwright
 
+Die CI führt zusätzlich `npm run validate:data` aus.
+
 ### Einzelne Prüfungen ausführen
 
-Personendaten validieren:
+Personendaten im alten Format validieren:
 
 ```bash
 npm run validate:data
@@ -150,34 +152,32 @@ Für Feature- und Fix-Branches wird derzeit bevorzugt `Squash and merge` verwend
 
 ## Datenänderungen
 
-Bei Änderungen an `data/persons.json` müssen:
+Das [Datenmodell](docs/data-model.md) beschreibt alle Dateien und Felder.
+Bei Änderungen unter `data/` gilt:
 
-- alle Pflichtfelder vorhanden sein,
-- Sitz-IDs eindeutig bleiben,
-- Personen-IDs eindeutig bleiben,
-- nur bekannte Fraktionswerte verwendet werden,
-- Listenfelder als Arrays definiert sein,
-- `npm run validate:data` erfolgreich sein.
+- IDs, Sitz- und Platzkennungen bleiben eindeutig.
+- Verweise wie `personId` und `factionId` zeigen auf vorhandene Einträge.
+- Alle Felder sind vorhanden; leere Texte sind `""`, fehlende Zuordnungen `null`.
+- Listenfelder sind Arrays.
+- `npm test` ist erfolgreich.
 
-Ein Personeneintrag besitzt grundsätzlich folgende Struktur:
+Ein Eintrag in `data/people.json` besitzt folgende Struktur:
 
 ```json
 {
   "id": "person-l01",
   "name": "Vorname Nachname",
-  "faction": "csu",
-  "seat": "L01",
-  "office": "",
-  "roles": [
-    "Stadtratsmitglied"
-  ],
-  "committees": [],
+  "partyId": null,
   "photo": "",
-  "profileUrl": "https://ratsinfo.rothenburg.de/..."
+  "profileUrl": "",
+  "email": "",
+  "phone": ""
 }
 ```
 
-Optionale Inhalte können leer bleiben, die Felder selbst sollten jedoch vorhanden sein.
+`data/persons.json` ist ein Altbestand, den die Anwendung nicht lädt.
+`npm run validate:data` prüft derzeit nur diese Datei. Maßgeblich für die
+aktiven Daten sind deshalb die Unit-Tests.
 
 ## Responsive Änderungen
 
@@ -195,7 +195,7 @@ Desktop
 Dabei ist insbesondere zu prüfen:
 
 - keine horizontale Seitenüberbreite,
-- alle Sitze bleiben erreichbar,
+- alle Fraktionsbereiche und Funktionsplätze bleiben erreichbar,
 - Touch-Ziele funktionieren,
 - Texte werden nicht abgeschnitten,
 - Hoch- und Querformat bleiben nutzbar.
@@ -220,6 +220,7 @@ node_modules/
 playwright-report/
 test-results/
 coverage/
+data/build-info.json
 .DS_Store
 ```
 
