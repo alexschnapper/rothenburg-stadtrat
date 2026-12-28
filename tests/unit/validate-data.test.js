@@ -19,6 +19,16 @@ describe("Datenprüfung", () => {
 
   test.each([
     [
+      "doppelte Tagesordnungspunkte",
+      (data) => { data.agenda.items[1].number = "1"; },
+      "Punkt 1 ist mehrfach vorhanden"
+    ],
+    [
+      "unvollständige Vorlagen",
+      (data) => delete data.agenda.items[1].proposal.decision,
+      "Vorlage ist unvollständig"
+    ],
+    [
       "fehlende Felder",
       (data) => delete data.people[0].email,
       "email fehlt"

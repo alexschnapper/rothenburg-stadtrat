@@ -55,7 +55,8 @@ const fileNames = {
   factions: "factions.json",
   councilMembers: "council-members.json",
   officials: "officials.json",
-  room: "room.json"
+  room: "room.json",
+  agenda: "agenda.json"
 };
 
 const placeholderNames = ["test", "name ergänzen"];
@@ -68,12 +69,58 @@ function findDuplicates(values) {
   ];
 }
 
+function validateAgenda({ meeting, exportedAt, sourceUrl, items }) {
+  const errors = [];
+  const isDate = (value) => /^\d{4}-\d{2}-\d{2}$/.test(value ?? "");
+  const check = (isValid, message) => {
+    if (!isValid) {
+      errors.push(`agenda.json: ${message}`);
+    }
+  };
+
+  check(isDate(meeting?.date), "meeting.date ist ungültig");
+  check(/^\d{2}:\d{2}$/.test(meeting?.time ?? ""), "meeting.time ist ungültig");
+  check(isString(meeting?.location), "meeting.location ist ungültig");
+  check(isDate(exportedAt), "exportedAt ist ungültig");
+  check(
+    isString(sourceUrl) && sourceUrl.startsWith("https://"),
+    "sourceUrl ist ungültig"
+  );
+
+  if (!Array.isArray(items) || items.length === 0) {
+    return [...errors, "agenda.json: enthält keine Tagesordnungspunkte"];
+  }
+
+  for (const { number, title, reference, proposal } of items) {
+    check(
+      /^\d+(\.\d+)*$/.test(number ?? "") && isText(title),
+      `${number ?? "?"}: Nummer oder Titel fehlt`
+    );
+    check(
+      proposal === null ||
+        (isText(reference) &&
+          isText(proposal?.kind) &&
+          isString(proposal.department) &&
+          ["background", "costs", "decision"].every((field) =>
+            isStringList(proposal[field])
+          )),
+      `${number ?? "?"}: Vorlage ist unvollständig`
+    );
+  }
+
+  for (const number of findDuplicates(items.map((item) => item.number))) {
+    errors.push(`agenda.json: Punkt ${number} ist mehrfach vorhanden`);
+  }
+
+  return errors;
+}
+
 /**
  * Prüft die von der Anwendung geladenen Daten.
  * Fehler machen die Daten ungültig, Warnungen nennen offene Angaben.
  */
 export function validateData(data) {
-  const errors = [];
+  const errors = validateAgenda(data.agenda);
   const warnings = [];
 
   for (const [key, schema] of Object.entries(schemas)) {

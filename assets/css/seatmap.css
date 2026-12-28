@@ -791,6 +791,144 @@ dl div[hidden] {
 
 /* Erläuterungen */
 
+/* Tagesordnung */
+
+.agenda {
+  margin-top: 24px;
+  padding: 24px 28px;
+  line-height: 1.55;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+}
+
+.agenda[hidden],
+.agenda [hidden] {
+  display: none;
+}
+
+.agenda-today {
+  border: 3px solid var(--wood);
+}
+
+.agenda h2,
+.agenda p {
+  margin: 0;
+}
+
+.agenda .agenda-meeting {
+  margin-bottom: 8px;
+  font-weight: 750;
+}
+
+.agenda-list {
+  margin: 16px 0;
+  padding: 0;
+  list-style: none;
+}
+
+.agenda-item {
+  border-top: 1px solid var(--line);
+}
+
+.agenda-item:last-child {
+  border-bottom: 1px solid var(--line);
+}
+
+.agenda-item > .agenda-title,
+.agenda-item summary {
+  display: flex;
+  padding: 12px 0;
+}
+
+.agenda-subitem {
+  margin-left: 24px;
+}
+
+.agenda-title {
+  flex: 1;
+  gap: 8px;
+  display: flex;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+.agenda-number {
+  flex: none;
+  min-width: 2.4em;
+  white-space: nowrap;
+}
+
+.agenda-item summary {
+  gap: 12px;
+  cursor: pointer;
+  list-style: none;
+}
+
+.agenda-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.agenda-item summary::after {
+  flex: none;
+  width: 0.6em;
+  height: 0.6em;
+  margin: 0.35em 0.3em 0 0;
+  border: solid var(--ink);
+  border-width: 0 2.5px 2.5px 0;
+  content: "";
+  transform: rotate(45deg);
+}
+
+.agenda-item details[open] summary::after {
+  margin-top: 0.65em;
+  transform: rotate(225deg);
+}
+
+.agenda-item summary:hover .agenda-title {
+  text-decoration: underline;
+}
+
+.agenda-item summary:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+}
+
+.agenda-part {
+  max-width: 850px;
+  margin: 0 0 14px 2.9em;
+}
+
+.agenda .agenda-part p + p {
+  margin-top: 8px;
+}
+
+.agenda .agenda-part .agenda-label + p {
+  margin-top: 2px;
+}
+
+.agenda-label {
+  font-weight: 750;
+}
+
+.agenda-decision {
+  padding: 10px 14px;
+  background: #f2eee7;
+  border-left: 4px solid var(--wood);
+}
+
+.agenda .agenda-source {
+  margin-left: 2.9rem;
+  padding-bottom: 14px;
+  font-size: 0.875rem;
+  color: var(--muted);
+}
+
+.agenda-updated {
+  font-size: 0.875rem;
+  color: var(--muted);
+}
+
 .explanation {
   margin-top: 16px;
 }
@@ -1180,6 +1318,28 @@ code {
 
   .legend-short {
     display: inline;
+  }
+
+  .agenda {
+    margin-right: 18px;
+    margin-left: 18px;
+    padding: 18px 16px;
+  }
+
+  .agenda-number {
+    min-width: 2em;
+  }
+
+  .agenda-subitem {
+    margin-left: 12px;
+  }
+
+  .agenda-part {
+    margin-left: 0;
+  }
+
+  .agenda .agenda-source {
+    margin-left: 0;
   }
 
   .explanation {

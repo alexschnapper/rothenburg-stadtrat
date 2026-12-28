@@ -225,6 +225,36 @@ versioniert. Fehlt sie, bleibt der Terminbereich ausgeblendet.
 `type` ist `council` für den Stadtrat und sonst `other`. Zeiten stehen in UTC,
 die Anzeige rechnet sie in `Europe/Berlin` um. `agendaUrl` kann `null` sein.
 
+## agenda.json
+
+Tagesordnung einer Stadtratssitzung, erzeugt von `scripts/import-agenda.mjs` aus
+dem Sitzungspaket. Die Datei ist versioniert und enthält immer nur eine Sitzung.
+
+```json
+{
+  "meeting": { "date": "2026-11-26", "time": "19:00", "location": "Rathaus, Sitzungssaal" },
+  "exportedAt": "2026-11-20",
+  "sourceUrl": "https://ratsinfo.rothenburg.de/tops/?__=…",
+  "items": [
+    {
+      "number": "11",
+      "title": "Christbaumsammlung - kostenloser Abholservice",
+      "reference": "VL-257/2026",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Tiefbau Verwaltung",
+        "background": ["…"],
+        "costs": ["…"],
+        "decision": ["…"]
+      }
+    }
+  ]
+}
+```
+
+Jeder Listeneintrag ist ein Absatz im Originaltext. `decision` ist der Vorschlag
+der Verwaltung, nicht das Ergebnis. Punkte ohne Vorlage haben `proposal: null`.
+
 ## ui-texts.json
 
 Enthält die redaktionellen Texte, gegliedert nach Oberflächenbereichen:

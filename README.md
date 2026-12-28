@@ -43,6 +43,7 @@ Als Referenz dient der Sitzungssaal des Stadtrats Rothenburg ob der Tauber.
 - Tablet und Smartphone: vollständige Details unterhalb des Plans
 - große Knöpfe für Fraktionen und Stadtspitze unter dem Plan als Alternative zu den Flächen im Plan
 - nächste Stadtratssitzung mit Countdown und Link zur Tagesordnung
+- lesbare Tagesordnung mit Beschlussvorschlägen zum Aufklappen
 - Bedienung per Maus, Touch und Tastatur (Enter, Leertaste, Escape)
 - Screenreader-Semantik für Auswahl und Detailaktualisierung
 - automatisierte Tests für Desktop, Android und iPhone, siehe [Tests](#tests)
@@ -68,13 +69,14 @@ index.html                  Seite mit SVG-Grundgerüst
 barrierefreiheit.html       Informationen zur Barrierefreiheit
 assets/
 ├── css/seatmap.css
-└── js/                     seatmap.js (Plan) und meetings.js (Termine)
+└── js/                     seatmap.js (Plan), meetings.js (Termine), agenda.js (Tagesordnung)
 data/
 ├── room.json               Raumgeometrie und Fraktionsbereiche
 ├── factions.json           Fraktionen
 ├── people.json             Personen
 ├── council-members.json    Zuordnung von Personen und Fraktionen
 ├── officials.json          Stadtspitze, Verwaltung und Gäste
+├── agenda.json             Tagesordnung, aus dem Sitzungspaket erzeugt
 └── ui-texts.json           Texte der Oberfläche
 docs/                       Konzepte und Datenmodell
 scripts/                    Datenprüfung, Sitzungstermine und Buildinformationen
@@ -123,6 +125,25 @@ npm run update:meetings
 GitHub schaltet geplante Abrufe in öffentlichen Repositories nach 60 Tagen ohne
 Aktivität ab. Sie lassen sich unter **Actions** wieder einschalten.
 
+### Tagesordnung
+
+Die Tagesordnung wird vor jeder Stadtratssitzung von Hand aktualisiert, weil das
+Ratsinformationssystem automatische Abrufe dieser Seiten ablehnt:
+
+1. Im Ratsinformationssystem die Sitzung öffnen und „Gesamtes Sitzungspaket“
+   als PDF herunterladen.
+2. Import starten, die Adresse der Tagesordnung mit angeben:
+
+   ```bash
+   npm run import:agenda -- Sitzungspaket.pdf --source-url "https://ratsinfo.rothenburg.de/tops/?__=…"
+   ```
+
+3. `data/agenda.json` durchlesen. Das Skript meldet mögliche Anschriften. Private
+   Angaben lassen sich mit `--remove-address "Straße 1, 12345 Ort"` entfernen.
+
+Übernommen werden nur der öffentliche Teil und die Texte öffentlicher Vorlagen,
+keine Anlagen. Das PDF selbst gehört nicht ins Repository.
+
 ## Tests
 
 ```bash
@@ -165,6 +186,7 @@ npx playwright test tests/e2e/touch.spec.js
 | `tests/unit/` | Daten, UI-Texte, Raumkonfiguration, Kalenderimport und Buildinformationen |
 | `tests/e2e/seatmap.spec.js` | Auswahl, Tastatur, Layout in mehreren Breiten, Größe der Tippflächen |
 | `tests/e2e/meetings.spec.js` | nächste Sitzung, Countdown, Zeitumstellung und fehlende Termine |
+| `tests/e2e/agenda.spec.js` | Tagesordnung vor, am und nach dem Sitzungstag |
 | `tests/e2e/touch.spec.js` | Antippen, Scrollen zu den Details und zurück (nur Smartphone-Projekte) |
 | `tests/e2e/accessibility.spec.js` | automatische Prüfung mit [axe](https://github.com/dequelabs/axe-core) nach WCAG 2.2 A/AA |
 

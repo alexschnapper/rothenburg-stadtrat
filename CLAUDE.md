@@ -55,6 +55,10 @@ Data conventions: empty text is `""`, missing references are `null`, lists are a
 
 `scripts/update-meetings.mjs` turns the city's public iCal feed into the gitignored `data/meetings.json` (daily schedule and every deployment). `assets/js/meetings.js` renders the next meeting and is called from `init()`; without the file the section stays hidden. A failed scheduled fetch aborts the deployment so the published site stays; other runs reuse the published file. Do not scrape other ratsinfo pages: they reject automated requests. Preview locally with `npm run update:meetings`.
 
+### Agenda
+
+`data/agenda.json` is committed and holds one council meeting. Regenerate it with `npm run import:agenda -- <pdf> --source-url <url>` from the "Gesamtes Sitzungspaket" PDF the user downloads; never commit the PDF, and review the output for private data. `assets/js/agenda.js` renders it below the plan and labels it as past, today, or next by calendar day. Texts are the original wording and proposals, not results.
+
 ### UI texts
 
 Static markup binds to `ui-texts.json` through `data-ui-text` / `data-ui-aria-label` attributes holding a dot path; JS uses `uiText("path", "fallback")`. The text in `index.html` is a fallback, so change both. Required keys are listed in `tests/unit/ui-texts.test.js`.

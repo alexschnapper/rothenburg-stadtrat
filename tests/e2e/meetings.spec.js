@@ -63,7 +63,7 @@ test.describe("Nächste Sitzung", () => {
     );
     await expect(section).toContainText("Stand 10.01.2027");
     await expect(
-      section.getByRole("link", { name: /Tagesordnung/ })
+      section.getByRole("link", { name: /Ratsinformationssystem/ })
     ).toHaveAttribute("href", agendaUrl);
   });
 

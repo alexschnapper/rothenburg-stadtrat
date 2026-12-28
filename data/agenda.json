@@ -1,0 +1,324 @@
+{
+  "meeting": {
+    "date": "2026-11-26",
+    "time": "19:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2026-11-20",
+  "sourceUrl": "https://ratsinfo.rothenburg.de/tops/?__=UGhVM0hpd2NXNFdFcExjZeMnMIl9M2aaSpiYz705Wao",
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 29.10.2026",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Neukalkulation der Friedhofsgebühren für den Zeitraum 2027 bis 2030",
+      "reference": "VL-197/2026",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Die Friedhofsgebühren wurden letztmals zum 01.01.2023 kalkuliert und angepasst. Mit der damaligen Anpassung der Gebühren sollte der Kostendeckungsgrad der kostenrechnenden Einrichtung Friedhof weiter verbessert werden. In den letzten Stellungnahmen zu den Haushalten der Stadt hat die Rechtsaufsichtsbehörde einen Kostendeckungsgrad zwischen 77% und 79% als vertretbar angesehen. Die Rechnungsergebnisse der Jahre 2022 bis 2025 lagen zwischen 78% und 81%.",
+          "Für den Zeitraum 2027 bis 2030 wurde auf Grund der voraussichtlichen Planansätze im UA 7500 Friedhof der Gebührenbedarf neu ermittelt (siehe Anlage).",
+          "Mit Auslaufen der Verträge über die Bestattungs- und Friedhofsdienstleistungen sowie der Grünanlagenpflege in 2026 wurden diese Leistungen europaweit neu ausgeschrieben. Die Resonanz auf diese öffentliche Ausschreibung war gering (siehe VL-94/2026 der nichtöffentlichen Sitzungen vom 21.05.2026). Im Ergebnis ergab sich bei der neuen Ausschreibung der Bestattungs- und Friedhofsdienstleistungen eine Kostensteigerung von durchschnittlich 22% und bei der Grünanlagenpflege von durchschnittlich 35%. Hinzu kommt, dass in den nächsten Jahren höhere Kosten beim Bauunterhalt (z.B. Erneuerung der Wege) und inflationsbedingt bei den sonstigen Kosten zu erwarten sind.",
+          "Im Ergebnis ergibt die Neukalkulation für die Bestattungsdienstleistungen (Grabfertigung, Durchführung der Trauerfeiern usw.) und der Grabnutzungsgebühren (sonstige Friedhofsdienste, Grünanlagenpflege usw.) eine Erhöhung der bisherigen Gebührensätze.",
+          "Mit den vorgeschlagenen Gebührenanhebungen soll ein Ergebnis erwirtschaftet werden, das dazu beiträgt, weiterhin einen vertretbaren Kostendeckungsgrad sicherzustellen."
+        ],
+        "costs": [
+          "siehe Kalkulation"
+        ],
+        "decision": [
+          "Der Stadtrat nimmt die Kalkulation der Friedhofsgebühren für den Zeitraum 2027 bis 2030 zur Kenntnis und stimmt den darin enthaltenen Vorschlägen zur Festsetzung der Gebührenhöhe ab 01.01.2027 zu."
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "title": "Neufassung der Friedhofsgebührensatzung zum 01.01.2027",
+      "reference": "VL-198/2026",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Durch die Neukalkulation der Friedhofsgebühren für den Zeitraum 2027 bis 2030 (siehe VL-197/2026) und die dadurch ermittelten neuen Gebührensätze ist es notwendig, die Friedhofsgebührensatzung anzupassen. Auf den beigefügten Entwurf Satzung wird verwiesen. Es handelt sich um die Mustersatzung."
+        ],
+        "costs": [
+          "Siehe Vorlage 197/2026 und 199/2026"
+        ],
+        "decision": [
+          "Die als Anlage beigefügte Friedhofsgebührensatzung wird beschlossen."
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Zweite Änderung der Friedhofssatzung der Stadt Rothenburg ob der Tauber",
+      "reference": "VL-199/2026",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Die derzeitige Friedhofssatzung ist zum 01.01.2015 in der Fassung der 1. Änderungssatzung vom 18.05.2018 in Kraft zum 01.06.2018 getreten. Seitdem haben sich ein paar Änderungen ergeben, die noch satzungsrechtlich erfasst werden müssen. Die Änderungen und Anfügungen sind in der beigefügten Änderungssatzung rot dargestellt. Es handelt sich überwiegend um redaktionelle Anpassungen. Die Satzung soll zum 01.01.2027 in Kraft treten.",
+          "Zwei wesentliche Änderungen beziehen sich auf die Einführung einer neuen Grabart (§ 12a Rasengräbern) und die vorübergehende Aufhebung des Leichenhausbenutzungszwanges (§ 27)."
+        ],
+        "costs": [
+          "Keine."
+        ],
+        "decision": [
+          "Der Stadtrat beschließt die beigefügte zweite Änderungssatzung zur Friedhofssatzung der Stadt Rothenburg ob der Tauber."
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "title": "Städtebauförderung; Jahresanmeldung 2027",
+      "reference": "VL-230/2026",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Im Rahmen des Bund-Länder-Städtebauförderungsprogramms muss bis zum 01.12.2026 gegenüber der Regierung von Mittelfranken die Jahresanmeldung für die Jahre 2027 bis 2030 fortgeschrieben werden.",
+          "Die von der Verwaltung vorgesehenen Maßnahmen können der Anlage entnommen werden. Änderungen sollen vorbehalten bleiben."
+        ],
+        "costs": [
+          "Die auf die Stadt Rothenburg ob der Tauber entfallenden Kostenanteile sind in den Haushalt 2027 mit Finanzplanung bis 2030 einzuplanen."
+        ],
+        "decision": [
+          "Die Stadt Rothenburg ob der Tauber meldet zum Bund-Länder-Städtebauförderungsprogramm für die Jahre 2027 bis 2030 die in der Anlage zur Verwaltungsvorlage aufgeführten Vorhaben an. Änderungen bleiben vorbehalten."
+        ]
+      }
+    },
+    {
+      "number": "6",
+      "title": "Förderung der Denkmalpflege; Änderung der Förderrichtlinie der Stadt",
+      "reference": "VL-265/2026",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Die Richtlinie für die Förderung der Denkmalpflege durch die Stadt Rothenburg wurde letztmals mit Beschluss des Stadtrates vom 28.07.2016 geändert.",
+          "Auf Grund der Wertgrenzen der Geschäftsordnung und um Widersprüche zur Geschäftsordnung auszuräumen sollte eine Harmonisierung der Verwaltungsabläufe erfolgen. Hierfür ist eine Änderung der Richtlinie notwendig.",
+          "Die vorgeschlagenen Änderungen sind in der Richtlinie rot markiert."
+        ],
+        "costs": [
+          "Entfällt."
+        ],
+        "decision": [
+          "Der beigefügten Richtlinie zur Förderung der Denkmalpflege durch die Stadt Rothenburg ob der Tauber wird zugestimmt."
+        ]
+      }
+    },
+    {
+      "number": "7",
+      "title": "BayKiBiG; Fortführungsantrag des Kath. Pfarramtes St. Johannis auf Erhöhung des Gewichtungsfaktors sowie der Förderung der U3 Kinder für den integrativen Kindergarten an der Erlbacher Straße für das Kindergartenjahr 2026/2027",
+      "reference": "VL-258/2026",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Mit Schreiben vom 03.11.2026 stellt das Kath. Pfarramt St. Johannis, als Träger des Kindergartens St. Johannis, Erlbacher Straße, den Antrag auf Verlängerung des Bewilligungszeitraums bis 31.12.2027. Die Voraussetzungen für die Erfüllung einer integrativen Einrichtung sind nach wie vor gegeben.",
+          "Nachdem die formalen Voraussetzungen für die Gewährung weiterhin vorliegen und auch weiterhin ein Bedarf an der Integration behinderter oder von Behinderung bedrohter Kinder gegeben ist, schlägt die Verwaltung vor, den erhöhten Gewichtungsfaktor bis zum 31.12.2027 zu gewähren."
+        ],
+        "costs": [
+          "Im Abrechnungszeitraum 2026/2027 werden es geschätzt 8-12 Kinder aus Rothenburg mit dem erhöhten Faktor sein. Voraussichtliche Kosten ca. 50.000 €. Davon entfällt auf die Stadt ein Anteil von ca. 20.000 €."
+        ],
+        "decision": [
+          "Der Stadtrat beschließt, dem Antrag des kath. Pfarramtes auf Erhöhung des Gewichtungsfaktor, für die integrative Einrichtung Erlbacher Str. auf 4,5+x sowie die Förderung der U3 finanziell zu unterstützen. Die Gewährung der Unterstützung ist befristet auf das Kalenderjahr 2027."
+        ]
+      }
+    },
+    {
+      "number": "8",
+      "title": "BayKiBiG; Fortführungsantrag des Evang. Luth. VZV Westmittelfranken/Nordschwaben auf Erhöhung des Gewichtungsfaktors für die integrativen Einrichtungen im Kindergarten Rappelkiste für das Kindergartenjahr 2026/2027",
+      "reference": "VL-259/2026",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Mit Schreiben vom 20.10.26 stellt das Evang-Luth. VZV Westmittelfranken/Nordschwaben, als Träger des Kindergartens Rappelkiste, den Antrag auf Verlängerung des Bewilligungszeitraums bis 31.12.2027. Die Voraussetzungen für die Erfüllung einer integrativen Einrichtung sind nach wie vor gegeben.",
+          "Nachdem die formalen Voraussetzungen für die Gewährung weiterhin vorliegen und auch weiterhin ein Bedarf an der Integration behinderter oder von Behinderung bedrohter Kinder gegeben ist, schlägt die Verwaltung vor, den erhöhten Gewichtungsfaktor bis zum 31.12.2027 zu gewähren."
+        ],
+        "costs": [
+          "Im Abrechnungszeitraum 2026/2027 werden es geschätzt 3 Kinder aus Rothenburg mit dem erhöhten Faktor sein. Voraussichtliche Kosten ca. 18.200 €. Davon entfällt auf die Stadt ein Anteil von ca. 9.100 €."
+        ],
+        "decision": [
+          "Der Stadtrat beschließt, den Antrag des Evang. Luth VZV Westmittelfranken/Nordschwaben auf Erhöhung des Gewichtungsfaktor für die integrative Einrichtung Rappelkiste auf 4,5+x finanziell zu unterstützen. Die Gewährung der Unterstützung ist befristet auf das Kalenderjahr 2027."
+        ]
+      }
+    },
+    {
+      "number": "9",
+      "title": "Einstellung der Grüngutannahme an der Gothsteige",
+      "reference": "VL-255/2026",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Tiefbau Verwaltung",
+        "background": [
+          "Bei der kostenrechnenden Einrichtung Grüngut ist derzeit nur eine sehr geringe Kostendeckung von 12 % vorhanden. Mit der Stellungnahme der Rechtsaufsicht beim Landratsamt Ansbach vom 06.03.2026 zum Haushalt wurde klargestellt, dass wegen erheblicher Unterdeckung (nur 12 %) eine bessere Kostendeckung angestrebt werden sollte. Damit wird im Ergebnis von der Rechtsaufsicht entweder eine Absenkung der Kosten oder eine Anhebung der Gebühren gefordert.",
+          "Nach der vorläufigen Kalkulation (Überschlagsrechnung) betragen für 2025 die umlegbaren Kosten 247.194,17 Euro, so dass sich eine voraussichtliche Grüngutgebühr von 269,46 Euro pro Tonne ergibt. Für 2026 liegt bei der Haushaltsplanung ein Defizit in Höhe von 236.265,00 Euro vor.",
+          "Um einigermaßen kostendeckend zu arbeiten, müssten gemäß den Kalkulations-Eckdaten die Gebühren für die Grüngutanlieferung von derzeit 16,90 Euro / Tonne auf rund 300,00 Euro / Tonne erhöht werden.",
+          "Festzustellen ist, dass die kostendeckende Einrichtung Grüngut aufgrund der kommunalen Strukturen nicht wirtschaftlich darstellbar ist und diese überproportionale Gebührensteigerung den Bürgern nicht zumutbar wäre.",
+          "Gemäß Art. 61 Abs. 2 der Bayerischen Gemeindeordnung (BayGO) ist die Haushaltswirtschaft sparsam und wirtschaftlich zu planen und zu führen. Zudem müssen Aufgaben daraufhin geprüft werden, ob und in welchem Umfang sie durch nichtkommunale Stellen, insbesondere durch private Dritte oder unter Heranziehung Dritter, mindestens ebenso gut erledigt werden können.",
+          "Aufgrund der angespannten Haushaltslage wurde daher vom Bayerischen Kommunalen Prüfungsverband bereits im Prüfbericht vom 06.07.2022 auf die Möglichkeit der vollständigen Abschaffung der Grüngutentsorgung in kommunaler Regie hingewiesen:",
+          "„Wenn im Stadtgebiet oder in der näheren Umgebung private Verwerter Grünabfälle annähmen, könnte die Stadt ihre eigene Grünguterfassung einstellen und die Bürger an diese privaten Verwertungsanlagen verweisen. Da der Landkreis als öffentlich-rechtlicher Entsorgungsträger bereits durch die Biotonne eine Sammlung von Bioabfällen anbietet, sind die Anforderungen des § 20 Abs. 2 Nr. 1 KrWG erfüllt.“",
+          "Die Abgabe von Grüngut für Privathaushalte wäre in Rothenburg ob der Tauber weiterhin bei der Fa. Edelhäuser, Am Igelsbach 11-13, 91541 Rothenburg o.d.T. ab 01.01.2027 möglich. Dort wird für die Annahme von Grüngut ein marktgerechtes Entgelt erhoben, das deutlich unter den von der Stadt vorläufig kalkulierten Gebühren in Höhe von ca. 300 Euro liegen wird. Im Falle der Abschaffung der Grüngutentsorgung in kommunaler Regie werden die Grünabfälle, die bei der Stadt selbst durch die Pflege der öffentlichen Anlagen entstehen, weiterhin durch die Stadt selbst entsorgt."
+        ],
+        "costs": [
+          "Grünabfälle, die bei der Stadt selbst entstehen, wären dann kostendeckend auf die entsprechenden Haushaltsabschnitte zu verrechnen. Diese Kosten müssen künftig bei den betroffenen Unterabschnitten eingeplant werden.",
+          "Das Ergebnis des Unterabschnittes 7208 Grüngut würde sich laut Haushaltsplanung 2026 um 236.265,00 Euro verbessern."
+        ],
+        "decision": [
+          "Der Stadtrat beschließt die Einstellung der Grüngutannahme in kommunaler Regie zum 31.12.2026. Die Annahme von Grüngut bei der zentralen Grüngutannahmestelle auf der städtischen Bauschuttdeponie, An der Gothsteige 10 wird zum 31.12.2026 eingestellt.",
+          "Aus Umweltschutzgründen und zur Abfallvermeidung wird die Verwaltung beauftragt, eine einmalige Anschubförderung zur Anschaffung eines Gartenhäckslers zu erarbeiten."
+        ]
+      }
+    },
+    {
+      "number": "10",
+      "title": "Förmliche Aufhebung der Grüngutsatzung und der Grüngut-Gebührensatzung",
+      "reference": "VL-256/2026",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Tiefbau Verwaltung",
+        "background": [
+          "Aufgrund der Sachverhaltsdarstellung im vorangegangenen Tagesordnungspunkt bezüglich der Einstellung der Grüngutannahme ist die förmliche Aufhebung der Satzung über die Entsorgung von Grüngut der Stadt Rothenburg ob der Tauber (Grüngutsatzung) und der Gebührensatzung für die Entsorgung von Grüngut der Stadt Rothenburg ob der Tauber (Grüngut-Gebührensatzung) erforderlich."
+        ],
+        "costs": [],
+        "decision": [
+          "Der Stadtrat beschließt die Satzung über die Aufhebung der Satzung über die Entsorgung von Grüngut der Stadt Rothenburg ob der Tauber (Grüngutsatzung) vom 29.09.2023 (Amtsblatt der Stadt Rothenburg ob der Tauber Nr. 38 vom 30.09.2023) und der Gebührensatzung für die Entsorgung von Grüngut der Stadt Rothenburg ob der Tauber (Grüngut-Gebührensatzung) vom 29.09.2023 in der Fassung der 1. Änderungssatzung vom 16.01.2025; Inkrafttreten zum 01.02.2025 jeweils zum 31.12.2026. Beide Aufhebungssatzungen treten zum 01.01.2027 in Kraft und sind Bestandteil dieses Beschlusses."
+        ]
+      }
+    },
+    {
+      "number": "11",
+      "title": "Christbaumsammlung - kostenloser Abholservice",
+      "reference": "VL-257/2026",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Tiefbau Verwaltung",
+        "background": [
+          "Die ausgedienten Weihnachtsbäume wurden in den vergangenen Jahrzehnten traditionell von der Stadt Rothenburg ob der Tauber bei den Privathaushalten eingesammelt.",
+          "Nachdem aus Kostengründen vorgesehen ist, die Grüngutannahme in kommunaler Regie zum 31.12.2026 abzuschaffen, wird vorgeschlagen, dass die Stadt Rothenburg ob der Tauber letztmalig in diesem Jahr eine kostenlose Verwertung der ausgedienten Christbäume anbietet. Die ausgedienten Weihnachtsbäume könnten durch den Bauhof, wie bisher, im Stadtgebiet eingesammelt werden.",
+          "Aus Kostengründen sollte dieser Service künftig eingestellt werden. Für die Christbaumabfuhr 2026 sind 204,25 Arbeiterstunden und 58,25 Kfz-Stunden angefallen."
+        ],
+        "costs": [
+          "Für die letzte Christbaumsammlung sind 13.163,63 Euro für Arbeiterstunden und Kfz-Kosten angefallen. Für die Christbaumsammlung 2027 kann mit etwa gleichen Opportunitätskosten gerechnet werden. Hinzu kommen noch die Verwertungskosten, die derzeit je Tonne 47,86 Euro / netto betragen. (In 2026 wurden 14,22 Tonnen ausgediente Weihnachtsbäume aus Privathaushalten eingesammelt)."
+        ],
+        "decision": [
+          "Der Stadtrat beschließt, eine für die Bürger kostenlose Sonderaktion als freiwillige Serviceleistung für die Christbaumsammlung im Januar 2027 im Stadtgebiet Rothenburg ob der Tauber durchzuführen.",
+          "Die Fortführung der Maßnahme ist im Rahmen der Haushaltsberatungen 2028 zu prüfen."
+        ]
+      }
+    },
+    {
+      "number": "12",
+      "title": "Sanierung RÜB 6 - Mittelfreigabe im Vorgriff auf den Haushalt 2027",
+      "reference": "VL-245/2026",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Tiefbau Technik",
+        "background": [
+          "Das Regenüberlaufbecken 6 (Bleiche), Baujahr 1980, zeigt erhebliche Schäden am Beton der Speicherkammer. Durch Abplatzungen von Beton liegt teilweise bereits eine Korrosion am Betonstahl vor. Um eine nach heutigem Kenntnisstand noch zu erwartende Restnutzungsdauer von ca. 30 Jahren zu erreichen, ist eine Instandsetzung der Betonoberfläche dringend notwendig. Für den Zeitraum der Instandsetzung (vollständiges Konzept liegt bereits vor) ist das Becken außer Betrieb zu nehmen. Die Außerbetriebnahme wurde nach einem Wasserrechtsverfahren mit Bescheid des Landratsamtes Ansbach vom 13.02.2025 genehmigt. Eine der wesentlichen Auflagen ist, dass die Sanierungsmaßnahmen aufgrund der voraussichtlichen geringeren Niederschlagsereignisse und der damit verbundenen geringeren Entlastungshäufigkeit in den Sommermonaten durchzuführen ist. In einer Besprechung mit Vertretern des Wasserwirtschaftsamtes wurde eine Bauzeit von Mai bis August festgelegt. Ein Baubeginn im Mai bedingt eine Ausschreibung der Sanierungsarbeiten im Laufe des Januar 2027."
+        ],
+        "costs": [
+          "Im Haushaltsentwurf 2027 sind bei der Haushaltsstelle 0.7000.5151 „Unterhalt Entwässerungskanäle, Sanierung RÜB 6“ Mittel in Höhe von 325.000,00 € vorgesehen."
+        ],
+        "decision": [
+          "Die Mittel in Höhe von 325.000,00 € werden unter der Haushaltsstelle 0.7000.5151 Unterhalt Entwässerungskanäle, Sanierung RÜB 6, im Vorgriff auf den Haushalt 2027 bereitgestellt."
+        ]
+      }
+    },
+    {
+      "number": "13",
+      "title": "Beschluss über die Gründung des Zweckverbands „ILE-Region Rothenburg ob der Tauber“ und Zustimmung zur Verbandssatzung",
+      "reference": "VL-266/2026",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Fördermittel-/Beteiligungsmanagement",
+        "background": [
+          "Im Rahmen der Beratungsvorlage BV-13/2026 hat der Ausschuss für Finanz-, Wirtschafts-, Personalangelegenheiten, Stadtentwicklung und soziale Angelegenheiten am 21.09.2026 über die geplante Überführung der bisherigen interkommunale Arbeitsgemeinschaft „Region Rothenburg ob der Tauber“ in einen Zweckverband nach Art. 17 des Bayerischen Gesetzes über die kommunale Zusammenarbeit [KommZG] beraten.",
+          "Wie zuvor die Arbeitsgemeinschaft soll der Zweckverband sämtliche im Zusammenhang mit der Integrierten Ländlichen Entwicklung (ILE) stehenden Aufgaben wahrnehmen, betreffend die – aktuell betreuten – Projekte „ILE-Umsetzungsbegleitung“, „Regionalbudget“, „Impulsberatung“ und „Bürgerbusse“. Gerade der Betrieb der Bürgerbusse erhöht den Charakter und die Komplexität der ILE-Arbeit grundlegend, wie die Verwaltungsgemeinschaft Rothenburg ob der Tauber [VG] erläutert hat, die auch für die Verwaltung der Arbeitsgemeinschaft „Region Rothenburg ob der Tauber“ zuständig ist. Haftungsrechtliche und organisatorische Ansprüche ebenso wie steuerrechtliche Aspekte bei der Verrechnung laufender Ausgaben können im Rahmen eines Zweckverbandes transparent und rechtssicher organisiert werden, da ein Zweckband eine eigene Körperschaft mit Verbandsorganen, festgelegten Verantwortlichkeiten und organisatorischen Regelungen bildet.",
+          "Nach Art. 18 KommZG werden die Rechtsverhältnisse eines Zweckverbands durch eine Verbandssatzung geregelt. Der beigefügte Entwurf für die Verbandssatzung des Zweckverbandes „ILE Region Rothenburg ob der Tauber“ wurde von der VG in Abstimmung mit den beteiligten ILE-Kommunen erarbeitet und ist von der Kommunalaufsicht geprüft und genehmigt worden. Im Vergleich zum Entwurf vom September wurden auf Anregung der Stadt Rothenburg diverse Punkte angepasst:",
+          "– Name des Zweckverbands: Nicht „Region Rothenburg ob der Tauber“, sondern „ILE-Region Rothenburg ob der Tauber“",
+          "– § 4 – Aufgaben: Beschränkung der Aufgaben auf die aktuell betreuten Projekte; weitere Projekte können nur mit einer 80%-Mehrheit in der Verbandsversammlung übernommen werden.",
+          "– § 6 (4) – Stimmrechte in der Verbandsversammlung: Angelehnt an das finanzielle Engagement der ILE-Kommunen hat der Oberbürgermeister der Stadt Rothenburg in der Verbandsversammlung drei Stimmen, die zehn anderen Gemeindevertreter haben jeweils eine Stimme.",
+          "– § 9 (4 + 5) – Investitionsumlage + ergänzende Kostenregelungen: Anders als für die Betriebskostenumlage (vgl. Anlage „Kosten-Aufteilungsschlüssel“) gibt es für die Investitionskostenumlage keinen festgelegten Umlegungsschlüssel. Die Verteilung der Investitionskosten auf die ILE-Kommunen wird in der Haushaltssatzung des Zweckverbands festgelegt, die von der Verbandsversammlung mit einer Stimmenmehrheit von mindestens 80% beschlossen werden muss. Im Einzelfall können ergänzende Kostenregelungen in einer Zweckvereinbarung getroffen werden.",
+          "– § 11 – Änderung der Satzung, Aufnahme neuer Mitglieder: Beschlüsse hierzu bedürfen ebenfalls einer Stimmenmehrheit von mindestens 80% in der Verbandsversammlung.",
+          "Am 01.01.2027 soll der Zweckverband entstehen und die Verbandssatzung in Kraft treten, gleichsam die Arbeitsgemeinschaft „Region Rothenburg ob der Tauber“ aufgehoben werden."
+        ],
+        "costs": [
+          "Die Kostenbeteiligung der Stadt Rothenburg am Zweckverband „ILE-Region Rothenburg ob der Tauber“ wird 2027 voraussichtlich ca. 30 Tsd. € betragen."
+        ],
+        "decision": [
+          "Der Stadtrat befürwortet die Gründung des Zweckverbandes „ILE-Region Rothenburg ob der Tauber“ und stimmt der Verbandssatzung in der vorgelegten Fassung zu."
+        ]
+      }
+    },
+    {
+      "number": "14",
+      "title": "Beteiligungsbericht der Stadt Rothenburg für das Jahr 2026",
+      "reference": "MI-93/2026",
+      "proposal": {
+        "kind": "Mitteilungsvorlage",
+        "department": "Beteiligungsmanagement",
+        "background": [
+          "Gem. Art. 94 Abs. 3 GO hat die Stadt jährlich einen Bericht über die Beteiligungen an Unternehmen in einer Rechtsform des Privatrechts zu erstellen, an denen sie mit mindestens 5 v.H. der Gesellschaftsanteile beteiligt ist.",
+          "Erfasst von der Verpflichtung einen Beteiligungsbericht zu erstellen sind dabei unmittelbare und mittelbare Beteiligungen im vorgenannten Umfang.",
+          "Auf den beiliegenden Beteiligungsbericht wird verwiesen."
+        ],
+        "costs": [],
+        "decision": []
+      }
+    },
+    {
+      "number": "15",
+      "title": "Vergaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "15.1",
+      "title": "Energetische Sanierung der Reichsstadthalle – Vergabe der Putz und Malerarbeiten (RSH 38034)",
+      "reference": "VL-231/2026",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Zentrale Vergabestelle",
+        "background": [
+          "Im Rahmen der energetischen Sanierung soll das Gewerk Putz- und Malerarbeiten beauftragt werden. Der Leistungsumfang beinhaltet das Herstellen von neuen Putzflächen, die Reparatur und Ergänzung von bestehenden Putzflächen sowie den Anstrich von alten und neuen Putz-, Beton-, Trockenbau- und Holzoberflächen. Mit den Arbeiten soll nach der Beauftragung begonnen werden, die Fertigstellung ist zur Jahresmitte 2027 eingeplant.",
+          "1. Verfahren:",
+          "Das Vergabeverfahren erfolgte auf Grundlage der Vergabe- und Vertragsordnung für Bauleistungen (VOB/A) im Wege einer Öffentlichen Ausschreibung.",
+          "2. Anzahl der Bieter:",
+          "Insgesamt haben 17 Firmen ihr Interesse an der Ausschreibung geäußert. Es wurden 7 Angebote (in der Spanne von 147.883 € bis 557.000 €) form- und fristgerecht eingereicht.",
+          "3. Vergabevorschlag:",
+          "Das beauftragte Architekturbüro Feulner und Häffner aus Ellingen hat die Angebote hinsichtlich der rechnerischen, technischen und wirtschaftlichen Richtigkeit geprüft und gewertet. Einziges Zuschlagskriterium ist der Preis. Die Firma JS Malerbetrieb aus Nürnberg hat alle geforderten Nachweise fristgerecht eingereicht. Die Auftragshöhe beläuft sich auf 147.883,68 € brutto und liegt damit ca. 25 % unter dem Budget der Kostenschätzung.",
+          "Seitens des Architekturbüros Feulner und Häffner wird empfohlen, die Firma JS Malerbetrieb aus Nürnberg mit den Putz- und Malerarbeiten zu beauftragen. Die Firma ist weder dem Bauherrn noch dem Architekturbüro bekannt; die vorliegenden Unterlagen lassen jedoch keine Zweifel an der fachlichen Eignung und Leistungsfähigkeit erkennen.",
+          "Das Stadtbauamt und die Zentrale Vergabestelle schließen sich dem Vorschlag an."
+        ],
+        "costs": [
+          "Haushaltsstellen: 1.7621. 9400 und 1.7621.9401",
+          "Kostenschätzung: (brutto) 201.110,00 €",
+          "Auftragssumme: (brutto) 147.883,68 €",
+          "Minderkosten: 53.226,32 € (ca. 26,5 %)"
+        ],
+        "decision": [
+          "Der Auftrag für Putz- und Malerarbeiten (RSH 38034) im Zuge der energetischen Sanierung der Reichsstadthalle Rothenburg ob der Tauber wird der Firma JS Malerbetrieb, [Anschrift im Original] erteilt. Auftragsgrundlage ist das Angebot vom 05.10.2026. Die Auftragssumme beträgt brutto 147.883,68 €."
+        ]
+      }
+    },
+    {
+      "number": "16",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "17",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

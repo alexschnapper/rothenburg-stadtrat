@@ -23,6 +23,7 @@ describe("UI-Texte", () => {
   test("enthält die erwarteten Hauptbereiche", () => {
     expect(Object.keys(uiTexts).sort()).toEqual(
       [
+        "agenda",
         "audience",
         "categories",
         "details",
@@ -56,6 +57,19 @@ describe("UI-Texte", () => {
       "meetings.agendaLink",
       "meetings.updatedLabel",
       "meetings.sourceNotice",
+
+      "agenda.pastTitle",
+      "agenda.todayTitle",
+      "agenda.nextTitle",
+      "agenda.pastLink",
+      "agenda.nextLink",
+      "agenda.pastNotice",
+      "agenda.nextNotice",
+      "agenda.decisionLabel",
+      "agenda.costsLabel",
+      "agenda.backgroundLabel",
+      "agenda.sourceNotice",
+      "agenda.sourceLink",
 
       "seatmap.title",
       "seatmap.summary",
