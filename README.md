@@ -67,11 +67,12 @@ Weitere Ausbaustufen stehen in der [Roadmap](ROADMAP.md), alle Änderungen im
 ```text
 index.html                  Seite mit SVG-Grundgerüst
 haushalt.html               Haushalt der Stadt in Zahlen und Diagrammen
+haushalt/                   Seiten je Haushaltsjahr, automatisch erzeugt
 barrierefreiheit.html       Informationen zur Barrierefreiheit
 assets/
 ├── css/                    seatmap.css (gemeinsam), budget.css (Haushalt)
 └── js/                     seatmap.js (Plan), meetings.js (Termine), agenda.js (Tagesordnung),
-                            budget.js (Haushalt)
+                            budget-common.js, budget.js, budget-year.js (Haushalt)
 data/
 ├── room.json               Raumgeometrie und Fraktionsbereiche
 ├── factions.json           Fraktionen
@@ -157,7 +158,11 @@ Repository. Beim Import immer alle Jahre ohne Lücke angeben:
 npm run import:budget -- 2021.pdf 2022.pdf … 2027.pdf --source-url "https://ratsinfo.rothenburg.de/news"
 ```
 
-Das Skript bricht ab, wenn eine Summe nicht zu den Einzelplänen passt. Ein neues
+Das Skript bricht ab, wenn eine Summe nicht zu den Einzelplänen passt. Es erzeugt
+auch die Jahresseiten in `haushalt/` und die Jahresauswahl in `haushalt.html`.
+Diese Seiten nicht von Hand ändern, sondern die Vorlage in
+`scripts/generate-budget-pages.mjs` anpassen und danach
+`npm run generate:budget-pages` ausführen. Ein neues
 Haushaltsjahr oder der beschlossene Haushalt braucht zusätzlich angepasste Texte
 in `haushalt.html` und `assets/js/budget.js`.
 
@@ -204,7 +209,7 @@ npx playwright test tests/e2e/touch.spec.js
 | `tests/e2e/seatmap.spec.js` | Auswahl, Tastatur, Layout in mehreren Breiten, Größe der Tippflächen |
 | `tests/e2e/meetings.spec.js` | nächste Sitzung, Countdown, Zeitumstellung und fehlende Termine |
 | `tests/e2e/agenda.spec.js` | Tagesordnung vor, am und nach dem Sitzungstag |
-| `tests/e2e/budget.spec.js` | Haushaltsseite, Bereiche, Diagramme und Tabellen |
+| `tests/e2e/budget.spec.js` | Haushaltsübersicht und Jahresseiten, Diagramme und Tabellen |
 | `tests/e2e/touch.spec.js` | Antippen, Scrollen zu den Details und zurück (nur Smartphone-Projekte) |
 | `tests/e2e/accessibility.spec.js` | automatische Prüfung mit [axe](https://github.com/dequelabs/axe-core) nach WCAG 2.2 A/AA |
 

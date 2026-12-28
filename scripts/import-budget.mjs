@@ -1,17 +1,23 @@
 import { writeFile } from "node:fs/promises";
 import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
+import { writeBudgetPages } from "./generate-budget-pages.mjs";
 import { readPages } from "./import-agenda.mjs";
 
 /*
  * Erzeugt data/budget.json aus den Haushaltsplänen der Stadt (PDF). Jeder
  * Plan enthält das Ergebnis des Vorvorjahres, den Ansatz des Vorjahres und
- * den neuen Ansatz. Der jüngste liefert zusätzlich Finanzplan und Eckwerte.
+ * den neuen Ansatz. Der jüngste liefert zusätzlich Finanzplan, Eckwerte und
+ * die Stände am Jahresende. Danach entstehen die Jahresseiten neu.
  */
 const SOURCE_PREFIX = "https://ratsinfo.rothenburg.de/";
 const AREA_COUNT = 10;
-// Übersicht und Vorbericht stehen immer am Anfang der Dokumente.
-const LAST_PAGE = 40;
+// Die Finanzwirtschaft (Unterabschnitt 9000) endet vor dieser Seite.
+const LAST_PAGE = 400;
+// Direkte Adressen der PDFs, soweit bekannt.
+const DOCUMENT_URLS = {
+  2027: "https://ratsinfo.rothenburg.de/sdnetrim/UGhVM0hpd2NXNFdFcExjZarB1sNAtwJYAnZh7juZPaxo8hUJ0xhQyFCYgiP081ee/Haushaltsentwurf_2027.pdf"
+};
 const AMOUNT = /(?<![\w.,])\d{1,3}(?:\.\d{3})*(?:,\d\d)?-?(?![\w.,])/g;
 
 /* Zahlen und Tabellen */
@@ -123,6 +129,97 @@ export function parsePlan(pages) {
 }
 
 /*
+ * Eckwerte je Jahr aus den Tabellen, die in allen Dokumenten gleich sind.
+ * Ein einzelner Strich steht dort für "kein Betrag".
+ */
+export function parseFigures(pages) {
+  const findRow = (pattern) => {
+    for (const [index, lines] of pages.entries()) {
+      const line = lines.find(({ text }) => pattern.test(text));
+
+      if (line) {
+        return { page: index + 1, text: line.text.replace(pattern, " ") };
+      }
+    }
+
+    throw new Error(`Zeile nicht gefunden: ${pattern}`);
+  };
+  const values = { result: {}, plan: {}, draft: {} };
+  const add = (id, [result, plan, draft]) => {
+    Object.assign(values.result, { [id]: result });
+    Object.assign(values.plan, { [id]: plan });
+    Object.assign(values.draft, { [id]: draft });
+  };
+  const rows = {
+    tradeTax: findRow(/^│\s*0030 Gewerbesteuer(?= )/),
+    stateGrants: findRow(/^│\s*0410 Schlüsselzuweisungen vom Land(?= )/),
+    districtLevy: findRow(/^│\s*8321 Kreisumlage(?= )/)
+  };
+
+  for (const [id, { text }] of Object.entries(rows)) {
+    // Ergebnis, zwei Ansätze und drei Jahre Finanzplanung
+    const amounts = parseAmounts(text.replace(/ -(?= )/g, " 0"));
+
+    if (amounts.length !== 6) {
+      throw new Error(`Eckwert ${id} ist unvollständig: ${text}`);
+    }
+
+    add(id, amounts);
+  }
+
+  // Hier stehen neuer Ansatz, alter Ansatz und Ergebnis mit Prozentwerten.
+  const personnel = findRow(/^│\s*4?\s*Personalausgaben(?= [\d.,]+ [+-]?[\d.,]+ %)/);
+  const amounts = parseAmounts(
+    personnel.text.replace(/[+-]?[\d.,]+ %/g, "")
+  );
+
+  if (amounts.length !== 3) {
+    throw new Error(`Personalausgaben unvollständig: ${personnel.text}`);
+  }
+
+  add("personnel", amounts.reverse());
+
+  return {
+    values,
+    financePage: rows.tradeTax.page,
+    personnelPage: personnel.page
+  };
+}
+
+// Rücklage und Schulden zum 31.12. aus dem Vorbericht des jüngsten Haushalts.
+export function parseYearEnds(pages) {
+  const years = {};
+
+  for (const { text } of pages.flat()) {
+    const reserves = text.match(/^(20\d\d) (\d{1,3}(?:\.\d{3})+)$/);
+    const debt = text.match(
+      /^(20\d\d) ([\d.]+,\d\d) [\d.]+ ([\d.]+,\d\d)$/
+    );
+
+    if (reserves) {
+      years[reserves[1]] = {
+        ...years[reserves[1]],
+        reserves: parseAmounts(reserves[2])[0]
+      };
+    } else if (debt) {
+      years[debt[1]] = {
+        ...years[debt[1]],
+        debt: parseAmounts(debt[2])[0],
+        debtPerResident: parseAmounts(debt[3])[0]
+      };
+    }
+  }
+
+  return Object.entries(years).map(([year, values]) => {
+    if (Object.keys(values).length !== 3) {
+      throw new Error(`Stand am Jahresende ${year} ist unvollständig.`);
+    }
+
+    return { year: Number(year), ...values };
+  });
+}
+
+/*
  * Eckwerte aus dem Vorbericht: Vorjahr (Plan) und Haushaltsjahr. Die
  * Seitenzahl steht dabei, damit sich jeder Wert nachschlagen lässt.
  */
@@ -189,7 +286,11 @@ export function buildBudget(documents, sourceUrl) {
   }
 
   const plans = documents
-    .map((pages) => ({ ...parsePlan(pages), pages }))
+    .map((pages) => ({
+      ...parsePlan(pages),
+      figures: parseFigures(pages),
+      pages
+    }))
     .sort((first, second) => first.year - second.year);
 
   plans.forEach(({ year }, index) => {
@@ -200,22 +301,34 @@ export function buildBudget(documents, sourceUrl) {
 
   const latest = plans.at(-1);
   const entry = (year, kind, values) => ({ year, kind, ...values });
+  const entries = (kind, offset) =>
+    plans.map((plan) =>
+      entry(plan.year - offset, kind, {
+        ...plan[kind],
+        figures: plan.figures.values[kind]
+      })
+    );
 
   return {
     year: latest.year,
     status: "draft",
     asOf: latest.createdAt,
     sourceUrl,
-    documents: plans.map(({ year, createdAt, page }) => ({
+    documents: plans.map(({ year, createdAt, page, figures }) => ({
       year,
       createdAt,
-      page
+      page,
+      financePage: figures.financePage,
+      personnelPage: figures.personnelPage,
+      url: DOCUMENT_URLS[year] ?? null
     })),
     keyFigures: parseKeyFigures(latest.pages, latest.year),
+    // Nur im Vorbericht, der am Anfang des Dokuments steht.
+    yearEnds: parseYearEnds(latest.pages.slice(0, latest.page - 1)),
     entries: [
-      ...plans.map((plan) => entry(plan.year - 2, "result", plan.result)),
-      ...plans.map((plan) => entry(plan.year - 1, "plan", plan.plan)),
-      entry(latest.year, "draft", latest.draft),
+      ...entries("result", 2),
+      ...entries("plan", 1),
+      ...entries("draft", 0),
       ...latest
         .forecast()
         .map((values, index) =>
@@ -252,6 +365,7 @@ async function importBudget(args = process.argv.slice(2)) {
     (_, values) => `[${values.replace(/\s+/g, " ")}]`
   );
   await writeFile(outputPath, `${json}\n`, "utf8");
+  await writeBudgetPages(budget);
 
   console.log(
     `Haushalt ${budget.year} mit ${budget.entries.length} Jahreswerten: ${outputPath}`

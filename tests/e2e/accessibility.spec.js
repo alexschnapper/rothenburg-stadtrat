@@ -66,6 +66,15 @@ test.describe("Automatische Prüfung auf Barrieren", () => {
     await expectNoViolations(page);
   });
 
+  for (const year of [2021, 2025, 2027]) {
+    test(`Haushalt ${year} mit geöffnetem Bereich`, async ({ page }) => {
+      await page.goto(`/haushalt/${year}.html`);
+      await page.locator(".area > summary").first().click();
+      await expect(page.locator(".area .budget-table").first()).toBeVisible();
+      await expectNoViolations(page);
+    });
+  }
+
   test("Seite zur Barrierefreiheit", async ({ page }) => {
     await page.goto("/barrierefreiheit.html");
     await expectNoViolations(page);

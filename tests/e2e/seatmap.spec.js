@@ -1057,6 +1057,8 @@ test.describe("Scrollen zu den Details", () => {
     const button = page.locator('.legend-button[data-faction-id="csu"]');
 
     await button.focus();
+    // WebKit scrollt manchmal erst kurz nach focus() zum Element.
+    await expect(button).toBeInViewport({ ratio: 1 });
     const before = await scrollY(page);
 
     await page.keyboard.press("Enter");

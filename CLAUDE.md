@@ -61,7 +61,7 @@ Data conventions: empty text is `""`, missing references are `null`, lists are a
 
 ### Budget
 
-`haushalt.html` with `assets/js/budget.js` and `assets/css/budget.css` renders `data/budget.json`, which `npm run import:budget -- <pdf>… --source-url <url>` generates from the PDFs the user downloads (pass every year without gaps; never commit the PDFs). Every total is checked against its ten areas. The page's own texts live in the HTML and JS, not in `ui-texts.json`, and refer to the 2027 draft: review them when the year or status changes. Each chart is `aria-hidden` and needs a table with the same values.
+`haushalt.html` (`assets/js/budget.js`) and `haushalt/<year>.html` (`assets/js/budget-year.js`) share `budget-common.js` and `assets/css/budget.css` and render `data/budget.json`, which `npm run import:budget -- <pdf>… --source-url <url>` generates from the PDFs the user downloads (pass every year without gaps; never commit the PDFs). Every total is checked against its ten areas. The year pages and the year list in `haushalt.html` are generated: edit the template in `scripts/generate-budget-pages.mjs`, then run `npm run generate:budget-pages`; a unit test fails if they are stale. The page's own texts live in the HTML and JS, not in `ui-texts.json`, and refer to the 2027 draft: review them when the year or status changes. Each chart is `aria-hidden` and needs a table with the same values.
 
 ### UI texts
 
@@ -73,7 +73,7 @@ Static markup binds to `ui-texts.json` through `data-ui-text` / `data-ui-aria-la
 
 `data/build-info.json` is gitignored and generated during deployment; without it the footer shows "Lokale Entwicklung". To preview locally: `npm run generate:build-info -- --build-number 42`. Delete it afterwards, since it makes the e2e test for the local footer fail.
 
-The deploy workflow (push to `main`) copies only `index.html`, `haushalt.html`, `barrierefreiheit.html`, `package.json`, `assets/`, and `data/`. Any new top-level runtime file must be added to `.github/workflows/deploy-pages.yml`.
+The deploy workflow (push to `main`) copies only `index.html`, `haushalt.html`, `barrierefreiheit.html`, `package.json`, `assets/`, `data/`, and `haushalt/`. Any new top-level runtime file must be added to `.github/workflows/deploy-pages.yml`.
 
 ## Contribution conventions
 

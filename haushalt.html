@@ -52,6 +52,21 @@
       kann noch Änderungen beschließen.
     </p>
 
+    <nav class="budget-years" aria-labelledby="budgetYearsTitle">
+      <h2 id="budgetYearsTitle">Einzelne Haushaltsjahre</h2>
+      <!-- Jahre: erzeugt von scripts/generate-budget-pages.mjs -->
+      <ul role="list">
+        <li><a href="haushalt/2021.html">2021</a></li>
+        <li><a href="haushalt/2022.html">2022</a></li>
+        <li><a href="haushalt/2023.html">2023</a></li>
+        <li><a href="haushalt/2024.html">2024</a></li>
+        <li><a href="haushalt/2025.html">2025</a></li>
+        <li><a href="haushalt/2026.html">2026</a></li>
+        <li><a href="haushalt/2027.html">2027</a></li>
+      </ul>
+      <!-- Ende Jahre -->
+    </nav>
+
     <noscript>
       <p class="budget-notice">
         Für die Zahlen und Diagramme wird JavaScript benötigt.
@@ -211,6 +226,10 @@
     </div>
   </footer>
 
+  <script
+    src="assets/js/budget-common.js"
+    defer
+  ></script>
   <script
     src="assets/js/budget.js"
     defer

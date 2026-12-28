@@ -266,12 +266,16 @@ Haushaltsplänen. Die Datei ist versioniert.
   "status": "draft",
   "asOf": "2026-12-17",
   "sourceUrl": "https://ratsinfo.rothenburg.de/news",
-  "documents": [{ "year": 2027, "createdAt": "2026-12-17", "page": 37 }],
+  "documents": [
+    { "year": 2027, "createdAt": "2026-12-17", "page": 37, "financePage": 360, "personnelPage": 81, "url": "https://…" }
+  ],
   "keyFigures": [{ "id": "tradeTax", "page": 10, "previous": 12000000, "current": 13000000 }],
+  "yearEnds": [{ "year": 2027, "reserves": 1636090, "debt": 22838611, "debtPerResident": 2015.59 }],
   "entries": [
     {
       "year": 2027,
       "kind": "draft",
+      "figures": { "tradeTax": 13000000, "stateGrants": 0, "districtLevy": 11850000, "personnel": 12000000 },
       "operating": {
         "income": { "total": 49716063, "areas": ["… zehn Beträge"] },
         "expenses": { "total": 49716063, "areas": ["… zehn Beträge"] }
@@ -283,7 +287,11 @@ Haushaltsplänen. Die Datei ist versioniert.
 ```
 
 - `kind`: `result` (Ergebnis), `plan`, `draft` (Entwurf) oder `forecast`
-  (Finanzplanung). Für ein Jahr kann es Plan und Ergebnis geben.
+  (Finanzplanung). Für ein Jahr kann es Entwurf, Plan und Ergebnis geben. Der
+  Plan stammt aus der Vorjahresspalte des folgenden Haushalts.
+- `figures` enthält Eckwerte des Jahres, bei `forecast` fehlen sie.
+- `yearEnds` nennt Rücklage und Schulden zum 31.12. laut jüngstem Vorbericht.
+- `documents[].url` ist `null`, wenn keine direkte Adresse bekannt ist.
 - `operating` ist der Verwaltungshaushalt, `capital` der Vermögenshaushalt.
 - `areas` enthält die Einzelpläne 0 bis 9 in dieser Reihenfolge, in Euro. Die
   Namen stehen in `assets/js/budget.js`.
