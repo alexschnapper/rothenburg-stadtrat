@@ -25,6 +25,7 @@ Die Versionsnummern folgen [Semantic Versioning](https://semver.org/lang/de/).
 ### Fixed
 
 - Link zum Ratsinformationssystem in der Fraktionsdetailansicht wiederhergestellt
+- leere Überschrift im Detailbereich vor der ersten Auswahl behoben (WAVE-Bericht)
 
 ## [0.3.0] - 2026-08-01
 
