@@ -1810,7 +1810,10 @@ code {
     transform: translateY(5px);
   }
 
+  /* Kleiner, damit die Zeile auch in breiteren Schriften passt */
   .audience .audience-note {
+    font-size: 20px;
+    letter-spacing: 0.04em;
     transform: translateY(12px);
   }
 
