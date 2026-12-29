@@ -193,6 +193,35 @@ const outlookSection = (year) => `
       </section>
 `;
 
+const grantsSection = (year) => `
+      <section class="budget-card" aria-labelledby="grantsTitle">
+        <h2 id="grantsTitle">Wer zahlt mit? Zuschüsse ${year} bis ${year + 3}</h2>
+        <p id="budgetGrantsText"></p>
+        <p>
+          <strong>Der Unterschied ist nicht der Eigenanteil der Stadt.</strong>
+          Zuschüsse gehen teils in anderen Jahren ein als die Ausgaben: Sie
+          können zu Ausgaben vor ${year} gehören oder erst nach ${year + 3}
+          folgen. Außerdem sind es Planzahlen.
+        </p>
+        <div id="budgetGrantsOverview"></div>
+
+        <h3>Wer Geld gibt</h3>
+        <p>
+          Zuschüsse von ${year} bis ${year + 3}, zugeordnet nach dem Wortlaut der
+          Posten im Haushaltsplan.
+        </p>
+        <ul id="budgetGrantSources" class="budget-areas" role="list"></ul>
+
+        <h3>Vorhaben mit den höchsten Zuschüssen</h3>
+        <p>
+          Zehn Vorhaben, sortiert nach Zuschüssen von ${year} bis ${year + 3}. Der
+          helle Balken zeigt die Ausgaben, der dunkle die Zuschüsse. Für
+          einzelne Jahre und Geldgeber ein Vorhaben öffnen.
+        </p>
+        <ul id="budgetGrants" class="budget-areas" role="list"></ul>
+      </section>
+`;
+
 export function createYearPage(budget, year) {
   const years = budget.documents.map((document) => document.year);
   const document = budget.documents.find((entry) => entry.year === year);
@@ -384,7 +413,7 @@ ${
         <ul id="budgetInvestments" class="budget-areas" role="list"></ul>
         <p id="budgetInvestmentsRest"></p>
       </section>
-${createCouncilSection(year)}${isNewest ? outlookSection(year) : ""}
+${createCouncilSection(year)}${isNewest ? outlookSection(year) + grantsSection(year) : ""}
       <section class="budget-card" aria-labelledby="methodTitle">
         <h2 id="methodTitle">Quellen</h2>
         <ul class="budget-notes">
@@ -413,7 +442,11 @@ ${createFooter({ prefix: "../" })}
     src="../assets/js/budget-common.js"
     defer
   ></script>
-  <script
+${isNewest ? `  <script
+    src="../assets/js/budget-grants.js"
+    defer
+  ></script>
+` : ""}  <script
     src="../assets/js/budget-year.js"
     defer
   ></script>

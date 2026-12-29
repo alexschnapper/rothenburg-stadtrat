@@ -270,6 +270,54 @@ test.describe("Seiten der Haushaltsjahre", () => {
     await expect(page.locator("#vorhaben-7621 details")).toHaveAttribute("open", "");
   });
 
+  test("zeigt Zuschüsse nach Geldgeber und Vorhaben", async ({ page }) => {
+    await openYear(page, 2027);
+
+    await expect(page.locator("#budgetGrantsText")).toHaveText(
+      "Von 2027 bis 2030 plant die Stadt 12,21\u00a0Mio.\u00a0€ Zuschüsse ein. " +
+      "Im selben Zeitraum will sie 27,10\u00a0Mio.\u00a0€ investieren."
+    );
+    await expect(
+      page.getByRole("region", { name: /^Wer zahlt mit/ })
+    ).toContainText("nicht der Eigenanteil der Stadt");
+
+    // Jeder Posten hat einen Geldgeber.
+    const sources = page.locator("#budgetGrantSources > li");
+    await expect(sources).toHaveCount(7);
+    await expect(sources.first()).toContainText("Freistaat Bayern");
+    await expect(page.locator("#budgetGrantSources")).not.toContainText(
+      "nicht zugeordnet"
+    );
+
+    const projects = page.locator("#budgetGrants .area");
+    await expect(projects).toHaveCount(10);
+    // Pauschalen gehören zu keinem Vorhaben.
+    await expect(page.locator("#budgetGrants")).not.toContainText("Umlage");
+
+    const hall = projects.first();
+    await expect(hall).toContainText("Reichsstadthalle");
+    await expect(hall).toContainText("mehr Zuschüsse als Ausgaben");
+    await hall.locator("summary").click();
+    await hall.locator(".chart-group").nth(3).click();
+    await expect(hall.locator(".chart-readout")).toHaveText(
+      "2028 (Finanzplanung): Ausgaben 0,00\u00a0Mio.\u00a0€ · " +
+      "Zuschüsse 0,41\u00a0Mio.\u00a0€"
+    );
+    await expect(hall.getByRole("row", { name: /EFRE-Förderung/ })).toContainText(
+      "1.541.000"
+    );
+
+    await page.getByText("Alle 19 Vorhaben mit Zuschüssen als Tabelle").click();
+    await expect(
+      page
+        .getByRole("region", { name: /^Vorhaben mit Zuschüssen/ })
+        .getByRole("row", { name: /Reichsstadthalle/ })
+    ).toContainText("\u2212463.030");
+
+    await openYear(page, 2026);
+    await expect(page.locator("#budgetGrants")).toHaveCount(0);
+  });
+
   test("sind über die Übersicht und untereinander erreichbar", async ({
     page
   }) => {

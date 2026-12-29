@@ -301,6 +301,33 @@
         <p id="budgetOutlookRest"></p>
       </section>
 
+      <section class="budget-card" aria-labelledby="grantsTitle">
+        <h2 id="grantsTitle">Wer zahlt mit? Zuschüsse 2027 bis 2030</h2>
+        <p id="budgetGrantsText"></p>
+        <p>
+          <strong>Der Unterschied ist nicht der Eigenanteil der Stadt.</strong>
+          Zuschüsse gehen teils in anderen Jahren ein als die Ausgaben: Sie
+          können zu Ausgaben vor 2027 gehören oder erst nach 2030
+          folgen. Außerdem sind es Planzahlen.
+        </p>
+        <div id="budgetGrantsOverview"></div>
+
+        <h3>Wer Geld gibt</h3>
+        <p>
+          Zuschüsse von 2027 bis 2030, zugeordnet nach dem Wortlaut der
+          Posten im Haushaltsplan.
+        </p>
+        <ul id="budgetGrantSources" class="budget-areas" role="list"></ul>
+
+        <h3>Vorhaben mit den höchsten Zuschüssen</h3>
+        <p>
+          Zehn Vorhaben, sortiert nach Zuschüssen von 2027 bis 2030. Der
+          helle Balken zeigt die Ausgaben, der dunkle die Zuschüsse. Für
+          einzelne Jahre und Geldgeber ein Vorhaben öffnen.
+        </p>
+        <ul id="budgetGrants" class="budget-areas" role="list"></ul>
+      </section>
+
       <section class="budget-card" aria-labelledby="methodTitle">
         <h2 id="methodTitle">Quellen</h2>
         <ul class="budget-notes">
@@ -378,6 +405,10 @@
   ></script>
   <script
     src="../assets/js/budget-common.js"
+    defer
+  ></script>
+  <script
+    src="../assets/js/budget-grants.js"
     defer
   ></script>
   <script
