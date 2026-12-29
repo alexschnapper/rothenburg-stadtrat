@@ -109,3 +109,53 @@ test.describe("Automatische Prüfung auf Barrieren", () => {
     await expectNoViolations(page);
   });
 });
+
+test.describe("Kontrastmodus", () => {
+  test.beforeEach(async ({ page, browserName }) => {
+    test.skip(browserName === "webkit", "WebKit kennt keinen Kontrastmodus");
+    await page.emulateMedia({ forcedColors: "active", colorScheme: "dark" });
+  });
+
+  test("zeigt das Häkchen nur am gewählten Knopf", async ({ page }) => {
+    await page.goto("/sitzplan.html");
+
+    const buttons = page.locator("#legend .legend-button");
+    const marker = (index) => buttons.nth(index).locator(".legend-marker");
+
+    await buttons.first().click();
+    await expect(marker(1)).toHaveCSS("color", "rgba(0, 0, 0, 0)");
+    await expect(marker(0)).not.toHaveCSS("color", "rgba(0, 0, 0, 0)");
+  });
+
+  test("hebt Seite und Jahr hervor", async ({ page }) => {
+    await page.goto("/sitzungen.html");
+
+    const css = (selector, name) =>
+      page
+        .locator(selector)
+        .first()
+        .evaluate((element, key) => getComputedStyle(element)[key], name);
+
+    await expect(page.locator("#archive")).toBeVisible();
+    expect(await css(".site-header a[aria-current]", "borderBottomColor"))
+      .not.toBe(
+        await css(".site-header a:not([aria-current])", "borderBottomColor")
+      );
+    expect(await css('.archive-tab[aria-selected="true"]', "backgroundColor"))
+      .not.toBe(
+        await css('.archive-tab[aria-selected="false"]', "backgroundColor")
+      );
+  });
+});
+
+test.describe("Reduzierte Bewegung", () => {
+  test("zeigt Details ohne Einblendung", async ({ page }) => {
+    await page.emulateMedia({ reducedMotion: "reduce" });
+    await page.goto("/sitzplan.html");
+    await page.locator("#legend .legend-button").first().click();
+    await expect(page.locator("#monitorPersonDetails")).toHaveCSS(
+      "animation-name",
+      "none"
+    );
+  });
+});
