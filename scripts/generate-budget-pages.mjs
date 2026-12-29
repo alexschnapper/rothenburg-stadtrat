@@ -167,6 +167,19 @@ const changesTable = (year) => `
           <tbody id="budgetKeyFigures" role="rowgroup"></tbody>
         </table>`;
 
+const perResidentSection = `
+      <section class="budget-card" aria-labelledby="perResidentTitle">
+        <h2 id="perResidentTitle">Kosten je Einwohner: <span data-budget-kind></span></h2>
+        <p id="budgetPerResidentText"></p>
+        <p>
+          Ausgaben im laufenden Betrieb minus Einnahmen des Bereichs. Diesen
+          Rest decken allgemeine Mittel, vor allem Steuern. Beträge, die
+          Bereiche untereinander verrechnen, sind enthalten.
+        </p>
+        <ul id="budgetPerResident" class="budget-areas" role="list"></ul>
+      </section>
+`;
+
 const outlookSection = (year) => `
       <section class="budget-card" aria-labelledby="outlookTitle">
         <h2 id="outlookTitle">Ausblick: die größten Investitionen bis ${year + 3}</h2>
@@ -325,6 +338,10 @@ ${yearList(years, year)}
         <ul id="budgetFinance" class="budget-areas" role="list"></ul>
       </section>
 
+${
+  // Vor 2022 fehlt die Einwohnerzahl.
+  budget.yearEnds.some((entry) => entry.year === year) ? perResidentSection : ""
+}
       <section class="budget-card" aria-labelledby="facilitiesTitle">
         <h2 id="facilitiesTitle">Was städtische Einrichtungen kosten: <span data-budget-kind></span></h2>
         <p>

@@ -386,6 +386,10 @@
   padding: 6px 0 20px;
 }
 
+.area-static {
+  padding: 14px 0;
+}
+
 .area-content > .budget-table-wrap + .budget-legend {
   margin-top: 20px;
 }
