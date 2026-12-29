@@ -1,0 +1,51 @@
+{
+  "meeting": {
+    "committee": "finanz",
+    "date": "2015-12-03",
+    "time": "19:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2015-11-26",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 12.11.2015",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Denkmalpflegezuschuss zur Wiedererrichtung der historischen Kegelbahn im Wildbad",
+      "reference": "VL-380/2015",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Die Evang.-Luth. Kirche in Bayern beantragt die Bewilligung eines städtischen Denkmalpflegezuschusses zu den Kosten für die Wiedererrichtung der historischen Kegelbahn im Wildbad. Die Erlaubnis nach dem Denkmalschutzgesetz wurde im August 2015 erteilt.",
+          "Von den geschätzten Gesamtkosten i.H.v. 225.379 € sind lt. Aussage des Bayer. Landesamtes für Denkmalpflege rd. 100.000 € als denkmalpflegerischer Mehraufwand anerkannt.",
+          "Bei einem denkmalpflegerischen Mehraufwand von über 50.000 € sehen die Richtlinien eine Einzelfallentscheidung durch den Stadtrat bzw. nach der neuen Geschäftsordnung durch das zuständige Gremium vor. In der Vergangenheit hat der Stadtrat derartige Maßnahmen mit einem Zuschussanteil von 7% des anerkannten denkmalpflegerischen Mehraufwandes gefördert. Somit würde sich ein Zuschuss von 7.000 € ergeben.",
+          "Gleichlautende Anträge wurden von der Evang.-Luth. Kirche in Bayern auch an den Landkreis Ansbach und den Bezirk Mittelfranken gestellt."
+        ],
+        "costs": [
+          "Die Mittel sind in den Haushalt 2016 bei HhSt. 1.3650.9881 einzuplanen."
+        ],
+        "decision": [
+          "Der Evang.-Luth. Kirche in Bayern wird zu den Kosten in Höhe von rd. 225.000 € für die Wiedererrichtung der historischen Kegelbahn im Wildbad ein städtischer Denkmalpflegezuschuss von 7.000 € gewährt. Die Mittel sind in den Haushalt 2016 einzuplanen."
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "4",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

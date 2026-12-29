@@ -1,0 +1,256 @@
+{
+  "meeting": {
+    "committee": "council",
+    "date": "2014-03-27",
+    "time": "19:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2014-03-21",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Änderung der Parkgebührenverordnung",
+      "reference": "VL-66/2014",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Straßenverkehrsamt",
+        "background": [
+          "In der Stadtratssitzung am 29.11.2012 wurde die Umsetzung des Parkraumkonzeptes beschlossen. Darin vorgesehen sind u. a. folgende Maßnahmen:",
+          "– Einheitlichkeit und Übersichtlichkeit der Parkregelungen insbesondere der Tarifstruktur",
+          "– Bewirtschaftung von Parkflächen innerhalb der Altstadt und dem damit verbundenen Aufstellen von Parkscheinautomaten",
+          "– Parkdauerkarten für die Großparkplätze außerhalb der Altstadt",
+          "– Zeitlich beschränktes, gebührenfreies Parken mit der Rothenburg Plus Karte",
+          "Um die genannten Maßnahmen durchführen zu können, ist es erforderlich, die Parkgebührenverordnung zu ändern."
+        ],
+        "costs": [],
+        "decision": [
+          "Die Änderungen der in der Anlage beigefügten Verordnung über die Erhebung von Parkgebühren in der Stadt Rothenburg ob der Tauber (Parkgebührenverordnung) werden beschlossen."
+        ]
+      }
+    },
+    {
+      "number": "2",
+      "title": "Übernahme der Kosten eines einwöchigen Aufenthalts im Feuerwehrerholungsheim Bayerisch Gmain",
+      "reference": "VL-56/2014",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Als Anerkennung des freiwilligen ehrenamtlichen Feuerwehrdienstes will der Freistaat Bayern Feuerwehrdienstleistenden mit einer 40jährigen aktiven Dienstzeit im ehrenamtlichen Feuerwehrdienst einen einwöchigen kostenlosen Aufenthalt im Feuerwehrerholungsheim Bayerisch Gmain gewähren.",
+          "An die Kommunen wird der Wunsch herangetragen, dass diese die Kosten eines freien Aufenthaltes für eine Begleitperson übernehmen. Die Kosten werden vom Bayer. Innenministerium auf ca. 250 EUR beziffert.",
+          "Laut Herrn Feuerwehrkommandanten Jürgen Holstein gibt es derzeit nur einen Feuerwehrangehörigen, der die Voraussetzung einer 40jährigen Dienstzeit erfüllt."
+        ],
+        "costs": [
+          "Derzeit pro Jahr ca. 250 EUR. Deckung über die HhSt. 0.1300.5620 (Aus-, Fortbildung, Umschulung; Ansatz 2.000 €)."
+        ],
+        "decision": [
+          "In Anerkennung des ehrenamtlichen Engagements von Feuerwehrdienstleistenden der Freiwilligen Feuerwehr Rothenburg mit einer mindestens 40jährigen aktiven Dienstzeit, bezuschusst die Stadt die zusätzlichen Aufwendungen, die für eine Begleitperson im Rahmen eines kostenlosen einwöchigen Aufenthaltes im Feuerwehrerholungsheim Bayerisch Gmain anfallen mit einem Betrag von 250 EUR."
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "title": "Anhebung der Eintrittsgebühren für das Reichsstadtmuseum",
+      "reference": "VL-59/2014",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Die letzte Erhöhung der Eintrittsgebühren für das Reichsstadtmuseum erfolgte zum 01.02.2010. Die Eintrittsgebühren anderer Museen in Rothenburg liegen zwischenzeitlich zum Teil über denen des Reichsstadtmuseums. In Abstimmung mit der Museumsleitung wird folgende Erhöhung vorgeschlagen.",
+          "bisher neu",
+          "für Erwachsene 4,00 € 4,50 €",
+          "Kinder bis 6 Jahren Frei Frei",
+          "Jugendliche bis 18 Jahren 2,50 € 3,00 €",
+          "Rentner, Behinderte, u. Gruppen ab 10 Pers. 3,00 € 3,50 € Schülergruppen 2,00 € 2,50 € Familienkarte 8,00 € 10,00 €",
+          "Jahreskarte 12,00 € 15,00 €.",
+          "Die Erhöhung soll ab 01.04.2014 gelten."
+        ],
+        "costs": [
+          "Mehreinnahmen ca. 6.000 € jährlich."
+        ],
+        "decision": [
+          "Der Stadtrat stimmt der Anhebung der Eintrittsgebühren zum 01.04.2014 wie folgt zu:",
+          "Erwachsene 4,50 €",
+          "Kinder bis 6 Jahren Frei",
+          "Kinder/Jugendliche bis 18 Jahren 3,00 €",
+          "Rentner, Behinderte u. Gruppen ab 10 Pers. 3,50 €",
+          "Schülergruppen 2,50 €",
+          "Familienkarte 10,00 €",
+          "Jahreskarte 15,00 €."
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Haushaltsüberschreitungen 2009; Nachholung von Genehmigungen durch den Stadtrat",
+      "reference": "VL-62/2014",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Im Rahmen der örtlichen Prüfung der Jahresrechnungen 2008 und 2009 wurde vom Rechnungsprüfungsamt festgestellt, dass bei zwei Haushaltsüberschreitungen die Genehmigung nicht im Einklang mit den Vollzugsvorschriften zum Haushalt 2009 erfolgte.",
+          "Eine Überschreitung bei der HhSt. 1.2100.9404, Energetische Sanierung der Turnhalle Luitpoldschule, in Höhe von 20.641,95 € wegen einer Kostenmehrung bei den Metallbauarbeiten auf Grund des Ausschreibungsergebnisses, wurde am 20.07.2009 durch den Stadtrat genehmigt. Es kam zu einer weiteren Überschreitung in Höhe von 7.839,44 € wegen eines zusätzlichen Einbaus eines außenliegenden Sonnenschutzes. Diese wurde vom Hauptausschuss am 04.03.2010 genehmigt. Diese weitere Genehmigung hätte durch den Stadtrat erfolgen müssen.",
+          "Eine weitere Überschreitung bei der HhSt. 1.7027.9535, Kanal Obere Schmiedgasse, in Höhe von 33.587,74 €, wurde vom Stadtrat am 26.03.2009 genehmigt. Im Dezember 2009 stellt sich heraus, dass eine weitere Überschreitung in Höhe von 621,78 € eingetreten ist. Diese wurde am 04.01.2010 vom Stadtkämmerer genehmigt. Diese weitere Genehmigung hätte aber ebenfalls durch den Stadtrat erfolgen müssen."
+        ],
+        "costs": [
+          "Entfällt."
+        ],
+        "decision": [
+          "Der Stadtrat genehmigt nachträglich die Haushaltsüberschreitungen bei den Haushaltsstellen 1.2100.9404 in Höhe von 28.481,39 und 1.7027.9535 in Höhe von 34.209,52 €."
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "title": "Trägerauswahl für die neue Kindertagesstätte am Herterichweg",
+      "reference": "VL-71/2014",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "In der Ausgabe der Fränkischen Landeszeitung am 15.02.2014 erfolgte der Hinweis, dass die Stadt für ihre neue Kindertagesstätte einen freigemeinnützigen Träger sucht. Die vom Stadtrat am 30.01.2013 (VL-23/2014) beschlossenen zur Auswahl des Trägers waren auf der Homepage der Stadt Rothenburg für jeden Bewerber einsehbar. Die Bewerbungsfrist endete am 14.03.2014.",
+          "Es gingen zwei Bewerbungen fristgerecht ein. Beide Bewerber betreiben bereits Kindergärten bzw. Krippen in Rothenburg o.d.T.",
+          "Die Bewerbung des Evang.-Luth. Pfarramt St. Jakob steht unter dem Vorbehalt, dass die noch abzuschließenden Betriebsträgervereinbarung einen Defizitausgleich durch die Stadt enthalten muss. Dies ist Beschluss des Kirchenvorstandes und Vorgabe der Evangelischen Landeskirche in Bayern, die die Übernahme genehmigen müsste. Zudem können die weiteren Auswahlkriterien zum jetzigen Zeitpunkt nicht abschließend zugesagt werden. Somit erfüllt die Kirche nicht die vorgegebenen Eckpunkte zur Übernahme der Trägerschaft.",
+          "Die Arbeiterwohlfahrt dagegen akzeptiert die vorgegebenen Auswahlkriterien.",
+          "Nach Wertung der Bewerbungen kommt daher nur die Arbeiterwohlfahrt Bezirksverband Ober- und Mittelfranken e.V. als Träger der Kindertageseinrichtung am Herterichtweg in Frage."
+        ],
+        "costs": [
+          "Entfällt."
+        ],
+        "decision": [
+          "Der Stadtrat beauftragt die Verwaltung, unter Beachtung der mit Beschluss vom 30.01.2014 festgelegten Eckpunkte, mit der Arbeiterwohlfahrt Bezirksverband Ober- und Mittelfranken e.V. eine Betriebsträgervereinbarung für den Betrieb der noch zu errichtenden Kindertagesstätte am Herterichweg abzuschließen."
+        ]
+      }
+    },
+    {
+      "number": "6",
+      "title": "Bauleitplanung der Stadt Rothenburg ob der Tauber; Änderung des Bebauungsplans III A - Tektur 2 - Sondergebiet Mehrzweckhalle; Satzungsbeschluss",
+      "reference": "VL-80/2014",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Verwaltung",
+        "background": [
+          "Für die Änderung des Bebauungsplans III A – Tektur 2 – Sondergebiet Mehrzweckhalle wurde bereits im August/September 2013 die Beteiligung der betroffenen Fachstellen und die öffentliche Auslegung durchgeführt. Die eingegangen Stellungnahmen wurden in der Sitzung des Stadtrates am 19.12.2013 ausführlich gewürdigt und die Abwägung vorgenommen (VL 354/2013). Im Ergebnis wurde insbesondere die Begründung nochmals umfangreich überarbeitet und ergänzt, sodass eine erneute Beteiligung der Fachstellen und öffentliche Auslegung erforderlich wurden. Diese Verfahren wurden im Zeitraum 02.01.2014 bis 03.02.2014 durchgeführt.",
+          "Von den Behörden und sonstigen Träger öffentlicher Belange wurden mehrere bereits bekannte Hinweise, Anregungen und Einwendungen vorgebracht. Ausführlich äußert sich nochmals ein Bürger, sowie Herr Stadtheimatpfleger Prof. Dr. Bedal. Insbesondere bestehen Bedenken hinsichtlich einer Beeinträchtigung des Ensembles und der Stadtsilhouette, sowie hinsichtlich des Eingriffs in den Grüngürtel. Die detaillierten Ergebnisse der Öffentlichkeits- und Behördenbeteiligung können zusammen mit den Vorschlägen des Stadtbauamtes, wie diese im Rahmen der Abwägung behandelt werden können, der beiliegenden Verwaltungsvorlage „Abwägung der Stellungnahmen TöB und Öffentlichkeit“ vom 20.03.2014 entnommen werden. Hinsichtlich der bereits im letzten Jahr vorgetragenen Stellungnahmen haben sich keine entscheidenden Gesichtspunkte geändert. Deswegen wird an den in der Sitzung am 19.12.2013 getroffenen Abwägungsentscheidungen inhaltlich festgehalten. Die damalige Abwägungstabelle (Verwaltungsvorlage vom 11.12.2013) ist auch Bestandteil dieser Abwägung.",
+          "Im Ergebnis wurde nur noch in der Begründung das Ergebnis des mittlerweile durchgeführten Bürgerentscheids dargestellt. Somit kann jetzt die Änderung des Bebauungsplans auf Grundlage der beiliegenden Entwürfe vom 20.03.2014 als Satzung beschlossen und sodann durch die ortsübliche Bekanntmachung in Kraft gesetzt werden."
+        ],
+        "costs": [],
+        "decision": [
+          "1. Die im Rahmen der öffentlichen Auslegung und der Beteiligung der betroffenen Behörden und sonstigen Träger öffentlicher Belange eingegangenen Einwendungen, Bedenken, Anregungen und sonstigen Stellungnahmen werden im Sinne der Abwägungsvorschläge des Stadtbauamtes (s. beiliegende Aufstellung „Abwägung Stellungnahmen TöB und Öffentlichkeit“ vom 20.03.2014, sowie inhaltlich auch vom 11.12.2013) gewertet und dementsprechend berücksichtigt oder unberücksichtigt gelassen. Der Stadtrat kommt somit unter Berücksichtigung aller planungsrelevanten Umstände zu dem Ergebnis, dass die bei der öffentlichen Auslegung und der Beteiligung der Behörden und sonstigen Träger öffentlicher Belange eingegangenen Einwendungen, Bedenken, Anregungen und sonstigen Stellungnahmen hinreichend gewürdigt, sowie gegenseitig und untereinander gerecht abgewogen wurden. Die schutzwürdigen Interessen der Betroffenen wurden in einen gerechten Ausgleich und in ein ausgewogenes Verhältnis zu den Allgemeininteressen gebracht.",
+          "2. Die Änderung des Bebauungsplans III A – Tektur 2 – Sondergebiet Mehrzweckhalle wird mit Begründung unter Berücksichtigung des Abwägungsergebnisses (siehe Punkte 1) in der Planfassung vom 20.03.2014 gemäß § 10 Abs. 1 BauGB als Satzung beschlossen. Er ist durch den Oberbürgermeister auszufertigen und sodann ortsüblich bekannt zu machen. Der Flächennutzungsplan wird im Wege der Berichtigung angepasst."
+        ]
+      }
+    },
+    {
+      "number": "7",
+      "title": "Bauleitplanung der Stadt Rothenburg ob der Tauber; Änderung des Flächennutzungsplans Tektur 8 - Wohnbauflächen Bettenfeld: Feststellungsbeschluss; Aufstellung des Bebauungsplans XXIII – Bettenfeld Nord: Satzungsbeschluss",
+      "reference": "VL-81/2014",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Verwaltung",
+        "background": [
+          "Für die Änderung des Flächennutzungsplans Tektur 8 – Wohnbauflächen Bettenfeld und die Aufstellung des Bebauungsplans XXIII – Bettenfeld Nord wurde im Zeitraum vom 18.02.2014 bis zum 20.03.2014 die Beteiligung der betroffenen Behörden und sonstigen Träger öffentlicher Belange, sowie die öffentliche Auslegung durchgeführt. Es wurden zahlreiche Hinweise, Anregungen und Einwendungen vorgebracht. Die detaillierten Ergebnisse der Öffentlichkeits- und Behördenbeteiligung können zusammen mit den Vorschlägen des Stadtbauamtes, wie diese im Rahmen der Abwägung behandelt werden können, der beiliegenden Verwaltungsvorlage „Abwägung der Stellungnahmen TöB und Öffentlichkeit“ vom 20.03.2014 entnommen werden. Auch an den in der Sitzung am 06.02.2014 (VL 31/2014) getroffenen Abwägungsentscheidungen wird inhaltlich festgehalten. Die damalige Abwägungstabelle (Verwaltungsvorlage vom 05.02.2014) ist auch Bestandteil dieser Abwägung. Die sich daraus ergebenden Änderungen sind nur geringfügig und wurden in die Planentwürfen vom 20.03.2014 eingearbeitet.",
+          "Somit kann jetzt die Änderung des Flächennutzungsplans Tektur 8 – Bettenfeld Nord mit Begründung in der Fassung vom 20.03.2014 festgestellt und beschlossen werden. Außerdem kann der Bebauungsplan XXIII – Bettenfeld Nord mit Begründung auf Grundlage der beiliegenden Entwürfe vom 20.03.2014 als Satzung beschlossen werden. Im Anschluss muss die Änderung des Flächennutzungsplans der Regierung von Mittelfranken zur Genehmigung vorgelegt werden. Sodann können beide Bauleitpläne durch ortsübliche Bekanntmachung der Genehmigung des Flächennutzungsplans bzw. des Satzungsbeschlusses des Bebauungsplans in Kraft gesetzt werden."
+        ],
+        "costs": [],
+        "decision": [
+          "1. Die im Rahmen der öffentlichen Auslegung und der Beteiligung der betroffenen Behörden und sonstigen Träger öffentlicher Belange eingegangenen Einwendungen, Bedenken, Anregungen und sonstigen Stellungnahmen werden im Sinne der Abwägungsvorschläge des Stadtbauamtes (s. beiliegende Aufstellung „Abwägung Stellungnahmen TöB und Öffentlichkeit“ vom 20.03.2014, sowie inhaltlich auch vom 05.02.2014) gewertet und dementsprechend berücksichtigt oder unberücksichtigt gelassen. Der Stadtrat kommt somit unter Berücksichtigung aller planungsrelevanten Umstände zu dem Ergebnis, dass die bei der öffentlichen Auslegung und der Beteiligung der Behörden und sonstigen Träger öffentlicher Belange eingegangenen Einwendungen, Bedenken, Anregungen und sonstigen Stellungnahmen hinreichend gewürdigt, sowie gegenseitig und untereinander gerecht abgewogen wurden. Die schutzwürdigen Interessen der Betroffenen wurden in einen gerechten Ausgleich und in ein ausgewogenes Verhältnis zu den Allgemeininteressen gebracht.",
+          "2. Die Änderung des Flächennutzungsplans Tektur 8 – Wohnbauflächen Bettenfeld wird mit Begründung unter Berücksichtigung des Abwägungsergebnisses (siehe Punkt 1) jeweils in der Planfassung vom 20.03.2014 festgestellt und beschlossen. Sie ist der Regierung von Mittelfranken zur Genehmigung nach § 6 BauGB vorzulegen.",
+          "3. Die Aufstellung des Bebauungsplans XXIII – Bettenfeld Nord wird mit Begründung unter Berücksichtigung des Abwägungsergebnisses (siehe Punkte 1) in der Planfassung vom 20.03.2014 gemäß § 10 Abs. 1 BauGB als Satzung beschlossen. Er ist durch den Oberbürgermeister auszufertigen und sodann ortsüblich bekannt zu machen."
+        ]
+      }
+    },
+    {
+      "number": "8",
+      "title": "Vergaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "8.1",
+      "title": "Bauunterhalt - verschiedene städt. bzw. hosp. Mietgebäude in Rothenburg ob der Tauber – Malerarbeiten - Jahresrahmenvertrag",
+      "reference": "VL-75/2014",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Technik",
+        "background": [
+          "Für Malerarbeiten in Wohnungen, die kurzfristig wieder vermietet werden sollen wurde vom Stadtbauamt eine beschränkte Ausschreibung durchgeführt. Von den zur Angebotsabgabe (mit Festpreisen gültig bis einschl. April 2015) aufgeforderten Firmen haben sich an der Submission 5 Firmen beteiligt. Nach Wertung der eingereichten Angebote wird vorgeschlagen, der Fa. Reiter, Weidenbach, den Auftrag auf der Grundlage des Angebotes vom 17.03.2014 zu erteilen."
+        ],
+        "costs": [
+          "Auftragssumme EUR 103.311,06; Kostenschätzung EUR 124.950,--; Minderkosten EUR 21.638,94",
+          "Mittel sind bei HhSt. 0.8801.5000 (bebauter Grundbesitz/Unterhalt) sowohl im städtischen als auch im hospitälischen Haushalt eingeplant."
+        ],
+        "decision": [
+          "Der Auftrag für die Malerarbeiten in verschiedenen städt. und hosp. Mietgebäuden wird der Fa. Reiter, Weidenbach erteilt. Auftragsgrundlage ist das Angebot vom 17.03.2014; die Auftragssumme beträgt EUR 106.506,25 ./. 3 % Nachlass ohne Bedingung."
+        ]
+      }
+    },
+    {
+      "number": "8.2",
+      "title": "Bauunterhalt - verschiedene städt. bzw. hosp. Mietgebäude in Rothenburg ob der Tauber – Bodenbelagsarbeiten - Jahresrahmenvertrag",
+      "reference": "VL-76/2014",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Technik",
+        "background": [
+          "Für Bodenbelagsarbeiten in Wohnungen die kurzfristig wieder vermietet werden sollen, wurde vom Stadtbauamt eine beschränkte Ausschreibung durchgeführt. Von den zur Angebotsabgabe (mit Festpreisen gültig bis einschl. April 2015) aufgeforderten Firmen haben sich an der Submission 5 Firmen beteiligt. Nach Wertung der eingereichten Angebote wird vorgeschlagen, der Fa. Böhmler, Nürnberg, den Auftrag auf der Grundlage des Angebotes vom 12.03.2014 zu erteilen."
+        ],
+        "costs": [
+          "Auftragssumme EUR 34.415,40; Kostenschätzung EUR 41.055,--; Minderkosten EUR 6.639,60. Mittel sind bei HhSt. 0.8801.5000 (bebauter Grundbesitz/Unterhalt) sowohl im städtischen als auch im hospitälischen Haushalt eingeplant."
+        ],
+        "decision": [
+          "Der Auftrag für die Bodenbelagsarbeiten in verschiedenen städt. und hosp. Mietgebäuden wird der Fa. Böhmler, Nürnberg, erteilt. Auftragsgrundlage ist das Angebot vom 12.03.2014; die Auftragssumme beträgt EUR 34.415,40."
+        ]
+      }
+    },
+    {
+      "number": "8.3",
+      "title": "Röderturm, Rödergasse 38, Rothenburg ob der Tauber; Instandsetzung der Außenfassade - Gerüstbauarbeiten",
+      "reference": "VL-77/2014",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Technik",
+        "background": [
+          "Von den vom Stadtbauamt in Rahmen einer beschränkten Ausschreibung zur Angebotsabgabe aufgeforderten Firmen haben sich an der Submission 5 Firmen beteiligt. Nach Wertung der eingereichten Angebote wird vorgeschlagen, der Fa. Wahner, Sulzfeld, den Auftrag auf der Grundlage des Angebotes vom 13.03.2014 zu erteilen."
+        ],
+        "costs": [
+          "Auftragssumme EUR 41.625,21; Kostenschätzung EUR 40.477,85; Mehrkosten EUR 1.147,36. Mittel sind bei HhSt. 0.3650.5090 eingeplant."
+        ],
+        "decision": [
+          "Der Auftrag für die Gerüstbauarbeiten am Röderturm wird der Fa. Wahner, Sulzfeld, erteilt. Auftragsgrundlage ist das Angebot vom 13.03.2014; die Auftragssumme beträgt EUR 42.912,59 ./. 3 % Nachlass ohne Bedingung."
+        ]
+      }
+    },
+    {
+      "number": "8.4",
+      "title": "Endausbau Gewerbegebiet Süd-West - Ingenieurleistungen",
+      "reference": "VL-73/2014",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Tiefbau-Technik",
+        "background": [
+          "Im Haushalt 2014 sind Mittel für die Fertigstellung der Dr.-Bühler-Straße und den Bau eines Gehweges in der Wilhelm-Staudacher-Straße enthalten. Für diese Baumaßnahme ist noch die Beauftragung eines Ingenieurbüros für die Planung, Ausschreibung und örtliche Bauüberwachung notwendig. Das Ingenieurbüro Härtfelder, Feuchtwangen, hat bereits die Planung und Bauüberwachung für den Grundbau der Straße erbracht und wurde deshalb ausgefordert die Ingenieurleistungen für die Fertigstellung anzubieten. Nach dem Honorarangebot vom 11.03.2014 beläuft sich der Aufwand für die Ingenieurleistungen auf ca. 44.942,10 €. Einzelheiten sind in einem Ingenieurvertrag zu regeln."
+        ],
+        "costs": [
+          "Mittel in Höhe von 575.000,-- € stehen bei der HHSt. 1.6318.9510 - Fertigstellung Dr.-Bühler-Straße/Wilhelm-Staudacher-Straße - zur Verfügung."
+        ],
+        "decision": [
+          "Das Ingenieurbüro Härtfelder, Feuchtwangen, wird mit der Planung, Ausschreibung und örtlichen Bauüberwachung bei der Fertigstellung der Dr.-Bühler-Straße/Wilhelm-Staudacher-Straße beauftragt. Einzelheiten sind in einem Ingenieurvertrag auf der Grundlage der HOAI zu regeln. Die Auftragssumme beläuft sich auf ca. 44.942,10 €."
+        ]
+      }
+    },
+    {
+      "number": "9",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "10",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

@@ -18,7 +18,10 @@
         "background": [
           "1. Mündlicher Bericht.",
           "2. Beratungsfolge:",
-          "a) 1. Fortschreibung zum Haushaltsentwurf vom 20.01.2011 b) Verwaltungshaushalt (graue Seiten S. 56 bis S. 230) c) Bauhaushalt (rosa Seiten S. 55 bis S. 64) d) Zuschüsse und Mietwerte (blaue Seiten S. 5 bis S. 13)."
+          "a) 1. Fortschreibung zum Haushaltsentwurf vom 20.01.2011",
+          "b) Verwaltungshaushalt (graue Seiten S. 56 bis S. 230)",
+          "c) Bauhaushalt (rosa Seiten S. 55 bis S. 64)",
+          "d) Zuschüsse und Mietwerte (blaue Seiten S. 5 bis S. 13)."
         ],
         "costs": [],
         "decision": []
@@ -67,7 +70,8 @@
         "kind": "Beschlussvorlage",
         "department": "Hochbau-Technik",
         "background": [
-          "Im Rahmen des o.g. Programms sind für 2011 der weitere Ausbau der Dorfstraße mit Dorfplatz sowie der Bettenfelder Straße vorgesehen. Für die Durchführung ist der Abschluss einer Vereinbarung notwendig."
+          "Im Rahmen des o.g. Programms sind für 2011 der weitere Ausbau der Dorfstraße mit Dorfplatz sowie der Bettenfelder Straße vorgesehen.",
+          "Für die Durchführung ist der Abschluss einer Vereinbarung notwendig."
         ],
         "costs": [
           "Baukosten EUR 374.000,--; Anteil der Stadt Rothenburg ob der Tauber EUR 201.960,-- zuzüglich anteilige Planungs- und Baukosten EUR 23.225,-- Gesamtanteil der Stadt Rothenburg ob der Tauber EUR 225.185,-- Mittel sind im Haushalt 2011 bei HhSt. 1.6150.9510 in Höhe von EUR 200.000,-- eingeplant bzw. werden aus einem Haushaltsrest aus 2010 abgedeckt."
@@ -85,7 +89,8 @@
         "kind": "Beschlussvorlage",
         "department": "Rothenburg Tourismus Service",
         "background": [
-          "In der Zeit vom 02. Mai bis 06. Mai 2011 erwarten wir eine Schülergruppe aus der Stadt Czerwiensk- Die Reise wird von Frau [Name im Original] vom Reichsstadt-Gymnasium Rothenburg organisiert. Für die Gestaltung des Aufenthaltsprogramms beantragt Frau [Name im Original] einen Zuschuss von 200,-- €. Weiterhin bittet sie um die Übernahme der Übernachtungskosten für 4 Personen."
+          "In der Zeit vom 02. Mai bis 06. Mai 2011 erwarten wir eine Schülergruppe aus der Stadt Czerwiensk- Die Reise wird von Frau [Name im Original] vom Reichsstadt-Gymnasium Rothenburg organisiert.",
+          "Für die Gestaltung des Aufenthaltsprogramms beantragt Frau [Name im Original] einen Zuschuss von 200,-- €. Weiterhin bittet sie um die Übernahme der Übernachtungskosten für 4 Personen."
         ],
         "costs": [
           "400,-- € gebucht auf Konto Städtepartnerschaften"

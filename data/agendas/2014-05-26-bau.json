@@ -1,0 +1,260 @@
+{
+  "meeting": {
+    "committee": "bau",
+    "date": "2014-05-26",
+    "time": "18:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2014-05-20",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Ortsbesichtigungen",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "1.1",
+      "title": "Pro Bau GmbH, Alter Stadtgraben 22, Ortsbesichtigung",
+      "reference": "MI-30/2014",
+      "proposal": {
+        "kind": "Mitteilungsvorlage",
+        "department": "Hochbau-Verwaltung",
+        "background": [],
+        "costs": [],
+        "decision": []
+      }
+    },
+    {
+      "number": "1.2",
+      "title": "Röderturm, Rödergasse 38, Instandsetzung der Außenfassade",
+      "reference": "MI-61/2014",
+      "proposal": {
+        "kind": "Mitteilungsvorlage",
+        "department": "Hochbau-Technik",
+        "background": [
+          "Die Instandsetzungsmaßnahmen an der Fassade werden beim Ortstermin erläutert."
+        ],
+        "costs": [
+          "Haushaltsmittel stehen zur Verfügung."
+        ],
+        "decision": []
+      }
+    },
+    {
+      "number": "2",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "3",
+      "title": "Staatliches Bauamt Ansbach, Freiwillige Lärmschutzmaßnahmen an Staatstraßen - Schallschutzfenster",
+      "reference": "MI-62/2014",
+      "proposal": {
+        "kind": "Mitteilungsvorlage",
+        "department": "Hochbau-Technik",
+        "background": [
+          "Herr Fechner vom Staatlichen Bauamt Ansbach informiert über die Förderung des Einbaus von Schallschutzfenstern in Gebäude an Staatstraßen als freiwillige Lärmschutzmaßnahme."
+        ],
+        "costs": [],
+        "decision": []
+      }
+    },
+    {
+      "number": "4",
+      "title": "Erweiterung der Mobilfunkstandorte Bodelschwinghstraße 1, Bahnhofstraße 5 und am Walnußweg - Fl.Nr. 1704 – Bezug MI-11/2014",
+      "reference": "MI-64/2014",
+      "proposal": {
+        "kind": "Mitteilungsvorlage",
+        "department": "Hochbau-Verwaltung",
+        "background": [
+          "In der Sitzung des Bauausschusses am 10.02.2014 wurde bereits über die vorliegende Standortbescheinigung für den Mobilfunkstandort Erlbacher Straße 112 berichtet. Zwischenzeitlich liegen auch die Standortbescheinigungen für die Bodelschwinghstraße 1, Bahnhofstraße 5 und am Walnußweg - Fl.Nr. 1704 vor. In Kürze wird hier der Ausbau der Mobilfunkstandorte für die Ergänzung auf LTE-Technik erfolgen."
+        ],
+        "costs": [],
+        "decision": []
+      }
+    },
+    {
+      "number": "5",
+      "title": "[Name im Original], Paradeisgasse 11, Wohnhausumbau sowie Dachausbau",
+      "reference": "VL-161/2014",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Verwaltung",
+        "background": [
+          "Vorhaben:",
+          "Das bestehende Wohngebäude soll umgebaut und im II. DG um ein Zimmer erweitert werden. Im EG wird ein bestehendes Fenster zu einer Tür vergrößert, um von dort aus in den Innenhof zu gelangen. Im I. OG wird ein Steg angebracht, um von dem Essbereich auf einen bestehenden Balkon zu gelangen. Hierzu muss auch ein bestehendes Fenster in eine Türe umgebaut werden.",
+          "Bauplanungsrecht:",
+          "Nach den Festsetzungen des Bebauungsplans Nr. XII B - Äußere Altstadt –ist das Wohngebäude allgemein zulässig.",
+          "Bauordnungsrecht:",
+          "Der Aufenthaltsraum im II. DG müsste eigentlich an einen notwendigen Treppenraum angeschlossen sein. Da dies nicht der Fall ist, wurde mit der Feuerwehr die Anleitermöglichkeit an das Gebäude besprochen, welche so möglich ist. Zur Kompensation wird eine flächendeckende interne Brandmeldeanlage vorgesehen."
+        ],
+        "costs": [],
+        "decision": [
+          "Das gemeindliche Einvernehmen zum Wohnhausumbau sowie Dachausbau wird erteilt."
+        ]
+      }
+    },
+    {
+      "number": "6",
+      "title": "[Name im Original], Karl-Rahn-Weg 3, Neubau Einfamilienwohnhaus",
+      "reference": "VL-163/2014",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Verwaltung",
+        "background": [
+          "Der Bauantrag wurde zurückgezogen."
+        ],
+        "costs": [],
+        "decision": []
+      }
+    },
+    {
+      "number": "7",
+      "title": "[Name im Original], Obere Schmiedgasse 9/11, Anbringen einer Fassadenbeschriftung mit untergeordnetem Logo",
+      "reference": "VL-164/2014",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Verwaltung",
+        "background": [
+          "Vorhaben:",
+          "Im Zuge der Sanierung des Anwesens Obere Schmiedgasse 9/11 wird jetzt auch die Fassade neu gestrichen. Als Außenwerbung beantragt Herr [Name im Original] eine zweizeilige Fassadenbeschriftung mit untergeordnetem Logo. Aus gestalterischen Gründen möchte der Antragssteller kein Firmenschild anbringen, sondern bevorzugt eindeutig die Fassadenbeschriftung, da sie besser zu dem Haus passt und qualitätsvoller wirkt.",
+          "Bauordnungsrecht:",
+          "Gemäß § 6 Nr. 3 der Altstadtwerbeanlagensatzung sind Logos bei Fassadenbeschriftungen generell unzulässig (im Gegensatz zu Firmenschildern, wo sie untergeordnet zulässig sind). Deswegen müsste hier eine Abweichung genehmigt werden. Dagegen spricht, dass das Vorhaben einen Präzedenzfall darstellt, da bisher bei Fassadenbeschriftungen keine Logos genehmigt wurden. Für eine Genehmigung trägt der Antragssteller vor, dass er sich selbst auch der Denkmalpflege verpflichtet fühlt und bereits viel Geld in die Sanierung des Anwesens gesteckt hat. Hierzu ist anzumerken, dass die Sanierung nach Ansicht der Verwaltung tatsächlich vorbildlich durchgeführt worden ist. Seiner Meinung nach sind die Logos deutlich untergeordnet zum Schriftzug. Sie harmonieren auch bei einer Ausführung als Fassadenbeschriftung gestalterisch gut mit dem Anwesen und fügen sich in das Stadtbild ein. Dabei soll auch berücksichtigt werden, dass es sich um historische Symbole (Schild und Schwert) handelt."
+        ],
+        "costs": [],
+        "decision": [
+          "1. Die beantragte Abweichung von § 6 Nr. 3 Altstadtwerbeanlagensatzung wird verweigert. In Zusammenhang mit der Fassadenbeschriftung dürfen die Logos nicht ausgeführt werden. 2.Im Übrigen wird das gemeindliche Einvernehmen für die beantragte Fassadenbeschriftung in der gezeigten Form erteilt."
+        ]
+      }
+    },
+    {
+      "number": "8",
+      "title": "Fa. Hocher Hotel & Cafe GmbH, Schmidtsgäßchen 6, Anbringen einer Fassadenbeschriftung mit untergeordnetem Logo",
+      "reference": "VL-165/2014",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Verwaltung",
+        "background": [
+          "Abgesetzt, weil der Antragssteller auf das Logo verzichtet."
+        ],
+        "costs": [],
+        "decision": []
+      }
+    },
+    {
+      "number": "9",
+      "title": "[Name im Original], Wenggasse 42, Anbringen eines Auslegers und eines Firmenschildes mit Logo",
+      "reference": "VL-166/2014",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Verwaltung",
+        "background": [
+          "Vorhaben:",
+          "Im Anwesen Wenggasse 42 soll noch im Juni wieder ein Friseursalon eröffnet werden. Dazu soll an dem vorhandenen Ausleger ein neuer Schild angebracht werden.",
+          "Außerdem soll an der Fassade ein Firmenschild angebracht werden, der den Schriftzug „Grüner Salon“ in Kombination mit einem Logo enthält.",
+          "Bauordnungsrecht:",
+          "Nach § 5 Abs. 1 Nr. 6 der Altstadtwerbeanlagensatzung sind Logos auf Firmenschildern nur zulässig, wenn sie „deutlich untergeordnet zur Schrift angeordnet“ werden. Nach Ansicht der Verwaltung kann bei der hier beantragten Kombination noch eine Unterordnung des Logos angenommen werden, sodass der Firmenschild genehmigungsfähig ist."
+        ],
+        "costs": [],
+        "decision": [
+          "Bei der beantragten Kombination kann das Logo als untergeordnet i.S.d. Altstadtwerbeanlagensatzung angesehen werden. Das gemeindliche Einvernehmen wird antragsgemäß erteilt."
+        ]
+      }
+    },
+    {
+      "number": "10",
+      "title": "Vergaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "10.1",
+      "title": "Neubau einer Mehrzweckhalle, Friedrich-Hörner-Weg 11, Rothenburg ob der Tauber - Planung der Außenanlagen",
+      "reference": "MI-50/2014",
+      "proposal": {
+        "kind": "Dringlichkeitsentscheidung",
+        "department": "Hochbau-Technik",
+        "background": [
+          "Im Rahmen der Planung und Errichtung des Neubaus der Mehrzweckhalle sind Leistungen für die Planung der Freianlagen zu erbringen.",
+          "Vom Stadtbauamt wurde der hierfür als sehr geeignet beurteilte Landschaftsarchitekt Dipl.- Ing.Univ. Stefan Haider, Dombühl, zur Angebotsabgabe aufgefordert.",
+          "Die Honorarsumme beträgt laut Angebot vom 11.04.2014 brutto ca. EUR 38.987,09. Herr Haider verzichtet aufgrund der räumlichen Nähe auf Nebenkosten. Vom Stadtbauamt wird vorgeschlagen Herrn Haider den Auftrag zu erteilen.",
+          "Die Beauftragung soll stufenweise erfolgen; zunächst die Entwurfsplanung mit einer Auftragssumme von EUR 7.515,59.",
+          "Da es für die weitere Planung sinnvoll ist, sofort einen Landschaftsarchitekten mit einzubinden, hat Herr Oberbürgermeister Hartl am 07.05.2014 für die Beauftragung eine Dringlichkeitsentscheidung gem. Art. 37 Abs. 3 GO getroffen."
+        ],
+        "costs": [
+          "Mittel stehen im Rahmen der Gesamtbaumaßnahme zur Verfügung."
+        ],
+        "decision": []
+      }
+    },
+    {
+      "number": "10.2",
+      "title": "Generalsanierung und Erweiterung der Luitpold-Grundschule Rothenburg o.d.T., Topplerschulhaus, Topplerweg 15, Rothenburg ob der Tauber - Stahl -/ Metallbauarbeiten",
+      "reference": "VL-133/2014",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Technik",
+        "background": [
+          "Von dem vom Stadtbauamt im Rahmen einer beschränkten Ausschreibung zur Angebotsabgabe aufgeforderten Firmen haben sich an der Submission 4 Firmen beteiligt. Nach Wertung und Prüfung der eingereichten Angebote durch das Architekturbüro Christl + Bruchhäuser GmbH, Frankfurt am Main, wird vorgeschlagen, der Fa. Haag, Steinsfeld, den Auftrag auf der Grundlage des Angebotes vom 29.04.2014 zu erteilen."
+        ],
+        "costs": [
+          "Mittel stehen im Rahmen der Gesamtbaumaßnahme zur Verfügung. Kostenschätzung EUR 46.483,52; Auftragssumme EUR 30.143,81, Minderkosten EUR 16.339,71"
+        ],
+        "decision": [
+          "Der Auftrag für die Stahl -/ Metallbauarbeiten bei der Generalsanierung und Erweiterung der Luitpold-Grundschule Rothenburg o.d.T., Topplerschulhaus, Topplerweg 15, Rothenburg ob der Tauber wird der Fa. Haag, Steinsfeld, erteilt. Auftragsgrundlage ist das Angebot vom 29.04.2014; die Auftragssumme beträgt EUR 30.143,81."
+        ]
+      }
+    },
+    {
+      "number": "10.3",
+      "title": "Generalsanierung und Erweiterung der Luitpold-Grundschule Rothenburg o.d.T., Topplerschulhaus, Topplerweg 15, Rothenburg ob der Tauber - Estricharbeiten",
+      "reference": "VL-134/2014",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Technik",
+        "background": [
+          "Von dem vom Stadtbauamt im Rahmen einer beschränkten Ausschreibung zur Angebotsabgabe aufgeforderten Firmen hat sich an der Submission nur eine Firma beteiligt. Nach Prüfung und Wertung des Angebotes durch das Architekturbüro Christl + Bruchhäuser GmbH, Frankfurt am Main, wird vorgeschlagen der Fa. Michel, Wilburgstetten, den Auftrag auf der Grundlage des Angebotes vom 28.04.2014 zu erteilen."
+        ],
+        "costs": [
+          "Mittel stehen im Rahmen der Gesamtbaumaßnahme zur Verfügung. Kostenschätzung EUR 71.300,81; Auftragssumme EUR 74.449,38; Mehrkosten EUR 3.148,57."
+        ],
+        "decision": [
+          "Der Auftrag für die Estricharbeiten bei der Generalsanierung und Erweiterung der Luitpold-Grundschule Rothenburg o.d.T., Topplerschulhaus, Topplerweg 15, wird der Fa. Michel, Wilburgstetten, erteilt. Auftragsgrundlage ist das Angebot vom 28.04.2014; die Auftragssumme beträgt EUR 74.449,38."
+        ]
+      }
+    },
+    {
+      "number": "10.4",
+      "title": "Brunnen im Heringsbronnengäßchen, Rothenburg ob der Tauber; Brunnensanierung - Naturwissenschaftliche Arbeiten",
+      "reference": "VL-146/2014",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Technik",
+        "background": [
+          "Von dem vom Stadtbauamt im Rahmen einer beschränkten Ausschreibung zur Angebotsabgabe aufgeforderten Firmen haben sich an der Submission 4 Firmen beteiligt. Nach Wertung der eingereichten Angebote wird vorgeschlagen, der Fa. Herzig, Rot am See, den Auftrag auf der Grundlage des Angebotes vom 07.05.2014 zu erteilen."
+        ],
+        "costs": [
+          "Mittel stehen zur Verfügung. Kostenschätzung EUR 65.000; Auftragssumme EUR 45.765,97; Minderkosten EUR 19.234,03."
+        ],
+        "decision": [
+          "Der Auftrag für die naturwissenschaftlichen Arbeiten bei der Sanierung des Brunnens im Heringsbronnengäßchen wird der Fa. Herzig, Rot am See, erteilt. Auftragsgrundlage ist das Angebot vom 07.05.2014; die Auftragssumme beträgt EUR 46.699,97 ./. 2 % Nachlass ohne Bedingung."
+        ]
+      }
+    },
+    {
+      "number": "11",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "12",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

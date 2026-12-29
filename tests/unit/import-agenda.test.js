@@ -3,6 +3,7 @@ import {
   joinLines,
   joinSuperscripts,
   parseAgenda,
+  toParagraphs,
   replaceTables
 } from "../../scripts/import-agenda.mjs";
 
@@ -204,6 +205,119 @@ describe("Import der Tagesordnung", () => {
       ["Fahrzeug."],
       ["Abfall."]
     ]);
+  });
+
+  test("übernimmt keine Anlagen ohne Kopfzeile", () => {
+    const { meeting, items } = parseAgenda(
+      [
+        page(
+          "Gremium: a) Ortsbesichtigungen des Bauausschusses",
+          "Sitzungsdatum: Montag, 26.05.2014",
+          "Sitzungsbeginn: für a) Ortsbesichtigung: 16:30 Uhr",
+          "für b) Sitzung: 18:00 Uhr",
+          "Öffentliche Sitzung",
+          "1. Plan VL-1/2014"
+        ),
+        page(
+          "Beschlussvorlage VL-1/2014 zum TOP 1. (exportiert: 20.05.2014)",
+          "Drucksache: VL-1/2014 - öffentlich -",
+          "Beratungsfolge Termin Bemerkungen",
+          "Plan",
+          "Sachverhalt:",
+          "Erste Seite."
+        ),
+        page("Zweite Seite.", "Beschlussvorlage VL-1/2014 vom 19.05.2014 Seite 2"),
+        page("1UQEHUJ", "Gescannte Anlage")
+      ],
+      SOURCE
+    );
+
+    expect(meeting).toMatchObject({ committee: "bau", time: "18:00" });
+    expect(items[0].proposal.background.join(" ")).toBe(
+      "Erste Seite. Zweite Seite."
+    );
+  });
+
+  describe("Listen", () => {
+    // Zeilen eines Blocks ohne größeren Abstand; 6 Punkte je Zeichen.
+    const block = (...texts) =>
+      texts.map((text, index) => ({
+        text,
+        x: 0,
+        end: text.length * 6,
+        y: 700 - index * 14,
+        page: 1
+      }));
+
+    test("trennt nummerierte Punkte, auch wenn sie umbrechen", () => {
+      expect(
+        toParagraphs(
+          block(
+            "1. Der Bebauungsplan wird in der Fassung vom",
+            "2. Mai aufgestellt.",
+            "2. Die Verwaltung wird beauftragt:",
+            "a) auszulegen und",
+            "b) zu beteiligen."
+          )
+        )
+      ).toEqual([
+        "1. Der Bebauungsplan wird in der Fassung vom 2. Mai aufgestellt.",
+        "2. Die Verwaltung wird beauftragt:",
+        "a) auszulegen und",
+        "b) zu beteiligen."
+      ]);
+    });
+
+    test("hält Zahlen außer der Reihe und Geschosse im Satz", () => {
+      expect(
+        toParagraphs(
+          block("Betroffen sind die Räume im", "2. OG und im", "7. Abschnitt")
+        )
+      ).toEqual(["Betroffen sind die Räume im 2. OG und im 7. Abschnitt"]);
+    });
+
+    test("behält gewollte Umbrüche und setzt Fließtext zusammen", () => {
+      expect(
+        toParagraphs(
+          block(
+            "Der Stadtrat hat in seiner letzten Sitzung die folgenden",
+            "Vorhaben beschlossen:",
+            "Schule",
+            "Kläranlage"
+          )
+        )
+      ).toEqual([
+        "Der Stadtrat hat in seiner letzten Sitzung die folgenden Vorhaben beschlossen:",
+        "Schule",
+        "Kläranlage"
+      ]);
+    });
+
+    test("ersetzt Aufzählungszeichen aus Symbolschriften", () => {
+      expect(toParagraphs(block("\uf0b7 Strom", "• Wasser", "o Gas"))).toEqual([
+        "– Strom",
+        "– Wasser",
+        "– Gas"
+      ]);
+    });
+
+    test("erkennt eine Tabelle am ganzen Block", () => {
+      expect(toParagraphs(block("Soll 10 20 30", "Holz 5", "Mieten"))).toEqual([
+        "[Tabelle im Original]"
+      ]);
+    });
+  });
+
+  test("fasst leere Vordrucke zusammen, aber keine Beschlüsse", () => {
+    const decision = "Lampen des Herstellers ………… Typ ……… sind zu installieren.";
+
+    expect(
+      replaceTables([
+        "SPD-Fraktion: 1. Stellvertreter:………… 2. Stellvertreter:…………..",
+        "…..-Fraktion ………...",
+        decision
+      ])
+    ).toEqual(["[Leere Felder im Original]", decision]);
   });
 
   test("nimmt die Adresse aus den gespeicherten Sitzungen", () => {

@@ -1,0 +1,50 @@
+{
+  "meeting": {
+    "committee": "finanz",
+    "date": "2015-10-01",
+    "time": "19:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2015-09-24",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 23.07.15",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Stadtarchiv, Milchmarkt 2, Rothenburg ob der Tauber; Einbau einer Fahrregalanlage",
+      "reference": "VL-302/2015",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Technik",
+        "background": [
+          "Im Stadtarchiv ist der Einbau einer Fahrregalanlage und die statische Verstärkung der Decken vorgesehen.",
+          "Um die Arbeiten im Stadtarchiv, Ausräumen, Umlagern, wieder Einräumen der Archivarien etwas zu entzerren, wurden im Frühsommer 2015 für die vermeintlich verbliebenen Haushaltsmittel von EUR 25.000,-- bauliche Maßnahmen vergeben und ausgeführt sowie zwei kleine Fahrregalanlagen ausgeschrieben und bestellt."
+        ],
+        "costs": [
+          "Bei der Übertragung der Haushaltsreste aus dem Jahr 2014 sollten die auf HhSt. 1.3111.9400 noch vorhandenen Mittel (EUR 25.000,--) in das Haushaltsjahr 2015 übertragen werden. Dies wurde auch bei der Kostenermittlung zur Haushaltsaufstellung 2015 berücksichtigt. Der Haushaltsrest wurde jedoch nicht übertragen, sondern gestrichen. Wie im Sachverhalt dargestellt wurden jedoch bauliche Maßnahmen ausgeführt und zwei kleine Fahrregalanlagen bestellt. Hierfür sind Mittel in Höhe von insgesamt EUR 25.000,-- erforderlich.",
+          "Deckungsvorschlag: Einsparung bei HhSt. 1.3650.9406 – Erstellen einer Denkmaltopografie (zur Verfügung EUR 50.000,--)."
+        ],
+        "decision": [
+          "Die außerplanmäßigen Ausgaben für das Stadtarchiv in Höhe von EUR 25.000,-- werden genehmigt. Mit der vorgeschlagenen Deckung durch Einsparung bei HhSt. 1.3650.9406 besteht Einverständnis."
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "4",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

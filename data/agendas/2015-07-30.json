@@ -1,0 +1,631 @@
+{
+  "meeting": {
+    "committee": "council",
+    "date": "2015-07-30",
+    "time": "19:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2015-07-23",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 25.06.15",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Nachuntersuchung zum Parkraumkonzept; Vortrag der Fa. GIVT",
+      "reference": "MI-33/2015",
+      "proposal": {
+        "kind": "Mitteilungsvorlage",
+        "department": "Einwohnermelde- und Ordnungsamt",
+        "background": [
+          "Herr Dr. Irmscher (Geschäftsführer), Herr Stock und Frau Morcinek stellen das Ergebnis der Nachuntersuchung zum Parkraumkonzept dar."
+        ],
+        "costs": [],
+        "decision": []
+      }
+    },
+    {
+      "number": "3",
+      "title": "Denkmalpflege, Vorstellung der Ergebnisse der Nachqualifizierung der Denkmalliste durch das Bayer. Landesamt für Denkmalpflege",
+      "reference": "MI-40/2015",
+      "proposal": {
+        "kind": "Mitteilungsvorlage",
+        "department": "Hochbau-Verwaltung",
+        "background": [
+          "Frau Dr. Rita Hannig (Bodendenkmäler) und Herr Dr. Karl Gattinger (Baudenkmäler) stellen die Ergebnisse des Nachqualifizierungs-Projektes der Denkmalliste vor."
+        ],
+        "costs": [],
+        "decision": []
+      }
+    },
+    {
+      "number": "4",
+      "title": "Bestellung von Vertretern der Beiräte und Neubestellung von Frau Karin Bierstedt als Beirätin für den Kultur- und Tourismusausschuss",
+      "reference": "VL-224/2015",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "I/1b Vorzimmer OB und ORR",
+        "background": [
+          "Mit Schreiben vom 24.02.2015 wurden die Beiräte angeschrieben, jeweils einen Vertreter zu benennen. Eine Rückmeldung erfolgte von:",
+          "Verkehrsverein Rothenburg: Frau Jutta Striffler, Vertreter Herr Dr. Karl-Heinz Schneider Hotel- und Gaststättenverband: Frau Marion Beugler, Vertreterin Frau Brigitte Klingler",
+          "Herr Kirchenmusikdirektor Ulrich Knörr, kein Vertreter",
+          "Verein der Rothenburger Gästeführer Frau Karin Bierstedt, Vertreter Herr Lothar Schmidt",
+          "Für den Gästeführerverein war bislang Herr Daniel Weber als Beirat bestellt. Herr Weber hat darum gebeten ihn aus der Tätigkeit als Beirat zu entlassen und an seiner Stelle Frau Karin Bierstedt zu benennen."
+        ],
+        "costs": [],
+        "decision": [
+          "1. Der Stadtrat entlässt Herrn Daniel Weber aus seiner Tätigkeit als Beirat im Kultur- und Tourismusausschuss und bestellt an seiner Stelle Frau Karin Bierstedt als Beirätin (Verein Rothenburger Gästeführer).",
+          "2. Der Stadtrat beschließt folgende Vertreter/innen für die Beiräte des Kultur- und Tourismusausschusses zu bestellen:",
+          "Verkehrsverein Rothenburg: Vertreter Herr Dr. Karl-Heinz Schneider",
+          "Hotel- und Gaststättenverband: Vertreterin Frau Brigitte Klingler",
+          "Verein der Rothenburger Gästeführer: Vertreter Herr Lothar Schmidt"
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "title": "1. Änderung der Geschäftsordnung vom 30.06.2015 – Bildung eines Konzessionierungsausschusses 2. Bestellung der Mitglieder des Konzessionierungsausschusses und der/des Ausschussvorsitzenden",
+      "reference": "VL-228/2015 1. Ergänzung",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "I/1b Vorzimmer OB und ORR",
+        "background": [
+          "Der Hauptausschuss hat in seiner Sitzung vom 06.10.2014 (VL-302/1014) die Beauftragung der Kanzlei Becker Büttner Held der Durchführung des Stromkonzessionsvergabeverfahrens für die westlichen Ortsteile beauftragt.",
+          "Seither sind eine Vielzahl von gerichtlichen Entscheidungen ergangen, die eine genauere Strukturierung des durchzuführenden Verfahrens und der zu Grunde liegenden Kriterien ermöglichen.",
+          "Die Stadt ist zur Durchführung eines transparenten und diskriminierungsfreien Vergabeverfahrens verpflichtet:",
+          "Hierbei ist zu berücksichtigen, dass diese Kriterien auch bei der Verfahrensgestaltung zu beachten sind. Vorliegend gibt es die Besonderheit, dass die Stadt einerseits die Vergabestelle darstellt und auf der anderen Seite sich möglicherweise eine städtische Eigengesellschaft um die Stromkonzession bemüht. In dieser Konstellation, in der die Stadt quasi sowohl als Anbieter, als auch auf der Nachfrageseite auftritt, verlangt das Kartellrecht zur Wahrung des Neutralitätsgebots in Anlehnung an den Rechtsgedanken des § 16 Vergabeverordnung (VgV)* eine organisatorische und personelle Trennung zwischen der Kommune als verfahrensleitende Stelle und des kommunalen Unternehmens als Bieter. *(1) Als Organmitglied oder Mitarbeiter eines Auftraggebers oder als Beauftragter oder als Mitarbeiter eines Beauftragten eines Auftraggebers dürfen bei Entscheidungen in einem Vergabeverfahren für einen Auftraggeber als voreingenommen geltende natürliche Personen nicht mitwirken, soweit sie in diesem Verfahren …",
+          "3. a) bei einem Bieter oder Bewerber gegen Entgelt beschäftigt oder bei ihm als Mitglied des Vorstandes, Aufsichtsrates oder gleichartigen Organs tätig sind … es sei denn, dass dadurch für die Personen kein Interessenskonflikt besteht oder sich die Tätigkeiten nicht auf die Entscheidungen in dem Vergabeverfahren auswirken.",
+          "Auf der anderen Seite stellt die Beteiligung von Stadtratsmitgliedern und des Oberbürgermeisters im Aufsichtsrat keinen Ausschlussgrund für das Stadtratsgremium gemäß Art. 49 GO dar. Die im Aufsichtsrat der Stadtwerke vertretenen Stadtratsmitglieder können demnach nicht einfach nach Art. 49 GO von der Beratung und Beschlussfassung im Stadtrat ausgeschlossen werden. Ein entsprechend gefasster Beschluss wäre demnach rechtswidrig.",
+          "Diese Kollision der gesetzlichen Vorschriften gilt es aufzulösen.",
+          "Es wird daher vorgeschlagen in Anlehnung an eine Stellungnahme des Bayerischen Staatsministerium des Inneren aus dem Jahr 2013 einen eigenständigen Konzessionierungsausschuss zu bilden, der als einzigen Gegenstand die ausschließliche Behandlung des Konzessionierungsverfahrens und die Vergabe hat. In diesen Ausschuss können dann die Fraktionen diejenigen Vertreter entsenden, die nicht im Aufsichtsrat der Stadtwerke Rothenburg GmbH sitzen, so dass eine mögliche Interessenkollision vermieden werden kann.",
+          "Die Besetzung dieses Ausschusses erfolgt nach dem Proporzverfahren nach Hare/Niemeyer, sowie dies in der Geschäftsordnung vorgesehen ist. Zudem ist der Ausschussvorsitz zu regeln. Nachdem sowohl Herr Oberbürgermeister Hartl, Herr Bürgermeister Förster, als auch Herr Bürgermeister Kölle und Frau Stadträtin Striffler als Stellvertreter des Oberbürgermeisters aufgrund ihrer Aufsichtsratstätigkeit verhindert sind, wird vorgeschlagen den Ausschussvorsitz auf Frau Stadträtin Landgraf als Nächste in der Geschäftsordnung vorgesehene Vertreterin des Oberbürgermeisters zu übertragen.",
+          "Ferner wird vorgeschlagen den Ausschuss mit sieben Mitgliedern zu besetzen, wobei nach den rechtlichen Vorgaben eine Anrechnung des Ausschussvorsitzes von Frau Landgraf auf die Sitzverteilung nicht stattfindet.",
+          "Es wird demnach für die Stadtratssitzung vorgeschlagen in die Geschäftsordnung den unten im Beschlussvorschlag aufgeführten § 9 a einzufügen, sowie mit weiterem Beschluss (siehe Beschlussvorschlag 2) die Besetzung des Konzessionierungsausschusses zu regeln.",
+          "Abschließend ist auf hinzuweisen, dass die vorgeschlagene Verfahrensweise mit der Rechtsaufsichtsbehörde abgestimmt und von dort aus gebilligt wurde"
+        ],
+        "costs": [],
+        "decision": [
+          "1. Der Stadtrat beschließt die 1. Änderung der Geschäftsordnung vom 30.06.2015 (gemäß Anlage 1).",
+          "2. Gemäß § 9 a neu der Geschäftsordnung des Stadtrates wird ein Konzessionierungsausschuss mit sieben Ausschussmitgliedern und dem/der Vorsitzenden gebildet. Die Berechnung der Anzahl der Ausschusssitze erfolgt geschäftsordnungsgemäß nach dem Verfahren Hare/Niemeyer. Danach ergibt sich folgende Aufteilung:",
+          "SPD (zwei Mitglieder):",
+          "CSU (zwei Mitglieder):",
+          "Grüne (ein Mitglied):",
+          "FRV (ein Mitglied):",
+          "UR (ein Mitglied):",
+          "In den Konzessionierungsausschuss werden die vorgeschlagenen Mitglieder entsandt.",
+          "Der Ausschussvorsitz wird Frau Stadträtin Landgraf übertragen."
+        ]
+      }
+    },
+    {
+      "number": "6",
+      "title": "Änderung der Gebührensatzung der städtischen Musikschule",
+      "reference": "VL-244/2015",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Städtische Musikschule",
+        "background": [
+          "1. Erweiterung des Klavierunterrichtsangebots um einen Klaviergruppenunterricht",
+          "Das bisherige Angebot beim Klavierunterricht umfasst nur Einzelunterricht. Um Anfragen nach Gruppenunterricht nachkommen zu können, ist es erforderlich den Klaviergruppenunterricht in die Gebührensatzung aufzunehmen.",
+          "Klavierunterricht (Einzel) Klavierunterricht (Gruppe 2 Schüler) 30 Minuten EUR 46,00 30 Minuten EUR 26,00",
+          "45 Minuten EUR 69,50 45 Minuten EUR 39,00",
+          "Die Berechnung der Gebühren für den Klaviergruppenunterricht wurden analog zum Verhältnis der Gebühren beim normalen Instrumentalunterricht (Einzel/Gruppe 2 Schüler) berechnet.",
+          "2. Ermäßigung für ein 2. Instrument",
+          "Ab und zu ist es der Fall, dass Kinder auf einem 2. Instrument Unterricht nehmen. Durchschnittlich waren dies in den letzten Jahren 4-7 Schüler im Jahr. Diesen Eltern sollte die Möglichkeit angeboten werden - wie an vielen Musikschulen bereits üblich - eine ähnliche Ermäßigung gewähren zu können, wie es im Bereich der Geschwisterermäßigung gehandhabt wird.",
+          "Als Ermäßigungssatz sind 20 % auf die Gebühren des 2. Instrumentalunterrichts vorgesehen.",
+          "Beispielrechnung: Jahresgebühr für Instrumentalunterricht (45 Min/Einzel)",
+          "EUR 780,00",
+          "Jahresgebühr für 2. Instrumentalunterricht (30 Min/Einzel)",
+          "EUR 516,00",
+          "Gesamt ohne Ermäßigung EUR 1.296,00",
+          "Gesamt mit 20% Ermäßigung EUR 1.192,80 Differenz EUR 103,20",
+          "Die Gebührenermäßigung für die Eltern ist spürbar, der Gebührenausfall für die Musikschule ist im Verhältnis zu dem Gesamtgebührenaufkommen im Promillebereich (500-800 Euro je nach Anzahl und Unterrichtsformwahl). Das Zeichen, attraktiv für die Eltern und ihre Kinder hinsichtlich des Unterrichtsangebots zu sein, wäre deutlich.",
+          "3. Monatliche Gebühr von 1 Euro für Urheberrechte",
+          "Diese Gebühr wird, wie vom Verband Deutscher Musikschulen empfohlen, als Gegenfinanzierung für den noch abzuschließenden Kopiervertrag genutzt. Erhoben wird er nur von Schülern mit Instrumentalunterricht.",
+          "Die hierfür notwendigen Änderungen in der Gebührensatzung für die Musikschule sind beigefügt. Es wird vorgeschlagen, die Änderungen zu beschließen. Mit Beginn des neuen Schuljahres 2015/16 am 01.10.2015 sollen diese wirksam werden."
+        ],
+        "costs": [
+          "s. o."
+        ],
+        "decision": [
+          "Der Stadtrat beschließt die als Anlage beigefügte 2. Satzung zur Änderung der Gebührensatzung für die Musikschule."
+        ]
+      }
+    },
+    {
+      "number": "7",
+      "title": "Erlass einer Satzung zur Durchführung von Bürgerentscheiden",
+      "reference": "VL-198/2015",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Einwohnermelde- und Ordnungsamt",
+        "background": [
+          "Zur Durchführung von Bürgerentscheiden gelten die gesetzlichen Vorgaben des Art. 18 a der Gemeindeordnung (GO). Beim Bürgerentscheid 2014 hat sich gezeigt, dass verschiedene Angelegenheiten einer zusätzlichen Regelung bedürfen. Dies wurde 2014 durch Stadtratsbeschlüsse festgelegt. Allerdings hat sich hierbei herausgestellt, dass sich alleine vom zeitlichen Ablauf dies sehr schwierig gestaltet hat.",
+          "Art. 18 a Abs. 17 GO sieht deshalb vor, dass die Gemeinden näheres zu den Bürgerentscheiden in einer Satzung regeln können. Die beiliegende Satzung ist sehr schlank gehalten. Sie enthält aber alle Regelungen, die für einen reibungslosen Ablauf zur Durchführen von Bürgerentscheiden erforderlich sind. Die Satzung wurde von der Aufsicht als für in Ordnung befunden."
+        ],
+        "costs": [
+          "ohne"
+        ],
+        "decision": [
+          "Die beiliegende Satzung zur Durchführung von Bürgerentscheiden wird beschlossen (Anlage 1)."
+        ]
+      }
+    },
+    {
+      "number": "8",
+      "title": "Halbjahresbericht 2015",
+      "reference": "MI-37/2015",
+      "proposal": {
+        "kind": "Mitteilungsvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Vom 05. bis 07. Mai fand die 146. Sitzung des Arbeitskreises Steuerschätzung statt. Als Ergebnis wurde festgehalten, dass Bund, Länder und Gemeinden auch in den nächsten Jahren mit einer soliden Einnahmebasis rechnen können und sich die wirtschaftliche Entwicklung in Deutschland weiter durch steigende Beschäftigung, wachsende Einkommen der privaten Haushalte und stabilen Gewinnen der Unternehmen äußert. Die Einnahmeerwartungen der Kommunen wurden dabei um ein Plus von 1,1 Mrd. EUR gegenüber den Zahlen der Steuerschätzung vom November 2014 prognostiziert.",
+          "Anfang des Jahres schien sich diese Prognose auch bei uns im Gewerbesteuersoll niederzuschlagen. Mit 8,1 Mio. EUR lagen wir gut im Planansatz von 8 Mio. EUR.",
+          "Anfang April kam dann die erste höhere Rückzahlung aus einer Veranlagung und Anpassung der Vorauszahlungen; weitere hohe Herabsetzungen von Vorauszahlungen kamen bis Mitte des Jahres dazu. Derzeit liegt das Gewerbesteuersoll knapp 1,4 Mio. EUR unter dem Ansatz. Ob sich dieser Trend in den nächsten Monaten umkehrt erscheint äußerst fraglich. Die letzten 3 Jahre haben gezeigt, dass sich im zweiten Halbjahr die Solleinnahmen bei der Gewerbesteuer weder stark nach oben noch nach unten bewegt haben.",
+          "A) Der Abgleich der Gesamteinnahmen und –ausgaben im Verwaltungshaushalt zeigt zum 30.06. folgendes Bild:",
+          "[Tabelle im Original]",
+          "Es ist deutlich zu sehen, dass wir im laufenden Haushaltsjahr im Vergleich mit den letzten beiden Halbjahren im Saldo schlechter liegen. Aus heutiger Sicht erscheint der Ausgleich des Verwaltungshaushalts noch nicht akut gefährdet, allerdings ist damit zu rechnen, dass die Zuführung vom Verwaltungs- in den Vermögenshaushalt in der veranschlagten Höhe von rd. 1,3 Mio. EUR nicht erreicht wird. Diese Mittel fehlen damit auf der Einnahmenseite des Vermögenshaushaltes.",
+          "B) Übersicht des Anordnungssoll bei den wichtigsten Einnahmequellen im Verwaltungshaushalt:",
+          "[Tabelle im Original]",
+          "Konz.Abgabe Strom",
+          "Planansatz 560.000 560.000 Soll 289.446 288.645 in Prozent 51,7 51,4 Holzverkauf Stadt Holz konnte wg. Witterung erst spät gerückt werden. Planansatz 370.000 370.000 Soll 213.216 265.016 in Prozent 57,6 71,6 Mieteinnahmen/NK derzeit stehen 24 Wohnungen wegen notwendiger Planansatz 1.220.000 1.261.610 Sanierungen leer; geschätz-Soll 1.204.053 1.194.104 ter Sanierungsaufwand rd.. 1,1 Mio. Mietausfall ca. 50 in Prozent 98,7 94,7",
+          "Tsd. € jährlich Grundsteuer B",
+          "Planansatz 1.750.000 1.740.000 Soll 1.751.963 1.739.074 in Prozent 100,1 99,9 Gewerbesteuer Gewerbesteuersoll 2014 am Jahresende 8.125.355 € Planansatz 8.000.000 7.000.000 Soll 6.655.988 8.356.584 in Prozent 83,2 119,4 Einkommenssteueranteil",
+          "Planansatz 4.940.580 4.602.000 Soll 2.568.307 2.349.292 in Prozent 51,9 51,0 Umsatzsteueranteil",
+          "Planansatz 801.337 707.000 Soll 444.632 346.519 in Prozent 55,5 48,9 ESt-Ersatzanteil",
+          "Planansatz 401.146 391.000 Soll 188.088 196.745 in Prozent 46,9 50,1 Grunderwerbssteuer",
+          "Planansatz 250.000 220.000 Soll 114.896 131.598 in Prozent 46,0 59,5 Schlüsselzuweisung 2014 hat die Stadt keine Schlüsselzuweisung erhal-Planansatz 472.000 0 ten Soll 236.174 0 in Prozent 50,0 0",
+          "C) Halbjahresergebnis der kostenrechnenden Einrichtungen:",
+          "[Tabelle im Original]",
+          "Anm: Beim RM gingen im 1. HJ 2014 die Fördermittel für die Sanierung der Esse ein (ca. 18.000 €), damit lagen die Einnahmen deutlich höher als im 1. HJ 2015. Beim Abwasser fehlen einnahmeseitig der Straßenentwässerungsanteil ca. 500 Tsd. € und auf der Ausgabenseite die Buchung der Kalk. Kosten (ca. 800 Tsd. €). Wegen der Umstellung der Finanzbuchhaltung konnte dies im ersten Halbjahr nicht mehr durchgeführt werden. Der hier gezeigte Deckungsgrad zeigt daher ein schiefes Bild.",
+          "D) Stand der Investitionsmaßnahmen über 100.000 €:",
+          "Brandschutzmaßnahmen Rathaus (HhSt. 1.0689.9402)",
+          "Haushaltsansatz insgesamt: 350.000,00 € (HJ 2012 bis 2014)",
+          "Bisher verausgabt: 73.131,36 € noch zur Verfügung: 276.868,64 €",
+          "Bis auf Restarbeiten ist die Maßnahme abgeschlossen. Die Fertigstellung und Abrechnung soll bis Ende 2015 erfolgen. Es werden Einsparungen von ca. 100.000 € erwartet.",
+          "Fassadensanierung Ratstrinkstube (HhSt. 1.0689.9405) ohne Befunduntesuchung Haushaltsansatz gesamt: 779.000,00 € (HJ 2012 bis 2014)",
+          "Bisher verausgabt: 772.283,35 € noch zur Verfügung: 6.716,65 €",
+          "Fördermittel beantragt: 310.000,00 € bisher vereinnahmt: 170.000,00 € (Fassadenprogramm der StBauF)",
+          "Die Maßnahme ist bis auf kleine Restarbeiten abgeschlossen. Die Fertigstellung und Abrechnung soll bis Ende 2015 erfolgen.",
+          "Hochbaumaßnahme Grüner Markt 1/Rosmaringäßchen 2 (HhSt. 1.0689.9406) Haushaltsansatz gesamt: 815.000,00 € (HJ 2012 bis 2015)",
+          "Bisher verausgabt: 287.012,92 € noch zur Verfügung: 527.987,08 €",
+          "Die Teilbaumaßnahme WC und EG sind voraussichtlich bis September 2015 abgeschlossen. Die Teilbaumaßnahme Aufzug soll im August/September beginnen. Fertigstellung und Abrechnung ist für 2016 vorgesehen.",
+          "FFW Anschaffung eines LF 20 (1.1300.9357)",
+          "Haushaltsansatz gesamt: 420.000,00 € (HJ 2015)",
+          "Bisher verausgabt: 0,00 €",
+          "Die europaweite Ausschreibung ist im Juli erfolgt. Die Vergabeentscheidung soll im Stadtrat im September erfolgen. Förderanträge an die Regierung von Mittelfranken wurden gestellt. Voraussichtliche Förderhöhe ca. 110.000 €.",
+          "Generalsanierung Grundschule (HhSt. 1.2100.9407)",
+          "Haushaltsansatz gesamt: 7.200.000,00 € (HJ 2010 bis 2016)",
+          "Kostenschätzung bisher: 7.382.000,00 € (Beschluss v. 16.05.2013)",
+          "Kostenprognose: 7.300.000,00 € (04/2015)",
+          "Bisher verausgabt: 3.062.586,17 €",
+          "Förderung voraussichtlich: 3.060.000,00 €.",
+          "Förderbescheide werden im Juli in Nürnberg durch Herr Staatsminister Söder übergeben.",
+          "Neugestaltung Spielplatz am Hornburgweg (1.4601.9554)",
+          "Haushaltsansatz gesamt: 140.000,00 € (HJ 2015)",
+          "Voraussichtliche Förderung: 84.000,00 €",
+          "Derzeit finden mit der Regierung von Mittelfranken noch Abstimmungsgespräche zu Ausschreibungsmodalitäten statt. Ein Förderantrag ist noch nicht gestellt. Vorgesehen ist, die Maßnahme noch in 2015 zu bauen und abzurechnen.",
+          "Neubau Kindertageseinrichtung (HhSt. 1.4641.9400)",
+          "Haushaltsansatz gesamt: 2.566.000,00 € (HJ 2013 bis 2015)",
+          "Bisher verausgabt: 1.930.567,60 €",
+          "Kostenprognose: 2.569.000,00 € (06/2015)",
+          "Förderung voraussichtlich: 831.000,00 € bisher vereinnahmt: 510.000,00 €",
+          "Der Kindergarten ist seit 01.06.2015 in Betrieb. Die Maßnahme wird noch in 2015 abgerechnet.",
+          "Innerörtliche Entlastungsstraße Planung (UA 6311) (2008 bis 2015)",
+          "Haushaltsansatz gesamt: 450.000,00 € (HJ 2013 bis 2015)",
+          "Bisher verausgabt: 148.135,52 € bisher vereinnahmt: 46.884,47 € (Gemeinde Neusitz)",
+          "Die Planungen laufen noch. Es ist vorgesehen, die Planungsleistungen bis Leistungsphase 5 (Ausführungsplanung) noch in 2015 abzuschließen. Weitere Planungsleistungen und die Baumaßnahme selbst sind für 2016 geplant. Der Förderantrag nach dem GVFG muss bis 01.09.2015 bei der Regierung von Mittelfranken eingereicht werden.",
+          "Heckenacker Nord BA II (HhSt. 1.6313.9510) (Bepflanzung)",
+          "Haushaltsansatz gesamt: 319.851,39 € (HJ 2012 bis 2015 einschl. HAR aus 2011) Bisher verausgabt: 146.352,09 € noch zur Verfügung: 173.499,30 €",
+          "Die Maßnahme soll noch in 2015 abgeschlossen und abgerechnet werden.",
+          "Heckenacker Mitte (HhSt. 1.6314.95109 u. 1.7015.9535/9536)",
+          "Haushaltsansatz gesamt: 956.663,31 € (HJ 2013 bis 2015) bisher verausgabt: 478.031,81 € noch zur Verfügung: 478.631,50 €",
+          "Die Kanalbauarbeiten sind abgeschlossen. Derzeit wird die Straße hergestellt (zu ca. 30% durchgeführt). Die Gesamtmaßnahme soll 2015 abgeschlossen und abgerechnet werden.",
+          "Endausbau Dr.-Bühler-Straße / Wilhelm-Staudacher-Straße (HhSt. 1.6318.9510) Haushaltsansatz gesamt: 660.000,00 € (HJ 2014 bis 2015) bisher verausgabt: 479.079,29 € noch zur Verfügung: 180.405,71 €",
+          "Die Baumaßnahme ist fertiggestellt. Die Abrechnung läuft derzeit.",
+          "Danach kann die endgültige Erschließungsbeitragsabrechnung erfolgen.",
+          "Umgestaltung Paradeisgasse (HhSt. 1.6329.9510 u. 1.7012.9535/.9536) Haushaltsansatz gesamt: 560.000,00 € (HJ 2014 bis 2015) bisher verausgabt: 120.752,95 € noch zur Verfügung 439.247,05 €",
+          "Städtebauförderung ist beantragt. Die Zustimmung zum vorzeitigen Maßnahmenbeginn liegt vor. Ein Bewilligungsbescheid ist noch nicht ergangen. Die Maßnahme ist Straßenausbaubeitragspflichtig. Die Maßnahme ist zu ca. 90% fertiggestellt. Fertigstellung und Abrechnung soll noch 2015 erfolgen.",
+          "Neugestaltung Burggasse BA II und Heringsbronnengäßchen (HhSt. 1.6331.9511 u. 1.7037.9535/.9536)",
+          "Haushaltsansatz gesamt: 1.425.000,00 € (HJ 2013 bis 2016) bisher verausgabt: 228.829,20 €",
+          "Städtebauförderung ist beantragt. Die Zustimmung zum vorzeitigen Maßnahmenbeginn liegt vor. Ein Bewilligungsbescheid ist noch nicht ergangen. Die Maßnahme ist Straßenausbaubeitragspflichtig. Die Submission der Bauleistungen soll voraussichtlich im Dezember 2015 erfolgen, die Vergabe dann im Januar 2016.",
+          "Haltestellenverlegung Topplerweg/Bensenstraße auf P 1 (HhSt. 1.6335.9511) Haushaltsansatz gesamt: 183.000,00 € (HJ 2015)",
+          "Mit der Maßnahme wurde noch nicht begonnen. Derzeit Abstimmungsgespräche mit der Regierung von Mittelfranken wegen einer möglichen Förderung. Die Planung und Ausschreibung soll bis Ende 2015 erfolgen. Die Auftragsvergabe ist für Dezember 2015 geplant.",
+          "Sanierung Ortsverbindungsstraße Brunddorf zur Staatstraße 1022 (HhSt. 1.6343.9510) Haushaltsansatz gesamt: 237.003,33 € (HJ 2013 bis HJ 2015) bisher verausgabt: 227.192,58 € noch zur Verfügung: 9.810,75 €",
+          "Die Baumaßnahme ist fertiggestellt. Abrechnung läuft derzeit.",
+          "Sanierung Sterngasse/Spitalgasse (HhSt. 1.6347.9510)",
+          "Haushaltsansatz gesamt: 100.000,00 € (HJ 2015) bisher verausgabt: 374,84 €",
+          "Zur Finanzierung sind Fördermittel aus der Städtebauförderung eingeplant. Planung, Ausschreibung und Vergabe soll bis Dezember 2015 erfolgen.",
+          "Sanierung Brücke Hohbach (HhSt. 1.6348.9510)",
+          "Haushaltsansatz gesamt: 205.000,00 € (HJ 2013 bis 2015) bisher verausgabt: 23.479,19 € noch zur Verfügung: 181.520,81 €",
+          "Wird voraussichtlich noch 2015 fertiggestellt und abgerechnet.",
+          "Anschaffung einer Kompaktkehrmaschine (HhSt. 6751.9357)",
+          "Haushaltsansatz gesamt: 135.000,00 €",
+          "Die Kompaktkehrmaschine wurde noch nicht angeschafft. Dies soll aber noch in 2015 erfolgen.",
+          "Umbaumaßnahmen zur Stabilisierung d. Ablaufwerte (HhSt. 1.7000.9580) Haushaltsansatz gesamt: 1.400.000,00 € (HJ 2015 bis 2016)",
+          "Mit der Maßnahme wurde noch nicht begonnen. Zur Finanzierung der Maßnahme ist für das HJ 2016 die Erhebung eines Verbesserungsbeitrags geplant. In 2015 sollen noch Planungsleistungen bis Leistungsphase 4 (Genehmigungsplanung) erfolgen. Die Leistungsphasen 5 bis 7 (Ausführungsplanung bis Vergabe) sollen 2016 erfolgen. Die Bauausführung ist für das Jahr 2017 vorgesehen.",
+          "Einbau eines Fettabscheiders (HhSt. 1.7000.9633)",
+          "Haushaltsansatz gesamt: 150.000,00 € (HJ 2014) bisher verausgabt: 115.394,63 €",
+          "Die Maßnahme ist abgeschlossen. Die Schlussrechnung liegt vor.",
+          "Errichtung einer Photovoltaikanlage (HhSt. 1.7000.9636)",
+          "Haushaltsansatz gesamt: 160.000,00 € (HJ 2015)",
+          "Mit der Maßnahme wurde noch nicht begonnen. Planung und Ausführung soll aber noch in 2015 erfolgen.",
+          "Kanal Spitalgasse – Trennung Misch-/Regenwasser (HhSt. 1. 7007.9535) Haushaltsansatz gesamt: 200.000,00 € (HJ 2015) bisher verausgabt: 376,86 € noch zur Verfügung: 199.625,14 €",
+          "Die Planung soll noch in 2015 erfolgen. Die Ausschreibung und Vergabe ist bis zum Jahresende 2015 vorgesehen.",
+          "Kanal Schlegeleinsweth/P5 (HhSt. 1.7035.9535)",
+          "Haushaltsansatz gesamt: 200.000,00 € (HJ 2014) bisher verausgabt: 10.372,99 € noch zur Verfügung: 189.627,01 €",
+          "Der Auftrag ist vergeben. Die Baumaßnahme soll im September beginnen. Die Fertigstellung und Abrechnung soll noch 2015 erfolgen.",
+          "Kanal Oberer Kaiserweg/Umbau von Schachtbauwerken (HhSt. 1.7045.9535) Haushaltsansatz gesamt: 120.000,00 € (HJ 2015)",
+          "Die Baumaßnahme soll noch 2015 geplant und ausgeschrieben sowie vergeben werden. Die Durchführung soll dann im Jahr 2016 erfolgen.",
+          "Sammelbehälter u. Lifter für Müllbeseitigung (HhSt. 1.7201.9350)",
+          "Haushaltsansatz gesamt: 138.000,00 € (HJ 2014)",
+          "Die Anschaffung ist erfolgt.",
+          "Neues Müllfahrzeug HhSt. 1.7201.9357)",
+          "Haushaltsansatz gesamt: 235.000,00 € (HJ 2015)",
+          "Die Beschaffung ist noch nicht erfolgt. Diese ist aber noch für 2015 vorgesehen.",
+          "Rekultivierung Deponie an der Bossendorfer Steige (Hht. 1.7201.9660)",
+          "Haushaltansatz gesamt: 452.000,00 € (HJ 2002 bis 2015) bisher verausgabt: 121.784,32 €",
+          "Die Ausschreibung soll noch in 2015 erfolgen.",
+          "Umbau ehem. Steinbruch zur Bauschuttdeponie (HhSt. 1.7201.9664)",
+          "Haushaltsansatz gesamt: 640.000,00 € (HJ 2009 bis 2015) verausgabt bisher: 205.295,34 €",
+          "Die Maßnahme ist ausgeschrieben.",
+          "Breitbandausbau (HhSt. 1.7610.9680)",
+          "Haushaltsansatz gesamt: 625.000,00 € (HJ 2013 bis 2016) bisher verausgabt: 53.367,33 €",
+          "Derzeit läuft die Angebotsabgabefrist für die Anbieter. Diese endet Anfang September. Danach erfolgt die Beschlussvorlage an den Stadtrat. Voraussichtlich noch im September.",
+          "Neubau Mehrzweckhalle (HhSt. 1.7620.9400 u.a.)",
+          "Haushaltsansatz gesamt: 7.035.000,00 € (HJ 2012 bis 2017) bisher verausgabt: 455.247,40 € (./. USt-Rückvergütung -26.659,04 €) Förderung voraussichtlich 750.000,00 €",
+          "USt-Rückvergütung vss. 850.000,00 €",
+          "Die Baumaßnahme läuft und ist noch im vorgegebenen Terminrahmen.",
+          "Erneuerung Bühnen- u. Lichttechnik Reichsstadthalle (HhSt. 1.7621.9630) Haushaltsansatz gesamt: 233.000,00 € (HJ 2013 bis 2015) bisher verausgabt: 47.092,54 € noch verfügbar: 185.907,46 €",
+          "Der Zuwendungsbescheid aus dem Sondervermögen „Energie- und Klimafonds“ ist eingegangen. Die Erneuerung der Hallenbeleuchtung wird mit 25.064,00 € gefördert. Die Aufträge sind erteilt.",
+          "Wohnungsmodernisierungen (HhSt. 1.8801.9400)",
+          "Haushaltsansatz gesamt: 250.000,00 € (HJ 2015) + HAR a. VJ: 203.890,17 €",
+          "Ausgabeermächtigung: 453.890,17 € bisher verausgabt: 24.321,06 € noch verfügbar: 429.569,11 €",
+          "Die verfügbaren Haushaltsmittel sollen noch 2015 verbraucht werden."
+        ],
+        "costs": [
+          "Entfällt."
+        ],
+        "decision": []
+      }
+    },
+    {
+      "number": "9",
+      "title": "Bestellung eines Stiftungsvertreters gem. Art. 14 Bayer. Stiftungsgesetz für die Hospitalstiftung z.Hl. Geist und die Allg. Wohlfahrtsstiftung",
+      "reference": "VL-195/2015",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Nach Art. 14 Abs. 1 des Bayer. Stiftungsgesetzes kann die Stadt Rothenburg ob der Tauber als das Vertretungsorgan der Hospitalstiftung z.Hl. Geist sowie der anderen von der Stadt verwalteten rechtsfähigen Stiftungen keine Rechtsgeschäfte im Namen einer dieser Stiftungen abwickeln, wenn sie gleichzeitig als Vertragspartei auftritt. Gem. Art. 14 Abs. 1 Satz 2 Bayer. Stiftungsgesetz hat die Stiftungsaufsichtsbehörde für solche Rechtsgeschäfte einen besonderen Stiftungsvertreter zu bestellen.",
+          "Bei Stiftungen, die von einer juristischen Person verwaltet werden, darf der zu bestellende Vertreter nicht dem Vertretungsorgan dieser juristischen Person angehören oder in deren Dienst stehen.",
+          "Die Stadt Rothenburg hat deshalb in der Vergangenheit ausgeschiedene Beamte der Stadtverwaltung als Stiftungsvertreter bestellt.",
+          "Seit 01.01.2011 oblag die Stiftungsvertretung für die Hospitalstiftung und die Allg. Wohlfahrtsstiftung Herrn Oberamtsrat a.D. Peter Bücker. Die zeitlich befristete Bestellung läuft zum 31.12.2015 aus.",
+          "Es wird vorgeschlagen, wiederum Herrn Oberamtsrat a.D. Peter Bücker mit der Stiftungsvertretung zu betrauen und der Stiftungsaufsicht als Stiftungsvertreter zu benennen. Herr Bücker ist mit der Bestellung einverstanden."
+        ],
+        "costs": [
+          "Keine."
+        ],
+        "decision": [
+          "Als Stiftungsvertreter bei Rechtsgeschäften zwischen",
+          "a) der Stadt Rothenburg ob der Tauber und der Hospitalstiftung zum H. Geist und",
+          "b) der Stadt Rothenburg ob der Tauber und der Allgemeinen Wohlfahrtsstiftung schlägt die Stadt Rothenburg ob der Tauber Herrn Peter Bücker, Oberamtsrat a.D., [Anschrift im Original] o.d.T., vor. Die Bestellung soll ab 01.01.2016 erfolgen."
+        ]
+      }
+    },
+    {
+      "number": "10",
+      "title": "Jahresrechnung 2014 der Allgemeinen Unterrichtsstiftung",
+      "reference": "VL-211/2015",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Im Prüfbericht über die Jahresrechnungen 2009 bis 2013 des Bayer. Kommunalen Prüfungsverbandes wurde folgendes Prüfergebnis für die Allgemeine Unterrichtsstiftung zusammengefasst festgestellt:",
+          "„Die Buchführung und die Jahresrechnungen entsprechen nach unserer Prüfung den gesetzlichen Vorschriften. Sie vermitteln unter Beachtung der Grundsätze ordnungsgemäßer Buchführung ein den tatsächlichen Verhältnissen entsprechendes Bild der Vermögens-, Finanz- und Ertragslage der Stiftung.",
+          "Der Erhalt des Grundstockvermögens kann für den Berichtszeitraum nicht bestätigt werden, da der freien Rücklage nur teilweise Mittel zugeführt wurden (vgl. Abschnitt 5). Die Erträge und sonstigen Stiftungsmittel wurden satzungsgemäß verwendet.“",
+          "Mit Schreiben der Regierung von Mittelfranken vom 07.11.2014 wurden wir aufgefordert, den Werterhalt und die freie Rücklage der Allg. Unterrichtsstiftung rückwirkend ab 2009 darzustellen.",
+          "Dies ist nunmehr erfolgt (siehe Anlage 1). Danach beträgt das Grundstockvermögen der Allg. Unterrichtstiftung 38.667,74 €. Der Bestand der freien Rücklage beläuft sich zum 31.12.2014 auf 1.708,49 €. Der Stand der Verwendungsrücklage beträgt 70,29 €. Diese steht für weitere Ausschüttung zur Verfügung und ist zeitnah zu verwenden. Mit E-Mail vom 30.04.2015 wurde uns von der Regierung v. Mittelfranken als zuständige Stiftungsaufsichtsbehörde bestätigt, dass mit dieser Vermögensübersicht Einverständnis besteht.",
+          "1. Jahresabschluss 2014:",
+          "Die Jahresrechnung 2014 der Allg. Unterrichtsstiftung schließt wie folgt ab:",
+          "Haushaltsplant 2014 Rechnungsergebnis 2014 Verwaltungshaushalt E/A 1.200,00 € 1.245,23 € Vermögenshaushalt E/A 200,00 € 308,97 € An Zinseinnahmen konnten 45,23 € mehr vereinnahmt werden als eingeplant (Ansatz 1.200 €). Für die überörtliche Prüfung der Jahresrechnungen fielen 186,26 € Kosten an. Veranschlagt waren 250 €. An Ausschüttungen waren 750 € eingeplant, die satzungsgemäß an die Abschlussbesten der Förderschule, Realschule und des Gymnasiums ausgeschüttet wurden. Der Überschuss des Verwaltungshaushaltes fiel mit einem Betrag von 308,97 € um 108,97 € höher aus als geplant. Diese Mittel wurden der Rücklage zugeführt. Das Gesamtvermögen (Kapitalvermögen) der Allg. Unterrichtstiftung beträgt zum 31.12.2014 EUR 40.466,52. Das Vermögen ist festverzinslich angelegt.",
+          "2. Nachweis der Mittelverwendung:",
+          "siehe Anlage 2.",
+          "Aus dem Gebot, das Grundstockvermögen in seinem (realen) Wert zu erhalten, ergibt sich bei Kapitalvermögen die Forderung, die allgemeine Inflation auszugleichen. Unter Beachtung der steuerrechtlichen Vorgaben ist dies nur im Rahmen der Bildung einer sog. freien Rücklage möglich. Dieser darf jährlich höchstens ein Drittel des Überschusses zugeführt werden (§ 62 Abs. 1 Nr. 3 AO). Der BKPV empfiehlt, diese Vorgabe -soweit möglich- in voller Höhe auszuschöpfen. Dies dient als Nachweis zum Erhalt des Grundstockvermögens.",
+          "Im Rechnungsjahr 2014 wird diese Vorgabe nicht erreicht. Die Zuführung in die freie Rücklage liegt unter dem (zulässigen) 1/3 Anteil des Überschusses (siehe Anlage 2). Der Nachweis des Erhalts des Grundstockvermögens ist damit im Jahr 2014 in Frage gestellt. Nach Nr. 11 des Anwendungserlasses zu § 62 der AO ist es jedoch möglich, den nicht ausgeschöpften Betrag eines Jahres in den beiden Folgejahren zusätzlich in die freie Rücklage einzustellen. Dies wird versucht, im laufenden Haushaltsjahr umzusetzen."
+        ],
+        "costs": [
+          "Siehe Anlagen."
+        ],
+        "decision": [
+          "1. Die Vermögensübersicht der Allgemeinen Unterrichtsstiftung zum Stand 31.12.2014 wird zur Kenntnis genommen.",
+          "2. Der Festlegung des Grundstockvermögens der Allgemeinen Unterrichtsstiftung in Höhe von 38.667.74 € wird zugestimmt.",
+          "3. Der in der Vermögensübersicht der Allgemeinen Unterrichtsstiftung zum Stand 31.12.2014 aufgeführten Rücklagenbildung wird zugestimmt.",
+          "4. Das Ergebnis der Jahresrechnung 2014 der Allgemeinen Unterrichtstiftung wird zur Kenntnis genommen. Die Jahresrechnung 2014 wird dem Rechnungsprüfungsamt der Stadt zur örtlichen Prüfung zugeleitet (Art.103 Abs. GO)."
+        ]
+      }
+    },
+    {
+      "number": "11",
+      "title": "Jahresrechnung 2014 der Dorndorff- und von Winterbachstiftung",
+      "reference": "VL-212/2015",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Im Prüfbericht über die Jahresrechnungen 2009 bis 2013 des Bayer. Kommunalen Prüfungsverbandes wurde folgendes Prüfergebnis für die Dorndorff- und von Winterbachstiftung zusammengefasst festgestellt:",
+          "„Die Buchführung und die Jahresrechnungen 2009 bis 2013 entsprechen nach unserer Prüfung den gesetzlichen Vorschriften. Sie vermitteln unter Beachtung der Grundsätze ordnungsgemäßer Buchführung unter den einschränkenden Hinweisen in Abschnitt 4 und Abschnitt 7 des Prüfungsberichts ein den tatsächlichen Verhältnissen entsprechendes Bild der Vermögens-, Finanz- und Ertragslage der Stiftung.",
+          "Der Erhalt des Grundstockvermögens kann nicht bestätigt werden, da die allgemeine Rücklage nur teilweise differenziert wurde (vgl. TZ 1). Die Erträge und sonstigen Stiftungsmittel wurden satzungsgemäß verwendet.“",
+          "Mit Schreiben der Regierung von Mittelfranken vom 07.11.2014 wurden wir aufgefordert, das Grundstockvermögen (einschl. Bewertung der Grundstücke), den Werterhalt und die freie Rücklage für die Dorndorff- und von Winterbachstiftung rückwirkend ab 2009 darzustellen.",
+          "Dies ist nunmehr erfolgt (siehe Anlagen 1 und 3). Danach setzt sich das Grundstockvermögen der Dorndorff- und von Winterbachstiftung zum Stand 31.12.2014 wie folgt zusammen:",
+          "Grundstücksbestand: Fl.Nrn. 5123, 3266/4, 4056, 2528, 2999, 3064, mit einer Gesamtfläche von 9,8383 ha und einem Wert von 420.910,06 €.",
+          "Kapitalvermögen gesamt: 137.326,43 €, davon Grundstockvermögen 65.445,36 €, freie Rücklage 52.734,43 € und Verwendungs- oder Zweckrücklage 19.146,64 €.",
+          "Mit E-Mail vom 03.07.2015 wurde uns von der Regierung v. Mittelfranken als zuständige Stiftungsaufsichtsbehörde bestätigt, dass aus Sicht der Stiftungsaufsichtsbehörde die bisherigen Beanstandungen des BKPV im Zusammenhang mit der Prüfung der Jahresrechnungen der letzten Jahre ausgeräumt sind.",
+          "1. Jahresabschluss 2014:",
+          "Die Jahresrechnung 2014 der Dorndorff- und von Winterbachstiftung schließt wie folgt ab:",
+          "Haushaltsplan 2014 Rechnungsergebnis 2014 Verwaltungshaushalt E/A 5.800,00 € 5.952,25 € Vermögenshaushalt E/A 2.570,00 € 4.535,32 €",
+          "Die Zinseinnahmen lagen mit 3.309,25 € 290,75 € unter dem Ansatz von 3.600 €. An Pachteinnahmen fielen 2.624 € (Ansatz 2.200 €) an. Die sonstigen Einnahmen (Stundungszinsen) betrugen 19 € (Ansatz 0 €). Für die überörtliche Prüfung der Jahresrechnungen fielen 348,63 € Kosten an. Veranschlagt waren 500 €. Grundsteuer musst in Höhe von 286,79 € entrichtet werden (Ansatz 300 €). Die Verwaltungskostenerstattung an die Stadt betrug 586,51 € (Ansatz 580 €) An Ausschüttungen waren 1.750 € eingeplant. Hiervon wurde satzungsgemäß an die Evang. Kirche zur Durchführung des KonfiCamps 195 € ausgeschüttet wurden. Der Überschuss des Verwaltungshaushaltes betrug 4.535,32 (Ansatz 2.570 €) und wurde über den Vermögenshaushalt der Rücklage zugeführt. Das Gesamtvermögen (Kapitalvermögen) der Allg. Unterrichtstiftung beträgt zum 31.12.2014 EUR 137.326,43 €. Das Vermögen ist festverzinslich angelegt. Anfallende Mehrausgaben bei der HhSt. 0.8811.6721 in Höhe von 6,51 € konnten durch Minderausgaben bei HhSt. 0.8811.5410 gedeckt werden.",
+          "2. Nachweis der Mittelverwendung:",
+          "siehe Anlage 2.",
+          "Aus dem Gebot, das Grundstockvermögen in seinem (realen) Wert zu erhalten, ergibt sich bei Kapitalvermögen die Forderung, die allgemeine Inflation auszugleichen. Unter Beachtung der steuerrechtlichen Vorgaben ist dies nur im Rahmen der Bildung einer sog. freien Rücklage möglich. Dieser darf jährlich höchstens ein Drittel des Überschusses zugeführt werden (§ 62 Abs. 1 Nr. 3 AO). Der BKPV empfiehlt, diese Vorgabe -soweit möglich- in voller Höhe auszuschöpfen. Dies dient als Nachweis zum Erhalt des Grundstockvermögens.",
+          "Im Rechnungsjahr wird diese Vorgabe erreicht (siehe Anlage 2). Die (steuerlich höchstmögliche) Zuführung in die freie Rücklage beträgt 1.576,77 €. Der Nachweis des Erhalts des Grundstockvermögens ist damit im Jahr 2014 erfüllt."
+        ],
+        "costs": [
+          "Siehe Anlagen."
+        ],
+        "decision": [
+          "1. Die Vermögensübersicht und die Bewertung des Grundstücksbestandes der Dorndorff- und von Winterbachstiftung zum Stand 31.12.2014 wird zur Kenntnis genommen.",
+          "2. Der Festlegung des Grundstockvermögens (Kapitalvermögen) in Höhe von 65.445,36 € wird zugestimmt.",
+          "3. Der in der Vermögensübersicht der Dorndoff- und von Winterbachstiftung zum Stand 31.12.2014 aufgeführten Rücklagenbildung wird zugestimmt.",
+          "4. Das Ergebnis der Jahresrechnung 2014 der Dorndorff- und von Winterbachstiftung wird zur Kenntnis genommen. Die Jahresrechnung 2014 wird dem Rechnungsprüfungsamt der Stadt zur örtlichen Prüfung zugeleitet (Art.103 Abs. GO)."
+        ]
+      }
+    },
+    {
+      "number": "12",
+      "title": "Südosttangente (innerörtliche Entlastungsstraße) Rothenburg ob der Tauber - Erklärung über Anschlusspunkt an die Staatsstraße 2250",
+      "reference": "VL-247/2015",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Technik",
+        "background": [
+          "Voraussetzung für die Genehmigung des Neubaus der Südosttangente (innerörtliche Entlastungsstraße) seitens des Staatlichen Bauamtes ist die Abgabe einer gemeinsamen Erklärung der Stadt Rothenburg ob der Tauber und der Gemeinde Neusitz über nur einen Anschluss an die Staatsstraße 2250."
+        ],
+        "costs": [
+          "Entfällt."
+        ],
+        "decision": [
+          "Mit folgender Erklärung besteht seitens der Stadt Rothenburg ob der Tauber Einverständnis: „Die Stadt Rothenburg ob der Tauber und die Gemeinde Neusitz erklären übereinstimmend, sich auf den in der Planung des Büros H.P. Gauff Ingenieure GmbH & Co. KG, Nürnberg, vom 20.07.2015 vorgesehenen Anschlusspunkt für die Entlastungsstraße an die St 2250 auf der Gemarkung der Stadt Rothenburg ob der Tauber verständigt zu haben. Dieser Anschlusspunkt der Entlastungsstraße liegt im Interesse beider Kommunen auch für die Anbindung ihrer Gewerbegebiete. Der vorgenannte Anschlusspunkt ist Grundlage weiterer Planungen; ein weiterer Anschlusspunkt wird nicht vorgesehen."
+        ]
+      }
+    },
+    {
+      "number": "13",
+      "title": "Bauleitplanung - Aufstellung des Bebauungsplan XIX – Gewerbegebiet Ansbacher Straße und Änderung des Flächennutzungsplanes Tektur 9 – Gewerbegebiet Ansbacher Straße; Aufstellungsbeschluss, sowie Billigungs- und Auslegungsbeschluss",
+      "reference": "VL-245/2015",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Verwaltung",
+        "background": [
+          "Die Stadt Rothenburg ob der Tauber verfügt derzeit über keine freien Gewerbeflächen um neue Betriebe ansiedeln, oder bestehenden Betrieben Erweiterungsmöglichkeiten anbieten zu können. Um als Mittelzentrum und Große Kreisstadt künftig wieder über ein adäquates Angebot zu verfügen, soll ein Bebauungsplan zur Ansiedlung eines Gewerbegebietes nahe der Autobahnabfahrt aufgestellt werden. Dazu muss im Parallelverfahren auch der Flächennutzungsplan geändert werden. Der Bebauungsplan wird als „Bebauungsplan XIX – Gewerbegebiet Ansbacher Straße“ und die Flächennutzungsplanänderung als „Tektur 9 – Gewerbegebiet Ansbacher Straße“ bezeichnet. Der Geltungsbereich der Bauleitpläne erstreckt sich auf eine Fläche von ca. 13,7 ha und umfasst die Grundstücke mit den Fl.Nr. 2424, 2426, 2427/1, 2448 und 2454/1, sowie Teilflächen der Grundstücke mit den Fl.Nr. 2421, 2422, 2423, 2425, 2449, 2450, 2451, 2452, 2453 und 2454 der Gemarkung Rothenburg ob der Tauber. Er wird im Norden durch die Ansbacher Straße, im Osten durch die Gemarkungsgrenze zur Gemeinde Neusitz und im Süden durch den Lichtengrasweg abgegrenzt. Im Westen schließen sich landwirtschaftliche Nutzflächen an. Die genaue Abgrenzung kann den beiliegenden Planunterlagen entnommen werden.",
+          "Ausgewiesen wird ein Gewerbegebiet, in dem überwiegend produzierendes und hochwertiges Gewerbe verbunden mit der Schaffung von Arbeitsplätzen angesiedelt werden soll. Deswegen sind u.a. Einzelhandelsbetriebe, Vergnügungsstätten, Speditions- und Logistikbetriebe und Tankstellen unzulässig. Diesem hohen Qualitätsanspruch wird auch in den textlichen Festsetzungen zur Gestaltung Rechnung getragen.",
+          "Als nächster Schritt sind für beide Bauleitplanverfahren die frühzeitige Beteiligung der Behörden und sonstigen Träger öffentlicher Belange und der Nachbargemeinden (§ 4 Abs. 1, § 2 Abs. 2 Satz 1 BauGB), sowie die frühzeitige Beteiligung der Öffentlichkeit durch öffentliche Auslegung der Planentwürfe (§ 3 Abs. 1 BauGB) durchzuführen. Dazu müssen die beiliegenden Entwürfe mit Planungsstand 30.07.2015 vom Stadtrat gebilligt und die Auslegung beschlossen werden. Ausgelegt werden soll jeweils ein Planteil mit textlichen Festsetzungen und eine Begründung mit einem umfassenden Umweltbericht gemäß den Vorgaben des BauGB. Dieser enthält Aussagen zu den Auswirkungen der Planung auf die Schutzgüter Boden, Klima/Luft, Wasser, Flora/Fauna, Mensch/Gesundheit, Landschaftsbild/Erholung und Kultur- und Sachgüter, sowie den Wechselwirkungen zwischen den Schutzgütern, eine Entwicklungsprognose bei Durchführung und bei Nichtdurchführung der Planung und zu den geplanten Ausgleichs- und Minimierungsmaßnahmen. Zudem wird die Werbeanlagensatzung der Stadt Rothenburg ob der Tauber sowie eine Schalltechnische Untersuchung mit Aussagen zum Schallimmissionsschutz, insbesondere an den nächstgelegenen Immissionssorten der Wohnbebauung am Kaiserweg und dem Krankenhaus mit ausgelegt."
+        ],
+        "costs": [],
+        "decision": [
+          "1. Der Stadtrat beschließt die Änderung des Flächennutzungsplanes „Tektur 9 - Gewerbegebiet Ansbacher Straße“ und die Aufstellung des „Bebauungsplan XIX – Gewerbegebiet Ansbacher Straße“ gemäß der Sachverhaltsdarstellung und den beiliegenden Entwürfen.",
+          "2. Die vorliegenden Entwürfe zur Änderung des Flächennutzungsplans Tektur 9 – Gewerbegebiet Ansbacher Straße und zur Aufstellung des Bebauungsplans XIX – Gewerbegebiet Ansbacher Straße (jeweils Planungsstand 30.07.2015), sowie das Gutachten zum Schallimmissionsschutz, werden gebilligt. Die frühzeitige Beteiligung der Öffentlichkeit und der Behörden ist auf dieser Grundlage durchzuführen."
+        ]
+      }
+    },
+    {
+      "number": "14",
+      "title": "Bauleitplanung - Aufstellung des Bebauungsplan XXVII – Südosttangente; Aufstellungsbeschluss, sowie Billigungs- und Auslegungsbeschluss",
+      "reference": "VL-246/2015",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Verwaltung",
+        "background": [
+          "Um das Verkehrsaufkommen im Stadtkern, insbesondere im Verlauf der Bensen-, Bodelschwingh-, Erlbacher und Ansbacherstraße zu reduzieren, soll im Südosten der Stadt eine Entlastungsstraße gebaut werden. Diese verläuft in etwa parallel zur Bundesautobahn A 7 und verbindet die Ansbacher Straße mit der Erlbacher Straße. Im Flächennutzungsplan ist die Trasse bereits dargestellt, sodass zur Schaffung von Baurecht jetzt ein Bebauungsplan aufgestellt werden soll. Dieser erhält die Bezeichnung „Bebauungsplan XXVII – Südosttangente“.",
+          "Der Geltungsbereich des Bebauungsplans umfasst Trasse der Entlastungsstraße und durchschneidet das geplante Gewerbegebiet Ansbacher Straße. Er hat eine Größe von ca. 6,4 ha und umfasst ganz oder teilweise die Grundstücke mit den Fl.Nr. 2339, 2394/3, 2394/4, 2394/5, 2394/6, 2397/2, 2411, 2412, 2413, 2414/1, 2414/2, 2419, 2421, 2422, 2423, 2425, 2447, 2449, 2450, 2451, 2452, 2453, 2454, 2455, 2457, 2458, 2471, 2472 und 2474 der Gemarkung Rothenburg ob der Tauber. Die genaue Abgrenzung kann den beiliegenden Planunterlagen entnommen werden.",
+          "Als nächster Schritt ist die frühzeitige Beteiligung der Behörden und sonstigen Träger öffentlicher Belange und der Nachbargemeinden (§ 4 Abs. 1, § 2 Abs. 2 Satz 1 BauGB), sowie die frühzeitige Beteiligung der Öffentlichkeit durch öffentliche Auslegung der Planentwürfe (§ 3 Abs. 1 BauGB) durchzuführen. Dazu müssen die beiliegenden Entwürfe mit Planungsstand 20.07.2015 vom Stadtrat gebilligt und zur Auslegung beschlossen werden. Ausgelegt werden soll der Planteil mit textlichen Festsetzungen und die Begründung mit einem umfassenden Umweltbericht gemäß den Vorgaben des BauGB. Dieser enthält Aussagen zu den Auswirkungen der Planung auf die Schutzgüter Tiere, Pflanzen, Boden, Wasser, Luft, Klima und das Wirkungsgefüge zwischen ihnen sowie die Landschaft und die biologische Vielfalt. Außerdem zum Erhaltungsziel und Schutzzweck der FFH- und Vogelschutzgebiete, zu den Auswirkungen auf Menschen, Gesundheit, Bevölkerung, Kultur- und sonstige Sachgüter, Vermeidung von Emissionen und sachgerechter Umgang mit Abfällen und Abwasser, Nutzung erneuerbarer Energien und Energieeffizienz und –sparsamkeit, die Luftqualität, sowie zu den möglichen Wechselwirkungen zwischen den Schutzgütern, eine Entwicklungsprognose und zu den geplanten Ausgleichs- und Minimierungsmaßnahmen."
+        ],
+        "costs": [],
+        "decision": [
+          "1. Der Stadtrat beschließt die Aufstellung des „Bebauungsplan XXVII – Südosttangente“ gemäß der Sachverhaltsdarstellung und den beiliegenden Entwürfen.",
+          "2. Die vorliegenden Entwürfe zur Aufstellung des Bebauungsplans XXVII – Südosttangente (Planungsstand 20.07.2015) werden gebilligt. Die frühzeitige Beteiligung der Öffentlichkeit und der Behörden ist auf dieser Grundlage durchzuführen."
+        ]
+      }
+    },
+    {
+      "number": "15",
+      "title": "Vergaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "15.1",
+      "title": "Instandsetzung Hohbachbrücke, Rothenburg ob der Tauber",
+      "reference": "VL-243/2015",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Technik",
+        "background": [
+          "Vom Stadtbauamt wurden im Rahmen einer beschränkten Ausschreibung 8 Firmen zur Angebotsabgabe eingeladen. An der Submission beteiligten sich 6 Firmen. Das Büro Horn Ingenieure GmbH & Co. KG, Eibelstadt, schlägt nach Wertung der eingereichten Angebote vor, der Fa. Backer-Bau GmbH, Nürnberg, den Auftrag auf der Grundlage des Angebotes vom 13.07.2015 zu erteilen. Nach Prüfung aller Kriterien schließt sich das Stadtbauamt dem Vergabevorschlag des Ingenieurbüros an."
+        ],
+        "costs": [
+          "Mittel stehen bei HhSt. 1.6348.9510 (Brücke Hohbach) zur Verfügung. Kostenberechnung EUR 170.000,--; Auftragssumme EUR 143.666,86; Minderkosten EUR 26.333,14."
+        ],
+        "decision": [
+          "Der Auftrag für die Instandsetzung der Hohbachbrücke, Rothenburg ob der Tauber, wird der Fa. Backer-Bau, Nürnberg, erteilt. Auftragsgrundlage ist das Angebot vom 13.07.2015; die Auftragssumme beträgt EUR 143.666,86."
+        ]
+      }
+    },
+    {
+      "number": "15.2",
+      "title": "Reichsstadtmuseum, Klosterhof 5, Prioratsbau Ostseite, Rothenburg ob der Tauber - Dachdeckerarbeiten",
+      "reference": "VL-216/2015",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Verwaltung",
+        "background": [
+          "Vom Stadtbauamt wurden im Rahmen einer beschränkten Ausschreibung 5 Firmen zur Angebotsabgabe aufgefordert. An der Submission beteiligte sich eine Firma. Nach Wertung und Prüfung des eingereichten Angebotes durch das Stadtbauamt wird vorgeschlagen der Fa. Kamleiter, Schillingsfürst, den Auftrag auf der Grundlage des Angebotes vom 06.07.2015 zu erteilen."
+        ],
+        "costs": [
+          "Mittel stehen im Haushalt 2015 zur Verfügung.",
+          "Kostenschätzung: EUR 63.000,00; Auftragssumme: EUR 74.979,70; Mehrkosten: EUR 11.979,70. Die Mehrkosten lassen sich auf die zurzeit stark ausgelasteten Firmen zurückführen, was auch die geringe Teilnahme am Wettbewerb erklärt."
+        ],
+        "decision": [
+          "Der Auftrag für die Dachdeckerarbeiten beim Reichsstadtmuseum, wird der Fa. Kamleiter, Schillingsfürst erteilt. Auftragsgrundlage ist das Angebot vom 06.07.2015; die Auftragssumme beträgt EUR 74.979,70."
+        ]
+      }
+    },
+    {
+      "number": "15.3",
+      "title": "Wehranlagen und Türme in Rothenburg ob der Tauber; Torwärterhäuschen an der Röderbastei (beidseitig) und der Burgtorbastei (linke Seite) - Sicherungsmaßnahmen an Fundamenten",
+      "reference": "VL-248/2015",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Technik",
+        "background": [
+          "An o. g. Bauwerken sind starke Rissbildungen festzustellen, welche auf Setzungen der Fundamente hindeuten.",
+          "Diese Setzungen sind infolge bauwerksnahem Bewuchses (Bäume) bei einer Gründungssohle aus tonhaltigen Böden und dem damit verbundenen Wasserentzug, sowie auf anhaltende Trockenheit zurückzuführen. Durch den ausgeprägten Volumenverlust entstehen Hohlräume unter den Fundamenten was zu einem Nachsacken der Baukonstruktion führt.",
+          "Die Fa. Uretek, Untermeitingen, hat am 22.05.2015 ein Angebot für die oben genannten Arbeiten mit einer Endsumme von EUR 46.741,30 unterbreitet.",
+          "Die Fa. Uretek ist ein Spezialunternehmen, das durch Bodeninjektionen mit Epoxidharzen arbeitet. Bei der Einbringung der Injektionslanzen wird nur mit handgeführten Bohrgeräten gearbeitet, d.h. nach Baufeldfreimachung fallen keine Zusatzarbeiten wie Aufbrechen und Wiederherstellen von Oberflächen an und somit auch keine dementsprechenden Nebenkosten. Der Arbeitsraum kann auf ein Minimum begrenzt werden ®",
+          "Mit Hilfe der URETEK-Deeplnjection -Methode werden evtl. vorhanden Hohlräume unter den Fundamenten aufgefüllt um den Baugrund zu verstärken und einzelne Gebäudeteile wieder in Richtung ihrer Ausgangslage, jedoch nur soweit bauwerksverträglich, anzuheben.",
+          "Durch die Injektionslanzen wird das Zweikomponenten-Epoxidharz URETEK RESIN 2409 unter kontrolliertem Druck unter die Fundamentsohle der geschädigten Bereiche gepresst. Hierbei werden zunächst die vorhanden Hohlräume aufgefüllt und dadurch der durchgehende Kraftschluss zwischen Fundamentsohle und Baugrund wieder hergestellt. Die Fundamente werden um einige Millimeter (jedoch nur soweit wie für das Bauwerk verträglich) wieder in Richtung des Ursprungniveaus angehoben. Diagonale und horizontale Risse im Mauerwerk können dabei unter günstigen Voraussetzung etwas geschlossen werden.",
+          "Das von der Fa. Uretek angewandte Verfahren ermöglicht die Untergrundverbesserung / Fundamentstabilisierung ohne großen Eingriff in die bauwerksnahe Umgebung, keine Grabarbeiten und damit verbundene Erschütterungen, geringer Platzbedarf für die Bohr- und Injektionsarbeiten.",
+          "Bei einer Ausführung mit herkömmlichen Sicherungsmaßnahmen durch Unterfangen der Fundamente würde ein wesentlich größerer Baufeldbereich benötigt. Bei einer solchen offenen Arbeitsweise und abschnittsweisen Unterfangung werden die Fundamente freigelegt und untergraben, dabei bleibt nicht ausgeschlossen, dass ein Nachsacken von einzelnen Fundamentteilen erfolgen kann.",
+          "Eine Ausführung der Fundamentsicherung mit offener Bauweise würde einen längeren Zeitraum in Anspruch nehmen und erhöhte Maschinen und Geräteaufwand und auch höhere Kosten mit sich bringen.",
+          "Das von der Fa. Uretek angewandte Verfahren ist von dieser patentiert und wird von ihr im eigenen Betrieb ausgeführt.",
+          "Die Fa. Uretek hat unter anderem die Sicherungsmaßnahmen an der Kirche in Bockenfeld durchgeführt. Ausschreibende Stelle war das Staatliche Bauamt in Ansbach unter Mitwirkung des Bayerischen Landesamtes für Denkmalpflege, Herrn Habres.",
+          "Deshalb wurde auf die Einholung von Vergleichs- bzw. Alternativangeboten verzichtet.",
+          "Das Bayer. Landesamt für Denkmalpflege erklärte sich beim Amtstag am 23.07.2015 mit den o.g. Maßnahmen einverstanden."
+        ],
+        "costs": [
+          "Mittel stehen unter Hhst. 0.3650.5090 Denkmalpflege / histor. Bauten, sonst. Unterhalt Mauern und Türme zur Verfügung"
+        ],
+        "decision": [
+          "Der Auftrag für die Sicherungsmaßnahmen an den Fundamenten der Torwärterhäuschen an der Röderbastei (beidseitig) und des Torwärterhäuschens an der Burgtorbastei (linke Seite) wird der Fa. Uretek, Untermeitingen, erteilt. Auftragsgrundlage ist das Angebot vom 22.05.2015; die Auftragssumme beträgt EUR 46.741,30."
+        ]
+      }
+    },
+    {
+      "number": "15.4",
+      "title": "Generalsanierung und Erweiterung der Luitpold-Grundschule Rothenburg o. d.T., Topplerschulhaus, Topplerweg 15, Rothenburg ob der Tauber - Aufzugsanlage",
+      "reference": "VL-231/2015",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Verwaltung",
+        "background": [
+          "Vom Stadtbauamt wurden im Rahmen einer beschränkten Ausschreibung 9 Firmen zur Angebotsabgabe aufgefordert. An der Submission beteiligten sich 3 Firmen. Das Planungsbüro Alfred Fetzer, Rot am See, schlägt nach Wertung der eingereichten Angebote vor, der Fa. KONE GmbH, Nürnberg den Auftrag auf der Grundlage des Angebotes vom 06.07.2015 zu erteilen. Nach Prüfung aller Kriterien schließt sich das Stadtbauamt dem Vergabevorschlag des Planungsbüros an."
+        ],
+        "costs": [
+          "Mittel stehen im Rahmen der Gesamtbaumaßnahme zur Verfügung.",
+          "Kostenschätzung: EUR 67.225,00; Auftragssumme: EUR 51.193,80; Minderkosten: EUR 16.031,20."
+        ],
+        "decision": [
+          "Der Auftrag für die Aufzugsanlage bei der Generalsanierung und Erweiterung der Luitpold-Grundschule Rothenburg ob der Tauber wird der Fa. KONE GmbH, Nürnberg erteilt. Auftragsgrundlage ist das Angebot vom 06.07.2015; die Auftragssumme beträgt insgesamt EUR 51.193,80; wobei zunächst die Auftragserteilung für die Herstellung des Aufzuges erfolgt (EUR 42.840,00) und nach Fertigstellung die Auftragserteilung für Wartungs- und Notrufaufschaltungskosten (EUR 8.353,80)."
+        ]
+      }
+    },
+    {
+      "number": "15.5",
+      "title": "Generalsanierung und Erweiterung der Luitpold-Grundschule Rothenburg o. d. T., Topplerschulhaus, Topplerweg 15, Rothenburg ob der Tauber - Feste Möbel",
+      "reference": "VL-232/2015",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Verwaltung",
+        "background": [
+          "Vom Stadtbauamt wurden im Rahmen einer beschränkten Ausschreibung 13 Firmen zur Angebotsabgabe aufgefordert. An der Submission beteiligten sich 3 Firmen. Das Architekturbüro Christl + Bruchhäuser GmbH, Frankfurt am Main, schlägt nach Wertung der eingereichten Angebote vor, der Fa. Weiltingermöbelwerkstatt Martin Maag, Weiltingen, den Auftrag auf der Grundlage des Angebotes vom 07.07.2015 zu erteilen. Nach Prüfung aller Kriterien schließt sich das Stadtbauamt dem Vergabevorschlag des Architekturbüros an."
+        ],
+        "costs": [
+          "Mittel stehen im Rahmen der Gesamtbaumaßnahme zur Verfügung. Kostenschätzung: EUR 41.598,50; Auftragssumme: EUR 46.740,82; Mehrkosten: EUR 5.142,32."
+        ],
+        "decision": [
+          "Der Auftrag für die festen Möbel bei der Generalsanierung und Erweiterung der Luitpold-Grundschule Rothenburg o. d. T., Topplerschulhaus, Topplerweg 15, Rothenburg ob der Tauber wird der Fa. Weiltingermöbelwerkstatt Martin Maag, Weiltingen, erteilt. Auftragsgrundlage ist das Angebot vom 07.07.2015; die Auftragssumme beträgt EUR 46.740,82."
+        ]
+      }
+    },
+    {
+      "number": "15.6",
+      "title": "Hosp. Gebäude Spitalgasse 48, Rothenburg ob der Tauber; Umbau zum Schülerwohnheim - Zimmererarbeiten Dachstuhl",
+      "reference": "VL-237/2015",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Verwaltung",
+        "background": [
+          "Vom Stadtbauamt wurden im Rahmen einer beschränkten Ausschreibung 12 Firmen zur Angebotsabgabe aufgefordert. An der Submission beteiligten sich 6 Firmen. Das Architekturbüro Grellmann Kriebel Teichmann, Würzburg, schlägt nach Wertung der eingereichten Angebote vor, der Fa. Lederer Zimmerei GmbH, Flachslanden, den Auftrag auf der Grundlage des Angebotes vom 20.07.2015 zu erteilen. Nach Prüfung aller Kriterien schließt sich das Stadtbauamt dem Vergabevorschlag des Architekturbüros an."
+        ],
+        "costs": [
+          "Mittel stehen im Rahmen der Gesamtbaumaßnahme zur Verfügung.",
+          "Kostenschätzung: EUR 192.250,00; Auftragssumme: EUR 149.173,82; Minderkosten: EUR 43.076,18"
+        ],
+        "decision": [
+          "Der Auftrag für die Zimmererarbeiten Dachstuhl beim Umbau des hosp. Gebäudes Spitalgasse 48, Rothenburg ob der Tauber, zum Schülerwohnheim wird der Fa. Lederer Zimmerei GmbH, Flachslanden, erteilt. Auftragsgrundlage ist das Angebot vom 20.07.2015; die Auftragssumme beträgt EUR 149.173,82."
+        ]
+      }
+    },
+    {
+      "number": "15.7",
+      "title": "Generalsanierung und Erweiterung der Luitpold-Grundschule Rothenburg o.d.T., Topplerschulhaus, Topplerweg 15, Rothenburg ob der Tauber - Möblierung Flurschränke",
+      "reference": "VL-238/2015",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Verwaltung",
+        "background": [
+          "Vom Stadtbauamt wurden im Rahmen einer beschränkten Ausschreibung 8 Firmen zur Angebotsabgabe aufgefordert. An der Submission beteiligten sich 2 Firmen. Das Architekturbüro Christl + Bruchhäuser GmbH, Frankfurt am Main, schlägt nach Wertung der eingereichten Angebote vor, der Fa. Kemmlit, Dusslingen, den Auftrag auf der Grundlage des Angebotes vom 14.07.2015 zu erteilen. Nach Prüfung aller Kriterien schließt sich das Stadtbauamt dem Vergabevorschlag des Architekturbüros an. Das Angebot liegt mit EUR 55.506,36 deutlich über der Kostenschätzung (EUR 30.000,--). Vom Architekturbüro und vom Stadtbauamt wird vorgeschlagen bei den Positionen 26.01.0110 (Noppenboden), 26.01.0120 (Zweifachdeckenhaken) und 26.01.0130 (Zulage Stangenrostboden) Einsparungen vorzunehmen und damit die Auftragssumme auf EUR 45.481,80 zu reduzieren."
+        ],
+        "costs": [
+          "Mittel stehen im Rahmen der Gesamtbaumaßnahme zur Verfügung.",
+          "Kostenschätzung: EUR 30.000,00; Auftragssumme: EUR 45.481,80; Mehrkosten EUR 15.481,80."
+        ],
+        "decision": [
+          "Der Auftrag für die Möblierung Flurschränke bei der Generalsanierung und Erweiterung der Luitpold-Grundschule Rothenburg o. d. T., Topplerschulhaus, Topplerweg 15, Rothenburg ob der Tauber wird der Fa. Kemmlit, Dusslingen, erteilt. Auftragsgrundlage ist das Angebot vom 14.07.2015; die Auftragssumme beträgt unter Berücksichtigung von Einsparungen bei den Positionen 26.01.0110, 26.01.0120 und 26.01.0130 EUR 45.481,80."
+        ]
+      }
+    },
+    {
+      "number": "15.8",
+      "title": "Hosp. Gebäude Spitalgasse 48, Rothenburg ob der Tauber; Umbau zum Schülerwohnheim - Dachdeckungs- Klempnerarbeiten",
+      "reference": "VL-239/2015",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Verwaltung",
+        "background": [
+          "Vom Stadtbauamt wurden im Rahmen einer beschränkten Ausschreibung 14 Firmen zur Angebotsabgabe aufgefordert. An der Submission beteiligten sich 5 Firmen. Das Architekturbüro Grellmann Kriebel Teichmann, Würzburg, schlägt nach Wertung der eingereichten Angebote vor, der Fa. Kamleiter GmbH & Co. KG, Schillingsfürst, den Auftrag auf der Grundlage des Angebotes vom 22.07.2015 zu erteilen. Nach Prüfung aller Kriterien schließt sich das Stadtbauamt dem Vergabevorschlag des Architekturbüros an."
+        ],
+        "costs": [
+          "Mittel stehen im Rahmen der Gesamtbaumaßnahme zur Verfügung.",
+          "Kostenschätzung: EUR 136.250,00; Auftragssumme: EUR 120.116,39; Minderkosten: EUR 16.133,61."
+        ],
+        "decision": [
+          "Der Auftrag für die Dachdeckungs-Klempnerarbeiten beim Umbau des hosp. Gebäudes Spitalgasse 48, Rothenburg ob der Tauber, zum Schülerwohnheim wird der Fa. Kamleiter GmbH & Co. KG, erteilt. Auftragsgrundlage ist das Angebot vom 22.07.2015; die Auftragssumme beträgt EUR 120.116,39."
+        ]
+      }
+    },
+    {
+      "number": "15.9",
+      "title": "Generalsanierung und Erweiterung der Luitpold-Grundschule Rothenburg o. d. T., Topplerschulhaus, Topplerweg 15, Rothenburg ob der Tauber - Elek. Schließanlage",
+      "reference": "VL-240/2015",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Verwaltung",
+        "background": [
+          "Vom Stadtbauamt wurden im Rahmen einer beschränkten Ausschreibung 7 Firmen zur Angebotsabgabe aufgefordert. An der Submission beteiligten sich 4 Firmen. Das Architekturbüro Christl + Bruchhäuser GmbH, Frankfurt am Main, schlägt nach Wertung der eingereichten Angebote vor, der Fa. Kastner GbR, Rothenburg ob der Tauber, den Auftrag auf der Grundlage des Angebotes vom 07.07.2015 zu erteilen. Nach Prüfung aller Kriterien schließt sich das Stadtbauamt dem Vergabevorschlag des Architekturbüros an."
+        ],
+        "costs": [
+          "Mittel stehen im Rahmen der Gesamtbaumaßnahme zur Verfügung.",
+          "Kostenschätzung: EUR 57.129,90; Auftragssumme: EUR 49.960,48; Minderkosten: EUR 7.169,42."
+        ],
+        "decision": [
+          "Der Auftrag für die elek. Schließanlage bei der Generalsanierung und Erweiterung der Luitpold-Grundschule Rothenburg o. d. T., Topplerschulhaus, Topplerweg 15, Rothenburg ob der Tauber wird der Fa. Kastner GbR, Rothenburg ob der Tauber erteilt. Auftragsgrundlage ist das Angebot vom 07.07.2015; die Auftragssumme beträgt EUR 49.960,48."
+        ]
+      }
+    }
+  ]
+}

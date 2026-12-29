@@ -1,0 +1,434 @@
+{
+  "meeting": {
+    "committee": "council",
+    "date": "2014-09-25",
+    "time": "19:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2014-09-25",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 24.07.14",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 28.08.14",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "3",
+      "title": "Bestellung von Beiräten für den Bauausschuss und den Kultur- und Tourismusausschuss",
+      "reference": "VL-229/2014 1. Ergänzung",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "I/1b Vorzimmer OB und RR",
+        "background": [
+          "Der Stadtrat hat in der Sitzung am 24.07.2014 die Schaffung von Beiräten für den Bauausschuss und den Kultur- und Tourismusausschuss für die Stadtratsperiode 2014-2020 beschlossen. Den im Beschluss benannten Vereinen/Verbänden wurde ein Vorschlagsrecht eingeräumt.",
+          "Folgende Personen wurden von den Vorschlagsberechtigten benannt. Die Mitglieder müssen noch vom Stadtrat förmlich bestellt werden:",
+          "1. Bauausschuss",
+          "a) Baubeirat",
+          "– Stadtheimatpfleger Herr Prof. Dr. Konrad Bedal",
+          "– Verein Alt-Rothenburg Herr Klaus-Jürgen Edelhäuser",
+          "– Bauinnung Herr Christian Stein",
+          "b) Werbebeirat",
+          "– Stadtheimatpfleger Herr Prof. Dr. Konrad Bedal",
+          "– Verein Alt-Rothenburg Herr Klaus-Jürgen Edelhäuser",
+          "– Stadtmarketing Herr Alexander Baß",
+          "– Hotel- und Gaststättenverband Frau Marion Beugler",
+          "c) Umweltbeirat",
+          "– Bund Naturschutz Herr Norbert Flierl (Vertreter Herr Walter Würfel)",
+          "– Bauernverband Herr Günter Baumann",
+          "– Industrie und Handel Herr Werner E. Thum",
+          "2. Kultur- und Tourismusausschuss",
+          "– Hotel- u. Gaststättenverband und Verein Pro-Gast Frau Marion Beugler",
+          "– Verkehrsverein Rothenburg Frau Jutta Striffler",
+          "– Gästeführerverein Herr Daniel Weber",
+          "– Firma KKK Herr Robert Hellenschmidt",
+          "– Firma Karo Herr Volker Hirsch",
+          "– Kulturforum Rothenburg Herr Jürgen Klatte",
+          "– Kirchenmusikdirektor Herr Ulrich Knörr",
+          "– Künstlerbund Rothenburg Herr Patrick Riefer-Kraus",
+          "– Historische Vereine fehlt noch",
+          "– Stadtmarketingverein Frau Sabine Käß",
+          "– Stadt- und Jugendblasorchester Herr Jan-Peter Scheurer"
+        ],
+        "costs": [],
+        "decision": [
+          "Der Stadtrat bestellt für die Stadtratsperiode 2014-2020 folgende Personen zu Beiräten im Bau bzw. Kultur- und Tourismusausschuss:",
+          "a) Baubeirat",
+          "– Stadtheimatpfleger Herr Prof. Dr. Konrad Bedal",
+          "– Verein Alt-Rothenburg Herr Klaus-Jürgen Edelhäuser",
+          "– Bauinnung Herr Christian Stein",
+          "b) Werbebeirat",
+          "– Stadtheimatpfleger Herr Prof. Dr. Konrad Bedal",
+          "– Verein Alt-Rothenburg Herr Klaus-Jürgen Edelhäuser",
+          "– Stadtmarketing Herr Alexander Baß",
+          "– Hotel- und Gaststättenverband Frau Marion Beugler",
+          "c) Umweltbeirat",
+          "– Bund Naturschutz Herr Norbert Flierl (Vertreter: Herr Walter Würfel)",
+          "– Bauernverband Herr Günter Baumann",
+          "– Industrie und Handel Herr Werner E. Thum",
+          "2. Kultur- und Tourismusausschuss",
+          "– Hotel- u. Gaststättenverband und Verein Pro-Gast Frau Marion Beugler",
+          "– Verkehrsverein Rothenburg Frau Jutta Striffler",
+          "– Gästeführerverein Herr Daniel Weber",
+          "– Firma KKK Herr Robert Hellenschmidt",
+          "– Firma Karo Herr Volker Hirsch",
+          "– Kulturforum Rothenburg Herr Jürgen Klatte",
+          "– Kirchenmusikdirektor Herr Ulrich Knörr",
+          "– Künstlerbund Rothenburg Herr Patrick Riefer-Kraus",
+          "– Historische Vereine fehlt noch",
+          "– Stadtmarketingverein Frau Sabine Käß",
+          "– Stadt- und Jugendblasorchester Herr Jan-Peter Scheurer"
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Änderungen im Stadtarchiv",
+      "reference": "VL-295/2014",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "I/1b Vorzimmer OB und RR",
+        "background": [
+          "Kürzung der Öffnungszeiten",
+          "Die Betreuung der Benutzer im Lesesaal und die Beantwortung der historischen Anfragen nimmt 80 bis 90 % der Arbeitszeit in Anspruch. Die Kernaufgaben des Archivs, so die Übernahme von Altakten aus der Verwaltung und die Erschließung der Bestände, können deshalb nicht bewältigt werden. Das Archiv ist zurzeit mit zwei halben und zwei vollen Tagen (Di und Do 8-16 Uhr sowie Mi und Fr. 8-12) geöffnet. Im wöchentlichen Durchschnitt werden 10 bis 15 Benutzer betreut, wobei die Mehrzahl die vollen Tage am Dienstag und Donnerstag nutzen. Der Betreuungsaufwand für Beratung, Recherche und Aushebung pro Benutzer umfasst häufig mehrere Stunden. Der Großteil der Benutzer kommt aus Rothenburg und Umgebung. An den zwei halben Tagen Mittwoch und Freitag wird der Lesesaal durchschnittlich nur von 1 bis 2 Personen genutzt. Um einen größeren Freiraum für die Kernaufgaben zu gewinnen, wird vorschlagen, die Öffnungszeiten auf zwei volle Tage an Dienstag und Donnerstag zu verkürzen. Auswärtigen Benutzern, die wegen Forschungsprojekten anreisen müssen, ebenso wie Einheimischen kann nach Vereinbarung eine längere Nutzung gewährt werden.",
+          "Öffnungszeiten im Vergleich:",
+          "Stadtarchiv Ansbach: 4 halbe Tage mit 3 Stunden",
+          "Stadtarchiv Bad Windsheim: 5 halbe Tage mit 3 Stunden",
+          "Stadtarchiv Dinkelsbühl; 2 Stunden pro Woche",
+          "Stadtarchiv Creglingen nur nach Vereinbarung",
+          "Vorschlag: Die Öffnungszeiten des Stadtarchivs werden am Dienstag und Donnerstag auf 8 bis 12 Uhr und 13 bis 16 Uhr verkürzt.",
+          "Einschränkung bei der Beantwortung von historischen Anfragen",
+          "Die Bearbeitung von historischen Anfragen kann je nach Komplexität und Schwierigkeitsgrad mehrere Stunden umfassen. Da dieser Service einen Großteil der Arbeitszeit bindet, ohne dass das Archiv oder die Stadt einen Nutzen daraus zieht, ist beabsichtigt, eine Bearbeitungszeit pro Anfrage von maximal einer Stunde anzusetzen. Bei Anfragen, die über diese Dauer hinausgehen, soll auf einschlägige Archivalien verwiesen und der Anfragensteller gebeten werden, persönlich vor Ort die Dokumente zu sichten.",
+          "Die Grundlage ist bereits in der Stadtarchivsatzung § 11 Abs. 2 verankert: „Mündliche und schriftliche Auskünfte können sich auf Hinweise auf einschlägiges Archivgut beschränken (einfache archivische Beratung).“",
+          "Einrichtung einer Haushaltsstelle für Restaurierungsarbeiten",
+          "Das Hauptschadensbild der Archivalien und Bücher der Rats- und Konsistorialbibliothek umfasst den Befall von Schimmel. Ein Großteil der Bestände sind durch frühere feuchte Lagerung oder direktem Wasserkontakt (Löschwasser bei der Bombardierung 1945) durch Schimmel und Materialabbau des Papiers geschädigt. Schätzungsweise 5 bis 10 Prozent der Bestände sind stark belastet. Um diese Archivalien und Bücher vor dem Zerfall zu bewahren und wieder zugänglich zu machen, müssten Restaurierungen durchgeführt werden. Bisher fallen Restaurierungskosten unter den Titel „Zweckausstattung“, der jährlich 5 000 Euro beinhaltet. Dieser Jahresetat wird für die Restaurierung eines schwergeschädigten und umfangreichen Bandes nicht ausreichen. Auf Vorschlag des Stadtrates Dr. Schneider wird angeregt, eine Haushausstelle für Restaurierungsmaßnahmen aufzustellen, die 10.000 Euro umfasst. Diese Summe entspricht der Haushaltsstelle des Reichsstadtmuseums für Restaurierungsarbeiten. Je nach Schweregrad und Umfang könnten jährlich ein bis drei Werke von einem Papierrestaurator behandelt werden.",
+          "Aussonderung in der Dienst- und Benutzerbibliothek",
+          "Die Dienst- und Benutzerbibliothek umfasst historische Fachliteratur. Über Ankauf, Schenkung und Tausch enthält die Bibliothek Werke, die keinen Bezug zu Rothenburg oder zur Region Franken besitzen. Diese Bücher werden nicht nachgefragt und stellen einen „toten“ Bestand dar. Da wir weder die Kapazitäten noch den Auftrag zur Unterhaltung einer umfangreichen historischen Fachbibliothek besitzen, sollte sich der Hauptbestand auf die Geschichte Rothenburgs, der Landwehr und die Region Franken sowie auf Grundlagenwerke zur Landesgeschichte, Historischen Hilfswissenschaften und Archivwesen beschränken, da diese nachfragt und zur alltäglichen Arbeit genutzt werden. Schätzungsweise ein Viertel der Bücher könnten ausgesondert und über Antiquariate verkauft werden, wobei die Bücher des Vereins Alt- Rothenburg an diesen zurückgegeben werden.",
+          "Vorschlag: Bücher der Dienst- und Benutzerbibliothek, die keinen Bezug zur Geschichte Rothenburgs und Franken besitzen noch Standardwerke sind, können über Antiquariate verkauft werden. Der Verein Alt-Rothenburg erhält seine Bücher zurück.",
+          "Altbestände von aufgelösten Bibliotheken",
+          "In den 1920er Jahren wurde die Rats- und Konsistorialbibliothek mit ausgesonderten Buchbeständen der Realschule und Progymnasium sowie der privaten Buchsammlung des Arztes Klett und der Stadtbibliothek ergänzt. Darüber hinaus besitzen das Archiv die Bibliothek des Vereins für Heimatkunde und Naturschutz. Die Bücher stammen aus der Mitte des 19. und 20. Jahrhundert und gehören zu den Massendrucken, die in allen Landes- und Universitätsbibliotheken vorhanden sind. Durch Löschwasser und unzureichende Lagerung im Markusturm ist der Bestand mäßig bis stark mit Schimmel belastet. Da die Bücher keinen Bezug zu Rothenburg besitzen und eine Schimmelbehandlung weit den Wert der Werke übersteigt, wird eine Vernichtung der kontaminierten Bücher bzw. der Verkauf über Antiquariate vorgeschlagen. Ein Teil der Bücher steht im Magazin zusammen mit Archivgut und den historischen Werken der Rats-und Konsistorialbibliothek, wodurch eine Gefährdung durch Schimmelsporen für die historischen Bestände ausgeht. Die Bestände müssen aufgrund der Schimmelbelastung ausgesondert werden, wobei das Archiv nicht über separate Räume verfügt.",
+          "Vorschlag: Vernichtung der verschimmelten Bücher und Verkauf der Buchbestände über Antiquariate oder Auslagerung der Bestände mit anschließender Schimmelbehandlung."
+        ],
+        "costs": [
+          "10.000,-- € pro Jahr"
+        ],
+        "decision": [
+          "1. Die Öffnungszeiten des Stadtarchivs werden neu wie folgt festgelegt:",
+          "Dienstag 8 – 12 Uhr und 13 – 16 Uhr",
+          "Donnerstag 8 – 12 Uhr und 13 – 16 Uhr",
+          "2. Für Restaurationsarbeiten an den Beständen ist ein Haushaltsansatz ab 2015 mit 10.000,-- pro Jahr vorzusehen.",
+          "3. Bücher der Dienst- und Benutzerbibliothek, die keinen Bezug zur Geschichte Rothenburgs und Franken besitzen noch Standardwerke sind, können über Antiquariate verkauft werden. Der Verein Alt-Rothenburg erhält seine Bücher zurück.",
+          "4. Nicht archivwürdige Bestände sind zu veräußern bzw. bei Schadhaftigkeit zu vernichten."
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "title": "Teilnahme am Leader-Programm 2014-2020",
+      "reference": "VL-238/2014",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "I/1b Vorzimmer OB und RR",
+        "background": [
+          "Im Bayerischen Staatsanzeiger vom 04.06.2014 wurde die Ausschreibung zur Beteiligung von lokalen Aktionsgruppen in Bayern am Leader-Programm 2014-2020 veröffentlicht. In Bayern bestehen derzeit 58 lokale Aktionsgruppen. Angemeldet für die neue Förderperiode sind momentan 65. In Bayern können max. 70 lokale Aktionsgruppen anerkannt werden.",
+          "Das Leader-Programm steht für die Stärkung des ländlichen Raumes. Es stehen den Kommunen zusätzliche finanzielle Mittel zur Verfügung mit denen Projekte gefördert werden können, die nicht in den Förderkulissen der bestehenden Förderprogramme liegen. Die Kombination mit den Instrumenten der Städtebauförderung oder der Dorferneuerung ist möglich. Leader finanziert auch kleinere Projekte. Das Themenspektrum ist sehr breit. Die Kombination verschiedener Förderprogramme für eine Maßnahme ist möglich, wenn die Ziele unterschiedlich formuliert sind.",
+          "Am 31.7.2014 fand eine Besprechung für eine lokale Aktionsgruppe „Romantische Straße“ statt, an der Herr Bürgermeister Kölle teilnahm. Herr Eisenhut (einer von neun Leader-Managern in Bayern) informierte die Vertreter der teilnehmenden Städte und Gemeinden über das Programm und die Voraussetzungen.",
+          "Für die Teilnahme am Leader-Programm ist eine lokale Aktionsgruppe zu gründen. Die Mindestgröße muss 60.000 Einwohner aufweisen. Für die lokale Arbeitsgruppe „Romantische Straße“ ist die Teilnahme der in der Anlage 1 dargestellten Städte/Gemeinden mit insgesamt ca. 60.100 Einwohnern vorgeschlagen.",
+          "Die lokale Arbeitsgruppe muss einen eingetragenen Verein gründen. Der Vorstand darf aus max. 49 % kommunalen Vertretern bestehen. Die weiteren Vertreter sind über Vereine, Verbände, Banken, Kirchen, Unternehmen oder Privatpersonen zu stellen. Es ist eine lokale Entwicklungsstrategie zu entwickeln, die Mindest-und Qualitätskriterien zu erfüllen hat. Weiterhin wird eine Geschäftsstelle benötigt.",
+          "Die Förderung liegt in der Regel bei 50 %. Durch die Kombination mit anderen Förderprogrammen sind bis zu 90 % möglich. In Bayern stehen 110 Millionen € für das Leader-Programm bei 2014-2020 zur Verfügung. Die Geschäftsstelle wird mit 250.000 € bezuschusst. Mit der Antragstellung ist ein Finanzierungsmodell vorzulegen. Der Mitgliedsbeitrag liegt zwischen 1 € und 1,5 € je Einwohner und Jahr.",
+          "Ohne die Teilnahme der Stadt Rothenburg ob der Tauber wird die Förderkulisse im Hinblick auf die Einwohnerzahl nicht erreicht werden. Konkrete Projekte, für die eine Förderung beantragt werden kann, sind noch zu entwickeln und können aktuell noch nicht benannt werden. Dennoch schlägt die Verwaltung vor, der gegründeten lokalen Arbeitsgruppe „Romantische Straße“ beizutreten."
+        ],
+        "costs": [
+          "Bei einem Mitgliedsbeitrag von 1,50 € je Einwohner und Jahr ~ 16.500,- € je Jahr."
+        ],
+        "decision": [
+          "Die Stadt Rothenburg ob der Tauber stimmt dem Beitritt der Lokalen Aktionsgruppe „Romantische Straße“ zu, die im Rahmen der Teilnahme am LEADER-Förderprogramm 2014-2020 von den Städten und Gemeinden entsprechend der vorgestellten Gebietskulisse zu gründen ist. Die Lokale Aktionsgruppe wird als „eingetragener Verein“ organisiert.",
+          "Der Oberbürgermeister wird ermächtigt, die erforderlichen Handlungen bei der Vereinsgründung vorzunehmen.",
+          "Sollten die Bedingungen zur Vereinsgründung nicht erfüllt werden, ist der Beschluss hinfällig."
+        ]
+      }
+    },
+    {
+      "number": "6",
+      "title": "Genehmigung einer Auslands-Dienstreise für Oberbürgermeister Hartl",
+      "reference": "VL-294/2014",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "I/1b Vorzimmer OB und RR",
+        "background": [
+          "Seit dem Jahr 2004 besteht eine Regionalpartnerschaft des Landkreises Ansbach, den Städten Dinkelsbühl, Feuchtwangen und Rothenburg ob der Tauber sowie der Stadt Ansbach mit der chinesischen Stadt Jingjiang. Ursprünglich sollte zum 10-jährigen Jubiläum eine Festveranstaltung in Jingjiang stattfinden, die wegen kurzfristiger personeller Veränderungen in der dortigen Stadtspitze wieder abgesagt wurde.",
+          "Ende Oktober findet des Weiteren das 10-jährige Jubiläum der Partnerschaft zwischen Bayern und der Provinz Guangdong sowie die offizielle Eröffnung der bayerischen Repräsentanz in Shenzhen statt. Hierzu reist eine politische Delegation unter Leitung von Ministerpräsident Horst Seehofer nach China. Des Weiteren eine Wirtschaftsdelegation unter Leitung des Bayerischen Staatssekretärs für Wirtschaft und Medien, Energie und Technologie, Herrn Franz Josef Pschierer.",
+          "Die Planungen der Partnerschaftsfeierlichkeiten mit Jingjiang wurden in der Vorbereitung mit den Programmpunkten der Bayerischen Staatsregierung in Guangdong und Shenzhen verknüpft. Ziel war es, im Rahmen dieser Veranstaltungen für unsere Region werben zu können, da bei diesen Veranstaltungen ein großes Medieninteresse zu erwarten ist.",
+          "Sowohl Guangdong, als auch Shenzhen liegen nur unweit bzw. direkt neben Hong Kong. Guangdong ist mit ca. 105 Millionen Einwohnern die bevölkerungsreichste Provinz Chinas. Die Provinzhauptstadt Guangzhou hat ca. 13 Millionen Einwohner.",
+          "Shenzhen ist Partnerstadt von Nürnberg und nur durch einen Fluss von Hong Kong getrennt. Die Stadt hat heute ca. 15 Millionen Einwohner und ist eine der am schnellsten wachsenden Städte Chinas. 1980 lebten dort gerade einmal 30.000 Einwohner. Shenzhen ist die Stadt mit dem höchsten Pro-Kopf-Einkommen in China und zählt zu den reichsten Städten des Landes. Der rasante Aufstieg von Shenzhen hängt mit der Einrichtung einer Sonderwirtschaftszone, dem Bau eines Tiefseehafens und der unmittelbaren Nachbarschaft zu Hong Kong zusammen.",
+          "Der Abflug ist für den 17.10.2014, die Rückkehr für den 25.10.2014 geplant. Die endgültigen Reisedaten und exakten Kosten sind noch nicht bekannt, da die Details noch mit der Staatskanzlei abgestimmt werden."
+        ],
+        "costs": [
+          "Geschätzte Kosten ca. 3500 €"
+        ],
+        "decision": [
+          "Die oben beschriebene Dienstreise für Oberbürgermeister Hartl wird genehmigt."
+        ]
+      }
+    },
+    {
+      "number": "7",
+      "title": "Messe TTG Incontri 09.-11-10.204 in Rimini",
+      "reference": "VL-301/2014",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Rothenburg Tourismus Service",
+        "background": [
+          "Ein Vertreter des Rothenburg Tourismus Service, Frau Doris Gröner (Italienischkenntnisse) soll an der B2B Messe in Rimini, Italien vom 09.10. – 11.10.2014 teilnehmen.",
+          "Die Kosten belaufen sich voraussichtlich auf 2.225,-- € Anschließerkosten am Stand der Deutschen Zentrale für Tourismus und ca. 1000,-- € Reisekosten.",
+          "Der Fachworkshop TTG Incontri ist die wichtigste Veranstaltung im B2B Bereich Italiens, mit insgesamt 51.200 Fachbesuchern im Jahr 2013.",
+          "Die Messe dient der Intensivierung der Kontakte und der Zusammenarbeit mit der italienischen Reisebranche zur Erweiterung des Deutschland-Angebotes der Veranstalter und zur Erweiterung bei den Reisemittlern.",
+          "Für Rothenburg ob der Tauber ist Italien nach den Niederlanden der zweitstärkste europäische Auslandsmarkt (13.525 ÜN im Jahr 2013)."
+        ],
+        "costs": [
+          "Gesamtkosten: ca. 3.225,--- €"
+        ],
+        "decision": [
+          "Der Stadtrat beschließt die Teilnahme des RTS an der TTG Incontri"
+        ]
+      }
+    },
+    {
+      "number": "8",
+      "title": "Ausstellungszeitraum und Gebührenfestlegung für Parkerleichterungen für Handwerksbetriebe, Handelsvertreter und im sozialen Dienst Tätige",
+      "reference": "VL-254/2014",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Straßenverkehrsamt",
+        "background": [
+          "Gemäß § 46 Abs. 1 Satz 1 Nr. 11 StVO besteht die Möglichkeit, Parkerleichterungen für Handwerksbetriebe, Handelsvertreter und im sozialen Dienst Tätige auszustellen. Bisher mussten die Parkausweise gem. StVO auf 1 Jahr befristet und stets widerruflich erteilt werden. Gemäß Beschluss des Hauptausschusses vom 16.11.1995 werden momentan für die Parkerleichterungen für Handwerksbetriebe und Handelsvertreter 77,-- € und für soziale Dienste 51,-- € an Gebühren erhoben.",
+          "Mit Neufassung der StVO und Änderung der Anwendungshinweise zum Stand vom 01.04.2014 besteht nun die Möglichkeit, entsprechende Genehmigungen auf max. 3 Jahre und stets widerruflich zu erteilen. Durch die Staffelung soll erreicht werden, dass möglichst häufig von der 3-Jahres-Regelung Gebrauch gemacht wird, um eine Verwaltungsvereinfachung zu erreichen. Für die Ausstellung der Parkausweise werden folgende Gebührensätze vorgeschlagen:",
+          "Handwerksbetriebe und Handelsvertreter: 1 Jahr 100,-- €",
+          "2 Jahre 160,-- €",
+          "3 Jahre 200,-- €",
+          "im sozialen Dienst Tätige 1 Jahr 50,-- €",
+          "2 Jahre 80,-- €",
+          "3 Jahre 100,-- €",
+          "Um Missbrauch vorzubeugen ist von Handwerksbetrieben und Handelsvertretern während des Parkens neben dem Parkausweis ein zusätzlicher schriftlicher Hinweis (siehe Anlage) auszulegen, aus dem hervorgeht, wo uns seit wann gearbeitet wird. Für im sozialen Dienst Tätige ist dies aus datenschutzrechtlichen Gründen entbehrlich."
+        ],
+        "costs": [],
+        "decision": [
+          "Die Ausstellung der im Sachverhalt genannten Parkausweise für max. 3 Jahre und die Gebührensätze werden beschlossen. Ein entsprechender Hinweis gem. Anlage ist von Handwerksbetrieben und Handelsvertretern auszulegen."
+        ]
+      }
+    },
+    {
+      "number": "9",
+      "title": "Feststellung des Jahresabschlusses 2013 der Stadtwerke Rothenburg GmbH",
+      "reference": "VL-263/2014",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Der Aufsichtsrates der Stadtwerke Rothenburg GmbH hat in der Sitzung am 15.07.2014 den durch die Wirtschaftsprüfungsgesellschaft Rödl & Partner GmbH erstellten Jahresabschluss und den Prüfbericht für das Wirtschaftsjahr 2013 erörtert. Der uneingeschränkte Bestätigungsvermerk wurde durch die Wirtschaftsprüfungsgesellschaft am 30.06.2014 erteilt.",
+          "Im Ergebnis hat der Aufsichtsrat beschlossen, der Gesellschafterversammlung der Stadtwerke Rothenburg GmbH zu empfehlen, den vorgelegten und geprüften Jahresabschluss 2013 festzustellen. Gleichzeitig wurde durch den Aufsichtsrat der Geschäftsführung die Entlastung erteilt und die Gewinnverwendung geschlossen.",
+          "Der Jahresabschluss und der Geschäftsbericht 2013 liegt zur Einsichtnahme für die Mitglieder des Stadtrates im SD-Net bereit."
+        ],
+        "costs": [
+          "Gewinnabführung an die Stadt Rothenburg o.d.T. in Höhe von 154.000 € vor Steuern."
+        ],
+        "decision": [
+          "Herr Oberbürgermeister Walter Hartl wird beauftragt und bevollmächtigt, in der Gesellschafterversammlung der Stadtwerke Rothenburg GmbH nachfolgende Beschlüsse zu fassen:",
+          "1. Den geprüften Jahresabschluss der Stadtwerke Rothenburg o.d.T. GmbH zum 31.12.2013 wie folgt festzustellen:",
+          "a) Bilanzsumme 25.429.340,89 €",
+          "b) Jahresüberschuss 613.851,78 €",
+          "2. Der Geschäftsführung für das Jahr 2013 die Entlastung zu erteilen.",
+          "3. Den festgestellten Jahresüberschuss in Höhe von 613.851,78 € wie folgt zu verwenden:",
+          "a) Gewinnausschüttung an die Gesellschafterin Stadt Rothenburg 154.000 €",
+          "b) Einstellung des restlichen Teils in die Gewinnrücklage der Stadtwerke."
+        ]
+      }
+    },
+    {
+      "number": "10",
+      "title": "Zuschuss der Stadt an den historischen Verein Bebenburger e.V. mit Sitz in Rot am See",
+      "reference": "VL-292/2014",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Der Historische Verein Rot am See Bebenburger e.V. ist mit Schreiben vom 31.08.2014 an uns herangetreten mit der Bitte um einen Zuschuss zum Erhalt des Rohrturmes in Musdorf, der vom Verein zusammen mit dem Landesdenkmalamt renoviert und instandgesetzt werden soll. Der Turm galt in der Vergangenheit als Grenz- und Zollstation der Landhege. Auf die beiliegende Beschreibung wird verwiesen.",
+          "Die Verwaltung schlägt vor, die Maßnahme mit einem Zuschuss von 1.000 € zu unterstützen."
+        ],
+        "costs": [
+          "Haushaltsmittel in Höhe von 800 € stehen bei der HhSt. 0.3650.7180 (Zuschüsse für Denkmalpflege) noch zur Verfügung."
+        ],
+        "decision": [
+          "Der Stadtrat gewährt dem historischen Verein Bebenburger e.V. Rot am See für die Renovierung und Instandsetzung des Rohrturms in Musdorf einen Zuschuss von 1.000 €."
+        ]
+      }
+    },
+    {
+      "number": "11",
+      "title": "Erschließung Baugebiet Heckenacker Mitte",
+      "reference": "VL-195/2014",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Tiefbau-Technik",
+        "background": [
+          "Für die Grundstücke im zukünftigen Baugebiet Heckenacker Mitte liegen bei der Grundstücksverwaltung bereits einige Anfragen bzw. Reservierungen vor. Die Planung für die Entwässerung und den Straßenbau auf Grundlage des rechtskräftigen Bebauungsplanes ist abgeschlossen. Die Genehmigung durch das Landratsamt Ansbach für die Einleitung des Niederschlagswassers in den Seldenbach einschl. der Rückhaltung ist erteilt.",
+          "Bei einem Beginn mit den Erschließungsarbeiten im kommenden Frühjahr wären die Grundstücke in etwa ab September 2015 bebaubar. Voraussetzung hierfür ist jedoch, dass die Ausschreibung für die Bauarbeiten noch in diesem Jahr und die Vergabe spätestens im Januar 2015 erfolgt.",
+          "Nach der Kostenschätzung belaufen sich die Kosten für den Straßenbau auf 270.000.00 € und für den Kanalbau einschl. der Hausanschlüsse auf 425.000,00 €.",
+          "Um baldmöglichst Baugrundstücke anbieten zu können wird vorgeschlagen, die Ausschreibung noch in diesem Jahr durchzuführen. Mittel für die Ausführungsplanung und Ausschreibung stehen im Haushalt 2014 zur Verfügung."
+        ],
+        "costs": [
+          "Zusätzlich zu den bereits zur Verfügung stehenden Mitteln sind noch folgende im Haushalt 2015 vorzusehen:",
+          "HhSt. 1.6314.9510 – Neubau Heckenacker Mitte (Straßenbau) € 250.000,00 HhSt. 1.7015.9535 – Neubau Kanal Heckenacker Mitte € 350.000,00 HhSt. 1.7015.9536 – Entwässerung Hausanschlüsse € 50.000,00"
+        ],
+        "decision": [
+          "Der Entwurfsplanung des Ingenieurbüros Heller, Herrieden, vom Juni 2014 für den Straßenraum und der Durchführung der Ausschreibung noch in diesem Jahr wird zugestimmt.",
+          "Im Haushalt 2015 werden die noch zusätzlich benötigten Mittel bereitgestellt:",
+          "HhSt. 1.6314.9510 – Neubau Heckenacker Mitte (Straßenbau) € 250.000,00 HhSt. 1.7015.9535 – Neubau Kanal Heckenacker Mitte € 350.000,00 HhSt. 1.7015.9536 – Entwässerung Hausanschlüsse € 50.000,00"
+        ]
+      }
+    },
+    {
+      "number": "12",
+      "title": "Vergaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "12.1",
+      "title": "Röderturm, Rödergasse 38, Rothenburg ob der Tauber; Instandsetzung der Außenfassade - Natursteinarbeiten",
+      "reference": "VL-293/2014",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Technik",
+        "background": [
+          "Nachdem einzelne Steinfragmente der Natursteinfassade herabgefallen waren, wurde im August 2012 eine Begutachtung der Fassaden mittels eines Hubsteigers durchgeführt. Lose Teile, die bereits herabzufallen drohten wurden hierbei abgenommen. Mit dem Hubsteiger konnten nicht alle Bereiche der vier Fassaden befahren werden. Mit den Erkenntnissen aus den einsehbaren Bereichen wurden eine Schadenskartierung erstellt.",
+          "Im Februar 2014 wurde nach dieser Kartierung das Leistungsverzeichnis Natursteinarbeiten erstellt. Nach der Reinigung aller Fassadenflächen wurden noch an Bohrkernen der oberen stark geschädigten Bereiche geol.-bauchemische Untersuchungen zur Überprüfung früherer Konservierungsmaßnahmen durchgeführt.",
+          "Von den oberen Gerüstlagen abwärts wurden die erforderlichen verschiedenen Maßnahmen durchgeführt. Parallel dazu wurden die Maßnahmen aufgemessen und auf die Gesamtflächen hochgerechnet.",
+          "Die Auftragssumme des günstigsten Anbieters, Fa. Herbst, Schopfloch, beträgt brutto",
+          "EUR 113.291,72.",
+          "Der jetzige Leistungsstand der Natursteinarbeiten liegt bei brutto ca. EUR 52.000,00.",
+          "Die Hochrechnung der voraussichtlichen Gesamtkosten Naturstein ergibt brutto ca. EUR 169.000,00.",
+          "Das Gerüst sollte aus Gründen der Standzeitkosten vor dem Winter 2014 abgebaut werden. Für die vollständige Durchführung aller erforderlichen Natursteinarbeiten bis zum Sockelbereich ist dafür eine Auftragserweiterung an die Fa. Herbst von EUR 56.000,00 erforderlich."
+        ],
+        "costs": [
+          "Mittel für die im laufenden Haushaltsjahr zu begleichenden Rechnungen stehen zur Verfügung (HhSt. 0.3650.5090). Die Restmittel sind in den Haushalt 2015 einzuplanen."
+        ],
+        "decision": [
+          "Der auf der Grundlage des Angebotes vom 28.04.2014 an die Fa. Herbst GmbH & Co. KG, Schopfloch, am 06.05.2014 erteilte Auftrag wird um rd. EUR 56.000,-- erweitert. Die Gesamtauftragssumme beträgt somit brutto ca. EUR 169.000,--."
+        ]
+      }
+    },
+    {
+      "number": "12.2",
+      "title": "Kläranlage - Umbau Sandfang",
+      "reference": "VL-266/2014",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Tiefbau-Technik",
+        "background": [
+          "Fette und deren Abbauprodukte wirken sich ungünstig auf die Reinigungsleistung aus. Nach dem Stand der Technik ist deshalb zu Beginn des Klärprozesses eine Fettabscheidung vorzusehen. In der Kläranlage ist derzeit noch keine Abscheidung vorhanden. In der Studie zur Verbesserung der Reinigungsleistung der b-a-u Ingenieurgesellschaft vom 21.12.2011 wird vorgeschlagen, in den bestehenden Sandfang eine Fettabscheidung einzubauen.",
+          "Von den im Rahmen einer beschränkten Ausschreibung für den Anlagenbau und die Maschienentechnik zur Angebotsabgabe aufgeforderten Firmen haben sich 2 an der Submission beteiligt. Nach Wertung der Angebote durch die b-a-u Ingenieurgesellschaft, Puchheim, wird vorgeschlagen, der Fa. Peters GmbH, Eppstein, als günstigsten Bieter den Auftrag zu erteilen. Die Auftragssumme beträgt 110.589,68 €."
+        ],
+        "costs": [
+          "Mittel in Höhe von 150.000,-- € stehen bei der HhSt. 1.7000.9633 – Einbau Fettabscheidung in bestehenden Sandfang – zur Verfügung. Kostenschätzung: 107.000,-- €"
+        ],
+        "decision": [
+          "Der Auftrag zum Einbau einer Fettabscheidung in den bestehenden Sandfang in der Kläranlage wird an die Fa. Peters GmbH, Eppstein, auf der Grundlage des Angebotes vom 25.08.2014 mit einer Summe von 110.589,68 € erteilt."
+        ]
+      }
+    },
+    {
+      "number": "12.3",
+      "title": "Straßenfertigstellung Gewerbegebiet Südwest",
+      "reference": "VL-271/2014",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Tiefbau-Technik",
+        "background": [
+          "In den Haushalt 2014 wurden Mittel zur Straßenfertigstellung im Gewerbegebiet Südwest eingestellt. Der Grundbau erfolgte bereits 1999 und die Fertigstellung der Wilhelm-Staudacher-Straße (nur Fahrbahn) im Jahr 2004. Somit sind der 450 m lange Gehweg und die Parkbuchten entlang der Wilhelm-Staudacher-Straße noch zu bauen.",
+          "In der Dr.-Bühler-Straße sind noch ca. 1000 m Borde und ca. 2200m² Asphaltschichten sowie der ca. 450 m lange Gehweg einschl. der Parkbuchten herzustellen.",
+          "Die Arbeiten hierfür wurden beschränkt ausgeschrieben. Von den zur Angebotsabgabe aufgeforderten Firmen haben sich 4 an der Submission beteiligt. Nach Wertung der eingereichten Angebote durch das Ing. Büro Härtfelder, Feuchtwangen, wird vorgeschlagen, der Fa. Rossaro, Aalen, als wirtschaftlichsten Bieter den Auftrag zu erteilen. Die Auftragssumme beträgt 545.040,77 €. Die Arbeiten beginnen im Oktober 2014 und werden im Frühjahr/Sommer 2015 abgeschlossen."
+        ],
+        "costs": [
+          "Für die im Jahr 2014 auszuführenden Arbeiten stehen noch 274.000,00 € bei der HhSt. 1.6318.9510 - Fertigstellung Dr.-Bühler-Straße/Wilhelm-Staudacher-Straße - zur Verfügung. Die restlichen Mittel in Höhe von 360.000,00 € (einschl. Baunebenkosten) sind im Haushalt 2015 bereit zu stellen. Kostenschätzung: 560.000,00 €.",
+          "Die Maßnahme wird nach der Erschließungsbeitragssatzung abgerechnet."
+        ],
+        "decision": [
+          "Der Auftrag zur Straßenfertigstellung im Gewerbegebiet Südwest (Dr.-Bühler-Straße und Wilhelm-Staudacher-Straße) wird an die Fa. Rossaro, Aalen, auf der Grundlage des Angebotes vom 28.08.2014 mit einer Summe von 545.040,77 € erteilt.",
+          "Die restlichen Mittel in Höhe von 360.000,00 € werden im Jahr 2015 bei der HhSt. 1.6318.9510",
+          "– Fertigstellung Dr.-Bühler-Straße/Wilhelm-Staudacher-Straße - bereit gestellt."
+        ]
+      }
+    },
+    {
+      "number": "12.4",
+      "title": "Kläranlage - Belüftung Belebungsbecken",
+      "reference": "VL-276/2014",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Tiefbau-Technik",
+        "background": [
+          "Die bestehenden Belüfterelemente (Einbau 1999) sind altersbedingt zu ersetzen. Vom ursprünglichen Lieferanten werden die installierten Belüfterschläuche nicht mehr hergestellt. Ein Ersatzlieferant konnte trotz Marktrecherche nicht gefunden werden.",
+          "Die Arbeiten für den Austausch der Belüfterelemente im Belebungsbecken wurden beschränkt ausgeschrieben. Von den zur Angebotsabgabe aufgeforderten Firmen haben sich 3 an der Submission beteiligt. Nach Wertung der Angebote durch die b-a-u Ingenieurgesellschaft, Puchheim, wird vorgeschlagen, der Fa. Hilpert, Nürnberg, als wirtschaftlichsten Bieter den Auftrag zu erteilen. Die Auftragssumme beträgt 128.227,51 €.",
+          "Die Kostensteigerung gegenüber der Kostenschätzung (106.000,00 €) ist teilweise auf die derzeit hohen Edelstahlpreise zurück zu führen. Ferner muss die Montage der Belüfterelemente bei laufendem Betrieb, d.h. durch Tauchereinsatz, ausgeführt werden. Aus kalkulatorischer Sicht sind diese Arbeiten mit einem höheren Wagnis als bei einer Montage in einem geleerten Becken verbunden. Aus den Formblättern zur Aufgliederung des Einheitspreises geht hervor, dass von den anbietenden Firmen hierfür ein unerwartet hoher Ansatz gebildet wurde. Da von 9 aufgeforderten Firmen nur 3 ein Angebot abgegeben haben, ist dies vermutlich auch auf die derzeitig gute Auftragslage der Anlagenbauer zurück zu führen."
+        ],
+        "costs": [
+          "Mittel stehen bei der HhSt. 0.7000.5158 – Unterhalt Kläranlage – bzw. im Deckungsring Abwasserbeseitigung zur Verfügung."
+        ],
+        "decision": [
+          "Der Auftrag zum Austausch der Belüfterelemente im Belebungsbecken wird an die Fa. Hilpert, Nürnberg, auf der Grundlage des Angebotes vom 02.09.2014 mit einer Summe von 128.227,51 € erteilt."
+        ]
+      }
+    },
+    {
+      "number": "12.5",
+      "title": "Südosttangente (innerörtliche Entlastungsstraße) Rothenburg ob der Tauber - Vergabeverfahren für die Ingenieurleistungen",
+      "reference": "VL-305/2014",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Technik",
+        "background": [
+          "Seit mehreren Jahren wird untersucht, eine Verbindungsstraße von der Staatsstraße 2250 zur Erlbacher Straße zu bauen. Diese Straße soll der Entlastung vor allem des Döhlerknotens dienen, aber auch die beiden geplanten Gewerbegebiete auf Rothenburger und Neusitzer Gemarkung erschließen. Es wurden viele Varianten untersucht. Aus verschiedenen Gründen konnte jedoch am bisher geplanten Standort keine Lösung gefunden werden. Vor allem der nicht zu erzielende Grunderwerb ist hier als Grund zu nennen.",
+          "Daher hat sich die Stadt Rothenburg ob der Tauber entschlossen, die geplante Entlastungsstraße weiter nach Westen (Richtung Rothenburg ob der Tauber) zu verlegen. Der hierfür erforderliche Grunderwerb kann realisiert werden. Im August fand deshalb ein Besprechungstermin bei der Regierung von Mittelfranken mit dem Staatlichen Bauamt und der Gemeinde Neusitz statt.",
+          "Für die notwendigen Planungsleistungen hat das Ingenieurbüro Härtfelder am 09.09.2014 ein entsprechendes neues Angebot vorgelegt.",
+          "Auf Grund der Höhe des Honorars ist eine europaweite Ausschreibung dieser Leistungen erforderlich.",
+          "Da ein Förderantrag bis zum 01.09.2015 gestellt werden muss und hierzu ausführliche Pläne mit Kostenberechnungen notwendig sind ist es erforderlich, ein beschleunigtes Vergabeverfahren gemäß Vergabeordnung für freiberufliche Dienstleistungen – VOF durchzuführen. Es wurde vom Rechtsanwaltsbüro MEK, Frankfurt am Main, ein Angebot zur Durchführung dieses Verfahrens eingeholt. Das Angebot umfasst folgende Leistungen:",
+          "– Erstellung und Veröffentlichung der EU-Bekanntmachung",
+          "– juristische Prüfung der Ergebnisse des Teilnahmewettbewerbs",
+          "– Erstellung bzw. Prüfung der Vergabeunterlagen (Erstellung rechtlicher Teil Leistungsbeschreibung, Formblätter, Aufforderung zur Angebotsabgabe, einschließlich Zuschlagskriterien usw.)",
+          "– juristische Prüfung indikativer und finaler Angebote",
+          "– Beantwortung bzw. Kontrolle der Antworten auf Bewerber- und Bieterfragen",
+          "– Vorbereitung Vertragsverhandlung bzw Präsentation",
+          "– Erstellung § 101a GWB-Schreiben und Zuschlagsschreiben",
+          "– Dokumentation des Vergabeverfahrens",
+          "Die Kosten betragen pauschal EUR 12.000,-- zuzüglich MwSt.. Auf Grund der Dringlichkeit der Durchführung des Verfahrens wird vorgeschlagen dem Rechtsanwaltsbüro MEK, Frankfurt am Main, den Auftrag auf der Grundlage des Angebotes vom 22.09.2014 zu erteilen."
+        ],
+        "costs": [
+          "Mittel stehen im Haushalt HhSt. 1.6311.9513 zur Verfügung."
+        ],
+        "decision": [
+          "Der Auftrag zur Durchführung des beschleunigten Vergabeverfahrens für die Ingenieurleistungen beim Bau der Südosttangente (innerörtlichen Entlastungsstraße) wird der MEK Rechtsanwaltsgesellschaft mbH, Frankfurt am Main, erteilt. Auftragsgrundlage ist das Angebot vom 22.09.2014; die Auftragssumme beträgt pauschal EUR 12.000,-- netto."
+        ]
+      }
+    },
+    {
+      "number": "13",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "14",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

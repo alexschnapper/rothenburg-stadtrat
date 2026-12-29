@@ -1,0 +1,194 @@
+{
+  "meeting": {
+    "committee": "council",
+    "date": "2015-01-29",
+    "time": "19:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2015-01-22",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 18.12.14",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Neufassung der Straßenausbaubeitragssatzung",
+      "reference": "BV-2/2015",
+      "proposal": {
+        "kind": "Beratungsvorlage",
+        "department": "Hochbau-Verwaltung",
+        "background": [
+          "Die Satzung über die Erhebung eines Straßenausbaubeitrages für die Stadt Rothenburg ob der Tauber bedarf aus mehreren Gründen der Überarbeitung. Zum einen wurden verschiedene Aspekte (separate Berücksichtigung von Randsteinen/Rinnen, Halbteilungsgrundsatz, Höhe der Anteilssätze) durch die überörtliche Prüfung der Jahre 2009 bis 2012 beanstandet. Zum anderen wurde durch eine Änderung des Kommunalabgabengesetzes die Möglichkeit einer Verrentung des Straßenausbaubeitrags auf zehn Jahre als satzungsmäßig regelbare Billigkeitsmaßnahme eingeführt. Gleichzeitig sollte die derzeit geltende Straßenausbaubeitragssatzung an die bestehende Mustersatzung angeglichen werden. Aufgrund der Anzahl der Änderungen sollte zur einfacheren Lesbarkeit die Straßenausbaubeitragssatzung neu erlassen werden. Im Zuge einer Neufassung der Straßenausbaubeitragssatzung besteht die Möglichkeit noch verschiedene andere Punkte aufzugreifen, die in der täglichen Praxis aufgefallen waren (z. B. Vollgeschossmaßstab).",
+          "Die Verwaltung hat eine neue Straßenausbaubeitragssatzung entworfen. In der Anlage wird diese Satzung der derzeit gültigen Satzung synoptisch gegenübergestellt und die Änderungen nachfolgend erläutert. Vorauszuschicken ist, dass die Regelungen und Überlegungen zu Straßenausbaubeiträgen sich immer an dem Grundsatz des Vorteilsgedanken des Kommunalabgabengesetzes, also an dem Vorteil, welchen die anliegenden Grundstücke an der Ausbauanlage haben könnten, ausrichten müssen:",
+          "1) Die zulässigen Höchstmaße der Ausbauanlagen werden nach der Mustersatzung des bayerischen Gemeindetages separat in § 5 Abs. 1 geregelt. In der derzeit geltenden Satzung befand sich eine entsprechende Regelung in § 7. Die nun festgelegten Höchstmaße entsprechen den in der Erschließungsbeitragssatzung festgelegten Höchstmaßen. Die Angleichung der Höchstmaße für Erschließungsanlagen und Ausbauanlagen dient der Vereinheitlichung des Satzungsrechts der Stadt Rothenburg ob der Tauber.",
+          "2) Diese Regelung entspricht der Mustersatzung, nach welcher Kinderspielplätze grundsätzlich beitragspflichtig sind. Eine Abrechnung wird aufgrund der schwierigen Definition der bevorteilten Grundstücke eher im Ausnahmefall erfolgen können.",
+          "3) Hier handelt es sich um eine Präzisierung des Vorteilsgedanken des Art. 5 KAG, der zur Erläuterung in die Satzung mit aufgenommen wurde. Es ist zu beachten, dass in dem § 7 ABS nun die Systematik der bisherigen Vorteilsregelung geändert wird und sich der Fokus auf die Vorteile für die Allgemeinheit, also dem kommunalen Eigenanteil, richtet.",
+          "4) Die Anteilssätze wurden entsprechend der Empfehlung des Bayerischen Kommunalen Prüfungsverbandes (BKPV) an die Anteilssätze der Mustersatzung angepasst. Hierbei ist zu beachten, dass bisher die Anteile der Beitragspflichtigen festgelegt wurden und in der neuen Satzung der städtische Anteilssatz festgeschrieben wird.",
+          "Die Variationen der Straßenkategorien wurden auf die Vorgaben der Mustersatzung reduziert. Dies dient der Rechtssicherheit, da die Zuordnung zu einem bestimmten Straßentyp immer im Einzelfall unter Berücksichtigung der Verkehrsbedeutung in dem Verkehrsnetz der Gemeinde, dem Ausbauzustand, dem Verkehrsaufkommen und der Verkehrsströme erfolgen muss. Ist die Differenzierung zwischen den Straßenkategorien zu fein, wird die Zuordnung immens erschwert und angreifbar.",
+          "Im Einzelnen entfällt die Kategorie Fußgängergeschäftsstraßen, da diese in der Kategorie „Fußgängerbereiche“ bereits enthalten sind. Zusätzlich wird die Kategorie Hauptgeschäftsstraße aus der Satzung genommen, da z. B. Restaurants und Hotels zwar nicht zu den „Geschäften“ zählen, jedoch ebenfalls einen erheblichen Verkehrsfluss bedingen. Der Verkehr zu und von den Restaurants und Hotels zählt zum Anliegerverkehr und ist bei der Einstufung der Straßenkategorien entsprechend zu würdigen.",
+          "Im Stadtgebiet sind derzeit nur im Bereich der Altstadt Straßen vorhanden, die als Hauptgeschäftsstraßen eingeordnet werden können. Diese sind im Regelfall auch mit den Hauptachsen der Altstadt (z. B. Galgengasse, Obere Schmiedgasse, Rödergasse) identisch und würden zukünftig nach einer überschlägigen Prüfung unter die Kategorie „Haupterschließungsstraße“ fallen.",
+          "5) Ortsdurchfahrten der sog. klassifizierten Straßen liegen in der Regel nicht in der Baulast der Gemeinde und sind somit nicht beitragsfähig. Die Straßenbestandteile, die dennoch in der Straßenbaulast der Stadt liegen (z. B. Gehweg, Beleuchtung) wurden bisher pauschal der Beitragspflicht unterworfen. Mit der neuen Regelung werden die einzelnen Teileinrichtungen getrennt einer Beitragspflicht unterworfen.",
+          "6) Die beitragspflichtigen Tatbestände werden an die Mustersatzung angepasst.",
+          "7) Randsteine und Rinnen wurden bisher separat mit 50 % der Kosten auf die Beitragspflichtigen umgelegt. Diese Regelung wurde vom BKPV beanstandet, da nach neuerer Rechtsprechung diese Kosten dem jeweiligen Straßenbestandteil (i. d. R. Gehweg) zuzuordnen sind.",
+          "8) Die bisherige Regelung bei einseitiger Bebaubarkeit entsprach der Erschließungsbeitragssatzung. Im Unterschied zum Erschließungsbeitrag sind jedoch auch unbebaute und unbebaubare Grundstücke einer grundsätzlichen Beitragspflicht unterworfen und in die Verteilung miteinzubeziehen. Eine Regelung, in der die umlegungsfähigen Kosten bei einseitiger Bebauung reduziert werden ist nicht im Konsens mit dem Straßenausbaubeitragsrecht.",
+          "9) Die Anzahl der Straßenkategorien wurden zur Vereinfachung der Abgrenzung reduziert (siehe auch Erläuterung 4).",
+          "10) Art. 5 Abs. 3 Satz 4 KAG stellt ausdrücklich fest, dass ergänzende Satzungen nicht mehr notwendig sind. Die Regelung, dass die Stadt Rothenburg ob der Tauber eine Sondersatzung erlassen kann, falls die in der Satzung festgelegten Anteilssätze offensichtlich nicht dem Vorteilsgedanken des KAG entsprechen, ist deshalb entbehrlich. Zudem kann aufgrund dieser Satzungsregelung auf eventuell auftretende atypische Fälle auch nur mit einer Sondersatzung reagiert werden.",
+          "Erfolgt keine spezielle Regelung in der Ausbaubeitragssatzung, hat die Stadt die Möglichkeit beim Vorliegen atypischer Fälle den abzurechnende Aufwand zu reduzieren, um dem Vorteilsgedanken des KAG Rechnung zu tragen. Das Recht eine Sondersatzung zu erlassen bleibt unbenommen.",
+          "11) Nach der Mustersatzung richtet sich der Nutzungsfaktor nach der Anzahl der Vollgeschosse. Der Begriff des „Vollgeschosses“ wird jedoch in der Bayerischen Bauordnung nicht mehr definiert, sondern es ist analog der Überleitungsvorschrift des Art. 83 Abs. 7 BayBO ein Rückgriff auf die vorgehende BayBO notwendig. In der Praxis hat sich gezeigt, dass gerade bei älterer Bebauung tatsächlich mehrere voll nutzbare und genutzte Geschosse vorhanden sind, die jedoch nicht unter den baurechtlichen Begriff Vollgeschoss fallen. In der Praxis wird diese Regelung vor allem im Altstadtbereich oder im alten Heckenacker Auswirkungen haben.",
+          "Dem Satzungsgeber steht es frei, den Geschossbegriff selbst zu definieren. Um Streitpunkte zu vermeiden, könnte der Geschossbegriff im § 8 Abs. 2 ABS auch durch Anfügen folgenden Satz 3 definiert werden: „Als Geschoss im Sinne dieser Satzung gilt jedes Geschoss, welches Räume aufweist, die zu Wohnzwecken, gewerblichen Zwecken oder als sonstige Aufenthaltsräume genutzt werden bzw. nutzbar sind.“",
+          "Aus Gründen der Beitragsgerechtigkeit und im Sinne des Vorteilsgedanken des Kommunalabgabengesetzes erscheint es sachgerecht, in der neuen Satzung auf den Geschossmaßstab zurückzugreifen. .",
+          "12) Lt. Mustersatzung wird der Nutzungsfaktor um 0,3 je weiteres Vollgeschoss erhöht. Diese Regelung entspricht der Erschließungsbeitragssatzung. Beim erstmaligen Erlass der Straßenausbaubeitragssatzung wurde von den politischen Entscheidungsträgern Wert darauf gelegt, dass jedes weitere Vollgeschoss den Nutzungsfaktor nur um 0,25 erhöht. Der Stadtrat hat nun zu entscheiden, ob weiterhin der Erhöhungssatz von 0,25 bleibt oder ob diese Satzungsregelung der Erschließungsbeitragssatzung angeglichen werden soll.",
+          "13) In der bisherigen Satzung der Stadt Rothenburg ob der Tauber und auch in der Mustersatzung wird ein Artzuschlag für überwiegend gewerbliche oder ähnlich intensiv genutzte Grundstücke erhoben. Zur Berücksichtigung der gewerblichen Nutzung werden nur die Gebäudeflächen, nicht jedoch die Freiflächen herangezogen. In der Praxis wurde festgestellt, dass z. B. Gebäude, die mit einem Ladengeschäft oder Restaurant im Erdgeschoss und einer Wohnung im Dachgeschoss genutzt werden, nicht als überwiegend gewerblich genutzt einzustufen sind, obgleich davon auszugehen ist, dass eine wesentlich intensivere Nutzung der Ausbauanlage erfolgt, als bei reiner Wohnnutzung. Nach der Rechtsprechung des Bayerischen Verwaltungsgerichtshofs und des Bundesverwaltungsgerichts ist eine Regelung, die den Artzuschlag bereits ab der gewerblichen oder ähnlich intensiven Nutzung von mehr als einem Drittel vorsieht, unbedenklich.",
+          "14) Die Möglichkeiten der Kostenspaltung werden entsprechend der Mustersatzung auf weitere Teileinrichtungen erweitert.",
+          "15) Der Passus über die Erhebung von Vorauszahlungen ist entbehrlich, da diese bereits aufgrund Art. 5 Abs. 5 KAG möglich sind.",
+          "16) Bisher wurden nach der Ausbaubeitragssatzung die Beiträge nach drei Monaten fällig. Üblich und auch in der Mustersatzung vorgesehen ist die Fälligkeit innerhalb eines Monats. Durch das Hinausschieben der Fälligkeit entsteht der Stadt ein gewisser Nachteil, da mit den Einnahmen erst zwei Monate später gerechnet werden kann. Evtl. kann die Diskrepanz vom Ablauf der Rechtsbehelfsfrist und die Fälligkeit Irritationen beim Bürger auslösen. Bei der bisherigen Beitragserhebung sind in dieser Hinsicht jedoch keine Probleme aufgetaucht.",
+          "Da das Hinausschieben der Fälligkeit für alle Beitragspflichtigen gilt und somit keine Bevorteilung Einzelner erfolgt, ist diese 3-Monats-Frist zwar grundsätzlich rechtmäßig. Mit der neuen Straßenausbaubeitragssatzung soll die Möglichkeit einer Verrentung bzw. Ratenzahlung auf maximal zehn Jahre vorgesehen werden, so dass die übliche Fälligkeitsfrist angemessen ist.",
+          "17) Der neue eingefügte Art. 5 Abs. 10 KAG ermöglicht die Einführung einer weiteren Billigkeitsmaßnahme in der Ausbaubeitragssatzung. Die Stundung oder Aussetzung der Vollziehung als Billigkeitsmaßnahme im Falle der unbilligen Härte war bisher schon nach der Abgabenordnung mit einem Zins von 0,5 v. H. pro Monat möglich. Neu ist, dass der Zinssatz für die Stundung aufgrund unbilliger Härte nun im Gesetz mit 2 Prozentpunkten über dem Basisdiskontsatz (derzeit -0,83 %) festgeschrieben ist.",
+          "Für Fälle, bei denen keine unbillige Härte vorliegt, kann per Satzung die Möglichkeit einer Verrentung bzw. Ratenzahlung in maximal zehn Jahresraten vorgesehen werden. Hierbei ist der Zinssatz in Abhängigkeit vom Basisdiskontsatz festzulegen. Grundsätzlich könnte die Verrentung ohne das Vorliegen von bestimmten Voraussetzungen gewährt werden. Die Stadt hat jedoch ein Interesse auf den termingerechten Eingang der Beiträge zur Refinanzierung ihrer Ausgaben, sodass die Möglichkeit der Verrentung nicht uneingeschränkt gewährt werden sollte. Zu beachten ist, dass die in der Satzung festzulegende „Schwelle“ das Interesse der Beitragsschuldner auf Verlängerung der Zahlungsfrist und das Interesse der Stadt auf vollständige und zeitnahe Beitragserhebung ausgleichen sollte. In der Satzung sollten deshalb entsprechende Voraussetzungen, die sich aus grundstücksbezogenen, maßnahmenbezogenen oder personenbezogenen Gründen ergeben können, festzulegen.",
+          "Es ist sachgerecht, dass der in der Satzung festzulegende Zinssatz über dem Zinssatz für die Ratenzahlung aufgrund unbilliger Härte liegt. Es ist zu bedenken, dass die Stadt die Beiträge für die Dauer der Stundung selber finanzieren und im schlechtesten Fall sogar Fremdkapital aufnehmen muss. Aus diesem Grund sollte der festzusetzende Zinssatz die der Stadt eingeräumten Zinskonditionen wiederspiegeln. Derzeit (Januar 2015) würden der Stadt für Schuldscheinkonditionen mit einer Laufzeit von 10 Jahren 1,83 % und für ein Kommunaldarlehen mit 10 Jahren Laufzeit zwischen 1,08 und 1,18 % berechnet. Da der Zinssatz in Abhängigkeit vom Basisdiskontsatz festgelegt werden muss, sollte dieser somit mindestens zwischen 1,91 und 2,66 Prozentpunkte über dem Basisdiskontsatz liegen. In Würdigung der besonderen Umstände einer unbilligen Härte sollte der festgelegte Zinssatz für die niederschwellige Verrentung über dem per Gesetz festgelegten Zinssatz von 2 Prozentpunkten über dem Basiszinssatz liegen. Es wird vorgeschlagen einen Zinssatz von 3 Prozentpunkten über dem Basiszinssatz (somit z. Zt. 2,17 %) festzulegen."
+        ],
+        "costs": [],
+        "decision": []
+      }
+    },
+    {
+      "number": "3",
+      "title": "Vollzug des Baugesetzbuches (BauGB) - Änderung der Satzung zur Erhebung des Erschließungsbeitrages (Erschließungsbeitragssatzung - EBS)",
+      "reference": "VL-20/2015",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Tiefbau-Verwaltung",
+        "background": [
+          "Die Änderungen erfolgen auf Grund der Empfehlungen der überörtlichen Prüfung des Bayer. Kommunalen Prüfungsverbandes.",
+          "1. In der zuletzt gültigen Erschließungsbeitragssatzung ist nur vorgesehen, dass Radwege bzw. Gehwege abgerechnet werden dürfen. Es sollte in der Satzung im Interesse der Rechtsklarheit und der Refinanzierbarkeit beitragsfähiger Aufwendungen auch der „gemeinsame Geh- und Radweg“ ausdrücklich geregelt sein.",
+          "2. Die bisherige Regelung nach § 2 Abs. 5 EBS beinhaltet eine Abrechnung eines Wendehammers bis zur zweifachen Gesamtbreite der dazugehörigen Stichstraße (Sackgasse). Diese Bestimmung sollte dahingehend geändert werden, dass die gesamten Kosten von erforderlichen Wendehämmern zum beitragsfähigen Aufwand zählen, da die Praxis zeigt, dass in Baugebieten regelmäßig Wendehämmer erforderlich sind, die das Doppelte der Breite der zugehörenden Stichstraße überschreiten.",
+          "3. Die Bezeichnung Bürgersteige wird auf Gehwege geändert."
+        ],
+        "costs": [
+          "Keine"
+        ],
+        "decision": [
+          "Der Stadtrat beschließt die Änderung der Satzung zur Erhebung eines Erschließungsbeitrages entsprechend der beigefügten Anlage."
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Neukalkulation der Friedhofsgebühren und Neuerlass der Friedhofsgebührensatzung der Stadt Rothenburg ob der Tauber zum 01.02.2015",
+      "reference": "VL-381/2014",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Die Friedhofsgebühren wurden letztmals zum 01.01.2009 angepasst und zum 01.08.2014 um weitere Gebührentatbestände ergänzt. Im Sonderprüfungsbericht des städt. Rechnungsprüfungsamtes vom 05.03.2013 wurde angemahnt, dass die damals durchgeführte Berechnung der Friedhofsgebühren nicht den Vorgaben des Art. 8 KAG entspricht und im Widerspruchsfalle die Gebührenbescheide möglicherweise rechtlich nicht standhalten würden. Der Rechnungsprüfungsausschuss hat daher in seiner Sitzung am 12.06.2013 beschlossen, dass die Verwaltung zeitnah eine Neukalkulation der Gebühren durchführen soll.",
+          "Die Neukalkulation wurde nunmehr durchgeführt, nachdem die Grünpflegearbeiten und die Friedhofs-und Bestattungsdienste im Sommer 2014 neu vergeben wurden und die Planzahlen für die Jahre 2015 bis 2018 vorliegen.",
+          "Die Neukalkulation ergab erwartungsgemäß für die Bestattungsdienste (Grabfertigung, Durchführung der Trauerfeier usw.) eine deutliche Erhöhung der bisherigen Gebührensätze. Andererseits können die Grabnutzungsgebühren leicht gesenkt werden.. Eine Gegenüberstellung der Gebühren alt/neu ist in der Kostenkalkulation enthalten (S. 26). Ebenso ein Vergleich mit den Städten Ansbach, Feuchtwangen und Dinkelsbühl (S. 25).",
+          "Weiterer Änderungen werden nachfolgend kurz dargestellt:",
+          "§ 2 Abs. 1 Neu eingefügt in Anlehnung an das Satzungsmuster des Bayer. Gemein-Nr. 3 und detages",
+          "Abs. 2:",
+          "§ 3 neu: Das Entstehen und die Fälligkeit der Gebühren war bisher Bestandteil des § 2 und wurde in Anlehnung an das Satzungsmuster des Bayer. Gemeindetages in den neuen § 3 ausgegliedert.",
+          "§ 4: Bisherige §§ 3 bis 5; Reihengräber werden nicht mehr angeboten, daher kann eine Gebührenfestsetzung entfallen; Gebühren für das Urnensammelgrab (bisheriger § 5) ist jetzt als § 4 Abs. 2 neu eingefügt.",
+          "§ 4 Abs. 4: Neuer Satz 2 eingefügt zur Klarstellung, dass eine Gebührenrückerstattung bei vorzeitiger Aufgabe des Grabnutzungsrechts nicht erfolgt.",
+          "§ 4 Abs. 5: Neu eingefügt in Anlehnung an den § 18 der Friedhofssatzung.",
+          "§ 4 Abs. 6: Andere Begriffsdefinition an Anlehnung an einen Vorschlag des städt. Rechnungsprüfungsamtes.",
+          "§ 5: Bisheriger § 6; eine gesonderte Gebührenerhebung für die vorübergehende Aufbewahrung von Aschenresten (bisher Abs. 3) kann entfallen, da dies jetzt in der Gebühr für die Leichenhallenbenutzung beinhaltet ist.",
+          "§ 6: Bisher § 7; der Gebührentatbestand des bisherigen Absatzes 5 ist jetzt in der Bestattungsgebühr Gruft enthalten.",
+          "§ 8 a.F: Eine Verwaltungsgebühr für die Beisetzung wird nicht mehr gesondert erhoben. Die Kosten der Verwaltung für diesen Bereich sind nunmehr durch die Bestattungsgebühr abgedeckt."
+        ],
+        "costs": [
+          "zu erwartenden Mehreinnahmen ca. 60.000 €."
+        ],
+        "decision": [
+          "1. Der Stadtrat nimmt die Kalkulation der Friedhofsgebühren für den Zeitraum 2015 bis 2018 und die darin enthaltenen Vorschläge zur Festsetzung der Gebührenhöhe zur Kenntnis.",
+          "2. Der Stadtrat beschließt die beigefügte neue Friedhofsgebührensatzung der Stadt Rothenburg ob der Tauber."
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "title": "Erhebung des Fremdenverkehrsbeitrages hier: Kalkulation des Fremdenverkehrsbeitrages zum 01.01.2015 verbunden mit der Erhöhung des Beitragssatzes",
+      "reference": "VL-19/2015",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Steuerstelle",
+        "background": [
+          "Die Stadt Rothenburg erhebt seit 1974 einen Fremdenverkehrsbeitrag. Der Beitragssatz wurde damals auf 4 % festgelegt. Seit dieser Zeit sind die Aufwendungen der Stadt für den touristischen Bereich stetig gestiegen. Deshalb wurde der Beitragssatz zum 01.01.2012 auf 5 % angehoben.",
+          "Nunmehr hat der Bayerische Kommunale Prüfungsverband in seinem Prüfbericht vom 12.06.2014 gefordert, eine Kalkulation des Beitragssatzes vorzunehmen. Als Grundlage der Kalkulation haben wir die Rechnungsergebnisse der Jahre 2012 bis 2014 und die Planansätze des Haushaltsjahres 2015 herangezogen.",
+          "Der Fremdenverkehrsbeitrag wird nach Art. 6 Abs. 1 KAG zur Deckung des gemeindlichen Aufwandes für die Fremdenverkehrsförderung erhoben und ist daher zweckgebunden. Zum Aufwand in diesem Sinne gelten alle mit der Fremdenverkehrsförderung in unmittelbarem Zusammenhang stehenden laufenden Aufwendungen und Investitionen. Zuschüsse für fremdenverkehrsfördernde Maßnahmen können nicht einbezogen werden. Auch beim Fremdenverkehrsbeitrag gilt das Kostendeckungsprinzip.",
+          "Um die Höhe der beitragsrelevanten Anteile der Einnahmen und Ausgaben zu schätzen, wurden die betroffenen Referate abgefragt. Die Ergebnisse sind aus der beigefügten Auflistung ersichtlich. Zusammengefasst sind folgende Aufwendungen durch den bisherigen Fremdenverkehrsbeitrag nicht gedeckt.",
+          "[Tabelle im Original]",
+          "Die durchschnittliche Erhöhung würde ca. 7,9 % betragen.",
+          "Nach Aussage des Bayerischen kommunalen Prüfungsverbandes bleibt es der Kommune grundsätzlich unbenommen, nur einen Teil des Aufwandes für die Fremdenverkehrsförderung über den Beitrag zu decken und weitere Steuereinnahmen dafür zu verwenden.",
+          "Es wird vorgeschlagen den Beitragssatz in zwei Stufen anzuheben:",
+          "ab 01.01.2015 auf 6,5 % und ab 01.01.2017 auf 8,0 %."
+        ],
+        "costs": [
+          "Mehreinnahmen von jeweils ca. 170.000 Euro."
+        ],
+        "decision": [
+          "Der Stadtrat nimmt die Kalkulation des Fremdenverkehrsbeitragssatzes zur Kenntnis und beschließt folgendes:",
+          "1. Der Anhebung des Fremdenverkehrsbeitragssatzes zum 01.01.2015 auf 6,5 % und zum 01.01.2017 auf 8 % wird zugestimmt.",
+          "2. Der beigefügten Satzung über die Erhebung eines Fremdenverkehrsbeitrages in der Großen Kreisstadt Rothenburg ob der Tauber wird zugestimmt."
+        ]
+      }
+    },
+    {
+      "number": "6",
+      "title": "Haushaltsberatung Teil 1",
+      "reference": "BV-9/2014",
+      "proposal": {
+        "kind": "Beratungsvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "1. Mündlicher Bericht",
+          "2. Beratungsfolge Haushaltsplanentwurf:",
+          "a) 1. Fortschreibung zum Haushaltsentwurf der Stadt vom 10.12.2014",
+          "b) Verwaltungshaushalt der Stadt (graue Seiten von S. 58 bis S. 239)",
+          "c) Bauhaushalt der Stadt (nur Verwaltungshaushalt rosa Seiten von S. 38 bis S. 49)"
+        ],
+        "costs": [],
+        "decision": []
+      }
+    },
+    {
+      "number": "7",
+      "title": "Vergaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "7.1",
+      "title": "Erschließung Baugebiet Heckenacker Mitte - Tief- und Straßenbauarbeiten",
+      "reference": "VL-10/2015",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Tiefbau-Technik",
+        "background": [
+          "Die Arbeiten für die Erschließung des Baugebietes Heckenacker Mitte wurden öffentlich ausgeschrieben. 17 Firmen haben ein Angebot abgegeben. Nach Wertung durch das Ing. Büro Heller, Herrieden, hat die Fa. Heuchel, Nördlingen, das wirtschaftlichste Angebot eingereicht. Es wird vorgeschlagen, dieser den Auftrag auf Grundlage des Angebots vom 17.12.2014 mit einer Summe von 677.617,75 € zu erteilen. Der Anteil der Stadtwerke Rothenburg ob der Tauber beträgt 60.814,46 €. Somit ergibt sich für die Stadt eine Auftragssumme von 616.803,29 €. Die Kostenberechnung für die Kanal- und Straßenbauarbeiten (ohne Baunebenkosten) beläuft sich auf 613.500,-- €."
+        ],
+        "costs": [
+          "Mittel stehen unter den folgenden Haushaltstellen (einschl. Haushaltsreste) zur Verfügung: 1.6314.9510 – Neubau Heckenacker Mitte - Straßenbau 300.000,-- € 1.7015.9530 – Kanal Heckenacker Mitte - private Hausanschlüsse 50.000,-- € 1.7015.9535 – Kanal Heckenacker Mitte 516.000,-- € 1.7015.9536 – Kanal Heckenacker Mitte - öffentliche Hausanschlüsse 50.000,-- €"
+        ],
+        "decision": [
+          "Der Auftrag für die Erschließung des Baugebietes Heckenacker Mitte wird an die Fa. Heuchel, Nördlingen, auf der Grundlage des Angebots vom 17.12.2014 erteilt. Die Auftragssumme (Anteil Stadt) beträgt 616.803,29 €."
+        ]
+      }
+    },
+    {
+      "number": "8",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "9",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

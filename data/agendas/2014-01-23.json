@@ -1,0 +1,114 @@
+{
+  "meeting": {
+    "committee": "council",
+    "date": "2014-01-23",
+    "time": "19:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2014-01-16",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Umsatzbesteuerung der Stadt Rothenburg ob der Tauber",
+      "reference": "VL-365/2013",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Mit seinem Urteil vom 10.11.2011 welches zur Überlassung und zum Betrieb einer Sport- und Freizeithalle erging, hat der BFH seine bisherige Sichtweise zur Umsatzsteuerpflicht der öffentlichen Hand geändert.",
+          "Da dieses Urteil weitreichende Folgen für die Besteuerung der öffentlichen Hand mit sich bringt, haben sich die Kommunalen Spitzenverbände mit Vertretern der Finanzministerkonferenz und der Innenministerkonferenz darauf verständigt, die für den Mai 2013 geplante Ver-öffentlichung dieses Urteils im Bundessteuerblatt zu verschieben.",
+          "Nach derzeitigen Sachstand wird seitens der Spitzenverbände angestrebt, zumindest die sogenannten kommunalen Beistandsleistungen (z.B. Vermietung zum Zwecke des Schulsports) nicht der Umsatzsteuerpflicht zu unterwerfen, was nach aktueller Rechtslage durch die Entscheidung des BFH der Fall wäre. Das heißt im Umkehrschluss, dass die sonstigen Tätigkeiten im Bereich der Vermögensverwaltung wohl der Umsatzsteuerpflicht geopfert werden. Allerdings ist eine mehrjährige Übergangsfrist im Gespräch.",
+          "Nach einer internen Anweisung der Bayer. Finanzverwaltung gilt derzeit noch folgendes:",
+          "1. Die bisherige Verwaltungsauffassung zur Vermögensverwaltung und zu den Beistandsleistungen gilt unverändert weiter.",
+          "2. Eine juristische Person des öffentlichen Rechts kann sich jedoch auf die Rechtsprechung des Bundesfinanzhofes zur Vermögensverwaltung und zu den Beistandsleistungen berufen.",
+          "3. Das Berufungsrecht kann aber nur einheitlich für das gesamte Unternehmen der juristischen Person des öffentlichen Rechts ausgeübt werden mit der Folge, dass sämtliche als unternehmerisch anzusehende Umsätze der Umsatzbesteuerung unterliegen.",
+          "In der Sondersitzung am 04.11.2013 hat Herr Steuerberater Schüßler dem Stadtrat die umsatzsteuerrechtlich relevanten Bereiche des städtischen Haushaltes und die möglichen Auswirkungen vorgestellt.",
+          "Eine Berufung auf das BFH Urteil würde sich derzeit insbesondere in den Bereichen Reichsstadthalle, Märkte und Mehrzweckhalle für die Stadt positiv auswirken. Hier stehen in den nächsten Jahren beträchtliche Investitionen an. Ein möglicher Vorsteuerabzug würde ein erhebliches Einsparpotenzial darstellen (z.B. Mehrzweckhalle rd. 790.000 € je nach Nutzungsanteil, Generalsanierung Reichsstadthalle rd. 380.000 €).",
+          "Bei einer Option für die Umsatzsteuerpflicht bei der Mehrzweckhalle ist zu erwarten, dass die Finanzverwaltung die übrigen umsatzsteuerrelevanten Bereiche der Stadt genauer prüfen wird. Aus diesem Grund hat die Stadt eine Gesamtbewertung durch Herrn Steuerberater Schüssler durchführen lassen, mit dem Ergebnis, dass in der Gesamtbetrachtung sich die Stadt finanziell dennoch besser stellen würde.",
+          "Aus Sicht der Stadtkämmerei ist es erforderlich, im Vorfeld eine Steuerkanzlei mit den Vorarbeiten zu betrauen. Diese müsste zusammen mit der Stadtkämmerei das Grundgerüst für die künftig regelmäßig fällig werden Steueranmeldungen erarbeiten. Mit der derzeitigen Stellenbesetzung kann die Stadtkämmerei diese Aufgabe nicht bewältigen. Zumindest vorübergehend sollte eine zusätzliche halbe Arbeitskraft zugeteilt werden.",
+          "Nach Rücksprache mit der Förderstelle der Regierung von Mittelfranken wird eine Umsatzsteueroptierung Auswirkungen auf die FAG-Förderung des Hallenteils für die Grundschule haben. Je nach umsatzsteuerpflichtiger Nutzung (wobei der Nutzungsschlüssel noch zu ermitteln ist) kann es zu einer Verminderung des Förderanteils um bis zu 80.000 EUR (voraussichtliche Maximalförderhöhe rd. 590.000 EUR) kommen, was aber durch den finanziellen Vorteil des Vorsteuerabzug von rd. 790.000 EUR deutlich aufgewogen würde."
+        ],
+        "costs": [
+          "Diese wurden von Herrn Schüßler dargestellt. Auf die den Stadträten zugegangene Präsentation wird verwiesen."
+        ],
+        "decision": [
+          "Die Verwaltung wird beauftragt, auf der Grundlage des vorgelegten Prüfungsergebnisses der Kanzlei Zimmermann & Schüßler in Zusammenarbeit mit einer noch zu beauftragenden Steuerkanzlei die umsatzsteuerrechtlichen Gestaltungsmöglichkeiten umzusetzen. Über das Ergebnis ist im Stadtrat nochmals zu berichten."
+        ]
+      }
+    },
+    {
+      "number": "2",
+      "title": "Haushaltsberatung Teil 1",
+      "reference": "BV-16/2013",
+      "proposal": {
+        "kind": "Beratungsvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "1. Mündlicher Bericht",
+          "2. Beratungsfolge Haushaltsplanentwurf:",
+          "a) 1. Fortschreibung zum Haushaltsentwurf der Stadt vom 10.12.2013",
+          "b) Verwaltungshaushalt Stadt (graue Seiten von S. 58 bis 239)",
+          "c) Bauhaushalt der Stadt (nur Verwaltungshaushalt rosa Seiten von S. 32 bis 41)"
+        ],
+        "costs": [],
+        "decision": []
+      }
+    },
+    {
+      "number": "3",
+      "title": "Generalsanierung und Erweiterung der Luitpold-Grundschule Rothenburg o.d.T., Topplerschulhaus, Topplerweg 15, Rothenburg ob der Tauber - Gerüstbauarbeiten",
+      "reference": "MI-7/2014",
+      "proposal": {
+        "kind": "Dringlichkeitsentscheidung",
+        "department": "Hochbau-Technik",
+        "background": [
+          "Von den vom Stadtbauamt im Rahmen einer beschränkten Ausschreibung zur Angebotsabgabe aufgeforderten Firmen haben sich an der Submission 4 Firmen beteiligt. Nach Wertung der eingereichten Angebote durch das Architekturbüro Christl + Bruchhäuser GmbH, Frankfurt am Main, wird vorgeschlagen, der Fa. Fuchs, Eisingen, den Auftrag zu erteilen. Auftragsgrundlage ist das Angebot vom 16.12.2013; die Auftragssumme beträgt EUR 47.731,14 ./. 4 % Nachlass o. B. (EUR 45.821,89).",
+          "Aufgrund des zügigen Baufortschrittes müsste das Gerüst bereits jetzt gestellt werden, da ansonsten die Bauarbeiten bis zu einer Entscheidung des Stadtrates ruhen würden. Deshalb hat Herr Oberbürgermeister Hartl am 16.01.2014 für vorstehende Vergabe eine Dringlichkeitsentscheidung gem. Art. 37 Abs. 3 GO getroffen."
+        ],
+        "costs": [
+          "Mittel stehen im Rahmen der Gesamtbaumaßnahme zur Verfügung.",
+          "Kostenschätzung EUR 30.335,36; Auftragssumme EUR 47.731,14 ./. 4 % Nachlass o.B. (EUR 45.821,89); Mehrkosten EUR 15.486,53. Die Mehrkosten werden durch Einsparung in Höhe von ca. EUR 46.000,00 beim Gewerk Fenster- und Fassadenbauarbeiten (Vergabe in der Stadtratssitzung am 30.01.2014) ausgeglichen."
+        ],
+        "decision": []
+      }
+    },
+    {
+      "number": "4",
+      "title": "Vergaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "4.1",
+      "title": "Städt. Gebäude Klosterhof 6, Rothenburg ob der Tauber; Sanierungs- und Umbaumaßnahmen - Zimmerer -/ Dachdeckerarbeiten",
+      "reference": "VL-16/2014",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Technik",
+        "background": [
+          "Von den vom Stadtbauamt im Rahmen einer beschränkten Ausschreibung zur Angebotsabgabe aufgeforderten Firmen haben sich an der Submission 6 Firmen beteiligt. Nach Wertung der eingereichten Angebote wird vorgeschlagen, der Fa. Schäff, Wörnitz, den Auftrag auf der Grundlage des Angebotes vom 08.01.2014 zu erteilen."
+        ],
+        "costs": [
+          "Mittel standen im Haushalt 2013 bei HhSt. 0.3310.5091 zur Verfügung und sind auch im Haushalt 2014 ausreichend eingeplant.",
+          "Kostenschätzung: EUR 89.902,12; Auftragssumme: EUR 86.498,48 ./. 2% Nachlass ohne Bedingung (EUR 84.768,51); Minderkosten: EUR 5.133,61."
+        ],
+        "decision": [
+          "Der Auftrag für die Zimmerer -/ Dachdeckerarbeiten bei den Sanierungs- und Umbaumaßnahmen am städt. Gebäude Klosterhof 6 wird der Fa. Schäff, Wörnitz, erteilt. Auftragsgrundlage ist das Angebot vom 08.01.2014; die Auftragssumme beträgt EUR 86.498,48 ./. 2% Nachlass ohne Bedingung."
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "6",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

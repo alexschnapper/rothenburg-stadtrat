@@ -1,0 +1,401 @@
+{
+  "meeting": {
+    "committee": "council",
+    "date": "2014-10-23",
+    "time": "19:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2014-10-16",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 25.09.14",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Neubau einer Mehrzweckhalle, Friedrich-Hörner-Weg 11, Rothenburg ob der Tauber - Fassadengestaltung, Außenanlagen, Gesamtkosten",
+      "reference": "VL-333/2014",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Technik",
+        "background": [
+          "Im Rahmen der Planung und Errichtung des Neubaus der Mehrzweckhalle sind folgende Punkte zu klären:",
+          "1. Gestaltung der Außenfassade (Materialität + Belichtung)",
+          "2. Kostensituation",
+          "1. Gestaltung der Außenfassade",
+          "Vom Architekturbüro Baurconsult wurden mehrere Fassaden- und Fenstervarianten vorgestellt. Die Varianten wurden in der Arbeitsgruppe Mehrzweckhalle am 23.09.2014 diskutiert und bezüglich gestalterischer Qualität und wirtschaftlicher Auswirkung bewertet.",
+          "Die Arbeitsgruppe hat sich mit deutlicher Mehrheit für den Vorschlag folgender Ausführung entschieden:",
+          "A) Fassadengestaltung Eingangsbauwerk mit Faserzementverkleidung",
+          "B) Fassadengestaltung Wandfläche Halle mit WDVS/Vollwärmeschutz verputzt",
+          "C) Westfassade ohne Oberlichtband",
+          "D) Ostfassade mit großflächiger Verglasung und Sonnenschutz (Außenjalousien)",
+          "2. Gesamtkostensituation",
+          "Kostenschätzung – Vorentwurf",
+          "Stand 18.11.2013 brutto EUR 6.485.750,-- Vom Stadtrat am 18.11.2013 beschlossene Gesamtkosten.",
+          "Bei einem Baubeginn 2015 wird mit einer Baupreissteigerung von + 4 % gerechnet. Kostenberechnung – Entwurf",
+          "Stand 23.09.2014 brutto EUR 6.745.000,--",
+          "In dieser „Basisvariante“ enthalten ist die Fassadengestaltung Eingang mit Faserzementverkleidung, die restlichen Wandflächen der Halle mit WDVS/Vollwärmeschutz verputzt. Kein Oberlicht in der Westfassade und ein ca. 1 Meter hohes Lichtband in der Ostfassade. Ausführung nach A), B) und C).",
+          "Die sinnvolle großflächige Verglasung mit Sonnenschutz auf der Ostseite (Ausführung nach D) würde brutto EUR 105.000,-- mehr kosten."
+        ],
+        "costs": [
+          "1. Gestaltung der Außenfassade:",
+          "A) In Basisvariante enthalten",
+          "B) In Basisvariante enthalten",
+          "C) In Basisvariante nicht enthalten, keine Auswirkung",
+          "D) Mehrkosten großflächige Verglasung EUR 85.000,--, Mehrkosten Sonnenschutz EUR 20.000,--.",
+          "2. Gesamtkostensituation:",
+          "Bei Beauftragung der vorgeschlagenen Ausführungen,",
+          "– Ostfassade mit großflächiger Verglasung und Sonnenschutz belaufen sich die Gesamtkosten des Bauvorhabens auf brutto EUR 6.850.000,--."
+        ],
+        "decision": [
+          "Die Fassadengestaltung des Bauvorhabens Neubau einer Mehrzweckhalle, Friedrich-Hörner-Weg 11, Rothenburg ob der Tauber wird wie folgt ausgeführt:",
+          "A) Fassadengestaltung Eingangsbauwerk mit Faserzementverkleidung",
+          "B) Fassadengestaltung Wandfläche Halle mit WDVS/Vollwärmeschutz verputzt",
+          "C) Westfassade ohne Oberlichtband",
+          "D) Ostfassade mit großflächiger Verglasung und Sonnenschutz (Außenjalousien)",
+          "Die Mehrkosten zur Basisvariante betragen EUR 105.000,--.",
+          "Die Gesamtkosten betragen damit brutto EUR 6.850.000,--"
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "title": "Bericht über die Stadtbücherei durch deren Leiterin, Frau Hannelore Hochbauer",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "4",
+      "title": "Buseinfahrt in die Altstadt",
+      "reference": "BV-7/2014",
+      "proposal": {
+        "kind": "Beratungsvorlage",
+        "department": "Einwohnermelde- und Ordnungsamt",
+        "background": [
+          "Die untere Straßenverkehrsbehörde ist nach § 44 Straßenverkehrsordnung (StVO) zur Überwachung und Ausführung der Straßenverkehrsordnung zuständig. Sie ist zuständig für Anordnungen von Verkehrsbeschränkungen (Umleitungen, Sperren, Einbahnstraßen usw.), die Anordnung von Verkehrszeichen und Lichtzeichenanlagen, sowie die Erteilung der Erlaubnis zur besonderen Nutzung des Verkehrsgrundes (Sondernutzungserlaubnis). Sie hat damit ordnungsbehördliche Funktionen im übertragenen Wirkungskreis. Bei diesen Aufgaben handelt es sich in der Regel um laufende Angelegenheiten im Sinne des Art. 37 GO, die in die Zuständigkeit des Oberbürgermeisters fallen. Bei verkehrsplanerischen Entscheidungen (auch Teilplanungen) handelt es sich nicht um laufende Angelegenheiten, so dass die Zuständigkeit beim Stadtrat liegt.",
+          "Im Parkraumkonzept vom Juli 2012 der GIVT, dessen Umsetzung in der Stadtratssitzung am 29.11.2012 beschlossen wurde, ist als mittel- und langfristige Maßnahme das Ziel einer weitest gehenden Vermeidung von Reisebussen in der Altstadt definiert. Seit Pfingsten 2013 kommt es von verschiedenen Interessensgruppen verstärkt zu Diskussionen und Beschwerden um die Einfahrt von Bussen (speziell auch Hotelübernachtungsbusse) in die Altstadt. Abfragen und Stellungnahmen bei den Beteiligten, Verbänden und Polizei brachten unterschiedlichste Anregungen und Vorschläge.",
+          "In Gesprächen mit Vertretern der Hotelbetreiber und der Verwaltung am 08.01.2014 und am 25.03.2014 wurden verschiedene Möglichkeiten erörtert. Zur Lösungsfindung wurde beschlossen, einen Arbeitskreis zu bilden. Ziel war es, das vorhandene Gefahrenpotenzial deutlich zu reduzieren. Der Arbeitskreis tagte am 02.07.2014, 22.07.2014 und am 23.09.2014. Folgende Lösung wurde mit Zustimmung der Polizei und der Hoteliers erarbeitet:",
+          "1. Grundsätzlich besteht ein Einfahrtsverbot für Busse. Es dürfen nur Busse mit Hotelübernachtungsgästen mit einer Ausnahmegenehmigung in die Altstadt einfahren.",
+          "2. Alle einfahrenden Busse benötigen immer eine Ausnahmegenehmigung.",
+          "a. Die Genehmigung wird in der Regel für ein Jahr ausgestellt.",
+          "b. In dieser werden die genauen An—und Abfahrtsrouten für die Busse festgelegt.",
+          "c. Die Ausnahmegenehmigung muss entweder auf Papier oder digital (z. B als PDF auf Smartphone, I-Pad o. ä.) vom Busfahrer mitgeführt werden.",
+          "d. Die Ausnahmegenehmigungen können nur auf die Busunternehmen ausgestellt werden. Die beteiligten Hotels benennen diese und teilen diese dem Straßenverkehrsamt der Stadt Rothenburg ob der Tauber mit.",
+          "3. Das Wenden und Rückwärtsfahren von Bussen ist zwingend durch Einweiser (Kenntlichmachung durch z. B. Warnweste?) zu unterstützen.",
+          "4. In der Zeit von 11 – 18 Uhr dürfen Busse nur mit Lotsen einfahren. Die Einstiegstelle für die Lotsen ist am Parkplatz 3 – Schweinsdorfer Straße (Vorteile: Toiletten, kein Stau vor Galgentor, feste Haltestelle kann eingerichtet werden).",
+          "5. Alle Lotsen müssen spätestens ab Zustieg in den Bus eine Warnweste (mit Aufschrift Lotse?) tragen.",
+          "6. Keine Lotsen werden benötigt",
+          "a. in der Zeit von 18 – 11 Uhr",
+          "b. vom 07. Januar (nach Heilige 3 Könige) bis 20. März (frühestmöglicher Termin für Ostersonntag ist der 22. März)",
+          "c. für Fahrten in den äußeren Altstadtbereich, z. B. Rosengasse; Hofstatt, Schrannenplatz",
+          "7. Die Durchfahrt der Hafengasse ist nur für den Lieferverkehr zulässig. Busse dürfen zu keiner Zeit durch die Hafengasse fahren.",
+          "8. Die Höhenbegrenzung des Weißen Turms mit 3,05 Meter wird in die Ausnahmegenehmigung eingetragen.",
+          "9. Bei Altstadtsperrungen (z. B. Stadtmosphäre, Pfingsten, Reichsstadttage) dürfen zu den Sperrzeiten keine Busse in die Altstadt einfahren.",
+          "10. Mögliche Konsequenzen bei Verstößen: Bußgeld für Busfahrer, keine Weiterfahrt zum Hotel; bei wiederholten Verstößen keine Erteilung der Ausnahmegenehmigung mehr",
+          "11. Für die Zeit des Weihnachtsmarktes sollen folgende Regelungen gelten:",
+          "a. Für den Marktplatz, die Obere und Untere Schmiedgasse ist die Durchfahrt am Freitag, Samstag und Sonntag von 11 – 19 Uhr für alle Busse gesperrt",
+          "b. Von Montag bis Donnerstag von 11 – 18 Uhr darf das Hotel Eisenhut und Roter Hahn nur mit Lotsen angefahren werden. Beim Hotel Roter Hahn darf für diese Zeit ausschließlich das Gepäck der Gäste per Shuttle zum Hotel gebracht werden. Alle anderen Busse mit Hotelgästen dürfen nicht über den Marktplatz fahren.",
+          "12. Alle Hotelbetriebe in der Altstadt erhalten per Mail ein Informationsschreiben über die Änderungen. Dieses kann dann an Reiseveranstalter und Busunternehmen weitergegeben werden.",
+          "13. Die Anbringung des Verkehrszeichens „ Einfahrtsverbot für Fahrzeuge über 2,2 m“ wird in der KW 09 /2015 an den Stadttoren erfolgen. Die verkehrsrechtliche Anordnung „Einfahrtverbot für Busse“ am Galgentor bleibt bestehen.",
+          "14. Die Umsetzung des Lotsendienstes wird vor Ostern 2015 umgesetzt",
+          "15. Nach einer Probephase von einem Jahr soll nochmal überprüft werden, ob das Ende des Lotsendienstes von 18 Uhr auf 17 Uhr vorverlegt werden kann.",
+          "Ein Buseinfahrtsverbot in die Altstadt besteht bereits seit vielen Jahren. Bisher wurden Ausnahmegenehmigungen für die Einfahrt von Hotelübernachtungsbussen sehr großzügig über die Hotelbetriebe erteilt. Das neue Verfahren stellt nun auch eine rechtlich einwandfreie Lösung dar. Die Verwaltung beabsichtigt, im Sinne dieser erarbeiteten Lösung zu verfahren."
+        ],
+        "costs": [],
+        "decision": []
+      }
+    },
+    {
+      "number": "5",
+      "title": "Bestätigung der Feuerwehrkommandanten und deren Stellvertreter",
+      "reference": "VL-322/2014",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Einwohnermelde- und Ordnungsamt",
+        "background": [
+          "Die Kommandanten und Stellvertreter der Feuerwehren Rothenburg, Leuzenbronn und Bettenfeld bedürfen gem. Art 8 Abs. 4 und 5 des Bayerischen Feuerwehrgesetzes (BayFwG) der Bestätigung der Gemeinde im Benehmen mit dem Kreisbrandrat. Die Bestätigung ist zu versagen, wenn fachliche, gesundheitliche oder sonstige wichtige Gründe dagegen sprechen.",
+          "Bisher wurde die Bestätigung als laufende Angelegenheit der Verwaltung angesehen. Durch die Aufsichtsbehörde und auch in der einschlägigen Kommentierung des BayFwG wird die Meinung vertreten, dass die Bestätigung des Feuerwehrkommandanten und des Stellvertreters kein Geschäft der laufenden Verwaltung ohne grundsätzliche Bedeutung ist. Zuständig ist daher der Stadtrat.",
+          "Kommandant der FFW Rothenburg ist Herr Jürgen Holstein, Stellvertreter ist Herr Torsten Haack. Die fachliche Eignung wurde durch das Benehmen des Kreisbrandrates festgestellt. Gesundheitliche oder sonstige wichtige Gründe, die gegen die Bestätigung sprechen könnten, sind nicht bekannt.",
+          "Kommandant der FFW Bettenfeld ist Herr Dieter Düring, Stellvertreter ist Herr Frank Spörner. Die fachliche Eignung wurde durch das Benehmen des Kreisbrandrates am 28.05.2013 mit folgender Auflage festgestellt: Der Kommandant Herr Düring und der Stellvertreter Herr Spörner müssen bis 28.05.2014 den Lehrgang „Leiter einer Feuerwehr“ ablegen. Die Zuteilung der Lehrgänge durch den Kreisbrandrat war bisher aus Kapazitätsengpässen nicht möglich. Das Benehmen, und damit die fachliche Eignung, gilt nach telefonischer Rücksprache am 13.10.2014 weiterhin als erteilt. Gesundheitliche oder sonstige wichtige Gründe, die gegen die Bestätigung sprechen könnten, sind nicht bekannt.",
+          "Kommandant der FFW Leuzenbronn ist Herr Georg Hanft, Stellvertreter ist Herr Volker Hufnagel. Die fachliche Eignung wurde durch das Benehmen des Kreisbrandrates mit folgender Auflage festgestellt: Der Kommandant Herr Hanft muss bis zum 10.06.2015 den Lehrgang „Leiter einer Feuerwehr“ ablegen. Der Stellvertreter Herr Hufnagel muss bis zum 10.06.2015 den Lehrgang „Gruppenführer“ und bis zum 10.06.2016 den Lehrgang „Leiter einer Feuerwehr“ ablegen. Gesundheitliche oder sonstige wichtige Gründe, die gegen die Bestätigung sprechen könnten, sind nicht bekannt."
+        ],
+        "costs": [
+          "ohne"
+        ],
+        "decision": [
+          "1. Für die FFW Rothenburg wird als Kommandant Herr Jürgen Holstein und als Stellvertreter Herr Torsten Haack bestätigt.",
+          "2. Für die FFW Bettenfeld wird als Kommandant Herr Dieter Düring und als Stellvertreter Herr Frank Spörner bestätigt.",
+          "3. Für die FFW Leuzenbronn wird als Kommandant Herr Georg Hanft und als Stellvertreter Herr Volker Hufnagel bestätigt."
+        ]
+      }
+    },
+    {
+      "number": "6",
+      "title": "Beteiligungsbericht der Stadt Rothenburg ob der Tauber für 2014",
+      "reference": "MI-80/2014",
+      "proposal": {
+        "kind": "Mitteilungsvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Gemäß Art. 94 Abs. 3 GO hat die Stadt jährlich einen Bericht über ihre Beteiligungen an Unternehmen in einer Rechtsform des Privatrechts zu erstellen, an denen sie mit mindestens 5 v.H. der Gesellschaftsanteile beteiligt. ist.",
+          "Die Stadt Rothenburg war bis Ende 2013 an 2 Gesellschaften mit beschränkter Haftung mit mehr als 5 v.H. der Einlagensumme beteiligt. Die KSV-die regionale Klärschlammverwertungsgesellschaft mbH, an der die Stadt mit 10 v.H. (=200.000 €) der Einlagensumme beteiligt war, ist insolvent und wurde Anfang 2013 von einem Investor übernommen. Die Stadtwerke Rothenburg o.d.T. GmbH ist eine 100prozentige Tochtergesellschaft der Stadt.",
+          "Auf den beiliegenden Beteiligungsbericht wird verwiesen."
+        ],
+        "costs": [
+          "Entfällt."
+        ],
+        "decision": []
+      }
+    },
+    {
+      "number": "7",
+      "title": "Anschaffung einer Marimba für die Städt. Musikschule",
+      "reference": "VL-321/2014",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Im Haushalt 2014 war für die Anschaffung verschiedener Musikinstrumente bei der HhSt. 1.3330.9350 ein Gesamtetat von 9.600 € eingeplant. Auf der Haushaltstelle steht zudem noch ein Haushaltsausgaberest aus den Vorjahren von 1.000 € zur Verfügung.",
+          "Die Anschaffungen wurden noch vom damaligen Leiter der Musikschule, Herrn Klüh, beantragt. Das neue Leitungsteam der Musikschule möchte nunmehr eine neue Marimba beschaffen (siehe Anlage) und bittet darum, dies zu genehmigen und dem Kauf von der Fa. Musicpoint, Rothenburg, zuzustimmen."
+        ],
+        "costs": [
+          "Preis der Marimba 10.500 EUR. Haushaltsmittel stehen bei der HhSt. 1.3330.9350 in Höhe von 9.600 EUR Planansatz zzgl. 1.000 EU Haushaltsreste zur Verfügung."
+        ],
+        "decision": [
+          "Der Anschaffung einer Marimba für die Städt. Musikschule von der Fa. MusicPoint Rothenburg wird zugestimmt. Die Anschaffung erfolgt über die bei der HhSt. 1.3330.9350 zur Verfügung stehenden Haushaltsmittel."
+        ]
+      }
+    },
+    {
+      "number": "8",
+      "title": "Berichtigung des Protokolls vom 24.07.2014",
+      "reference": "VL-327/2014",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Technik",
+        "background": [
+          "In der Juli-Sitzung wurden dem Stadtrat in der VL-222/2014 die Anträge zur Wiederanbringung der Autobahn-Hinweisschilder „Metropolregion Nürnberg“ und Neugestaltung der touristischen Hinweistafeln aufgelegt.",
+          "Der Beschlussvorschlag bei Nr. 2 (Die Verwaltung wird beauftragt, die zur Neugestaltung der touristischen Hinweistafeln nötigen Schritte einzuleiten) wurde einstimmig gefasst, jedoch versehentlich mit 1 Gegenstimme ins Protokoll aufgenommen.",
+          "Das Protokoll vom 24.07.2014 ist daher unrichtig und muss berichtigt werden."
+        ],
+        "costs": [],
+        "decision": [
+          "Das Protokoll vom 24.07.2014 ist unter I. Öffentliche Sitzung – TOP 14 wie folgt zu berichtigen:",
+          "1. Die beiden Hinweisschilder „Metropolregion Nürnberg“ werden wieder unter den braune-Schildern „Rothenburg ob der Tauber“ auf der Autobahn A7 angebracht.",
+          "2. Die Verwaltung wird beauftragt, die zur Neugestaltung der touristischen Hinweistafeln nötigen Schritte einzuleiten.",
+          "Abstimmungsergebnis:",
+          "zu 1. 2 Gegenstimmen zu 2. einstimmig"
+        ]
+      }
+    },
+    {
+      "number": "9",
+      "title": "Antrag der SPD-Fraktion auf künftigen Verzicht von 2-Jahresbefristungen bei der Neueinstellung von Mitarbeitern/innen",
+      "reference": "VL-290/2014",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Personalamt",
+        "background": [
+          "Die SPD-Fraktion hat beantragt, bei Neueinstellung von Mitarbeitern/innen grds. auf eine 2-Jahresbefristung zu verzichten (siehe Anlage).",
+          "Hierzu ist anzumerken, dass die Befristung von Arbeitsverträgen im Rahmen der arbeits- und tarifrechtlichen Vorschriften zulässig und wie folgt zu unterscheiden ist:",
+          "a) Befristungen ohne Sachgrund sind bis zu einer Dauer von 2 Jahren zulässig. Diese Befristungsmöglichkeit wird in unserem Hause bei Neueinstellungen häufig angewandt. Festzustellen ist, dass trotz dieser Einschränkung bisher immer eine gute Bewerberauswahl (und zwar qualitativ und quantitativ) möglich war und Befristungen auch bei anderen Arbeitgebern nicht unüblich sind. Wesentlicher Vorteil ist dabei aber, dass es in einem Zeitraum von 2 Jahren viel besser möglich ist, eine Einschätzung über die Eignung (bzw. Nichteignung) zu treffen, als dies im Rahmen der Probezeit (6 Monate nach TVöD) geschehen kann. Die Erfahrungen der letzen Jahre haben ergeben, dass hierdurch bisher fünf Arbeitsverhältnisse mit Beschäftigten (auf arbeitsrechtlich einfache Weise) durch Zeitablauf beendet wurden, die während der ersten 6 Monate der Beschäftigung noch nicht „auffällig“ waren und somit unbefristet weiterbeschäftigt worden wären. Die Probezeit ist im Falle der sachgrundlosen Befristung zudem (als Ausgleich) auf 6 Wochen reduziert.",
+          "Nach der 2-Jahresbefristung wird, soweit die Eignung vorhanden ist, das Arbeitsverhältnis unbefristet fortgesetzt – was auch den Regelfall darstellt. Eine weitere Befristung ist hier nicht mehr zulässig und damit dann auch „Planungssicherheit“ für den Beschäftigten gegeben.",
+          "b) Befristungen mit Sachgrund (z. B. Vertretung für Mutterschutz, Elternzeit oder auch Drittmittelfinanzierung durch Zuschüsse etc.) sind nicht auf 2 Jahre begrenzt, sondern deren Dauer ergibt sich aus dem vorhandenen Sachgrund. Dies ist ein arbeitsrechtlich üblicher Vorgang, der auch von uns angewandt wird. Soweit von Befristungen grds. abgesehen werden sollte, müssten bei Vertretungen (z. B. Elternzeit) die entsprechenden Stellen im Stellenplan zusätzlich neu geschaffen werden.",
+          "Im Hinblick auf die vorhandenen Praxiserfahrungen wird vorgeschlagen, die bisherige Verfahrensweise bei der Befristung von Arbeitsverhältnissen beizubehalten und somit dem Antrag der SPD-Fraktion nicht zu entsprechen."
+        ],
+        "costs": [
+          "Keine"
+        ],
+        "decision": [
+          "Dem Antrag der SPD-Fraktion auf künftigen Verzicht von 2-Jahresbefristungen bei der Neueinstellung von Mitarbeitern/innen wird nicht entsprochen. Es bleibt bei der bisherigen Verfahrensweise."
+        ]
+      }
+    },
+    {
+      "number": "10",
+      "title": "Stadt, Änderung der Baugestaltungssatzung, vorgezogene Beratung hinsichtlich der Weihnachtsbeleuchtung",
+      "reference": "VL-317/2014 1. Ergänzung",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Verwaltung",
+        "background": [
+          "Die erste Beteiligungsrunde der Träger öffentlicher Belange bzw. der Vereine und Verbände wurde durchgeführt. Die Beratung hierzu soll in einer der nächsten Sitzungen erfolgen.",
+          "In der Sitzung des Bauausschusses am 13.10.2014 wurde bereits über die eingegangenen Bedenken und Anregungen hinsichtlich der Weihnachtsbeleuchtung beraten. Versehentlich wurde in der Vorlage hierzu die Stellungnahme des Verkehrsvereins nicht aufgelistet. Herr Stadtrat Dr. Schneider erläuterte die Stellungnahme des Verkehrsvereins, welche in der nachfolgenden Auflistung unter Berücksichtigung der Beratung im Bauausschuss vom Stadtbauamt gewürdigt wird.",
+          "Der Entwurf sieht hinsichtlich der Weihnachtsbeleuchtung folgende Ergänzungen (rot und kursiv geschrieben) vor:",
+          "Ausnahmsweise sind nur Lichterketten, LED-Lichterketten und Girlanden (künstliche oder natürliche, jedoch nur in einem dunkelgrünen Farbton) sowie Leuchtskulpturen in Form von Lichtkegeln (Aircones) oder ähnliches mit Beginn des Weihnachtsmarktes bis zum Wochenende nach dem 6. Januar des darauf folgenden Jahres auf Privatgrund zulässig, wobei Lichterketten und Girlanden über der Fensterbrüstungshöhe des 1. Obergeschosses eines Gebäudes nicht angebracht werden dürfen.",
+          "Ausnahmsweise dürfen im Wege der Abweichung gem. § 15 Lichterketten und Girlanden über der Fensterbrüstungshöhe des I. Obergeschosses angebracht werden, soweit die Voraussetzungen der Anlage 5 dieser Satzung erfüllt sind.",
+          "Lichterketten und Girlanden dürfen nicht in den freien Luftraum ragen, ausgenommen sind Nadelbäume bis zu einer Höhe von max. 1,60 m, welche auf eigens dafür vorgesehenen Auslegern angebracht werden.",
+          "Die dabei verwendeten Leuchtmittel dürfen nicht grell, farbig oder blinkend sein, wobei dies auch für die Innen- und Außenseite von Fenster- und Türgewänden sowie die raumseitige Fensterlaibung gilt. LED-Leuchtmittel Lichterketten müssen einen Warm-Weißen-Farbton aufweisen.",
+          "In Gehwegbereichen können auch freistehende, beleuchtete Nadelbäume anstelle der an Auslegern angebrachten Bäume aufgestellt werden, wenn eine Restgehwegbreite von 1,50 m gegeben ist.",
+          "Ein Lichtkegel (Aircone) darf nur als gerader Kreiskegel ausgebildet sein, wobei die Grundfläche einen Durchmesser von max. 80 cm und die Höhe des Lichtkegels max. 4,00 m nicht überschreiten darf. Andere Formen sind nicht zulässig. Die Außenhülle des Lichtkegels muss durchgehend einen hellen Farbton aufweisen. Die in dem Lichtkegel eingesetzten Leuchtmittel dürfen nicht grell, farbig oder blinkend sein. Der Lichtkegel darf nur ab Beginn der Dämmerung bis max. 22.00 Uhr betrieben werden. Je Grundstück bzw. Nutzungseinheit dürfen maximal zwei Lichtkegel betrieben werden.",
+          "Im Beteiligungsverfahren wurden speziell zu diesem Punkt folgende Bedenken / Anregungen vorgetragen:",
+          "Regierung von Mittelfranken Mit den Änderungen besteht",
+          "Einverständnis. Aufgefallen ist nur eine nicht eindeutig zu verstehende Formulierung im § 4 Abs. 8 „ soweit sich durch diese Ausführung als Ensemble bildet",
+          "„.",
+          "Bedeutet es, dann dass die Da sich diese Art der Weih-Eigentümer mehrere anei- nachtsbeleuchtung von dem nander- bzw. auch gegen- üblichen abhebt, muss ein überliegenden Gebäude sich Gesamtantrag mit einer einin der Gestaltung abstimmen heitlichen Beleuchtungsart, müssen? Wer zuerst mit der welche der Satzung ent-Weihnachtsbeleuchtung an- spricht, zur Beurteilung vorgegefangen hat darf dann zuerst legt werden. Insofern bestimbestimmen? men alle Beteiligten über die vorgesehene abweichende Beleuchtung.",
+          "Bayer. Hotel- und Gaststät- § 4 (8) Fassaden - Lichterket- Eine generelle Freigabe von tenverband ten Lichterketten über dem I. OG Ortsgruppe Rothenburg ob Den Zusatz: „soweit sich sollte für Einzelgebäude nicht der Tauber durch diese Ausführung ein erfolgen, da dann innerhalb Ensemble bildet (…).“ strei- eines Straßenzuges ein einchen. zelnes Gebäude sich beson-Auch einzelne, schöne Fas- ders hervorheben würde und saden Dekorationen sollen dies auch zu einer Störung zulässig sein. Man kann des Gesamtbildes führen schließlich den Nachbarn könnte. Als Ensemble wäre nicht zum Mitmachen „zwin- eine Einheit erkennbar, welgen“. che dann besser im Straßenraum wirken könnte. Der Begriff des Ensembles muss einzelfallabhängig und nach der örtlichen Situation gesehen werden. Dies wird im Rahmen der notwendigen Abweichungsgenehmigung geprüft. Verkehrsverein Rothenburg Von einer Abänderung der Der Argumentation des Vere.V. Weihnachtsbeleuchtung sollte kehrsvereins wurde mehrheitnach Möglichkeit abgesehen lich in der Sitzung des Bauwerden. Die bisherige Be- ausschusses nicht gefolgt. Es leuchtung stellt ein Alleinstel- sollte vielmehr möglich sein, lungsmerkmal dar, um das auch außerhalb des angeuns viele andere „erhellte“ sprochenen Bereiches eine Städte beneiden. Allenfalls Giebelbeleuchtung bei Ensollte wegen der Breite eine sembles zuzulassen. Giebelbeleuchtung am Marktplatz und in der Oberen",
+          "Herrngasse ermöglicht werden.",
+          "Stadtmarketing Rothenburg Bisher überhaupt keine Äußee.V. rung",
+          "Reichsstadtmuseum Herr Dr. Bisher überhaupt keine Äuße-Möhring rung",
+          "Einzelhandelsverband Bisher überhaupt keine Äußerung",
+          "Industrie- und Handelsgremi- Hierzu keine Bedenken um",
+          "RTS Hierzu keine Bedenken",
+          "Bayer. Landesamt für Denk- Hierzu keine Bedenken malpflege",
+          "Herr Stadtheimatpfleger Dr. Hierzu keine Bedenken",
+          "Bedal",
+          "Verein Alt Rothenburg e.V. Hierzu keine Bedenken",
+          "Aufgrund der Beratung und Beschlussfassung im Bauausschuss am 13.10.20214 wird von der Verwaltung vorgeschlagen, im Vorgriff auf die Änderung der Baugestaltungssatzung bereits für den Weihnachtsmarkt 2014 die nachfolgenden Richtlinien beim Vollzug der Satzung bzw. bei der Erteilung von Abweichungen anzuwenden. Die Richtlinien sollen in der neuen Anlage 5 zur Baugestaltungssatzung aufgenommen werden.",
+          "Anlage 5",
+          "Leitsätze für die Anwendung des § 4 Abs. 8 der Baugestaltungssatzung bzw. für die Erteilung von Abweichung von § 4 Abs. 8 der Baugestaltungssatzung: hinsichtlich der Anbringung einer Lichterkette mit Girlande über der Fensterbrüstungshöhe des I. Obergeschosses",
+          "1. Als Girlanden sind künstliche oder natürliche Girlanden zulässig, jedoch nur in einem dunkelgrünen Farbton.",
+          "2. Eine Lichterkette darf nur zusammen mit einer Girlande am Gebäude angebracht werden.",
+          "3. Eine Lichterkette kann auch an einer vorhandenen Fassadenbegrünung angebracht werden, wobei die Lichterkette um die Begrünung gewickelt werden muss.",
+          "4. Die Anbringung einer Lichterkette mit Girlande über der Fensterbrüstungshöhe des I. Obergeschosses ist im Wege der Abweichung möglich, soweit durch diese Ausführung ein Gebäudeensemble umfasst wird.",
+          "5. Es darf über dem I. Obergeschoß nur eine Lichterkette in Verbindung mit einer Girlande als Giebelbeleuchtung angebracht werden.",
+          "6. Ein Gebäudeensemble liegt vor, wenn sich durch die Beleuchtung mehrerer auf getrennten Flur-Nummern gelegenen Gebäuden ein einheitliches Erscheinungsbild ergibt. Hierbei können die Gebäude nebeneinander sowie auch gegenüberliegend sein. Die Beurteilung hierzu findet im Einzelfall statt.",
+          "7. Die Lichterkette mit Girlande kann auch das horizontale Dachgesims mit umfassen, wodurch sich dann im Giebel ein beleuchtetes Dreieck ergeben kann."
+        ],
+        "costs": [],
+        "decision": [
+          "Der Stadtrat beschließt im Vorgriff auf die Änderung der Baugestaltungssatzung, dass bereits für die Zeit des Weihnachtsmarktes 2014 die folgenden Richtlinien (Anlage 5) für die Erteilung von Abweichungen bzw. den Vollzug der Satzung anzuwenden sind:",
+          "Anlage 5",
+          "Leitsätze für die Anwendung des § 4 Abs. 8 der Baugestaltungssatzung bzw. für die Erteilung von Abweichung von § 4 Abs. 8 der Baugestaltungssatzung: hinsichtlich der Anbringung einer Lichterkette mit Girlande über der Fensterbrüstungshöhe des I. Obergeschosses",
+          "1. Als Girlanden sind künstliche oder natürliche Girlanden zulässig, jedoch nur in einem dunkelgrünen Farbton.",
+          "2. Eine Lichterkette darf nur zusammen mit einer Girlande am Gebäude angebracht werden.",
+          "3. Eine Lichterkette kann auch an einer vorhandenen Fassadenbegrünung angebracht werden, wobei die Lichterkette um die Begrünung gewickelt werden muss.",
+          "4. Die Anbringung einer Lichterkette mit Girlande über der Fensterbrüstungshöhe des I. Obergeschosses ist im Wege der Abweichung möglich, soweit durch diese Ausführung ein Gebäudeensemble umfasst wird.",
+          "5. Es darf über dem I. Obergeschoß nur eine Lichterkette in Verbindung mit einer Girlande als Giebelbeleuchtung angebracht werden.",
+          "6. Ein Gebäudeensemble liegt vor, wenn sich durch die Beleuchtung mehrerer auf getrennten Flur-Nummern gelegenen Gebäuden ein einheitliches Erscheinungsbild ergibt. Hierbei können die Gebäude nebeneinander sowie auch gegenüberliegend sein. Die Beurteilung hierzu findet im Einzelfall statt.",
+          "7. Die Lichterkette mit Girlande kann auch das horizontale Dachgesims mit umfassen, wodurch sich dann im Giebel ein beleuchtetes Dreieck ergeben kann."
+        ]
+      }
+    },
+    {
+      "number": "11",
+      "title": "Genehmigung einer Auslandsdienstreise für Herrn Bürgermeister Förster",
+      "reference": "VL-326/2014",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "I/1b Vorzimmer OB und RR",
+        "background": [
+          "Von der China National Tourism Administration und The People's Gouvernment of Henan Province hat die Stadt Rothenburg ob der Tauber eine Einladung zum International Mayor's Forum on Tourism 2014 erhalten. Die Veranstaltung beginnt am 15. November und endet am 19. November. Sämtliche Kosten der Reise wie internationale und nationale Flüge, Hotelaufenthalt und Begleitprogramm werden von der Regierung in Henan übernommen. Herr Christöphler empfiehlt eine Teilnahme an dieser Veranstaltung, da hierdurch auch die Möglichkeit besteht, dass chinesische Medien auf Rothenburg ob der Tauber aufmerksam werden und interessante Kontakte geknüpft werden können."
+        ],
+        "costs": [
+          "siehe oben"
+        ],
+        "decision": [
+          "Die Auslandsdienstreise für Herrn Bürgermeister Förster zur Teilnahme am International Mayor's Forum on Tourism 2014 in der Province Henan wird genehmigt."
+        ]
+      }
+    },
+    {
+      "number": "12",
+      "title": "Dienstreise Arlington/ Texas, vom 12.-16.12.2014",
+      "reference": "VL-306/2014",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Rothenburg Tourismus Service",
+        "background": [
+          "Nachdem letztes Jahr der Rothenburger Gegenbesuch in Arlington krankheitsbedingt leider nicht stattfinden konnte, soll dieses Jahr die Einladung aus Texas angenommen werden. Arlington liegt inmitten der Großraumagglomeration von Dallas und Fort Worth, einer Region mit mehr als 6,4 Mio. Einwohnern. Innerhalb der USA zählt Texas neben Kalifornien immer noch zu den Bundesstaaten mit der besten wirtschaftlichen Entwicklung. Zudem gibt es dank der starken Einwanderung von Deutschen in das Hill Country südwestlich von Austin auch einen sehr starken Deutschlandbezug, zu nennen sei hier nur das „Wurstfest“ in New Braunsfels. Bereits 2012 war der RTS zu Sales Calls in Dallas und hat dort intensiv Kontakte zu Reiseveranstaltern geknüpft. Des weiteren steht Herr Christöphler in persönlichem Kontakt zu den texanischen Reisejournalisten Becca Hensley und Sharon Hudgins. Alles in allem kann Arlington sinnvoll als strategischer „Brückenkopf“ für ein intensiviertes USA-Marketing des RTS genutzt werden. Die Partnerschaft soll sich rein marketingtechnisch auf das Segment der Weihnachtsmärkte erstrecken, Arlington unterhält bereits eine Städtepartnerschaft zu Bad Königshofen in Franken. Am 03.-04.12.2013 waren bereits Vertreter aus Arlington zu Gast in Rothenburg o.d.T..",
+          "Vom 12.-16. Dezember werden Oberbürgermeister Hartl und RTS-Leiter Christöphler nach Arlington reisen, um die Werbung für Rothenburg medienwirksam aufzusetzen."
+        ],
+        "costs": [
+          "2000,- EUR",
+          "Flug, Spesen, Gastgeschenk – Übernachtung wird seitens Arlington gestellt."
+        ],
+        "decision": [
+          "Der Stadtrat beschließt, dass der Oberbürgermeister und der Tourismusdirektor zu Werbezwecken nach Arlington/ Texas reisen dürfen."
+        ]
+      }
+    },
+    {
+      "number": "13",
+      "title": "Vergaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "13.1",
+      "title": "Verwaltungsgebäude Grüner Markt 1, Rothenburg ob der Tauber, Umbau EG Auftragserweiterung Firma Seybold, Rothenburg ob der Tauber",
+      "reference": "VL-331/2014",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Technik",
+        "background": [
+          "Die Rohbauarbeiten wurden von der Fa. Seybold durchgeführt und komplett aufgemessen. Die Auftragssumme einschl. der genehmigten Nachträge beträgt brutto EUR 27.051,38.",
+          "Die Schlussrechnungssumme nach dem Gesamtaufmaß beträgt brutto EUR 35.368,94.",
+          "Die Mehrungen der ausgeschriebenen Mengen begründen sich wie folgt:",
+          "– Die gesamten Wasserzuleitungen vom Keller zu den Anschlusspunkten für die Buden und Schausteller im Pflaster Grüner Markt verliefen alle unter dem neuen Rampenbereich. Die Grabarbeiten mussten deshalb in Handschachtung durchgeführt werden. Die Gründung der Rampe erfolgte über Querträger und Abgangkonstruktionen auf den vorhandenen Leitungen.",
+          "– Der Strom-, Wasser- und Abwasseranschluss für die Buden vor dem Eingang Grüner Markt 1 lagen im Bereich des Rampenbeginnes. Diese wurden bis an die Außenwand versetzt. Für die Buden im Bereich vor der Rampe wurden Leerrohre und Abwasseranschlüsse eingebaut, damit diese Leitungen nicht auf dem Pflaster vor dem Rampenaufgang verlegt werden müssen. Diese Arbeiten waren nicht mit ausgeschrieben."
+        ],
+        "costs": [
+          "Es ist eine Auftragserweiterung in der Höhe von EUR 8.300,-- erforderlich. In der Kostenkontrolle Stand 13.10.2014 sind die Mehrungen bei den Roharbeiten berücksichtigt. Die geschätzten voraussichtlichen Gesamtkosten liegen bei ca. EUR 179.000,-- und damit noch unterhalb der zur Verfügung stehenden Haushaltsmittel von EUR 180.000,-- bei der HhSt. 1.0689.9406."
+        ],
+        "decision": [
+          "Die Auftragssumme für die Fa. Seybold wird um EUR 8.300,-- erweitert. Die Gesamtauftragssumme beträgt damit brutto EUR 35.051.38."
+        ]
+      }
+    },
+    {
+      "number": "13.2",
+      "title": "Hosp. Gebäude Spitalgasse 48, Rothenburg ob der Tauber; Umbau zum Schülerwohnheim - Ingenieurleistungen / Fachplaner",
+      "reference": "VL-332/2014",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Technik",
+        "background": [
+          "Für die weiteren erforderlichen Planungsleistungen zur Instandsetzung und Umbau zum Schülerwohnheim des Gebäudes Spitalgasse 48 ist die Beauftragung von Ingenieurleistungen notwendig.",
+          "Vom Stadtbauamt wurden jeweils mehrere Fachbüros gebeten entsprechende Leistungs- und Qualitätsangebote zu erstellen. Die Wahl der Fachbüros wurde mit dem beauftragten Architekten und dem Bayerischen Landesamt für Denkmalpflege (BLfD) abgestimmt.",
+          "Es wird vorgeschlagen die Aufträge wie folgt zu erteilen:",
+          "A) Tragwerksplanung:",
+          "Auf der Grundlage des Angebotes vom 13.10.2014 mit einer zu erwartenden Honorarsumme von EUR 132.047,47 an das Büro ALS Ingenieure, Würzburg.",
+          "B) Technische Ausrüstung - Elektroplanung:",
+          "Auf der Grundlage des Angebotes vom 13.08.2014 mit einer zu erwartenden Honorarsumme von EUR 57.871,12 an das Planungsbüro für Gebäude- und Elektrotechnik GmbH, Alfred Fetzer, Rot am See.",
+          "C) Technische Ausrüstung – Heizung, Lüftung, Sanitär:",
+          "Auf der Grundlage des Angebotes vom 22.09.2014 mit einer zu erwartenden Honorarsumme von EUR 136.074,26 an das Ingenieurbüro Herzner und Schröder, Ansbach.",
+          "D) Brandschutzplanung Brandschutznachweise:",
+          "Auf der Grundlage des Angebotes vom 14.08.2014 mit einer zu erwartenden Honorarsumme von EUR 11.174,10 an das Büro Kolter & Partner, Litzendorf.",
+          "E) Sicherheits- und Gesundheitsschutzkoordination (SiGeKo):",
+          "Auf der Grundlage des Angebotes vom 08.09.2014 mit einer zu erwartenden Honorarsumme von EUR 11.043,20 an Herrn Dipl.-Ing. (FH) Karlheinz Vogt, Creglingen.",
+          "F) Bauphysik Energieberatung:",
+          "Auf der Grundlage des Angebotes vom 15.10.2014 mit einer zu erwartenden Honorarsumme von EUR 22.373,06 an Konopatzki & Edelhäuser, Architekten und Beratende Ingenieure GmbH, Rothenburg ob der Tauber."
+        ],
+        "costs": [
+          "Die Gesamtsumme aller zu erwartenden Honorarsummen liegt unterhalb der Kostenansätze für die Fachplanungsleistungen in der Kostenschätzung vom 05.12.2013.",
+          "Erforderliche Mittel sind im Haushalt 2014 eingestellt."
+        ],
+        "decision": [
+          "Die Ingenieur- und Fachplanungsleistungen werden wie folgt vergeben:",
+          "Tragwerksplanung:",
+          "ALS Ingenieure, Würzburg, Auftragsgrundlage ist das Angebot vom 13.10.2014;",
+          "Elektroplanung:",
+          "Planungsbüro für Gebäude und Elektrotechnik GmbH Alfred Fetzer, Rot am See, Auftragsgrundlage ist das Angebot vom 13.08.2014;",
+          "Heizung, Lüftung, Sanitär:",
+          "Ingenieurbüro Herzner und Schröder, Ansbach, Auftragsgrundlage ist das Angebot vom 22.09.2014;",
+          "Brandschutzplanung Brandschutznachweise:",
+          "Büro Kolter & Partner, Litzendorf, Auftragsgrundlage ist das Angebot vom 14.08.2014;",
+          "Sicherheits- und Gesundheitsschutzkoordination (SiGeKo):",
+          "Herrn Dipl.-Ing. (FH) Karlheinz Vogt, Creglingen, Auftragsgrundlage ist das Angebot vom 08.09.2014.",
+          "Bauphysik Energieberatung:",
+          "Konopatzki & Edelhäuser Architekten und Beratende Ingenieure GmbH, Rothenburg ob der Tauber, Auftragsgrundlage ist das Angebot vom 15.10.2014.",
+          "Einzelheiten sind jeweils in einem Ingenieurvertrag zu regeln."
+        ]
+      }
+    },
+    {
+      "number": "14",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "15",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

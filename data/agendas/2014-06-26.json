@@ -1,0 +1,175 @@
+{
+  "meeting": {
+    "committee": "council",
+    "date": "2014-06-26",
+    "time": "20:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2014-06-23",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 22.05.14",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Bestellung der Mitglieder des Aufsichtsrats für die Stadtwerke Rothenburg ob der Tauber GmbH",
+      "reference": "VL-192/2014",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "I/1b Vorzimmer OB und RR",
+        "background": [
+          "In der Mai-Stadtratssitzung wurde beschlossen, den Gesellschaftsvertrag der Stadtwerke Rothenburg GmbH dahingehend zu ändern, dass die Anzahl der Sitze des Aufsichtsrates der Anzahl der Sitze im Hauptausschuss entspricht.",
+          "Die Änderung des Gesellschaftsvertrages wurde zwischenzeitlich beurkundet.",
+          "Neben dem Oberbürgermeister ist der Aufsichtsrat daher mit zehn weiteren Mitgliedern zu besetzen."
+        ],
+        "costs": [],
+        "decision": [
+          "Neben Oberbürgermeister Har4tl wird der Aufsichtsrat der Stadtwerke Rothenburg ob der Tauber GmbH wie folgt besetzt:",
+          "[Leere Felder im Original]"
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "title": "Antrag auf Einrichtung von Jugend-, Senioren- und Ausländer-/Integrationsbeiräten/- innen",
+      "reference": "VL-180/2014",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "I/1b Vorzimmer OB und RR",
+        "background": [
+          "Die CSU-Fraktion hat mit Schreiben vom 02.06.2014 die Einrichtung von Jugend-, Senioren- und Ausländer-/Integrationsbeiräten/-innen beantragt.",
+          "Zur Begründung wird auf die anliegende Antragsbegründung der CSU-Fraktion verwiesen.",
+          "Die Verwaltung schlägt vor, die benannten Fachstellen zunächst damit zu beauftragen, entsprechende Grundlageninformationen und Erfahrungswerte von anderen Kommunen einzuholen und diese dem Stadtrat vorzustellen.",
+          "Es sollte hier klar geregelt werden, welche Aufgaben, Befugnisse und Kompetenzen ein entsprechender Beirat hat. Bislang bestehen für den Bereich der Stadt keine Regelungen, die Näheres zu den Aufgabenfeldern von Beiräten regeln."
+        ],
+        "costs": [],
+        "decision": [
+          "Die Verwaltung wird beauftragt, durch die jeweiligen Fachstellen einen Vorschlag zur Schaffung von Beiräten/-innen für die Bereiche Jugend-, Senioren- und Ausländer-/Integration zu erstellen und hierbei auch Erfahrungswerte aus anderen Kommunen einfließen zu lassen."
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Außenbestuhlung Untere Schmiedgasse 16",
+      "reference": "VL-185/2014",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Straßenverkehrsamt",
+        "background": [
+          "Am 17.03.2014 wurde für das Anwesen Untere Schmiedgasse 16 ein Antrag auf Außenbestuhlung auf der Verkehrsfläche außerhalb des gehfreundlichen Belages gestellt. Die Außenbestuhlung soll auf ca. 12 m² auf einer Tiefe von 2 m und einer Länge von 6 m stattfinden. Die Aufstellung soll zum nächstmöglichen Zeitpunkt erfolgen.",
+          "Bereits in der Sitzung am 22.05.2014 wurde der Sachverhalt dem Stadtrat zum Beschluss vorgelegt. Der Beschluss wurde vertagt und die Verwaltung gebeten, weitere Detailfragen zu klären. Es wurden zusätzliche Stellungnahmen der Feuerwehr und der Polizei eingeholt, die wie folgt lauten:",
+          "Freiwillige Feuerwehr",
+          "Die Freiwillige Feuerwehr sieht in einer Außenbestuhlung südlich des Haupteinganges, also Richtung Siebersturm, keine wesentliche Behinderung der Einfahrt in die Untere Schmiedgasse. In diesem Bereich stehen schon jetzt ein Fahrrad und ein Blumentrog als Platzhalter. Es ist jedoch darauf zu achten, dass der Bereich nördlich des Haupteinganges des Hotels stets frei zu halten ist. In diesem Bereich dürfen keinerlei Gegenstände stehen, welche die Fahrbahn verengen würden.",
+          "Polizei",
+          "Die mit Schreiben vom 06.05.2014 mitgeteilten Bedenken gegen die Bestuhlung bleiben aufrecht erhalten. Es handelt sich bei der betreffenden Örtlichkeit um einen äußerst sensiblen Einmündungsbereich. Der ohnehin, im Hinblick auf Schadensereignisse im Altstadtbereich, sehr begrenzte Verkehrsraum, würde im Einzelfall durch die zusätzliche Bestuhlung eine der zentralen Verkehrsachsen, tiefgreifend beeinträchtigt werden. Eine probeweise Bestuhlung – unter Maßgabe einer umgehenden Rücknahme bei erkannter Notwendigkeit – können wir nur bedingt zustimmen. Ein wesentlicher Beobachtungsaspekt für die Einsatzfähigkeit ist vor allem die Tatsache, dass gerade an dieser Örtlichkeit regelmäßig Reisebusse, die den Antragsteller aufsuchen, die Fahrbahn über längere Zeit blockieren und trotz Fußgängerverkehr ohne Einweisung rückwärts rangieren. Wir regen vor einer Entscheidung an, das Ergebnis des Arbeitskreises „Buseinfahrtsregelung“ mit einzubeziehen."
+        ],
+        "costs": [
+          "ca. 489,-- Euro."
+        ],
+        "decision": [
+          "Die Außenbestuhlung am Anwesen Untere Schmiedgasse 16 wird probeweise für ein Jahr genehmigt. Bei erkannter Notwendigkeit wird die Sondernutzungserlaubnis umgehend widerrufen."
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "title": "Vergaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "5.1",
+      "title": "Generalsanierung und Erweiterung der Luitpold-Grundschule Rothenburg o.d.T., Topplerschulhaus, Topplerweg 15, Rothenburg ob der Tauber - Elektroarbeiten",
+      "reference": "VL-162/2014",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Technik",
+        "background": [
+          "Von den Firmen, die im Rahmen einer öffentlichen Ausschreibung Angebote angefordert haben, beteiligten sich an der Submission 2 Firmen. Nach Prüfung und Wertung der eingereichten Angebote durch das Planungsbüro Alfred Fetzer, Rot am See, wird vorgeschlagen, der Fa. Sudler & Hornung GmbH, Rothenburg ob der Tauber, den Auftrag zu erteilen."
+        ],
+        "costs": [
+          "Mittel stehen im Rahmen der Gesamtbaumaßnahme zur Verfügung. Kostenschätzung EUR 548.587,82; Auftragssumme EUR 562.352,17; Mehrkosten: EUR 13.764,35."
+        ],
+        "decision": [
+          "Der Auftrag für die Elektroarbeiten bei der Generalsanierung und Erweiterung der Luitpold-Grundschule Rothenburg o.d.T., Topplerschulhaus, Topplerweg 15, Rothenburg ob der Tauber wird der Fa. Sudler & Hornung GmbH, Rothenburg ob der Tauber, erteilt. Auftragsgrundlage ist das Angebot vom 12.05.2014; die Auftragssumme beträgt EUR 562.352,17."
+        ]
+      }
+    },
+    {
+      "number": "5.2",
+      "title": "Generalsanierung und Erweiterung der Luitpold-Grundschule Rothenburg o.d.T., Topplerschulhaus, Topplerweg 15, Rothenburg ob der Tauber - Trockenbauarbeiten",
+      "reference": "VL-171/2014",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Technik",
+        "background": [
+          "Von den Firmen, die im Rahmen einer öffentlichen Ausschreibung Angebote angefordert haben, beteiligten sich an der Submission 13 Firmen. Nach Prüfung und Wertung der eingereichten Angebote durch das Architekturbüro Christl + Bruchhäuser GmbH, Frankfurt am Main, wird vorgeschlagen, der Fa. Jaeger Ausbau GmbH & Co. KG Würzburg, Dettelbach, den Auftrag zu erteilen."
+        ],
+        "costs": [
+          "Mittel stehen im Rahmen der Gesamtbaumaßnahme zur Verfügung. Kostenschätzung 135.810,52; Auftragssumme EUR 157.776,45 ./. 3 % Nachlass ohne Bedingung (= EUR 153.043,12); Mehrkosten EUR 17.232,60."
+        ],
+        "decision": [
+          "Der Auftrag für die Trockenbauarbeiten bei der Generalsanierung und Erweiterung der Luitpold-Grundschule Rothenburg o.d.T. wird der Fa. Jaeger Ausbau GmbH & Co. KG Würzburg, Dettelbach, erteilt. Auftragsgrundlage ist das Angebot vom 08.05.2014; die Auftragssumme beträgt EUR 157.776,45 ./. 3% Nachlass o.B."
+        ]
+      }
+    },
+    {
+      "number": "5.3",
+      "title": "Neubau einer Kindertagesstätte, Herterichweg 21, Rothenburg ob der Tauber - Holzbauarbeiten",
+      "reference": "VL-189/2014",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Technik",
+        "background": [
+          "Von den Firmen, die im Rahmen einer öffentlichen Ausschreibung Angebote angefordert haben, beteiligten sich an der Submission 9 Firmen. Nach Wertung der eingereichten Angebote durch das Architekturbüro Jechnerer Architekten, Herrieden, wird vorgeschlagen, der Fa. Mohr GmbH, Leutershausen, den Auftrag zu erteilen."
+        ],
+        "costs": [
+          "Mittel stehen im Rahmen der Gesamtbaumaßnahme zur Verfügung. Kostenschätzung EUR 368.090,80; Auftragssumme EUR 275.987,06; Minderkosten: EUR 92.103,74."
+        ],
+        "decision": [
+          "Der Auftrag für die Holzbauarbeiten beim Neubau der Kindertagesstätte, Herterichweg 21, wird der Fa. Mohr GmbH; Leutershausen erteilt. Auftragsgrundlage ist das Angebot vom 16.06.2014; die Auftragssumme beträgt EUR 275.987,06."
+        ]
+      }
+    },
+    {
+      "number": "5.4",
+      "title": "Gemeindeverbindungsstraße von Brundorf zur St 1022 - Oberbauerneuerung",
+      "reference": "VL-181/2014",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Tiefbau-Technik",
+        "background": [
+          "Die Straßendecke zeigt seit Jahren erhebliche Ausbrüche, Verdrückungen und Risse. Eine punktuelle Sanierung ist nicht mehr sinnvoll. Es ist deshalb ein Vollausbau erforderlich. Der Anschluss an zwei befestigte Wirtschaftswege auf einer Länge von jeweils ca. 25 m ist ebenfalls neu herzustellen. Die Planung wird in der Sitzung in der Präsentation gezeigt.",
+          "Die Arbeiten wurden beschränkt ausgeschrieben. Von den aufgeforderten Firmen haben 5 ein Angebot abgegeben. Nach Wertung der Angebote durch das Ing. Büro Heller, Herrieden, wird vorgeschlagen, der Fa. Ernst Hähnlein Bau GmbH, Feuchtwangen, den Auftrag zu erteilen. Auftragsgrundlage ist das Angebot vom 03.06.2014 mit einer Summe von 227.618,63 €."
+        ],
+        "costs": [
+          "Baukosten (Auftrag Fa. Hähnlein) € 227.618,63 Baunebenkosten (Ingenieurleistungen, Kontrollprüfungen) € 15.000,00 € 242.618,63 noch zur Verfügung stehende Mittel:",
+          "HhSt. 1.6343.9510 - Sanierung Ortsverbindungsstraße Brundorf zur St 1022 € 196.000,00 HhSt. 0.6300.5131 - Unterhalt Straßen, Wege u.ä. (Anschl. Wirtschaftswege) € 12.000,00 € 208.000,00",
+          "Gesamtkosten (gerundet) € 243.000,00 zur Verfügung stehende Mittel € 208.000,00",
+          "noch erforderliche Mittel: € 35.000,00",
+          "Zur Deckung der noch erforderlichen Mittel in Höhe von 35.000,00 € wird vorgeschlagen, die Haushaltstelle 1.7910.9510 - Gewerbegebiet Ansbacher Straße (Straßenbau) – heranzuziehen.",
+          "Kostenschätzung (einschl. Baunebenkosten und Anschlüsse Wirtschaftswege): € 217.000,00"
+        ],
+        "decision": [
+          "Der Fa. Ernst Hähnlein Bau GmbH, Feuchtwangen, wird der Auftrag für die Oberbauerneuerung der Gemeindeverbindungsstraße Brundorf zur St 1022 erteilt. Auftragsgrundlage ist das Angebot vom 03.06.2014; die Auftragssumme beträgt 227.618,63 €. Die überplanmäßige Ausgabe in Höhe von 35.000,00 € wird bewilligt. Zur Deckung wird die Haushaltstelle 1.7910.9510 - Gewerbegebiet Ansbacher Straße – herangezogen."
+        ]
+      }
+    },
+    {
+      "number": "6",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "7",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

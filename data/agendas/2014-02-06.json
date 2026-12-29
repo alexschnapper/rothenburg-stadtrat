@@ -1,0 +1,209 @@
+{
+  "meeting": {
+    "committee": "council",
+    "date": "2014-02-06",
+    "time": "19:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2014-02-06",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Haushaltsberatung Teil 2",
+      "reference": "VL-26/2014",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Beratungsfolge:",
+          "a) Beantwortung der Anfragen aus der 1. Beratung",
+          "b) 2. Fortschreibung zum Haushaltsentwurf vom 10.12.2013",
+          "c) Anträge zum Haushalt 2014",
+          "d) Mietwertverrechnungen und Zuschüsse (Blaue Seiten)",
+          "e) Vermögenshaushalt der Stadt (graue Seiten S. 242 bis 435)",
+          "f) Stellenplan der Stadt (lila Seiten ab S. 73)",
+          "g) Haushaltsentwürfe der Hosp.Stiftung z.Hl. Geist (graue Seiten S. 26 bis 75)",
+          "h) Haushaltsentwürfe der sonstigen Stiftungen (weiße Seiten S. 87 bis 93)",
+          "Zu c) Einzelanträge zum Haushalt 2014:",
+          "1. Stadtratsfraktion der SPD: Es liegt kein Antrag vor.",
+          "2. Stadtratsfraktion der CSU:",
+          "Organisatorische Überprüfung der sonstigen städtischen Einrichtungen wie Bauhof, Stadtbücherei etc. Bei der HhSt. 0.7711.6554 ist für den Bereich Bauhof, Abwasser und Abfall ein Ansatz von 20.000 € eingeplant. Die übrigen städtischen Einrichtungen sollen Zug um Zug in den nächsten Jahren ebenfalls untersucht werden.",
+          "3. Stadtratsfraktion der FRV:",
+          "10.000 € für Restaurierungsarbeiten von Archivgut im Stadtarchiv. Hierfür ist noch kein Ansatz im Entwurf vorgesehen.",
+          "4. Stadtratsfraktion der UR: Keine Wünsche zum Haushalt.",
+          "5. Bündnis 90/ Die Grünen: Keine Wünsche zum Haushalt.",
+          "6. Kulturforum Rothenburg o.d.T. e.V.",
+          "Barzuschuss zur allgemeinen Kulturarbeit wie in den Vorjahren in Höhe von 3.000 € ist bei der HhSt. 0.3000.7090 bereits eingeplant. Bereitstellung von Haushaltsmitteln für den Einbau einer Heizungsanlage (ca. 12.000 €), sind noch nicht eingeplant. Für den Ausgleich des Defizits Topplertheater ist bei HhSt. 0.3310.7090 ein Ansatz von 28.000 € (wie im Vorjahr) eingeplant.",
+          "7. EJSA Rothenburg gGmbH:",
+          "Wie in den Jahren zuvor wird ein Zuschuss in Höhe von 14.000 € für die Weiterführung der präventiven Maßnahmen der Jugendsozialarbeit. Bei der HhSt. 0.4987.7888 ist hierfür ein Ansatz gebildet.",
+          "8. Evang.-Luth. Verwaltungsstelle St. Jakob:",
+          "Zuschuss zu Vorpraktikantenstellen und dem Erwachsenenbildungswerk; für die Bezuschussung von Vorpraktikumsstellen in den örtlichen Kindergärten ist bei der HhSt. 0.4641.7064 ein Ansatz von 10.000 € eingeplant. Für die Unterstützung der Erwachsenenarbeit der Kirchen ist bei HhSt. 0.3501.7060 wie in den Vorjahren ein Zuschuss von 760 € eingeplant.",
+          "9. Kath. Pfarramt St. Johannis:",
+          "Zuschuss zu Vorpraktikumsstellen siehe Nr. 8; Zuschüsse zu verschiedenen Baumaßnahmen und Anschaffungen im KiGa Erlbacher Straße. Für den Marderschaden wurde bereits zum Haushalt 2011 ein Zuschuss von 25% gewährt, der aber nicht abgerufen wurde.",
+          "10. AWO Kinderhort Topplerweg:",
+          "Mittelbereitstellung für einen Unterstellplatz am städtischen Gebäude Topplerweg 15a; bei der HhSt. 1.4642.9400 sind hierfür 35.000 € eingeplant.",
+          "11. KMD Ulrich Knörr:",
+          "Herr KMD Knörr beantragt wie in den vergangenen Jahren Zuschüsse für verschiedene kirchenmusikalische Veranstaltungen in Höhe von insgesamt 7.400 €; diese Mittel sind in den Haushalt bereits eingeplant.",
+          "12. Kulturhalle Korn:",
+          "Antrag auf einen Zuschuss in Höhe von 10.000 € für die Veranstaltungsreihe 2014; in den vergangenen Jahren hat die Stadt hierfür einen Zuschuss von 5.000 € gewährt. Mittel sind bei der HhSt. 0.3320.7180 bereits eingeplant.",
+          "13. Agentur für Sportveranstaltungen, Herr Sebastian Vorherr:",
+          "Zuschuss in Höhe von 5.000 € für die Durchführung des Rothenburger Halbmarathons 2014; Mittel sind bei der HhSt. 0.5500.7170 eingeplant.",
+          "14, AWO Kreisverband Ansbach-Stadt e.V.:",
+          "Antrag auf Sachkostenförderung für die Migrationsberatung für erwachsenen Zuwanderer im westlichen Landkreis; im vergangenen Jahr hat die Stadt einen Zuschuss in Höhe von 1.000 € geleistet. Es wird vorgeschlagen, auch 2014 einen Zuschuss in dieser Höhe zu leisten. Mittel sind bei der HhSt. 0.4700.7070 eingeplant.",
+          "15. Verkehrsverein e.V. Rothenburg:",
+          "Zuschuss in Höhe von 2.500 € wie in den vergangenen Jahren. Mittel sind bei der HhSt. 0.7911.7099 eingeplant.",
+          "16. Blaues Kreuz Ortsverein Rothenburg e.V.:",
+          "Bezuschussung wie im vergangenen Jahr in Höhe von 1.000 €; Mittel sind bei der HhSt. 0.5400.7096 eingeplant.",
+          "17. Stadtmarketingverein Rothenburg e.V.:",
+          "Antrag auf einen Zuschuss in Höhe von 33.900 €; davon",
+          "a) 4.000 € für die Durchführung der Stadtmosphäre (wie im Vorjahr, eingeplant bei HhSt. 0.7300.7180)",
+          "b) 6.200 € für Werbemaßnahmen des Vereins (wie im Vorjahr, eingeplant bei HhSt. 0.7911.7099)",
+          "c) 23.700 € zusätzlich für die Finanzierung einer halben Stelle Geschäftsführung (hierfür ist im Entwurf noch kein Ansatz vorhanden).",
+          "18. Rothenburger Projektschmiede e.V.:",
+          "Es liegt kein Antrag vor. Bei der HhSt. 0.4987.7885 ist wie in den Vorjahren ein Barzuschuss von 5.000 € eingeplant und bei der HhSt. 0.4700.7090 die Mietwertverrechnung für die Überlassung des ehem. Schlachthofgeländes.",
+          "19. Caritas und Diakonie:",
+          "Es liegen keine Anträge vor; bei der HhSt. 0.5400.7096 ist ein Ansatz von 3.900 € eingeplant.",
+          "20. Blaue Seiten S. 5-12:",
+          "In den blauen Seiten sind weitere Zuschüsse und Verrechnungen genannt, die bereits im Haushaltsplan mit Ansätzen hinterlegt sind."
+        ],
+        "costs": [
+          "Soweit Änderungen in den Planansätzen des Entwurfes durch die heutige Beschlussfassung notwendig werden, müssen diese noch in den endgültigen Haushalt eingearbeitet werden."
+        ],
+        "decision": [
+          "Zu Punkt c) der Vorlage:",
+          "Den Einzelanträge Ziffern 1-17 wird zugestimmt.",
+          "Den sonstigen Zuschüssen und Verrechnungen in den blauen Seiten (Ziff. 18-20) wird zugestimmt."
+        ]
+      }
+    },
+    {
+      "number": "1.1",
+      "title": "Änderungen im Stellenplan 2014",
+      "reference": "VL-28/2014",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Personalamt",
+        "background": [
+          "Im Rahmen einer externer Organisationsuntersuchung der Stadtverwaltung wurden auch Stellenbewertungen durchgeführt. Hierbei wurden folgende Änderungen vorgeschlagen:",
+          "A) Anhebung von Vollzeitplanstellen:",
+          "UA von nach",
+          "0200 Beschäftige (Hauptverwaltung) EG 11 EG 12 TVöD 0609 Beamte (EDV-Anlagen) A 6 A 9 BayBesG 1100 Beschäftige (Öffentliche Sicherheit und Ordnung) EG 11 EG 12 TVöD 1100 Beschäftige (Öffentliche Sicherheit und Ordnung) EG 8 EG 9 TVöD 7300 Beschäftige (Messen und Märkte) EG 6 EG 8 TVöD",
+          "B) Erhöhung der Arbeitszeit:",
+          "UA VK Stelle Bemerkungen",
+          "0100 Beamte (Rechnungsprüfung) + 0,25 A 13 Befristete Erhöhung von 0,75 auf 1,0 VK bis 31.12.2015 zur Aufarbeitung von Prüfungsrückständen aus früheren Jahren – ab 01.01.2016 wieder 0,75 VK",
+          "0200 Beschäftige (Hauptverwaltung) + 0,30 EG 8 Erhöhung wg. Homepagepflege 0609 Beschäftigte (EDV-Anlagen) + 0,50 EG 9 Erhöhung im IT/EDV-Bereich",
+          "Es wird vorgeschlagen diese extern festgestellten Änderungen in den Stellenplan 2014 aufzunehmen. Auf das erfolgte Gespräch mit den Fraktionsvorsitzenden wird hierbei verwiesen.",
+          "C) Es wird zudem vorgeschlagen folgende Stellen (die nicht Gegenstand der Organisationsuntersuchung waren) neu zu schaffen:",
+          "UA VK Stelle Bemerkungen neu TVöD",
+          "UA 1122 Beschäftigte (Verkehrsüberwachung) 1,1 EG 3 Überwachung des ruhenden Verkehrs (zusätzlich, wie im neuen Parkraumkonzept vorgesehen)",
+          "UA 8552 Beschäftigte (Ruheforst) 0,10 EG 3 Entlastung des Forstpersonals im Bereich Ruheforst durch geringfügig Beschäftigten/r mit ca. 4 Wochenstd."
+        ],
+        "costs": [
+          "Stellenanhebungen Summe (A): Erhöhung brutto mtl. ca. 800 €; AG-Mehraufwand ca. 1000 € Arbeitszeitanhebungen Summe (B): Erhöhung brutto mtl. ca. 3.000 €; AG-Mehraufwand ca. 3.900 €",
+          "Neue Stellen Summe (C): Brutto mtl. ca. 2.600 €; AG-Aufwand ca. 3.400 €"
+        ],
+        "decision": [
+          "In den Stellenplan 2014 werden folgende Änderungen aufgenommen:",
+          "a) Anhebung einer Vollzeitplanstelle im UA 0200 Beschäftige von EG 11 nach EG 12 TVöD",
+          "b) Anhebung einer Vollzeitplanstelle im UA 0609 Beamte von A 6 nach A 9 BayBesG",
+          "c) Anhebung einer Vollzeitplanstelle im UA 1100 Beschäftige von EG 11 nach EG 12 TVöD",
+          "d) Anhebung einer Vollzeitplanstelle im UA 1100 Beschäftige von EG 8 nach EG 9 TVöD",
+          "e) Anhebung einer Vollzeitplanstelle im UA 7300 Beschäftige von EG 6 nach EG 8 TVöD",
+          "f) Befristete Erhöhung der Arbeitszeit einer A 13-Stelle im UA 0100 Beamte von Teilzeit 75 % auf 100 % bis 31.12.2015 zur Aufarbeitung von Prüfungsrückständen aus früheren Jahren. Ab 01.01.2016 wieder umzuwandeln auf 75 % einer VK.",
+          "g) Erhöhung der Arbeitszeit einer EG 8-Stelle im UA 0200 Beschäftigte um 30 % einer VK",
+          "h) Erhöhung der Arbeitszeit einer EG 9 TVöD im UA 0609 Beschäftigte um 50 % einer VK",
+          "i) Schaffung von zusätzlichen 1,1 Vollzeitstellen EG 3 TVöD im UA 1122 Beschäftigte",
+          "j) Schaffung einer zusätzlichen 0,1 Vollzeitstelle EG 3 TVöD im UA 8552 Beschäftigte"
+        ]
+      }
+    },
+    {
+      "number": "2",
+      "title": "Bericht über die Aktivitäten des Reichsstadtmuseums durch Herrn Dr. Möhring",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "3",
+      "title": "Burggasse/Heringsbronnengäßchen - Sicherung Stützmauer und Gestaltung Verkehrsfläche",
+      "reference": "VL-25/2014",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Tiefbau-Technik",
+        "background": [
+          "1. Sicherung Stützmauer",
+          "Wie in der Beschlussvorlage zur Stadtratssitzung vom 28.11.2013 bereits ausgeführt, ist die Stützmauer nach der Untersuchung des Büros für Ingenieurgeologie, Ellwangen, vom 11.11.2013 nicht standsicher. Die Arbeiten für die Kanalerneuerung und den Straßenbau können somit ohne vorherige Sicherung nicht ausgeführt werden. Vor Beginn der Baumaßnahme ist die Mauer deshalb durch sog. Bodennägel in den rückwärtigen Bereich zu verankern. Aufgrund des Zustandes der Mauer ist ein Abstand der Anker von ca. 1,50 m x 1,50 m erforderlich. Die Anker werden nur im Straßenbereich eingebaut. Privatgrundstücke sind nicht betroffen.",
+          "Die Abstimmung mit dem Landesamt für Denkmalpflege erfolgt noch.",
+          "2. Änderung der Gestaltung der Verkehrsfläche",
+          "Am 13.01.2014 fand ein Ortstermin mit Vertretern von Quartiersmanagement - Soziales, Arbeitskreis Inklusion, Straßenverkehrsamt und Stadtbauamt statt. Vom Quartiersmanagement",
+          "– Soziales und Arbeitskreis Inklusion wurden mögliche Konflikte zwischen Autofahrern und Nutzern des Streifens für mobilitätseingeschränkte Personen gesehen, wenn dieser, wie geplant in der Mitte der Straße eingebaut wird. Von allen Beteiligten wurde es für sinnvoll erachtet, den Streifen an die Südseite der Burggasse zu verlegen. Die Breite sollte in etwa dem vorhandenen Gehweg entsprechen. Ab Heringsbronnengäßchen bis zur Herrngasse kann wegen geringen Verkehrsaufkommens der Pflasterstreifen, wie vorgesehen, in der Mitte der Straße angelegt werden. Wegen des großen Längsgefälles im Heringsbronnengäßchen und der daraus resultierenden erschwerten Nutzbarkeit für mobilitätseingeschränkte Personen kann der Pflasterstreifen hier entfallen."
+        ],
+        "costs": [
+          "Entsprechend der durch das Büro für Ingenieurgeologie erstellten Kostenschätzung vom 11.11.2013 belaufen sich die Kosten für die Sanierung des Mauerabschnitts Burggasse 17 bis 20 auf 225.000,-- €.",
+          "Unter der Haushaltstelle 1.6331.9511 - Sanierung Burggasse/Heringsbronnengäßchen - müssen für die Rückverankerung der Mauer im Haushaltsentwurf 2014 225.000,-- € vorgesehen werden. Die Kosten für die Sanierung der Stützmauer sind grundsätzlich gemäß der Straßenausbaubeitragssatzung beitragsfähig."
+        ],
+        "decision": [
+          "Der Teilsanierung der Mauer sowie der Änderung der Gestaltung der Burggasse und des Heringsbronnengäßchens wird zugestimmt. Die erforderlichen Mittel in Höhe von 225.000,-- € werden bei der Haushaltstelle 1.6331.9511 - Sanierung Burggasse/Heringsbronnengäßchen - im Haushalt 2014 bereitgestellt."
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Bauleitplanung Wohnbauflächen Bettenfeld, Billigungs- und Auslegungsbeschluss für; 1. Änderung des Flächennutzungsplans Tektur 8 - Wohnbauflächen Bettenfeld 2. Aufstellung des Bebauungsplans XXIII - Bettenfeld Nord",
+      "reference": "VL-31/2014",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Verwaltung",
+        "background": [
+          "Für die Aufstellung des Bebauungsplans XXIII – Bettenfeld Nord wurde die vorgezogene Öffentlichkeitsbeteiligung sowie die frühzeitige Beteiligung der Träger öffentlicher Belange durchgeführt (Billigungs- und Auslegungsbeschluss vom 19.12.2013, VL 392/2013). Die Ergebnisse wurden ausgewertet, seitens der Behörden und sonstigen Träger öffentlicher Belange wurden keine Einwendungen vorgetragen die Änderungen der Planung bedingen. Im Einzelnen wurden die Baugrenzen verschoben, der Umweltbericht in die Begründung eingearbeitet und redaktionelle u.a. geringfügige Änderung der Entwürfe zum Planteil und zur Begründung vorgenommen (zB: Darstellung der Sichtdreiecke und Einarbeitung straßenrechtlicher Belange in die textlichen Festsetzungen und die Begründung). Überdies hat einer der betroffenen Grundstückseigentümer mit hinlänglich bekannten Argumenten die Ausweisung eines weiteren Bauplatzes gefordert, was aus Gründen des Natur- und Landschaftsschutzes abgelehnt werden muss. Die detaillierten Ergebnisse der Öffentlichkeits- und Behördenbeteiligung können zusammen mit den Vorschlägen des Stadtbauamtes wie diese im Rahmen der Abwägung behandelt werden können, der beiliegenden Aufstellung „Abwägung Stellungnahmen TöB und Öffentlichkeit“ vom 05.02.2014 entnommen werden.",
+          "Da der Flächennutzungsplan nicht im gesamten Planungsgebiet Wohnbauflächen darstellt, muss dieser partiell geändert werden. Der Aufstellungsbeschluss wurde am 26.05.2011 und erneut am 24.11.2011 gefasst. Hier kommt das vereinfachte Verfahren zur Anwendung, sodass auf die frühzeitigen Beteiligungen verzichtet werden konnte. Bei der jetzt anstehenden, regulären Beteiligung der Öffentlichkeit, der Behörden und sonstigen Träger öffentlicher Belange, sowie der Nachbargemeinden sind die Entwürfe zur Flächennutzungsplanänderung mit auszulegen."
+        ],
+        "costs": [],
+        "decision": [
+          "1. Die im Rahmen der frühzeitigen Beteiligungen zum Aufstellungsverfahren des Bebauungsplans XXIII – Bettenfeld Nord eingegangenen Einwendungen, Bedenken, Anregungen und sonstigen Stellungnahmen werden im Sinne der Abwägungsvorschläge des Stadtbauamtes (s. beiliegende Aufstellung „Abwägung Stellungnahmen TöB und Öffentlichkeit“ vom 05.02.2014) gewertet und dementsprechend berücksichtigt oder unberücksichtigt gelassen.",
+          "2. Die Entwürfe zur Änderung des Flächennutzungsplans Tektur 8 – Wohnbauflächen Bettenfeld sowie die geringfügig geänderten Entwürfe zur Aufstellung des Bebauungsplans XXIII – Bettenfeld Nord (jeweils in der Planfassung vom 05.02.2014) werden vom Stadtrat gebilligt. Sie sind für die Dauer eines Monats öffentlich auszulegen. Die Stellungnahmen der Behörden und sonstigen Träger öffentlicher Belange, sowie der Nachbargemeinden, sind einzuholen."
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "title": "Verbesserung der Breitbandversorgung - Information und aktueller Stand",
+      "reference": "MI-12/2014",
+      "proposal": {
+        "kind": "Mitteilungsvorlage",
+        "department": "WiFö Wirtschaftsförderung",
+        "background": [
+          "Im Rahmen des Bayerischen Breitbandförderprogramms soll gezielt die Breitbandversorgung in den Ortsteilen und im (neuen) Gewerbegebiet verbessert und ausgebaut werden.",
+          "Die Stadt Rothenburg hatte bereits im Rahmen des ersten Förderprogramms der Breitbandinitiative Bayern 2011 über das Auswahlverfahren ausgeschrieben, allerdings keine durchführbaren Versorgungsangebote erhalten.",
+          "Zwischenzeitlich hat das Staatsministerium ein neues Förderprogramm aufgelegt (www.schnelles-internet-in-bayern.de), welches 19 nacheinander zu durchlaufende Schritte beinhaltet.",
+          "Grundlage zur Vorbereitung des Einstiegs in den Förderprozess ist die „Infrastrukturanalyse Breitband“, die vom Landkreis u.a. zur Erfassung aller Leerrohre und anstehenden Tiefbaumaßnahmen, Aufnahme von Breitbandbedarf und Versorgungslücken, LTE-Ausbau etc. in Auftrag gegeben wurde. Die grundlegenden daraus resultierenden Daten liegen leider noch nicht vollständig vor.",
+          "Parallel dazu fanden gemeinsam mit dem zuständigen Berater des Bayerischen Breitbandzentrums bereits mehrere Vorgespräche mit möglichen Anbietern statt, um im Vorfeld Versorgungsdefizite und Machbarkeiten zu vergleichen.",
+          "Zur erleichterten Glasfaseranbindung der Ortsteile Herrnwinden und Bettenfeld hat sich die Stadt Rothenburg vertraglich bereits ein Leerrohr der „Windradtrasse“ vom Umspannwerk bis nach Herrnwinden (ca. 8 km) gesichert. Desweiteren werden bei städtischen Tiefbaumaßnahmen Leerrohre für künftige Glasfasernutzung mit verlegt.",
+          "Weitere Schritte:",
+          "Im Rahmen der Erarbeitung eines Ausbauplanes steht die Identifizierung eines Kumulationsgebietes (Erschließungsgebietes) an. Die Einbeziehung eines Fachbüros ist dafür sowie für die weiteren Schritte laut Bayerischem Breitbandzentrum ausdrücklich zu empfehlen, um vor allem das Auswahlverfahren entsprechend zu planen und die Angebotsprüfung mit technischer Detailtiefe durchführen zu können. Angebote werden eingeholt."
+        ],
+        "costs": [],
+        "decision": []
+      }
+    },
+    {
+      "number": "6",
+      "title": "Vergaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "7",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "8",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

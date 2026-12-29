@@ -11,6 +11,8 @@ test.each([
   ["Ausschuss für Finanz-, Wirtschafts-, Personalangelegenheiten", "finanz"],
   ["Ausschuss für Kultur und Tourismus", "kultur"],
   ["Schulverband Valentin-Ickelsamer-Mittelschule", null],
+  ["a) Ortsbesichtigungen des Bauausschusses", "bau"],
+  ["a) Ortsbesichtigung des Bau-, Umwelt-, Liegenschafts- und", "bau"],
   ["Bürgerversammlung", null]
 ])("ordnet „%s“ zu", (name, committee) => {
   expect(committeeOf(name)).toBe(committee);

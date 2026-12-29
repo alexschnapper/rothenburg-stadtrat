@@ -62,7 +62,8 @@
         "kind": "Beschlussvorlage",
         "department": "Kämmerei",
         "background": [
-          "Die derzeitige Friedhofssatzung ist zum 01.01.2015 in der Fassung der 1. Änderungssatzung vom 18.05.2018 in Kraft zum 01.06.2018 getreten. Seitdem haben sich ein paar Änderungen ergeben, die noch satzungsrechtlich erfasst werden müssen. Die Änderungen und Anfügungen sind in der beigefügten Änderungssatzung rot dargestellt. Es handelt sich überwiegend um redaktionelle Anpassungen. Die Satzung soll zum 01.01.2027 in Kraft treten.",
+          "Die derzeitige Friedhofssatzung ist zum 01.01.2015 in der Fassung der 1. Änderungssatzung vom 18.05.2018 in Kraft zum 01.06.2018 getreten.",
+          "Seitdem haben sich ein paar Änderungen ergeben, die noch satzungsrechtlich erfasst werden müssen. Die Änderungen und Anfügungen sind in der beigefügten Änderungssatzung rot dargestellt. Es handelt sich überwiegend um redaktionelle Anpassungen. Die Satzung soll zum 01.01.2027 in Kraft treten.",
           "Zwei wesentliche Änderungen beziehen sich auf die Einführung einer neuen Grabart (§ 12a Rasengräbern) und die vorübergehende Aufhebung des Leichenhausbenutzungszwanges (§ 27)."
         ],
         "costs": [
@@ -165,14 +166,17 @@
           "Gemäß Art. 61 Abs. 2 der Bayerischen Gemeindeordnung (BayGO) ist die Haushaltswirtschaft sparsam und wirtschaftlich zu planen und zu führen. Zudem müssen Aufgaben daraufhin geprüft werden, ob und in welchem Umfang sie durch nichtkommunale Stellen, insbesondere durch private Dritte oder unter Heranziehung Dritter, mindestens ebenso gut erledigt werden können.",
           "Aufgrund der angespannten Haushaltslage wurde daher vom Bayerischen Kommunalen Prüfungsverband bereits im Prüfbericht vom 06.07.2022 auf die Möglichkeit der vollständigen Abschaffung der Grüngutentsorgung in kommunaler Regie hingewiesen:",
           "„Wenn im Stadtgebiet oder in der näheren Umgebung private Verwerter Grünabfälle annähmen, könnte die Stadt ihre eigene Grünguterfassung einstellen und die Bürger an diese privaten Verwertungsanlagen verweisen. Da der Landkreis als öffentlich-rechtlicher Entsorgungsträger bereits durch die Biotonne eine Sammlung von Bioabfällen anbietet, sind die Anforderungen des § 20 Abs. 2 Nr. 1 KrWG erfüllt.“",
-          "Die Abgabe von Grüngut für Privathaushalte wäre in Rothenburg ob der Tauber weiterhin bei der Fa. Edelhäuser, Am Igelsbach 11-13, 91541 Rothenburg o.d.T. ab 01.01.2027 möglich. Dort wird für die Annahme von Grüngut ein marktgerechtes Entgelt erhoben, das deutlich unter den von der Stadt vorläufig kalkulierten Gebühren in Höhe von ca. 300 Euro liegen wird. Im Falle der Abschaffung der Grüngutentsorgung in kommunaler Regie werden die Grünabfälle, die bei der Stadt selbst durch die Pflege der öffentlichen Anlagen entstehen, weiterhin durch die Stadt selbst entsorgt."
+          "Die Abgabe von Grüngut für Privathaushalte wäre in Rothenburg ob der Tauber weiterhin bei der Fa. Edelhäuser, Am Igelsbach 11-13, 91541 Rothenburg o.d.T. ab 01.01.2027 möglich. Dort wird für die Annahme von Grüngut ein marktgerechtes Entgelt erhoben, das deutlich unter den von der Stadt vorläufig kalkulierten Gebühren in Höhe von ca. 300 Euro liegen wird.",
+          "Im Falle der Abschaffung der Grüngutentsorgung in kommunaler Regie werden die Grünabfälle, die bei der Stadt selbst durch die Pflege der öffentlichen Anlagen entstehen, weiterhin durch die Stadt selbst entsorgt."
         ],
         "costs": [
-          "Grünabfälle, die bei der Stadt selbst entstehen, wären dann kostendeckend auf die entsprechenden Haushaltsabschnitte zu verrechnen. Diese Kosten müssen künftig bei den betroffenen Unterabschnitten eingeplant werden.",
+          "Grünabfälle, die bei der Stadt selbst entstehen, wären dann kostendeckend auf die entsprechenden Haushaltsabschnitte zu verrechnen.",
+          "Diese Kosten müssen künftig bei den betroffenen Unterabschnitten eingeplant werden.",
           "Das Ergebnis des Unterabschnittes 7208 Grüngut würde sich laut Haushaltsplanung 2026 um 236.265,00 Euro verbessern."
         ],
         "decision": [
-          "Der Stadtrat beschließt die Einstellung der Grüngutannahme in kommunaler Regie zum 31.12.2026. Die Annahme von Grüngut bei der zentralen Grüngutannahmestelle auf der städtischen Bauschuttdeponie, An der Gothsteige 10 wird zum 31.12.2026 eingestellt.",
+          "Der Stadtrat beschließt die Einstellung der Grüngutannahme in kommunaler Regie zum 31.12.2026.",
+          "Die Annahme von Grüngut bei der zentralen Grüngutannahmestelle auf der städtischen Bauschuttdeponie, An der Gothsteige 10 wird zum 31.12.2026 eingestellt.",
           "Aus Umweltschutzgründen und zur Abfallvermeidung wird die Verwaltung beauftragt, eine einmalige Anschubförderung zur Anschaffung eines Gartenhäckslers zu erarbeiten."
         ]
       }
@@ -222,7 +226,8 @@
         "kind": "Beschlussvorlage",
         "department": "Tiefbau Technik",
         "background": [
-          "Das Regenüberlaufbecken 6 (Bleiche), Baujahr 1980, zeigt erhebliche Schäden am Beton der Speicherkammer. Durch Abplatzungen von Beton liegt teilweise bereits eine Korrosion am Betonstahl vor. Um eine nach heutigem Kenntnisstand noch zu erwartende Restnutzungsdauer von ca. 30 Jahren zu erreichen, ist eine Instandsetzung der Betonoberfläche dringend notwendig. Für den Zeitraum der Instandsetzung (vollständiges Konzept liegt bereits vor) ist das Becken außer Betrieb zu nehmen. Die Außerbetriebnahme wurde nach einem Wasserrechtsverfahren mit Bescheid des Landratsamtes Ansbach vom 13.02.2025 genehmigt. Eine der wesentlichen Auflagen ist, dass die Sanierungsmaßnahmen aufgrund der voraussichtlichen geringeren Niederschlagsereignisse und der damit verbundenen geringeren Entlastungshäufigkeit in den Sommermonaten durchzuführen ist. In einer Besprechung mit Vertretern des Wasserwirtschaftsamtes wurde eine Bauzeit von Mai bis August festgelegt. Ein Baubeginn im Mai bedingt eine Ausschreibung der Sanierungsarbeiten im Laufe des Januar 2027."
+          "Das Regenüberlaufbecken 6 (Bleiche), Baujahr 1980, zeigt erhebliche Schäden am Beton der Speicherkammer. Durch Abplatzungen von Beton liegt teilweise bereits eine Korrosion am Betonstahl vor. Um eine nach heutigem Kenntnisstand noch zu erwartende Restnutzungsdauer von ca. 30 Jahren zu erreichen, ist eine Instandsetzung der Betonoberfläche dringend notwendig. Für den Zeitraum der Instandsetzung (vollständiges Konzept liegt bereits vor) ist das Becken außer Betrieb zu nehmen.",
+          "Die Außerbetriebnahme wurde nach einem Wasserrechtsverfahren mit Bescheid des Landratsamtes Ansbach vom 13.02.2025 genehmigt. Eine der wesentlichen Auflagen ist, dass die Sanierungsmaßnahmen aufgrund der voraussichtlichen geringeren Niederschlagsereignisse und der damit verbundenen geringeren Entlastungshäufigkeit in den Sommermonaten durchzuführen ist. In einer Besprechung mit Vertretern des Wasserwirtschaftsamtes wurde eine Bauzeit von Mai bis August festgelegt. Ein Baubeginn im Mai bedingt eine Ausschreibung der Sanierungsarbeiten im Laufe des Januar 2027."
         ],
         "costs": [
           "Im Haushaltsentwurf 2027 sind bei der Haushaltsstelle 0.7000.5151 „Unterhalt Entwässerungskanäle, Sanierung RÜB 6“ Mittel in Höhe von 325.000,00 € vorgesehen."
@@ -288,13 +293,15 @@
         "kind": "Beschlussvorlage",
         "department": "Zentrale Vergabestelle",
         "background": [
-          "Im Rahmen der energetischen Sanierung soll das Gewerk Putz- und Malerarbeiten beauftragt werden. Der Leistungsumfang beinhaltet das Herstellen von neuen Putzflächen, die Reparatur und Ergänzung von bestehenden Putzflächen sowie den Anstrich von alten und neuen Putz-, Beton-, Trockenbau- und Holzoberflächen. Mit den Arbeiten soll nach der Beauftragung begonnen werden, die Fertigstellung ist zur Jahresmitte 2027 eingeplant.",
+          "Im Rahmen der energetischen Sanierung soll das Gewerk Putz- und Malerarbeiten beauftragt werden. Der Leistungsumfang beinhaltet das Herstellen von neuen Putzflächen, die Reparatur und Ergänzung von bestehenden Putzflächen sowie den Anstrich von alten und neuen Putz-, Beton-, Trockenbau- und Holzoberflächen.",
+          "Mit den Arbeiten soll nach der Beauftragung begonnen werden, die Fertigstellung ist zur Jahresmitte 2027 eingeplant.",
           "1. Verfahren:",
           "Das Vergabeverfahren erfolgte auf Grundlage der Vergabe- und Vertragsordnung für Bauleistungen (VOB/A) im Wege einer Öffentlichen Ausschreibung.",
           "2. Anzahl der Bieter:",
           "Insgesamt haben 17 Firmen ihr Interesse an der Ausschreibung geäußert. Es wurden 7 Angebote (in der Spanne von 147.883 € bis 557.000 €) form- und fristgerecht eingereicht.",
           "3. Vergabevorschlag:",
-          "Das beauftragte Architekturbüro Feulner und Häffner aus Ellingen hat die Angebote hinsichtlich der rechnerischen, technischen und wirtschaftlichen Richtigkeit geprüft und gewertet. Einziges Zuschlagskriterium ist der Preis. Die Firma JS Malerbetrieb aus Nürnberg hat alle geforderten Nachweise fristgerecht eingereicht. Die Auftragshöhe beläuft sich auf 147.883,68 € brutto und liegt damit ca. 25 % unter dem Budget der Kostenschätzung.",
+          "Das beauftragte Architekturbüro Feulner und Häffner aus Ellingen hat die Angebote hinsichtlich der rechnerischen, technischen und wirtschaftlichen Richtigkeit geprüft und gewertet. Einziges Zuschlagskriterium ist der Preis.",
+          "Die Firma JS Malerbetrieb aus Nürnberg hat alle geforderten Nachweise fristgerecht eingereicht. Die Auftragshöhe beläuft sich auf 147.883,68 € brutto und liegt damit ca. 25 % unter dem Budget der Kostenschätzung.",
           "Seitens des Architekturbüros Feulner und Häffner wird empfohlen, die Firma JS Malerbetrieb aus Nürnberg mit den Putz- und Malerarbeiten zu beauftragen. Die Firma ist weder dem Bauherrn noch dem Architekturbüro bekannt; die vorliegenden Unterlagen lassen jedoch keine Zweifel an der fachlichen Eignung und Leistungsfähigkeit erkennen.",
           "Das Stadtbauamt und die Zentrale Vergabestelle schließen sich dem Vorschlag an."
         ],

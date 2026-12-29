@@ -1,0 +1,161 @@
+{
+  "meeting": {
+    "committee": "council",
+    "date": "2015-02-12",
+    "time": "19:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2015-02-05",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 29.01.15",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Haushaltsberatung Teil 2",
+      "reference": "VL-21/2015",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Beratungsfolge:",
+          "a) Beantwortung offener Anfragen aus der 1. Beratung",
+          "b) 2. Fortschreibung zum Haushaltsentwurf vom 10.12.2014",
+          "c) Anträge zum Haushalt der Stadt",
+          "d) Vermögenshaushalt der Stadt (graue Seiten ab S. 241)",
+          "e) Stellenplan der Stadt (lila Seiten ab S. 101)",
+          "f) Haushaltsentwürfe der Hosp.Stiftung z.Hl. Geist (graue Seiten ab S. 26)",
+          "g) Haushaltsentwürfe der sonstigen Stiftungen (weiße Seiten ab S.83)",
+          "Zu c) Einzelanträge zum Haushalt 2015:",
+          "1. Stadtratsfraktion der SPD: es liegt kein Antrag vor.",
+          "2. Stadtratsfraktion der CSU:",
+          "a) 5.000 € im HJ 2015 für eine Beteiligung am Wettbewerb „Partnerschaftliche Hochschule und Region“; für die weitere Umsetzung in den Jahren 2016 und 2017 jeweils 500.000 €.",
+          "b) Ferienbetreuung an der Grundschule; bei Umsetzung ist in den nächsten Jahren mit jährlichen Kosten von ca. 15.000 € zu rechnen.",
+          "3. Stadtratsfraktion der FRV: es liegt kein Antrag vor.",
+          "4. Stadtratsfraktion der UR:",
+          "Weitere Umsetzung des Rundwegekonzeptes, insbesondere Sanierung der Wege an der Riviera; Hinweis: im Entwurf sind hierfür 90.000 € bei der HhSt. 1.6316.9511 (Riviera/Weinsteige) und im Finanzplan 2016 € 100.000 bei der HhSt. 1.6316.9510 (Burggarten) eingeplant.",
+          "5. Stadtratsfraktion der Grünen:",
+          "Umbau des Foyers der Stadtbücherei; die bisher vorgesehen Mittel von 80.000 € sollten um 30.000 € erhöht werden; Hinweis: im Entwurf ist im Finanzplanungsjahr 2016 bei der HhSt. 1.3521.9401 ein Ansatz von 80.000 € eingeplant. Weitere Mittel sind noch nicht vorgesehen.",
+          "6. Kulturforum Rothenburg o.d.T. e.V.:",
+          "Zuschuss in Höhe von 7.000 € für allgemeine Kulturarbeit; Hinweis: in den Vorjahren wurden jeweils 3.000 € gewährt. Bei der HhSt. 0.3000.7090 ist ein Betrag von 3.000 € bereits eingeplant. Für den Ausgleich des Defizits Topplertheater ist bei der HhSt. 0.3310.7090 ein Ansatz von 28.000 € vorgesehen. Zudem werden die Liegenschaften Klosterhof 5 –Nordhof-, Klosterhof 6 –Büro- , eine Wohnung in der Herrngasse 14 sowie die Mitnutzung der Toiletten und anderer Räume im Reichsstadtmuseum kostenfrei zur Verfügung gestellt.",
+          "7. EJSA Rothenburg gGmbH:",
+          "Zuschuss in Höhe von 14.000 € wie in den vergangenen Jahren zur Fortführung der präventiven Maßnahmen der Jugendsozialarbeit. Hinweis: bei der HhSt. 0.4987.7888 ist hierfür ein Ansatz gebildet.",
+          "8. StadtmarketingRothenburg e.V.:",
+          "Zuschuss in Höhe des letzten Jahres; Hinweis: im vergangenen Jahr hat die Stadt die Veranstaltung Stadtmosphäre mit 4.000 € bezuschusst und den Verein für allgemeine Werbemaßnahmen mit 6.200 € unterstützt. Zudem trägt die Stadt die Kosten einer halben Stelle der Geschäftsführung. Entsprechende Haushaltsmittel sind bei den HhSt. 0.7300.7180, 0.7911.7099 und 0.7911.7090 eingeplant.",
+          "9. Kunst Kultur Korn:",
+          "Zuschuss von 10.000 € für die Veranstaltungsreihe 2015; Hinweis: in den zurückliegenden Jahren hat die Stadt jeweils einen Zuschuss von 5.000 € gewährt. Ein Ansatz in dieser Höhe ist bei der HhSt. 0.3320.7180 gebildet.",
+          "10. racesolution.de Sebastian Vorherr:",
+          "Zuschuss zur Durchführung des Rothenburger Halbmarathons und zweier weiterer Veranstaltungen in Höhe von 5.000 €; Hinweis: bei der HhSt. 0.5500.7170 ist hierfür ein Ansatz von 5.000 € eingeplant.",
+          "11. Verkehrsverein Rothenburg e.V.:",
+          "Zuschuss in Höhe von 2.500 € wie in den vergangenen Jahren; Hinweis: Mittel sind bei der HhSt. 0.7901.7099 eingeplant.",
+          "12. Blaues Kreuz Ortsverein Rothenburg e.V.:",
+          "Zuschuss wie in den vergangenen Jahren in Höhe von 1.000 €; Hinweis: Mittel sind bei der HhSt. 0.5400.7096 eingeplant.",
+          "13. Kleingartenverein Rothenburg o.d.T. e.V:",
+          "Barzuschuss in Höhe von 2.000 € für verschiedene Maßnahmen sowie zur Verfügung Stellung eines Spielgerätes aus dem Bestand der Stadt; Hinweis: hierfür sind noch keine Mittel eingeplant. Ob ein passender Drehteller im Bestand der Stadt ist, der nicht gebraucht wird, ist vom Stadtbauamt zu prüfen.",
+          "14. Bebenburger e.V. Historischer Verein:",
+          "Zuschuss in Höhe von 1.000 € zum Wiederaufbau des historischen Rohrturms; Hinweis: dem Zuschuss hat der Stadtrat bereits 2014 zugestimmt (VL-292/2014). Das Projekt wird erst 2015 begonnen somit der Zuschuss auch erst 2015 bei der Stadt kassenwirksam. Eine Zusage an den Verein ist bereits erfolgt. Haushaltsmittel sind bei der HhSt. 0.3650.7180 eingeplant.",
+          "15. Kath. Pfarramt St. Johannis:",
+          "Zuschuss zu verschiedenen Reparaturen im Kindergarten an der Erlbacher Straße mit Kosten von insgesamt 20.900 €; Hinweis: für die Behebung des Marderschadens wurde bereits mehrmals Anträge gestellt. Die bereitgestellten Mittel wurden aber nie abgerufen. Im Entwurf 2015 sind noch keine Mittel eingeplant. Die Verwaltung schlägt vor, zu den Gesamtkosten einen Zuschuss von 25% zu gewähren, max. 5.225 €.",
+          "16. Evang.-Luth. Verwaltungsstelle:",
+          "Zuschuss für das Erwachsenenbildungswerk Rothenburg; Hinweis: hierfür ist wie in den vergangenen Jahren bei der HhSt. 0.3501.7060 ein Betrag in Höhe von 760 € eingeplant.",
+          "17. Evang.-Luth. Pfarramt Hl. Geist:",
+          "Zuschuss zur Errichtung einer neuen Überdachung für zwei Sandkästen im Außenbereich. Die Kosten werden auf ca. 5.000 € geschätzt. Es wird vorgeschlagen, hierzu einen Zuschuss von 25% der Gesamtkosten, max. 1.250 € zu gewähren. Die Mittel wären bei der HhSt. 0.4641.7060 noch zu veranschlagen. Des Weiteren wird für die Nachrüstung von Schallschutzmaßnahmen eine finanzielle Unterstützung erbeten. Kosten hierfür sind nicht beziffert. Es wird vorgeschlagen, hierzu einen Beschluss nach Vorlage einer Kostenschätzung zu treffen.",
+          "18. Evang.-Luth. Pfarramt St. Jakob:",
+          "Zuschuss für kleinere Reparaturmaßnahmen in den Kindergärten und zur Sanierung von Fenstern und Gesimsen im Gemeindehaus Jakobsschule. Kosten zusammen ca. 70.000 €; hierfür sind ebenfalls noch keine Haushaltsmittel eingeplant. Es wird wie vor vorgeschlagen einen Zuschuss von 25% der Gesamtkosten, max. 17.500 € zu gewähren. Entsprechende Mittel wären bei der HhSt. 0.4641.7060 in Höhe von 2.500 € und bei der HhSt. 0.3650.7180 in Höhe von 15.000 € noch einzuplanen.",
+          "19. Verschiedene Träger der Kindertageseinrichtungen:",
+          "Zuschuss zur Finanzierung von Praktikantinnen/Praktikanten; mit Beschluss vom 15.12.11 hat der Stadtrat die Deckelung der Zuschüsse für Kindergartenpraktikantinnen auf jährlich 10.000 € beschlossen. Ein Ansatz in dieser Höhe ist im Entwurf bei der HhSt. 0.4641.7064 eingeplant. Die Verteilung erfolgt verwaltungsseitig.",
+          "20. Franken Knights FlagFootball:",
+          "Zuschuss zur Austragung der Deutschen Flag Indoor Meisterschaften 2015 in Rothenburg o.d.T. vom 14. bis 15.03.2015. Geschätzte Kosten ca. 3.800 €. Haushaltsmittel sind hierfür noch nicht eingeplant. Die Verwaltung schlägt einen Zuschuss in Höhe von 1.000 € vor. Der Ansatz bei der HhSt. 0.5500.7093 wäre um diesen Betrag zu erhöhen.",
+          "21. KMD Knörr:",
+          "Zuschuss zu verschiedenen kirchenmusikalischen Veranstaltungen wie in den Vorjahren. Insgesamt 7.400 €. Eingeplant sind 2.000 € bei der HhSt. 0.3320.7180 für Zuschuss Konzert nach Wahl, 900 € bei der HhSt. 0.7391.6317 für Adventschoräle und Orgelmusik und 4.500 € bei HhSt. 0.3320.7090 für Kirchenkonzerte.",
+          "22. Blaue Seiten S. 5-12:",
+          "In den blauen Seiten sind weitere Zuschüsse, Verrechnungen und Mitgliedsbeiträge genannt, die im Haushalt bereist im Ansätzen hinterlegt sind."
+        ],
+        "costs": [
+          "Soweit Änderungen in den Planansätzen des Entwurfes durch die heutige Beschlussfassung notwendig werden, müssen diese noch in den endgültigen Haushalt eingearbeitet werden."
+        ],
+        "decision": [
+          "Zu Punkt c der Vorlage:",
+          "Den Einzelanträge Ziffern 1-21 wird zugestimmt",
+          "Den sonstigen Zuschüssen und Verrechnungen in den blauen Seiten (Ziffer 22) wird zugestimmt."
+        ]
+      }
+    },
+    {
+      "number": "2.1",
+      "title": "Änderungen im Stellenplan 2015",
+      "reference": "VL-35/2015",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Personalamt",
+        "background": [
+          "Für den Stellenplan 2015 werden folgende Änderungen vorgeschlagen:",
+          "A) Beamte – Verlängerung einer befristeten Arbeitszeiterhöhung im Bereich:",
+          "UA VK Stelle Bemerkungen",
+          "0100 1,0 A 13 Zur Aufarbeitung von Prüfungsrückständen aus Rechnungsprüfung früheren Jahren ist die Arbeitszeit bis 31.12.2015 auf 100 % erhöht. Soweit dieses bis dahin nicht abgeschlossen sein sollte, wird vorsorglich der ku-Vermerk zur Verlängerung der befristeten Erhöhung von 0,75 auf 1,0 VK auf den 31.12.2016 geändert. Ab 01.01.2017 wieder 0,75 VK",
+          "B) Beschäftigte – Anhebung von bereits vorhandenen TVöD-Planstellen:",
+          "UA VK von nach Bemerkungen",
+          "7000 1,0 EG 5 EG 6 Facharbeiter (Elektriker) mit hochwertigen Kläranlage Arbeiten nach BTV Nr. 2 zum BMT-G II, durch externe Stellenbewertung festgestellt 7901 0,5 EG 5 EG 6 Durch neue Aufgabenverteilung Aufwertung Fremdenverkehr einer Stelle im RTS wg. Übernahme des Bereichs HKR – neue Stellenbewertung durchgeführt",
+          "C) Beschäftigte – Schaffung von neuen TVöD-Planstellen:",
+          "UA VK Stelle Bemerkungen neu TVöD",
+          "1122 0,5 EG 5 Erhöhung des VÜD-Innendienstes nach Stellenbe-Verkehrsüberwachung darfsberechnung von real plan wg. Verdopplung des Außendienstes",
+          "2100 0,23 EG 3 Abwicklung der Mittagsverpflegung im neuen Ganz-Grundschule tageszug in der Topplerschule ab SJ 2015/16 mit ca. 10 Wochenstunden",
+          "3111 1,0 EG 6 Projektstelle befristet für die Dauer von ca. 2 Jahren Stadtarchiv für die Einführung/Aufbau Bibliotheksdatenbank 7901 1,0 EG 8 Fachkraft für Online-Marketing/Soziale Medien im Fremdenverkehr RTS. Auf den KTA-Empfehlungsbeschluss diese Stelle zu schaffen vom 22.01.2015 (VL-15/2015) wird verwiesen.",
+          "Zudem wird vorgeschlagen für:",
+          "UA VK Stelle Bemerkungen",
+          "3201 1,0 BFD Anerkennung als Einsatzstelle im Bundesfreiwilli-Reichsstadtmuseum gendienst – muss beim Bundesamt für Familie und zivilgesellschaftliche Aufgaben beantragt werden",
+          "Es wird vorgeschlagen alle o.g. Änderungen in den Stellenplan 2015 aufzunehmen."
+        ],
+        "costs": [
+          "(A) Beamte UA 0100: Erhöhung brutto mtl. ca. 830 €; Mehraufwand ca. 1.220 € (B) Beschäftigte UA 7000: Erhöhung brutto mtl. ca. 105 €; AG-Mehraufwand ca. 135 € (B) Beschäftigte UA 7901: Erhöhung brutto mtl. ca. 110 €; AG-Mehraufwand ca. 140 € (C) Beschäftigte UA 1122: Brutto mtl. ca. 1.200 €; AG-Aufwand ca. 1.550 € (C) Beschäftigte UA 2100: Brutto mtl. ca. 570 €; AG-Aufwand ca. 730 € (C) Beschäftigte UA 3111: Brutto mtl. ca. 2.500 €; AG-Aufwand ca. 3.200 € (C) Beschäftigte UA 7901: Brutto mtl. ca. 2.800 €; AG-Aufwand ca. 3.600 € (C) BFD UA 3201: Im Wesentlichen kostenneutral, da vom Bafza gefördert"
+        ],
+        "decision": [
+          "In den Stellenplan 2015 werden folgende Änderungen aufgenommen:",
+          "1. Verlängerung der befristeten Erhöhung der Arbeitszeit einer A 13-Stelle im UA 0100 Beamte von Teilzeit 75 % auf 100 % bis 31.12.2016 zur Aufarbeitung von Prüfungsrückständen aus früheren Jahren. Ab 01.01.2017 wieder umzuwandeln auf 75 % einer VK.",
+          "2. Anhebung einer Vollzeitplanstelle im UA 7000 Beschäftige von EG 5 nach EG 6 TVöD",
+          "3. Anhebung einer 0,5 Planstelle im UA 7901 Beschäftigte von EG 5 nach EG 6 TVöD",
+          "4. Schaffung einer zusätzlichen 0,5 Planstelle EG 5 TVöD im UA 1122 Beschäftigte",
+          "5. Schaffung einer zusätzlichen 0,23 Planstelle EG 3 TVöD im UA 2100 Beschäftigte",
+          "6. Schaffung einer zusätzlichen Vollzeitstelle EG 6 TVöD im UA 3111 Beschäftigte befristet für die Dauer des Projekts Einführung/Aufbau Bibliotheksdatenbank",
+          "7. Schaffung einer zusätzlichen Vollzeitstelle EG 8 TVöD im UA 7901 Beschäftigte",
+          "8. Der Anerkennung des Reichsstadtmuseums als Einsatzstelle im Bundesfreiwilligendienst wird zugestimmt. Ein entsprechender Antrag ist beim Bundesamt für Familie und zivilgesellschaftliche Aufgaben zu stellen."
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "title": "Mitgliedschaft Förderverein der Ehemaligen und Freunde des Reichsstadt-Gymnasiums e. V Rothenburg ob der Tauber",
+      "reference": "VL-37/2015",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "I/1b Vorzimmer OB und RR",
+        "background": [
+          "Mit dem beigefügten Schreiben beantragt der Verein der Ehemaligen und Freunde des Reichsstadt-Gymnasiums e.V. den Beitritt der Stadt Rothenburg ob der Tauber zum Verein.",
+          "Der Wunsch des Vereins, die Stadt als Mitglied zu gewinnen ist nachvollziehbar. Dennoch empfiehlt die Verwaltung dem Antrag angesichts der Vielzahl von Vereinen in Rothenburg ob der Tauber nicht beizutreten. Unabhängig von der Mitgliedschaft im Förderverein unterstützt die Stadt Rothenburg ob der Tauber das Reichsstadt-Gymnasium, wie auch alle anderen Schulen als wichtige Bildungseinrichtungen im Rahmen ihrer Möglichkeiten."
+        ],
+        "costs": [
+          "Keine Auswirkungen"
+        ],
+        "decision": [
+          "Die Stadt Rothenburg ob der Tauber tritt dem Förderverein der Ehemaligen und Freunde des Reichsstadt-Gymnasiums e. V. Rothenburg ob der Tauber nicht bei."
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "5",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

@@ -1,0 +1,363 @@
+{
+  "meeting": {
+    "committee": "council",
+    "date": "2014-02-27",
+    "time": "19:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2014-02-20",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Haushaltsüberschreitungen 2013",
+      "reference": "VL-39/2014",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Die vorläufige Jahresrechnung der Stadt und der Hospitalstiftung z.Hl. Geist weist bei folgenden Ausgabehaushaltsstellen noch über- und außerplanmäßige Ausgaben aus, deren Genehmigung in den Zuständigkeitsbereich des Hauptausschusses bzw. Stadtrates fällt.",
+          "Stadt:",
+          "HhSt. 0.0301.6554 18.361,54 € (überörtliche Prüfung durch BKPV)",
+          "HhSt. 0.1300.5510 13.230,00 € (Unfallschaden eines Feuerwehrfahrzeuges) HhSt. 0.3320.6319 21.078,22 € (Märchenzauber, Frühlingserwachen)",
+          "HhSt. 0.8552.6320 9.408,36 € (Betriebsaufwand für den Ruheforst)",
+          "HhSt. 0.8765.5300 13.295,24 € (Hauptprüfung Industriestammgleis)",
+          "HhSt. 0.8801.6620 6.726,75 € (Wohnungsräumungen)",
+          "HHSt. 0.9000.8100 196.853,00 € (Gewerbesteuerumlage)",
+          "HhSt. 1.3521.9400 16.310,49 € (Brandschutz Stadtbücherei)",
+          "HhSt. 1.6335.9401 33.118,68 € (Buswartehäuschen am Herterichweg)",
+          "HhSt. 1.7620.9400 16.195,34 € (Ing.Kosten für Mehrzweckhalle)",
+          "HhSt. 1.7910.9329 10.509,47 € (Grunderwerb von der Hosp.Stiftung)",
+          "Summe 355.087,09 € (Vergleich 2012: 359.398,24 €)",
+          "Zur Begründung der einzelnen Überschreitungen wird auf die beiliegenden Anträge der Wirtschafter verwiesen.",
+          "Von den Mehrausgaben konnten 145.528,36 € durch Einsparungen an andere Stelle gedeckt werden. 26.525,24 € wurden durch Erstattungen Dritter gedeckt. Der Rest in Höhe von 183.033,49 € wurde durch Mehreinnahmen abgedeckt. Berücksichtigt man, dass die Mehrausgaben bei der Gewerbesteuerumlage durch höhere Gewerbesteuereinnahmen bedingt sind, bewegt sich die Gesamthöhe der Ansatzüberschreitungen im Rahmen der letzten Jahre.",
+          "Hospitalstiftung z.Hl. Geist:",
+          "Deckungsring 040 5.995,11 € (Personalausgaben Forst)",
+          "HhSt. 0.8801.5000 12.394,73 € (Gebäudeunterhalt Mietwohnungen)",
+          "Summe 18.389,84 € (Vergleich 2012: 0,00 €)"
+        ],
+        "costs": [
+          "Deckung der über- und außerplanmäßigen Ausgaben war jeweils gewährleistet."
+        ],
+        "decision": [
+          "Der Stadtrat genehmigt die über- und außerplanmäßigen Ausgaben bei folgenden Haushaltsstellen:",
+          "Stadt:",
+          "0.0301.6554 in Höhe von 18.361,54 € / 0.1300.5510 in Höhe von 13.230 € / 0.3320.6319 in Höhe von 21.078,22 € / 0.8552.6320 in Höhe von 9.408,36 € / 0.8765.5300 in Höhe von 13.295,24 € / 0.8801.6620 in Höhe von 6.726,75 € / 0.9000.8100 in Höhe von 196.853 € / 1.3521.9400 in Höhe von 16.310,49 € / 1.6335.9401 in Höhe von 33.118,68 € / 1.7620.9400 in Höhe von 16.195,34 € / 1.7910.9329 in Höhe von 10.509,47 €.",
+          "Hospitalstiftung z.Hl. Geist:",
+          "Deckungsring 040 in Höhe von 5.995,11 EUR / 0.8801.5000 in Höhe von 12.394,73 EUR."
+        ]
+      }
+    },
+    {
+      "number": "2",
+      "title": "Haushaltsverabschiedung 2014",
+      "reference": "VL-54/2014",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Die Haushaltsplanentwürfe der Stadt Rothenburg ob der Tauber, der Hospitalstiftung z.Hl. Geist und der weiteren von der Stadt verwalteten rechtsfähigen Stiftungen für das Jahr 2014 wurden in den Sitzungen am 23.01. und 06.02.2014 vom Stadtrat beraten. Die erste und zweite Fortschreibung sowie die Änderungen, die sich im Rahmen der Beratungen ergeben haben bzw. beschlossen wurden, sind in den endgültigen Haushaltsplanentwurf eingearbeitet.",
+          "Nachfolgend die Haushaltssatzung der Stadt Rothenburg ob der Tauber, der Hospitalstiftung z.Hl. Geist und der weiteren rechtsfähigen Stiftungen für das Haushaltsjahr 2014:",
+          "1. Haushaltssatzung der Stadt Rothenburg ob der Tauber",
+          "Der Stadtrat erlässt folgende Haushaltssatzung der Stadt Rothenburg ob der Tauber unter Zustimmung zu den Haushaltsvollzugsvorschriften für das Haushaltsjahr 2014:",
+          "Haushaltssatzung der Stadt Rothenburg ob der Tauber (Landkreis Ansbach) für das Haushaltsjahr 2014",
+          "Auf Grund der Art. 63 ff. der Gemeindeordnung für den Freistaat Bayern (GO) erlässt die Stadt Rothenburg ob der Tauber folgende Haushaltssatzung:",
+          "§ 1",
+          "Der als Anlage beigefügte Haushaltsplan für das Haushaltsjahr 2014 wird hiermit festgesetzt; er schließt",
+          "im Verwaltungshaushalt in den Einnahmen und Ausgaben mit 31.572.353 EUR",
+          "und im Vermögenshaushalt in den Einnahmen und Ausgaben mit 11.976.386 EUR ab.",
+          "§ 2",
+          "Der Gesamtbetrag der Kreditaufnahme für Investitionen und Investitionsförderungsmaßnahmen wird auf 5.618.720 EUR festgesetzt.",
+          "§ 3",
+          "Verpflichtungsermächtigungen im Vermögenshaushalt werden nicht festgesetzt.",
+          "§ 4",
+          "Die Steuersätze (Hebesätze) für nachstehende Gemeindesteuern werden wie folgt festgesetzt:",
+          "1. Grundsteuern",
+          "a) für die land- und forstwirtschaftlichen Betriebe (A) 340 v.H.",
+          "b) für die übrigen Grundstücke (B) 350 v.H.",
+          "2. Gewerbesteuer 380 v.H.",
+          "§ 5",
+          "Der Höchstbetrag der Kassenkredite zur rechtzeitigen Leistung von Ausgaben nach dem Haushaltsplan wird auf 750.000 EUR festgesetzt.",
+          "§ 6",
+          "Diese Haushaltssatzung tritt am 01. Januar 2014 in Kraft.",
+          "Rothenburg ob der Tauber,",
+          "Stadt Rothenburg ob der Tauber",
+          "Hartl",
+          "Oberbürgermeister",
+          "2. Finanzplan der Stadt Rothenburg ob der Tauber (Art. 70 GO, § 24 KommHV)",
+          "Der Finanzplan der Stadt Rothenburg ob der Tauber und der diesem zu Grunde liegende Investitionsplan für die Jahre 2013 bis 2017 wird mit folgenden Abschlusssummen genehmigt:",
+          "2013 13.727.752 EUR",
+          "2014 11.976.386 EUR",
+          "2015 13.558.127 EUR",
+          "2016 8.940.562 EUR",
+          "2017 3.560.520 EUR.",
+          "3. Haushaltssatzung der Hospitalstiftung z.Hl. Geist Rothenburg ob der Tauber und der weiteren von der Stadt verwalteten rechtsfähigen Stiftungen:",
+          "Haushaltssatzung für die von der Stadt Rothenburg ob der Tauber verwalteten rechtsfähigen Stiftungen für das Haushaltsjahr 2014",
+          "Auf Grund des Art. 20 Abs. 3 des Bayer. Stiftungsgesetzes (BayStG) in Verbindung mit Art. 63 ff. der Bayer. Gemeindeordnung (GO) erlässt die Stadt Rothenburg ob der Tauber folgende Haushaltssatzung:",
+          "§ 1",
+          "Die als Anlage beigefügten Haushaltspläne für das Haushaltsjahr 2014 werde hiermit festgesetzt; sie schließen",
+          "in den Einnahmen und Ausgaben",
+          "im Verwaltungshaushalt für die",
+          "Hospitalstiftung zum Hl. Geist 639.077 EUR Allgemeine Unterrichtsstiftung 1.200 EUR Allgemeine Wohlfahrtsstiftung 1.650 EUR Dorndorff- und von Winterbachstiftung 5.800 EUR.",
+          "und im Vermögenshaushalt für die",
+          "Hospitalstiftung zum Hl. Geist 217.017 EUR Allgemeine Unterrichtsstiftung 200 EUR Allgemeine Wohlfahrtsstiftung 550 EUR Dorndorff- und von Winterbachstiftung 2.570 EUR.",
+          "§ 2",
+          "Kreditaufnahmen für Investitionen und Investitionsförderungsmaßnahmen der Vermögenshaushalte der Stiftungen werden nicht festgesetzt.",
+          "§ 3",
+          "Verpflichtungsermächtigungen im Vermögenshaushalt der Stiftungen werden nicht festgesetzt.",
+          "§ 4",
+          "Der Höchstbetrag der Kassenkredite zur rechtzeigen Leistung von Ausgaben nach dem Haushaltsplan der Hospitalstiftung zum Hl. Geist wird auf 75.000 EUR festgesetzt.",
+          "§ 5",
+          "Für den Vollzug der Haushaltspläne der Stiftungen gelten die Geschäftsordnung des Stadtrates und die Vollzugsvorschriften zum Haushalt der Stadt Rothenburg ob der Tauber sinngemäß.",
+          "§ 6",
+          "Diese Haushaltssatzung tritt am 01. Januar 2014 in Kraft.",
+          "Rothenburg ob der Tauber,",
+          "Stadt Rothenburg ob der Tauber",
+          "Hartl",
+          "Oberbürgermeister",
+          "4 Finanzplan der Hospitalstiftung zum Hl. Geist Rothenburg ob der Tauber (Art. 70 GO, § 24 KommHV)",
+          "Der Finanzplan der Hospitalstiftung und der diesem zu Grunde liegende Investitionsplan für die Jahre 2013 bis 2017 wird mit folgenden Abschlusssummen genehmigt:",
+          "2013 1.192.689 EUR",
+          "2014 217.017 EUR",
+          "2015 2.210.000 EUR",
+          "2016 1.710.000 EUR",
+          "2017 220.000 EUR."
+        ],
+        "costs": [
+          "Entfällt."
+        ],
+        "decision": [
+          "Zu 1: Der Stadtrat stimmt der Haushaltssatzung, dem Haushaltsplan und den Haushaltsvollzugsvorschriften der Stadt Rothenburg ob der Tauber für das Haushaltsjahr 2014 zu.",
+          "Zu 2: Der Stadtrat stimmt dem Finanz- und Investitionsplan der Stadt Rothenburg ob der Tauber für die Finanzplanungsjahre 2013 bis 2017 zu.",
+          "Zu 3: Der Stadtrat stimmt der Haushaltssatzung und den Haushaltsplänen für die Hospitalstiftung zum Hl. Geist Rothenburg ob der Tauber und der übrigen von der Stadt Rothenburg ob der Tauber verwalteten rechtsfähigen Stiftungen für das Haushaltsjahr 2014 zu.",
+          "Zu 4: Der Stadtrat stimmt dem Finanz- und Investitionsplan der Hospitalstiftung zum Hl. Geist Rothenburg ob der Tauber für die Finanzplanungsjahre 2013 bis 2017 zu."
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "title": "Erhöhung der Fundtierpauschale und Spende für den Tierschutzverein Crailsheim-Tierheim e.V.",
+      "reference": "VL-42/2014",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Einwohnermelde- und Ordnungsamt",
+        "background": [
+          "Die Gemeinden sind nach §§ 90a, 967 BGB i. V. m. §§ 2 und 5 Fundverordnung verpflichtet, Fundtiere entgegenzunehmen und zu verwahren. Kann die Gemeinde den Anforderungen an die Unterbringung und Betreuung nach dem Tierschutzgesetz nicht entsprechen, hat sie die Tiere einer geeigneten Person oder Stelle zu übergeben und die erforderlichen Aufwendungen zu tragen. Hierfür kann eine Pauschalvereinbarung geschlossen werden. Aufgrund von Kapazitätsengpässen des Tierheims in Rothenburg, hat die Stadt Rothenburg im Mai 2007 einen Vertrag mit dem Tierschutzverein Crailsheim-Tierheim e.V. über die Übernahme von Fundtieren geschlossen. Für die Übernahme wurde damals eine jährliche Pauschale von 0,30 € pro Einwohner vereinbart, mit der sämtliche Erstattungspflichten der Gemeinde abgegolten sind. Am 22.07.2010 wurde diese Pauschale auf Antrag des Tierheims Crailsheim auf 0,40 € pro Einwohner erhöht. Damit wäre im Jahr 2014 ein Betrag von 4.356,80 € (10.892 Einwohner, Stand 30.06.2013 x 0,40 €) fällig. In der Zeit vor dem Vertrag mit dem Tierschutzverein Crailsheim, fielen für die Abnahme der Fundtiere durch den Tierschutzverein Rothenburg folgende Kosten an: Jahr 2007 – 9.743,86 Euro.; Jahr 2006 – 7.122,52 Euro; Jahr 2005 bis 2002 – pro Jahr 7.185,09 Euro.",
+          "1. Mit Schreiben vom 30.12.2013 beantragt der Tierschutzverein Crailsheim e.V. ab dem 01.01.2014 die Fundtierpauschale pro Einwohner auf 0,80 € zu erhöhen. Diese Erhöhung ist auf den Anstieg der Fund- und Abgabetiere, die längere Aufenthaltsdauer, gestiegene Tierarztkosten und höhere Personal-, Energie- und sonstige Kosten zurückzuführen. Dies würde den zu erstattenden Betrag pro Jahr auf 8.713,60 € (10.982 x 0,80) anheben. Nach Rücksprache mit dem Tierschutzverein Crailsheim e.V. wurde ein neuer Antrag (Schreiben vom 28.01.2014) gestellt. Rückwirkend ab dem 01.01.2014 wird eine Pauschale pro Einwohner in Höhe von 0,60 € beantragt. Ab dem 01.01.2016 soll sich diese Pauschale pro Einwohner dann auf 0,80 € erhöhen. Der Verein verzichtet künftig auf einen Zuschuss der Tierarztkosten in Form einer Spende für die Fundtiere. Dies würde dann, nach den aktuellen Einwohnerzahlen vom 30.06.2013 (10.892), im Jahr 2014 und 2015 einem zu erstattenden Betrag von 6.535,20 Euro entsprechen. Im Jahr 2016 ergibt sich dann ein zu erstattender Betrag von ca. 8.713,60 Euro (10.892 x 0,80). Eine Fundtierpauschale in dieser Höhe liegt im Bereich der Empfehlung des baden-württembergischen Gemeindetages. Von Seiten des bayerischen Gemeindetages liegt derzeit noch keine Empfehlung einer Fundtierpauschale vor.",
+          "Städte in der Größenordnung wie Rothenburg ob der Tauber zahlen ähnliche Pauschalbeträge an Tierheime für die Versorgung ihrer Fundtiere. Seitens der Verwaltung wird vorgeschlagen, die vertraglich vereinbarte Pauschale für die Jahre 2014 und 2015 auf 0,60 € pro Einwohner zu erhöhen und ab dem 01.01.2016 eine Pauschale von 0,80 € pro Einwohner zu gewähren.",
+          "2. Mit dem Schreiben vom 28.01.2014 übersandte das Tierheim Crailsheim auch eine Aufstellung über Tierarztkosten und Quarantänekosten für Fundtiere aus der Stadt Rothenburg im Jahr 2013 in Höhe von 2.533,35 Euro mit der Bitte, einen Teil des Betrages im Rahmen einer Spende zu übernehmen. Bereits im Jahr 2010 erfolgte eine einmalige Spende der Stadt Rothenburg ob der Tauber i. H. v. 25% der Tierarztkosten aus dem Jahr 2009. Durch die oben aufgeführte Änderung der Vereinbarung mit dem Tierschutzverein Crailsheim – Tierheim e.V. wird diese Spende künftig nicht mehr ausgezahlt. Die Verwaltung befürwortet somit die einmalige Spende für die Tierarztkosten und Quarantänekosten des Jahres 2013 und schlägt vor, dem Tierheim Crailsheim für 2013 einen Betrag von 633,34 Euro (2.533,35 € x 25%) zu erstatten."
+        ],
+        "costs": [
+          "Zu 1. 1.572,45 Euro Mehrausgaben ab dem Jahr 2014; 3.750,85 Euro Mehrausgaben ab dem Jahr 2016 im Vergleich zum Jahr 2013",
+          "Zu 2. 633,34 Euro",
+          "Bei Haushaltsstelle 0.1146.7090 stehen 5.500 Euro zur Verfügung. Es werden voraussichtlich 7.700 Euro benötigt. Die Deckung erfolgt durch Einsparungen im Deckungsring 10."
+        ],
+        "decision": [
+          "1. Der Stadtrat beschließt, die Fundtierpauschale auf 0,60 € pro Einwohner rückwirkend ab dem 01.01.2014 bis 31.12.2015 und auf 0,80 € ab dem 01.01.2016 anzuheben.",
+          "2. Der Stadtrat beschließt, den Tierschutzverein Crailsheim – Tierheim e.V. mit einer Spende von 633,34 € zu unterstützen."
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Parkregelung Untere Schmiedgasse",
+      "reference": "VL-34/2014",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Straßenverkehrsamt",
+        "background": [
+          "Nachdem am 12.11.2012 beim Straßenverkehrsamt ein schriftlicher Antrag mit Unterschriftenliste von insgesamt 25 Geschäftsinhabern bezüglich der zukünftigen Parkregelung in der Unteren Schmiedgasse einging, wurde in der Stadtratssitzung am 29.11.2012 der versuchsweise Wegfall der insgesamt 12 Parkplätze beschlossen. Die vorhandenen Verkehrszeichen und Markierungen wurden daraufhin entfernt.",
+          "Nachdem das Versuchsjahr mittlerweile zu Ende ist, wurde mit Schreiben vom 13.01.2014 allen unmittelbar betroffenen Anwohnern und Gewerbetreibenden in der Unteren Schmiedgasse die Möglichkeit gegeben, die gemachten Erfahrungen zu schildern und mitzuteilen, ob aus ihrer Sicht die momentane Situation beibehalten, oder, wie im Parkraumkonzept vorgesehen, eine Bewirtschaftung in der Zeit von 09.00 Uhr bis 18.00 Uhr erfolgen soll. Beim Straßenverkehrsamt gingen daraufhin insgesamt 22 Stellungnahmen ein, wobei sich 14 für die Beibehaltung der jetzigen Regelung und 8 dagegen aussprachen. Weiterhin wurde eine Unterschriftenliste mit insgesamt 42 Unterschriften angrenzender Anwohner eingereicht, welche um die Ausweisung von Parkflächen bitten.",
+          "Aus Sicht des Straßenverkehrsamtes sollte die momentane Regelung beibehalten werden. Mit Umsetzung des Parkraumkonzeptes im Mai erhöht sich die Anzahl der Anwohnerparkplätze von ca. 320 auf insgesamt 560 Stellplätze. In der Nähe der Unteren Schmiedgasse werden z. B. in der Burggasse, Wenggasse, Neugasse, Alter Stadtraben, Hofbronnengasse und an der Eich reine Bewohnerparkplätze (0-24 Uhr) ausgewiesen. Nach Umsetzung des Parkraumkonzeptes wird die Situation beobachtet. Eventuelle Änderungen sollten dann nur im Rahmen des Gesamtkonzeptes erfolgen."
+        ],
+        "costs": [],
+        "decision": [
+          "Die momentane Regelung ohne ausgewiesene Parkplätze in der Unteren Schmiedgasse wird beibehalten. Änderungen werden nur im Rahmen des Gesamtkonzeptes durchgeführt."
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "title": "Jahresausklang im Lichthof",
+      "reference": "VL-20/2014 1. Ergänzung",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Gewerbeamt",
+        "background": [
+          "Seit 2010 wurde nach dem offiziellen Ende des Reiterlesmarktes in der Zeit vom",
+          "1. Weihnachtsfeiertag bis einschließlich Heilig-Drei-König im Lichthof zunächst ein Glühweinverkauf zugelassen.",
+          "Ab 2011 wurde das Angebot um einen weiteren zugelassenen Bewerber durch einen Imbissstand erweitert. Von Beginn an war die Verkaufszeit auf den Zeitraum von 16 – 19 Uhr begrenzt. Der Betreiber des Imbissstandes beantragte nun eine Verlängerung der täglichen Verkaufszeiten, während der Beschicker des Glühweinstandes die bisherigen Zeiten beibehalten möchte. Mündlich teilte Letzterer mit, dass unter anderen Konditionen seine weitere Teilnahme mit Ausschank des Weißen Frankenglühweins eher unrealistisch sei. Im KTA vom 03.02.2014 wurde einstimmig für die Beibehaltung der bisherigen Reglung votiert."
+        ],
+        "costs": [
+          "Keine"
+        ],
+        "decision": [
+          "Der Stadtrat beschließt, die Öffnungszeiten der Verkaufsbuden während des „Jahresausklang im Lichthof“, täglich von 16 – 19 Uhr, beizubehalten."
+        ]
+      }
+    },
+    {
+      "number": "6",
+      "title": "Gestaltung der Budenvordächer auf dem Weihnachtsmarkt",
+      "reference": "VL-53/2014",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Gewerbeamt",
+        "background": [
+          "Auf der Nachbesprechung zum Rothenburger Reiterlesmarkt am 20.02.2013 unter Vorsitz von BM Kurt Förster mit Beschickern und Verwaltungsmitarbeitern wurde vereinbart, für die Saison 2013 eine Musterbude mit einer Vordachkonstruktion aufzubauen.",
+          "Hintergrund: aus den Reihen der Teilnehmer/innen wurde immer wieder die offene Pultdachkonstruktion der städtischen Buden kritisiert, weil sowohl die Auslagen als auch die Kunden/ innen bei entsprechender, jahrestypischer Witterung ungeschützt Wind und Wetter ausgesetzt seien. Aus diesem Grund sind etliche, individuelle Hilfskonstruktionen an einigen Ständen angebracht worden. Diese unterschiedlichen, provisorischen Notlösungen genügen den Ansprüchen an das einheitliche Gesamterscheinungsbild des Rothenburger Reiterlesmarkt nicht. Punktuelle Recherchen in anderen Städten ergaben, dass Vordachkonstruktionen zum bewehrten Schutz von Kundschaft und Waren schon immer üblich sind. (Auch in Rothenburg gab es in früheren Zeiten ein Vordach, auf dessen ehemalige Balkenkonstruktion nun zurückgegriffen und teilweise weiterverwendet werden kann).",
+          "Nach einer groben Farb-Vorauswahl im KTA wird ein roter Farbton präferiert. Die handelsüblichen Abdeckplanen der erforderlichen Qualität werden in einem übersichtlichen Farbspektrum angeboten.",
+          "Resümee:",
+          "Unter folgenden Prämissen sind Vordächer unerlässlich:",
+          "– Beibehalten der Pultdachbuden",
+          "o (extreme Alternative: giebelständige Buden komplett neu anschaffen; nach grober Schätzung: 450 000.-€)",
+          "– Erhöhung der Aufenthaltsqualität für Kunden und Besucher des Marktes.",
+          "– Serviceleistung für teilnehmende Budenmieter und deren Personal.",
+          "– Verbesserter Schutz der Auslagen.",
+          "– Permanentes, durchgängiges, äußere Erscheinungsbild des Marktes (Ausnahme: Lichthof).",
+          "– Keine mehr oder minder störenden individuellen Notlösungen.",
+          "Fakten:",
+          "– Benötigte Gesamtlänge bei jeweils 4,00 m Tiefe für alle Buden mit Pultdach: 285 m",
+          "– Ein Anbieter konnte drei passende Angebote unterbreiten und bemustern. Durch eine Sammelbestellung der Stadt würde ein Nachlass von etwa 30 % gewährt. Kosten bei Sammelbestellung, konfektioniert, netto ab Werk:",
+          "– Plane Nr.1, rotbraun, ähnlich RAL 3011: ca. 9200.-€",
+          "– Plane Nr. 2,karminrot, ähnlich RAL 3002: ca. 9200.-€",
+          "– Plane Nr. 3, tomatenrot, ähnlich RAL 3013:ca.13340.-€.",
+          "– Meinungsbild der Beschicker: eindeutige Mehrheit f ü r Vordach in gedecktem rot. Gewünscht wird eine Abschlussgirlande ggf. mit Lichterkette.",
+          "Bei den Planen Mustern handelt es sich um PVC beschichtetes Polyesterträgergewebe, nach DIN 4102 B1 schwerentflammbar in matt bis glänzend lackierter Oberfläche in folgenden rot Tönen:",
+          "1. „Seidenmatt“ rotbraun, ähnlich RAL 3011",
+          "2. „Glänzend“ karminrot, ähnlich RAL 3002 ( = Musterbude Reiterlesmarkt 2013 vor Rathaus).",
+          "3. „Seidenmatt“ tomatenrot, ähnlich RAL 3013",
+          "Alternativ:",
+          "Es wurde alternativ die Verwendung von Markisenstoff angeregt.",
+          "Bei den Textil Mustern handelt es sich um Trevira CS Markisenstoff, auch diese schwer entflammbar.",
+          "1. AZI 41 („Tomatenrot“, ähnlich RAL 3013)",
+          "2. AZI 41 („Braun rot“, ähnlich RAL 3011)",
+          "Problem:",
+          "Die Markisenstoffe werden ursprünglich als Sonnenschutz eingesetzt und sind in der Regel nur für die freihängende, „ luftige “ Verwendung geeignet. Sie halten nur bedingt Feuchtigkeit auf Dauer zuverlässig ab. Trevira Material ist gegen Stockflecken anfällig. Optional wäre zweiteilige Konstruktion bzw. Oberfläche mit PVC - Plane auf vorhandenem Budendach einerseits und Trevira Markisenstoff im Sichtbereich des geplanten Vordaches andererseits denkbar. Ob und inwieweit bei dieser zweiteiligen Lösung im Vergleich zur einteiligen Plane der gesamte Mehraufwand (Auf- und Abbau, Trocknung, Lagerung) zum „optischen Mehrwert“ steht, lässt sich nur schwer einschätzen."
+        ],
+        "costs": [
+          "Die Planen kosten bei Sammelbestellung netto ab Werk:",
+          "1. rotbraun, ähnlich RAL 3011: ca. 9200.-€",
+          "2. karminrot, ähnlich RAL 3002: ca. 9200.-€",
+          "3. tomatenrot, ähnlich RAL 3013:ca.13340.-€.",
+          "Die Kosten für die Unterkonstruktion der Vordächer der städt. Buden: 2000.-€",
+          "Auf der Haushaltsstelle 1.7391.9350 (Erwerb von beweglichen Sachen des Anlagevermögens) sind für oben genannte Unterkonstruktion sowie Planen 17000.-€ eingestellt."
+        ],
+        "decision": [
+          "1. Der Stadtrat beschließt die verbindliche Montage der Vordachkonstruktion nach Bauplan des Stadtbauamtes innerhalb zweier Jahre. Die passenden, einheitlichen Planen (Plane wie unter 1. genannt in rotbraun, ähnlich RAL 3011) werden über die Stadt, Büro für Messen und Märkte, bezogen. Die Planen Kosten für private Budenbesitzer werden direkt weitergegeben, die der gemieteten städtischen Buden über die angepasste Leihgebühr verrechnet.",
+          "2. Den Beschickern im Lichthof wird freigestellt, ob sie die oben genannte Vordachkonstruktion anbringen. Andere Konstruktionen werden jedoch nicht erlaubt."
+        ]
+      }
+    },
+    {
+      "number": "7",
+      "title": "Stadt, Spitalhof 8, Reichsstadthalle, Rothenburg ob der Tauber - Erneuerung der Beleuchtung",
+      "reference": "VL-319/2013 2. Ergänzung",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Technik",
+        "background": [
+          "Die Beleuchtung in der Reichsstadthalle ist zu erneuern. Bei der Ortsbesichtigung durch den Bauausschuss im Oktober 2013 wurden verschiedene Leuchtenmodelle mit unterschiedlichen Leuchtmitteln mit Darstellung des jeweiligen Verbrauchs, der notwendigen Anzahl der Beleuchtungskörper und der Kosten vorgestellt.",
+          "Von den sieben zur Anschauung installierten Beleuchtungskörpern konnte keiner hundertprozentig überzeugen.",
+          "Das Gremium entschied sich für warmweißes Licht und favorisierte eine würfelförmige Leuchte. Es sollten aber noch andere Hersteller angefragt und andere Modelle zur Auswahl gezeigt werden. Der Scheunencharakter der Reichsstadthalle soll erhalten bleiben und für die Aufhellung der Decke könnten sich die Bauausschussmitglieder auch Alternativlösungen vorstellen, sodass die Lampen nicht zwangsläufig auch nach oben strahlen müssen.",
+          "Vor Ort werden nun nochmal würfelförmige Leuchten und als Alternativlösung ein großer runder Beleuchtungskörper (Ringleuchte)gezeigt."
+        ],
+        "costs": [
+          "Die Kosten der Beleuchtungskörper einschl. Installation betragen: für die Würfelleuchten EUR 97.980,32 für die Ringleuchten EUR 144.188,61 Mittel stehen zur Verfügung."
+        ],
+        "decision": [
+          "Für die Beleuchtung der Reichsstadthalle sind Lampen des Herstellers ……………………….Typ ……………. zu installieren."
+        ]
+      }
+    },
+    {
+      "number": "8",
+      "title": "Reichsstadthalle, Spitalhof 8, Rothenburg ob der Tauber - Elektro- und Fernmeldetechnik/Sicherheitsbeleuchtung",
+      "reference": "MI-19/2014",
+      "proposal": {
+        "kind": "Mitteilungsvorlage",
+        "department": "Hochbau-Technik",
+        "background": [
+          "Die Fa. Kaas GmbH, Ansbach, hat mit Zuschlagsschreiben vom 07.10.2013 den Auftrag zur Ausführung der o.g. Arbeiten mit einer Auftragssumme von EUR 36.243,52 erhalten.",
+          "Da eine Bestandsdokumentation über die vorhandenen Anlagen nicht mehr vorhanden war, stellte sich erst während der Installationsarbeiten heraus, dass umfangreiche zusätzliche Leistungen für die Sicherheitsbeleuchtung erforderlich sind. Die Sicherheitsbeleuchtung wurde Anfang der 70er Jahre, auch nach den damals geltenden Normen, nicht fachgerecht ausgeführt. Die einzelnen Stromkreise und Beleuchtungstableaus werden nicht überwacht. Unter Anderem sind zusätzlich 15 Überwachungsmodule für die Unterverteilungen, 5 Unterzentralen und 35 Sicherheitsleuchten jeweils mit entsprechender Verkabelung erforderlich. Außerdem muss für die Sicherheits- und Rettungszeichenleuchten nachträglich die Verkabelung mit Funktionserhalt installiert werden. Die beauftragte Firma Kaas hat für die zusätzlichen Arbeiten am 21.01.2014 ein Nachtragsangebot vorgelegt. Das Angebot schließt mit EUR 25.629,87.",
+          "Der Fa. Kaas, Ansbach wurde der Auftrag zur Ausführung der Arbeiten auf der Grundlage des Nachtragsangebotes vom 21.01.2014 mit einer Auftragssumme von EUR 25.629,87 erteilt."
+        ],
+        "costs": [
+          "Im Haushalt 2013 stehen Mittel in Höhe von EUR 50.000,-- zur Verfügung, für 2014 sind zusätzlich EUR 13.000,-- eingeplant."
+        ],
+        "decision": []
+      }
+    },
+    {
+      "number": "9",
+      "title": "Generalsanierung und Erweiterung der Luitpold-Grundschule Rothenburg o.d.T., Topplerschulhaus, Topplerweg 15, Rothenburg ob der Tauber - Festlegung der Farbgestaltung der Fassaden",
+      "reference": "MI-22/2014",
+      "proposal": {
+        "kind": "Mitteilungsvorlage",
+        "department": "Hochbau-Technik",
+        "background": [
+          "Vom beauftragten Architekturbüro und der Verwaltung wurden Farbvorschläge erarbeitet. Diese wurden am 19.02.2014 der Schulleitung, Mitgliedern des Lehrerkollegiums, des Elternbeirates, des Förderkreises Luitpold- und Topplerschule e.V., des Vereins Alt Rothenburg e.V. und Vertretern der Stadtratsfraktionen vorgestellt. Nach reger Diskussion wurde mehrheitlich der Verwaltungsvorschlag akzeptiert. Der Altbau soll eierschalenfarbig gestrichen werden. Der Neubau erhält eine Plattenverkleidung. Der eingeschossige Gebäudeteil in dunklem Grau, der zweigeschossige in beigegrau. Die Fenster sollen teilweise in hellem Grünton ausgeführt werden. Die kolorierten Ansichten werden in der Sitzung gezeigt."
+        ],
+        "costs": [
+          "Mittel stehen im Rahmen der Gesamtbaumaßnahme zur Verfügung."
+        ],
+        "decision": []
+      }
+    },
+    {
+      "number": "10",
+      "title": "Ländliche Entwicklung in Dorf und Flur, Verfahren Leuzenbronn, Stadt Rothenburg ob der Tauber - Vereinbarung über Errichtung einer Informationstafel",
+      "reference": "VL-40/2014",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Technik",
+        "background": [
+          "Für 2014 ist die Errichtung einer Informationstafel über Leuzenbronn vorgesehen. Diese soll Angaben über die Geschichte des Dorfes bis zur gegenwärtigen Dorferneuerung enthalten und auf dem Platz vor dem Feuerwehrgerätehaus neben der Bushaltestelle aufgestellt werden. Die Tafel wird aus beschichtetem Aluminium hergestellt. Die Maßnahme wurde vom Amt für Ländliche Entwicklung Mittelfranken in das o.g. Programm aufgenommen. Für die Durchführung ist der Abschluss einer Vereinbarung notwendig."
+        ],
+        "costs": [
+          "Die voraussichtlichen Baukosten betragen insgesamt EUR 2.600,--; der Anteil der Stadt Rothenburg ob der Tauber beläuft sich auf EUR 1.534,--. Mittel (Reste) stehen zur Verfügung."
+        ],
+        "decision": [
+          "Der Vereinbarung mit der Teilnehmergemeinschaft Leuzenbronn und dem Amt für Ländliche Entwicklung Mittelfranken über Errichtung einer Informationstafel Leuzenbronn wird zugestimmt."
+        ]
+      }
+    },
+    {
+      "number": "11",
+      "title": "Dienstreise des Oberbürgermeisters Hartl nach Uchiko 2014",
+      "reference": "VL-55/2014",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Rothenburg Tourismus Service",
+        "background": [
+          "Die Stadt Rothenburg ob der Tauber veranstaltet vom 11.04. bis 21.04.2014 eine Partnerschaftsreise nach Uchiko mit anschließender Weiterreise nach Kyoto und Tokio. In Tokio ist auch ein Besuch auf dem Internationalen Flughafen Haneda geplant.",
+          "Herr Oberbürgermeister Hartl wird als Delegationsleiter und gleichzeitig als Reiseleiter fungieren, da von Seiten des RTS keine Begleitung vorgesehen ist."
+        ],
+        "costs": [
+          "Reisekosten in Höhen von 3.050.- EUR"
+        ],
+        "decision": [
+          "Die Dienstreise von Herrn OB Hartl nach Japan wird genehmigt."
+        ]
+      }
+    },
+    {
+      "number": "12",
+      "title": "Vergaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "13",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "14",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

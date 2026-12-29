@@ -1,0 +1,43 @@
+{
+  "meeting": {
+    "committee": "council",
+    "date": "2015-03-05",
+    "time": "19:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2015-02-26",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Rothenburger Reiterlesmarkt; Vergaberichtlinien und Gestaltungsrichtlinien",
+      "reference": "VL-63/2015",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Einwohnermelde- und Ordnungsamt",
+        "background": [
+          "Das Vergabeverfahren zur Zulassung zum Rothenburger Reiterlesmarkt (Weihnachtsmarkt) ist in Hinblick auf die aktuelle Rechtsprechung des BayVGH neu zu überarbeiten. Die zugrundeliegenden Auswahlentscheidungen sind transparent und nachvollziehbar darzustellen.",
+          "In den vorgelegten „Vergaberichtlinien und Zulassungskriterien zum Rothenburger Reiterlesmarkt“ (s. Anlage) wird nunmehr den rechtlichen Anforderungen mit der Einführung eines Punktekatalogs genüge getan.",
+          "Um ein einheitliches Erscheinungsbild des Rothenburger Reiterlesmarktes zu gewährleisten, wurden die beiliegenden Gestaltungsrichtlinien ausgearbeitet.",
+          "Der Bewerbungsstichtag zum Rothenburger Weihnachtsmarkt ist der 01.04.2015. Bereits eingegangene Bewerbungen zum Reiterlesmarkt 2015 erhalten die (beschlossenen) Richtlinien zugesandt, um ihre jeweiligen Bewerbungen ggf. noch einmal zu überprüfen. Mit dem In-Kraft-Treten der Richtlinien werden diese auf der Rothenburger Web-Site veröffentlicht."
+        ],
+        "costs": [],
+        "decision": [
+          "Die beiliegenden „Vergaberichtlinien und Zulassungskriterien zum Rothenburger Reiterlesmarkt“ und die „Gestaltungsrichtlinien der Verkaufsbuden- und Stände auf dem Rothenburger Reiterlesmarkt“ werden beschlossen. Die Richtlinien gelten erstmals für den Reiterlesmarkt 2015."
+        ]
+      }
+    },
+    {
+      "number": "2",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "3",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

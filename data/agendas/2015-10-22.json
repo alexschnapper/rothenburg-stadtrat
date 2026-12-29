@@ -1,0 +1,503 @@
+{
+  "meeting": {
+    "committee": "council",
+    "date": "2015-10-22",
+    "time": "19:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2015-10-16",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 24.09.15",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Hosp. Gebäude Spitalgasse 48, Rothenburg ob der Tauber; Umbau zum Schülerwohnheim - Genehmigung der Kostenberechnung",
+      "reference": "VL-332/2015",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Technik",
+        "background": [
+          "Zur Vorbereitung der geplanten Umbau- und Instandsetzungsmaßnahmen wurden weitere bauvorbereitende Maßnahmen durchgeführt:",
+          "– Verformungsgerechtes Aufmaß",
+          "– Einbau eines Musterzimmers",
+          "– Rückbau von nicht bauzeitlichen Bodenaufdoppelungen und nicht bauzeitlichen Wand- und Deckenverkleidungen",
+          "– Restauratorische Befunduntersuchungen",
+          "Für die weiteren Planungen wurde die substanzschonendste Installation mit den beteiligten Planern abgestimmt. Die bauphysikalischen Anforderungen für eine schadensfreie Nutzung wurden ebenfalls durchgeplant.",
+          "Unter Berücksichtigung dieser Ergebnisse wurde nun die Kostenberechnung erstellt.",
+          "Stand 17.08.2015: EUR 6.347.000,00 (brutto) einschl. aller Nebenkosten.",
+          "Hinsichtlich der Mehrungen in der Kostenberechnung (EUR 6.347.000,--) gegenüber der Kostenschätzung (vom 05.12.2013) von EUR 5.187.914,00 wurden bereits erste Gespräche mit dem Landesamt für Denkmalpflege geführt. Herr Lange hat den höheren „denkmalpflegerischen Mehraufwand“ bereits ermittelt."
+        ],
+        "costs": [
+          "Bisher verausgabt: 2013/2014: EUR 113.612,27",
+          "2015 zur Verfügung stehende Mittel: HAR EUR 300.000,--",
+          "Planansatz 2015: EUR 2.700.000,--",
+          "Finanzplan 2016: EUR 2.100.000,--",
+          "Summe EUR 5.213.612,27",
+          "Auf Grund der Kostenberechnung werden noch ca. EUR 950.000,-- benötigt.",
+          "Die Finanzierung erfolgt über Fördermittel, Eigenmittel der Hospitalstiftung zum Hl. Geist und eine Kreditaufnahme.",
+          "Der Finanzierungsplan wird als Tischvorlage aufgelegt."
+        ],
+        "decision": [
+          "Auf Grundlage der vorliegenden Kostenberechnung werden die weiteren Planungsschritte für die Maßnahme im Innenbereich beauftragt.",
+          "Die begonnenen Finanzierungsgespräche mit den verschiedenen Zuschussgebern sind fortzuführen."
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "title": "Entwurf für ein Konzept „Gemeinschaftsbeirat“ und eine Geschäftsordnung Entwurf für ein Konzept „ Familienbeirat – Seniorenbeirat – Inklusionsbeirat – Migrationsbeirat – Jugendbeirat“ Planung / Modell für Beiräte Ergebnisse der jeweiligen Informationsveranstaltungen",
+      "reference": "VL-322/2015",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "I/1b Vorzimmer OB und ORR",
+        "background": [
+          "Die Bereiche Gemeinwesen und Soziales, sowie Stadtjugendpflege wurden beauftragt, Vorschläge zur Schaffung von Beiräten/-innen für die Bereiche Jugend-, Senioren- und Ausländer-/Integration zu erstellen.",
+          "Der ausgearbeitete Vorschlag umfasst erweitert einen Familienbeirat, Seniorenbeirat, Inklusionsbeirat, Migrationsbeirat und einen Jugendbeirat. Jeweils zwei Vertreter jedes einzelnen Beirates sind im Gemeinschaftsbeirat vertreten. Der Gemeinschaftsbeirat dient als Dachorganisation und als Gesprächspartner gegenüber Stadtrat und Stadtverwaltung."
+        ],
+        "costs": [
+          "1.000 EUR je Einzelbeirat in Eigenverantwortung (gesamt 5.000 EUR) und 10.000 EUR für den Gemeinschaftsbeirat"
+        ],
+        "decision": [
+          "1. Der Stadtrat stimmt der Einrichtung des Gemeinschaftsbeirates, sowie des Familien-, Senioren-, Inklusions-, Migrations- und Jugendbeirates auf Basis der anliegenden Konzeptentwürfe zu.",
+          "2. Die Verwaltung wird beauftragt, die notwendigen Umsetzungsschritte durchzuführen und dem Stadtrat die erforderlichen Änderungen der Geschäftsordnung vorzulegen.",
+          "3. Dem Gemeinschaftsbeirat werden 10.000 EUR jährlich für die Verwendung mehrheitlich beschlossener Projekte zur Verfügung gestellt. Dem Familien-, Senioren-, Inklusions-, Migrations- und Jugendbeirat werden jeweils 1.000 EUR jährlich zur Verfügung gestellt. Entsprechende Haushaltsmittel sind einzuplanen."
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Sondernutzungsgebühren bei Außenbewirtschaftungsflächen; Antrag des BHG Rothenburg",
+      "reference": "VL-159/2015 1. Ergänzung",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Einwohnermelde- und Ordnungsamt",
+        "background": [
+          "Für die Außenbestuhlung auf öffentlicher Verkehrsfläche (Sondernutzung) wird eine Gebühr erhoben. Die Sondernutzungsflächen werden in 3 Zonen unterteilt. Im Sondernutzungsgebührenverzeichnis ist eine Jahresgebühr pro m² für die Zone 1a von 100 Euro, für die Zone 1b von 70 Euro und für Zone 1c von 50 Euro festgesetzt. Eine Monatsgebühr war nicht vorgesehen. In der Verwaltungspraxis wurde jedoch auf Antrag eine Monatsgebühr von 8,33 Euro, 5,83 Euro bzw. 4,17 Euro gewährt. Dies führte in der Vergangenheit zu einem sehr hohen Verwaltungsaufwand, da jeder Betrieb einen anderen Zeitraum beantragte, bzw. viele Betriebe kurzfristig eine Verlängerung des eigentlich genehmigten Zeitraums beantragten. Für die Betriebe bedeutet diese Regelung auch eine Einschränkung in der Flexibilität, da immer vor Ausübung der Sondernutzung eine Verlängerung des Zeitraums beantragt werden muss.",
+          "Die Jahresgebühren wurden 2007 eingeführt und seitdem nicht mehr angepasst. Außerdem wurde durch die Umwandlung in eine Monatsgebühr meistens nur Gebühren für ca. 5 – 11 Monate berechnet.",
+          "Der Bayerische Hotel- und Gaststättenverband Rothenburg (BHG) hat nun beantragt, dass die Gebühr für die Außenbestuhlung in den Monaten November – März nur noch eine Monatsgebühr für diesen gesamten Zeitraum betragen soll. Dies bedeutet, dass für diesen Zeitraum in der Zone 1a 8,33 Euro, in der Zone 1b 5,83 Euro und in der Zone 1c 4,17 Euro pro m² entrichtet werden müssen. Dies würde weiterhin einen sehr hohen Verwaltungsaufwand erfordern. Außerdem würde die vorgesehene Jahresgebühr noch weiter reduziert werden.",
+          "Aufgrund der bisherigen seit 8 Jahren stabilen Jahresgebühr, der Verwaltungsvereinfachung und der dann möglichen flexiblen Außenbestuhlung der Betriebe ohne vorherigen Antrag sollte nur noch die Jahresgebühr verrechnet werden. Dies bedeutet zwar für die betroffenen Gastronomiebetriebe de facto eine Gebührensteigerung, die aber durch eine 8 jährige gleichbleibende Sondernutzungsgebühr gerechtfertigt ist.",
+          "Beim Jour Fixe des Hotel- und Gaststättenverbandes mit Herrn Oberbürgermeister Hartl am 07.07.2015 wurde die weitere geplante Vorgehensweise angesprochen."
+        ],
+        "costs": [],
+        "decision": [
+          "Der Antrag des BHG Rothenburg wird abgelehnt. Es wird nur noch eine Jahresgebühr verrechnet. Eine Aufteilung der Gebühr auf einzelne Monate erfolgt ab dem Jahr 2016 nicht mehr."
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "title": "Nachuntersuchung Parkraumkonzept - Umsetzung",
+      "reference": "VL-269/2015",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Straßenverkehrsamt",
+        "background": [
+          "In der Sitzung des Stadtrates am 29.11.2012 wurde die Umsetzung des durch die Firma GIVT erarbeiteten und vorgelegten Parkraumkonzeptes beschlossen. Die Umsetzung der im Konzept genannten Maßnahmen erfolgte zum Stichtag 01.05.2014. Ein wesentlicher Punkt des Konzeptes war es, dass es sich nicht um ein statisches Gebilde handelt, sondern laufend auf gesellschaftliche, städtebauliche und verkehrliche Veränderungen angepasst werden muss.",
+          "Das Ergebnis einer ersten Nachuntersuchung zur Kontrolle der verkehrlichen Wirkungen und Identifizierung von unerwünschten Effekten sollte ca. ein Jahr nach Umsetzung des Konzeptes vorgelegt werden. Im Ausschuss für Finanz-, Wirtschafts-, Personalangelegenheiten und soziale Angelegenheiten wurde deshalb am 06.10.2014 der Beschluss gefasst, der Firma GIVT den Auftrag für diese Nachuntersuchung zu erteilen. Eine Zusammenfassung des Ergebnisses der Nachuntersuchung wurde durch die Fa. GIVT am 30.07.2015 im Stadtrat vorgestellt. Das Ergebnis der Nachuntersuchung wurde den Fraktionen in einem abschließenden Bericht am 17.09.2015 zugesandt.",
+          "In der Nachuntersuchung wurden verschiedene Erhebungen innerhalb und außerhalb der Altstadt während des Weihnachtsmarktes 2014 und der Stadtmosphäre 2015 durchgeführt. Ebenso wurde eine Auswertung der Webumfrage vorgenommen. Im Ergebnis lässt sich festhalten, dass sich das Parkraumkonzept im Großen und Ganzen bewährt hat, jedoch vereinzelt noch Nachbesserungen zu treffen sind. Durch die Fa. GIVT wurden verschiedene Verbesserungsvorschläge aufgeführt, welche durch die Verwaltung geprüft wurden.",
+          "Vor allem die noch freien Parkplätze in den äußeren Altstadtbereichen und im Topplerweg haben zu unerwünschten Parksuchverkehren und zu Problemen für die Anwohner geführt. Tagesbesucher und Pendler belegen die noch freien Parkplätze, was zur Folge hat, dass für Bewohner nicht mehr genügend freie Parkflächen vorhanden sind. Es wird deshalb vorgeschlagen die noch freien Parkplätze innerhalb der Altstadt und teilweise im Topplerweg zu bewirtschaften bzw. als reine Bewohnerparkplätze auszuweisen.",
+          "Bei den aktuell aufgestellten Parkscheinautomaten bestehen noch Probleme bei der Handhabung und Funktionalität. Dies führt teilweise zu Warteschlangen und Unzufriedenheit bei den Besuchern. Anhand der vorgeschlagenen Änderungen müssen die neu ausgewiesenen Tagesbesucherparkplätze mit insgesamt 7 neuen Parkscheinautomaten ausgestattet werden.",
+          "Ein weiteres Problem stellt aktuell dar, dass gegenwärtig keine Anreize geschaffen werden, dass Fahrzeuge außerhalb der Altstadt abgestellt werden. Eine Differenzierung der Parkgebühren für innerhalb und außerhalb der Altstadt sollte erfolgen. Weiterhin werden Gäste durch die sehr günstigen Besucherkarten ermutigt, innerhalb der Altstadt zu parken.",
+          "Zu den im Beschlussvorschlag genannten Maßnahmen sind folgende Anmerkungen zu nennen:",
+          "Zu 1. Freie Parkplätze in der Kobolzeller Steige sind nicht zielführend. Diese würden Parksuchverkehr erzeugen. Eine einheitliche Regelung in diesem Bereich ist sinnvoll. Bedarf an Bewohnerparkplätzen in diesem Bereich ist vorhanden.",
+          "Zu 2. Sofern sich herausstellt, dass die Tagesbesucherparkplätze in der Rosengasse und Hofstatt durch Bewohner ausgelastet sind und die reinen Bewohnerparkflächen in der Röderschütt nicht voll ausgelastet werden, sollte überlegt werden, ob die Freigabe dieser Tagesbesucherparkplätze für Bewohner aufgehoben wird.",
+          "Zu 5. Auf dem Kapellenplatz ist der Parkdruck sehr hoch. Für Bewohner wird der Milchmarkt ausgewiesen. Die Bewohner sollten deshalb die notwendigen Kurzparkplätze auf dem Kapellenplatz nicht zusätzlich belegen. Es ist anzumerken, dass hierdurch aber die Inhaber von Vignetten (UnternehmerVignette usw.) und von Besucherkarten verstärkt auf den Kapellenplatz ausweichen und hierdurch der Parkdruck weiter steigen wird.",
+          "Zu 6. Im Bereich der Klostergasse, Herrngasse, Burggasse, Heringsbronnengäßchen fielen ca. 35 reine Bewohnerparkplätze weg. Im Parkraumkonzept von 2012 waren diese ausgewiesen und wurden zunächst auch so umgesetzt. Nach kurzer Einführungsphase wurde jedoch festgestellt, dass in diesem Bereich zu viele Bewohnerparkplätze und zu wenig Tagesbesucherparkplätze vorhanden waren. Mit Stadtratsbeschluss vom 24.07.2014 wurden dann die oben genannten Bewohnerparkplätze in Tagesbesucherparkplätze umgewandelt. Die Erfahrungen und auch die Nachuntersuchung zum Parkraumkonzept durch GIVT haben ergeben, dass sich die Umwandlung der Parkplätze bewährt hat (vgl. 7.3.7 und 7.3.9 des Konzepts). Allerdings hat sich sowohl in der Praxis als auch bei der Nachuntersuchung gezeigt, dass Bewohnerparkplätze in der Herrngasse benötigt werden.",
+          "Zu 8. Der Vorschlag der GIVT wird zum jetzigen Zeitpunkt als keine optimale Lösung gesehen. Bevor eine neue Bewohnerparkzone ausgewiesen wird, sollten diesbezüglich erst Erhebungen durchführt werden und ein tatsächlicher Bedarf der Bewohner ermittelt werden. Weiterhin stehen noch Untersuchungen der Schulwegsicherheit (im Rahmen der Fertigstellung Grundschule) und Ärztehaus (evtl. komplette Einrichtung Einbahnstraße) an. Erst wenn hier Ergebnisse vorliegen, sollte die gesamte Verkehrsregelung im Topplerweg und Friedrich-Hörner-Weg separat beschlossen werden. Bis dies erfolgt ist, werden für Bewohner provisorisch 5 Parkplätze frei gehalten.",
+          "Zu 9. Eine Differenzierung der Parkgebühr wird für sinnvoll erachtet, um Anreize zu schaffen, das Fahrzeug außerhalb der Altstadt abzustellen. Bei den vorgeschlagenen Parkgebühren von 1,00 € / 30 Min. werden jedoch auch viele Einheimische benachteiligt, da die freie Parkzeit von 30 Min. nicht für Arztbesuche, Friseurbesuche oder Einkäufe ausreicht. Es wird daher vorgeschlagen, die Parkgebühr lediglich auf 0,50 € / 20 Min. zu erhöhen und im gleichen Zug die freie Parkzeit mit der RothenburgPlusKarte innerhalb der Altstadt auf 1 Stunde zu erhöhen.",
+          "Zu 9.1. Siehe Antrag der Fraktion Bündnis 90 / Die Grünen vom 09.10.2015 Stellungnahme der Verwaltung: Bisher sind bei der Verwaltung keine Klagen darüber eingegangen, dass die freie Parkzeit von 2 Stunden nicht ausreichend wäre. Eine Erhöhung auf 3 Stunden freies Parken würde zu Mindereinnahmen führen(ein Betrag ist z. Zt. nicht abschätzbar). Es würde auch eine Konkurrenz zur Parkdauerkarte eintreten.",
+          "Zu 10. Aktuell können Besucherkarten für innerhalb der Altstadt für 5,00 € und außerhalb der Altstadt für 3,00 € erworben werden. Die Gültigkeit dieser Besucherkarten sollte, wie in der Vergangenheit auch und im Parkraumkonzept beschlossen, auf 24 Stunden festgelegt werden. Zum Anreiz, das Fahrzeug außerhalb der Altstadt abzustellen, wird empfohlen, Besucherkarten mit einer Gültigkeit von einer Woche für außerhalb der Altstadt einzuführen. Als Gebühr wird 15,00 € vorgeschlagen.",
+          "Zu 10.1. Siehe Antrag der Fraktion Bündnis 90 / Die Grünen vom 09.10.2015 Stellungnahme der Verwaltung: Die Erhöhung kann von der Verwaltung empfohlen werden, zumal den Besuchern gegenüber der ursprünglichen Regelung im Parkraumkonzept immer noch ein Vorteil dahingehend eingeräumt wird, dass die Kosten für die Besucherkarte noch geringer sind (Regelung im Parkraumkonzept von 2012: Besucherkarte für einen Kalendertag für 5 Euro).",
+          "Zu 11.1. Siehe Antrag der Fraktion Bündnis 90 / Die Grünen vom 09.10.2015. Stellungnahmen der Verwaltung: Hier handelt es sich um Sonderparkberechtigungen für Bewohner mit erheblichen Parkraummangel. Die Anordnung ist nur dort zulässig, wo mangels privater Stellflächen und aufgrund eines erheblichen allgemeinen Parkdrucks die Bewohner keine ausreichende Möglichkeit zum Parken haben. Bei den Bewohnerbereichen muss es sich um Nahbereiche handeln. Diese müssen in enger räumlicher Beziehung zwischen Wohnung und PKW – Abstellort stehen. Das BVerwG hat definiert, dass Nahbereiche in der Regel bei einer räumlichen Beziehung von 2 bis 3 Straßen gegeben sind. Aus Sicht der Verwaltung dürfen die Bewohnerbereiche nicht ausgedehnt werden.",
+          "Zu 13.1. Siehe Antrag der Fraktion Bündnis 90 / Die Grünen vom 09.10.2015. Stellungnahme der Verwaltung: Hierüber entscheidet der Stadtrat nochmals im Rahmen der Haushaltsberatungen.",
+          "Hinweis zur Stellungnahme der Fraktion FRV: Die Stellungnahme wird im Rahmen eines Ortstermins mit den Betroffenen abgearbeitet."
+        ],
+        "costs": [
+          "Für die Anschaffung von 7 neuen Parkscheinautomaten: ca. 70.000,-- € Für Vermarktung, Flyer etc. ca. 15.000,-- € Zusätzliche lfd. Kosten / Unterhalt jährlich ca. 5.000,-- € Kosten der Beschilderung ca. 5.000,-- € Dynamisches Parkleitsystem (Planung) ca. 18.000,-- €",
+          "Mittel werden im Haushalt 2016 eingeplant."
+        ],
+        "decision": [
+          "Die Verwaltung wird mit der Umsetzung nachfolgender Regelungen beauftragt:",
+          "1. Gemäß Nr. 7.3.1 des Gutachtens werden im Mühlacker und der Roßmühlgasse Tagesbesucherparkplätze, in der Sterngasse reine Bewohnerparkplätze ausgewiesen. Abweichend vom Gutachten werden in der kompletten Kobolzeller Steige reine Bewohnerparkplätze ausgewiesen.",
+          "2. Gemäß Nr. 7.3.2 des Gutachtens werden in der Rosengasse und Hofstatt Tagesbesucherparkplätze ausgewiesen. In der Stollengasse, Millergasse, Neugasse und in der Röderschütt (von Galgentor bis Plönlein) werden reine Bewohnerparkplätze ausgewiesen.",
+          "3. Gemäß Nr. 7.3.3 des Gutachtens werden in der Klingenschütt Tagesbesucherparkplätze ausgewiesen. Ab der Einmündung Schmidtsgäßchen bis zum Galgentor werden reine Bewohnerparklätze ausgewiesen.",
+          "4. In der Hirtengasse, der Schlegeleinsweth und dem Förstersgäßchen werden reine Bewohnerparkplätze ausgewiesen.",
+          "5. Abweichend von Nr. 7.3.5 des Gutachtens bleibt die aktuelle Regelung auf dem Kapellenplatz (Tagesbesucherparkplätze ohne Befreiung der Bewohner) bestehen. Die Parkplätze im Milchmarkt werden reine Bewohnerparkplätze.",
+          "6. Gemäß Nr. 7.3.6 des Gutachtes werden in der Herrngasse (von Burgtor bis Heringsbronnengäßchen) reine Bewohnerparkplätze ausgewiesen.",
+          "7. Gemäß Nr. 7.3.8 des Gutachtens erfolgt im Fuchsengäßchen eine positive Kennzeichnung der Bewohnerparkplätze. Wo die erforderlichen Durchfahrtsbreiten nicht gegeben sind wird Parkverbot angeordnet.",
+          "8. Abweichend von Nr. 7.4.1 des Gutachtens werden aktuell keine Änderungen im Topplerweg beschlossen. Die Verwaltung führt eigene Erhebungen für den gesamten Topplerweg durch. Über das Ergebnis wird ein separater Beschluss gefasst. Es werden vorübergehend ca. 5 Parkplätze für Bewohner eingerichtet.",
+          "9. Abweichend von Nr. 7.6 des Gutachtens werden die Parkgebühren innerhalb der Altstadt auf 0,50 € / 20 Min. erhöht. Die täglich freie Parkzeit mit der RothenburgPlusKarte wird für innerhalb der Altstadt auf 1 Stunde erhöht.",
+          "9.1 Antrag Fraktion Bündnis 90 / Die Grünen: Die täglich freie Parkzeit mit der Rothenburg-PlusKarte wird für außerhalb der Altstadt auf 3 Stunden erhöht.",
+          "10. Besucherkarten besitzen zukünftig die Gültigkeit von 24 Stunden. Die Gebühr für eine Besucherkarte beträgt für innerhalb der Altstadt 5,00 € und für außerhalb der Altstadt 3,00 €. Für außerhalb der Altstadt werden Besucherkarten mit Gültigkeit von einer Woche für 15,00 € eingeführt.",
+          "10.1 Antrag Fraktion Bündnis 90 / Die Grünen: Die Gebühr für die Besucherkarte für innerhalb der Altstadt beträgt 7,00 Euro.",
+          "11. Gemäß Nr. 7.7.1 des Gutachtens wird die Gültigkeit der Vignetten (Ehrenamt, Unternehmer, Pendler, private Pflege) auf außerhalb der Altstadt erweitert.",
+          "11.1. Antrag Fraktion Bündnis 90 / Die Grünen: Bewohnerparkausweise sollen auch außerhalb der Altstadt gelten. Die Bewohnerbereiche A und B sollen zusammengeführt werden.",
+          "12. Parkdauerkarten können zukünftig für alle Kraftfahrzeuge – außer Wohnmobile - zum aktuellen Preis erworben werden (vgl. 7.5 und 7.7.2 des Gutachtens).",
+          "13. Die Verwaltung wird mit der Planung eines dynamischen Parkleitsystems im Jahr 2016 beauftragt. Mittel hierfür werden in den Haushalt 2016 eingeplant (vgl. 7.8 des Gutachtens). 13.1 Antrag Fraktion Bündnis 90 / Die Grünen: Die Vergabe wird nach Angebotseinholung gesondert im Stadtrat beschlossen."
+        ]
+      }
+    },
+    {
+      "number": "6",
+      "title": "Jahresrechnung 2014 der Stadt Rothenburg ob der Tauber",
+      "reference": "VL-99/2015",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Siehe Anlagen."
+        ],
+        "costs": [
+          "Entfällt."
+        ],
+        "decision": [
+          "Das Ergebnis der Jahresrechnung 2014 der Stadt Rothenburg ob der Tauber wird zur Kenntnis genommen. Die Jahresrechnung 2014 wird dem Rechnungsprüfungsamt der Stadt zur örtlichen Prüfung weitergeleitet (Art. 103 Abs. 1 GO)."
+        ]
+      }
+    },
+    {
+      "number": "7",
+      "title": "Jahresrechnungen 2014 der Hospitalstiftung z.Hl. Geist",
+      "reference": "VL-80/2015",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Jahresrechnung 2014 der Hospitalstiftung z.Hl. Geist",
+          "Vorbemerkungen:",
+          "Der Stadtrat hat die Haushaltspläne und die Haushaltssatzung der Hospitalstiftung z.Hl. Geist, der Allgemeinen Wohlfahrtsstiftung, der Allgemeinen Unterrichtsstiftung sowie der Dorndorff- und von Winterbachstiftung für das Jahr 2014 in der Sitzung am 27.02.2014 verabschiedet. Die rechtsaufsichtliche Stellungnahme erfolgte mit Schreiben des LRA Ansbach vom 09.04.2014. Die Haushaltssatzung wurde am 10.04.2014 ausgefertigt und im Mitteilungsblatt der Stadt Rothenburg Nr. 13 am 12.04.2014 bekannt gemacht.",
+          "Die Jahresrechnung 2014 der Hospitalstiftung z.Hl. Geist schließt wie folgt ab:",
+          "Haushaltsplan 2014 Rechnungsergebnis 2014 Verwaltungshaushalt 639.077 € 561.073,49 € Vermögenshaushalt 217.017 € -580.825,00 € Gesamthaushalt 856.094 € -19.751,51 €",
+          "Neben den Planansätzen standen im Verwaltungshaushalt noch Haushaltsausgabereste in Höhe von 36.280,17 € sowie im Vermögenshaushalt von 1.106.634,30 € zur Verfügung. Somit betrug die Gesamtausgabeermächtigung des Jahres 2014 im Verwaltungshaushalt 675.357,17 € und im Vermögenshaushalt 1.323.951,30 €.",
+          "A) Verwaltungshaushalt:",
+          "Im Jahr 2013 konnte der Verwaltungshaushalt noch einen Überschuss erwirtschaften. Dieses Ergebnis konnte 2014 nicht erreicht werden. Positiv hervorzuheben ist, dass die planmäßig veranschlagte Zuführung aus dem Vermögenshaushalt zum Ausgleich des Verwaltungshaushaltes (99.517 €) nicht in voller Höhe in Anspruch genommen werden musste. Zum Ausgleich des Verwaltungshaushaltes musste lediglich eine Zuführung in Höhe von 16.476,82 € vorgenommen werden.",
+          "Das Ergebnis des Verwaltungshaushalts setzt sich wie folgt zusammen:",
+          "Mindereinnahmen von effektiv EUR -77.921,11 Ausgabeneinsparungen von EUR +124.063,60 effektiv ./. neue HAR EUR -58.383,79 + Abgänge auf HAR aus Vorjah- EUR +12.323,70 ren ./. Ausfälle bei KER aus Vorjah- EUR -82,40 ren",
+          "Summe EUR 0,00",
+          "Erläuterungen:",
+          "Mehreinnahmen sind zu verzeichnen bei",
+          "0.8551.1319 Verkauf von sonstigen forstwirtschaftlichen Erzeugnissen + 4.873,66 €",
+          "0.8551.1710 Zuweisungen v. Land +12.007,48 €",
+          "0.8801.1411 Mieten u.NK aus Wohnungen + 9.898,65 €",
+          "0.8801.1554 Ersätze von Versicherungen + 4.912,33 €",
+          "0.8891.1451 Pachten Gut Schandhof + 6.913,58 €",
+          "Sonstige HhSt. (unter 2.500 €) + 4.718,47 € + 43.324,17 € €",
+          "Einahmeausfälle sind zu verzeichnen bei",
+          "0.8551.1311 Holzverkauf -31.168,19 €",
+          "0.9101.2050 Rücklagenzinsen - 3.586,11 €",
+          "0.9161.2800 Zuführung v. Verm.haushalt -83.040,18 €",
+          "Sonstige HhSt. (unter 2.500 €) - 3.450,80 € -121.245,28 €",
+          "mithin Mindereinnahmen von effektiv - 77.921,11 €",
+          "Mehrausgaben sind zu verzeichnen bei",
+          "0.8801.5420 Heizkosten Spitalgasse 48 +10.005,60 €",
+          "0.8891.5000 Schandhof Gebäudeunterhalt + 8.531,36 €",
+          "Sonstige HhSt. (unter 2.500 €) + 4.584,32 € +23.121,28 €",
+          "Ausgabeneinsparungen sind zu verzeichnen bei",
+          "0.8551.5170 Forstkulturen - 5.000,00 €",
+          "0.8551.6320 Holzrückungskosten - 5.494,65 €",
+          "0.8551.6325 Forstschutzverbrauch - 3.000,00 €",
+          "0.8551.6360 Holzwerbung - 3.000,00 €",
+          "0.8801.5000 Bauunterhalt Wohnungen -29.360,02 €",
+          "0.8801.5010 Bauunterhalt hosp.Gebäude -28.928,49 €",
+          "0.8801.5200 Wohnungen Ausstattung -13.301,25 €",
+          "0.8811.5142 Unterhalt Lindleinsee -16.883,79 €",
+          "0.9121.8050 Zinsen f. Darlehen -30.000,00 €",
+          "Sonstige HhSt. (unter 2.500 €) -12.216,68 € -147.184,88 €",
+          "mithin Minderausgaben von effektiv -124.063,60 €",
+          "Das Ergebnis des Verwaltungshaushaltes wurde vor allem durch die notwendigen Unterhaltsarbeiten (Ausbaggern) des Lindleinsees negativ beeinflusst.",
+          "B) Vermögenshaushalt:",
+          "Planansätze waren vorgesehen für Wohnungsmodernisierungen und Energiesparmaßnahmen von zusammen 60.000 €, für die Anschaffung eines Öltanks für ein Notstromaggregat (6.000 €), Erschließungsbeiträge für unbebaute Grundstücke (1.500 €) sowie Tilgungsleistungen (50.000 €).",
+          "Ebenfalls geplant war eine Entnahme aus der allgemeinen Rücklage in Höhe von 187.017 € sowie eine Zuführung an den Verwaltungshaushalt in Höhe von 99.517 €. Die Rücklagenentnahme wurde im Juni planmäßig durchgebucht.",
+          "Da abzusehen war, dass sich die weitere Fortführung des Umbaus Spitalgasse 48 noch verzögern würde, konnte auf eine Kreditaufnahme aus der Haushaltsermächtigung des Jahres 2013 verzichtet werden. Zum Ausgleich der daraus resultierenden Mindereinnahmen wurden Ausgabereste bei der HhSt. 1.8807.9400 Umbau Spitalhof abgesetzt und eine höhere Rücklagenentnahme vorgenommen.",
+          "Das Ergebnis des Vermögenshaushaltes setzt sich wie folgt zusammen:",
+          "Mehreinnahmen von effektiv EUR +202.158,00 Ausgabeneinsparungen von effek- EUR +197.994,50 tiv ./. neue HAR EUR -43.000000 + neue HER EU 0,00 + Abgänge auf HAR EUR +642.847,50 ./. Abgänge auf HER EUR -1.000.000,00",
+          "Summe EUR 0,00",
+          "Erläuterungen:",
+          "Mehreinnahmen sind zu verzeichnen bei",
+          "1.8811.3401 Grundstücksverkäufe + 8.112,48 €",
+          "1.8811.3510 Verauslagte Erschl.Kosten + 11.224,56 €",
+          "1.9101.3100 Entnahme a.d.Allg.Rücklage +182.820,96 € + 202.158,00 €",
+          "Einnahmeausfälle sind keine zu verzeichnen 0,00 €",
+          "somit Mehreinnahmen von effektiv + 202.158,00 €",
+          "Mehrausgaben sind zu verzeichnen bei 1.8811.9321 Unbebauter Grundbesitz;",
+          "Erwerb v. Grundstücken + 774,80 € + 774,80 €",
+          "Ausgabeneinsparungen sind zu verzeichnen bei",
+          "1.8801.9400 Beb.Grundstücke,",
+          "Energiesparmaßnahmen - 10.000,00 €",
+          "1.8801.9401 Modernisierung v. Wohnungen - 48.229,12 €",
+          "1.8807.9630 Spitalgasse 48; Anbindung",
+          "Nahwärmenetz - 6.000,00 €",
+          "1.8811.9328 Unbebauter Grundbesitz;",
+          "Erschl.Beiträge - 1.500,00 €",
+          "1.9121.9756 Tilgungsleistungen - 50.000,00 €",
+          "1.9161.9000 Zuführung an Verwaltungshaushalt - 83.040,18 € - 198.769,30 €",
+          "somit Minderausgaben von effektiv - 197.994,50 €",
+          "C) Haushaltseinnahmereste",
+          "Vermögenshaushalt",
+          "HER übertragen aus Haushaltsjahr 2013 +1.005.000,00 € ./. Anordnungen auf HER aus Vorjahren 5.000,00 € ./. Abgänge auf HER aus Vorjahren -1.000.000,00 € + neue HER zum Übertrag nach 2015 0,00 €",
+          "D) Haushaltsausgabereste",
+          "1. Abwicklung der Haushaltsausgabereste aus Vorjahren:",
+          "a) im Verwaltungshaushalt",
+          "HAR übertragen aus Haushaltsjahr 2013 + 36.280,17 € ./. Anordnungen auf HAR aus 2013 - 23.956,47 € ./. Abgänge auf HAR aus 2013 - 12.323,70€ = Übertrag nach Haushaltsjahr 2015 0,00 €",
+          "b) im Vermögenshaushalt",
+          "HAR übertragen aus Haushaltsjahr 2013 +1.075.934,30 € + HAR aus Vorjahren + 31.000,00 € ./. Anordnungen auf HAR - 91.497,89 € ./. Abgänge auf HAR - 642.847,50 €",
+          "= HAR aus 2013, die 2015 noch zur Verfügung stehen + 372.588,91 €",
+          "2. Haushaltsausgabereste aus 2014 (Rechnungsjahr) zum Übertrag nach 2015 wurden",
+          "a) im Verwaltungshaushalt in Höhe von 58.383,79 € und",
+          "b) im Vermögenshaushalt in Höhe von 43.000,00 € gebildet.",
+          "E) Haushaltsüberschreitungen",
+          "Alle über- oder außerplanmäßig angefallenen Ausgaben konnten durch entsprechende Ausgabeeinsparungen oder Mehreinnahmen gedeckt werden und sind genehmigt.",
+          "F) Kassen- und Haushaltsreste",
+          "Die Höhe der Kassen bzw. Haushaltsreste, die in das Jahr 2015 übertragen werden, sind der beiliegenden Auswertung V 07 der AKDB zu entnehmen.",
+          "G) Unerledigte Verwahr- und Vorschussgelder",
+          "Unerledigte Vorschussgelder liegen keine vor. Der Stand der unerledigten Verwahrgelder beträgt 470.212,22 €. Darin enthalten die allg. Rücklage mit 454.499,31 €.",
+          "G) Schulden",
+          "Die Hospitalstiftung z.Hl. Geist ist zum Stand 31.12.2014 schuldenfrei. Die im Haushalt 2013 veranschlagte und auf das Haushaltsjahr 2014 übertragene Kreditaufnahme für den Umbau Spitalgasse 48 wurde nicht aufgenommen. Der gebildete Haushaltseinnahmerest wurde in Abgang gestellt.",
+          "H) Allgemeine Rücklage",
+          "Der Bestand der allgemeinen Rücklage zum 01.01.2014 betrug 824.337,27 €. Hiervon wurden im Rechnungsjahr 2014 planmäßig 187.017 € entnommen. Zum Ausgleich der Jahresrechnung mussten aus der allg. Rücklage nochmals 182.820,96 € entnommen werden. Der Bestand der allgemeinen Rücklage zum 31.12.2014 beträgt somit 454.499,31 €.",
+          "I) Kassenlage",
+          "Die Kassenlage der Hospitalstiftung war ganzjährig gesichert. Nicht benötigte Gelder wurden - soweit möglich- zinsgünstig angelegt. Kassenkredite mussten nicht in Anspruch genommen werden.",
+          "K) Sonstige rechtsfähige Stiftungen",
+          "Allgemeine Unterrichtsstiftung: siehe Vorlage VL-211/2015 vom 30.07.15 Dorndorff- und von Winterbachstiftung: siehe Vorlage VL-212/2015 vom 30.07.15 Allgemeine Wohlfahrtsstiftung: siehe Vorlage VL-314/2015 vom 22.10.15",
+          "Hinweis:",
+          "In den überörtlichen Prüfungsberichten des Bayer. Kommunalen Prüfungsverbandes für die Jahre 2004 bis 2008 und 2009 bis 2012 wurde –wie bei allen anderen von der Stadt verwalteten Stiftungen- festgestellt, dass der Erhalt des Grundstockvermögens wegen einer fehlenden Differenzierung bei der allg. Rücklage (Grundstockvermögen, freie Rücklage, Verwendungsrücklage, ggf. Instandhaltungsrücklage) nicht möglich ist. Bei der Hospitalstiftung kommt erschwerend hinzu, dass sie einen umfangreichen Gebäude-, Grundstücks- und Waldbestand besitzt. Dieser ist erst zu bewerten, bevor Abschreibungen über einen Anlagennachweis ermittelt werden können. Bislang erfolgte eine (externe) Bewertung nur für den Waldbesitz."
+        ],
+        "costs": [
+          "Entfällt."
+        ],
+        "decision": [
+          "Die Ergebnisse der Jahresrechnungen 2014 der Hospitalstiftung z.Hl. Geist Rothenburg o.d.T., wird zur Kenntnis genommen. Die Jahresrechnung 2014 wird dem Rechnungsprüfungsamt der Stadt zur örtlichen Prüfung zugeleitet (Art. 103 Abs. 1 GO)."
+        ]
+      }
+    },
+    {
+      "number": "8",
+      "title": "Jahresrechnung 2014 der Allgemeinen Wohlfahrtsstiftung",
+      "reference": "VL-301/2015",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Im Prüfbericht über die Jahresrechnungen 2009 bis 2013 des Bayer. Kommunalen Prüfungsverbandes wurde folgendes Prüfergebnis für die Allgemeine Wohlfahrtsstiftung zusammengefasst festgestellt (auszugsweise zitiert):",
+          "„Unsere Prüfung ergab, dass die verausgabten Erträge zur Erfüllung des Stiftungszwecks verwendet wurden. Der Erhalt des Grundstockvermögens kann nur unter den einschränkenden Hinweisen in Abschnitt 5 bestätigt werden. Der inflationsbedingte Wertausgleich des Kapitalvermögens wäre sicherzustellen.“",
+          "Das Kapitalvermögen der Allgemeinen Wohlfahrtsstiftung wurde bisher, wie bei den anderen rechtsfähigen Stiftungen, in der allgemeinen Rücklage nachgewiesen. Eine Differenzierung in Grundstockvermögen, freie Rücklage und Verwendungsrücklage haben wir nunmehr rückwirkend ab 2009 vorgenommen (siehe Anlage). In den Jahren 2011 und 2012 konnte die steuerrechtlich zulässige Höchstzuführung und damit der Nachweis des Erhalts des Grundstockvermögens nicht erreicht werden. Daher hat der BKPV auch nur einen einschränkenden Prüfungsvermerk erteilt. In den Jahren 2013 und 2014 wurden gem. § 62 Abs. 1 Nr. 3 AO zusätzliche Mittel der freien Rücklage zum Ausgleich der Minderzuführungen der Jahre 2011 und 2012 zugeführt.",
+          "1. Jahresabschluss 2014:",
+          "Die Jahresrechnung 2014 der Allg. Wohlfahrtsstiftung schließt wie folgt ab:",
+          "Haushaltsplan 2014 Rechnungsergebnis 2014 Verwaltungshaushalt E/A 1.650,00 € 1.708,69 € Vermögenshaushalt E/A 550,00 € 877,67 €",
+          "An Zinseinnahmen konnten 1.708,69 € vereinnahmt werden (Ansatz 1.650 €). Für die überörtliche Prüfung der Jahresrechnungen fielen nochmals 31,02 € Kosten an. Hierfür war kein Ansatz eingeplant. An Ausschüttungen waren 1.100 € eingeplant. Hiervon wurden satzungsgemäß 800 € ausgeschüttet. Der Überschuss des Verwaltungshaushaltes fiel mit einem Betrag von 877,67 € um 327,67 € höher aus als geplant. Diese Mittel wurden wie folgt den Rücklagen zugeführt:",
+          "Freie Rücklage 2012 227,53 €",
+          "Freie Rücklage 2014 559,22 €",
+          "Verwendungsrücklage 90,92 €.",
+          "Das Gesamtvermögen (Kapitalvermögen) der Allg. Wohlfahrtsstiftung beträgt zum 31.12.2014 EUR 55.946,92. Es ist bis 03.05.2016 festverzinslich angelegt.",
+          "2. Nachweis der Mittelverwendung:",
+          "siehe Anlage 1.",
+          "Aus dem Gebot, das Grundstockvermögen in seinem (realen) Wert zu erhalten, ergibt sich bei Kapitalvermögen die Forderung, die allgemeine Inflation auszugleichen. Unter Beachtung der steuerrechtlichen Vorgaben ist dies nur im Rahmen der Bildung einer sog. freien Rücklage möglich. Dieser darf jährlich höchstens ein Drittel des Überschusses zugeführt werden (§ 62 Abs. 1 Nr. 3 AO). Der BKPV empfiehlt, diese Vorgabe -soweit möglich- in voller Höhe auszuschöpfen. Dies dient als Nachweis zum Erhalt des Grundstockvermögens.",
+          "Im Rechnungsjahr 2014 wird diese Vorgabe (siehe Anlage 1) erfüllt. Der Nachweis des Erhalts des Grundstockvermögens ist damit im Jahr 2014 erbracht. Zudem konnte ein Betrag von 90,92 € in die Verwendungsrücklage eingestellt werden und steht für die Ausschüttung 2015 zur Verfügung."
+        ],
+        "costs": [
+          "Siehe Anlagen."
+        ],
+        "decision": [
+          "1. Die Vermögensübersicht der Allgemeinen Wohlfahrtsstiftung zum Stand 31.12.2014 wird zur Kenntnis genommen.",
+          "2. Der Festlegung des Grundstockvermögens der Allgemeinen Wohlfahrtsstiftung in Höhe von 52.461,07 € wird zugestimmt.",
+          "3. Der in der Vermögensübersicht der Allgemeinen Wohlfahrtsstiftung zum Stand 31.12.2014 aufgeführten Rücklagenbildung wird zugestimmt.",
+          "4. Das Ergebnis der Jahresrechnung 2014 der Allgemeinen Wohlfahrtsstiftung wird zur Kenntnis genommen. Die Jahresrechnung 2014 wird dem Rechnungsprüfungsamt der Stadt zur örtlichen Prüfung zugeleitet (Art.103 Abs. GO)."
+        ]
+      }
+    },
+    {
+      "number": "9",
+      "title": "Vergaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "9.1",
+      "title": "Neubau einer Mehrzweckhalle, Friedrich-Hörner-Weg 11, Rothenburg ob der Tauber - Zimmerer- und Holzbauarbeiten",
+      "reference": "VL-324/2015",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Technik",
+        "background": [
+          "Von den Firmen die im Rahmen einer öffentlichen Ausschreibung Angebotsunterlagen angefordert hatten, beteiligten sich an der Submission 3 Firmen. Das Architekturbüro Baurconsult, Haßfurt, schlägt nach Wertung der eingereichten Angebote vor, der Fa. Merkle Holzbau GmbH, Bissingen an der Teck, den Auftrag auf der Grundlage des Angebotes vom 22.09.2015 zu erteilen. Nach Prüfung aller Kriterien schließt sich das Stadtbauamt dem Vergabevorschlag des Architekturbüros an."
+        ],
+        "costs": [
+          "Mittel stehen im Rahmen der Gesamtbaumaßnahme zur Verfügung.",
+          "Kostenschätzung: EUR 164.150,24: Auftragssumme: EUR 120.649,04; Minderkosten: EUR 43.501,20."
+        ],
+        "decision": [
+          "Der Auftrag für die Zimmerer- und Holzbauarbeiten beim Neubau einer Mehrzweckhalle, Friedrich-Hörner-Weg 11, wird der Firma Merkle Holzbau GmbH, Bissingen an der Teck, erteilt. Auftragsgrundlage ist das Angebot vom 22.09.2015; die Auftragssumme beträgt EUR 120.649,04."
+        ]
+      }
+    },
+    {
+      "number": "9.2",
+      "title": "Neubau einer Mehrzweckhalle, Friedrich-Hörner-Weg 11, Rothenburg ob der Tauber - Dachdeckungsarbeiten",
+      "reference": "VL-325/2015",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Technik",
+        "background": [
+          "Von den Firmen die im Rahmen einer öffentlichen Ausschreibung Angebotsunterlagen angefordert hatten, beteiligten sich an der Submission 3 Firmen. Das Architekturbüro Baurconsult, Haßfurt, schlägt nach Wertung der eingereichten Angebote vor, der Fa. Seiler GmbH, Bad Windsheim, den Auftrag auf der Grundlage des Angebotes vom 25.09.2015 zu erteilen. Nach Prüfung aller Kriterien schließt sich das Stadtbauamt dem Vergabevorschlag des Architekturbüros an."
+        ],
+        "costs": [
+          "Mittel stehen im Rahmen der Gesamtbaumaßnahme zur Verfügung.",
+          "Kostenschätzung: EUR 206.974,--; Auftragssumme: EUR 260.353,06; Mehrkosten: EUR 53.379,06."
+        ],
+        "decision": [
+          "Der Auftrag für die Dachdeckungsarbeiten beim Neubau einer Mehrzweckhalle, Friedrich-Hörner-Weg 11, wird der Fa. Seiler, Bad Windsheim erteilt. Auftragsgrundlage ist das Angebot vom 25.09.2015; die Auftragssumme beträgt EUR 260.353,06."
+        ]
+      }
+    },
+    {
+      "number": "9.3",
+      "title": "Neubau einer Mehrzweckhalle, Friedrich-Hörner-Weg 11, Rothenburg ob der Tauber - Dachabdichtungsarbeiten",
+      "reference": "VL-326/2015",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Technik",
+        "background": [
+          "Von den Firmen die im Rahmen einer öffentlichen Ausschreibung Angebotsunterlagen angefordert hatten, beteiligten sich an der Submission 8 Firmen. Das Architekturbüro Baurconsult, Haßfurt, schlägt nach Wertung der eingereichten Angebote vor, der Fa. Holl Flachdachbau GmbH & Co. KG, Fürth, den Auftrag auf der Grundlage des Angebotes vom 25.09.2015 zu erteilen. Nach Prüfung aller Kriterien schließt sich das Stadtbauamt dem Vergabevorschlag des Architekturbüros an."
+        ],
+        "costs": [
+          "Mittel stehen im Rahmen der Gesamtbaumaßnahme zur Verfügung.",
+          "Kostenschätzung: EUR 215.204,--; Auftragssumme: EUR 236.999,71; Mehrkosten: EUR 21.795,71."
+        ],
+        "decision": [
+          "Der Auftrag für die Dachabdichtungsarbeiten beim Neubau einer Mehrzweckhalle, Friedrich-Hörner-Weg 11, wird der Fa. Holl Flachdachbau GmbH & Co. KG, Fürth, erteilt. Auftragsgrundlage ist das Angebot vom 25.09.2015; die Auftragssumme beträgt EUR 242.454,94 ./. 2,25 % Nachlass ohne Bedingung."
+        ]
+      }
+    },
+    {
+      "number": "9.4",
+      "title": "Neubau einer Mehrzweckhalle, Friedrich-Hörner-Weg 11, Rothenburg ob der Tauber - Fensterbauarbeiten Leichtmetall / Sonnenschutz",
+      "reference": "VL-327/2015",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Technik",
+        "background": [
+          "Von den Firmen die im Rahmen einer öffentlichen Ausschreibung Angebotsunterlagen angefordert hatten, beteiligten sich an der Submission 5 Firmen. Das Architekturbüro Baurconsult, Haßfurt, schlägt nach Wertung der eingereichten Angebote vor, der Fa. Harrer, Metallbau, Eggenfelden, den Auftrag auf der Grundlage des Angebotes vom 28.09.2015 zu erteilen. Nach Prüfung aller Kriterien schließt sich das Stadtbauamt dem Vergabevorschlag des Architekturbüros an."
+        ],
+        "costs": [
+          "Mittel stehen im Rahmen der Gesamtbaumaßnahme zur Verfügung.",
+          "Kostenschätzung: EUR 359.496,11; Auftragssumme: EUR 302.263,57 Minderkosten: EUR 57.232,54."
+        ],
+        "decision": [
+          "Der Auftrag für die Fensterbauarbeiten Leichtmetall / Sonnenschutz beim Neubau einer Mehrzweckhalle, Friedrich-Hörner-Weg 11, wird der Fa. Harrer, Metallbau, Eggenfelden, erteilt. Auftragsgrundlage ist das Angebot vom 28.09.2015; die Auftragssumme beträgt EUR 302.263,57."
+        ]
+      }
+    },
+    {
+      "number": "9.5",
+      "title": "Neubau einer Mehrzweckhalle, Friedrich-Hörner-Weg 11, Rothenburg ob der Tauber - Lüftungstechnik",
+      "reference": "VL-328/2015",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Technik",
+        "background": [
+          "Von den Firmen die im Rahmen einer öffentlichen Ausschreibung Angebotsunterlagen angefordert hatten, beteiligten sich an der Submission 2 Firmen. Das Architekturbüro Baurconsult, Haßfurt, schlägt nach Wertung der eingereichten Angebote vor, der Fa. WSH Wurzinger GmbH, Hilpertsweiler, den Auftrag auf der Grundlage des Angebotes vom 28.09.2015 zu erteilen. Nach Prüfung aller Kriterien schließt sich das Stadtbauamt dem Vergabevorschlag des Architekturbüros an."
+        ],
+        "costs": [
+          "Mittel stehen im Rahmen der Gesamtbaumaßnahme zur Verfügung.",
+          "Kostenschätzung: EUR 312.393,27; Auftragssumme: EUR 231.098,12; Minderkosten: EUR 81.295,15."
+        ],
+        "decision": [
+          "Der Auftrag für die Lüftungstechnik beim Neubau einer Mehrzweckhalle, Friedrich-Hörner-Weg 11, wird der Fa. WSH Wurzinger GmbH, Hilpertsweiler, erteilt. Auftragsgrundlage ist das Angebot vom 28.09.2015; die Auftragssumme beträgt EUR 231.098,12."
+        ]
+      }
+    },
+    {
+      "number": "9.6",
+      "title": "Neubau einer Mehrzweckhalle, Friedrich-Hörner-Weg 11, Rothenburg ob der Tauber - Elektroinstallationsarbeiten",
+      "reference": "VL-329/2015",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Technik",
+        "background": [
+          "Von den Firmen die im Rahmen einer öffentlichen Ausschreibung Angebotsunterlagen angefordert hatten, beteiligten sich an der Submission 4 Firmen. Das Architekturbüro Baurconsult, Haßfurt, schlägt nach Wertung der eingereichten Angebote vor, der Fa. Elektro Lochner, Ohrenbach, den Auftrag auf der Grundlage des Angebotes vom 28.10.2015 zu erteilen. Nach Prüfung aller Kriterien schließt sich das Stadtbauamt dem Vergabevorschlag des Architekturbüros an."
+        ],
+        "costs": [
+          "Mittel stehen im Rahmen der Gesamtbaumaßnahme zur Verfügung.",
+          "Kostenschätzung: EUR 470.050,--; Auftragssumme: EUR 486.139,22; Mehrkosten: EUR 16.089,22,"
+        ],
+        "decision": [
+          "Der Auftrag für die Elektroinstallation beim Neubau einer Mehrzweckhalle, Friedrich-Hörner-Weg 11, wird der Fa. Elektro Lochner, Ohrenbach, erteilt. Auftragsgrundlage ist das Angebot vom 28.09.2015; die Auftragssumme beträgt EUR 496.060,43 ./. 2 %Nachlass ohne Bedingung."
+        ]
+      }
+    },
+    {
+      "number": "9.7",
+      "title": "Neubau einer Mehrzweckhalle, Friedrich-Hörner-Weg 11, Rothenburg ob der Tauber - Heizungstechnik",
+      "reference": "VL-330/2015",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Technik",
+        "background": [
+          "Vom Stadtbauamt wurden im Rahmen einer beschränkten Ausschreibung 12 Firmen zur Angebotsabgabe aufgefordert. An der Submission beteiligten sich 5 Firmen. Das Architekturbüro Baurconsult, Haßfurt, schlägt nach Wertung der eingereichten Angebote vor, der Fa. Seiler GmbH, Bad Windsheim den Auftrag auf der Grundlage des Angebotes vom 24.09.2015 zu erteilen. Nach Prüfung aller Kriterien schließt sich das Stadtbauamt dem Vergabevorschlag des Architekturbüros an."
+        ],
+        "costs": [
+          "Mittel stehen im Rahmen der Gesamtbaumaßnahme zur Verfügung.",
+          "Kostenschätzung: EUR 116.277,88; Auftragssumme: EUR 85.374,75; Minderkosten: EUR 30.903,13."
+        ],
+        "decision": [
+          "Der Auftrag für die Heizungstechnik beim Neubau einer Mehrzweckhalle, Friedrich-Hörner-Weg 11, wird der Fa. Seiler GmbH, Bad Windsheim erteilt. Auftragsgrundlage ist das Angebot vom 24.09.2015; die Auftragssumme beträgt EUR 85.374,75"
+        ]
+      }
+    },
+    {
+      "number": "9.8",
+      "title": "Neubau einer Mehrzweckhalle, Friedrich-Hörner-Weg 11, Rothenburg ob der Tauber - Sanitärtechnik",
+      "reference": "VL-331/2015",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Technik",
+        "background": [
+          "Vom Stadtbauamt wurden im Rahmen einer beschränkten Ausschreibung 12 Firmen zur Angebotsabgabe aufgefordert. An der Submission beteiligte sich nur eine Firma. Das Architekturbüro Baurconsult, Haßfurt, schlägt nach Wertung des eingereichten Angebotes vor, der Fa. Hochdanner, Bechhofen, den Auftrag auf der Grundlage des Angebotes vom 28.09.2015 zu erteilen. Nach Prüfung aller Kriterien schließt sich das Stadtbauamt dem Vergabevorschlag des Architekturbüros an."
+        ],
+        "costs": [
+          "Mittel stehen im Rahmen der Gesamtbaumaßnahme zur Verfügung.",
+          "Kostenschätzung: EUR 230.980,31; Auftragssumme: EUR 237.307,67; Mehrkosten: EUR 6.327,36."
+        ],
+        "decision": [
+          "Der Auftrag für die Sanitärtechnik beim Neubau einer Mehrzweckhalle, Friedrich-Hörner-Weg 11, wird der Fa. Hochdanner, Bechhofen, erteilt. Auftragsgrundlage ist das Angebot vom 28.09.2015; die Auftragssumme beträgt EUR 237.307,67."
+        ]
+      }
+    },
+    {
+      "number": "9.9",
+      "title": "Generalsanierung und Erweiterung der Luitpold-Grundschule Rothenburg o.d.T., Topplerschulhaus, Topplerweg 15, Rothenburg ob der Tauber - Dach- und Klempnerarbeiten Altbau",
+      "reference": "VL-334/2015",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Technik",
+        "background": [
+          "Von den Firmen, die im Rahmen einer öffentlichen Ausschreibung Angebotsunterlagen angefordert hatten, beteiligten sich an der Submission 9 Firmen. Das Architektenbüro Christl + Bruchhäuser GmbH, Frankfurt am Main, schlägt nach Wertung der eingereichten Angebote vor, der Fa. Dörfler Bedachung GmbH, Neumühle, den Auftrag auf der Grundlage des Angebotes vom 05.09.2015 zu erteilen. Nach Prüfung aller Kriterien schließt sich das Stadtbauamt dem Vergabevorschlag des Architekturbüros an."
+        ],
+        "costs": [
+          "Mittel stehen im Rahmen der Gesamtbaumaßnahme zur Verfügung.",
+          "Kostenschätzung: EUR 203.910,58; Auftragssumme: EUR 164.979,35; Minderkosten: EUR 38.931,23."
+        ],
+        "decision": [
+          "Der Auftrag für die Dach- und Klempnerarbeiten Altbau bei der Generalsanierung und Erweiterung der Luitpold-Grundschule Rothenburg o.d.T., Topplerschulhaus, wird der Fa. Dörfler Bedachung GmbH, Neumühle, erteilt. Auftragsgrundlage ist das Angebot vom 05.09.2015; die Auftragssumme beträgt EUR 168.346,28 ./. 2 % Nachlass ohne Bedingung."
+        ]
+      }
+    },
+    {
+      "number": "10",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "11",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

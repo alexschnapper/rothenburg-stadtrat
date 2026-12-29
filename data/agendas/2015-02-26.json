@@ -1,0 +1,317 @@
+{
+  "meeting": {
+    "committee": "council",
+    "date": "2015-02-26",
+    "time": "19:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2015-02-19",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 12.02.15",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Vorstellung Gewässerentwicklungskonzept",
+      "reference": "MI-12/2015",
+      "proposal": {
+        "kind": "Mitteilungsvorlage",
+        "department": "Hochbau-Technik",
+        "background": [
+          "Herr Wehner vom beauftragten Büro für Landschafts- + Ortsplanung, TEAM 4, stellt das Gewässerentwicklungskonzept für das Stadtgebiet Rothenburg ob der Tauber im mündlichen Sachvortrag vor."
+        ],
+        "costs": [
+          "Für die Umsetzung des Konzepts sind im Entwurf des Haushalts 2015 und 2016 jeweils EUR 30.000,-- vorgesehen.",
+          "Die Umsetzung wird vom Freistaat Bayern mit 65 % gefördert."
+        ],
+        "decision": []
+      }
+    },
+    {
+      "number": "3",
+      "title": "Neufassung der Straßenausbaubeitragssatzung",
+      "reference": "VL-34/2015",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Verwaltung",
+        "background": [
+          "Die Satzung über die Erhebung eines Straßenausbaubeitrages für die Stadt Rothenburg ob der Tauber bedarf aus mehreren Gründen der Überarbeitung. Zum einen wurden verschiedene Aspekte (separate Berücksichtigung von Randsteinen/Rinnen, Halbteilungsgrundsatz, Höhe der Anteilssätze) durch die überörtliche Prüfung der Jahre 2009 bis 2012 beanstandet. Zum anderen wurde durch eine Änderung des Kommunalabgabengesetzes die Möglichkeit einer Verrentung des Straßenausbaubeitrags auf zehn Jahre als satzungsmäßig regelbare Billigkeitsmaßnahme eingeführt. Gleichzeitig sollte die derzeit geltende Straßenausbaubeitragssatzung an die bestehende Mustersatzung angeglichen werden. Aufgrund der Anzahl der Änderungen sollte zur einfacheren Lesbarkeit die Straßenausbaubeitragssatzung neu erlassen werden. Im Zuge einer Neufassung der Straßenausbaubeitragssatzung werden noch verschiedene andere Punkte aufgegriffen, die in der täglichen Praxis aufgefallen waren (z. B. Vollgeschossmaßstab). Auf die Beratungsvorlage BV-2/2015 zur Stadtratssitzung vom 29.01.2015 wird Bezug genommen."
+        ],
+        "costs": [],
+        "decision": [
+          "Der Stadtrat beschließt die in der Anlage beigefügte Satzung über die Erhebung von Beiträgen zur Deckung des Aufwandes für die Herstellung, Anschaffung, Verbesserung oder Erneuerung von Straßen, Wegen, Plätzen, Parkplätzen, Grünanlagen und Kinderspielplätzen (Ausbaubeitragssatzung – ABS -)."
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Änderung des Stellenplanes 2015 im UA 0100 Beamte",
+      "reference": "VL-59/2015",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Personalamt",
+        "background": [
+          "Im Stellenplan Beamte ist bei UA 0100 die A 13-Stelle der Rechnungsprüfung derzeit befristet mit einer Arbeitszeit von 100 % (1 VK) enthalten und mit einem ku-Vermerk versehen, nach welchem die Arbeitszeit nach Aufarbeitung der Prüfungsrückstände aus früheren Jahren ab 01.01.2016 wieder auf 75 % einer VK zu reduzieren ist. In der letzten Sitzung des Stadtrates wurde dieser Termin auf den 01.01.2017 verlängert (siehe VL-35/2015).",
+          "Der Rechnungsprüfungsausschuss hat allerdings in seiner Sitzung am 19.11.2014 einen Empfehlungsbeschluss gefasst, in welchem die dauerhafte Erhöhung der Arbeitszeit bei der RPA-Stelle auf 100 % gefordert wird. Der dort mehrheitlich beschlossene Antrag wurde an den Stadtrat zur Entscheidung im Rahmen der Haushaltsberatungen/Stellenplan verwiesen.",
+          "Nachdem der Stadtrat in seiner Sitzung am 12.02.2015 dies beraten und mehrheitlich beschlossen hat, dem Empfehlungsbeschluss des Rechnungsprüfungsausschusses auf dauerhafte Besetzung der Stelle des Rechnungsprüfungsamtes mit 100 % Arbeitszeit zu folgen, muss nun noch der Stellenplan dementsprechend geändert werden. Der ku-Vermerk im Stellenplan Beamte UA 0100 (Reduzierung der Arbeitszeit auf 75 % einer VK nach Aufarbeitung der Prüfungsrückstände) ist deshalb zu entfernen. Die RPA-Stelle bleibt nun bei 100 % Arbeitszeit."
+        ],
+        "costs": [
+          "Erhöhung der Arbeitszeit von 75 auf 100 %:",
+          "Erhöhung brutto mtl. ca. 830 €; Mehraufwand mtl. ca. 1.220 €"
+        ],
+        "decision": [
+          "Der ku-Vermerk im Stellenplan Beamte UA 0100 (Reduzierung der Arbeitszeit auf 75 % einer VK nach Aufarbeitung der Prüfungsrückstände) wird entfernt. Die RPA-Stelle bleibt bei 100 % Arbeitszeit."
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "title": "Haushaltsverabschiedung 2015",
+      "reference": "VL-54/2015",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Die Haushaltsplanentwürfe samt Anlagen der Stadt Rothenburg ob der Tauber, der Hospitalstiftung z.Hl. Geist und der weiteren von der Stadt verwalteten rechtsfähigen Stiftungen für das Jahr 2015 wurden in den Sitzungen am 29.01. und 12.02.2015 vom Stadtrat beraten. Die erste und zweite Fortschreibung sowie Änderungen, die sich im Rahmen der Beratungen ergeben haben bzw. beschlossen wurden, sind in den nunmehr zu beschließenden endgültigen Haushaltsplan nebst Anlagen eingearbeitet.",
+          "Nachfolgend die Haushaltssatzungen der Stadt Rothenburg ob der Tauber, der Hospitalstiftung z.Hl. Geist und der weiteren rechtsfähigen Stiftungen für das Haushaltsjahr 2015:",
+          "1. Haushaltssatzung der Stadt Rothenburg ob der Tauber",
+          "Der Stadtrat erlässt folgende Haushaltssatzung der Stadt Rothenburg ob der Tauber unter Zustimmung zu den Haushaltsvollzugsvorschriften für das Haushaltsjahr 2015:",
+          "Haushaltssatzung der Stadt Rothenburg ob der Tauber (Landkreis Ansbach) für das Haushaltsjahr 2014",
+          "Auf Grund der Art. 63 ff. der Gemeindeordnung für den Freistaat Bayern (GO) erlässt die Stadt Rothenburg ob der Tauber folgende Haushaltssatzung:",
+          "§ 1",
+          "Der als Anlage beigefügte Haushaltsplan für das Haushaltsjahr 2015 wird hiermit festgesetzt; er schließt",
+          "im Verwaltungshaushalt in den Einnahmen und Ausgaben mit 32.382.370 EUR und im Vermögenshaushalt in den Einnahmen und Ausgaben mit 14.982.804 EUR",
+          "ab.",
+          "§ 2",
+          "Der Gesamtbetrag der Kreditaufnahme für Investitionen und Investitionsförderungsmaßnahmen wird auf 7.264.234 EUR festgesetzt.",
+          "§ 3",
+          "Verpflichtungsermächtigungen im Vermögenshaushalt werden nicht festgesetzt.",
+          "§ 4",
+          "Die Steuersätze (Hebesätze) für nachstehende Gemeindesteuern werden wie folgt festgesetzt:",
+          "1. Grundsteuern",
+          "a) für die land- und forstwirtschaftlichen Betriebe (A) 340 v.H.",
+          "b) für die übrigen Grundstücke (B) 350 v.H.",
+          "2. Gewerbesteuer 380 v.H.",
+          "§ 5",
+          "Der Höchstbetrag der Kassenkredite zur rechtzeitigen Leistung von Ausgaben nach dem Haushaltsplan wird auf 750.000 EUR festgesetzt.",
+          "§ 6",
+          "Diese Haushaltssatzung tritt am 01. Januar 2015 in Kraft.",
+          "Rothenburg ob der Tauber,",
+          "Stadt Rothenburg ob der Tauber",
+          "Hartl",
+          "Oberbürgermeister",
+          "2. Finanzplan der Stadt Rothenburg ob der Tauber (Art. 70 GO, § 24 KommHV)",
+          "Der Finanzplan der Stadt Rothenburg ob der Tauber und der diesem zu Grunde liegende Investitionsplan für die Jahre 2013 bis 2017 werden mit folgenden Abschlusssummen genehmigt:",
+          "2014 10.821.386 EUR",
+          "2015 14.982.804 EUR",
+          "2016 12.825.187 EUR",
+          "2017 7.777.449 EUR",
+          "2018 5.780.529 EUR.",
+          "3. Haushaltssatzung der Hospitalstiftung z.Hl. Geist Rothenburg ob der Tauber und der weiteren von der Stadt verwalteten rechtsfähigen Stiftungen:",
+          "Haushaltssatzung für die von der Stadt Rothenburg ob der Tauber verwalteten rechtsfähigen Stiftungen für das Haushaltsjahr 2015",
+          "Auf Grund des Art. 20 Abs. 3 des Bayer. Stiftungsgesetzes (BayStG) in Verbindung mit Art. 63 ff. der Bayer. Gemeindeordnung (GO) erlässt die Stadt Rothenburg ob der Tauber folgende Haushaltssatzung:",
+          "§ 1",
+          "Die als Anlage beigefügten Haushaltspläne für das Haushaltsjahr 2015 werden hiermit festgesetzt; sie schließen",
+          "in den Einnahmen und Ausgaben",
+          "im Verwaltungshaushalt für die",
+          "Hospitalstiftung zum Hl. Geist 606.345 EUR Allgemeine Unterrichtsstiftung 1.200 EUR Allgemeine Wohlfahrtsstiftung 1.650 EUR Dorndorff- und von Winterbachstiftung 6.000 EUR",
+          "und im Vermögenshaushalt für die",
+          "Hospitalstiftung zum Hl. Geist 3.010.000 EUR Allgemeine Unterrichtsstiftung 450 EUR Allgemeine Wohlfahrtsstiftung 550 EUR Dorndorff- und von Winterbachstiftung 112.750 EUR.",
+          "§ 2",
+          "Der Gesamtbetrag der Kreditaufnahme für Investitionen und Investitionsförderungsmaßnahmen für die Hospitalstiftung z.Hl. Geist wird auf 2.000.000 EUR festgesetzt. Weitere Kreditaufnahmen sind nicht vorgesehen.",
+          "§ 3",
+          "Verpflichtungsermächtigungen im Vermögenshaushalt der Stiftungen werden nicht festgesetzt.",
+          "§ 4",
+          "Der Höchstbetrag der Kassenkredite zur rechtzeigen Leistung von Ausgaben nach dem Haushaltsplan der Hospitalstiftung zum Hl. Geist wird auf 75.000 EUR festgesetzt.",
+          "§ 5",
+          "Für den Vollzug der Haushaltspläne der Stiftungen gelten die Geschäftsordnung des Stadtrates und die Vollzugsvorschriften zum Haushalt der Stadt Rothenburg ob der Tauber sinngemäß.",
+          "§ 6",
+          "Diese Haushaltssatzung tritt am 01. Januar 2015 in Kraft.",
+          "Rothenburg ob der Tauber,",
+          "Stadt Rothenburg ob der Tauber",
+          "Hartl",
+          "Oberbürgermeister",
+          "4. Finanzplan der Hospitalstiftung zum Hl. Geist Rothenburg ob der Tauber (Art. 70 GO, § 24 KommHV)",
+          "Der Finanzplan der Hospitalstiftung und der diesem zu Grunde liegende Investitionsplan für die Jahre 2014 bis 2018 werden mit folgenden Abschlusssummen genehmigt:",
+          "2014 217.017 EUR",
+          "2015 3.010.000 EUR",
+          "2016 2.243.331 EUR",
+          "2017 226.126 EUR",
+          "2018 209.510 EUR."
+        ],
+        "costs": [
+          "Entfällt."
+        ],
+        "decision": [
+          "Zu 1: Der Stadtrat stimmt der Haushaltssatzung, dem Haushaltsplan und den Haushaltsvollzugsvorschriften der Stadt Rothenburg ob der Tauber für das Haushaltsjahr 2015 zu.",
+          "Zu 2: Der Stadtrat stimmt dem Finanz- und Investitionsplan der Stadt Rothenburg ob der Tauber für die Finanzplanungsjahre 2014 bis 2018 zu.",
+          "Zu 3: Der Stadtrat stimmt der Haushaltssatzung und den Haushaltsplänen für die Hospitalstiftung zum Hl. Geist Rothenburg ob der Tauber und der übrigen von der Stadt Rothenburg ob der Tauber verwalteten rechtsfähigen Stiftungen für das Haushaltsjahr 2015 zu.",
+          "Zu 4: Der Stadtrat stimmt dem Finanz- und Investitionsplan der Hospitalstiftung zum Hl. Geist Rothenburg ob der Tauber für die Finanzplanungsjahre 2014 bis 2018 zu."
+        ]
+      }
+    },
+    {
+      "number": "6",
+      "title": "Anbringen einer Bronzetafel an der inneren Friedhofsmauer",
+      "reference": "VL-41/2015",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Liegenschaftsverwaltung",
+        "background": [
+          "Mit Schreiben vom 15.01.2015 beantragen Herr [Name im Original], Rothenburg o.d.T., und Herr [Name im Original], Dorsten-Holsterhausen, die Anbringung einer Bronzetafel an der inneren Friedhofsmauer, im Bereich der Aussegnungshalle. Damit soll an die Erschießung des Rothenburger Volkssturm-Deserteurs Johann Rößler am 07. April 1945 erinnert werden.",
+          "Außerdem wird um Beteiligung an den Kosten von ca. 1.400,00 € zusätzlich Anbringungskosten gebeten.",
+          "Auf die Ausführungen in dem o.g. Schreiben sowie auf den beigefügten Zeitungsartikel und die Publikation wird Bezug genommen.",
+          "Von Seiten der Verwaltung steht man dem Vorhaben positiv gegenüber."
+        ],
+        "costs": [
+          "Übernahme der Kosten in Höhe von ca. 1.400 € zzgl. Kosten des Bauhofes für die Anbringung."
+        ],
+        "decision": [
+          "Die Stadt Rothenburg ob der Tauber stimmt der Anbringung einer Bronzetafel zur Erinnerung an die Erschießung von Herrn Johann Rößler an der inneren Friedhofsmauer zu. Die Kosten für die Herstellung der Gedenktafel sowie die Anbringung werden von der Stadt Rothenburg übernommen."
+        ]
+      }
+    },
+    {
+      "number": "7",
+      "title": "Einrichtung eines gebundenen Ganztagszuges ab dem Schuljahr 2015/16 im Topplerschulhaus der Luitpold-Grundschule",
+      "reference": "VL-57/2015",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Amt für Schul- und Sportangelegenheiten",
+        "background": [
+          "Durch den Erweiterungsbau am Topplerschulhaus sind mit Beginn des Schuljahres 2015/16 die räumlichen Möglichkeiten (insbesondere Mittagsverpflegung) gegeben, dort einen Ganztagszug einzurichten. Dieser würde ergänzend zu den bisherigen Teilzeitklassen angeboten werden. Es ist beabsichtigt zunächst mit einer Ganztagsklasse zu beginnen und dies dann die nächsten Jahre über alle Jahrgangsstufen einzügig auszuweiten. Hiermit könnte dem Wunsch der Eltern nach längeren Betreuungszeiten der Schüler/innen am Nachmittag Rechnung getragen werden. Da die Ganztagsklassen in der Valentin-Ickelsamer-Mittelschule Rothenburg ob der Tauber seit vielen Jahren erfolgreich angeboten werden, könnte die bisherige Lücke im Grundschulbereich hiermit geschlossen werden.",
+          "Der Freistaat Bayern gewährt für entstehende externe Personal-/Honorarkosten zur Abdeckung der zusätzlichen Betreuungszeiten pro Ganztagsklasse und Schuljahr einen Zuschuss von 6.100,- € sowie 12 zusätzliche Lehrerstunden für den zusätzlichen Nachmittagsunterricht. Der Freistaat übernimmt zwar auch die Trägerschaft für die gebundene Ganztagsschule, dafür haben die Kommunen als Schulaufwandsträger allerdings die Verpflichtung, den zusätzlichen Sachaufwand zu übernehmen und sich mit einem Zuschuss von 5.000,- € pro Klasse und Schuljahr zu beteiligen. Hierdurch ergeben sich für die Stadt im Schuljahr 2015/16 bei zunächst nur einer Ganztagsklasse Kosten in Höhe von 5.000,- €.",
+          "Da ein entsprechender Bedarf vorhanden ist und ein ergänzendes Ganztagsangebot auch aus pädagogischer Sicht äußerst wünschenswert ist, wird die Einrichtung eines gebundenen Ganztagszuges ab dem Schuljahr 2015/2016 im Topplerschulhaus der Luitpold-Grundschule vorgeschlagen. Der entsprechende Antrag bei der Regierung von Mittelfranken ist zu stellen. Im Rahmen des staatl. Förderantrags für die Baumaßnahme wurde bereits Anfang 2013 ein positiver Vorbescheid vom Bay. Staatsministerium für Unterricht und Kultus hierzu erlassen.",
+          "Auf Antrag der Schulleitung wird zudem vorgeschlagen, dass die Stadt als Kooperationspartner für die außerunterrichtlichen Tätigkeiten auftritt und deren Abwicklung übernimmt."
+        ],
+        "costs": [
+          "Zuschuss Freistaat Bayern pro Klasse / Schuljahr 6.100 €",
+          "Eigenanteil der Stadt pro Ganztagsklasse 5.000 €",
+          "Der Eigenanteil wird sich in den nächsten Schuljahren entsprechend der Anzahl der Ganztagsklassen noch erhöhen (bis 20.000 €)."
+        ],
+        "decision": [
+          "Der Einrichtung eines gebundenen Ganztagszuges ab dem Schuljahr 2015/16 im Topplerschulhaus der Luitpold-Grundschule wird zugestimmt. Die Stadt Rothenburg ob der Tauber tritt mit Zustimmung der Schulleitung im Schuljahr 2015/16 als Kooperationspartner für die außerunterrichtliche Tätigkeiten an der gebundenen Ganztagsklasse auf und trägt den Eigenanteil der Kosten."
+        ]
+      }
+    },
+    {
+      "number": "8",
+      "title": "Vergaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "8.1",
+      "title": "Hosp. Gebäude Spitalgasse 48, Rothenburg ob der Tauber; Umbau zum Schülerwohnheim - Gerüstbauarbeiten",
+      "reference": "VL-55/2015",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Technik",
+        "background": [
+          "Von den vom Stadtbauamt im Rahmen einer beschränkten Ausschreibung zur Angebotsabgabe aufgeforderten Firmen haben sich an der Submission 8 Firmen beteiligt. Nach Wertung und Prüfung der eingereichten Angebote durch das Büro Grellmann Kriebel Teichmann, Würzburg, wird vorgeschlagen, der Fa. Fuchs Gerüstbau GmbH, Eisingen, den Auftrag auf der Grundlage des Angebotes vom 02.02.2015 zu erteilen."
+        ],
+        "costs": [
+          "Mittel stehen im Rahmen der Gesamtbaumaßnahme zur Verfügung. Kostenschätzung EUR 88.250,--; Auftragssumme EUR 69.425,72; Minderkosten EUR 18.824,28."
+        ],
+        "decision": [
+          "Der Auftrag für die Gerüstbauarbeiten beim Umbau des hosp. Gebäudes Spitalgasse 48, Rothenburg ob der Tauber, zum Schülerwohnheim wird der Fa. Fuchs Gerüstbau GmbH, Eisingen erteilt. Auftragsgrundlage ist das Angebot vom 02.02.2015; die Auftragssumme beträgt EUR 71.572,91 ./. 3 % Nachlass ohne Bedingung."
+        ]
+      }
+    },
+    {
+      "number": "8.2",
+      "title": "Gewerbegebiet Ansbacher Straße - Planungsleistungen",
+      "reference": "VL-39/2015",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Tiefbau-Technik",
+        "background": [
+          "Die Grundlagenermittlung und Vorplanung für den Straßen- und Kanalbau für das Gewerbegebiet Ansbacher Straße ist durch das Ingenieurbüro Härtfelder, Feuchtwangen, erbracht. Darauf aufbauend sind die weiteren Planungsleistungen sowie die Aufstellung des Bebauungsplanes zu beauftragen. Hierfür hat dieses Büro Härtfelder einen Honorarvorschlag auf Grundlage der HOAI 2013 vorgelegt. Die Vorkenntnisse sind durch eine entsprechende Minderung bei den HOAI-Sätzen angemessen berücksichtigt.",
+          "Nach der Fläche des Plangebietes für den Bebauungsplan bzw. auf Grundlage der Kostenschätzung der Vorplanung ergeben sich folgende Honorare:",
+          "1. Bebauungsplan € 32.971,35",
+          "2. Verkehrsanlagen (Leistungsphase 3 – 9 einschl. örtliche BÜ) € 38.085,39",
+          "3. Ingenieurbauwerke (Leistungsphase 3 – 9 einschl. örtliche BÜ) € 76.822,83",
+          "Für die Verkehrsanlagen und die Ingenieurbauwerke ist eine stufenweise Beauftragung vorzusehen"
+        ],
+        "costs": [
+          "Mittel stehen bei folgenden Haushaltsstellen zur Verfügung:",
+          "1.7910.9400 – Vorplanung Gewerbegebiet Ansbacher Straße (Bebauungsplan) 50.000,-- € 1.7910.9510 – Gewerbegebiet Ansbacher Straße (Straßenbau) 100.000,-- €",
+          "Im Haushaltsentwurf 2015 sind folgende Mittel vorgesehen:",
+          "1.7041.9535 – Gewerbegebiet Ansbacher Straße (Kanalbau) 45.000,-- € 1.7041.9536 - Gewerbegebiet Ansbacher Straße (Kanalbau Hausanschlüsse) 5.000,-- €"
+        ],
+        "decision": [
+          "Die Planungsleistungen (Bebauungsplan, Verkehrsanlagen und Ingenieurbauwerke) für das Gewerbegebiet Ansbacher Straße - innere Erschließung - werden an das Ingenieurbüro Härtfelder, Feuchtwangen, auf Grundlage des Honorarangebotes vom 02.02.2015 vergeben. Für die Verkehrsanlagen und die Ingenieurbauwerke ist eine stufenweise Beauftragung vorzusehen.",
+          "Folgende Mittel werden im Haushalt 2015 bereitgestellt:",
+          "1.7041.9535 – Gewerbegebiet Ansbacher Straße (Kanalbau) 45.000,-- € 1.7041.9536 - Gewerbegebiet Ansbacher Straße (Kanalbau Hausanschlüsse) 5.000,-- €."
+        ]
+      }
+    },
+    {
+      "number": "9",
+      "title": "Weihnachtsmarkt, Budenvordächer",
+      "reference": "VL-46/2015",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Gewerbeamt",
+        "background": [
+          "Aus den Reihen der Teilnehmer/innen wurde immer wieder die offene Pultdachkonstruktion der städtischen Buden kritisiert, weil sowohl die Auslagen als auch die Kunden/innen bei entsprechender, jahrestypischer Witterung ungeschützt Wind und Wetter ausgesetzt seien. Aus diesem Grund sind etliche, individuelle Hilfskonstruktionen an einigen Ständen angebracht worden. Diese unterschiedlichen, provisorischen Notlösungen genügen den Ansprüchen an das einheitliche Gesamterscheinungsbild des Rothenburger Reiterlesmarkt nicht. Punktuelle Recherchen in anderen Städten ergaben, dass Vordachkonstruktionen zum bewährten Schutz von Kundschaft und Waren schon immer üblich sind. (Auch in Rothenburg gab es in früheren Zeiten ein Vordach, auf dessen ehemalige Balkenkonstruktion nun zurückgegriffen und teilweise weiterverwendet werden kann).",
+          "Auf der Nachbesprechung zum Rothenburger Reiterlesmarkt am 20.02.2013 unter Vorsitz von BM Kurt Förster mit Beschickern und Verwaltungsmitarbeitern wurde vereinbart, für die Saison 2013 eine Musterbude mit einer Vordachkonstruktion aufzubauen.",
+          "Die gewünschte Bemusterung gefiel farblich und gestalterisch nicht. Auf der Stadtratssitzung am 27.02.2014 (VL-53/2014) wurde die Abstimmung über die Vordächer der Verkaufsbuden auf dem Weihnachtsmarkt vertagt. Die Verwaltung wurde beauftragt, eine weitere Musterbude mit Vordachplane in dezenterem Farbton und seitlich geschlossener Giebel (= Haubenplane) für den Reiterlesmarkt 2014 aufzustellen. Bei der Planung wurde das Büro für Messen und Märkte vom Bauamt und der Fa. Käthe Wohlfahrt unterstützt.",
+          "Die Einholung von Angeboten über eine solche qualitativ hochwertige, schwerentflammbare und konfektionierte Haubenplane in dezentem, dunklerem Rotton in seidenmatter Oberfläche ergab schließlich ein befriedigendes Ergebnis. Die handwerkliche Ausführung der zweiten Musterbude übernahm wieder der Bauhof.",
+          "Die aktuelle Musterbude mit Vordach und Haubenplane in dezentem Ziegelrotbraun stand heuer rechts vom Rathaus Portal (s. Fotos Anhang). Bei der Konstruktion wäre das zurzeit noch recht massive traufseitige Frontbrett in Höhe und Stärke nachzubessern.",
+          "Fakten:",
+          "– Benötigte Gesamtlänge bei jeweils 4,00 m Tiefe für alle Buden mit Pultdach: 285 m",
+          "– Kostenschätzung bei Sammelbestellung, konfektioniert pro Bude:",
+          "o ≈ 590.-€ Konstruktion",
+          "– Plane",
+          "– 6m: ≈530.-€",
+          "– 4m: ≈464.-€",
+          "– 3m: ≈413.-€",
+          "– Sondermaße extra.",
+          "– Die Eigentümer privater Buden beziehen die Planen nach ihren Maßen auch direkt von der anbietenden Firma zu denselben Sammelbestellungs- Konditionen der Stadt, sofern die Bestellungen in einem bestimmten Zeitrahmen dort eingehen. Ansonsten würde ein Mindermengenzuschlag hinzukommen.",
+          "– Die Nachrüstung der Vordächer erstreckt sich auf 2 Jahre. Im Jahre 2016 müssen sämtliche Buden die einheitliche Konstruktion (verbindlicher Bauplan durch Stadtbauamt) mit den vorgegebenen Haubenplanen zum Reiterlesmarkt montiert haben. Ausnahmen: Stände im (ehemaligen Feuerwehr-)Gewölbe und im Lichthof. Weitere Ausnahmen bei besonderer Begründung durch attraktiven privaten Stand auf entsprechenden Antrag möglich.",
+          "– Das Meinungsbild der Austellerinnen und Aussteller über Konstruktion und Farbe der Muster Vordach Bude fällt laut Auswertung der Abfrage 2014 wie folgt aus:",
+          "– Befürworter: ≈50%",
+          "– Unentschiedene: ≈25%",
+          "– Ablehner: ≈25%.",
+          "Resümee:",
+          "Unter folgenden Prämissen sind Vordächer unerlässlich:",
+          "– Beibehalten der Pultdachbuden",
+          "o (Alternative: giebelständige Buden mit integriertem Dachüberstand, abgesenkter, kundenfreundlicher Thekenhöhe in Systembauweise, komplett (=privat und städtisch) neu anschaffen; nach grober Schätzung: 350 000.- €; zeitverzögert via Gebühren refinanzierbar)",
+          "– Erhöhung der Aufenthaltsqualität für Kunden und Besucher des Marktes.",
+          "– Serviceleistung für teilnehmende Budenbetreiber und deren Personal.",
+          "– Verbesserter Schutz der Auslagen.",
+          "– Permanentes, durchgängiges, äußere Erscheinungsbild des Marktes.",
+          "– Keine mehr oder minder störenden uneinheitlichen individuellen Notlösungen."
+        ],
+        "costs": [
+          "Für 20 städtische, nachzurüstende Buden würden anfallen:",
+          "590.-€ + 530.-€= 1120.-€ x 20 = 22400.-€",
+          "Sofern die gesamten Kosten umgelegt werden, belastet die Anschaffung der Planen und der Unterkonstruktionen den städtischen Haushalt nicht.",
+          "Erhöhung der Budenmiete für Weihnachtsmart / Auf- und Abbau/ Einlagerung von derzeit 300.-€ netto um 190.-€ auf 490.-€ netto.",
+          "Nach ≈ 4 Jahren hätten sich die Umrüstkosten über die angepasste Budenmieten in Höhe von 490.-€ netto amortisiert.",
+          "Auf den HH Stellen 1.7391.9350 und 0.7391.5030 stehen für 2015 noch 11500.-€ zur Verfügung."
+        ],
+        "decision": [
+          "Der Stadtrat beschließt die verbindliche Montage der Vordachkonstruktion nach Bauplan des Stadtbauamtes innerhalb zweier Jahre. Mit dem Reiterlesmarkt 2016 sind sämtliche Buden umgerüstet. Die Stadt, Messen und Märkte, sowie private Budeneigentümer bestellen ihre jeweiligen Planen direkt bei derselben Firma. Die Umrüst-Ausgaben der städtischen Leih Buden werden über die angepasste Leihgebühr refinanziert."
+        ]
+      }
+    },
+    {
+      "number": "10",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "11",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

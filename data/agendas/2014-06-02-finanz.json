@@ -1,0 +1,107 @@
+{
+  "meeting": {
+    "committee": "finanz",
+    "date": "2014-06-02",
+    "time": "19:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2014-05-30",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Genehmigung einer Auslandsdienstreise für Herrn Bürgermeister Dieter Kölle; Gewährung von Zuschüssen",
+      "reference": "VL-170/2014",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "I/1b Vorzimmer OB und RR",
+        "background": [
+          "Am Wochenende vom 08. – 10.08.14 feiert die Partnerstadt Susdal ihr 990-jähriges Jubiläum. Die Stadt Rothenburg ob der Tauber wurde eingeladen, diesen Anlass mitzufeiern. Herr Bürgermeister Dieter Kölle beabsichtigt die Gelegenheit zu nutzen, in Susdal seinen Antrittsbesuch als neu gewählter stellvertretender Bürgermeister zu starten. Des weiteren wurde von einzelnen Mitgliedern des Stadtrates Interesse bekundet, ihn zu begleiten, so dass eine kleine Delegation die Stadt bei den Feierlichkeiten vertreten würde. Es wird vorgeschlagen, den teilnehmenden Damen und Herren des Stadtrates einen Reisekostenzuschuss von 250 € gewähren."
+        ],
+        "costs": [
+          "Die Kosten können noch nicht geschätzt werden, da die Kosten für den Flug, eine eventuell nötige Übernachtung in Moskau und die genaue Zahl der teilnehmenden Damen und Herren des Stadtrates nicht bekannt ist."
+        ],
+        "decision": [
+          "1. Die Auslandsdienstreise zu Besuch der Jubiläumsfeierlichkeiten in der Partnerstadt Susdal für Herrn Bürgermeister Dieter Kölle wird genehmigt.",
+          "2. Mitreisende Damen und Herren des Stadtrates wird ein Reisekostenzuschuss von 250 € ge währt"
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "title": "Zuschuss zur Instandsetzung der Außenanlagen im KiGa Heckenacker",
+      "reference": "VL-159/2014",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Am 26.07.2012 (VL-211/2012) hat der Stadtrat zur Instandsetzung der Außenanlagen im Kindergarten Heckenacker einen Zuschuss in Höhe von 25 v.H. der Gesamtkosten (hier: 66.000 €), maximal 16.500 € beschlossen. Nachdem der Zuschuss durch die Evang.-Luth. Verwaltungsstelle 2012 nicht abgerufen wurde, wurde im Haushalt 2013 bei der HhSt. 0.4641.7060 ein Ansatz in Höhe von 16.500 € gebildet. Auch im Haushaltsjahr 2013 wurde der Zuschuss nicht abgerufen. Eine erneute Veranschlagung im Haushalt 2014 ist nicht erfolgt.",
+          "Nunmehr hat die Evang.-Luth. Verwaltungsstelle den Verwendungsnachweis vorgelegt mit Gesamtkosten in Höhe von 78.897,03 €. Da ein Ansatz im Haushalt 2014 nicht mehr vorhanden ist, muss im Hauptausschuss erneut über die Gewährung des Zuschusses beschlossen werden. Die Verwaltung schlägt vor, den Zuschuss in Höhe von 16.500 € zu gewähren."
+        ],
+        "costs": [
+          "Außerplanmäßige Ausgabe in Höhe von 16.500 € bei der HhSt. 0.4641.7060. Deckung erfolgt durch Mehreinnahmen bei der HhSt. 0.8811.1191 (Benutzungsentgelt Windpark)"
+        ],
+        "decision": [
+          "Der Hauptausschuss gewährt der Evang.-Luth. Kirchengemeinde St. Jakob zu den Gesamtkosten für die Instandsetzung der Außenanlagen im Kindergarten Heckenacker einen Zuschuss in Höhe von 16.500 €. Die außerplanmäßige Ausgabe bei der HhSt. 0.4641.7060 wird genehmigt."
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Private Montessorischule, Sekundarstufe Herrngasse 17, Rothenburg ob der Tauber - Gebäude Burggasse 18 - Estricharbeiten",
+      "reference": "MI-45/2014",
+      "proposal": {
+        "kind": "Dringlichkeitsentscheidung",
+        "department": "Hochbau-Technik",
+        "background": [
+          "Der Boden in der Mensa der Montessorischule im Gebäude Burggasse 18 war durch einen Kanalrückstau im Sommer 2011 überschwemmt. Wie sich erst durch einen Einbruch des Gipstrockenestrichs im Nachhinein (Jahresende 2013) herausstellte war dieser durchfeuchtet und musste schnellstmöglich ausgetauscht werden.",
+          "Der Auftrag wurde nach Ausschreibung am 06.02.2014 an die Fa. Michael Göttfert, Rothenburg o.d.T., mit einer Auftragssumme in Höhe von EUR 13.657,78 erteilt.",
+          "Mittel für den laufenden Unterhalt sind im Haushalt 2014 aber nur in Höhe von EUR 5.000,-- vorhanden. Deckung kann durch Verwendung des in diesem Jahr nicht benötigten Haushaltsansatzes für Verwaltungsgebäude, Rathaus, Sanierung Fundamt, Wand und Boden, in Höhe von EUR 15.000,-- erfolgen. Wand und Boden des Fundamtes kann im Jahr 2015 saniert werden.",
+          "Da die Schlussrechnung der Fa. Göttfert bereits seit 08.04.2014 vorliegt und zwischenzeitlich geprüft ist, hat Herr Oberbürgermeister Hartl für die Haushaltsüberschreitung am 02.05.2014 eine Dringlichkeitsentscheidung gem. Art. 37 Abs. 3 GO getroffen."
+        ],
+        "costs": [
+          "Siehe Sachverhalt."
+        ],
+        "decision": []
+      }
+    },
+    {
+      "number": "5",
+      "title": "Ratstrinkstube, Marktplatz 2, Rothenburg ob der Tauber; Sanierung Fassade und Dach - Natursteinrestaurierung - Auftragserweiterung",
+      "reference": "MI-49/2014",
+      "proposal": {
+        "kind": "Dringlichkeitsentscheidung",
+        "department": "Hochbau-Technik",
+        "background": [
+          "Die Fa. Herzig, Rot am See, hat mit Zuschlagsschreiben vom 17.06.2013 den Auftrag zur Ausführung der Natursteinrestaurierungsarbeiten bei o.g. Baumaßnahme erhalten. Die Auftragssumme beträgt EUR 23.409,54 ./. 2 % Nachlass o.B..",
+          "Zwischenzeitlich wurden Massenmehrungen gegenüber dem Leistungsverzeichnis notwendig und zusätzliche Leistungen erforderlich. Für die Leistungsverzeichnis(LV)-Erstellung waren die Natursteinbauteile augenscheinlich auf Schäden hin untersucht und mit den erforderlichen Maßnahmen und Massen vom beauftragten Architekturbüro Jechnerer in das LV übernommen worden. Nach der großflächigen Abnahme der Fassungsschichten an den Gewänden wurden weitaus umfangreichere Schäden erkennbar. Dadurch entstanden die Massenmehrungen beim Ausbau von Fremdkörpern, Festigung, Antragungen und Einsetzen von Vierungen. Weitere zusätzliche Leistungen wurden erst nach Gerüststellung und nach Abnahme der Natursteinbauteile ersichtlich. Außerdem wurden von der Fa. Herzig aufgrund zu geringer Restmaterialquerschnitte an Wappen und Schrifttafeln jeweils Stahl-Einfassungen für den Reichsadler und die Wappentafel empfohlen.",
+          "Für diese zusätzlichen Leistungen waren in der Kostenfortschreibung des Büro Jechnerer vom 19.09.2013 EUR 12.000,-- angesetzt.",
+          "Nun teilte das Architekturbüro Jechnerer mit, dass derzeit der zu erwartende Abrechnungsstand bei den Natursteinrestaurierungsarbeiten EUR 38.000,-- beträgt. Dies bedeutet eine Auftragserweiterung um ca. EUR 15.000,-- brutto.",
+          "Herr Oberbürgermeister Hartl hat für die Auftragserweiterung eine Dringlichkeitsentscheidung gem. Art. 37 Abs. 3 GO getroffen, da die Arbeiten laufend durchgeführt wurden und die 5. Abschlagsrechnung der Fa. Herzig dringend angewiesen werden musste."
+        ],
+        "costs": [
+          "Mittel stehen im Rahmen der Gesamtbaumaßnahme voraussichtlich ausreichend zur Verfügung (die Problematik bei der Ausführung der Putzarbeiten lässt noch keinen endgültigen Kostenüberblick zu)."
+        ],
+        "decision": []
+      }
+    },
+    {
+      "number": "6",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "7",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

@@ -294,6 +294,307 @@
     "manual": true
   },
   {
+    "date": "2014-01-13",
+    "committee": "council",
+    "title": "Stadtrat",
+    "agendaUrl": null,
+    "manual": true
+  },
+  {
+    "date": "2014-01-23",
+    "committee": "council",
+    "title": "Stadtrat",
+    "agendaUrl": null,
+    "manual": true
+  },
+  {
+    "date": "2014-01-30",
+    "committee": "council",
+    "title": "Stadtrat",
+    "agendaUrl": null,
+    "manual": true
+  },
+  {
+    "date": "2014-02-03",
+    "committee": "kultur",
+    "title": "Kulturausschuss",
+    "agendaUrl": null,
+    "manual": true
+  },
+  {
+    "date": "2014-02-06",
+    "committee": "council",
+    "title": "Stadtrat",
+    "agendaUrl": null,
+    "manual": true
+  },
+  {
+    "date": "2014-02-27",
+    "committee": "council",
+    "title": "Stadtrat",
+    "agendaUrl": null,
+    "manual": true
+  },
+  {
+    "date": "2014-03-24",
+    "committee": "council",
+    "title": "Stadtrat",
+    "agendaUrl": null,
+    "manual": true
+  },
+  {
+    "date": "2014-03-27",
+    "committee": "council",
+    "title": "Stadtrat",
+    "agendaUrl": null,
+    "manual": true
+  },
+  {
+    "date": "2014-05-08",
+    "committee": "council",
+    "title": "Stadtrat",
+    "agendaUrl": null,
+    "manual": true
+  },
+  {
+    "date": "2014-05-22",
+    "committee": "council",
+    "title": "Stadtrat",
+    "agendaUrl": null,
+    "manual": true
+  },
+  {
+    "date": "2014-05-26",
+    "committee": "bau",
+    "title": "Bauausschuss",
+    "agendaUrl": null,
+    "manual": true
+  },
+  {
+    "date": "2014-06-02",
+    "committee": "finanz",
+    "title": "Finanzausschuss",
+    "agendaUrl": null,
+    "manual": true
+  },
+  {
+    "date": "2014-06-05",
+    "committee": "kultur",
+    "title": "Kulturausschuss",
+    "agendaUrl": null,
+    "manual": true
+  },
+  {
+    "date": "2014-06-23",
+    "committee": "bau",
+    "title": "Bauausschuss",
+    "agendaUrl": null,
+    "manual": true
+  },
+  {
+    "date": "2014-06-26",
+    "committee": "council",
+    "title": "Stadtrat",
+    "agendaUrl": null,
+    "manual": true
+  },
+  {
+    "date": "2014-07-24",
+    "committee": "council",
+    "title": "Stadtrat",
+    "agendaUrl": null,
+    "manual": true
+  },
+  {
+    "date": "2014-08-28",
+    "committee": "ferien",
+    "title": "Ferienausschuss",
+    "agendaUrl": null,
+    "manual": true
+  },
+  {
+    "date": "2014-09-25",
+    "committee": "council",
+    "title": "Stadtrat",
+    "agendaUrl": null,
+    "manual": true
+  },
+  {
+    "date": "2014-10-23",
+    "committee": "council",
+    "title": "Stadtrat",
+    "agendaUrl": null,
+    "manual": true
+  },
+  {
+    "date": "2014-11-27",
+    "committee": "council",
+    "title": "Stadtrat",
+    "agendaUrl": null,
+    "manual": true
+  },
+  {
+    "date": "2014-12-18",
+    "committee": "council",
+    "title": "Stadtrat",
+    "agendaUrl": null,
+    "manual": true
+  },
+  {
+    "date": "2015-01-22",
+    "committee": "kultur",
+    "title": "Kulturausschuss",
+    "agendaUrl": null,
+    "manual": true
+  },
+  {
+    "date": "2015-01-29",
+    "committee": "council",
+    "title": "Stadtrat",
+    "agendaUrl": null,
+    "manual": true
+  },
+  {
+    "date": "2015-02-12",
+    "committee": "council",
+    "title": "Stadtrat",
+    "agendaUrl": null,
+    "manual": true
+  },
+  {
+    "date": "2015-02-26",
+    "committee": "council",
+    "title": "Stadtrat",
+    "agendaUrl": null,
+    "manual": true
+  },
+  {
+    "date": "2015-03-05",
+    "committee": "council",
+    "title": "Stadtrat",
+    "agendaUrl": null,
+    "manual": true
+  },
+  {
+    "date": "2015-03-09",
+    "committee": "bau",
+    "title": "Bauausschuss",
+    "agendaUrl": null,
+    "manual": true
+  },
+  {
+    "date": "2015-03-26",
+    "committee": "council",
+    "title": "Stadtrat",
+    "agendaUrl": null,
+    "manual": true
+  },
+  {
+    "date": "2015-04-16",
+    "committee": "finanz",
+    "title": "Finanzausschuss",
+    "agendaUrl": null,
+    "manual": true
+  },
+  {
+    "date": "2015-04-30",
+    "committee": "council",
+    "title": "Stadtrat",
+    "agendaUrl": null,
+    "manual": true
+  },
+  {
+    "date": "2015-05-21",
+    "committee": "council",
+    "title": "Stadtrat",
+    "agendaUrl": null,
+    "manual": true
+  },
+  {
+    "date": "2015-06-25",
+    "committee": "council",
+    "title": "Stadtrat",
+    "agendaUrl": null,
+    "manual": true
+  },
+  {
+    "date": "2015-07-23",
+    "committee": "finanz",
+    "title": "Finanzausschuss",
+    "agendaUrl": null,
+    "manual": true
+  },
+  {
+    "date": "2015-07-30",
+    "committee": "council",
+    "title": "Stadtrat",
+    "agendaUrl": null,
+    "manual": true
+  },
+  {
+    "date": "2015-08-27",
+    "committee": "ferien",
+    "title": "Ferienausschuss",
+    "agendaUrl": null,
+    "manual": true
+  },
+  {
+    "date": "2015-09-21",
+    "committee": "bau",
+    "title": "Bauausschuss",
+    "agendaUrl": null,
+    "manual": true
+  },
+  {
+    "date": "2015-09-24",
+    "committee": "council",
+    "title": "Stadtrat",
+    "agendaUrl": null,
+    "manual": true
+  },
+  {
+    "date": "2015-10-01",
+    "committee": "finanz",
+    "title": "Finanzausschuss",
+    "agendaUrl": null,
+    "manual": true
+  },
+  {
+    "date": "2015-10-08",
+    "committee": "kultur",
+    "title": "Kulturausschuss",
+    "agendaUrl": null,
+    "manual": true
+  },
+  {
+    "date": "2015-10-22",
+    "committee": "council",
+    "title": "Stadtrat",
+    "agendaUrl": null,
+    "manual": true
+  },
+  {
+    "date": "2015-12-03",
+    "committee": "finanz",
+    "title": "Finanzausschuss",
+    "agendaUrl": null,
+    "manual": true
+  },
+  {
+    "date": "2015-12-14",
+    "committee": "bau",
+    "title": "Bauausschuss",
+    "agendaUrl": null,
+    "manual": true
+  },
+  {
+    "date": "2015-12-17",
+    "committee": "council",
+    "title": "Stadtrat",
+    "agendaUrl": null,
+    "manual": true
+  },
+  {
     "date": "2025-01-16",
     "committee": "council",
     "title": "Stadtrat – 1. Lesung Haushalt",

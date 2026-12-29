@@ -1,0 +1,49 @@
+{
+  "meeting": {
+    "committee": "council",
+    "date": "2014-03-24",
+    "time": "18:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2014-03-13",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Bürgerentscheide am 02.03.2014 Ergebnisfeststellung",
+      "reference": "VL-65/2014",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Einwohnermelde- und Ordnungsamt",
+        "background": [
+          "Bei den Bürgerentscheiden am 02.03.2014 waren insgesamt 8.957 Bürger stimmberechtigt. 4.409 Bürger (49,22 %) machten von ihrem Wahlrecht gebrauch und stimmten ab.",
+          "Beim Bürgerentscheid 1 (Bau einer Dreifachsporthalle mit Mehrzwecknutzung) stimmten 2.846 (66,96 %) mit „Ja“ ab, und somit für den Bau. 1.404 Bürger (33,04 %) votierten hier mit „Nein“ und stimmten gegen den Bau.",
+          "Beim Bürgerentscheid 2 (Kein Bau einer Dreifachsporthalle mit Mehrzwecknutzung) stimmten 1.501 (38,04 %) mit „Ja“ ab, und somit dafür, dass keine Halle am Standort Friedrich-Hörner-Weg gebaut wird. 2.445 Bürger (61,96 %) stimmten hier mit „Nein“ ab und waren nicht gegen den Bau.",
+          "Die Auszählung erfolgte in 16 Abstimmungslokalen. Die Abstimmungsvorstände mussten über insgesamt 32 Stimmzettel beschließen. Nach Prüfung durch den Abstimmungsleiter wurden alle Beschlüsse richtig gefasst. Die beschlussmäßig behandelten Stimmzettel und die Niederschriften aus den Abstimmungslokalen können durch die Stadtratsmitglieder im Wahlamt oder während der Sitzung eingesehen werden."
+        ],
+        "costs": [],
+        "decision": [
+          "Der Stadtrat stellt folgendes Endergebnis zu den Bürgerentscheiden am 02.03.2014 fest:",
+          "1. Der Bürgerentscheid 1 („Bau einer Dreifachsporthalle mit Mehrzwecknutzung am Friedrich-Hörner-Weg“) mit 4.250 gültigen Stimmen, davon 2.846 gültigen Ja-Stimmen erhielt mehr als die Hälfte der abgegebenen gültigen Stimmen und wurde damit mit JA beantwortet. Das nach Art. 18a Abs. 12 GO erforderliche Abstimmungsquorum von 20 % der Stimmberechtigten (1.792) ist erreicht.",
+          "2. Der 2. Bürgerentscheid („Kein Bau einer Dreifachsporthalle mit Mehrzwecknutzung am Friedrich-Hörner-Weg“) mit 3.946 gültigen Stimmen, davon 2.445 gültigen Nein-Stimmen erhielt mehr als die Hälfte der abgegebenen gültigen Stimmen und wurde damit mit NEIN beantwortet. Das nach Art. 18a Abs. 12 GO erforderliche Abstimmungsquorum von 20 % der Stimmberechtigten (1.792) ist erreicht.",
+          "3. Der Bürgerentscheid brachte folgendes Ergebnis:",
+          "a) Annahme des 1. Bürgerentscheides",
+          "b) Ablehnung des 2. Bürgerentscheides und ist im folgenden Sinn entschieden:",
+          "Der 1. Bürgerentscheid gilt als angenommen."
+        ]
+      }
+    },
+    {
+      "number": "2",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "3",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

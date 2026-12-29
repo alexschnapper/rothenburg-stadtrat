@@ -1,0 +1,483 @@
+{
+  "meeting": {
+    "committee": "council",
+    "date": "2014-07-24",
+    "time": "19:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2014-07-17",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 26.06.2014",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Bestellung von Beiräten für den Bauausschuss und den Kultur- und Tourismusausschuss",
+      "reference": "VL-229/2014",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "I/1b Vorzimmer OB und RR",
+        "background": [
+          "In der vergangenen Stadtratsperiode wurden für den Bauausschuss und den Kultur- und Tourismusausschuss Beiräte bestellt, die dem Gremium beratend beigeordnet waren.",
+          "In der Stadtratssitzung vom 27.11.2008 wurden die Beiräte für die Sitzungsperiode 2008-2014 wie folgt bestellt:",
+          "1. Bauausschuss",
+          "– Baubeirat:",
+          "– der Stadtheimatpfleger",
+          "– ein Vertreter des Vereins Alt-Rothenburg",
+          "– ein Vertreter der Bauinnung",
+          "– für den Werbebeirat:",
+          "– der Stadtheimatpfleger",
+          "– ein Vertreter des Vereins Alt-Rothenburg",
+          "– ein Vertreter des Künstlerbundes",
+          "– ein Vertreter des Einzelhandelsverbandes",
+          "– für den Umweltbeirat:",
+          "– ein Vertreter des BUND",
+          "– ein Vertreter des Bauernverbandes",
+          "– ein Vertreter aus Industrie und Handel",
+          "2. Beirat für den Kultur- und Tourismusausschuss",
+          "– ein Vertreter des Hotel- u. Gaststättenverbandes und des Vereins Pro-Gast",
+          "– ein Vertreter des Verkehrsvereins",
+          "– ein Vertreter des Fremdenführervereins",
+          "– ein Vertreter der Firma KKK",
+          "– ein Vertreter der Firma Karo",
+          "– ein Vertreter vom Verein Kulturforum",
+          "– der jeweilige Kirchenmusikdirektor",
+          "– ein Vertreter des Künstlerbundes",
+          "– ein Vertreter der Historischen Vereine",
+          "Die Benennung der Vertreter wurde den jeweiligen Verbänden und Vereinen anheimgestellt. Richtigerweise sollte man allerdings so verfahren, dass den Vereinen/Verbänden ein Vorschlagsrecht eingeräumt wird und die Bestellung dann durch den Stadtrat selbst erfolgt.",
+          "Mit der vorliegenden Beschlussfassung erfolgt die Grundsatzentscheidung dahingehend, welchen Vereinen/Verbänden ein Benennungsrecht eingeräumt wird.",
+          "Auf Grund nur sporadischer oder gar fehlender Beteiligung und einer sinnvollen inhaltlichen Zuordnung werden für den Bereich des Werbe- und Umweltbeirates Änderungen vorgeschlagen. Ferner wird vorgeschlagen, den Stadtmarketingverein in den Werbebeirat (anstelle des Einzelhandelsverbandes) und in den Kultur- und Tourismusausschuss sowie das Stadt- und Jugendblasorchester in den Kultur- und Tourismusausschuss einzubeziehen."
+        ],
+        "costs": [],
+        "decision": [
+          "1. Der Stadtrat beschließt für die Stadtratsperiode 2014-2020 die Schaffung von Beiräten für den Bauausschuss und den Kultur- und Tourismusausschuss. Nachfolgende Beiräte sollen geschaffen werden und den benannten Vereinen / Verbänden ein Vorschlagsrecht eingeräumt werden.",
+          "a) Bauausschuss",
+          "– Baubeirat:",
+          "– der Stadtheimatpfleger",
+          "– ein Vertreter des Vereins Alt-Rothenburg",
+          "– ein Vertreter der Bauinnung",
+          "– für den Werbebeirat:",
+          "– der Stadtheimatpfleger",
+          "– ein Vertreter des Vereins Alt-Rothenburg",
+          "– ein Vertreter des Stadtmarketingvereins",
+          "– für den Umweltbeirat:",
+          "– ein Vertreter des BUND",
+          "– ein Vertreter des Bauernverbandes",
+          "– ein von der IHK zu benennender Vertreter aus Industrie und Handel",
+          "b) Beirat für den Kultur- und Tourismusausschuss",
+          "– ein Vertreter des Hotel- u. Gaststättenverbandes oder des Vereins Pro-Gast",
+          "– ein Vertreter des Verkehrsvereins",
+          "– ein Vertreter des Gästeführervereins",
+          "– ein Vertreter der Firma KKK",
+          "– ein Vertreter der Firma Karo",
+          "– ein Vertreter vom Verein Kulturforum",
+          "– der jeweilige Kirchenmusikdirektor",
+          "– ein Vertreter des Künstlerbundes",
+          "– ein Vertreter der Historischen Vereine",
+          "– ein Vertreter des Stadtmarketingvereins",
+          "– ein Vertreter des Stadt- und Jugendblasorchesters",
+          "2. Die durch die Vereine / Verbände benannten Mitglieder werden dann dem Stadtrat zur nochmaligen Beschlussfassung vorgelegt."
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "title": "Feststellung und Entlastung der Jahresrechnungen 2010 und 2011",
+      "reference": "VL-114/2014",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Rechnungsprüfungsamt",
+        "background": [
+          "Der vom Rechnungsprüfungsamt ausgefertigte Schlussbericht über die örtliche Prüfung der Jahresrechnungen 2010 und 2011 der Stadt, der Hospitalstiftung zum Heiligen Geist, der Allgemeinen Unterrichtsstiftung, der Allgemeinen Wohlfahrtstiftung und der Dorndorff- und von Winterbach Stiftung wurden vom Rechnungsprüfungsausschuss in der Sitzung vom 09.07.2014 umfassend behandelt.",
+          "Das örtliche Prüfungsverfahren für die Jahre 2010 und 2011 kann damit als durchgeführt betrachtet werden.",
+          "Der Rechnungsprüfungsausschuss hat in seiner Sitzung vom 09.07.2014 dem Stadtrat vorgeschlagen folgenden Beschluss zu fassen:",
+          "„Die Jahresrechnungen der Stadt, der Hospitalstiftung zum Heiligen Geist, der Allgemeinen Unterrichtsstiftung, der Allgemeinen Wohlfahrtsstiftung und der Dorndorff- und von Winterbach-Stiftung für das Jahr 2010 und 2011 wurden vom Rechnungsprüfungsamt und dem Rechnungsprüfungsausschuss nach Maßgabe des Art. 103 GO geprüft.",
+          "Soweit Beanstandungen zu treffen waren, werden die Referate zur Abwicklung bzw. zur künftigen Beachtung aufgefordert.",
+          "Hindernisse für die Feststellung der Jahresrechnungen und Entlastung des Oberbürgermeister liegen nicht vor.",
+          "Der Rechnungsprüfungsausschuss empfiehlt deshalb dem Stadtrat, die Ergebnisse der Jahresrechnungen 2010 und 2011 der Stadt Rothenburg ob der Tauber und der von ihr verwalteten Stiftungen nach Art. 102 Abs. 3 GO festzustellen und dem Oberbürgermeister die Entlastung zu erteilen.",
+          "Feststellungs- und Entlastungsbeschlüsse bis einschließlich der Jahresrechnung 2009 liegen vor.“",
+          "Der Empfehlungsbeschluss des Rechnungsprüfungsausschusses ist daher im Stadtrat zu behandeln."
+        ],
+        "costs": [
+          "siehe Bericht über die örtliche Prüfung der Jahresrechnungen 2010 und 2011 der Stadt Rothenburg ob der Tauber und der von ihr verwalteten Stiftungen vom 12.06.2014"
+        ],
+        "decision": [
+          "Die Jahresrechnungen 2010 und 2011 der Stadt, der Hospitalstiftung zum Heiligen Geist, der Allgemeinen Unterrichtsstiftung, der Allgemeinen Wohlfahrtsstiftung und der Dorndorff- und von Winterbach Stiftung werden mit den in den Haushaltsrechnungen ausgewiesenen und mit dem im Schlussbericht des Rechnungsprüfungsamtes vom 12.06.2014 bestätigten und korrigierten Ergebnissen nach Art. 102 Abs. 3 GO festgestellt.",
+          "Dem Oberbürgermeister wird bezüglich der Jahresrechnungen 2010 und 2011 die Entlastung erteilt."
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Jahresrechnung 2013 der Stadt Rothenburg ob der Tauber",
+      "reference": "VL-205/2014",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Siehe Anlagen."
+        ],
+        "costs": [
+          "Entfällt."
+        ],
+        "decision": [
+          "Vom Ergebnis der Jahresrechnung 2013 der Stadt Rothenburg ob der Tauber wird Kenntnis genommen. Die Jahresrechnung 2013 wird dem Rechnungsprüfungsamt der Stadt zur örtlichen Prüfung weitergeleitet (Art. 103 Abs. 1 GO)."
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "title": "Jahresrechnungen 2013 der Hospitalstiftung z.Hl. Geist und der sonstigen von der Stadt Rothenburg verwalteten rechtsfähigen Stiftungen",
+      "reference": "VL-206/2014",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Siehe Anlagen."
+        ],
+        "costs": [
+          "Entfällt."
+        ],
+        "decision": [
+          "Die Ergebnisse der Jahresrechnungen 2013 der",
+          "Hospitalstiftung z.Hl. Geist Rothenburg ob der Tauber,",
+          "Allgemeinen Unterrichtsstiftung,",
+          "Allgemeinen Wohlfahrtsstiftung und der Dorndorff- und von-Winterbach-Stiftung",
+          "werden zur Kenntnis genommen. Die Jahresrechnungen 2013 werden dem Rechnungsprüfungsamt der Stadt zur örtlichen Prüfung zugeleitet (Art. 103 Abs. 1 GO)."
+        ]
+      }
+    },
+    {
+      "number": "6",
+      "title": "Halbjahresbericht zum 30.06.2014",
+      "reference": "MI-75/2014",
+      "proposal": {
+        "kind": "Mitteilungsvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Der Verlauf des Haushaltsjahres 2014 zeigt Ähnlichkeiten mit dem Verlauf im Jahre 2012. Sowohl 2012 als auch 2014 konnte bei der Aufstellung des Haushaltsplanes der Ausgleich des Verwaltungshaushaltes nur durch eine Zuführung aus dem Vermögenshaushalt erfolgen. Im ersten Halbjahr 2014 –ähnlich dem ersten Halbjahr 2012- zeichnet sich nun eine deutlich bessere Entwicklung der Steuereinnahmen ab.",
+          "Laut dem Arbeitskreis Steuerschätzung sind für die Gemeinden ggü. der Prognose vom November kaum Änderungen festzustellen. Das heißt, dass die Steuereinnahmen nur minimal nach unten korrigiert wurden im Endeffekt aber weiter steigen.",
+          "Damit setzt sich der positive Verlauf weiter fort und es ist somit damit zu rechnen, dass die der Stadt über den staatlichen Finanzausgleich zustehenden Steuerbeteiligungsbeträge in der veranschlagten Höhe eingehen werden. Auch bei den anderen Einnahmearten zeigt sich ein stabile bis positiver Verlauf.",
+          "A) Der Abgleich der Gesamteinnahmen und –ausgaben im Verwaltungshaushalt zeigt zum 30.06. folgendes Bild:",
+          "[Tabelle im Original]",
+          "Das Gewerbesteuersoll liegt zum Ende des 1. Halbjahres mit einem Soll von 8,35 Mio. € rd. 1.35 Mio. € über dem Ansatz. Unterstellt, dass es zu keinen größeren Rückzahlungen im 2. Halbjahr kommt, ist der Ausgleich der Jahresrechnung nicht gefährdet.",
+          "B) Übersicht des Anordnungssoll bei den wichtigsten Einnahmequellen im Verwaltungshaushalt:",
+          "[Tabelle im Original]",
+          "Auf Grund der vorliegenden Daten wird das Rechnungsergebnis des Verwaltungshaushaltes – soweit nichts unvorhergesehenes im zweiten Halbjahr passiert- besser ausfallen als im Haushaltsplan abgebildet.",
+          "D) Stand der Investitionsmaßnahmen über 100.000 €",
+          "Brandschutzmaßnahmen Rathaus (HhSt. .0689.9402)",
+          "Bisher wurden 61.918 € für das Brandschutzgutachten und den Einbau der Brandmeldeanlage verausgabt. Für heuer ist der weitere Ausbau der Brandmeldeanlage vorgesehen. Es stehen noch Ausgabemittel in Höhe von 238.081 € zur Verfügung.",
+          "Sanierung Rathausaltane (HhSt. 1.0689.9403)",
+          "Die Sanierung ist bis auf wenige Restarbeiten abgeschlossen. Von den insgesamt veranschlagten Kosten von 290.000 € sind bisher 154.046 € verausgabt. Für die Sanierung wurden verschieden Fördermittel in Höhe von zusammen 148.500 € antragt. Bewilligt wurden bisher 118.500 € und abgerufen 88.500 €.",
+          "Fassadensanierung Ratstrinkstube (HhSt. 1.0689.9405)",
+          "Die Baumaßnahme ist bis auf Nachbesserungsarbeiten abgeschlossen. Von den veranschlagten Gesamtkosten in Höhe von 769.000 € sind bisher 596.349 € verausgabt. Für das Projekt wurden Städtebaufördermittel in Höhe von 150.800 € beantragt von denen 111.400 € abgerufen wurden. Für die Befunduntersuchungen im Vorfeld der Sanierung wurden ebenfalls verschiedene Fördermittel in Höhe von zusammen 19.400 € beantragt. Hier sind derzeit 10.000 € abgerufen.",
+          "Hochbaumaßnahme Grüner Markt 1/Rosmaringäßchen 2 (HhSt. 1.0689.9406)",
+          "Im Verwaltungsgebäude Grüner Markt 1 werden verschiedene Brandschutzmaßnahmen durchgeführt. Außerdem wird das EG Behindertengerecht umgebaut und die ehemalige Wohnung im Rosmaringäßchen 2 umgebaut für die Liegenschaftsverwaltung. Die Baumaßnahmen laufen noch. ‚Von den bisher bereitgestellten Haushaltsmittel in Höhe von 300.000 € sind derzeit rd. 89.000 € verausgabt. Die Maßnahme soll 2015 mit dem Bau eines Aufzuges fortgesetzt werden.",
+          "Generalsanierung Grundschule (HhSt. 1.2100.9407)",
+          "Im ersten Bauabschnitt entsteht derzeit der Erweiterungsbau am Topplerschulhausgelände. Die Gesamtkosten der Maßnahme betragen rd. 7,4 Mio. € (Stand 2013). Auszahlungsstand derzeit 1.278.885 €. Die Fertigstellung soll Ende 2016 erfolgen. Von der Regierung von Mittelfranken wurden eine Förderung nach Art. 10 FAG in Höhe von rd. 3 Mio. € in Aussicht gestellt. Der Abruf dieser Mittel kann jedoch nicht vor 2015 erfolgen.",
+          "Verkehrsübungsplatz (HhSt. 1.2990.9510)",
+          "Der Übungsplatz ist fertiggestellt und wird bereits beschult. Die Gesamtabrechnung steht noch aus. In die Haushalte 2013/2014 wurden hierfür insgesamt 356.000 € eingestellt. Der derzeitige Auszahlungsstand liegt bei 218.671 €. Eine Förderung in Höhe von 2.000 € wurde durch die Landesverkehrswacht in Aussicht gestellt. Die Verkehrswacht Rothenburg spendet für die LSA voraussichtlich 8.000 €. Die umliegenden Gemeinden und Schulverbände, die den Übungsplatz ebenfalls nutzen werden nach Vorliegen der Gesamtabrechnung an den Kosten nach der Zahl der Grundschulklassen beteiligt. Die Beteiligung wird rd. 250.000 € betragen.",
+          "Sanierung Fleischhaus (HhSt. 1.3650.9403)",
+          "Die Baumaßnahme ist abgeschlossen aber noch nicht endabgerechnet. Zu den voraussichtlichen Gesamtkosten in Höhe von rd. 500 Tsd. € wurden Städtebaufördermittel beantragt. Eine Bewilligung steht derzeit noch aus. Derzeitiger Auszahlungsstand (einschl. Voruntersuchungen) 392.665 €.",
+          "Neubau Kindertageseinrichtung (HhSt. 1.4641.9400)",
+          "Am 27.05. erfolgte der offizielle Spatenstich durch Herrn Oberbürgermeister Hartl. Derzeit laufen die letzten Planungen. Die Rohbauarbeiten sind bereits ausgeschrieben. Zu den voraussichtlichen Gesamtkosten von 2.507.000 € liegt seitens der Regierung von Mittelfranken eine Bewilligung in Höhe von 587.000 € für den Krippenbereich vor. Für den Kindergartenbereich wird die Förderung vss. 244.000 € betragen. An Planungs- und Nebenkosten sind bisher 120.519 € angefallen.",
+          "Heckenacker Nord BA II (HhSt. 1.6313.9510)",
+          "Mit der abschließenden Bepflanzung der Fußwege und Randstreifen wird die Erschließungsanlage Heckenacker Nord BA II endgültig hergestellt sein. Hierfür sind insgesamt 215.000 € eingeplant, verteilt auf die Jahre 2012 bis 2014. Die Arbeiten sind noch im Gange. Derzeitiger Auszahlungsstand 70.799 €.",
+          "Endausbau Dr.-Bühler-Straße / Wilhelm-Staudacher-Straße (HhSt. 1.6318.9510)",
+          "Mit den Arbeiten wurde noch nicht begonnen. Derzeitiger Auszahlungsstand für Planungsleistungen 18.269 €. Haushaltsansatz 300.000 €. Nach Fertigstellung kann die endgültige Erschließungsbeitragsabrechnung erfolgen.",
+          "Umgestaltung Paradeisgasse (HhSt. 1.6329.9510)",
+          "Mit den Arbeiten wurde noch nicht begonnen. Antrag auf StBau-Förderung ist gestellt. Der vorzeitige Maßnahmenbeginn liegt noch nicht vor. Haushaltsansatz 200.000 € (nur Straßenoberfläche). Für Kanalarbeiten sind bei der HhSt. 1.7012.9535 nochmals 200.000 € eingeplant, verteilt auf 2 Jahre.",
+          "Neugestaltung Burggasse BA II und Heringsbronnengäßchen (HhSt. 1.6331.9511) Städtebauförderantrag wurde im März gestellt. Zustimmung zum vorzeitigen Maßnahmenbeginn wurde Ende April erteilt. Zu den Gesamtkosten in Höhe von 969.250 € (nur Straße) ist eine Zuweisung von rd. 350.000 € beantragt. Außerdem werden Straßenausbaubeiträge erhoben. Für Kanalbauarbeiten sind bei der HhSt. 1.7037.9535 nochmals 500.000 € eingeplant (HJ 2013/2014).",
+          "Sanierung Ortsverbindungsstraße Brunddorf zur Staatstraße 1022 (HhSt. 1.6343.9510) Geschätzte Kosten 205.000 €. Mit den Arbeiten wurde noch nicht begonnen. Bisher verausgabt für Planungsleistungen und Untersuchungen 8.976 €.",
+          "Saug-Spülaufbau für LKW (HhSt. 1.7000.9357)",
+          "Planansatz 175.000 €; Beschaffung ist noch nicht erfolgt.",
+          "Erneuerung Überschussschlammeindickung (HhSt. 1.7000.9631)",
+          "Der Einbau ist erfolgt. Abrechnungssumme 258.649,89 €.",
+          "Einbau eines Fettabscheiders in Sandfang (HhSt. 1.7000.9633)",
+          "Die Maßnahme ist noch nicht begonnen. Haushaltsansatz 150.000 €.",
+          "Kanal Heckenacker Mitte (neues Trennsystem) (HhSt. 1.7000.9535)",
+          "Bisher sind nur Kosten für Voruntersuchungen und Planungsleistungen angefallen (18.068 €). Veranschlagte Kosten 185.000 €.",
+          "Neuer Mischwasserkanal an der Schlegeleinsweth/Bezoldweg (HhSt. 1.7035.9535)",
+          "Die Baumaßnahme ist noch nicht begonnen; eingeplante Mittel in Höhe von 200.000 €.",
+          "Sammelbehälter u. Lifter für Müllbeseitigung (HhSt. 1.7201.9350)",
+          "Haushaltsansatz 138.000 €; die Beschaffung ist noch nicht erfolgt.",
+          "Rekultivierung Deponie an der Bossendorfer Steige und Umbau ehem. Steinbruch Fa. Soldner zur Bauschuttdeponie. (HhSt. 1.201.9660 u. 1.7201.9664)",
+          "Die Maßnahmen sind am Laufen. Bisher eingeplante Kosten insgesamt 895.000 €, davon verausgabt 222.739 €.",
+          "Breitbandausbau (HhSt. 1.7610.9680)",
+          "Derzeit laufen noch Verhandlungen mit Anbietern. Erst danach kann in das Förderverfahren eingestiegen werden. Planansatz 2013/2014 zusammen 225.000 €. Förderung ca.60-80% nach Finanzkraft.",
+          "Neubau Mehrzweckhalle (HhSt. 1.7620.9400)",
+          "Gesamtkosten 6 Mio. € (ohne öffentliches WC, Jugendkulturraum und Archivraum). Die Maßnahme ist noch in der Planungsphase. Bisher angefallene Kosten 197.010 €."
+        ],
+        "costs": [
+          "Entfällt."
+        ],
+        "decision": []
+      }
+    },
+    {
+      "number": "7",
+      "title": "Reichsstadtmuseum; Änderung der Benutzungs- und Entgeltordnung vom 19.10.2007",
+      "reference": "VL-155/2014",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Zur Verbesserung der Einnahmesituation des Reichsstadtmuseums wurde 2007 durch den Stadtrat beschlossen, dass Refektorium und den großem Galerieraum für private und gewerbliche Veranstaltungen zur Anmietung anzubieten. Hierfür wurden in der Benutzungs- und Entgeltordnung pauschale Tagessätze festgelegt. In der Vergangenheit gab es nur vereinzelte Anmietungen (z.B. fünf private Geburtstagsfeiern von 2009 bis Mai 2014).",
+          "Die Museumsleitung hat nun festgestellt, dass die veranschlagten Tagessätze bei weitem nicht die für jede Veranstaltung anfallenden Kosten (ca. 700 €) decken. Hinzu kommt, dass nach Aussage der Museumsleitung das Gebäude sichtbar unter der höheren Personenbelastung (stärkere Abnutzung der historischen Holztreppe im Eingangsbereich, nicht vollständig ablösbare Fett- oder Rotweinflecken im Kreuzgang) leidet.",
+          "Die Museumsleitung schlägt daher vor, diese Räume nicht mehr für Veranstaltungen anzubieten. Alternativ wäre eine Anhebung der Gebühren bis zur Kostendeckung möglich. Dann lägen diese aber deutlich über der für die Reichsstadthalle festgelegten Tagesgebühr von 480 € (Tagesgebühr 600 € ./. 20% Mietermäßigung).",
+          "Es wird daher vorgeschlagen, die Ziffer 5 der Benutzungs- und Entgeltordnung des Reichsstadtmuseums vom 19.10.2007 zu streichen. Über die Anmietung zu einer gewerbliche Nutzungen kann dann im Einzelfall durch den Hauptausschuss oder Oberbürgermeister entschieden werden."
+        ],
+        "costs": [
+          "Mindereinnahmen jährlich ca. 250 €."
+        ],
+        "decision": [
+          "Der Stadtrat beschließt:",
+          "1 Ziffer 5 betreffend Raummiete und Verbrauchskosten der Benutzungs- und Entgeltordnung des Reichsstadtmuseums Rothenburg o.d.T. vom 19.10.2007 wird ersatzlos gestrichen.",
+          "2. Die Entscheidung über die Anmietung für gewerbliche Veranstaltungen obliegt dem Oberbürgermeister; es ist eine kostendeckende Miete (einschließlich Nebenkosten) zu erheben."
+        ]
+      }
+    },
+    {
+      "number": "8",
+      "title": "Ergänzung des Parkraumkonzeptes",
+      "reference": "VL-235/2013 1. Ergänzung",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Straßenverkehrsamt",
+        "background": [
+          "Mit Schreiben vom 12.06.2013 wurde von einem Hotelier dargestellt, welche Probleme mit der Umsetzung des Parkraumkonzeptes für Übernachtungsgäste im Bereich um die Herrngasse auftreten. Mit Umsetzung des Konzeptes sollen in der Burggasse, dem Heringsbronnengäßchen und der Klostergasse reine Anwohnerparkplätze ausgewiesen werden. Hotelübernachtungsgäste können dann in diesen Bereichen mit der Besucherkarte nicht mehr parken. In der Stadtratssitzung vom 25.07.2013 wurde daraufhin einstimmig beschlossen, dass das ursprünglich beschlossene Konzept bestehen bleibt.",
+          "Nachdem mittlerweile das Parkraumkonzept zum 01.05.2014 umgesetzt wurde, konnten schon erste Erfahrungen bezüglich der Parkplatzauslastung in diesen Bereichen gesammelt werden. Es gingen Beschwerden der umliegenden Übernachtungsbetriebe ein, dass die reinen Bewohnerparkplätze zu keinem Zeitpunkt ausgelastet sind und die vorhandenen Parkkapazitäten in diesen Bereichen nicht genutzt werden können, da weder Übernachtungsgäste mit Besucherkarte noch Inhaber von Vignetten oder Ausnahmegenehmigungen auf den reinen Bewohnerparkplätzen parken dürfen. Der Bereich Herrngasse dagegen ist durchgehend ausgelastet, da hier sowohl Anwohner, Übernachtungsgäste, Tagesbesucher und Inhaber von Vignetten parken. Übernachtungsgästen mit Besucherkarte ist es deshalb nicht möglich in der Nähe des Hotels zu parken, während gleichzeitig die Bewohnerparkplätze teilweise ungenutzt bleiben. Von Seiten der Übernachtungsbetriebe wird deshalb beantragt, dass die reinen Bewohnerparkplätze in der Burggasse, dem Heringsbronnengäßchen und der Klostergasse als Tagesbesucherparkplätze ausgewiesen werden.",
+          "Durch das Straßenverkehrsamt wurden im Zeitraum vom 10.05. bis 07.07.2014 insgesamt 13 Kontrollen durchgeführt. Diese erfolgten hauptsächlich vor 8.00 Uhr oder nach 17.00 Uhr. Folgende Auslastung der einzelnen Parkbereiche konnte festgestellt werden:",
+          "In der Burggasse konnten zum Überwachungszeitpunkt von den insgesamt 21 vorhandenen Parkplätzen auf Grund einer Baustelle nur 13 genutzt werden. Trotz des Wegfalls dieser Parkflächen wurde festgestellt, dass regelmäßig zwischen 3 und 6 Parkplätze ungenutzt blieben. Von den insgesamt 9 Parkplätzen im Heringsbronnengäßchen blieben durchschnittlich 6 Parkplätze ungenutzt. In der Klostergasse blieben durchschnittlich 6 – 8 von den vorhandenen 15 Parkplätzen ungenutzt. Zusätzlich wurde festgestellt, dass viele der abgestellten Fahrzeuge keinen Bewohnerparkausweis hatten.",
+          "Auf Grund der gemachten Erfahrungen wird vorgeschlagen, dem Antrag der Übernachtungsbetriebe stattzugeben und die Klostergasse, das Heringsbronnengäßchen und einen Teilbereich der Burggasse als Tagesbesucherparkplätze auszuweisen. Dies würde eine erhebliche Entspannung der Situation für Anwohner in der Herrngasse und für Übernachtungsgäste bedeuten. Sowohl der Bayerische Hotel- und Gaststättenverband als auch der Stadtmarketingverein setzen sich in Ihren Stellungnahmen für eine baldige Änderung der Regelung ein."
+        ],
+        "costs": [
+          "Anschaffung und Inbetriebnahme von zwei neuen Parkscheinautomaten für ca. 8.500,-- €. Haushaltsmittel sind bei der Haushaltstelle 1.6800.9630 vorhanden."
+        ],
+        "decision": [
+          "Die Parkplätze in der Klostergasse, dem Heringsbronnengäßchen und teilweise der Burggasse (von Einmündung Heringsbronnengäßchen bis Hs.-Nr. 16) werden als Tagesbesucherparkplätze ausgewiesen. Für die Bewirtschaftung werden zwei neue Parkscheinautomaten angeschafft."
+        ]
+      }
+    },
+    {
+      "number": "9",
+      "title": "Umrüstung der Parkscheinautomaten",
+      "reference": "VL-219/2014",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Einwohnermelde- und Ordnungsamt",
+        "background": [
+          "Durch die Zahlungsmöglichkeiten an den Parkscheinautomaten mit Münzen, RothenburgPlus-Karte und teilweise mit EC – Karte und durch die Auswahlmöglichkeit der verschiedenen Fahrzeugarten (PKW, Bus, Wohnmobil, LKW) kommt es immer wieder zu Bedienungsfehlern. Vor allem die Zahlung mit der EC – Karte ist schwierig. Trotz „Bedienungsanleitung“ kommt es immer wieder vor, dass EC – Karten kurzfristig (ca. 10 Minuten) vom Automaten nicht mehr ausgegeben werden. Um hier eine deutliche Verbesserung zu erreichen, sollen nun Touchscreens mit intuitiver Bedienerführung eingebaut werden. Der Einbau der Touchscreens ist nur bei Automaten mit Stromversorgung möglich. Dies sind alle Automaten, die Zahlungen mit EC – Karte akzeptieren (alle Großparkplätze außerhalb der Stadtmauer, Schrannenplatz und Kapellenplatz). Solarautomaten können nicht umgerüstet werden. Pro Automaten entstehen hierfür Kosten in Höhe von 2.320,50 Euro brutto.",
+          "Die Entnahme der Parkscheine aus dem Automaten soll durch den Einbau von Presentern erleichtert werden. Dadurch entstehen pro Automaten Kosten in Höhe von 102,70 Euro brutto. Es sollen alle 22 Automaten umgerüstet werden."
+        ],
+        "costs": [
+          "23.205,00 Euro brutto für Ausstattung von 10 Automaten mit Touchscreen",
+          "2.259,40 Euro brutto für 22 Presenter",
+          "Durch Einsparungen bei der Beschaffung der Parkscheinautomaten stehen noch Haushaltsmittel in Höhe von 72.189,89 Euro bei HHSt.: 1.6800.9630 zur Verfügung"
+        ],
+        "decision": [
+          "Die 10 Parkscheinautomaten mit Stromversorgung werden mit Touchscreens ausgestattet. Bei allen 22 Automaten werden Presenter zur besseren Entnahme der Parkscheine eingebaut."
+        ]
+      }
+    },
+    {
+      "number": "10",
+      "title": "Außenbewirtschaftung gegenüber dem Anwesen Rödergasse 12",
+      "reference": "VL-216/2014",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Einwohnermelde- und Ordnungsamt",
+        "background": [
+          "Es wurde ein Antrag auf Außenbestuhlung gegenüber dem Ladengeschäft Rödergasse 12, 91541 Rothenburg ob der Tauber gestellt (neben dem Brunnen; Ecke Paradeisgasse). Die Außenbestuhlung soll auf ca. 13,2 m² auf einer Tiefe von ca. 3m mit 2 Tischen und 4 Bänken stattfinden. Sonnenschirme dürfen nicht aufgestellt werden. Die Aufstellung des Vorgartens soll zum nächstmöglichen Zeitpunkt erfolgen."
+        ],
+        "costs": [
+          "ca. 55 € pro Monat"
+        ],
+        "decision": [
+          "Die Außenbestuhlung gegenüber dem Ladengeschäft Rödergasse 12 wird erlaubt. Die Ausführung der Bestuhlung und Gestaltung der Abgrenzung hat in Absprache mit dem Stadtbauamt zu erfolgen. Das Aufstellen von Sonnenschirmen wird nicht gestattet."
+        ]
+      }
+    },
+    {
+      "number": "11",
+      "title": "Aufstellung eines Sonnenschirmes in der Außenbestuhlung gegenüber dem Ladengeschäft Rödergasse 10",
+      "reference": "VL-218/2014",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Einwohnermelde- und Ordnungsamt",
+        "background": [
+          "Es wurde ein Antrag auf Aufstellung eines Sonnenschirmes in der Außenbestuhlung gegenüber dem Ladengeschäftes Rödergasse 10 gestellt. Zur besseren Darstellung wurde eine Fotomontage gefertigt. Bisher wurden hier keine Sonnenschirme zugelassen, um das Fotomotiv des Markusbrunnens und des Markusturmes nicht zu beeinträchtigen."
+        ],
+        "costs": [],
+        "decision": [
+          "Die Aufstellung eines Sonnenschirmes wird nicht erlaubt."
+        ]
+      }
+    },
+    {
+      "number": "12",
+      "title": "Änderung der Friedhofsgebührensatzung",
+      "reference": "VL-210/2014",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Für den Transport von Verstorbenen auf den städtischen Friedhöfen ist über § 26 Abs. 2 der Friedhofssatzung ein Benutzungszwang angeordnet. Im bisherigen Vertrag über die Bestattungsdienstleistungen war die Abrechnung dieser Leistung so geregelt, dass der Vertragsnehmer diese Leistung direkt mit den Angehörigen abgerechnet hat, die Stadt lediglich die Höhe dieser Leistung im Innenverhältnis festlegte. Diese Verfahrensweise ist aus Sicht der Friedhofsverwaltung rechtlich bedenklich und könnte im Widerspruchsfall von der Rechtsaufsicht bemängelt werden.",
+          "Die vor kurzem durchgeführte Ausschreibung der Bestattungsleistungen wurde daher genutzt, die Abrechnung dieser Leistung wieder vollumfänglich in den Einflussbereich der Stadt zu übernehmen. D.h., der neue Vertragspartner wird weiterhin für die Gestellung der Sargträger zuständig sein, die Abrechnung dieser Leistung mit den Hinterbliebenen erfolgt jedoch über die Stadt.",
+          "Aus diesem Grund ist eine Änderung der Gebührensatzung notwendig. Ein Entwurf ist als Anlage beigefügt."
+        ],
+        "costs": [
+          "Aufwand und Ertrag sind neutral."
+        ],
+        "decision": [
+          "Der Stadtrat beschließt die beigefügte Änderungssatzung zur Friedhofsgebührensatzung vom 12.12.2008."
+        ]
+      }
+    },
+    {
+      "number": "13",
+      "title": "Sanierung Stadtmauer Burggasse",
+      "reference": "VL-207/2014",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Tiefbau-Technik",
+        "background": [
+          "Die Sanierung der Mauer wird derzeit durchgeführt. Beim Einbau der Anker zeigte sich, dass der Zustand der Mauer, insbesondere im Teilbereich Burggasse 17 bis Einmündung Heringsbronnengäßchen, wesentlich schadhafter als erwartet ist. Mitursächlich für den Bauzustand des Mauerwerks war der starke Bewuchs mit Efeu. Durch den Wurzeldruck entstanden Aufdrückungen und lokal größere Hohlräume im mehrschaligen Mauerwerk.",
+          "Bei den Bohrarbeiten für die Verankerung brach an einer Stelle die äußere Mauerschale auf einer Fläche von ca. 2 m² ab. Zur Fortführung der Arbeiten war eine Sicherung der Ausbruchstelle mit Spritzbeton notwendig.",
+          "Um einen Kraftschluss im Mauerwerksgefüge zu erreichen, müssen die Hohlräume zwingend mit Verfüllmörtel verschlossen werden. Die Anker und Nadeln erfüllen ihre „Funktion“ nur bei einem weitestgehend hohlraumfreiem Mauerwerk. Falls diese Voraussetzungen nicht vorliegen, wird auch die Gewährleistung durch die ausführende Firma abgelehnt. Der Verbrauch an Mörtel zur Verankerung und Vernadelung des mehrschaligen Mauerwerkes erhöht sich dadurch erheblich.",
+          "Im Zuge der Planung zur Erkundung der Mauerwerkstärke und des Bauzustandes wurden 6 Bohrungen durch die Mauer ausgeführt. Dabei konnten keine maßgeblichen Hohlräume festgestellt werden. In der Ausschreibung ist deshalb auch nur die rechnerisch erforderliche Menge an Verpressmaterial angesetzt.",
+          "Nach derzeitigem Stand entstehen folgende Kosten: Auftragssumme Fa. Stump € 157.507,81 Nachtrag 1 (genehmigt) - Probebelastung an 4 Ankern € 3.117,80 Nachtrag 2 (genehmigt) - Sicherung Ausbruchfläche € 1.214,51 Nachtrag 3 - Verpressmaterial für Anker und Nadeln (Vereinbarung eines neuen niedrigeren Einheitspreises wegen Mehrmenge) € 39.000,00 Summe € 200.840,12",
+          "Die Kostenberechnung in Höhe von € 193.322,-- wird nach derzeitigem Stand um ca. € 7.518,12 überschritten"
+        ],
+        "costs": [
+          "Mittel stehen bei der Haushaltsstelle 1.6331.9511 – Sanierung Burggasse/Heringsbronnengäßchen - Rückverankerung Mauer Burggasse – zur Verfügung."
+        ],
+        "decision": [
+          "Der Nachtrag 3 in Höhe von ca. € 39.000,-- wird genehmigt. Der Auftragserweiterung an die Fa. Stump, Chemnitz, in Höhe von € 43.332,31 wird zugestimmt."
+        ]
+      }
+    },
+    {
+      "number": "14",
+      "title": "Anträge zur Wiederanbringung der Autobahn-Hinweisschilder \"Metropolregion Nürnberg\" und Neugestaltung der touristischen Hinweistafeln",
+      "reference": "VL-222/2014",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "WiFö Wirtschaftsförderung",
+        "background": [
+          "1. Metropolregion Nürnberg:",
+          "Der Stadtrat hatte in der Sitzung vom 27.01.2011 beschlossen, die an der Autobahn A7 unter den Hinweisschildern „Rothenburg ob der Tauber“ angebrachten Schilder „Metropolregion Nürnberg“ wieder entfernen zu lassen.",
+          "In der Folgezeit kam es zu einem heftigen Medienecho, regional und überregional. Die Verwunderung – nicht nur von Wirtschaftsvertretern - über die Entscheidung hält an. Die CSU-Stadtratsfraktion beantragt, die beiden Schilder „Metropolregion Nürnberg“ wieder an der Autobahn A7 unter den braunen Hinweisschildern anbringen zu lassen.",
+          "Die Verwaltung unterstützt den Antrag.",
+          "2. Neugestaltung der touristischen Hinweistafeln",
+          "Auf den Antrag der SPD und FRV-Fraktionen wird verwiesen. Die Verwaltung unterstützt diesen Antrag, da die aktuellen Schilder wenig aussagekräftig sind.",
+          "Es wird vorgeschlagen, hierzu einen Gestaltungswettbewerb durchzuführen."
+        ],
+        "costs": [
+          "Anbringungskosten durch die Autobahnmeisterei."
+        ],
+        "decision": [
+          "1. Die beiden Hinweisschilder „Metropolregion Nürnberg“ werden wieder unter den braunen Schildern „Rothenburg ob der Tauber“ auf der Autobahn A7 angebracht.",
+          "2. Die Verwaltung wird beauftragt, die zur Neugestaltung der touristischen Hinweistafeln nötigen Schritte einzuleiten."
+        ]
+      }
+    },
+    {
+      "number": "15",
+      "title": "Vergaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "15.1",
+      "title": "Hosp. Gebäude Spitalgasse 48, Rothenburg ob der Tauber; Umbau zum Schülerwohnheim - Architektenleistungen",
+      "reference": "VL-214/2014",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Technik",
+        "background": [
+          "Im Gremium für VOF-Verfahren Architektenleistungen Hosp. Gebäude Spitalgasse 48 am 08.07.2014 haben drei Bewerber ihr Büro präsentiert.",
+          "Die Büros wurden nach Fachkunde/Ausführungsqualität, Präsenz und Durchführung der Objektüberwachung, Qualifikation und Eindruck des verantwortlichen Mitarbeiters, Gesamteindruck der Präsentation sowie nach Honorar im Rahmen der HOAI bewertet.",
+          "Nach diesen Gesichtspunkten wurde das Architekturbüro Grellmann Kriebel Teichmann, Würzburg, für am geeignetsten gehalten. Das Gremium sprach sich einstimmig für dieses Büro aus."
+        ],
+        "costs": [
+          "Die Honorarkosten betragen nach jetziger Kostenschätzung ca. EUR 492.000,00 Mittel stehen im Haushalt 2014 zur Verfügung."
+        ],
+        "decision": [
+          "Der Auftrag für die Architektenleistungen für den Umbau des Hosp. Gebäudes Spitalgasse 48, Rothenburg ob der Tauber zum Schülerwohnheim wird dem Architekturbüro Grellmann Kriebel Teichmann, Würzburg, erteilt. Auftragsgrundlage ist die Bewerbung vom 22.04.2014 , die Aufklärung zum Honorarrahmen vom 23.06.2014 und die Präsentation vom 08.07.2014. Die Honorarkosten betragen gem. jetziger Kostenschätzung ca. EUR 492.000,00 Über die Einzelheiten des Architektenvertrages ist noch zu verhandeln."
+        ]
+      }
+    },
+    {
+      "number": "15.2",
+      "title": "Neubau einer Kindertagesstätte, Herterichweg 21, Rothenburg ob der Tauber - Flachdachabdichtungsarbeiten",
+      "reference": "VL-217/2014",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Technik",
+        "background": [
+          "Von dem vom Stadtbauamt im Rahmen einer beschränkten Ausschreibung zur Angebotsabgabe aufgeforderten Firmen haben sich an der Submission 9 Firmen beteiligt. Nach Wertung und Prüfung der eingereichten Angebote durch das Architekturbüro Jechnerer, Herrieden, wird vorgeschlagen der Fa. Hofmann Flachdach GmbH & Co. KG, Lauda-Königshofen, den Auftrag auf der Grundlage des Angebotes vom 10.07.2014 zu erteilen."
+        ],
+        "costs": [
+          "Mittel stehen im Haushalt zur Verfügung. Kostenschätzung EUR 126.580,90; Auftragssumme EUR 107.243,75 (EUR 112.888,16 ./. 5 % Nachlass o.B); Minderkosten: EUR 19.337,15."
+        ],
+        "decision": [
+          "Der Auftrag für die Flachdachabdichtungsarbeiten beim Neubau einer Kindertagesstätte, Herterichweg 21, Rothenburg ob der Tauber wird der Fa. Hofmann Flachdach GmbH & Co. KG, Lauda-Königshofen, erteilt. Auftragsgrundlage ist das Angebot vom 10.07.2014; die Auftragssumme beträgt EUR 112.888,16 ./. 5 % Nachlass ohne Bedingung."
+        ]
+      }
+    },
+    {
+      "number": "15.3",
+      "title": "Neubau einer Kindertagesstätte, Herterichweg 21, Rothenburg ob der Tauber; Planung und Herstellung der Außenanlagen",
+      "reference": "VL-230/2014",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Technik",
+        "background": [
+          "Im Zuge des Neubaus der Kindertagesstätte ist es notwendig einen Landschaftsarchitekten für die Freianlagen zu beauftragen.",
+          "Vom Stadtbauamt wurde die hierfür als sehr geeignet beurteilte Landschaftsarchitektin Dipl.- Ing. (TU) Kerstin Gruber, Neustadt a.d.Aisch zur Angebotsabgabe aufgefordert. Die Honorarsumme für Planung, Ausschreibung und Überwachung der Errichtung der Freianlagen beträgt laut Angebot vom 02.05.2014 brutto ca. EUR 41.130,85."
+        ],
+        "costs": [
+          "Mittel stehen im Rahmen der Gesamtbaumaßnahme zur Verfügung."
+        ],
+        "decision": [
+          "Mit den Architektenleistungen für die Errichtung der Freianlagen beim Neubau der Kindertagesstätte Herterichweg 21 wird die Landschaftsarchitektin Frau Dipl.-Ing. (TU) Kerstin Gruber, Neustadt a.d.Aisch beauftragt. Auftragsgrundlage ist das Angebot vom 02.05.2014 mit einer Honorarsumme von ca. EUR 41.130,85 brutto. Die Einzelheiten sind in einem Ingenieurvertrag zu regeln."
+        ]
+      }
+    },
+    {
+      "number": "15.4",
+      "title": "Fleischhaus (Marktplatz 9) und Herterich- oder Georgsbrunnen Rothenburg ob der Tauber - Lieferung und Erstellung der Beleuchtung",
+      "reference": "VL-231/2014",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Technik",
+        "background": [
+          "Auf der Grundlage des vorhandenen Lichtmasterplans wurde ein Lichtkonzept für die Beleuchtung des Fleischhauses und des Herterichbrunnens erstellt. Zur Realisierung legten die Stadtwerke Rothenburg o.d.T. GmbH am 03.07.2014 ein Angebot für Material-, Montage- und Tiefbaukosten vor. Es beläuft sich auf EUR 66.297,28. Die Stadtwerke hatten drei Angebote eingeholt und das Angebot an die Stadt auf der Grundlage des günstigsten erstellt."
+        ],
+        "costs": [
+          "Mittel stehen zur Verfügung."
+        ],
+        "decision": [
+          "Der Auftrag für die Lieferung und Erstellung der Beleuchtung im Bereich des Fleischhauses (Marktplatz 9) und des Herterich- oder Georgsbrunnens wird an die Stadtwerke Rothenburg o.d.T. GmbH erteilt. Auftragsgrundlage ist das Angebot vom 03.07.2014; die Auftragssumme beträgt EUR 66.297,28."
+        ]
+      }
+    },
+    {
+      "number": "16",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "17",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}
