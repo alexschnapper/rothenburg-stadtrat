@@ -382,6 +382,24 @@
   border-radius: 0 4px 4px 0;
 }
 
+/* Zuschüsse: Ausgaben und Zuschüsse als zwei Balken untereinander */
+
+.grant-bar {
+  height: 11px;
+  min-width: 3px;
+  margin-top: 6px;
+  border-radius: 0 4px 4px 0;
+}
+
+.grant-bar[hidden],
+.chart-bar[hidden] {
+  display: none;
+}
+
+.grant-bar + .grant-bar {
+  margin-top: 2px;
+}
+
 .area-content {
   padding: 6px 0 20px;
 }
@@ -699,6 +717,7 @@
   .chart-marker,
   .line-marker,
   .year-card-bar,
+  .grant-bar,
   .area-bar > span {
     forced-color-adjust: none;
   }
