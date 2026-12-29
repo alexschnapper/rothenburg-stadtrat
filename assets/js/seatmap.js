@@ -534,6 +534,19 @@ function setDetailLink(profileUrl) {
   detailLink.hidden = true;
 }
 
+// Führt zu den Tagesordnungspunkten mit Anträgen der Fraktion.
+function setMotionsLink(factionId) {
+  const link = document.getElementById("detailMotions");
+
+  if (factionId) {
+    link.href = `sitzungen.html#antrag=${encodeURIComponent(factionId)}`;
+  } else {
+    link.removeAttribute("href");
+  }
+
+  link.hidden = !factionId;
+}
+
 function setCommittees(committees) {
   const committeesRow =
     document.getElementById(
@@ -606,6 +619,7 @@ function showDetailsPanel({
   categoryValue,
   committees = [],
   members = [],
+  motionsOf = "",
   profileUrl = ""
 }) {
   document.getElementById(
@@ -656,6 +670,7 @@ function showDetailsPanel({
 
   setCommittees(committees);
   setMembers(members);
+  setMotionsLink(motionsOf);
   setDetailLink(profileUrl);
 }
 
@@ -905,6 +920,7 @@ function showFaction(faction) {
     categoryLabel: uiText("details.factionLabel", "Fraktion"),
     categoryValue: faction.shortName,
     members: faction.members,
+    motionsOf: faction.hasMotions ? faction.id : "",
     profileUrl: faction.informationUrl
   });
 
@@ -1278,14 +1294,16 @@ async function init() {
       councilMembers,
       officials,
       room,
-      loadedUiTexts
+      loadedUiTexts,
+      motions
     ] = await Promise.all([
       loadJson("data/factions.json"),
       loadJson("data/people.json"),
       loadJson("data/council-members.json"),
       loadJson("data/officials.json"),
       loadJson("data/room.json"),
-      loadJson("data/ui-texts.json")
+      loadJson("data/ui-texts.json"),
+      loadOptionalJson("data/faction-motions.json")
     ]);
 
     applyUiTexts(loadedUiTexts);
@@ -1295,6 +1313,13 @@ async function init() {
       councilMembers,
       people
     );
+    const withMotions = Object.values(motions ?? {}).flatMap((items) =>
+      Object.values(items).flat()
+    );
+
+    for (const faction of factions) {
+      faction.hasMotions = withMotions.includes(faction.id);
+    }
 
     renderLegend(factions);
     renderLeadershipLegend(officials, people);

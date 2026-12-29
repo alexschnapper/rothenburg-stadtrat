@@ -60,6 +60,7 @@ const fileNames = {
   room: "room.json",
   agendaIndex: "agendas/index.json",
   agendaTags: "agenda-tags.json",
+  factionMotions: "faction-motions.json",
   pastMeetings: "past-meetings.json",
   budget: "budget.json",
   investments: "investments.json",
@@ -145,6 +146,48 @@ function validateAgendaTags(tags, agendas) {
       if (!tags[id]?.[item.number]) {
         errors.push(
           `agenda-tags.json: ${id}: Punkt ${item.number} hat kein Schlagwort`
+        );
+      }
+    }
+  }
+
+  return errors;
+}
+
+// Nennt der Titel einen Fraktionsantrag, darf der Eintrag nicht fehlen.
+const MOTION_TITLE = /Antr(ag|äge)\b.*Fraktion/;
+
+function validateFactionMotions(motions, agendas, factions) {
+  const errors = [];
+  const factionIds = factions.map(({ id }) => id);
+
+  for (const [id, items] of Object.entries(motions)) {
+    const numbers = (agendas[id]?.items ?? []).map((item) => item.number);
+
+    for (const [number, list] of Object.entries(items)) {
+      if (!numbers.includes(number)) {
+        errors.push(`faction-motions.json: ${id}: Punkt ${number} gibt es nicht`);
+      }
+
+      if (
+        !Array.isArray(list) ||
+        list.length === 0 ||
+        findDuplicates(list).length > 0 ||
+        !list.every((factionId) => factionIds.includes(factionId))
+      ) {
+        errors.push(
+          `faction-motions.json: ${id}: Punkt ${number} hat ungültige Fraktionen`
+        );
+      }
+    }
+  }
+
+  for (const [id, { items }] of Object.entries(agendas)) {
+    for (const { number, title } of items) {
+      if (MOTION_TITLE.test(title) && !motions[id]?.[number]) {
+        errors.push(
+          `faction-motions.json: ${id}: Punkt ${number} nennt einen Antrag, ` +
+          "aber keine Fraktion ist eingetragen"
         );
       }
     }
@@ -429,6 +472,7 @@ export function validateData(data) {
   const errors = [
     ...validateAgendas(data.agendas, data.agendaIndex),
     ...validateAgendaTags(data.agendaTags, data.agendas),
+    ...validateFactionMotions(data.factionMotions, data.agendas, data.factions),
     ...validatePastMeetings(data.pastMeetings),
     ...validateBudget(data.budget),
     ...validateInvestments(data.investments, data.budget),

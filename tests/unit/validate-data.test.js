@@ -54,6 +54,21 @@ describe("Datenprüfung", () => {
       "2026-11-26: Punkt 99 gibt es nicht"
     ],
     [
+      "fehlende Fraktionsanträge",
+      (data) => delete data.factionMotions["2026-02-26"]["6"],
+      "2026-02-26: Punkt 6 nennt einen Antrag"
+    ],
+    [
+      "Anträge unbekannter Fraktionen",
+      (data) => { data.factionMotions["2026-02-26"]["6"] = ["kegeln"]; },
+      "2026-02-26: Punkt 6 hat ungültige Fraktionen"
+    ],
+    [
+      "Anträge ohne Punkt",
+      (data) => { data.factionMotions["2026-02-26"]["99"] = ["csu"]; },
+      "2026-02-26: Punkt 99 gibt es nicht"
+    ],
+    [
       "unbekannte Gremien",
       (data) => { data.pastMeetings[0].committee = "kegeln"; },
       "2011-01-27 ist unvollständig"

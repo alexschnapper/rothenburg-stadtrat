@@ -4,13 +4,23 @@
  * "?sitzung=2026-11-26" zeigt eine bestimmte Tagesordnung, bei Ausschüssen mit Kürzel wie "-bau".
  */
 async function initSessions() {
-  const [texts, meetings, agendaIndex, history, tags] = await Promise.all(
+  const [
+    texts,
+    meetings,
+    agendaIndex,
+    history,
+    tags,
+    motions,
+    factions
+  ] = await Promise.all(
     [
       "data/ui-texts.json",
       "data/meetings.json",
       "data/agendas/index.json",
       "data/past-meetings.json",
-      "data/agenda-tags.json"
+      "data/agenda-tags.json",
+      "data/faction-motions.json",
+      "data/factions.json"
     ].map(loadOptionalJson)
   );
   const ids = Array.isArray(agendaIndex)
@@ -27,9 +37,17 @@ async function initSessions() {
   }
 
   setupMeetings(meetings);
-  setupAgenda(agenda, meetings, tags?.[agendaId]);
+  setupAgenda(agenda, meetings, {
+    tags: tags?.[agendaId],
+    motions: motions?.[agendaId],
+    factions: factions ?? []
+  });
   setupArchive(history, meetings, ids, agenda ? agendaId : null);
-  setupSearch(ids, tags ?? {});
+  setupSearch(ids, {
+    tags: tags ?? {},
+    motions: motions ?? {},
+    factions: factions ?? []
+  });
 
   for (const [contentId, emptyId] of [
     ["nextMeeting", "meetingsEmpty"],
