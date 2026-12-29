@@ -48,7 +48,7 @@ test("zeigt lokal Version und Entwicklungshinweis im Footer", async ({
     footer.getByRole("link", { name: "Projekt auf GitHub" })
   ).toHaveAttribute(
     "href",
-    "https://github.com/alexschnapper/rothenburg-stadtrat-sitzplan"
+    "https://github.com/alexschnapper/rothenburg-stadtrat"
   );
 });
 

@@ -1,7 +1,7 @@
 # Interaktiver Sitzplan für kommunale Gremien
 
-[![Tests](https://github.com/alexschnapper/rothenburg-stadtrat-sitzplan/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/alexschnapper/rothenburg-stadtrat-sitzplan/actions/workflows/tests.yml)
-[![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-online-success)](https://alexschnapper.github.io/rothenburg-stadtrat-sitzplan/)
+[![Tests](https://github.com/alexschnapper/rothenburg-stadtrat/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/alexschnapper/rothenburg-stadtrat/actions/workflows/tests.yml)
+[![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-online-success)](https://alexschnapper.github.io/rothenburg-stadtrat/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 ![Playwright](https://img.shields.io/badge/Tested%20with-Playwright-45ba4b)
 ![Vitest](https://img.shields.io/badge/Unit%20tests-Vitest-6e9f18)
@@ -10,7 +10,7 @@ Referenzimplementierung für den Stadtrat Rothenburg ob der Tauber.
 
 > [!NOTE]
 > Dies ist ein Testprojekt in aktiver Entwicklung. Die
-> [Demo auf GitHub Pages](https://alexschnapper.github.io/rothenburg-stadtrat-sitzplan/)
+> [Demo auf GitHub Pages](https://alexschnapper.github.io/rothenburg-stadtrat/)
 > zeigt den aktuellen Stand von `main`.
 
 ## Dokumentation
@@ -58,7 +58,7 @@ Mitgliederliste sagt nichts über den genauen Sitzplatz aus.
 - **Zurückgestellt:** konfigurierbarer Raum
 
 Den aktuellen Stand zeigen die
-[Milestones](https://github.com/alexschnapper/rothenburg-stadtrat-sitzplan/milestones).
+[Milestones](https://github.com/alexschnapper/rothenburg-stadtrat/milestones).
 Weitere Ausbaustufen stehen in der [Roadmap](ROADMAP.md), alle Änderungen im
 [Changelog](CHANGELOG.md).
 
@@ -103,9 +103,9 @@ Dieses Projekt folgt einigen einfachen Grundsätzen:
 ## Lokale Entwicklung
 
 ```bash
-git clone https://github.com/alexschnapper/rothenburg-stadtrat-sitzplan.git
+git clone https://github.com/alexschnapper/rothenburg-stadtrat.git
 
-cd rothenburg-stadtrat-sitzplan
+cd rothenburg-stadtrat
 
 npm ci
 
@@ -221,7 +221,7 @@ npx playwright test tests/e2e/touch.spec.js
   aber nicht identisch.
 - axe findet nur einen Teil möglicher Barrieren. Tests mit VoiceOver, TalkBack
   und echten Geräten bleiben nötig
-  ([Issue 59](https://github.com/alexschnapper/rothenburg-stadtrat-sitzplan/issues/59)).
+  ([Issue 59](https://github.com/alexschnapper/rothenburg-stadtrat/issues/59)).
 - Es gibt keinen automatischen Bildvergleich. Layoutänderungen bitte zusätzlich
   ansehen.
 
@@ -229,7 +229,7 @@ npx playwright test tests/e2e/touch.spec.js
 
 ```html
 <iframe
-  src="https://alexschnapper.github.io/rothenburg-stadtrat-sitzplan/"
+  src="https://alexschnapper.github.io/rothenburg-stadtrat/"
   width="100%"
   height="900"
   loading="lazy"

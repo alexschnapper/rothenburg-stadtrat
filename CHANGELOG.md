@@ -11,6 +11,10 @@ Die Versionsnummern folgen [Semantic Versioning](https://semver.org/lang/de/).
 
 - die Tagesordnung heißt nur noch „Letzte“ oder „Nächste Sitzung“, wenn das laut Kalender der Stadt stimmt; sonst nennt die Überschrift das Datum
 
+### Changed
+
+- Projekt heißt jetzt `rothenburg-stadtrat`; die Website liegt unter `https://alexschnapper.github.io/rothenburg-stadtrat/`, die bisherige Adresse entfällt
+
 ## [0.5.0] - 2026-12-28
 
 ### Added
