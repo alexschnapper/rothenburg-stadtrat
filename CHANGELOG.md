@@ -28,6 +28,7 @@ Die Versionsnummern folgen [Semantic Versioning](https://semver.org/lang/de/).
 
 ### Fixed
 
+- Dritter Bürgermeister Peter Wack zählt zur CSU-Fraktion, wie im Beschluss vom 12.05.2026; sie hat damit sieben Sitze
 - Listenpunkte in Sachverhalt, Kosten und Beschluss stehen in allen Tagesordnungen einzeln untereinander statt in einem Absatz
 - Eintrittspreise für den Rathausturm (29.10.2026) stehen einzeln untereinander
 - eingescannte Anlagen ohne Kopfzeile landen nicht mehr im Text; Punkt 5.1 vom 19.12.2013 sowie zwei Punkte vom 26.01.2012 und 25.04.2013 sind bereinigt
