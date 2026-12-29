@@ -12,6 +12,60 @@ const YEARS_BLOCK =
 
 const germanDate = (value) => value.split("-").reverse().join(".");
 
+const agendaLink = (date, item, label) =>
+  `<a href="../sitzungen.html?sitzung=${date}#top-${item}">${label}</a>`;
+
+/*
+ * Beratung im Stadtrat, soweit die Tagesordnungen eingepflegt sind. Von Hand
+ * gepflegt: beim Beschluss des Haushalts und bei neuen Terminen anpassen.
+ */
+const COUNCIL_NOTES = {
+  2025: `Der Stadtrat hat den Haushalt am
+      ${agendaLink("2025-02-27", "2", "27.02.2025")} beschlossen und nach
+      Einwänden der Rechtsaufsicht überarbeitet am
+      ${agendaLink("2025-05-22", "2", "22.05.2025")} erneut.`,
+  2026: `Der Stadtrat hat den Haushalt am
+      ${agendaLink("2026-02-26", "3", "26.02.2026")} beschlossen.`,
+  2027: `Eingebracht wurde er am ${agendaLink("2026-12-17", "2", "17.12.2026")}.
+      Beschließen will der Stadtrat am 18.02.2027 (Kalender der Stadt, Stand
+      29.12.2026).`
+};
+
+// Hinweise, die nur zu den Zahlen eines Haushalts passen
+const YEAR_NOTES = {
+  2027: `          <li>
+            Erschließungsbeiträge sind bei den Investitionen nicht mitgezählt.
+            Die Stadt zahlt sie für eigene Grundstücke an sich selbst, und der
+            Straßen- und Kanalbau ist schon enthalten. 2030 geht es dabei um
+            6,3 Mio. Euro für das Baugebiet Am Himmelweiher.
+          </li>
+          <li>
+            Die Ausgaben der Einrichtungen enthalten auch interne
+            Verrechnungen und zum Teil Abschreibungen und Zinsen. Sprünge
+            können an einmaligen Zuschüssen liegen: Die Straßenreinigung
+            erhält 2027 zum Beispiel 274.000 Euro vom Bund.
+          </li>
+          <li>
+            Bei den Parkplätzen nennt der Vorbericht für 2027 einen Überschuss
+            von 1.412.026 Euro, die Haushaltstabellen 1.321.449 Euro. Hier
+            steht der Wert aus den Tabellen.
+          </li>
+          <li>
+            Abkürzungen in den Posten: StBauF ist die Städtebauförderung, EFRE
+            ein Förderfonds der EU, BEG die Bundesförderung für effiziente
+            Gebäude.
+          </li>`
+};
+
+const KIND_NAMES = { result: "Ergebnis", plan: "Plan", draft: "Entwurf" };
+
+const latestEntry = (budget, year) =>
+  ["result", "plan", "draft"]
+    .map((kind) =>
+      budget.entries.find((entry) => entry.year === year && entry.kind === kind)
+    )
+    .find(Boolean);
+
 const NOTICES = {
   result: () =>
     `<strong>Das Ergebnis liegt vor.</strong>
@@ -25,14 +79,42 @@ const NOTICES = {
       Änderungen beschließen.`
 };
 
-function yearList(years, prefix, currentYear) {
+function yearList(years, currentYear) {
   const items = years.map((year) => {
     const current = year === currentYear ? ' aria-current="page"' : "";
 
-    return `        <li><a href="${prefix}${year}.html"${current}>${year}</a></li>`;
+    return `        <li><a href="${year}.html"${current}>${year}</a></li>`;
   });
 
   return `      <ul role="list">\n${items.join("\n")}\n      </ul>`;
+}
+
+// Karten der Startseite, das neueste Jahr zuerst
+function yearCards(budget) {
+  const items = budget.documents
+    .map(({ year }) => {
+      const { kind, operating, capital } = latestEntry(budget, year);
+      const total = operating.expenses.total + capital.expenses.total;
+
+      return { year, kind, total };
+    })
+    .reverse();
+  const maximum = Math.max(...items.map(({ total }) => total));
+  const cards = items.map(({ year, kind, total }) => {
+    const millions = (total / 1e6).toLocaleString("de-DE", {
+      minimumFractionDigits: 1,
+      maximumFractionDigits: 1
+    });
+
+    return `        <li class="overview-card year-card">
+          <a href="haushalt/${year}.html">Haushalt ${year}</a>
+          <span class="year-card-total">${millions}&nbsp;Mio.&nbsp;€</span>
+          <span class="year-card-kind">${KIND_NAMES[kind]}</span>
+          <span class="year-card-bar bar-${kind}" style="width: ${((total / maximum) * 100).toFixed(1)}%" aria-hidden="true"></span>
+        </li>`;
+  });
+
+  return `      <ul class="year-cards" role="list">\n${cards.join("\n")}\n      </ul>`;
 }
 
 function sourceItems(budget, document) {
@@ -65,12 +147,43 @@ function sourceItems(budget, document) {
   return items.map((item) => `          <li>${item}</li>`).join("\n");
 }
 
+const changesTable = (year) => `
+
+        <h3 id="changesTitle">Was sich gegenüber ${year - 1} ändert</h3>
+
+        <table
+          class="budget-table budget-changes"
+          role="table"
+          aria-labelledby="changesTitle"
+        >
+          <thead role="rowgroup">
+            <tr role="row">
+              <th scope="col" role="columnheader">Eckwert</th>
+              <th scope="col" role="columnheader">Plan ${year - 1}</th>
+              <th scope="col" role="columnheader">Entwurf ${year}</th>
+              <th scope="col" role="columnheader">Änderung</th>
+            </tr>
+          </thead>
+          <tbody id="budgetKeyFigures" role="rowgroup"></tbody>
+        </table>`;
+
+const outlookSection = (year) => `
+      <section class="budget-card" aria-labelledby="outlookTitle">
+        <h2 id="outlookTitle">Ausblick: die größten Investitionen bis ${year + 3}</h2>
+        <p>
+          Zehn Vorhaben mit den höchsten geplanten Ausgaben von ${year} bis
+          ${year + 3} zusammen. Die Jahre ab ${year + 1} sind eine Vorausschau.
+        </p>
+        <ul id="budgetOutlook" class="budget-areas" role="list"></ul>
+        <p id="budgetOutlookRest"></p>
+      </section>
+`;
+
 export function createYearPage(budget, year) {
   const years = budget.documents.map((document) => document.year);
   const document = budget.documents.find((entry) => entry.year === year);
-  const kind = ["result", "plan", "draft"].find((value) =>
-    budget.entries.some((entry) => entry.year === year && entry.kind === value)
-  );
+  const { kind } = latestEntry(budget, year);
+  const isNewest = year === budget.year;
   const newest = budget.documents.at(-1);
   const pager = [
     [year - 1, `← Haushalt ${year - 1}`],
@@ -124,11 +237,11 @@ ${createHeader({ section: "haushalt.html", prefix: "../" })}
     </header>
 
     <nav class="budget-years" aria-label="Haushaltsjahre">
-${yearList(years, "", year)}
+${yearList(years, year)}
     </nav>
 
     <p class="budget-notice">
-      ${NOTICES[kind](document)}
+      ${[NOTICES[kind](document), COUNCIL_NOTES[year]].filter(Boolean).join("\n      ")}
     </p>
 
     <noscript>
@@ -164,7 +277,7 @@ ${yearList(years, "", year)}
             </tr>
           </thead>
           <tbody id="budgetYearRows" role="rowgroup"></tbody>
-        </table>
+        </table>${isNewest ? changesTable(year) : ""}
       </section>
 
       <section
@@ -184,7 +297,7 @@ ${yearList(years, "", year)}
         <h2 id="areasTitle">Laufender Betrieb nach Aufgaben: <span data-budget-kind></span></h2>
         <p>
           Neun Aufgabenbereiche, sortiert nach Ausgaben. Für alle Beträge
-          einen Bereich öffnen.
+          und den Verlauf seit 2019 einen Bereich öffnen.
         </p>
 
         <ul class="budget-legend" role="list">
@@ -202,6 +315,13 @@ ${yearList(years, "", year)}
         <ul id="budgetAreas" class="budget-areas" role="list"></ul>
 
         <h3>Steuern, Umlagen und interne Buchungen</h3>
+        <p>
+          Die Allgemeine Finanzwirtschaft steht getrennt, weil sie keine
+          Aufgabe wie Schulen oder Straßen beschreibt. Hier landen die
+          Steuern, und von hier gehen die Umlagen an Landkreis und Staat ab.
+          Auch Beträge, die nur zwischen den beiden Teilen des Haushalts
+          verschoben werden, stehen hier. Deshalb schwankt sie stark.
+        </p>
         <ul id="budgetFinance" class="budget-areas" role="list"></ul>
       </section>
 
@@ -209,7 +329,9 @@ ${yearList(years, "", year)}
         <h2 id="facilitiesTitle">Was städtische Einrichtungen kosten: <span data-budget-kind></span></h2>
         <p>
           Die Balken zeigen, was im laufenden Betrieb nach Abzug der Einnahmen
-          übrig bleibt. Investitionen sind nicht enthalten.
+          übrig bleibt. Zum Verlauf eine Einrichtung öffnen. Investitionen
+          sind nicht enthalten. Ob eine Einrichtung ihr Geld wert ist, sagen
+          diese Zahlen nicht.
         </p>
 
         <div>
@@ -226,7 +348,8 @@ ${yearList(years, "", year)}
         <h2 id="investmentsTitle">Die größten Investitionen: <span data-budget-kind></span></h2>
         <p>
           Zehn Vorhaben mit den höchsten Ausgaben im Jahr ${year}. Zuschüsse
-          können in einem anderen Jahr eingehen.
+          können in einem anderen Jahr eingehen. Zu den Beträgen je
+          Jahr ein Vorhaben öffnen.
         </p>
 
         <ul class="budget-legend" role="list">
@@ -243,11 +366,11 @@ ${yearList(years, "", year)}
         <ul id="budgetInvestments" class="budget-areas" role="list"></ul>
         <p id="budgetInvestmentsRest"></p>
       </section>
-
+${isNewest ? outlookSection(year) : ""}
       <section class="budget-card" aria-labelledby="methodTitle">
         <h2 id="methodTitle">Quellen</h2>
         <ul class="budget-notes">
-${sourceItems(budget, document)}
+${[sourceItems(budget, document), YEAR_NOTES[year]].filter(Boolean).join("\n")}
         </ul>
         <p>
           Dies ist kein offizielles Angebot der Stadt. Begriffe und Hinweise
@@ -286,12 +409,10 @@ export function insertYearList(html, budget) {
     throw new Error("In haushalt.html fehlt der Bereich für die Jahre.");
   }
 
-  const list = yearList(
-    budget.documents.map(({ year }) => year),
-    "haushalt/"
+  return html.replace(
+    YEARS_BLOCK,
+    (_, start, end) => start + yearCards(budget) + end
   );
-
-  return html.replace(YEARS_BLOCK, (_, start, end) => start + list + end);
 }
 
 export async function writeBudgetPages(budget) {

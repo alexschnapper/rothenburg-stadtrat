@@ -22,7 +22,7 @@ Sitzplan, Sitzungen und Haushalt verständlich dargestellt.
 |---------|--------|
 | [Sitzplan](https://alexschnapper.github.io/rothenburg-stadtrat/sitzplan.html) | Fraktionen mit Mitgliedern, Stadtspitze und Verwaltung im Sitzungssaal |
 | [Sitzungen](https://alexschnapper.github.io/rothenburg-stadtrat/sitzungen.html) | nächste Stadtratssitzung mit Countdown, dazu lesbare Tagesordnungen von Stadtrat und Ausschüssen |
-| [Haushalt](https://alexschnapper.github.io/rothenburg-stadtrat/haushalt.html) | Entwurf 2027, Entwicklung von 2019 bis 2030, Investitionen und Einrichtungen |
+| [Haushalt](https://alexschnapper.github.io/rothenburg-stadtrat/haushalt.html) | Entwicklung von 2019 bis 2030 und eigene Seiten für die Jahre 2021 bis 2027 |
 
 Einstieg ist die [Übersicht](https://alexschnapper.github.io/rothenburg-stadtrat/). Die Demo auf GitHub Pages zeigt den aktuellen Stand von `main`.
 
@@ -73,10 +73,12 @@ die Seite noch nicht.
 
 ### Haushalt
 
-- Überblick mit Eckwerten, Rücklage und Schulden
-- zehn Aufgabenbereiche von 2019 bis 2030
+- Startseite mit aktuellem Stand, allen Jahren und der Entwicklung seit 2019: Steuern, Umlage, Personal, Investitionen, Schulden und Rücklage
 - eigene Seiten für die Jahre 2021 bis 2027 mit Entwurf, Plan und Ergebnis, soweit vorhanden
-- größte Investitionen und Kosten städtischer Einrichtungen
+- dort Aufgabenbereiche, Einrichtungen und größte Investitionen, jeweils mit Verlauf
+
+![Startseite zum Haushalt mit Karten für jedes Jahr und einem Liniendiagramm zur Entwicklung](docs/images/budget-overview.png)
+
 - jedes Diagramm auch als Tabelle
 
 ### Überall
@@ -261,8 +263,9 @@ auch die Jahresseiten in `haushalt/` und die Jahresauswahl in `haushalt.html`.
 Diese Seiten nicht von Hand ändern, sondern die Vorlage in
 `scripts/generate-budget-pages.mjs` anpassen und danach
 `npm run generate:pages` ausführen. Ein neues
-Haushaltsjahr oder der beschlossene Haushalt braucht zusätzlich angepasste Texte
-in `haushalt.html` und `assets/js/budget.js`.
+Haushaltsjahr oder der beschlossene Haushalt braucht zusätzlich angepasste Texte:
+Stand und Termin oben in `haushalt.html`, dazu `COUNCIL_NOTES` und `YEAR_NOTES` in
+`scripts/generate-budget-pages.mjs`.
 
 ## Tests
 

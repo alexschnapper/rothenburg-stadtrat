@@ -4,7 +4,7 @@ const SECTIONS = [
   ["Übersicht", /\/(index\.html)?$/, "Stadtrat Rothenburg verständlich"],
   ["Sitzplan", /\/sitzplan\.html$/, "Sitzordnung des Rothenburger Stadtrats"],
   ["Sitzungen", /\/sitzungen\.html$/, "Sitzungen des Stadtrats"],
-  ["Haushalt", /\/haushalt\.html$/, "Haushalt 2027"]
+  ["Haushalt", /\/haushalt\.html$/, "Haushalt der Stadt"]
 ];
 const PAGES = [
   "/",
