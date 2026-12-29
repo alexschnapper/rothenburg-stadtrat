@@ -54,7 +54,7 @@
         <h1>Haushalt der Stadt</h1>
         <p class="lead">
           Wie sich der Haushalt seit 2019 entwickelt hat und was in den
-          einzelnen Jahren geplant und ausgegeben wurde.
+          einzelnen Jahren geplant war und am Ende in der Rechnung stand.
         </p>
       </header>
 
@@ -129,6 +129,11 @@
       <!-- Ende Jahre -->
     </nav>
 
+    <p class="budget-map-link">
+      <a href="vorhabenkarte.html">Karte der Vorhaben</a>: wo die Stadt von 2027
+      bis 2030 investieren will.
+    </p>
+
     <noscript>
       <p class="budget-notice">
         Für die Diagramme wird JavaScript benötigt.
@@ -151,7 +156,9 @@
 
         <h3 class="budget-subtitle">Ausgaben und Zuweisungen je Jahr</h3>
         <p>
-          Die Jahre ab 2028 sind eine Vorausschau der Stadt.
+          Die Jahre ab 2028 sind eine Vorausschau der Stadt. Ergebnisse können
+          Geld enthalten, das erst später ausgegeben wird
+          (<a href="#termsTitle">Haushaltsreste</a>).
         </p>
         <div id="budgetTrends" class="budget-charts"></div>
       </section>
@@ -188,11 +195,25 @@
         <div id="budgetTradeTax"></div>
       </section>
 
+      <section class="budget-card" aria-labelledby="planResultTitle">
+        <h2 id="planResultTitle">Was wurde aus den geplanten Investitionen?</h2>
+        <p id="budgetPlanResultText"></p>
+        <p>
+          Ein niedrigeres Ergebnis heißt nicht automatisch gespart: Ein
+          Vorhaben kann sich verschieben, günstiger werden oder entfallen. Die
+          Gründe stehen nicht in den Zahlen. Umgekehrt kann das Ergebnis Geld
+          enthalten, das erst später ausgegeben wird (Haushaltsreste). Einzelne
+          Vorhaben zeigen die Seiten der Jahre mit Ergebnis.
+        </p>
+        <div id="budgetPlanResult"></div>
+      </section>
+
       <section class="budget-card" aria-labelledby="comparisonTitle">
         <h2 id="comparisonTitle">Plan und Ergebnis im Vergleich</h2>
         <p>
           Was war geplant, und was stand am Jahresende in der Rechnung?
-          Gezeigt sind die gesamten Ausgaben.
+          Gezeigt sind die gesamten Ausgaben, im Ergebnis einschließlich
+          möglicher Haushaltsreste.
         </p>
         <div id="budgetComparison" class="budget-charts"></div>
       </section>
@@ -222,6 +243,11 @@
           </dd>
           <dt>Rücklage</dt>
           <dd>Das Ersparte der Stadt.</dd>
+          <dt>Haushaltsrest</dt>
+          <dd>
+            Geplantes Geld, das im Jahr nicht gebraucht wurde und für später
+            reserviert bleibt. Es kann im Ergebnis schon enthalten sein.
+          </dd>
           <dt>Finanzplanung</dt>
           <dd>
             Eine Vorausschau auf die nächsten Jahre. Sie wird jedes Jahr
@@ -313,6 +339,10 @@
   ></script>
   <script
     src="assets/js/budget-common.js"
+    defer
+  ></script>
+  <script
+    src="assets/js/budget-plan-result.js"
     defer
   ></script>
   <script

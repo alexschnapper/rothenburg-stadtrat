@@ -65,6 +65,13 @@ test.describe("Automatische Prüfung auf Barrieren", () => {
     await expectNoViolations(page);
   });
 
+  test("Karte der Vorhaben mit gewähltem Ort", async ({ page }) => {
+    await page.goto("/vorhabenkarte.html");
+    await page.locator(".map-marker").first().click();
+    await expect(page.locator("#placeDetails h3")).toBeVisible();
+    await expectNoViolations(page);
+  });
+
   for (const year of [2021, 2025, 2027]) {
     test(`Haushalt ${year} mit geöffnetem Bereich`, async ({ page }) => {
       await page.goto(`/haushalt/${year}.html`);

@@ -244,6 +244,117 @@ test.describe("Seiten der Haushaltsjahre", () => {
     await expect(hall.locator(".budget-legend li")).toHaveCount(3);
   });
 
+  test("verbinden Vorhaben und Tagesordnung in beide Richtungen", async ({ page }) => {
+    await page.goto("/haushalt/2026.html#vorhaben-2110");
+
+    const school = page.locator("#vorhaben-2110");
+    await expect(school.locator("details")).toHaveAttribute("open", "");
+    await expect(school.locator("summary")).toBeFocused();
+    await expect(school).toBeInViewport();
+    await school.getByRole("link", { name: /Landschaftsbauarbeiten/ }).click();
+
+    const item = page.locator('[id="top-9.1"]');
+    await expect(item.locator("details")).toHaveAttribute("open", "");
+    await expect(item.locator(".agenda-projects")).toHaveText(
+      "Im Haushalt 2026: Grundschule"
+    );
+    await item.getByRole("link", { name: "Grundschule" }).click();
+    await expect(page).toHaveURL(/haushalt\/2026\.html#vorhaben-2110$/);
+
+    // Auch von den größten Investitionen führt ein Link dorthin.
+    const project = page.locator("#budgetInvestments > li", {
+      hasText: "Reichsstadthalle"
+    });
+    await project.locator("summary").click();
+    await project.getByRole("link", { name: "Dieses Vorhaben im Stadtrat" }).click();
+    await expect(page.locator("#vorhaben-7621 details")).toHaveAttribute("open", "");
+  });
+
+  test("zeigt Zuschüsse nach Geldgeber und Vorhaben", async ({ page }) => {
+    await openYear(page, 2027);
+
+    await expect(page.locator("#budgetGrantsText")).toHaveText(
+      "Von 2027 bis 2030 plant die Stadt 12,21\u00a0Mio.\u00a0€ Zuschüsse ein. " +
+      "Im selben Zeitraum will sie 27,10\u00a0Mio.\u00a0€ investieren."
+    );
+    await expect(
+      page.getByRole("region", { name: /^Wer zahlt mit/ })
+    ).toContainText("nicht der Eigenanteil der Stadt");
+
+    // Jeder Posten hat einen Geldgeber.
+    const sources = page.locator("#budgetGrantSources > li");
+    await expect(sources).toHaveCount(7);
+    await expect(sources.first()).toContainText("Freistaat Bayern");
+    await expect(page.locator("#budgetGrantSources")).not.toContainText(
+      "nicht zugeordnet"
+    );
+
+    const projects = page.locator("#budgetGrants .area");
+    await expect(projects).toHaveCount(10);
+    // Pauschalen gehören zu keinem Vorhaben.
+    await expect(page.locator("#budgetGrants")).not.toContainText("Umlage");
+
+    const hall = projects.first();
+    await expect(hall).toContainText("Reichsstadthalle");
+    await expect(hall).toContainText("mehr Zuschüsse als Ausgaben");
+    await hall.locator("summary").click();
+    await hall.locator(".chart-group").nth(3).click();
+    await expect(hall.locator(".chart-readout")).toHaveText(
+      "2028 (Finanzplanung): Ausgaben 0,00\u00a0Mio.\u00a0€ · " +
+      "Zuschüsse 0,41\u00a0Mio.\u00a0€"
+    );
+    await expect(hall.getByRole("row", { name: /EFRE-Förderung/ })).toContainText(
+      "1.541.000"
+    );
+
+    await page.getByText("Alle 19 Vorhaben mit Zuschüssen als Tabelle").click();
+    await expect(
+      page
+        .getByRole("region", { name: /^Vorhaben mit Zuschüssen/ })
+        .getByRole("row", { name: /Reichsstadthalle/ })
+    ).toContainText("\u2212463.030");
+
+    await openYear(page, 2026);
+    await expect(page.locator("#budgetGrants")).toHaveCount(0);
+  });
+
+  test("vergleichen die Vorhaben mit dem Entwurf davor", async ({ page }) => {
+    await openYear(page, 2027);
+
+    // Die Gruppen ergeben zusammen die Investitionen beider Entwürfe.
+    const groups = page.locator("#budgetChangeGroups");
+    await expect(groups.getByRole("row", { name: /Alle Vorhaben/ })).toContainText(
+      /12\.593\.030\u00a0€.*11\.910\.760\u00a0€.*\u2212682\.270\u00a0€/
+    );
+    await expect(
+      groups.getByRole("row", { name: /Höherer Betrag/ })
+    ).toContainText("38 Vorhaben");
+
+    const changes = page.locator("#budgetChanges > li");
+    await expect(changes).toHaveCount(10);
+    await expect(changes.first()).toContainText(
+      "\u22121.455.000\u00a0€ · bisher 2.125.000\u00a0€, jetzt 670.000\u00a0€"
+    );
+    await changes.first().locator("summary").focus();
+    await page.keyboard.press("Enter");
+    await expect(
+      changes.first().getByRole("row", { name: /Zusammen/ })
+    ).toContainText(/7\.525\.000.*6\.020\.000/);
+
+    // Gleiche Nummer, aber ein anderes Vorhaben: nicht vergleichen
+    await page.getByText("Alle 55 geänderten Beträge").click();
+    await expect(
+      page.getByRole("table", { name: /^Geänderte Beträge/ })
+    ).not.toContainText("Vorbachstraße");
+    await page.getByText("Gleiche Nummer, anderer Name (5)").click();
+    await expect(
+      page.getByRole("row", { name: /^6358/ })
+    ).toContainText(/Fußgängerampel.*Vorbachstraße/);
+
+    await openYear(page, 2026);
+    await expect(page.locator("#budgetChanges")).toHaveCount(0);
+  });
+
   test("sind über die Übersicht und untereinander erreichbar", async ({
     page
   }) => {
@@ -298,6 +409,37 @@ test.describe("Seiten der Haushaltsjahre", () => {
       });
     });
   }
+
+  test("vergleichen geplante und tatsächliche Investitionen", async ({ page }) => {
+    await open(page);
+    await expect(page.locator("#budgetPlanResultText")).toContainText(
+      "zwischen 58 und 80\u00a0%"
+    );
+    const block = page.locator("#budgetPlanResult");
+    await expect(block.locator(".chart-bar")).toHaveCount(12);
+    await block.getByText("Werte als Tabelle").click();
+    await expect(
+      block.getByRole("row", { name: /^2023/ }).getByRole("cell")
+    ).toHaveText(["8.199.825", "4.791.465", "−3.408.360", "58\u00a0%"]);
+
+    await openYear(page, 2023);
+    const projects = page.locator("#budgetPlanResult > li");
+    await expect(projects).toHaveCount(10);
+    await expect(projects.filter({ hasText: "Wertstoffhof" })).toContainText(
+      "(im Plan: Wertstoffhöfe)Plan 825.000\u00a0€ · Ergebnis 654.495\u00a0€"
+    );
+    await expect(page.locator("#budgetPlanResultEqual")).toHaveText(
+      /^Bei \d+ von \d+ geplanten Vorhaben/
+    );
+    await page.getByText(/^Alle \d+ Vorhaben mit Plan und Ergebnis/).click();
+    await expect(
+      page.getByRole("row", { name: /ohne Namen \(7054\)/ })
+    ).toContainText("nicht aufgeführt");
+
+    // Ohne Ergebnis gibt es nichts zu vergleichen.
+    await openYear(page, 2026);
+    await expect(page.locator("#budgetPlanResult")).toHaveCount(0);
+  });
 
   test("teilen die Kosten je Einwohner nach Bereichen auf", async ({ page }) => {
     await openYear(page, 2027);

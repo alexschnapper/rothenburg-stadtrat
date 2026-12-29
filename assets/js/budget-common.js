@@ -624,6 +624,20 @@ function createProjectTable(caption, projects, documentYear) {
 }
 
 // Lädt die Daten mit loadJson() aus site.js und zeigt die Seite an.
+// "#vorhaben-2110" öffnet ein Vorhaben. Beim Laden war es noch ausgeblendet.
+function showProjectTarget() {
+  const target = location.hash.startsWith("#vorhaben-")
+    ? document.getElementById(location.hash.slice(1))
+    : null;
+  const details = target?.querySelector("details");
+
+  if (details) {
+    details.open = true;
+    details.querySelector("summary").focus({ preventScroll: true });
+    target.scrollIntoView();
+  }
+}
+
 async function loadBudget(render) {
   try {
     const [budget, investments, facilities] = await Promise.all(
@@ -634,6 +648,8 @@ async function loadBudget(render) {
 
     render(budget, investments, facilities);
     document.getElementById("budgetContent").hidden = false;
+    showProjectTarget();
+    window.addEventListener("hashchange", showProjectTarget);
   } catch (error) {
     console.error("Haushaltsdaten konnten nicht geladen werden:", error);
     document.getElementById("budgetError").hidden = false;

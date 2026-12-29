@@ -1,5 +1,6 @@
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
+import { createCouncilSection } from "./budget-council.mjs";
 import { createFooter, createHeader } from "./site-layout.mjs";
 
 /*
@@ -180,6 +181,35 @@ const perResidentSection = `
       </section>
 `;
 
+const planResultSection = (year) => `
+      <section class="budget-card" aria-labelledby="planResultTitle">
+        <h2 id="planResultTitle">Investitionen: Plan und Ergebnis</h2>
+        <p id="budgetPlanResultText"></p>
+        <p>
+          Zehn Vorhaben mit den höchsten Beträgen in Plan oder Ergebnis.
+          Ein niedrigeres Ergebnis heißt nicht automatisch gespart: Ein
+          Vorhaben kann sich verschieben, günstiger werden oder entfallen. Die
+          Gründe stehen nicht in den Zahlen.
+        </p>
+        <p>
+          <span id="budgetPlanResultEqual"></span>
+          Das spricht für Haushaltsreste: Geld, das für später reserviert
+          bleibt und trotzdem schon im Ergebnis steht. Ausgegeben ist es dann
+          noch nicht.
+        </p>
+        <ul id="budgetPlanResult" class="budget-areas" role="list"></ul>
+        <p>
+          Der Plan steht im Haushalt ${year + 1}, das Ergebnis im Haushalt
+          ${year + 2}. „Nicht aufgeführt“ heißt, dass das Vorhaben dort fehlt.
+          Negative Beträge stehen so im Original.
+        </p>
+      </section>
+`;
+
+const RESULT_NOTE = ` Das Ergebnis kann Geld enthalten, das
+          erst später ausgegeben wird
+          (<a href="../haushalt.html#termsTitle">Haushaltsreste</a>).`;
+
 const outlookSection = (year) => `
       <section class="budget-card" aria-labelledby="outlookTitle">
         <h2 id="outlookTitle">Ausblick: die größten Investitionen bis ${year + 3}</h2>
@@ -189,6 +219,96 @@ const outlookSection = (year) => `
         </p>
         <ul id="budgetOutlook" class="budget-areas" role="list"></ul>
         <p id="budgetOutlookRest"></p>
+      </section>
+`;
+
+const grantsSection = (year) => `
+      <section class="budget-card" aria-labelledby="grantsTitle">
+        <h2 id="grantsTitle">Wer zahlt mit? Zuschüsse ${year} bis ${year + 3}</h2>
+        <p id="budgetGrantsText"></p>
+        <p>
+          <strong>Der Unterschied ist nicht der Eigenanteil der Stadt.</strong>
+          Zuschüsse gehen teils in anderen Jahren ein als die Ausgaben: Sie
+          können zu Ausgaben vor ${year} gehören oder erst nach ${year + 3}
+          folgen. Außerdem sind es Planzahlen.
+        </p>
+        <div id="budgetGrantsOverview"></div>
+
+        <h3>Wer Geld gibt</h3>
+        <p>
+          Zuschüsse von ${year} bis ${year + 3}, zugeordnet nach dem Wortlaut der
+          Posten im Haushaltsplan.
+        </p>
+        <ul id="budgetGrantSources" class="budget-areas" role="list"></ul>
+
+        <h3>Vorhaben mit den höchsten Zuschüssen</h3>
+        <p>
+          Zehn Vorhaben, sortiert nach Zuschüssen von ${year} bis ${year + 3}. Der
+          helle Balken zeigt die Ausgaben, der dunkle die Zuschüsse. Für
+          einzelne Jahre und Geldgeber ein Vorhaben öffnen.
+        </p>
+        <ul id="budgetGrants" class="budget-areas" role="list"></ul>
+      </section>
+`;
+
+const changesScript = `  <script
+    src="../assets/js/budget-changes.js"
+    defer
+  ></script>
+`;
+
+// Füllt assets/js/budget-changes.js
+const projectChangesSection = (year) => `
+      <section class="budget-card" aria-labelledby="projectChangesTitle">
+        <h2 id="projectChangesTitle">Investitionen ${year}: bisher und jetzt geplant</h2>
+        <p>
+          Schon der Entwurf ${year - 1} enthielt eine Vorausschau für ${year}. Hier
+          steht sie neben dem Entwurf ${year}. Verglichen werden nur Vorhaben mit
+          gleicher Nummer und gleichem Namen. Gründe für Änderungen nennt diese
+          Übersicht nicht.
+        </p>
+
+        <table
+          class="budget-table budget-changes"
+          role="table"
+          aria-labelledby="projectChangesTitle"
+        >
+          <thead role="rowgroup">
+            <tr role="row">
+              <th scope="col" role="columnheader">Ausgaben für ${year}</th>
+              <th scope="col" role="columnheader">Entwurf ${year - 1}</th>
+              <th scope="col" role="columnheader">Entwurf ${year}</th>
+              <th scope="col" role="columnheader">Unterschied</th>
+            </tr>
+          </thead>
+          <tbody id="budgetChangeGroups" role="rowgroup"></tbody>
+        </table>
+
+        <h3>Die zehn größten Änderungen</h3>
+        <p>
+          Ein niedrigerer Betrag heißt nicht, dass ein Vorhaben günstiger wird:
+          Das Geld kann auch für andere Jahre geplant sein. Zu den Beträgen bis
+          ${year + 2} ein Vorhaben öffnen.
+        </p>
+        <ul class="budget-legend" role="list">
+          <li>
+            <span class="budget-swatch bar-forecast" aria-hidden="true"></span>
+            bisher: Entwurf ${year - 1}
+          </li>
+          <li>
+            <span class="budget-swatch bar-draft" aria-hidden="true"></span>
+            jetzt: Entwurf ${year}
+          </li>
+        </ul>
+        <ul id="budgetChanges" class="budget-areas" role="list"></ul>
+
+        <h3>Nicht vergleichbar</h3>
+        <p>
+          Diese Vorhaben stehen nur in einem der beiden Entwürfe oder tragen
+          unter derselben Nummer einen anderen Namen. Ob ein Vorhaben entfällt
+          oder an anderer Stelle weitergeführt wird, geht daraus nicht hervor.
+        </p>
+        <div id="budgetChangesUnmatched"></div>
       </section>
 `;
 
@@ -366,7 +486,7 @@ ${
         <p>
           Zehn Vorhaben mit den höchsten Ausgaben im Jahr ${year}. Zuschüsse
           können in einem anderen Jahr eingehen. Zu den Beträgen je
-          Jahr ein Vorhaben öffnen.
+          Jahr ein Vorhaben öffnen.${kind === "result" ? RESULT_NOTE : ""}
         </p>
 
         <ul class="budget-legend" role="list">
@@ -383,7 +503,7 @@ ${
         <ul id="budgetInvestments" class="budget-areas" role="list"></ul>
         <p id="budgetInvestmentsRest"></p>
       </section>
-${isNewest ? outlookSection(year) : ""}
+${isNewest ? projectChangesSection(year) : ""}${kind === "result" ? planResultSection(year) : ""}${createCouncilSection(year)}${isNewest ? outlookSection(year) + grantsSection(year) : ""}
       <section class="budget-card" aria-labelledby="methodTitle">
         <h2 id="methodTitle">Quellen</h2>
         <ul class="budget-notes">
@@ -410,6 +530,14 @@ ${createFooter({ prefix: "../" })}
   ></script>
   <script
     src="../assets/js/budget-common.js"
+    defer
+  ></script>
+${isNewest ? changesScript : ""}${isNewest ? `  <script
+    src="../assets/js/budget-grants.js"
+    defer
+  ></script>
+` : ""}  <script
+    src="../assets/js/budget-plan-result.js"
     defer
   ></script>
   <script

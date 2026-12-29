@@ -157,6 +157,34 @@
   border-radius: 0 4px 4px 0;
 }
 
+/* Tagesordnungspunkte zu einem Vorhaben */
+
+.project-items {
+  display: grid;
+  gap: 12px;
+  margin: 0;
+  padding: 8px 0 20px 20px;
+}
+
+.project-items a {
+  font-weight: 650;
+  overflow-wrap: anywhere;
+}
+
+.project-items small {
+  display: block;
+  font-size: 0.9375rem;
+  color: #5f5b55;
+}
+
+.area-content > .project-council {
+  margin: 16px 0 0;
+}
+
+.budget-map-link {
+  margin: 16px 0 0;
+}
+
 .budget-pager {
   display: flex;
   flex-wrap: wrap;
@@ -382,6 +410,24 @@
   border-radius: 0 4px 4px 0;
 }
 
+/* Zuschüsse: Ausgaben und Zuschüsse als zwei Balken untereinander */
+
+.grant-bar {
+  height: 11px;
+  min-width: 3px;
+  margin-top: 6px;
+  border-radius: 0 4px 4px 0;
+}
+
+.grant-bar[hidden],
+.chart-bar[hidden] {
+  display: none;
+}
+
+.grant-bar + .grant-bar {
+  margin-top: 2px;
+}
+
 .area-content {
   padding: 6px 0 20px;
 }
@@ -390,8 +436,32 @@
   padding: 14px 0;
 }
 
+.plan-result-values {
+  display: block;
+}
+
+.plan-result-bar {
+  display: block;
+  min-width: 3px;
+  height: 12px;
+  margin-top: 4px;
+  border-radius: 0 4px 4px 0;
+}
+
 .area-content > .budget-table-wrap + .budget-legend {
   margin-top: 20px;
+}
+
+/* Bisheriger und neuer Betrag eines Vorhabens untereinander */
+.change-bar {
+  height: 12px;
+  min-width: 3px;
+  margin-top: 4px;
+  border-radius: 0 4px 4px 0;
+}
+
+.change-bar.is-empty {
+  visibility: hidden;
 }
 
 #budgetInvestmentsRest,
@@ -699,6 +769,9 @@
   .chart-marker,
   .line-marker,
   .year-card-bar,
+  .grant-bar,
+  .plan-result-bar,
+  .change-bar,
   .area-bar > span {
     forced-color-adjust: none;
   }
