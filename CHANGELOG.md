@@ -10,6 +10,7 @@ Die Versionsnummern folgen [Semantic Versioning](https://semver.org/lang/de/).
 ### Added
 
 - Haushalt: Pläne 2011 bis 2016 und Ergebnisse 2011 bis 2015 aus den Sitzungsunterlagen, dazu Kredite, Schulden, Hebesatz der Gewerbesteuer und Links zu den Beschlüssen; 2017 und 2018 stehen als „noch nicht eingepflegt“
+- Übersicht: Suchfeld für Tagesordnungen und Beschlüsse, dazu Links zu den Themen im Stadtrat und zur Karte der Vorhaben
 - Haushalt: Inhaltsverzeichnis „Auf dieser Seite“ auf den Jahresseiten
 - Haushalt: Kosten je Einwohner im Jahr und am Tag seit 2022, auf den Jahresseiten nach Aufgabenbereichen
 - Haushalt: geplante und tatsächliche Gewerbesteuer von 2020 bis 2025 mit Abweichung in Euro und Prozent

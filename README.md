@@ -127,7 +127,7 @@ Weitere Ausbaustufen stehen in der [Roadmap](ROADMAP.md), alle Änderungen im
 ## Projektstruktur
 
 ```text
-index.html                  Übersicht mit aktuellen Angaben aus allen Bereichen
+index.html                  Übersicht mit aktuellen Angaben aus allen Bereichen und Suchfeld
 sitzplan.html               Sitzplan mit SVG-Grundgerüst
 sitzungen.html              nächster Termin und Tagesordnung
 haushalt.html               Haushalt der Stadt in Zahlen und Diagrammen
