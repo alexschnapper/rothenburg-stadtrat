@@ -48,10 +48,17 @@ test.describe("Vergangene Sitzungen", () => {
     await expect(page.locator("#archiveSummary")).toHaveText(
       "2 von 4 Stadtratssitzungen seit Februar 2025 sind eingepflegt."
     );
-    await expect(page.locator(".archive-year summary")).toHaveText([
-      "2026: 1 von 2 eingepflegt",
-      "2025: 1 von 2 eingepflegt"
-    ]);
+    expect(
+      await page
+        .locator("#archiveBar")
+        .evaluate(
+          (bar) => bar.offsetWidth / bar.parentElement.clientWidth
+        )
+    ).toBeCloseTo(0.5, 1);
+
+    const tabs = page.getByRole("tab");
+    await expect(tabs).toHaveText(["2026 1 von 2", "2025 1 von 2"]);
+    await expect(tabs.nth(0)).toHaveAttribute("aria-selected", "true");
 
     const items = page.locator(".archive-item:visible");
     await expect(items).toHaveCount(2);
@@ -69,7 +76,7 @@ test.describe("Vergangene Sitzungen", () => {
     await open(page);
     await expect(page.locator("#agendaList")).toContainText("Neuer Punkt");
 
-    await page.locator(".archive-year summary").nth(1).click();
+    await page.getByRole("tab", { name: "2025" }).click();
     await expect(page.getByText("Verabschiedung Haushalt")).toBeVisible();
     await page.getByRole("link", { name: "27. März 2025", exact: true }).click();
 
@@ -83,7 +90,29 @@ test.describe("Vergangene Sitzungen", () => {
     await expect(page.locator(".archive-item a[aria-current]")).toHaveText(
       "27. März 2025"
     );
-    await expect(page.locator(".archive-item:visible")).toHaveCount(4);
+    await expect(page.locator(".archive-item:visible")).toHaveCount(2);
+    await expect(page.getByRole("tab", { name: "2025" })).toHaveAttribute(
+      "aria-selected",
+      "true"
+    );
+  });
+
+  test("wechselt die Jahre per Pfeiltasten", async ({ page }) => {
+    await open(page);
+    await page.getByRole("tab", { name: "2026" }).focus();
+
+    for (const [key, year] of [
+      ["ArrowRight", "2025"],
+      ["ArrowRight", "2026"],
+      ["End", "2025"],
+      ["Home", "2026"],
+      ["ArrowLeft", "2025"]
+    ]) {
+      await page.keyboard.press(key);
+      await expect(page.getByRole("tab", { name: year })).toBeFocused();
+      await expect(page.getByRole("tabpanel")).toHaveCount(1);
+      await expect(page.getByRole("tabpanel")).toContainText(year);
+    }
   });
 
   test("zeigt bei unbekannter Sitzung einen Hinweis", async ({ page }) => {
@@ -102,7 +131,7 @@ test.describe("Vergangene Sitzungen", () => {
   test("passt auf schmale Bildschirme", async ({ page }) => {
     await page.setViewportSize({ width: 320, height: 700 });
     await open(page);
-    await page.locator(".archive-year summary").nth(1).click();
+    await page.getByRole("tab", { name: "2025" }).click();
 
     expect(
       await page.evaluate(

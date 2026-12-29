@@ -57,7 +57,8 @@
     "title": "Vergangene Sitzungen",
     "summary": "{count} von {total} Stadtratssitzungen seit {since} sind eingepflegt.",
     "notice": "Diese Seite zeigt nur Tagesordnungen, die bisher übernommen wurden. Die Termine stammen aus dem Kalender der Stadt.",
-    "year": "{year}: {count} von {total} eingepflegt",
+    "progressTitle": "Stand der Tagesordnungen",
+    "year": "{count} von {total}",
     "available": "Tagesordnung eingepflegt",
     "missing": "Noch nicht eingepflegt",
     "original": "Original ansehen"

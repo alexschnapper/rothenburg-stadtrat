@@ -983,18 +983,55 @@ dl div[hidden] {
   margin-bottom: 16px;
 }
 
-.archive-year {
-  border-top: 1px solid var(--line);
+.archive-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 16px 0;
 }
 
-.archive #archiveYears {
-  margin-top: 16px;
-}
-
-.archive-year summary {
-  padding: 12px 0;
-  font-weight: 750;
+.archive-tab {
+  min-height: 44px;
+  padding: 8px 18px;
+  font: inherit;
+  color: var(--ink);
   cursor: pointer;
+  background: var(--surface);
+  border: 1px solid var(--muted);
+  border-radius: 999px;
+}
+
+.archive-tab:hover {
+  background: var(--paper);
+}
+
+.archive-tab[aria-selected="true"] {
+  color: var(--surface);
+  background: var(--ink);
+  border-color: var(--ink);
+}
+
+.archive-tab-year {
+  margin-right: 4px;
+  font-weight: 750;
+}
+
+.archive-tab-count {
+  font-size: 0.875rem;
+}
+
+.archive-track {
+  height: 12px;
+  margin-top: 12px;
+  overflow: hidden;
+  background: var(--paper);
+  border: 1px solid var(--muted);
+  border-radius: 999px;
+}
+
+.archive-bar {
+  height: 100%;
+  background: var(--wood);
 }
 
 .archive-list {
@@ -1030,7 +1067,8 @@ dl div[hidden] {
   color: var(--muted);
 }
 
-.archive-year summary:focus-visible,
+.archive-tab:focus-visible,
+.archive-panel:focus-visible,
 .archive-item a:focus-visible {
   outline: 3px solid var(--focus);
   outline-offset: 2px;

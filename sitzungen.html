@@ -154,12 +154,17 @@
       <h2 id="archiveTitle" data-ui-text="archive.title">
         Vergangene Sitzungen
       </h2>
-      <p id="archiveSummary" class="agenda-meeting"></p>
       <p data-ui-text="archive.notice">
         Diese Seite zeigt nur Tagesordnungen, die bisher übernommen wurden. Die
         Termine stammen aus dem Kalender der Stadt.
       </p>
-      <div id="archiveYears"></div>
+      <div
+        id="archiveTabs"
+        class="archive-tabs"
+        role="tablist"
+        aria-labelledby="archiveTitle"
+      ></div>
+      <div id="archivePanels"></div>
     </section>
 
     <p>
@@ -173,6 +178,21 @@
         Alle Sitzungen im Ratsinformationssystem
       </a>
     </p>
+
+    <section
+      id="archiveProgress"
+      class="agenda archive-progress"
+      aria-labelledby="archiveProgressTitle"
+      hidden
+    >
+      <h2 id="archiveProgressTitle" data-ui-text="archive.progressTitle">
+        Stand der Tagesordnungen
+      </h2>
+      <p id="archiveSummary"></p>
+      <div class="archive-track" aria-hidden="true">
+        <div id="archiveBar" class="archive-bar"></div>
+      </div>
+    </section>
   </main>
 
   <!-- Fußzeile: erzeugt von scripts/site-layout.mjs -->
