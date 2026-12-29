@@ -71,12 +71,57 @@
       <li class="overview-card">
         <h2><a href="haushalt.html">Haushalt</a></h2>
         <p>
-          Einnahmen und Ausgaben, Investitionen und Einrichtungen von 2019 bis
-          2030
+          Einnahmen und Ausgaben, Investitionen und Einrichtungen, Eckwerte
+          zurück bis 2011
         </p>
         <div id="overviewBudget" class="overview-data" hidden></div>
       </li>
     </ul>
+
+    <section class="overview-more" aria-labelledby="overviewMoreTitle">
+      <h2 id="overviewMoreTitle">Gezielt nachsehen</h2>
+      <ul class="overview-grid" role="list">
+        <li class="overview-card">
+          <h3><a href="sitzungen.html#search">Suche</a></h3>
+          <p>Tagesordnungen und Beschlüsse durchsuchen</p>
+          <!-- Ohne name: Der Suchbegriff geht nie an einen Server. -->
+          <form
+            id="overviewSearch"
+            class="overview-search"
+            action="sitzungen.html"
+            role="search"
+          >
+            <p class="search-field">
+              <label for="overviewQuery">Suchbegriff</label>
+              <input
+                id="overviewQuery"
+                type="search"
+                minlength="2"
+                maxlength="100"
+                autocomplete="off"
+                placeholder="z. B. Stadion"
+              >
+            </p>
+            <button class="search-button" type="submit">Suchen</button>
+          </form>
+          <div id="overviewCounts" class="overview-data" hidden></div>
+        </li>
+        <li class="overview-card">
+          <h3><a href="sitzungen.html#topics">Themen im Stadtrat</a></h3>
+          <p>
+            Womit sich der Stadtrat wie oft befasst, zum Beispiel mit Bauen,
+            Finanzen oder Umwelt
+          </p>
+        </li>
+        <li class="overview-card">
+          <h3><a href="vorhabenkarte.html">Karte der Vorhaben</a></h3>
+          <p>
+            Wo die Stadt von 2027 bis 2030 investieren will, mit Beträgen und
+            geplanten Zuschüssen
+          </p>
+        </li>
+      </ul>
+    </section>
   </main>
 
   <!-- Fußzeile: erzeugt von scripts/site-layout.mjs -->

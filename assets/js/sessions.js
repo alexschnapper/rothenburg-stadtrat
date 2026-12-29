@@ -78,6 +78,10 @@ async function initSessions() {
     section.scrollIntoView();
   }
 
+  if (["#search", "#topics"].includes(location.hash)) {
+    document.getElementById(location.hash.slice(1)).scrollIntoView();
+  }
+
   showAgendaTarget();
   window.addEventListener("hashchange", showAgendaTarget);
 }

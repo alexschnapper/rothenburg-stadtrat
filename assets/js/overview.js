@@ -94,6 +94,37 @@ function showBudgetOverview({ year, status, entries, yearEnds }) {
   );
 }
 
+function showSearchOverview([counts]) {
+  const meetings = Object.values(counts);
+  const sum = (key) =>
+    meetings
+      .reduce((total, meeting) => total + meeting[key], 0)
+      .toLocaleString("de-DE");
+
+  showOverview(
+    "overviewCounts",
+    overviewNote(
+      `${sum("items")} Punkte aus ${meetings.length} Sitzungen, ` +
+      `${sum("resolutions")} mit Beschlusstext`
+    )
+  );
+}
+
+// Der Suchbegriff steht wie auf der Seite "Sitzungen" nur hinter dem "#".
+function setupOverviewSearch() {
+  document
+    .getElementById("overviewSearch")
+    .addEventListener("submit", (event) => {
+      event.preventDefault();
+
+      const query = document.getElementById("overviewQuery").value.trim();
+
+      location.href =
+        "sitzungen.html#" +
+        (query ? new URLSearchParams({ suche: query }) : "search");
+    });
+}
+
 async function loadOverview(files, show) {
   try {
     const data = await Promise.all(files.map(loadJson));
@@ -108,6 +139,8 @@ loadOverview(
   ["data/factions.json", "data/council-members.json"],
   showSeatmapOverview
 );
+setupOverviewSearch();
+loadOverview(["data/meeting-counts.json"], showSearchOverview);
 loadOverview(["data/budget.json"], ([budget]) => showBudgetOverview(budget));
 loadOverview(["data/meetings.json"], ([calendar]) => {
   const update = () => showMeetingOverview(calendar);

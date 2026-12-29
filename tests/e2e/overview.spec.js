@@ -67,6 +67,36 @@ test.describe("Übersicht", () => {
     await expect(page.locator("#overviewMeeting")).toBeHidden();
   });
 
+  test("sucht direkt auf der Seite Sitzungen", async ({ page }) => {
+    const requests = [];
+    page.on("request", (request) => requests.push(request.url()));
+
+    await page.goto("/");
+    await expect(page.locator("#overviewCounts")).toContainText(
+      /^[\d.]+ Punkte aus \d+ Sitzungen, \d+ mit Beschlusstext$/
+    );
+    await page.getByRole("searchbox", { name: "Suchbegriff" }).fill("Grüngut & Co");
+    await page.keyboard.press("Enter");
+
+    await expect(page).toHaveURL(/\/sitzungen\.html#suche=Gr%C3%BCngut\+%26\+Co$/);
+    await expect(page.locator("#searchQuery")).toHaveValue("Grüngut & Co");
+    // Der Suchbegriff erreicht keinen Server.
+    expect(requests.filter((url) => url.includes("Gr%C3%BCngut"))).toEqual([]);
+  });
+
+  test("führt zu Suche, Themen und Karte", async ({ page }) => {
+    for (const [name, target] of [
+      ["Suche", "#searchTitle"],
+      ["Themen im Stadtrat", "#topicsTitle"],
+      ["Karte der Vorhaben", "h1"]
+    ]) {
+      await page.goto("/");
+      await page.getByRole("link", { name, exact: true }).click();
+      await expect(page).not.toHaveURL(/\/$/);
+      await expect(page.locator(target)).toBeInViewport();
+    }
+  });
+
   test("bleibt ohne Daten als Einstieg nutzbar", async ({ page }) => {
     await page.route("**/data/*.json", (route) =>
       route.fulfill({ status: 500 })
@@ -74,7 +104,7 @@ test.describe("Übersicht", () => {
     await page.goto("/");
 
     const cards = page.locator(".overview-card");
-    await expect(cards).toHaveCount(3);
+    await expect(cards).toHaveCount(6);
     await expect(page.locator(".overview-data:visible")).toHaveCount(0);
     await cards.nth(1).click();
     await expect(page).toHaveURL(/\/sitzungen\.html$/);

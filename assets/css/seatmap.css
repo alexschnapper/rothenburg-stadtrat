@@ -1479,6 +1479,7 @@ dl div[hidden] {
 }
 
 .overview-card h2,
+.overview-card h3,
 .overview-card p {
   margin: 0;
 }
@@ -1509,6 +1510,37 @@ dl div[hidden] {
   font-size: 1.75rem;
   font-weight: 800;
   line-height: 1.25;
+}
+
+.overview-more {
+  margin-top: 32px;
+}
+
+.overview-more > h2 {
+  margin: 0 0 12px;
+}
+
+.overview-card h3 {
+  font-size: 1.25rem;
+}
+
+/* Liegt über dem Link, der die ganze Karte füllt. */
+.overview-search {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: flex-end;
+  margin-top: 14px;
+}
+
+.overview-search .search-field {
+  flex: 1 1 140px;
+}
+
+.overview-search .search-field input {
+  padding-right: 12px;
 }
 
 .overview-factions {
@@ -1843,6 +1875,7 @@ code {
   }
 
   .overview-grid,
+  .overview-more > h2,
   .sessions-page > p {
     margin-right: 18px;
     margin-left: 18px;
