@@ -1,5 +1,6 @@
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
+import { createCouncilSection } from "./budget-council.mjs";
 import { createFooter, createHeader } from "./site-layout.mjs";
 
 /*
@@ -383,7 +384,7 @@ ${
         <ul id="budgetInvestments" class="budget-areas" role="list"></ul>
         <p id="budgetInvestmentsRest"></p>
       </section>
-${isNewest ? outlookSection(year) : ""}
+${createCouncilSection(year)}${isNewest ? outlookSection(year) : ""}
       <section class="budget-card" aria-labelledby="methodTitle">
         <h2 id="methodTitle">Quellen</h2>
         <ul class="budget-notes">

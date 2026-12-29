@@ -939,6 +939,11 @@ dl div[hidden] {
   border-color: currentcolor;
 }
 
+.agenda-projects a {
+  color: #004a9f;
+}
+
+.agenda-projects a:focus-visible,
 .agenda-tags a:focus-visible {
   outline: 3px solid var(--focus);
   outline-offset: 2px;

@@ -244,6 +244,32 @@ test.describe("Seiten der Haushaltsjahre", () => {
     await expect(hall.locator(".budget-legend li")).toHaveCount(3);
   });
 
+  test("verbinden Vorhaben und Tagesordnung in beide Richtungen", async ({ page }) => {
+    await page.goto("/haushalt/2026.html#vorhaben-2110");
+
+    const school = page.locator("#vorhaben-2110");
+    await expect(school.locator("details")).toHaveAttribute("open", "");
+    await expect(school.locator("summary")).toBeFocused();
+    await expect(school).toBeInViewport();
+    await school.getByRole("link", { name: /Landschaftsbauarbeiten/ }).click();
+
+    const item = page.locator('[id="top-9.1"]');
+    await expect(item.locator("details")).toHaveAttribute("open", "");
+    await expect(item.locator(".agenda-projects")).toHaveText(
+      "Im Haushalt 2026: Grundschule"
+    );
+    await item.getByRole("link", { name: "Grundschule" }).click();
+    await expect(page).toHaveURL(/haushalt\/2026\.html#vorhaben-2110$/);
+
+    // Auch von den größten Investitionen führt ein Link dorthin.
+    const project = page.locator("#budgetInvestments > li", {
+      hasText: "Reichsstadthalle"
+    });
+    await project.locator("summary").click();
+    await project.getByRole("link", { name: "Dieses Vorhaben im Stadtrat" }).click();
+    await expect(page.locator("#vorhaben-7621 details")).toHaveAttribute("open", "");
+  });
+
   test("sind über die Übersicht und untereinander erreichbar", async ({
     page
   }) => {

@@ -62,6 +62,7 @@
     "sourceNotice": "Nur öffentlicher Teil, ohne Anlagen. Maßgeblich ist das Original.",
     "sourceLink": "Original im Ratsinformationssystem",
     "committeeNotice": "Die Beschlussvorschläge stammen von der Verwaltung. Wie der Ausschuss entschieden hat oder entscheidet, steht hier nicht.",
+    "projectsLabel": "Im Haushalt {year}:",
     "tagsLabel": "Schlagwörter",
     "tagsAndMotionsLabel": "Schlagwörter und Anträge",
     "motionLabel": "Antrag: {faction}",

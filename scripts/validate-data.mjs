@@ -62,6 +62,7 @@ const fileNames = {
   agendaTags: "agenda-tags.json",
   resolutionIndex: "resolutions/index.json",
   factionMotions: "faction-motions.json",
+  projectLinks: "project-links.json",
   pastMeetings: "past-meetings.json",
   budget: "budget.json",
   investments: "investments.json",
@@ -189,6 +190,80 @@ function validateFactionMotions(motions, agendas, factions) {
         errors.push(
           `faction-motions.json: ${id}: Punkt ${number} nennt einen Antrag, ` +
           "aber keine Fraktion ist eingetragen"
+        );
+      }
+    }
+  }
+
+  return errors;
+}
+
+// Haushaltsstellen des Vermögenshaushalts, zum Beispiel "1.2110.9400"
+const BUDGET_ITEM = /(?<![\d.])1\s?\.\s?(\d{4})\s?[./]\s?\d{4}(?!\d)/g;
+
+function validateProjectLinks({ projects, items }, agendas, { documents }) {
+  const file = "project-links.json";
+  const errors = [];
+  const first = documents[0].year;
+  const newest = documents.at(-1).year;
+  // Die Jahresseiten zeigen Ergebnisse aus dem Haushalt zwei Jahre später.
+  const namesOf = (year) =>
+    Object.fromEntries(
+      (
+        documents.find(
+          (document) => document.year === Math.min(Number(year) + 2, newest)
+        )?.projects ?? []
+      ).map(({ id, name }) => [id, name])
+    );
+
+  for (const [year, names] of Object.entries(projects)) {
+    const known = year >= first && year <= newest ? namesOf(year) : {};
+
+    for (const [id, name] of Object.entries(names)) {
+      if (known[id] !== name) {
+        errors.push(`${file}: Vorhaben ${id} heißt im Haushalt ${year} anders`);
+      }
+    }
+  }
+
+  for (const [meeting, entries] of Object.entries(items)) {
+    for (const [number, budgets] of Object.entries(entries)) {
+      if (!agendas[meeting]?.items.some((item) => item.number === number)) {
+        errors.push(`${file}: ${meeting}: Punkt ${number} gibt es nicht`);
+      }
+
+      for (const [year, ids] of Object.entries(budgets)) {
+        if (ids.length === 0 || !ids.every((id) => projects[year]?.[id])) {
+          errors.push(
+            `${file}: ${meeting}: Punkt ${number} hat unbekannte Vorhaben`
+          );
+        }
+      }
+    }
+  }
+
+  // Ein leerer Eintrag heißt: geprüft, gehört zu keinem Vorhaben.
+  for (const [meeting, agenda] of Object.entries(agendas)) {
+    const year = Number(meeting.slice(0, 4));
+
+    if (year < first || year > newest) {
+      continue;
+    }
+
+    const names = namesOf(year);
+
+    for (const { number, proposal } of agenda.items) {
+      const text = [
+        ...(proposal?.costs ?? []),
+        ...(proposal?.background ?? []),
+        ...(proposal?.decision ?? [])
+      ].join(" ");
+      const isNamed = [...text.matchAll(BUDGET_ITEM)].some(([, id]) => names[id]);
+
+      if (isNamed && !items[meeting]?.[number]) {
+        errors.push(
+          `${file}: ${meeting}: Punkt ${number} nennt die Haushaltsstelle ` +
+          "eines Vorhabens, ist aber nicht zugeordnet"
         );
       }
     }
@@ -508,6 +583,7 @@ export function validateData(data) {
     ...validateAgendaTags(data.agendaTags, data.agendas),
     ...validateResolutions(data.resolutions, data.resolutionIndex, data.agendas),
     ...validateFactionMotions(data.factionMotions, data.agendas, data.factions),
+    ...validateProjectLinks(data.projectLinks, data.agendas, data.investments),
     ...validatePastMeetings(data.pastMeetings),
     ...validateBudget(data.budget),
     ...validateInvestments(data.investments, data.budget),

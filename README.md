@@ -140,6 +140,7 @@ data/
 ├── resolutions/            Beschlüsse und Abstimmungsergebnisse je Sitzung
 ├── agenda-tags.json        Schlagwörter der Tagesordnungspunkte, von Hand vergeben
 ├── faction-motions.json    Punkte mit Anträgen der Fraktionen, von Hand erfasst
+├── project-links.json      Tagesordnungspunkte zu Vorhaben im Haushalt, von Hand geprüft
 ├── past-meetings.json      Vergangene Sitzungen von Stadtrat und Ausschüssen aus dem Kalender der Stadt
 ├── budget.json             Haushaltszahlen, aus den Haushaltsplänen erzeugt
 ├── investments.json        Investitionen, aus den Haushaltsplänen erzeugt
@@ -254,6 +255,13 @@ prüfen, ob die Nummern noch passen.
 einer Fraktion, um den es in dem Punkt geht, kommt die Fraktion in
 `data/faction-motions.json`. Bitten, Personalvorschläge und Anträge einzelner
 Ratsmitglieder zählen nicht dazu.
+
+**Vorhaben im Haushalt:** Nennt ein Punkt eine Haushaltsstelle wie `1.2110.9400`,
+kommt das Vorhaben (`2110`) mit dem Haushaltsjahr in `data/project-links.json`.
+Prüfen, ob der Text ein anderes Jahr meint, zum Beispiel den Entwurf für das
+nächste. Ein leerer Eintrag `{}` heißt: geprüft, gehört zu keinem Vorhaben.
+`npm run validate:data` nennt fehlende Punkte. Danach `npm run generate:pages`
+ausführen, auch nach neuen Beschlüssen.
 
 **Vergangene Sitzungen nachtragen:** Der Import funktioniert genauso, die Adresse
 kann dabei entfallen. Jede Sitzung bekommt eine eigene Datei. Ein erneuter Import
