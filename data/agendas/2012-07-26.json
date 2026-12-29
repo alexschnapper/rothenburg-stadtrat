@@ -1,0 +1,352 @@
+{
+  "meeting": {
+    "committee": "council",
+    "date": "2012-07-26",
+    "time": "19:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2012-07-19",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Bericht über die Stadtbücherei",
+      "reference": "MI-80/2012",
+      "proposal": {
+        "kind": "Mitteilungsvorlage",
+        "department": "Stadtbücherei",
+        "background": [
+          "Mündlicher Bericht von Hannelore Hochbauer, Stadtbücherei Rothenburg o.d.T."
+        ],
+        "costs": [],
+        "decision": []
+      }
+    },
+    {
+      "number": "2",
+      "title": "Überlegungen zur Weiterentwicklung der offenen und gemeindlichen Jugendarbeit – Bericht Walter Nees",
+      "reference": "MI-79/2012",
+      "proposal": {
+        "kind": "Mitteilungsvorlage",
+        "department": "Jugendzentrum",
+        "background": [
+          "Mündlicher Vortrag Walter Nees, Jugendzentrum Rothenburg o.d.T."
+        ],
+        "costs": [],
+        "decision": []
+      }
+    },
+    {
+      "number": "3",
+      "title": "Jahresrechnung 2011 der Stadt Rothenburg ob der Tauber",
+      "reference": "VL-182/2012",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Der Stadtrat hat den Haushaltsplan und die Haushaltssatzung der Stadt Rothenburg ob der Tauber für das Rechnungsjahr 2011 am 17.03.2011 verabschiedet.",
+          "Die Jahresrechnung 2011 der Stadt schließt –ausgeglichen in Einnahmen und Ausgaben- wie folgt ab:",
+          "Haushaltsplan 2011 Rechnungsergebnis 2011 Verwaltungshaushalt 26.546.466 € 26.057.073,06 € Vermögenshaushalt 7.965.002 € 8.362.654,03 € Gesamthaushalt 34.511.468 € 34.419.727,09 €",
+          "Der Verwaltungshaushalt erwirtschaftete dabei eine Zuführung an den Vermögenshaushalt (ohne Sonderrücklagen) i.H.v. 2.237.827,48 € und damit 734.804,48 € mehr als geplant. Der Sollüberschuss des Gesamthaushaltes betrug 1.090.421,83 €.",
+          "Der Haushaltsplan und die Haushaltssatzung des Jahres 2011 enthielt keine Kreditermächtigung. Grund hierfür waren die strengen Vorgaben der Rechtsaufsicht zur Genehmigung des Haushaltes 2010. Aus der Kreditermächtigung des HJ 2010, die als Haushaltseinnahmerestin das RJ 2011 übertragen wurde, wurde mit Beschluss des Stadtrates vom 26.05.2011 (VL-195/2011) bei der Stadt- und Kreissparkasse ein Kredit in Höhe von 2.500.000 € aufgenommen.",
+          "A) Verwaltungshaushalt Stadt:",
+          "Ergebnis bei den Einnahmen:",
+          "[Tabelle im Original]",
+          "Obwohl die Konjunkturelle Entwicklung bundesweit gut war, schlug sich dies bei den Gewerbesteuereinnahmen nicht nieder. Statt der veranschlagten 5.700.000 € gingen 897.357 € weniger ein. Etwas abgefedert wurde dies durch Mehreinnahmen i.H.v. 238.700 € bei den Finanzausgleichsmittel und dem Grunderwerbssteueranteil. Mehreinnahmen waren auch bei den Gebühreneinnahmen (+289.499 €), dem Fremdenverkehrsbeitrag (+49.594 €) und den Einnahmen aus Verkauf (+141.397) zu verzeichnen, wobei hier alleine der Holzverkauf mit 130.238,58 € über dem Ansatz lag. Mit einem Plus von 189.400 € lagen die Einnahmen aus Miete und Pacht sowie die sonstigen Verwaltungs- u. Betriebseinnahmen ebenfalls über den Ansätzen.",
+          "Abstriche mussten hingenommen werden bei den Sonstigen Finanzeinnahmen. Insbesondere die veranschlagten Konzessionsabgaben für Strom und Gas (Planansatz 675.000 €, Rechnungsergebnis 620.971 €) und die Rückzahlung von 2010 vereinnahmten Zinsen aus Gewerbesteuernachforderungen (Planansatz 50.000 €, Rechnungsergebnis -258.550 €) trugen zu diesem Minus bei.",
+          "Ergebnis bei den Ausgaben:",
+          "[Tabelle im Original]",
+          "Die Einsparungen bei den Personalausgaben fielen im Vergleich zu den Vorjahre geringer aus. Angesichts des Volumens von fast 30% des Verwaltungshaushaltes und einer Abweichung von unter 1% kann man 2011 fast von einer Punktlandung sprechen.",
+          "Bei den Ausgabeneinsparungen der HGr. 5/6 sind insbesondere hervorzuheben die Einsparungen bei",
+          "Unterhalt der Grundstücke und baulichen Anlagen sowie des sonstigen unbeweglichen Vermögens (-156.255 €).",
+          "Verwaltungs- u. Zweckausstattung (-46.870 €",
+          "Verschiedener Betriebsaufwand (-268.413 €)",
+          "Geschäftsausgaben (-63.649 €)",
+          "Erstattungen einschl. Innere Verrechnungen (-67.639 €)",
+          "Kalkulatorische Kosten (-85.979 €).",
+          "Mehrausgaben in diesem Bereich sind angefallen bei der Haltung von Fahrzeugen (+50.654 €).",
+          "Bei den sonstigen Finanzausgaben haben sich Einsparungen ergeben bei den Darlehenszinsen (-46.399 €) und der Gewerbesteuerumlage (-620.313 €). Mehrausgaben sind zu verzeichnen bei der Zuführung zum Vermögenshaushalt (+734.804 €) und der Zuführung zum Vermögenshaushalt für Sonderrücklagen der Abwasser- und Abfallbeseitigung (+242.523 €).",
+          "B) Vermögenshaushalt Stadt:",
+          "Ergebnis bei den Einnahmen:",
+          "[Tabelle im Original]",
+          "Für den Verkauf von Grundstücken im Wohngebiet Heckenacker Nord BA II waren 500.000 € angesetzt. Dieser Ansatz wurde um 62.538 € unterschritten. Beim Verkauf von bebauten Grundbesitz konnte nur der Verkauf Ludwig-Siebert-Straße realisiert werden, so dass hier ebenfalls Mindereinnahmen von 146.000 € zu verbuchen waren. Weitere Mindereinnahmen i.H.v. 40.000 € waren beim geplanten Verkauf von ausgemusterten Feuerwehrfahrzeugen zu verzeichnen, die erst Anfang 2012 verkauft werden konnten. Mehreinnahmen wurden erzielt beim Verkauf von Gewerbegrundstücken (+127.440 €).",
+          "Bei den Beiträgen blieben die Einnahmen aus der Abrechnung von Erschließungsbeiträgen hinter dem erwarteten Ansatz zurück (Planansatz 450.000 €; Rechnungsergebnis 98.130,74 €), während bei den Straßenausbaubeiträgen Mehreinnahmen zu verzeichnen waren (Planansatz 167.000 €, Rechnungsergebnis 309.450,26 €).",
+          "Des Weiteren gingen nicht alle Investitionszuweisungen wie eingeplant ein. Als Beispiele seien hier nur genannt die Förderung des Ausbaus Bezoldweg für den Geh- und Radweg und (- 90.000 €) und die Ablöse für die Einleitung von Straßenabwässer (-83.150 €) sowie der Zuschuss des Landkreises Ansbach für die Anschaffung des HLF 20/16 (-61.750 €).",
+          "Soweit mit dem Eingang der noch nicht in 2011 kassenwirksam gewordenen Zuschüsse für das Haushaltsjahr 2012 gerechnet werden kann, wurden hierfür Haushaltseinnahmereste von insgesamt 401.900 € gebildet. Ein weiterer Haushaltseinnahmerest i.H.v. 200.000 € wurde für noch nicht eingegangene Beiträge gebildet.",
+          "Ergebnis bei den Ausgaben:",
+          "[Tabelle im Original]",
+          "Die im Haushalt 2011 vorgesehenen Entnahmen aus der allg. Rücklage und der Sonderrückalgen Abfall und Abwasser sowie die entsprechenden Zuführungen vom/zum Verwaltungshaushalt/Vermögenshaushalt wurden plangemäß durchgeführt. Die erzielten Überschüsse bei den kostenrechnenden Einrichtungen Abfall (+213.127,50 €) und Abwasser (+60.956,15 €) wurden über den Vermögenshaushalt der jeweiligen Sonderrücklage zugeführt. Der Sollüberschuss des Gesamthaushaltes in Höhe von 1.090.421,83 € wurde der allgemeinen Rücklage zugeführt.",
+          "Für die Übernahme von Tilgungsleistungen und die Darlehensablösung aus der Verbindung KSV/Hessische Landesbank musste die Stadt insgesamt 2.844.881,95 € aufbringen. Auf Zins- und Tilgungsleistungen entfielen 129.232,76 €, auf die Ablösung inkl. Vorfälligkeitsentschädigung 2.715.649,19 €.",
+          "Beim Vermögenserwerb standen neben den veranschlagten 704.525 € noch Haushaltsausgabereste aus Vorjahren i.H.v. 812.674,82 € zur Verfügung. Hiervon wurden 420.939,99 € verausgabt und 66.591,79 € im Rahmen der Rechnungslegung 2011 abgesetzt. Größter Einzelposten beim Vermögenserwerb war die Anschaffung eines neuen HLF 20/16 für die FFW Rothenburg mit Kosten von 449.993,40 €. Des Weiteren wurden verschiedene Grundstücksankäufe (z.B. Flächen Gewerbegebiet Ansbacher Straße und Wohnbaugebiet Leuzenbronn) getätigt, die aber zum Teil aus Haushaltsresten finanziert wurden.",
+          "Bei den Bauausgaben standen ebenfalls neben den veranschlagten Planansätzen i.H.v. 2.666.141 € noch Haushaltsausgabereste i.H.v. 3.226.695,04 € zur Verfügung, somit insgesamt 5.892.936,04 €.",
+          "Davon entfielen auf",
+          "Planansatz HAR Ergebnis JR Anordnung auf neu übertragene 2011 (AO-Soll) HAR HAR nach 2012",
+          "[Tabelle im Original]",
+          "Eine Liste der 2011 abgeschlossenen Baumaßnahmen ist als Anlage beigefügt.",
+          "Bei den Zuweisungen und Zuschüssen standen neben dem o.g. Planansatz noch HAR in Höhe von 458.504 € zur Verfügung. Hier sind insbesondere zu benennen:",
+          "Investitionszuweisung der Stadt an den Schulverband für Mehrkosten der Generalsanierung Schulsporthalle und Brandschutz- und Asbestsanierung des Schulgebäudes (Planansatz: 274.000 €, Rechnungsergebnis 270.239 €).",
+          "Städtebauförderung für Private Maßnahmen (Planansatz 100.000 €; HAR 91.767 €). Es wurde eine Maßnahme aus HAR abfinanziert mit 13.667 €, der Rest der HAR aus Vorjahren wurde in Abgang gestellt. Vom neuen Planansatz wurde nichts verbraucht und 70.000 € zur Abfinanzierung zweier noch laufender Maßnahmen ins HJ 2012 übertragen.",
+          "Für Investitionsmaßnahmen der Kindergärten waren 43.000 € veranschlagt. Die Mittel wurden noch nicht abgerufen und als HAR übertragen. Die Umbaumaßnahmen für Krippengruppen in den Kindertagesstätten Rappelkiste und der Arbeiterwohlfahrt konnten 2011 abgeschlossen werden. Derzeit werden die Verwendungsnachweise erstellt. Hier wurden von den veranschlagten Kosten i.H.v. 152.000 € bisher 129.769 € verausgabt. Die restlichen Mittel übertragen. Auf Grund von nicht vorhersehbaren Mehrkosten war es notwendig, im Haushaltsplan 2012 nochmals 25.000 € einzustellen. Die Verwendungsnachweise werden derzeit erstellt.",
+          "Ebenfalls bezuschusst wurde die Anlegung eines Kunstrasenfeldes durch den TSV 2000 im städtischen Stadion. Hierfür waren 2011 EUR 250.000 € eingeplant. Aus dem Vorjahr standen noch HAR i.H.v. 180.000 € zur Verfügung. Die Baumaßnahme wurde mit Gesamtkosten von 428.429 € innerhalb des Kostenrahmens 2011 abgeschlossen. An den Kosten hat sich der TSV 2000 mit 100.000 € beteiligt. Die Zuschüsse des BLSV stehen noch aus.",
+          "C) Kostenrechnende Einrichtungen",
+          "Die durch besondere Entgelte finanzierten Einrichtungen der Stadt zeigen folgende Rechnungsergebnisse:",
+          "[Tabelle im Original]",
+          "Auf Wunsch des Stadtrates vom 26.07.2007 wird auf die Vorlage weiterer erläuternder Anlagen verzichtet.",
+          "Ungenehmigte Haushaltsüberschreitungen liegen nicht vor. Die Zahlungsbereitschaft der Stadtkasse war ganzjährig gewährleistet. Soweit Kassenmittel nicht benötigt wurden, sind diese kurzfristig angelegt worden.",
+          "Die vollständige Jahresrechnung 2011 der Stadt liegt in der Stadtkämmerei auf und wird über das Rechnungsprüfungsamt dem Rechnungsprüfungsausschuss zur örtlichen Prüfung zugeleitet."
+        ],
+        "costs": [
+          "Enfällt."
+        ],
+        "decision": [
+          "Vom Ergebnis der Jahresrechnung 2011 der Stadt Rothenburg ob der Tauber wird Kenntnis genommen. Die Jahresrechnung 2011 wird dem Rechnungsprüfungsausschuss zur örtlichen Prüfung weitergeleitet (Art. 103 Abs. 1 GO)."
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Jahresrechnung 2011 der Hospitalstiftung z.Hl. Geist und der sonstigen von der Stadt verwalteten rechtsfähigen Stiftungen",
+      "reference": "VL-156/2012",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Der Stadtrat hat die Haushaltspläne und die Haushaltssatzung der Hospitalstiftung z.Hl. Geist, der Allgemeinen Unterrichtsstiftung, der Allgemeinen Wohlfahrtsstiftung sowie der Dorndorff- und von Winterbachstiftung für das Rechnungsjahr 2011 am 17.03.2011 verabschiedet.",
+          "Die Jahresrechnung 2011 der Hospitalstiftung schließt wie folgt ab:",
+          "Haushaltsplan 2011 Rechnungsergebnis 2011 Verwaltungshaushalt 575.039 € 542.485,67 € Vermögenshaushalt 331.754 € 232.419,84 € Gesamthaushalt 906.793 € 774.905,51 €",
+          "A) Verwaltungshaushalt Hospitalstiftung:",
+          "Planmäßig war zum Ausgleich des Verwaltungshaushaltes eine Zuführung aus dem Vermögenshaushalt in Höhe von 101.679 € vorgesehen. Tatsächlich konnte im Verwaltungshaushalt ein Sollüberschuss von 19.240,71 € erwirtschaftet und dem Vermögenshaushalt zugeführt werden. Zur Verbesserung des Ergebnisses hat insbesondere das Abschneiden des Forstes beigetragen. Während der Haushalt 2011 ein Defizit von -124.271 € auswies, konnte dank deutlich besserer Einnahmen auf der einen Seite (+56.982 €) und Einsparungen auf der anderen Seite (+39.405 €) das Defizit auf -27.885,94 € verringert werden.",
+          "Insgesamt sind –unter Berücksichtigung von Erlässen i.H.v. 3.057,03 € und dem Einnahmeausfall bei der Zuführung vom Vermögenshaushalt i.H.v. 101.679 €- gegenüber dem Haushaltsansatz Mindereinnahmen von -32.553,33 € zu verzeichnen.",
+          "Dem stehen auf der Ausgabenseite effektive Minderausgaben i.H.v. +78.094,04 € gegenüber. Hier insbesondere wieder zu erwähnen die Ausgabeneinsparungen beim Forst (+39.405 €) und beim Unterhalt des bebauten Grundbesitzes (+ 22.317 €).",
+          "Unter Berücksichtigung der Übernahme von Haushaltsausgaberesten ins HJ 2012 i.H.v. 26.300 €, die sich negativ auf das Rechnungsergebnis auswirken, ergibt sich somit ein Sollüberschuss im Verwaltungshaushalt von +19.240,71 €.",
+          "B) Vermögenshaushalt Hospitalstiftung:",
+          "Im Ergebnis schloss der Vermögenshaushalt mit einem Überschuss von 112.636,97 € ab. Der Überschuss wurde der Allgemeinen Rücklage zugeführt. Der Stand der Allg. Rücklage beträgt somit Anfang des Haushaltsjahres 2012 € 764.808,57 (Stand am 31.12.2010: € 794.925,60; zum Vergleich: Stand am 31.12.2004: € 825.557,07).",
+          "Im Haushalt 2011 waren Einnahmen in Höhe von 331.754 € eingeplant, die sich im wesentlichen aus der Rücklagenentnahme (142.754 €), Veräußerungen von bebauten und unbebauten Grundstücken (72.000 €) und Investitionszuweisungen für die Errichtung einer Sedimentationsanlage am Lindleinsee (112.000 €) zusammensetzten.",
+          "Die Rücklagenentnahme wurde planmäßig im Oktober 2010 durchgebucht. Bei den Verkäufen von Grundstücken (Waldgrundstück für einen geplanten Wegebau, Gebäude Alter Stadtgraben 22, sonstige unbebaute Grundstücke) konnte lediglich der Ansatz bei den sonstigen unbebauten Grundstücken (30.000 €) mit 29.266,12 € erfüllt werden. Die übrigen Verkäufe konnten in 2011 noch nicht realisiert werden. Ebenso konnte auch die Maßnahme Sedimentationsanlage noch nicht angegangen werden, da hier noch Abstimmungsbedarf mit dem Pächter und der Regierung von Mittelfranken als Zuschussgeber besteht. Da möglicherweise die Maßnahme 2012 angegangen werden soll, wurde ein Haushaltseinnahmerest i.H.v. 35.000 € gebildet.",
+          "Die Anordnungen auf die Haushaltsansätze betrugen 178.179,13 €. Unter Berücksichtigung des o.g. HER von 35.000 € sowie der Zuführung aus dem Verwaltungshaushalt in Höhe von 19.240,71 € betrugen die bereinigten Solleinnahmen des Vermögenshaushaltes 232.419,84 €.",
+          "Auf der Ausgabenseite standen im Vermögenshaushalt für energetische Sanierungen und Wohnungsmodernisierungen insgesamt 60.000 € zur Verfügung. Diese Mittel wurden nicht verbraucht. 30.000 € der nichtverbrauchten Mittel wurden als HAR ins Haushaltsjahr 2012 übertragen. Des Weiteren konnte auf die Zuführung an den Verwaltungshaushalt verzichtet werden, die mit 101.679 € veranschlagt war. Wie oben bereits ausgeführt verzögert sich die Errichtung der Sedimentationsanlage am Lindleinsee. Hierfür waren 140.000 € eingeplant, wovon 100.000 € als HAR nach 2012 übernommen wurden. Anordnungen auf Haushaltsansätze erfolgten in Höhe von 45.302,45 €.",
+          "Aus dem Rechnungsjahr 2010 standen im Vermögenshaushalt im Rechnungsjahr 2011 noch Haushaltsreste i.H.v. insgesamt 135.288,19 € zur Verfügung. Anordnung hierauf erfolgten in Höhe von 48.768,61 €. Ein Betrag von 56.519,58 € konnte in Abgang gestellt werden und trug in dieser Höhe zur Verbesserung des Ergebnisses bei. Ein Betrag von 30.000 € wurde nochmals übertragen. An neuen HAR wurden im Vermögenshaushalt 131.000 € übertragen. Unter Berücksichtigung der Anordnungen auf die Haushaltsansätze 2011 in Höhe von 45.302,45 €, der neu übertragenen HAR sowie der Absetzung von Haushaltsausgaberesten betrugen die bereinigten Sollausgaben somit insgesamt 119.782,87 €.",
+          "C) Feststellung des Rechnungsergebnisses der Hospitalstiftung:",
+          "Solleinnahmen Verwaltungshaushalt 542.485,67 € Solleinnahmen Vermögenshaushalt 197.419,84 € = Summe Solleinnahmen 739.905,51 € + neue Haushaltseinnahmereste +35.000,00 € ./. Abgang alter Haushaltseinnahmereste 0,00 € ./. Abgang alter Kasseneinnahmereste 0,00 € = Summe bereinigte Solleinnahmen 774.905,51 €",
+          "Sollausgaben Verwaltungshaushalt 516.185,67 € * Sollausgaben Vermögenshaushalt 157.939,42 € ** = Summe Sollausgaben 674.125,09 €",
+          "+ neue Haushaltsausgabereste: Verwaltungshaushalt +26.300,00 € Vermögenshaushalt +131.000,00 € ./. Abgang alter Haushaltsausgabereste -56.519,58 € ./. Abgang alter Kasseneinnahmereste 0,00 € = Summe bereinigte Sollausgaben 774.905,51 €",
+          "* darin enthalten Zuführung zum Vermögenshaushalt: 19.240,71 € ** darin enthalten Zuführung zur Allgemeinen Rücklage: 112.636,97 €.",
+          "Ein Nachweis über die übertragenen Haushaltsreste in das Haushaltsjahr 2012 ist als Anlage beigefügt. Auf Wunsch des Stadtrates vom 26.07.2007 wird auf die Vorlage weiterer erläuternder Anlagen verzichtet.",
+          "D) Übrige rechtsfähige Stiftungen:",
+          "Rechnungssoll Einnahmen Ausgaben",
+          "Allgemeine Unterrichtsstiftung:",
+          "Verwaltungshaushalt 1.339,22 € 1.339,22 €* Vermögenshaushalt 89,22 € 89,22 €**",
+          "* darin enthalten Zuführung zum Vermögenshaushalt 89,22 € (Planansatz 300,00 €) **darin enthalten Zuführung zur Allg. Rücklage 89,22 € (Planansatz 300,00 €).",
+          "Allgemeine Wohlfahrtsstiftung:",
+          "Verwaltungshaushalt 1.825,30 € 1.825,30 €* Vermögenshaushalt 325,30 € 325,30 €**",
+          "* darin enthalten Zuführung zum Vermögenshaushalt 325,30 € (Planansatz 175,00 €) **darin enthalten Zuführung zur Allg. Rücklage 325,30 € (Planansatz 175,00 €).",
+          "Dorndorff- und-von-Winterbachstiftung:",
+          "Solleinnahmen Verwaltungshaushalt 5.967,33 € Solleinnahmen Vermögenshaushalt 47.584,73 € ./. Abgang alter Haushaltseinnahmereste -14.885,26 € = Summe bereinigte Solleinnahmen 38.666,80 €",
+          "Sollausgaben Verwaltungshaushalt 5.967,33 €* Sollausgaben Vermögenshaushalt 30.505,66 €** + neue Haushaltsausgabereste 2.193,81 € = Summe bereinigte Sollausgaben 38.666,80 €",
+          "* darin enthalten Zuführung zum Vermögenshaushalt 4.954,73 € (Planansatz 3.020,00 €) **darin enthalten Zuführung zur Allg. Rücklage 2.699,47 € (Planansatz 13.020,00 €).",
+          "Die Kassenlage der Stiftungen war ganzjährig gesichert. Ausschüttungen wurden entsprechend den Stiftungssatzungen und den dazu ergangenen Stadtratsbeschlüssen durchgeführt. Soweit Sollüberschüsse vorlagen, wurden diese den Allgemeinen Rücklagen zugeführt. Nicht genehmigte Haushaltsüberschreitungen liegen nicht vor. Haushaltsreste bei der Dorndorff- und-von - Winterbachstiftungen wurden lt. beigefügter Anlage gebildet für noch anfallende Erschließungskosten Heckenacker Nord BA II. Bei der Dorndorff- und-von-Winterbachstiftung konnte ein Grundstücksverkauf in 2011 realisiert werden."
+        ],
+        "costs": [
+          "Entfällt."
+        ],
+        "decision": [
+          "Vom Ergebnis der Jahresrechnungen 2011 der",
+          "Hospitalstiftung zum Heilig Geist Rothenburg ob der Tauber, Allgemeinen Unterrichtsstiftung, Allgemeinen Wohlfahrtstiftung und der Dorndorff- und-von-Winterbachstiftung",
+          "wird Kenntnis genommen.",
+          "Die Jahresrechnungen 2011 werden dem Rechnungsprüfungsausschuss zur örtlichen Prüfung zugeleitet (Art. 103 Abs. 1 GO)."
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "title": "Halbjahresbericht zum 30.06.2012",
+      "reference": "MI-68/2012",
+      "proposal": null
+    },
+    {
+      "number": "6",
+      "title": "Wohnungsmodernisierungen",
+      "reference": "VL-191/2012",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "In der Sitzung am 29.03.2012 (VL-82/2012) hat der Stadtrat dem Verkauf des Anwesens Sülzengäßchen 11 zugestimmt und beschlossen, den Verkaufserlös zweckgebunden für die Sanierung von leer stehenden Wohnungen zu verwenden. Dies wurde durch Einplanung entsprechender Haushaltsmittel (HhSt. 1.8801.3400 Veräußerung von bebauten Grundstücken 150.000 € und HhSt. 1.8801.9400 Wohnungsmodernisierungen mit Anhebung des Ansatzes von 100.000 € auf 250.000 €) berücksichtigt. Durch diese zusätzlichen Mittel sollte der Leerstand verringert werden um höhere Mieteinnahmen zu erzielen.",
+          "Die damalige Kaufinteressentin ist von ihrem Angebot zurückgetreten. Weitere Interessenten sind derzeit nicht vorhanden und es kann auch nicht vorhergesagt werden, ob das Grundstück heuer noch verkauft werden kann. Auf Grund der sehr guten Steuereinnahmen schlägt die Verwaltung vor, die eingeplanten Mittel für weitere Modernisierungen freizugeben.",
+          "Es ist vom Stadtbauamt vorgesehen, folgende Wohnungen bis zum Frühjahr 2013 fertigzustellen und abzurechnen:",
+          "1. Herrngasse 15, 2. OG, Mittelbau 66 m² (bereits angefangen) 2. Falckstr. 6, 2. OG links, 89 m² (bereits angefangen) 3. Milchmarkt 8a, 1. OG rechts, 60 m² 4. Georgengasse 17, 1. OG, Mitte rechts, 37 m² 5. Ludwig-Siebert-Str. 7, 1. OG rechts, 66 m² 6. Milchmarkt 8a, 2. OG links, 61 m²."
+        ],
+        "costs": [
+          "Jahreskaltmiete: 380 m² x 4,70 € x 12 Monate = rd. 21.500 €."
+        ],
+        "decision": [
+          "Der eingeplante Haushaltsansatz von 250.000 € bei der HhSt. 1.8801.9400 steht dem Stadtbauamt/der Liegenschaftsverwaltung für weitere Wohnungsmodernisierungsmaßnahmen in voller Höhe zur Verfügung."
+        ]
+      }
+    },
+    {
+      "number": "7",
+      "title": "Externe Organisationsuntersuchung der Stadtverwaltung",
+      "reference": "VL-195/2012",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Im Haushaltsentwurf 2012 vom 19.01.2012 waren bei der HhSt. 0.0200.6554 EUR 75.000 für eine Organisationsuntersuchung der Verwaltung eingeplant. Ziel der Organisationsuntersuchung sollte sein, die bisher bestehende Aufgabenverteilung, insbesondere Prozesse und Strukturen sowie den Personalbedarf zu analysieren um Vorschläge zu erhalten, wie man diese optimieren kann. Der Ansatz wurde im Rahmen der Haushaltsberatungen vom Stadtrat gestrichen.",
+          "Nachdem die Steuereinnahmen sich deutlich besser entwickeln als angenommen und der Jahresabschluss somit gegenüber der Planung erheblich positiver ausfallen wird, hält die Verwaltung es für sinnvoll, diese Organisationsuntersuchung noch heuer anzugehen. Es wird beantragt, die erforderlichen Haushaltsmittel außerplanmäßig zur Verfügung zu stellen."
+        ],
+        "costs": [
+          "Mehrausgaben von 75.000 €; Deckung durch Gewerbesteuermehreinnahmen."
+        ],
+        "decision": [
+          "Die Verwaltung wird beauftragt, Angebote zur Durchführung eines Organisationsgutachtens für die Kernverwaltung einzuholen. Die erforderlichen außerplanmäßigen Haushaltsmittel in Höhe von 75.000 € werden genehmigt."
+        ]
+      }
+    },
+    {
+      "number": "8",
+      "title": "Zuschuss zur Instandsetzung der Außenanlagen am KiGa Heckenacker",
+      "reference": "VL-211/2012",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Mit beiliegendem Schreiben vom 24.05.2012 beantragt die Evang.-Luth. Verwaltungsstelle für den KiGa Heckenacker einen Zuschuss zu den Kosten i.H.v. rd. 66.000 € für die Instandsetzung der Außenanlagen.",
+          "Das Stadtbauamt hat die Kostenberechnung geprüft. Die Preise entsprechen dem derzeitigen Preisgefüge.",
+          "In der Vergangenheit hat die Stadt für Instandsetzungsarbeiten einen Zuschuss von 25 % zu den Gesamtkosten gegeben. Im vorliegenden Fall würde der Zuschuss somit rd. 16.500 € betragen."
+        ],
+        "costs": [
+          "Haushaltsmittel sind nicht eingeplant. Soweit die Ausgabe noch in 2012 kassenwirksam wird, ist sie überplanmäßig und vom Stadtrat zu genehmigen (HhSt. 0.4641.7060). Deckung durch Mehreinnahmen bei der Gewerbesteuer."
+        ],
+        "decision": [
+          "Die Stadt gewährt der Evang.-Luth. Kirchengemeinde St. Jakob zu den Gesamtkosten für die Instandsetzung der Außenanlagen am Kindergarten Heckenacker einen Zuschuss von 25 v.H., maximal 16.500 €. Die überplanmäßige Ausgabe bei der HhSt. 0.4641.7060 wird genehmigt. Die Deckung erfolgt durch Mehreinnahmen bei der Gewerbesteuer."
+        ]
+      }
+    },
+    {
+      "number": "9",
+      "title": "Röderturm, Rödergasse 38, Rothenburg ob der Tauber - Brandschutzmaßnahme",
+      "reference": "VL-216/2012",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Aus sicherheitstechnischen Gründen bezüglich des Brandschutzes wurde die Aussichtsplattform des Röderturmes ab dem 22.05.2012 durch die Stadt Rothenburg ob der Tauber für Besucher gesperrt. Am 28.06.2012 fand mit dem Vorsitzenden des Vereins Alt-Rothenburg, Herrn Dr. Schneider und Vereinsmitglied und Architekt Eduard Knoll eine Besprechung bezüglich der Wiederaufnahme der Nutzung bei Herrn Oberbürgermeister Hartl statt.",
+          "Herr Architekt Knoll hat eine Kostenaufstellung zur Umsetzung des Brandschutzkonzeptes erarbeitet und vorgestellt. Die von ihm ermittelten Kosten belaufen sich auf EUR 60.000,--, wobei die Kosten für das Drehkreuz aus Sicht des Stadtbauamtes zu niedrig angesetzt wurden. Vom Stadtbauamt werden die Gesamtumbaukosten auf bis zu EUR 80.000,-- geschätzt. Honorarkosten fallen in diesem Fall nicht an, da Herr Architekt Knoll Planung, Ausschreibung und Bauleitung für den Verein Alt-Rothenburg übernimmt.",
+          "Laut Aussage von Herrn Dr. Schneider kann sich der Verein Alt-Rothenburg an den Gesamtkosten höchstens mit EUR 10.000,-- beteiligen. Die restl. Kosten in Höhe von ca. EUR 70.000,-- für die Maßnahme müssten dann von der Stadt Rothenburg ob der Tauber übernommen werden.",
+          "Um die Aussichtsplattform schnellstmöglich wieder nutzen zu können, sind noch 2012 erste Maßnahmen erforderlich: Die untere Eingangstüre zum Turm ist mit einem selbstschließenden Mechanismus (Kameraüberwachung, Türschließer mit Türöffner und Sprechanlage, zu bedienen vom Turmwärter) zu versehen. Es muss sichergestellt sein, dass sich nicht mehr als 10 Personen gleichzeitig auf der Plattform befinden.",
+          "Die Maßnahme wurden den Mitgliedern des Bauausschusses in der Bauausschusssitzung am 11.06.2012 bereits kurz erläutert.",
+          "Für die sofort auszuführenden Maßnahmen sind lt. Kostenschätzung von Herrn Knoll ca. EUR 6.000,-- notwendig.",
+          "Vertragliche Situation: Mit Vertrag vom 20.06.49 hat der Verein Alt Rothenburg der Stadt für den Wiederaufbau des Röderturms 5.000 DM als nicht rückzahlbaren Zuschuss zur Verfügung gestellt. Im Gegenzug hat sich die Stadt verpflichtet, ab 01.01.52 auf die Dauer von 20 Jahren dem Verein die Nutzung des Turms ohne weitere Gegenleistung überlassen.",
+          "Am 24.11.70 hat der Stadtrat einer Verlängerung um 5 Jahre zugestimmt. Weitere Zustimmungen zur Überlassung erfolgten am 20.04.78, am 03.02.83, 13.02.86, 20.08.87, 21.10.1998 und am 24.09.01. Der Vertrag läuft zum 31.12.2013 aus und muss 1 Jahr vorher gekündigt werden.",
+          "1987 wurde auf Kosten des Vereins zur Verbesserung der Feuersicherheit eine Sprinkleranlage eingebaut (geschätzte Kosten 52.000 DM). 2001 sollte diese saniert und winterfest gemacht werden mit einem Kostenaufwand von rd. 20.000 DM. Vor dem Hintergrund dieser weiteren Investition wurde der Vertrag vor dem offiziellen Ablauf vom Liegenschaftsausschuss vorzeitig bis 2013 verlängert.",
+          "Die Einnahmen aus der Besichtigung des Turms stehen dem Verein zu. Die Stadt Rothenburg hat bislang keine Miete verlangt. Mit Beschluss des Ferienausschusses vom 20.08.1987 wurde festgelegt, dass die sonstigen baulichen Erhaltungsaufwendungen für den Röderturm, wie bisher, die Stadt zu tragen hat.",
+          "Es stellt sich nun die Frage, ob –wie in den Jahren zuvor- auch die aktuell anstehenden Brandschutzmaßnahmen durch den Verein finanziert werden sollten oder ob die Stadt Rothenburg ob der Tauber Investitionskosten übernimmt und der Verein sich daran nur anteilmäßig beteiligt.",
+          "Folgende Alternativen sind denkbar: 1. Die Stadt verweigert die Übernahme der Kosten. Sollte der Verein die Mittel nicht aufbringen können, müsste der Turm geschlossen bleiben. Allerdings stellt die Möglichkeit, vom Röderturm aus die Dachlandschaft der Stadt zu besichtigen ein wichtiges touristisches Angebot dar. Diese Variante scheidet daher aus Sicht der Verwaltung aus. 2. Die Stadt lässt den Vertrag zum 31.12.2013 auslaufen und übernimmt die Vermarktung und Betreuung selbst mit der Folge, dass dann die Eintrittsgebühren bei der Stadt verbleiben. 3. Die Stadt übernimmt die Investitionskosten und der Verein beteiligt sich mit den zugesagten 20.000 € daran. 4. wie 3. mit einer Beteiligung der Stadt an den Eintrittsgebühren zur Abfinanzierung der Investitionskosten der Stadt. Die Frage ist, inwieweit der Verein durch die Eintrittsgebühren der kommenden Jahre zu einer weiteren Kostenbeteiligung beitragen kann (z.B. 4 Jahre a`5.000 €)."
+        ],
+        "costs": [
+          "Mittel für die sofort auszuführenden Maßnahmen in Höhe von ca. EUR 6.000,-- stehen im Haushalt 2012 nicht zur Verfügung. Deckung könnte durch Ausgabeeinsparung bei HhSt. 0.3650.5090 Unterhalt Mauern und Türme erfolgen. Die Restmittel wären im Haushalt 2013 einzuplanen."
+        ],
+        "decision": [
+          "a) Die Brandschutzmaßnahme zur weiteren Nutzung der Aussichtsplattform des Röderturmes wird befürwortet. Der Stadtrat genehmigt die nicht eingeplanten Ausgaben für die sofort durchzuführenden Maßnahmen i.H.v. 6.000 €. Die restlichen Mittel i.H.v. 74.000 € sind in den Haushalt 2013 einzuplanen. b) Die Verwaltung wird beauftragt, mit dem Verein Alt Rothenburg dahingehend zu verhandeln, seinen bisher zugesagten Anteil von 20.000 € aufzustocken."
+        ]
+      }
+    },
+    {
+      "number": "10",
+      "title": "2. Satzung zur Änderung der Satzung der Stadt Rothenburg ob der Tauber über die Erhebung eines Straßenausbaubeitrages - Berichtigung eines redaktionellen Fehlers",
+      "reference": "VL-214/2012",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Verwaltung",
+        "background": [
+          "Es wurde festgestellt, dass sich in der Satzung der Stadt Rothenburg ob der Tauber über die Erhebung eines Straßenausbaubeitrages ein redaktioneller Fehler befindet. In § 7 Abs. 2 Nr. 9 Buchst. cb) wird darauf hingewiesen, dass bei verkehrsberuhigten Bereichen als Hauptgeschäftsstraßen bei der Abrechnung der übrigen Teileinrichtungen (z.B. Beleuchtung, Straßenentwässerung etc.) analog die Regelungen der Nr. 2 angewendet werden sollen. Die Nr. 2 bezieht sich jedoch nicht auf die Hauptgeschäftsstraßen, sondern auf die Haupterschließungsstraßen. Richtig müsste der Verweis auf die Regelungen der Nr. 4 lauten. Obwohl es sich eigentlich um einen redaktionellen Fehler handelt, ist der Erlass einer Änderungssatzung notwendig, da es sich um eine für die Beitragserhebung wichtige und konkrete Regelung handelt.",
+          "In der Sitzung des Bauausschusses vom 09. Juli 2012 wurden die Mitglieder des Bauausschusses über die Notwendigkeit der Änderungssatzung informiert.",
+          "Dem Stadtrat der Stadt Rothenburg ob der Tauber wird empfohlen die beiliegende 2. Satzung zur Änderung der Satzung der Stadt Rothenburg ob der Tauber über die Erhebung eines Straßenausbaubeitrages zu beschließen."
+        ],
+        "costs": [],
+        "decision": [
+          "Die Stadt Rothenburg ob der Tauber erlässt die beiliegende 2. Satzung zur Änderung der Satzung der Stadt Rothenburg ob der Tauber über die Erhebung eines Straßenausbaubeitrages."
+        ]
+      }
+    },
+    {
+      "number": "11",
+      "title": "Neuerlass der Satzung über die Vermeidung, Wiederverwertung, Verwertung und das Einsammeln und Befördern von Abfällen in der Stadt Rothenburg ob der Tauber (Abfallwirtschaftssatzung -AWS-)",
+      "reference": "VL-157/2012",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Tiefbau-Technik",
+        "background": [
+          "Mit Rechtsverordnung des Landkreises Ansbach vom 26.06.2000 wurde der Stadt Rothenburg das Einsammeln, die Beförderung und die Verwertung von Abfällen im Sinne von § 3 Abs. 1 Satz 2 i.V.m. § 15 Abs. 1 des Kreislaufwirtschafts- und Abfallgesetzes (KrW-/AbfG) übertragen.",
+          "Die Stadt Rothenburg ob der Tauber erfüllt diese Aufgaben in eigener Zuständigkeit und hat hierzu die entsprechende Abfallwirtschaftssatzung und Abfallgebührensatzung erlassen.",
+          "Die bisherige Abfallwirtschaftssatzung (AWS) der Stadt stammt im Ursprung aus dem Jahr 1991 und wurde zwischenzeitlich 4 mal geändert. Die letzte Änderungssatzung wurde vom Stadtrat am 14.01.2010 (VL-413/2010) beschlossen und betraf die Einführung neuer Behältervolumina.",
+          "Nach § 1 Abs. 3 der Rechtsverordnung des Landkreises Ansbach hat die Stadt ihre Satzungen mit denen des Landkreises Ansbach abzustimmen. Mit dem nun vorgelegten Satzungsentwurf soll dem Rechnung getragen werden.",
+          "Da die Änderungen sehr umfangreich sind, wird ein Neuerlass vorgeschlagen. Die Änderungen sind im Entwurf der Abfallwirtschaftssatzung fett gedruckt."
+        ],
+        "costs": [
+          "Entfällt."
+        ],
+        "decision": [
+          "Der Stadtrat beschließt den Neuerlass der als Anlage beigefügten Satzung über die Vermeidung, Wiederverwertung, Verwertung und das Einsammeln und Befördern von Abfällen in der Stadt Rothenburg ob der Tauber (Abfallwirtschaftssatzung -AWS-) zum 01.August 2012."
+        ]
+      }
+    },
+    {
+      "number": "12",
+      "title": "Volksschule Rothenburg ob der Tauber - Luitpoldschule (Grundschule), Topplerschulhaus, Topplerweg 15, Rothenburg ob der Tauber - Kanalsanierung",
+      "reference": "VL-223/2012",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Technik",
+        "background": [
+          "Von den vom Stadtbauamt im Rahmen einer beschränkten Ausschreibung zur Angebotsabgabe aufgeforderten Firmen haben sich an der Submission 6 Firmen beteiligt. Nach Wertung der eingereichten Angebote wird vorgeschlagen, der Fa. Trend-Bau, Röttingen, den Auftrag auf der Grundlage des Angebotes vom 16.07.2012 zu erteilen."
+        ],
+        "costs": [
+          "Kostenschätzung EUR 100.000,--; Auftragssumme EUR 115.633,42; Mehrkosten EUR 15.633,42 Begründung der Mehrkosten: Die Arbeiten konnten erst nach Genehmigung des Haushaltes ausgeschrieben werden und müssen zwingend in den Sommerferien 2012 durchgeführt werden. Die Firmen sind für diesen Zeitraum bereits gut ausgelastet, deshalb konnten keine günstigeren Preise erzielt werden.",
+          "Mittel stehen bei HhSt. 0.2100.5000 in Höhe von EUR 110.000,-- zur Verfügung. Die fehlenden EUR 5.633,42 sind somit eine überplanmäßige Ausgabe. Da die Maßnahme auch der Entwässerung der Turnhalle des Landkreises dient, wird der Landkreis an den Kosten in einer noch zu ermittelnden Höhe beteiligt. Diese Einnahmen sind im Haushalt noch nicht berücksichtigt und werden als Deckung für die überplanmäßige Ausgabe herangezogen."
+        ],
+        "decision": [
+          "Der Auftrag für die Kanalsanierung der Volksschule Rothenburg ob der Tauber – Luitpoldschule (Grundschule), Topplerschulhaus, Topplerweg 15, Rothenburg ob der Tauber, wird der Fa. Trend-Bau, Röttingen erteilt. Auftragsgrundlage ist das Angebot vom 16.07.2012; die Auftragssumme beträgt EUR 115.633,42. Die überplanmäßige Ausgabe bei der HhSt. 0.2100.5000 wird genehmigt. Deckung durch die Beteiligung des Landkreises Ansbach an den Kosten für den Anschluss der Turnhalle"
+        ]
+      }
+    },
+    {
+      "number": "13",
+      "title": "Vergaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "13.1",
+      "title": "Turnhalle Luitpoldschule, Hornburgweg 26, Rothenburg ob der Tauber - Flachdachsanierung/Abdichtungsarbeiten",
+      "reference": "VL-217/2012",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Technik",
+        "background": [
+          "Von den vom Stadtbauamt im Rahmen einer beschränkten Ausschreibung zur Angebotsabgabe aufgeforderten Firmen haben sich an der Submission 3 Firmen beteiligt. Nach Wertung der eingereichten Angebote wird vorgeschlagen, der Fa. Stärz, Ansbach, den Auftrag auf der Grundlage des Angebot vom 10.07.2012 zu erteilen. Die Auftragssumme beträgt EUR 44.866,39."
+        ],
+        "costs": [
+          "Mittel stehen bei HhSt. 1.2100.9405 zur Verfügung.",
+          "Kostenschätzung: EUR 40.000,--; Auftragssumme: EUR 44.866,39; Mehrkosten: EUR 4.866,39. Begründung der Mehrkosten: Die Arbeiten konnten erst nach Genehmigung des Haushaltes ausgeschrieben werden und müssen zwingend in den Sommerferien 2012 durchgeführt werden. Die Firmen sind für diesen Zeitraum bereits gut ausgelastet, deshalb konnten keine günstigeren Preise erzielt werden."
+        ],
+        "decision": [
+          "Der Auftrag für die Flachdachsanierung/Abdichtungsarbeiten für die Turnhalle der Luitpoldschule, Hornburgweg 26, Rothenburg ob der Tauber wird der Fa. Stärz, Ansbach, erteilt. Auftragsgrundlage ist das Angebot vom 10.07.2012; die Auftragssumme beträgt EUR 44.866,39."
+        ]
+      }
+    },
+    {
+      "number": "14",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "15",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

@@ -22,7 +22,8 @@ Kritik: Die Pakete sind öffentlich, zum größten Teil durchsuchbar und seit
 | „Anlagen:“ steht allein oder mit Text in derselben Zeile | Anlagen gerieten in den Titel | beide Formen gelten |
 | Manche Anlagen sind eingescannt, einzelne Seiten enthalten keinen Text | nicht oder nur fehlerhaft lesbar | Anlagen werden nicht übernommen |
 | Vorlagen enthalten vereinzelt Namen und Anschriften | sollen hier nicht erneut erscheinen | `--remove-name` und `--remove-address` |
-| Zwei Vorlagen stehen in der Tagesordnung, aber nicht im Paket | Punkt erscheint ohne Vorlage | bleibt so, das Original ist maßgeblich |
+| Seltene Vorlagen heißen anders, etwa „Dringlichkeitsentscheidung“ | Text hing am vorherigen Punkt oder fehlte | alles außer „Anlage“ gilt als neue Vorlage |
+| Einzelne Vorlagen stehen in der Tagesordnung, aber nicht im Paket | Punkt erscheint ohne Vorlage | bleibt so, das Original ist maßgeblich |
 
 **Vor dem Übernehmen prüfen**
 

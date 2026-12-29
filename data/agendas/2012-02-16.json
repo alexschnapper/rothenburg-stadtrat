@@ -1,0 +1,54 @@
+{
+  "meeting": {
+    "committee": "council",
+    "date": "2012-02-16",
+    "time": "19:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2012-02-09",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Haushaltsberatung 2012 Teil 1",
+      "reference": "VL-24/2012",
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Beitritt zum Bündnis für eine Soziale Stadt",
+      "reference": "VL-31/2012",
+      "proposal": null
+    },
+    {
+      "number": "3",
+      "title": "Städt. Gebäude Schlachthofstr. 37 b, Rothenburg ob der Tauber - VdK-Räume im EG - Renovierungs- und Umbauarbeiten",
+      "reference": "VL-41/2012",
+      "proposal": null
+    },
+    {
+      "number": "4",
+      "title": "Abwasserbeseitigung; Privatisierung der Fettabscheiderleerung",
+      "reference": "VL-355/2011",
+      "proposal": null
+    },
+    {
+      "number": "5",
+      "title": "Vollzug des Bayer. Straßen- und Wegegesetzes (BayStrWG); Einziehung der Straße \"Bei der Erlbacher Straße\" Fl.Nr. 2349/5",
+      "reference": "VL-7/2012",
+      "proposal": null
+    },
+    {
+      "number": "6",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "7",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

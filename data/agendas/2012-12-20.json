@@ -1,0 +1,189 @@
+{
+  "meeting": {
+    "committee": "council",
+    "date": "2012-12-20",
+    "time": "19:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2012-12-13",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Antrag des Kulturforums Rothenburg o.d.T. e. V. auf Erlass der noch nicht erstatteten Personalkosten und des städtischen Personal- und Sachaufwandes für das Topplertheater in der Spielsaison 2012",
+      "reference": "VL-354/2012",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Personalamt",
+        "background": [
+          "Der Vorsitzende des Kulturforums Rothenburg ob der Tauber e. V., Herr Erich Landgraf, hat in der Sitzung des KTA am 20.09.2012 über die Spielsaison 2012 des Topplertheaters berichtet, sowie einen Ausblick auf das Folgejahr gegeben.",
+          "Das Kulturforum Rothenburg o.d.T. e. V. hat nun beantragt, die von der Stadt Rothenburg o.d.T. in der Spielsaison 2012 erbrachten, noch nicht beglichenen städtischen Personal- und Sachkosten, sowie die von der Stadt vorfinanzierten Personalausgaben (v. a. Gehälter an Schauspieler/innen) i. H. v. insgesamt 28.000 € zu erlassen.",
+          "Im Hinblick auf die hohe kulturelle Bedeutung des Topplertheaters und der damit verbunden positiven Auswirkungen für die Stadt, wird vorgeschlagen dem Antrag zu entsprechen und dem Kulturforum e. V. damit eine unvorbelastete neue Spielsaison 2013 zu ermöglichen."
+        ],
+        "costs": [
+          "Im Haushalt 2012 stehen unter HHst. 0.3310.7090 Mittel i. H. v. 28.000 € zur Verfügung"
+        ],
+        "decision": [
+          "Die für das Topplertheater in der Spielsaison 2012 erbrachten städt. Personal- und Sachkosten und die noch nicht erstatteten (von der Stadt vorfinanzierten) Personalkosten von insgesamt 28.000,- € werden dem Kulturforum Rothenburg o.d.T. e. V. erlassen."
+        ]
+      }
+    },
+    {
+      "number": "2",
+      "title": "Zuschüsse zu den Nutzungskosten an Sportvereine für die Dreifachturnhalle des Schulverbandes Valentin-Ickelsamer-Mittelschule",
+      "reference": "VL-340/2012",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Amt für Schul- und Sportangelegenheiten",
+        "background": [
+          "Der TSV 2000 Rothenburg o.d.T. sowie die Franken Knights Rothenburg o.d.T. erhalten aufgrund früherer Stadtratsbeschlüsse aus dem Stadthaushalt einen Zuschuss von jährlich insgesamt 9.000,00 € zu den Kosten, die den Vereinen durch die Benützung der Dreifachturnhalle des Schulverbandes Valentin-Ickelsamer-Mittelschule in Rechnung gestellt werden. Für den TSV 2000 wurde der Höchstzuschuss auf 8.750,00 € und für die Franken Knights auf 250,00 € festgelegt.",
+          "Für das Haushaltsjahr 2012 werden",
+          "dem TSV 2000 Rothenburg o.d.T. 12.448,80 € den Franken Knights Rothenburg o.d.T. 1.193,40 €",
+          "für die Benutzung der Dreifachturnhalle des Schulverbandes Valentin-Ickelsamer-Mittelschule in Rechnung gestellt."
+        ],
+        "costs": [
+          "Im Haushalt 2012 sind bei der Haushaltsstelle 0.5500.7093 für die Zuschüsse an Sportvereine insgesamt 44.150,00 € eingeplant. Davon sind 9.000,00 € als Höchstzuschuss für die Sporthallenbenutzung der Mittelschule für den TSV 2000 und die Franken Knights vorgesehen."
+        ],
+        "decision": [
+          "Als Zuschuss zu den Nutzungskosten der Dreifachturnhalle des Schulverbandes Valentin-Ickelsamer-Mittelschule werden für das Jahr 2012",
+          "dem TSV 2000 Rothenburg o.d.T. 8.750,00 € den Franken Knights Rothenburg o.d.T. 250,00 €",
+          "gewährt."
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "title": "Sondernutzungsgebühr für öffentlich-rechtliche Sondernutzungen (Rohre und Leitungen) vgl. VL 293/2012",
+      "reference": "VL-336/2012",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Einwohnermelde- und Ordnungsamt",
+        "background": [
+          "In der Stadtratssitzung am 25.10.2012 wurde das Benutzungsentgelt für privatrechtliche Sondernutzungen (Einspeiseleitungen) auf 5 Euro pro laufenden Meter für einen Zeitraum von 30 Jahren beschlossen.",
+          "Bei öffentlich-rechtlichen Sondernutzungen für Rohre und Leitungen wird bisher ebenfalls 5 Euro pro laufenden Meter berechnet. Allerdings ist diese Gebühr einmalig zu entrichten. Die oben genannten Einspeiseleitungen verlaufen aber meistens sowohl auf privaten als auch auf öffentlichen Grund der Stadt Rothenburg ob der Tauber. Um auch bei den Gebühren eine einheitliche Regelung zu gewährleisten, ist eine Änderung des Sondernutzungsgebührenverzeichnisses erforderlich."
+        ],
+        "costs": [],
+        "decision": [
+          "Die Tarifstelle 13 des Sondernutzungsgebührenverzeichnisses (Anlage zu § 14 der Sondernutzungssatzung vom 28.07.2011) wird bei der Spalte Zeiteinheit wie folgt geändert: „Einmalig“ wird gestrichen und durch „30 Jahre“ ersetzt (siehe Anlage)."
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Umrüstung des Kassenautomaten im Einwohnermeldeamt (EC - Terminal)",
+      "reference": "VL-342/2012",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Einwohnermelde- und Ordnungsamt",
+        "background": [
+          "Zur Einhaltung der Vorgaben der Deutschen Kreditwirtschaft (DK) müssen bei EC – Zahlungen neue Sicherheitsanforderungen eingehalten werden. Das EC – Terminal am Kassenautomat im Einwohnermeldeamt erfüllt diese Vorgaben nicht mehr. Eine Umstellung ist erforderlich. Diese beinhaltet sowohl ein neues Terminal (Typ OPP B50) als auch neue Software (TA 7.0). Einziger Anbieter ist die Fa. GHT. Die Umstellung muss spätestens im Januar 2013 erfolgen, da ab Februar das Terminal durch den Betreiber abgeschaltet wird."
+        ],
+        "costs": [
+          "Entsprechend des Kostenvoranschlages der Fa. GHT vom 12.11.2012 belaufen sich die Kosten auf 5.466,78 Euro. Unter der Haushaltsstelle 1.1100.9350 sind im Haushaltsentwurf 2013 5.500,00 Euro vorgesehen."
+        ],
+        "decision": [
+          "Die erforderlichen Mittel in Höhe von 5.466,78 Euro werden bei der Haushaltsstelle 1.1100.9350 bereitgestellt. Die Umrüstung des Kassenautomaten (EC – Terminal) erfolgt im Januar 2013."
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "title": "Einführung eines sog. Kulturmobils in Rothenburg o.d.T.",
+      "reference": "VL-341/2012",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Auf den Inhalt des beiliegenden Schreibens von Herrn Harald Krasser vom 30.11.12 wird verwiesen.",
+          "Für den städtischen Kleinbus, der auch für den Einsatz als Kulturmobil vorgesehen ist, besteht eine Voll- bzw. Teilkaskoversicherung mit einem Selbstbehalt von 500 € bzw. 150 €. Von einer Heranziehung des Fahrers bei einem Schaden wurde bisher abgesehen, so dass der Selbstbehalt von der Stadt getragen wurde.",
+          "Um im Schadenfall mit einem Leihfahrzeug den von der Stadt zu übernehmenden Selbstbehalt so gering wie möglich zu halten, sollten nur Leihfahrzeuge zum Einsatz kommen, deren Selbstbehalt im Voll- wie im Teilkaskobereich im niedrigsten Bereich liegen (z.B. Vollkasko 300 € und Teilkasko 150 €)."
+        ],
+        "costs": [
+          "Keine Aussage möglich."
+        ],
+        "decision": [
+          "Der Stadtrat stimmt zu, der ehrenamtlichen Initiative \"Kulturmobil\" bei einem Vollkaskoschaden mit einem Leihfahrzeug die auf den jeweiligen Fahrer zukommenden Selbstbeteiligungskosten zu übernehmen."
+        ]
+      }
+    },
+    {
+      "number": "6",
+      "title": "Erweiterung des Fernwärmenetzes in Rothenburg ob der Tauber; Konzept für Schulen, Mehrzweckhalle, Spitalhof und Bäder",
+      "reference": "VL-364/2012",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Technik",
+        "background": [
+          "In der Stadtratssitzung am 29. November 2012 wurde das Fernwärmeprojekt der Stadtwerke Rothenburg o.d.T. GmbH vorgestellt. Die Stadträte erhielten eine ausführliche Sitzungsvorlage mit der Beschreibung des Projektes und einer Kostenübersicht.",
+          "In der heutigen Sitzung soll der Stadtrat darüber entscheiden die Liegenschaften der Stadt Rothenburg ob der Tauber und der Hospitalstiftung die in den nachfolgenden Tabellen aufgeführt sind, zu den genannten Bedingungen an das Fernwärmenetz der Stadtwerke anzuschließen.",
+          "Es wurden 2 Optionen vorgestellt.",
+          "1. Kostenübersicht ohne Beteiligung an den Investitionskosten in Form eines Baukostenzuschusses",
+          "Fernwärme- Einzelheizungs-Wärme- Grundpreis/ anschluß anlagen Jahres-BKZ Kunde Arbeitspreis verbrauch Jahr Jahreswärme- Wärmevollkosten kosten Gebäude Stadt: Toppler Grundschulgebäude 198.419 kWh/a - € 14.122,05 € 6,000 Cent/kWh 26.093 € 24.066 € Toppler Kinderhort 42.015 kWh/a - € 2.212,33 € 6,000 Cent/kWh 4.799 € 4.629 € Spitalhof 4 (Spitalgasse 50) 319.498 kWh/a - € 12.337,02 € 6,000 Cent/kWh 31.573 € 41.238 € Spitalgasse 48 265.159 kWh/a - € 10.238,78 € 6,000 Cent/kWh 26.214 € 34.224 € Spitalhof 3 (Steinhaus) 55.766 kWh/a - € 2.307,14 € 6,000 Cent/kWh 5.719 € 7.317 € Spitalhof 6 (Jugendherberge) 184.790 kWh/a - € 7.135,42 € 6,000 Cent/kWh 18.289 € 17.746 € Spitalhof 1 (Spitalkirche) 149.762 kWh/a - € 8.674,33 € 6,000 Cent/kWh 17.726 € 16.664 € Spitalhof 2 (Hegereiterhaus) 28.248 kWh/a - € 1.168,65 € 6,000 Cent/kWh 2.930 € 3.707 € Spitalhof 5 267.346 kWh/a - € 10.323,24 € 6,000 Cent/kWh 26.430 € 34.507 € Reichstadthalle 402.240 kWh/a - € 16.641,42 € 6,000 Cent/kWh 40.842 € 52.780 € Hallenbad 1.727.164 kWh/a - € 24.893,44 € 6,000 Cent/kWh 128.589 € 172.856 € Valtentin-Ickelsamer-Mittelschule 1.331.431 kWh/a - € 28.094,02 € 6,000 Cent/kWh 108.046 € 147.001 € Summe Städtische Gebäude 0 € 113.254 € 308.661 € 383.879 €",
+          "Vorstehende Kostenübersicht enthält das Hallenbad (Wärmegrundpreis EUR 24.893,44) und die Valentin-Ickelsamer-Mittelschule (Grundpreis EUR 28.094,02). Beide sind keine Liegenschaften der Stadt (Hallenbad – Stadtwerke Rothenburg o.d.T. GmbH, Valentin-Ickelsamer-Mittelschule – Schulverband Rothenburg ob der Tauber). Ohne diese beiden Anwesen beträgt der Wärmegrundpreis ohne Baukostenzuschuss EUR 60.266,54 (EUR 113.254,-- abzüglich Hallenbad und Mittelschule).",
+          "2. Kostenübersicht mit Beteiligung an den Investitionskosten in Form eines Baukostenzuschusses.",
+          "Fernwärme-Wärme- Fälligkeit Grundpreis/ anschluß BKZ Kunde Arbeitspreis verbrauch BKZ Jahr Jahreswärmekosten Gebäude Stadt: Toppler Grundschulgebäude 198.419 kWh/a 77.470,99 € 2013 7.661,23 € 6,000 Cent/kWh 19.632 € Toppler Kinderhort 42.015 kWh/a 12.136,42 € 2013 1.200,19 € 6,000 Cent/kWh 3.787 € Spitalhof 4 (Spitalgasse 50) 319.498 kWh/a 67.678,65 € 2013 6.692,85 € 6,000 Cent/kWh 25.929 € Spitalgasse 48 265.159 kWh/a 56.168,08 € 2013 5.554,55 € 6,000 Cent/kWh 21.530 € Spitalhof 3 (Steinhaus) 55.766 kWh/a 12.656,55 € 2015 1.251,63 € 6,000 Cent/kWh 4.664 € Spitalhof 6 (Jugendherberge) 184.790 kWh/a 39.143,63 € 2013 3.870,98 € 6,000 Cent/kWh 15.024 € Spitalhof 1 (Spitalkirche) 149.762 kWh/a 47.585,80 € 2013 4.705,84 € 6,000 Cent/kWh 13.758 € Spitalhof 2 (Hegereiterhaus) 28.248 kWh/a 6.411,02 € 2015 634,00 € 6,000 Cent/kWh 2.395 € Spitalhof 5 267.346 kWh/a 56.631,42 € 2013 5.600,37 € 6,000 Cent/kWh 21.707 € Reichstadthalle 402.240 kWh/a 91.291,81 € 2013 9.027,99 € 6,000 Cent/kWh 33.228 € Valtentin-Ickelsamer-Mittelschule 1.331.431 kWh/a 90.786,43 € 2014 20.522,74 € 6,000 Cent/kWh 100.475 € Summe Städtische Gebäude 557.961 € 66.722 € 262.129 € Jahressummen Baukostenzuschüsse Haushaltsjahr 2013 448.106,79 € Haushaltsjahr 2014 90.786,43 € Haushaltsjahr 2015 19.067,58 €",
+          "Diese Kostenübersicht enthält ebenfalls die Valentin-Ickelsamer-Mittelschule (EUR 20.522,74). Bei Abzug dieses Anteils ergibt sich ein Wärmegrundpreis in Höhe von EUR 46.199,26; mit Baukostenzuschuss."
+        ],
+        "costs": [
+          "Siehe oben, Sachverhalt."
+        ],
+        "decision": [
+          "Die städtischen Liegenschaften Topplerschule, die geplante Mehrzweckhalle und der Spitalhofbereich sowie die hospitälischen Liegenschaften im Spitalhofbereich werden an ein von den Stadtwerken Rothenburg o.d.T. GmbH zu erstellendes Fernwärmenetz angeschlossen. Die Stadt Rothenburg ob der Tauber und die Hospitalstiftung zum Hl. Geist leisten für den Anschluss ihrer v.g. Liegenschaften keinen Baukostenzuschuss. Mit den Stadtwerken Rothenburg o.d.T. GmbH ist ein Vertrag auszuarbeiten."
+        ]
+      }
+    },
+    {
+      "number": "7",
+      "title": "Messebesuch FESPO Zürich, 2013",
+      "reference": "VL-358/2012",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Rothenburg Tourismus Service",
+        "background": [
+          "FESPO in Zürich, Schweiz, 31.01.-03.02.2013",
+          "Ein Vertreter des Rothenburg Tourismus Service, Herr Oliver Raapke, soll an der Publikum/Fachmesse FESPO in Zürich teilnehmen. Rothenburg wird als Unteranschliesser am Stand der DZT(Deutsche Zentrale für Tourismus) zusammen mit der Stadt Coburg vertreten sein.",
+          "Die FESPO Zürich ist die größte Reisemesse der deutschsprachigen Schweiz. Erwartete Besucherzahl: ca. 65.000 (Fachbesucher: 100). 2011 lag die Schweiz im innereuropäischen Vergleich der Übernachtungen in Rothenburg ob der Tauber auf Platz 3 (hinter den Niederlanden und Italien). Diese Position soll weiter gestärkt werden."
+        ],
+        "costs": [
+          "Die Kosten belaufen sich voraussichtlich auf 3.000 € Anschließerkosten und ca. 1.200 € Reisekosten.",
+          "Gesamtkosten: ca. 4.200 €"
+        ],
+        "decision": [
+          "Der Stadtrat genehmigt die Teilnahme des RTS an der FESPO Zürich."
+        ]
+      }
+    },
+    {
+      "number": "8",
+      "title": "Leitbild Tourismus",
+      "reference": "VL-359/2012",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Rothenburg Tourismus Service",
+        "background": [
+          "In der Sitzung des Stadtentwicklungs- und Wirtschaftsausschusses vom 6.02.2012 wurde eine 25köpfige Arbeitsgruppe beauftragt, ein Leitbild „Tourismus“ für Rothenburg o. d. Tauber zu erarbeiten. In drei Sitzungen am 6.06.2012, 1.10.2012 und 13.11.2012 wurde seitens der Arbeitsgruppe nachstehende Fassung des Leitbilds Tourismus mehrheitlich verabschiedet.",
+          "Mitglieder der Arbeitsgruppe „Leitbild Tourismus“ waren lt. Beschluss des Stadtentwicklungs- und Wirtschaftsausschuss vom 6.02.2012:",
+          "Stadträte: Stadträtin Gertraud Reingruber , CSU Stadtrat Dr. Wolfgang Scheurer, CSU Stadtrat Bernhard Benz, SPD Stadtrat Dr. Dr. Günther Strobl, SPD Stadtrat Harald Wohlfahrt, SPD Stadträtin Brigitte Klingler, FRV Stadträtin Jutta Striffler, FRV Stadträtin Edith Hümmer, Bündnis 90/Die Grünen Stadtrat Hermann Schönborn, UR",
+          "Vertreter Verbände und Vereinigungen: Manfred Meinold, Vors. HoGa Rothenburg o.d.T. Bernd Teutscher, stellv.Vors. HoGa Rothenburg o.d.T. Dr. Karl-Heinz Schneider, Vors. Verkehrsverein e.V., Vorstandsmitglied HoGa Rothenburg o.d.T. Dieter Gallus, Vors. HoGa Landkreis Annika Keller, Kulturreferentin Impuls Quartiersbüro Erich Landgraf, Vors. Kulturforum e.V. Daniel Weber, Verein Rothenburger Gästeführer e.V. Harald Krasser, Vors. Historisches Festspiel / historische Vereinigungen Sabine Käß, 1. Vorsitzende Stadtmarketingverein e.V. Peter Schaumann, Vors. Einzelhandelsverband Dr. Oliver Gußmann, Gästepfarrer, ev. Kirchengemeinde St. Jakob Dr. Helmut Möhring, Ltg. Reichsstadtmuseum Albert Thürauf, Winzer „Die Glocke“ / Weinkultur Christian Mittermeier, Michelin-Stern-Gastronomie",
+          "Vertreter RTS: Jörg Christöphler, Leiter Johann Kempter, stellv. Leiter"
+        ],
+        "costs": [],
+        "decision": [
+          "Der Stadtrat beschließt das von der Arbeitsgruppe am 13.11.2012 erarbeitete Leitbild Tourismus."
+        ]
+      }
+    },
+    {
+      "number": "9",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "10",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

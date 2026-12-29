@@ -405,7 +405,17 @@
       "number": "21",
       "title": "Sondergebiet Nord - Neubau von Ver- und Entsorgungsleitungen. Erd und Kanalbauarbeiten",
       "reference": "MI-19/2011",
-      "proposal": null
+      "proposal": {
+        "kind": "Dringlichkeitsentscheidung",
+        "department": "Tiefbau-Technik",
+        "background": [
+          "Von den vom Stadtbauamt im Rahmen einer beschränkten Ausschreibung zur Angebotsabgabe aufgeforderten Firmen haben sich 6 an der Submission beteiligt. Nach Wertung der eingereichten Angebote wird vorgeschlagen, der Fa. Steinbrenner, Wiesenbach, den Auftrag zu erteilen. Auftragsgrundlage ist das Angebot vom 15.04.2011 mit einer Angebotsendsumme von 45.784,30 € abzügl. 3 % Nachlass ohne Bedingung. Der Anteil der Stadtwerke Rothenburg o.d.Tbr. GmbH für die Erdarbeiten zum Neubau der Versorgungsleitungen beträgt ca. 14.000,00 €. Somit ergibt sich für die Stadt eine Auftragssumme von 32.049,01 € abzügl. 3 % Nachlass o.B. = 31.087,54 €. Die Summe beinhaltet zwei Kanalanschlussleitungen von der Dieselstraße bis zu den Baugrundstücken. Nach dem Entwurf des Städtebaulichen Vertrages hat der Erschließungsträger die Kosten einer Anschlussleitung zu übernehmen. Die Straßenbauarbeiten wurden bereits im Auftrag des Erschließungsträgers begonnen. Vor Fertigstellung der Arbeiten im Staatsstraßenbereich sind die Schmutzwasserkanalhausanschlüsse herzustellen. Herr Oberbürgermeister Hartl hat deshalb am 11.05.2011 eine Dringlichkeitsentscheidung gem. Art. 37 Abs. 3 GO getroffen."
+        ],
+        "costs": [
+          "Mittel stehen bei der Haushaltsstelle 1.7033.9535 - Kanal Sondergebiet Nord - zur Verfügung."
+        ],
+        "decision": []
+      }
     },
     {
       "number": "22",
