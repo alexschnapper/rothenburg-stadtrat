@@ -208,6 +208,7 @@ versioniert. Fehlt sie, bleibt der Terminbereich ausgeblendet.
 ```json
 {
   "updatedAt": "2026-12-28T03:17:00.000Z",
+  "previousCouncil": "2026-12-17T18:00:00.000Z",
   "meetings": [
     {
       "id": "2027012788",
@@ -224,6 +225,9 @@ versioniert. Fehlt sie, bleibt der Terminbereich ausgeblendet.
 
 `type` ist `council` für den Stadtrat und sonst `other`. Zeiten stehen in UTC,
 die Anzeige rechnet sie in `Europe/Berlin` um. `agendaUrl` kann `null` sein.
+
+`previousCouncil` ist der Beginn der letzten Stadtratssitzung oder `null`. Damit
+erkennt die Seite, ob die Tagesordnung zur letzten Sitzung gehört.
 
 ## agenda.json
 

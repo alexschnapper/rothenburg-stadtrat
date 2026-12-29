@@ -3,11 +3,41 @@
  * die Datumshelfer aus meetings.js.
  */
 
-// Vergleicht nur Kalendertage: 0 = heute, negativ = vergangen.
-function daysUntilAgenda(agenda, now) {
-  const [year, month, day] = agenda.meeting.date.split("-").map(Number);
+/*
+ * "today", "last" und "next" gelten nur, wenn der Sitzungskalender es
+ * bestätigt. Sonst nennen "past" und "future" nur das Datum. Verglichen
+ * werden Kalendertage.
+ */
+function agendaState(agenda, calendar, now) {
+  const [year, month, dayOfMonth] = agenda.meeting.date.split("-").map(Number);
+  const day = Date.UTC(year, month - 1, dayOfMonth) / 86_400_000;
+  const today = meetingDayNumber(now);
+  const meetings = Array.isArray(calendar?.meetings) ? calendar.meetings : [];
+  const councilDays = [
+    calendar?.previousCouncil,
+    ...meetings
+      .filter(({ type }) => type === "council")
+      .map(({ start }) => start)
+  ]
+    .filter(Boolean)
+    .map((start) => meetingDayNumber(new Date(start)));
 
-  return Date.UTC(year, month - 1, day) / 86_400_000 - meetingDayNumber(now);
+  if (day === today) {
+    // Ohne Kalender zählt das Datum. Fehlt der Termin, fällt er wohl aus.
+    return councilDays.length === 0 || councilDays.includes(day)
+      ? "today"
+      : "future";
+  }
+
+  if (day < today) {
+    return day === Math.max(...councilDays.filter((other) => other < today))
+      ? "last"
+      : "past";
+  }
+
+  return day === Math.min(...councilDays.filter((other) => other >= today))
+    ? "next"
+    : "future";
 }
 
 function agendaElement(name, className, text) {
@@ -93,38 +123,47 @@ function createAgendaItem(item) {
   return element;
 }
 
-function agendaTexts(days) {
-  if (days < 0) {
-    return {
-      title: uiText("agenda.pastTitle", "Letzte Sitzung: Tagesordnung"),
-      link: uiText("agenda.pastLink", "Tagesordnung der letzten Sitzung lesen"),
-      notice: uiText(
-        "agenda.pastNotice",
-        "Die Beschlussvorschläge stammen aus der Zeit vor der Sitzung. Wie der Stadtrat entschieden hat, steht hier nicht."
-      )
-    };
-  }
+function agendaTexts(state, date) {
+  const withDate = (text) => text.replace("{date}", date);
+  const isPast = state === "last" || state === "past";
+  const titles = {
+    today: uiText("agenda.todayTitle", "Heute im Stadtrat: Tagesordnung"),
+    last: uiText("agenda.pastTitle", "Letzte Sitzung: Tagesordnung"),
+    next: uiText("agenda.nextTitle", "Nächste Sitzung: Tagesordnung")
+  };
+  const links = {
+    today: uiText("agenda.nextLink", "Tagesordnung hier lesen"),
+    last: uiText("agenda.pastLink", "Tagesordnung der letzten Sitzung lesen"),
+    next: uiText("agenda.nextLink", "Tagesordnung hier lesen")
+  };
 
   return {
     title:
-      days === 0
-        ? uiText("agenda.todayTitle", "Heute im Stadtrat: Tagesordnung")
-        : uiText("agenda.nextTitle", "Nächste Sitzung: Tagesordnung"),
-    link: uiText("agenda.nextLink", "Tagesordnung hier lesen"),
-    notice: uiText(
-      "agenda.nextNotice",
-      "Die Beschlussvorschläge stammen von der Verwaltung. Der Stadtrat kann anders entscheiden."
-    )
+      titles[state] ??
+      withDate(uiText("agenda.datedTitle", "Tagesordnung vom {date}")),
+    link:
+      links[state] ??
+      withDate(uiText("agenda.datedLink", "Tagesordnung vom {date} lesen")),
+    notice: isPast
+      ? uiText(
+          "agenda.pastNotice",
+          "Die Beschlussvorschläge stammen aus der Zeit vor der Sitzung. Wie der Stadtrat entschieden hat, steht hier nicht."
+        )
+      : uiText(
+          "agenda.nextNotice",
+          "Die Beschlussvorschläge stammen von der Verwaltung. Der Stadtrat kann anders entscheiden."
+        )
   };
 }
 
-function updateAgendaState(agenda, now = new Date()) {
-  const days = daysUntilAgenda(agenda, now);
-  const { title, link, notice } = agendaTexts(days);
+function updateAgendaState(agenda, calendar, now = new Date()) {
+  const state = agendaState(agenda, calendar, now);
+  const date = agenda.meeting.date.split("-").reverse().join(".");
+  const { title, link, notice } = agendaTexts(state, date);
 
   document
     .getElementById("agenda")
-    .classList.toggle("agenda-today", days === 0);
+    .classList.toggle("agenda-today", state === "today");
 
   // setMeetingText() schreibt nur bei Änderungen.
   setMeetingText("agendaTitle", title);
@@ -132,7 +171,7 @@ function updateAgendaState(agenda, now = new Date()) {
   setMeetingText("agendaLink", link);
 }
 
-function setupAgenda(agenda) {
+function setupAgenda(agenda, calendar) {
   if (!agenda?.items?.length || !agenda.meeting?.date) {
     return;
   }
@@ -163,7 +202,7 @@ function setupAgenda(agenda) {
   );
   setMeetingLink("agendaSource", agenda.sourceUrl);
 
-  const update = () => updateAgendaState(agenda);
+  const update = () => updateAgendaState(agenda, calendar);
 
   update();
   document.getElementById("agenda").hidden = false;

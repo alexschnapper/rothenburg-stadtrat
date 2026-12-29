@@ -1442,7 +1442,7 @@ async function init() {
     applyUiTexts(uiTexts);
     applyProjectMetadata(projectMetadata, buildInfo);
     setupMeetings(meetings);
-    setupAgenda(agenda);
+    setupAgenda(agenda, meetings);
 
     const factions = withMembers(
       factionData,

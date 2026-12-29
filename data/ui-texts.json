@@ -22,6 +22,8 @@
     "pastTitle": "Letzte Sitzung: Tagesordnung",
     "todayTitle": "Heute im Stadtrat: Tagesordnung",
     "nextTitle": "Nächste Sitzung: Tagesordnung",
+    "datedTitle": "Tagesordnung vom {date}",
+    "datedLink": "Tagesordnung vom {date} lesen",
     "pastLink": "Tagesordnung der letzten Sitzung lesen",
     "nextLink": "Tagesordnung hier lesen",
     "pastNotice": "Die Beschlussvorschläge stammen aus der Zeit vor der Sitzung. Wie der Stadtrat entschieden hat, steht hier nicht.",

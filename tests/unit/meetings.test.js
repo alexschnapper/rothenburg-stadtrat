@@ -36,6 +36,7 @@ describe("Sitzungskalender", () => {
   test("übernimmt alle Angaben einer Sitzung", () => {
     expect(createMeetings(calendar(council), NOW)).toEqual({
       updatedAt: "2027-01-10T12:00:00.000Z",
+      previousCouncil: null,
       meetings: [
         {
           id: "1",
@@ -72,6 +73,28 @@ describe("Sitzungskalender", () => {
       ["2", "other"],
       ["1", "council"]
     ]);
+  });
+
+  test("merkt sich nur die letzte stattgefundene Stadtratssitzung", () => {
+    const past = (UID, day, SUMMARY = "Stadtrat") => ({
+      ...council,
+      UID,
+      SUMMARY,
+      DTSTART: `${day}T180000Z`,
+      DTEND: `${day}T210000Z`
+    });
+    const { previousCouncil } = createMeetings(
+      calendar(
+        council,
+        past("b", "20261217"),
+        past("a", "20261126"),
+        past("c", "20270107", "Stadtrat - abgesagt"),
+        past("d", "20270108", "Ausschuss für Kultur")
+      ),
+      NOW
+    );
+
+    expect(previousCouncil).toBe("2026-12-17T18:00:00.000Z");
   });
 
   test("setzt umbrochene Zeilen zusammen", () => {
