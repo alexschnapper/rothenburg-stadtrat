@@ -53,7 +53,7 @@ jobs:
         env:
           FALLBACK_URL: >-
             ${{ github.event_name != 'schedule' &&
-            'https://alexschnapper.github.io/rothenburg-stadtrat-sitzplan/data/meetings.json'
+            'https://alexschnapper.github.io/rothenburg-stadtrat/data/meetings.json'
             || '' }}
         run: >-
           node scripts/update-meetings.mjs

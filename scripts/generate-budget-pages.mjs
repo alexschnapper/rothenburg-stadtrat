@@ -264,7 +264,7 @@ ${pager}
     <div class="footer-links">
       <a href="../barrierefreiheit.html">Barrierefreiheit</a>
 
-      <a href="https://github.com/alexschnapper/rothenburg-stadtrat-sitzplan">
+      <a href="https://github.com/alexschnapper/rothenburg-stadtrat">
         Projekt auf GitHub
       </a>
     </div>
