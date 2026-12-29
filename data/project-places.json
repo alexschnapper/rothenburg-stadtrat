@@ -1,0 +1,612 @@
+{
+  "source": "OpenStreetMap",
+  "license": "ODbL 1.0",
+  "asOf": "2026-12-29",
+  "places": [
+    {
+      "id": "himmelweiher",
+      "name": "Baugebiet Am Himmelweiher",
+      "lat": 49.38569,
+      "lon": 10.19533,
+      "note": "Mitte des geplanten Baugebiets",
+      "osm": [
+        "way/1018268687"
+      ]
+    },
+    {
+      "id": "reichsstadthalle",
+      "name": "Reichsstadthalle",
+      "lat": 49.37099,
+      "lon": 10.17908,
+      "note": "",
+      "osm": [
+        "way/250948550"
+      ]
+    },
+    {
+      "id": "mittelschule",
+      "name": "Valentin-Ickelsamer-Mittelschule",
+      "lat": 49.36502,
+      "lon": 10.18926,
+      "note": "",
+      "osm": [
+        "way/25055365"
+      ]
+    },
+    {
+      "id": "roedertor",
+      "name": "Rödertor",
+      "lat": 49.37687,
+      "lon": 10.18399,
+      "note": "",
+      "osm": [
+        "way/195577498"
+      ]
+    },
+    {
+      "id": "grundschule",
+      "name": "Toppler-Grundschule",
+      "lat": 49.37426,
+      "lon": 10.18278,
+      "note": "",
+      "osm": [
+        "way/299016108"
+      ]
+    },
+    {
+      "id": "gewerbegebiet-suedwest",
+      "name": "Gewerbegebiet Südwest",
+      "lat": 49.36861,
+      "lon": 10.19041,
+      "note": "Mitte der Wilhelm-Staudacher-Straße, das Becken kann woanders im Gebiet liegen",
+      "osm": [
+        "way/363914314",
+        "way/363914325",
+        "way/363914327",
+        "way/1263456364",
+        "way/1263456365",
+        "way/1263456366",
+        "way/1263463772",
+        "way/1263463822",
+        "way/1263463823",
+        "way/1263463824",
+        "way/1263463825",
+        "way/1263463826",
+        "way/1263463827",
+        "way/1263463857",
+        "way/1263463858",
+        "way/1263463859"
+      ]
+    },
+    {
+      "id": "bauhof",
+      "name": "Städtischer Bauhof",
+      "lat": 49.3672,
+      "lon": 10.19661,
+      "note": "",
+      "osm": [
+        "way/155151719"
+      ]
+    },
+    {
+      "id": "wolffstrasse",
+      "name": "Wolffstraße",
+      "lat": 49.37998,
+      "lon": 10.19242,
+      "note": "Mitte der Straße",
+      "osm": [
+        "way/25093484",
+        "way/137998469",
+        "way/137998470",
+        "way/626446479",
+        "way/1118398743"
+      ]
+    },
+    {
+      "id": "rothenburgmuseum",
+      "name": "RothenburgMuseum",
+      "lat": 49.37842,
+      "lon": 10.17623,
+      "note": "",
+      "osm": [
+        "node/14172624364"
+      ]
+    },
+    {
+      "id": "georgengasse-markt-kirchplatz",
+      "name": "Georgengasse, Markt und Kirchplatz",
+      "lat": 49.37795,
+      "lon": 10.17851,
+      "note": "Mitte der drei Straßen",
+      "osm": [
+        "way/23448895",
+        "way/25018977",
+        "way/25019001",
+        "way/25019004",
+        "way/31507762",
+        "way/139711827",
+        "way/139711828",
+        "way/143914858",
+        "way/666874498",
+        "way/1134551744",
+        "way/1145559366",
+        "way/1145559367",
+        "way/1303359538",
+        "way/1303359539",
+        "way/1341002707",
+        "way/1341427663",
+        "way/1341427664",
+        "way/1341427665",
+        "way/1341427668",
+        "way/1341427669",
+        "way/1341427670",
+        "way/1341427671",
+        "way/1341760969",
+        "way/1341760970",
+        "way/1341760977",
+        "way/1341760988"
+      ]
+    },
+    {
+      "id": "bruecke-noerdlinger-strasse",
+      "name": "Geh- und Radwegbrücke Nördlinger Straße",
+      "lat": 49.36526,
+      "lon": 10.18714,
+      "note": "Lage der bisherigen Brücke, sie wird ersetzt",
+      "osm": [
+        "way/25211626"
+      ]
+    },
+    {
+      "id": "kreuzung-bahnhofstrasse",
+      "name": "Kreuzung Bahnhofstraße und Obere Bahnhofstraße",
+      "lat": 49.377,
+      "lon": 10.19037,
+      "note": "",
+      "osm": [
+        "way/24702782",
+        "way/137998438",
+        "way/237498624"
+      ]
+    },
+    {
+      "id": "thomas-zweiffel-strasse",
+      "name": "Thomas-Zweiffel-Straße",
+      "lat": 49.3792,
+      "lon": 10.18989,
+      "note": "Mitte der Straße",
+      "osm": [
+        "way/25093479",
+        "way/1278745564"
+      ]
+    },
+    {
+      "id": "nuschweg",
+      "name": "Nuschweg",
+      "lat": 49.38045,
+      "lon": 10.17495,
+      "note": "Mitte der Straße",
+      "osm": [
+        "way/24703140",
+        "way/42440947"
+      ]
+    },
+    {
+      "id": "spitalgasse",
+      "name": "Spitalgasse",
+      "lat": 49.37253,
+      "lon": 10.18045,
+      "note": "Mitte der Straße",
+      "osm": [
+        "way/31511173",
+        "way/31673167",
+        "way/166194022",
+        "way/199842138",
+        "way/303634429",
+        "way/304670809",
+        "way/329121378",
+        "way/769807718",
+        "way/1118398197",
+        "way/1124362570"
+      ]
+    },
+    {
+      "id": "vorbachstrasse",
+      "name": "Vorbachstraße",
+      "lat": 49.37902,
+      "lon": 10.16044,
+      "note": "Mitte der Straße",
+      "osm": [
+        "way/32490176",
+        "way/34993986",
+        "way/37062147",
+        "way/43199217"
+      ]
+    },
+    {
+      "id": "jugendzentrum",
+      "name": "Jugendzentrum",
+      "lat": 49.37834,
+      "lon": 10.17795,
+      "note": "",
+      "osm": [
+        "node/2062700043"
+      ]
+    },
+    {
+      "id": "friedhof",
+      "name": "Städtische Friedhöfe",
+      "lat": 49.37429,
+      "lon": 10.18734,
+      "note": "zwischen Altem und Neuem Friedhof, der Haushaltsplan nennt keinen von beiden",
+      "osm": [
+        "way/25026814",
+        "way/25026816",
+        "way/25069565"
+      ]
+    },
+    {
+      "id": "kreuzung-bettenfeld-schnepfendorf",
+      "name": "Kreuzung nach Bettenfeld und Schnepfendorf",
+      "lat": 49.35587,
+      "lon": 10.12856,
+      "note": "",
+      "osm": [
+        "way/145172771",
+        "way/25301150"
+      ]
+    },
+    {
+      "id": "stadtbuecherei",
+      "name": "Stadtbücherei",
+      "lat": 49.37854,
+      "lon": 10.17735,
+      "note": "",
+      "osm": [
+        "node/14166834010"
+      ]
+    },
+    {
+      "id": "stadtarchiv",
+      "name": "Stadtarchiv",
+      "lat": 49.37719,
+      "lon": 10.1811,
+      "note": "",
+      "osm": [
+        "node/14178284918"
+      ]
+    },
+    {
+      "id": "campus",
+      "name": "Campus Rothenburg",
+      "lat": 49.37865,
+      "lon": 10.18569,
+      "note": "",
+      "osm": [
+        "way/25069551"
+      ]
+    },
+    {
+      "id": "musikschule",
+      "name": "Musikschule",
+      "lat": 49.37841,
+      "lon": 10.17829,
+      "note": "",
+      "osm": [
+        "node/2062700044"
+      ]
+    },
+    {
+      "id": "mehrzweckhalle",
+      "name": "Mehrzweckhalle",
+      "lat": 49.37258,
+      "lon": 10.18225,
+      "note": "",
+      "osm": [
+        "way/479475285"
+      ]
+    },
+    {
+      "id": "klingentor",
+      "name": "Klingentor",
+      "lat": 49.38023,
+      "lon": 10.17644,
+      "note": "am Tor, die Brücke liegt in der Nähe",
+      "osm": [
+        "way/27511592"
+      ]
+    },
+    {
+      "id": "bauschuttdeponie",
+      "name": "Bauschuttdeponie An der Gothsteige",
+      "lat": 49.38127,
+      "lon": 10.16027,
+      "note": "",
+      "osm": [
+        "way/777988779"
+      ]
+    },
+    {
+      "id": "kinderhort",
+      "name": "Kinderhort Topplerweg",
+      "lat": 49.37452,
+      "lon": 10.18391,
+      "note": "",
+      "osm": [
+        "way/200957588"
+      ]
+    },
+    {
+      "id": "spitalhof",
+      "name": "Spitalhof",
+      "lat": 49.37126,
+      "lon": 10.17978,
+      "note": "Mitte der Straße",
+      "osm": [
+        "way/24325337",
+        "way/199842145",
+        "way/199842154",
+        "way/297456402",
+        "way/303634430",
+        "way/1137902528"
+      ]
+    },
+    {
+      "id": "burggarten",
+      "name": "Burggarten",
+      "lat": 49.37596,
+      "lon": 10.17325,
+      "note": "",
+      "osm": [
+        "way/143914853"
+      ]
+    },
+    {
+      "id": "riviera",
+      "name": "Riviera",
+      "lat": 49.37438,
+      "lon": 10.17875,
+      "note": "Mitte des Wegs",
+      "osm": [
+        "way/25089823",
+        "way/32262941",
+        "way/32490428",
+        "way/32490461",
+        "way/37062135",
+        "way/143914882",
+        "way/143914896",
+        "way/144206719",
+        "way/144210376",
+        "way/144221308",
+        "way/144221314",
+        "way/144221315",
+        "way/144221319",
+        "way/144545418",
+        "way/194619028",
+        "way/265665981",
+        "way/316495943",
+        "way/329121385",
+        "way/666685734",
+        "way/1118397707",
+        "way/1294593027"
+      ]
+    },
+    {
+      "id": "feuerkessel",
+      "name": "Feuerkessel",
+      "lat": 49.3772,
+      "lon": 10.17827,
+      "note": "Mitte der Straße",
+      "osm": [
+        "way/25018979"
+      ]
+    },
+    {
+      "id": "topplerweg",
+      "name": "Topplerweg",
+      "lat": 49.37499,
+      "lon": 10.18371,
+      "note": "Mitte der Straße",
+      "osm": [
+        "way/24390178",
+        "way/115718598",
+        "way/459125027",
+        "way/459125028",
+        "way/459125029",
+        "way/459125030",
+        "way/1118398321",
+        "way/1272817960"
+      ]
+    },
+    {
+      "id": "industriestrasse",
+      "name": "Industriestraße",
+      "lat": 49.37774,
+      "lon": 10.19523,
+      "note": "Mitte der Straße",
+      "osm": [
+        "way/25093505"
+      ]
+    },
+    {
+      "id": "erbsengaesschen",
+      "name": "Erbsengäßchen",
+      "lat": 49.37657,
+      "lon": 10.18228,
+      "note": "Mitte der Straße",
+      "osm": [
+        "way/24249273",
+        "way/1219843523"
+      ]
+    },
+    {
+      "id": "kreuzung-ansbacher-strasse",
+      "name": "Kreuzung Ansbacher Straße und Schlachthofstraße",
+      "lat": 49.37536,
+      "lon": 10.19132,
+      "note": "",
+      "osm": [
+        "way/144222755",
+        "way/315103154",
+        "way/363313687"
+      ]
+    },
+    {
+      "id": "wertstoffhof",
+      "name": "Wertstoffhof",
+      "lat": 49.38075,
+      "lon": 10.16142,
+      "note": "",
+      "osm": [
+        "node/12306752686"
+      ]
+    },
+    {
+      "id": "schrannenscheune",
+      "name": "Schrannenscheune",
+      "lat": 49.3791,
+      "lon": 10.17921,
+      "note": "",
+      "osm": [
+        "way/195525542"
+      ]
+    }
+  ],
+  "projects": {
+    "2027": {
+      "2110": [
+        "grundschule"
+      ],
+      "2130": [
+        "mittelschule"
+      ],
+      "3100": [
+        "campus"
+      ],
+      "3101": [
+        "stadtarchiv"
+      ],
+      "3210": [
+        "rothenburgmuseum"
+      ],
+      "3330": [
+        "musikschule"
+      ],
+      "3521": [
+        "stadtbuecherei"
+      ],
+      "4602": [
+        "jugendzentrum"
+      ],
+      "4642": [
+        "kinderhort"
+      ],
+      "4647": [
+        "himmelweiher"
+      ],
+      "6301": [
+        "spitalhof"
+      ],
+      "6304": [
+        "bruecke-noerdlinger-strasse"
+      ],
+      "6306": [
+        "wolffstrasse"
+      ],
+      "6316": [
+        "burggarten",
+        "riviera"
+      ],
+      "6321": [
+        "feuerkessel"
+      ],
+      "6324": [
+        "topplerweg"
+      ],
+      "6340": [
+        "himmelweiher"
+      ],
+      "6349": [
+        "industriestrasse"
+      ],
+      "6350": [
+        "roedertor"
+      ],
+      "6352": [
+        "georgengasse-markt-kirchplatz"
+      ],
+      "6358": [
+        "vorbachstrasse"
+      ],
+      "6360": [
+        "erbsengaesschen"
+      ],
+      "6363": [
+        "kreuzung-bettenfeld-schnepfendorf"
+      ],
+      "6364": [
+        "kreuzung-bahnhofstrasse"
+      ],
+      "6366": [
+        "klingentor"
+      ],
+      "6367": [
+        "thomas-zweiffel-strasse"
+      ],
+      "7003": [
+        "nuschweg"
+      ],
+      "7004": [
+        "grundschule"
+      ],
+      "7006": [
+        "wolffstrasse"
+      ],
+      "7007": [
+        "spitalgasse"
+      ],
+      "7009": [
+        "feuerkessel"
+      ],
+      "7040": [
+        "himmelweiher"
+      ],
+      "7045": [
+        "gewerbegebiet-suedwest"
+      ],
+      "7052": [
+        "georgengasse-markt-kirchplatz"
+      ],
+      "7055": [
+        "erbsengaesschen"
+      ],
+      "7065": [
+        "kreuzung-ansbacher-strasse"
+      ],
+      "7067": [
+        "thomas-zweiffel-strasse"
+      ],
+      "7209": [
+        "bauschuttdeponie"
+      ],
+      "7280": [
+        "wertstoffhof"
+      ],
+      "7500": [
+        "friedhof"
+      ],
+      "7620": [
+        "mehrzweckhalle"
+      ],
+      "7621": [
+        "reichsstadthalle"
+      ],
+      "7622": [
+        "schrannenscheune"
+      ],
+      "7711": [
+        "bauhof"
+      ]
+    }
+  }
+}

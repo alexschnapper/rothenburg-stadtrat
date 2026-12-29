@@ -157,6 +157,10 @@
   border-radius: 0 4px 4px 0;
 }
 
+.budget-map-link {
+  margin: 16px 0 0;
+}
+
 .budget-pager {
   display: flex;
   flex-wrap: wrap;

@@ -65,7 +65,8 @@ const fileNames = {
   pastMeetings: "past-meetings.json",
   budget: "budget.json",
   investments: "investments.json",
-  facilities: "facilities.json"
+  facilities: "facilities.json",
+  projectPlaces: "project-places.json"
 };
 
 const placeholderNames = ["test", "name ergänzen"];
@@ -498,6 +499,71 @@ function validateInvestments({ documents }, budget) {
   return errors;
 }
 
+// Umgriff der Stadt mit ihren Ortsteilen: Süden, Westen, Norden, Osten
+const CITY_BOUNDS = [49.3, 10.05, 49.45, 10.27];
+
+function validateProjectPlaces({ places, projects }, { documents }) {
+  const errors = [];
+  const check = (isValid, message) => {
+    if (!isValid) {
+      errors.push(`project-places.json: ${message}`);
+    }
+  };
+  const [south, west, north, east] = CITY_BOUNDS;
+  const ids = places.map(({ id }) => id);
+  const used = new Set();
+
+  for (const id of findDuplicates(ids)) {
+    check(false, `${id} ist mehrfach vorhanden`);
+  }
+
+  for (const { id, name, lat, lon, note, osm } of places) {
+    check(isText(id) && isText(name) && isString(note), `${id} ist unvollständig`);
+    // Noch nicht ermittelte Orte haben weder Koordinaten noch Quelle.
+    check(
+      lat === null
+        ? lon === null && osm?.length === 0
+        : lat > south && lat < north && lon > west && lon < east,
+      `${id}: Koordinaten liegen nicht in Rothenburg`
+    );
+    check(
+      Array.isArray(osm) &&
+        (lat === null || osm.length > 0) &&
+        osm.every((source) => /^(node|way|relation)\/\d+$/.test(source)),
+      `${id}: Quelle in OpenStreetMap fehlt`
+    );
+  }
+
+  for (const [year, assignments] of Object.entries(projects)) {
+    const document = documents.find((entry) => entry.year === Number(year));
+
+    check(document, `Haushalt ${year} fehlt`);
+
+    for (const [projectId, placeIds] of Object.entries(assignments)) {
+      check(
+        document?.projects.some(({ id }) => id === projectId),
+        `${year}: Vorhaben ${projectId} gibt es nicht`
+      );
+      check(
+        Array.isArray(placeIds) &&
+          placeIds.length > 0 &&
+          placeIds.every((id) => ids.includes(id)),
+        `${year}: ${projectId}: unbekannter Ort`
+      );
+
+      for (const id of placeIds ?? []) {
+        used.add(id);
+      }
+    }
+  }
+
+  for (const id of ids) {
+    check(used.has(id), `${id} gehört zu keinem Vorhaben`);
+  }
+
+  return errors;
+}
+
 /**
  * Prüft die von der Anwendung geladenen Daten.
  * Fehler machen die Daten ungültig, Warnungen nennen offene Angaben.
@@ -511,7 +577,8 @@ export function validateData(data) {
     ...validatePastMeetings(data.pastMeetings),
     ...validateBudget(data.budget),
     ...validateInvestments(data.investments, data.budget),
-    ...validateFacilities(data.facilities, data.budget)
+    ...validateFacilities(data.facilities, data.budget),
+    ...validateProjectPlaces(data.projectPlaces, data.investments)
   ];
   const warnings = [];
 

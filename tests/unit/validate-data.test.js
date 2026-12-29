@@ -178,6 +178,26 @@ describe("Datenprüfung", () => {
       "Fraktionen ohne sichtbaren Bereich",
       (data) => { data.room.factionAreas.pop(); },
       "Bereich für Fraktion spd fehlt"
+    ],
+    [
+      "Orte außerhalb der Stadt",
+      (data) => { data.projectPlaces.places[0].lat = 48; },
+      "Koordinaten liegen nicht in Rothenburg"
+    ],
+    [
+      "Orte ohne Quelle",
+      (data) => { data.projectPlaces.places[0].osm = []; },
+      "Quelle in OpenStreetMap fehlt"
+    ],
+    [
+      "unbekannte Vorhaben und Orte",
+      (data) => { data.projectPlaces.projects["2027"]["9999"] = ["nirgendwo"]; },
+      "Vorhaben 9999 gibt es nicht"
+    ],
+    [
+      "Orte ohne Vorhaben",
+      (data) => { delete data.projectPlaces.projects["2027"]["7621"]; },
+      "reichsstadthalle gehört zu keinem Vorhaben"
     ]
   ])("meldet %s", (_description, change, message) => {
     expect(errorsAfter(change).join("\n")).toContain(message);
