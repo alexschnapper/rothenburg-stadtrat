@@ -7,6 +7,8 @@ Die Versionsnummern folgen [Semantic Versioning](https://semver.org/lang/de/).
 
 ## [Unreleased]
 
+## [0.6.0] - 2026-12-29
+
 ### Added
 
 - 43 Tagesordnungen aus 2014 und 2015: 28 vom Stadtrat, 15 von Ausschüssen, mit Schlagwörtern und Fraktionsanträgen
