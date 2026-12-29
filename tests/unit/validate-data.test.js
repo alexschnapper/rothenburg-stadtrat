@@ -200,6 +200,11 @@ describe("Datenprüfung", () => {
       "2011: 2011-03-17, Punkt 99 gibt es nicht"
     ],
     [
+      "ältere Haushalte ohne Verabschiedung",
+      (data) => { data.budgetHistory.years[0].adopted = null; },
+      "2011: Plan und Verabschiedung gehören zusammen"
+    ],
+    [
       "ältere Haushalte mit Lücke",
       (data) => { data.budgetHistory.years.splice(2, 1); },
       "2014: Jahre sind nicht lückenlos sortiert"

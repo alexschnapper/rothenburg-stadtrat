@@ -100,19 +100,26 @@ test.describe("Haushaltsseite", () => {
     await open(page);
 
     const section = page.getByRole("region", { name: /^Ältere Haushalte/ });
-    await expect(section).toContainText("Für 2017 und 2018 fehlen Unterlagen");
+    await expect(section).toContainText("noch nicht eingepflegt");
     await expect(section.locator(".chart-block")).toHaveCount(2);
     await expect(section.locator(".chart-readout").first()).toHaveText(
       "2015: Plan 32,38\u00a0Mio.\u00a0€ · Ergebnis 31,29\u00a0Mio.\u00a0€"
     );
+    await section.locator(".chart-group").nth(6).click();
+    await expect(section.locator(".chart-readout").first()).toHaveText(
+      "2017: Plan noch nicht eingepflegt · Ergebnis noch nicht eingepflegt"
+    );
 
     await section.locator(".budget-values > summary").nth(1).click();
     await expect(section.getByRole("row", { name: /^2016/ })).toContainText(
-      "nicht bekannt"
+      "fehlt noch"
     );
 
     const decisions = section.locator("#budgetHistoryDecisions > li");
-    await expect(decisions).toHaveCount(6);
+    await expect(decisions).toHaveCount(8);
+    await expect(decisions.last()).toHaveText(
+      "Haushalt 2018: noch nicht eingepflegt."
+    );
     await decisions
       .filter({ hasText: "Haushalt 2014" })
       .getByRole("link", { name: "geändert am 22.05.2014" })

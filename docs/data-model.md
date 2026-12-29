@@ -365,9 +365,12 @@ Haushaltsplänen. Die Datei ist versioniert.
 
 ## budget-history.json
 
-Haushalte 2011 bis 2016, von Hand aus den Sitzungsunterlagen übernommen. Sie
-stehen getrennt von `budget.json`, weil 2017 und 2018 fehlen und es keine
-Aufteilung nach Aufgabenbereichen gibt.
+Haushalte vor 2019, von Hand aus den Sitzungsunterlagen übernommen. Sie stehen
+getrennt von `budget.json`, weil es keine Aufteilung nach Aufgabenbereichen gibt.
+
+2017 und 2018 sind noch nicht eingepflegt: Dort sind `plan`, `tradeTaxRate`,
+`adopted`, `result` und `debt` `null`, und die Seite zeigt Platzhalter. Eingetragene
+Zahlen erscheinen von selbst, nur der Hinweis in `haushalt.html` ist anzupassen.
 
 | Feld | Beschreibung |
 |---|---|

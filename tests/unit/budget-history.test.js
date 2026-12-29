@@ -18,7 +18,7 @@ function textOf({ meeting, item }) {
 // Der Nachtrag 2013 und die Ergebnisse ab 2012 stehen nur in PDF-Anlagen.
 test("Planzahlen stehen in den Beschlussvorlagen", () => {
   for (const { year, plan, tradeTaxRate, adopted, changes } of years) {
-    if (year === 2013) {
+    if (year === 2013 || !plan) {
       continue;
     }
 
@@ -43,7 +43,7 @@ test("das Ergebnis 2011 steht im Sachverhalt der Jahresrechnung", () => {
 
 test("die Summen entsprechen den Gesamthaushalten der Jahresrechnungen", () => {
   const totals = years
-    .filter(({ result }) => result)
+    .filter(({ year }) => year <= 2015)
     .map(({ plan, result }) => [
       plan.operating + plan.capital,
       Math.round(result.operating + result.capital)

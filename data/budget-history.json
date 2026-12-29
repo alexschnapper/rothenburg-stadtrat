@@ -142,6 +142,24 @@
       "changes": [],
       "result": null,
       "debt": null
+    },
+    {
+      "year": 2017,
+      "plan": null,
+      "tradeTaxRate": null,
+      "adopted": null,
+      "changes": [],
+      "result": null,
+      "debt": null
+    },
+    {
+      "year": 2018,
+      "plan": null,
+      "tradeTaxRate": null,
+      "adopted": null,
+      "changes": [],
+      "result": null,
+      "debt": null
     }
   ]
 }

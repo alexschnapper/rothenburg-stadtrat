@@ -208,11 +208,9 @@ function validateBudgetHistory({ years }, agendas, budget) {
 
   years.forEach((entry, index) => {
     const { year, plan, result, debt, tradeTaxRate, adopted, changes } = entry;
+    // Noch nicht eingepflegte Jahre haben null statt Zahlen.
     const amounts = [
-      plan.operating,
-      plan.capital,
-      plan.loans,
-      tradeTaxRate,
+      ...(plan ? [plan.operating, plan.capital, plan.loans, tradeTaxRate] : []),
       ...(result ? [result.operating, result.capital] : []),
       ...(debt === null ? [] : [debt])
     ];
@@ -223,6 +221,10 @@ function validateBudgetHistory({ years }, agendas, budget) {
 
     if (budget.entries.some((current) => current.year === year)) {
       errors.push(`${file}: ${year} steht schon in budget.json`);
+    }
+
+    if (Boolean(plan) !== Boolean(adopted)) {
+      errors.push(`${file}: ${year}: Plan und Verabschiedung gehören zusammen`);
     }
 
     if (!amounts.every(isAmount)) {
