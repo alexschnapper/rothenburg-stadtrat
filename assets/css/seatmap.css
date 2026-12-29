@@ -1199,6 +1199,11 @@ dl div[hidden] {
   margin: 0;
 }
 
+.footer-notice {
+  max-width: 760px;
+  line-height: 1.5;
+}
+
 .build-information {
   display: flex;
   flex-wrap: wrap;

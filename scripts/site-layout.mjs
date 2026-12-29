@@ -59,8 +59,9 @@ export function createFooter({ page = null, prefix = "" }) {
     page === "barrierefreiheit.html" ? ' aria-current="page"' : "";
 
   return `  <footer class="site-footer">
-    <div>
+    <div class="footer-notice">
       <p>${site.independence}</p>
+      <p>${site.disclaimer}</p>
       <p class="build-information">
         <span>${footer.versionLabel}</span>
         <span id="appVersion">v${version}</span>
