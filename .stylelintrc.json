@@ -5,6 +5,10 @@
     "color-function-alias-notation": null,
     "color-function-notation": null,
     "color-hex-length": null,
+    "declaration-property-value-disallowed-list": [
+      { "/^(color|border.*)$/": ["/#[0-9a-f]{3,8}/i"] },
+      { "message": "Farbe als Variable aus tokens.css angeben, siehe docs/design.md" }
+    ],
     "media-feature-range-notation": null,
     "no-descending-specificity": null,
     "selector-id-pattern": null

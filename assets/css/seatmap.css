@@ -1,15 +1,3 @@
-:root {
-  --paper: #f5f1e9;
-  --surface: #ffffff;
-  --ink: #24211e;
-  --muted: #6c6861;
-  --line: #ded7ca;
-  --wood: #9c653d;
-  --wood-light: #bf8557;
-  --focus: #005fcc;
-  --focus-dark: #00264d;
-}
-
 * {
   box-sizing: border-box;
 }
@@ -49,7 +37,7 @@ a {
   z-index: 1;
   padding: 12px 18px;
   font-weight: 750;
-  color: #ffffff;
+  color: var(--on-dark);
   background: var(--ink);
   border-radius: 0 0 12px 12px;
   transform: translateY(-110%);
@@ -126,7 +114,7 @@ main:focus {
   letter-spacing: 0.13em;
   font-size: 0.78rem;
   font-weight: 800;
-  color: #7c5a1a;
+  color: var(--eyebrow);
 }
 
 h1 {
@@ -152,7 +140,7 @@ h1 {
   background: var(--surface);
   border: 1px solid var(--line);
   border-left: 6px solid var(--wood);
-  border-radius: 18px;
+  border-radius: var(--radius-lg);
 }
 
 .next-meeting [hidden],
@@ -174,15 +162,15 @@ h1 {
 
 .next-meeting h2 {
   margin: 0;
-  font-size: 1.25rem;
+  font-size: var(--text-xl);
 }
 
 .next-meeting-countdown {
   padding: 0.25rem 0.8rem;
   font-weight: 800;
-  color: #ffffff;
+  color: var(--on-dark);
   background: var(--ink);
-  border-radius: 999px;
+  border-radius: var(--radius-pill);
 }
 
 .next-meeting-date {
@@ -193,7 +181,7 @@ h1 {
 .next-meeting-link {
   display: inline-block;
   padding: 10px 0;
-  color: #004a9f;
+  color: var(--link);
 }
 
 .next-meeting-earlier {
@@ -203,7 +191,7 @@ h1 {
 
 .next-meeting-updated {
   margin-top: 6px;
-  font-size: 0.875rem;
+  font-size: var(--text-sm);
   color: var(--muted);
 }
 
@@ -211,7 +199,7 @@ h1 {
   overflow: hidden;
   background: rgba(255, 255, 255, 0.92);
   border: 1px solid rgba(90, 70, 48, 0.12);
-  border-radius: 28px;
+  border-radius: var(--radius-xl);
   box-shadow: 0 24px 70px rgba(70, 52, 31, 0.12);
 }
 
@@ -236,7 +224,7 @@ h1 {
 .secondary-button,
 .primary-button {
   padding: 0.72rem 1rem;
-  border-radius: 999px;
+  border-radius: var(--radius-pill);
   font-weight: 750;
 }
 
@@ -247,7 +235,7 @@ h1 {
 }
 
 .secondary-button:hover {
-  background: #f2eee7;
+  background: var(--surface-hover);
 }
 
 .layout {
@@ -259,7 +247,7 @@ h1 {
   min-width: 0;
   overflow: hidden;
   padding: 20px;
-  background: linear-gradient(#f8f5ef, #eee7dc);
+  background: linear-gradient(var(--surface-soft), #eee7dc);
 }
 
 .load-error {
@@ -269,7 +257,7 @@ h1 {
   background: var(--surface);
   border: 1px solid var(--line);
   border-left: 6px solid var(--wood);
-  border-radius: 12px;
+  border-radius: var(--radius-md);
 }
 
 #seatmap {
@@ -446,13 +434,13 @@ h1 {
   font-size: 12px;
   font-weight: 850;
   letter-spacing: 0.14em;
-  fill: #6c6861;
+  fill: var(--muted);
 }
 
 .monitor-default-title {
   font-size: 23px;
   font-weight: 850;
-  fill: #24211e;
+  fill: var(--ink);
 }
 
 .monitor-default-description {
@@ -497,13 +485,13 @@ h1 {
   font-weight: 800;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  fill: #6c6861;
+  fill: var(--muted);
 }
 
 .monitor-detail-name {
   font-size: 22px;
   font-weight: 850;
-  fill: #24211e;
+  fill: var(--ink);
 }
 
 .monitor-detail-office {
@@ -514,12 +502,12 @@ h1 {
 
 .monitor-detail-roles {
   font-size: 13px;
-  fill: #6c6861;
+  fill: var(--muted);
 }
 
 .monitor-detail-hint {
   font-size: 11px;
-  fill: #6c6861;
+  fill: var(--muted);
 }
 
 /* Fraktionen: Name und Mitgliederzahl als Primärinformation */
@@ -595,13 +583,13 @@ h1 {
 
 .faction-area-selection circle {
   fill: #ffffff;
-  stroke: #24211e;
+  stroke: var(--ink);
   stroke-width: 2;
 }
 
 .faction-area-selection path {
   fill: none;
-  stroke: #24211e;
+  stroke: var(--ink);
   stroke-linecap: round;
   stroke-linejoin: round;
   stroke-width: 3;
@@ -688,7 +676,7 @@ h1 {
 .faction-badge {
   display: inline-flex;
   padding: 0.38rem 0.64rem;
-  border-radius: 999px;
+  border-radius: var(--radius-pill);
   font-size: 0.8rem;
   font-weight: 850;
 }
@@ -762,7 +750,7 @@ dl div[hidden] {
 .primary-button {
   display: inline-block;
   background: var(--ink);
-  color: #ffffff;
+  color: var(--on-dark);
   text-decoration: none;
 }
 
@@ -813,20 +801,20 @@ dl div[hidden] {
   min-height: 44px;
   padding: 8px 14px 8px 10px;
   background: var(--surface);
-  border: 2px solid #8a8378;
-  border-radius: 12px;
+  border: 2px solid var(--control-line);
+  border-radius: var(--radius-md);
   color: var(--ink);
-  font-size: 1rem;
+  font-size: var(--text-base);
   text-align: left;
   cursor: pointer;
 }
 
 .legend-button:hover {
-  background: #f2eee7;
+  background: var(--surface-hover);
 }
 
 .legend-button[aria-pressed="true"] {
-  background: #f2eee7;
+  background: var(--surface-hover);
   border-color: var(--ink);
   box-shadow: inset 0 0 0 1px var(--ink);
 }
@@ -866,7 +854,7 @@ dl div[hidden] {
   line-height: 1.55;
   background: var(--surface);
   border: 1px solid var(--line);
-  border-radius: 18px;
+  border-radius: var(--radius-lg);
 }
 
 .agenda[hidden],
@@ -938,8 +926,8 @@ dl div[hidden] {
 .agenda-tags a {
   display: inline-block;
   padding: 2px 10px;
-  font-size: 0.875rem;
-  color: #004a9f;
+  font-size: var(--text-sm);
+  color: var(--link);
   background: var(--paper);
   border: 1px solid var(--line);
   border-radius: 6px;
@@ -950,7 +938,7 @@ dl div[hidden] {
 }
 
 .agenda-projects a {
-  color: #004a9f;
+  color: var(--link);
 }
 
 .agenda-projects a:focus-visible,
@@ -1013,15 +1001,15 @@ dl div[hidden] {
 
 .agenda-decision {
   padding: 10px 14px;
-  background: #f2eee7;
+  background: var(--surface-hover);
   border-left: 4px solid var(--wood);
 }
 
 .agenda-resolution {
   padding: 10px 14px;
-  background: #fff;
+  background: var(--surface);
   border: 2px solid var(--ink);
-  border-radius: 10px;
+  border-radius: var(--radius-sm);
 }
 
 .agenda .agenda-vote {
@@ -1040,12 +1028,12 @@ dl div[hidden] {
 .agenda .agenda-source {
   margin-left: 2.9rem;
   padding-bottom: 14px;
-  font-size: 0.875rem;
+  font-size: var(--text-sm);
   color: var(--muted);
 }
 
 .agenda-updated {
-  font-size: 0.875rem;
+  font-size: var(--text-sm);
   color: var(--muted);
 }
 
@@ -1071,7 +1059,7 @@ dl div[hidden] {
   cursor: pointer;
   background: var(--surface);
   border: 1px solid var(--muted);
-  border-radius: 999px;
+  border-radius: var(--radius-pill);
 }
 
 .archive-tab:hover,
@@ -1092,13 +1080,13 @@ dl div[hidden] {
 }
 
 .archive-tab-count {
-  font-size: 0.875rem;
+  font-size: var(--text-sm);
 }
 
 /* Eckiger als die Jahre darunter: Hier lassen sich mehrere verbinden. */
 .archive-chip {
   padding: 8px 14px;
-  border-radius: 10px;
+  border-radius: var(--radius-sm);
 }
 
 /* Der Haken zeigt die Auswahl auch ohne Farbe. */
@@ -1131,7 +1119,7 @@ dl div[hidden] {
   color: var(--ink);
   background: var(--surface);
   border: 1px solid var(--muted);
-  border-radius: 10px;
+  border-radius: var(--radius-sm);
 }
 
 .search-field input:focus-visible,
@@ -1148,10 +1136,10 @@ dl div[hidden] {
 .committee-tag {
   display: inline-block;
   padding: 0 10px;
-  font-size: 0.875rem;
+  font-size: var(--text-sm);
   background: var(--paper);
   border: 1px solid var(--muted);
-  border-radius: 999px;
+  border-radius: var(--radius-pill);
 }
 
 .committee-council {
@@ -1223,13 +1211,13 @@ dl div[hidden] {
   height: 44px;
   padding: 0;
   font: inherit;
-  font-size: 1.5rem;
+  font-size: var(--text-2xl);
   line-height: 1;
   color: var(--ink);
   cursor: pointer;
   background: none;
   border: 0;
-  border-radius: 10px;
+  border-radius: var(--radius-sm);
 }
 
 .search-button {
@@ -1241,7 +1229,7 @@ dl div[hidden] {
   cursor: pointer;
   background: var(--ink);
   border: 1px solid var(--ink);
-  border-radius: 10px;
+  border-radius: var(--radius-sm);
 }
 
 .search-status {
@@ -1257,7 +1245,7 @@ dl div[hidden] {
 .search-result a {
   overflow-wrap: anywhere;
   font-weight: 750;
-  color: #004a9f;
+  color: var(--link);
   text-underline-offset: 3px;
 }
 
@@ -1283,7 +1271,7 @@ dl div[hidden] {
 
 .search mark {
   color: inherit;
-  background: #ffe9a8;
+  background: var(--highlight);
 }
 
 .archive-track {
@@ -1292,7 +1280,7 @@ dl div[hidden] {
   overflow: hidden;
   background: var(--paper);
   border: 1px solid var(--muted);
-  border-radius: 999px;
+  border-radius: var(--radius-pill);
 }
 
 .archive-bar {
@@ -1325,7 +1313,7 @@ dl div[hidden] {
 
 .topic a {
   font-weight: 750;
-  color: #004a9f;
+  color: var(--link);
   text-underline-offset: 3px;
 }
 
@@ -1433,7 +1421,7 @@ dl div[hidden] {
 }
 
 .archive-item a {
-  color: #004a9f;
+  color: var(--link);
   text-underline-offset: 0.2em;
 }
 
@@ -1469,7 +1457,7 @@ dl div[hidden] {
   line-height: 1.55;
   background: var(--surface);
   border: 1px solid var(--line);
-  border-radius: 18px;
+  border-radius: var(--radius-lg);
 }
 
 /* Der Link füllt die ganze Karte. */
@@ -1485,14 +1473,14 @@ dl div[hidden] {
 }
 
 .overview-card a {
-  color: #004a9f;
+  color: var(--link);
   text-underline-offset: 0.2em;
 }
 
 .overview-card a::after {
   position: absolute;
   inset: 0;
-  border-radius: 18px;
+  border-radius: var(--radius-lg);
   content: "";
 }
 
@@ -1507,7 +1495,7 @@ dl div[hidden] {
 }
 
 .overview-card .overview-main {
-  font-size: 1.75rem;
+  font-size: var(--text-3xl);
   font-weight: 800;
   line-height: 1.25;
 }
@@ -1521,7 +1509,7 @@ dl div[hidden] {
 }
 
 .overview-card h3 {
-  font-size: 1.25rem;
+  font-size: var(--text-xl);
 }
 
 /* Liegt über dem Link, der die ganze Karte füllt. */
@@ -1555,7 +1543,7 @@ dl div[hidden] {
 .overview-factions li {
   padding: 2px 10px;
   font-weight: 750;
-  border-radius: 999px;
+  border-radius: var(--radius-pill);
 }
 
 .overview-card:hover {
@@ -1584,7 +1572,7 @@ dl div[hidden] {
 
 .explanation h2 {
   margin-top: 0;
-  font-size: 1rem;
+  font-size: var(--text-base);
 }
 
 .explanation p {
@@ -1662,14 +1650,14 @@ dl div[hidden] {
 }
 
 .text-page a {
-  color: #004a9f;
+  color: var(--link);
   text-underline-offset: 0.2em;
 }
 
 kbd {
   padding: 0.1em 0.4em;
   background: var(--surface);
-  border: 1px solid #8a8378;
+  border: 1px solid var(--control-line);
   border-radius: 5px;
   font: inherit;
   font-size: 0.9em;
@@ -1895,7 +1883,7 @@ code {
   }
 
   .lead {
-    font-size: 1rem;
+    font-size: var(--text-base);
     line-height: 1.55;
   }
 
@@ -1906,11 +1894,11 @@ code {
   }
 
   .next-meeting-date {
-    font-size: 1rem;
+    font-size: var(--text-base);
   }
 
   .next-meeting-earlier {
-    font-size: 0.9375rem;
+    font-size: var(--text-md);
   }
 
   .seatmap-card {
@@ -2039,7 +2027,7 @@ code {
   /* So passen zwei Gremien nebeneinander. */
   .archive-chip {
     padding: 8px 9px;
-    font-size: 0.9375rem;
+    font-size: var(--text-md);
   }
 
   .agenda .agenda-source {

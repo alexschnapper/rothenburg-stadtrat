@@ -373,6 +373,10 @@ export function createYearPage(budget, year) {
 
   <link
     rel="stylesheet"
+    href="../assets/css/tokens.css"
+  >
+  <link
+    rel="stylesheet"
     href="../assets/css/seatmap.css"
   >
   <link

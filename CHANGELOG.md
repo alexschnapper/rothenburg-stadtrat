@@ -32,6 +32,7 @@ Die Versionsnummern folgen [Semantic Versioning](https://semver.org/lang/de/).
 - Fraktionen stehen überall in derselben Reihenfolge, nach Zahl der Sitze: auch in der Legende des Sitzplans und im Suchfilter „Antrag von“
 - Der Kalender der Stadt wird nur noch montags und freitags abgefragt, nicht mehr täglich und bei jeder Veröffentlichung
 - Übersicht und Fußzeile laden zum Stöbern ein und erklären, wie die Inhalte entstehen: heruntergeladen, eingelesen und aufbereitet, mit möglichen Lücken
+- Farben, Schriftgrößen und Rundungen kommen aus einer gemeinsamen Datei, das Aussehen bleibt gleich
 - einheitliche Seitentitel („Haushalt – Stadtrat Rothenburg“) und neue Beschreibungen für Suchmaschinen
 - vergangene Sitzungen stehen auf der Seite „Sitzungen“ direkt unter der Suche
 - alle Seiten sind gleich breit und beginnen links an derselben Kante; die Seiten zum Haushalt und zur Barrierefreiheit waren eingerückt
