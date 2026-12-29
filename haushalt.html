@@ -218,6 +218,39 @@
         <div id="budgetComparison" class="budget-charts"></div>
       </section>
 
+      <!-- Füllt assets/js/budget-history.js aus data/budget-history.json -->
+      <section
+        id="budgetHistory"
+        class="budget-card"
+        aria-labelledby="historyTitle"
+        hidden
+      >
+        <h2 id="historyTitle">Ältere Haushalte: 2011 bis 2016</h2>
+        <p>
+          Die Zahlen stammen aus den Haushaltssatzungen und Jahresrechnungen
+          in den Sitzungsunterlagen des Stadtrats. Der Plan ist der zuletzt
+          geänderte Stand. Das Ergebnis kann Geld enthalten, das erst später
+          ausgegeben wird (<a href="#termsTitle">Haushaltsreste</a>).
+        </p>
+        <p>
+          <strong>Für 2017 und 2018 fehlen Unterlagen.</strong> Deshalb stehen
+          diese Jahre getrennt von der Entwicklung seit 2019. Eine Aufteilung
+          nach Aufgaben gibt es für die Zeit vor 2019 hier nicht.
+        </p>
+        <div id="budgetHistoryCharts" class="budget-charts"></div>
+
+        <h3>Kredite, Schulden und Gewerbesteuer</h3>
+        <p>
+          Der Hebesatz bestimmt, wie viel Gewerbesteuer Betriebe zahlen. Er
+          stieg 2012 von 340 auf 380&nbsp;Prozent. Geplante Kredite nahm die
+          Stadt nicht immer oder erst später auf.
+        </p>
+        <div id="budgetHistoryDetails"></div>
+
+        <h3>Beschlüsse des Stadtrats</h3>
+        <ul id="budgetHistoryDecisions" class="budget-notes"></ul>
+      </section>
+
       <section class="budget-card" aria-labelledby="termsTitle">
         <h2 id="termsTitle">Begriffe</h2>
         <dl class="budget-terms">
@@ -275,6 +308,11 @@
           </li>
           <li>
             Die Beträge sind nicht um die Inflation bereinigt.
+          </li>
+          <li>
+            Zahlen vor 2019 stammen aus Sitzungsunterlagen, nicht aus den
+            Haushaltsplänen. Schulden sind dort die tatsächlich aufgenommenen
+            Kredite, ohne genehmigte und noch nicht genutzte.
           </li>
           <li>
             Die Gesamtsummen enthalten Beträge, die zwischen Teilen der
@@ -343,6 +381,10 @@
   ></script>
   <script
     src="assets/js/budget-plan-result.js"
+    defer
+  ></script>
+  <script
+    src="assets/js/budget-history.js"
     defer
   ></script>
   <script

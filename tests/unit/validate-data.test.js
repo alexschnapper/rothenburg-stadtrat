@@ -195,6 +195,16 @@ describe("Datenprüfung", () => {
       "Bereich für Fraktion spd fehlt"
     ],
     [
+      "ältere Haushalte ohne Sitzung",
+      (data) => { data.budgetHistory.years[0].adopted.item = "99"; },
+      "2011: 2011-03-17, Punkt 99 gibt es nicht"
+    ],
+    [
+      "ältere Haushalte mit Lücke",
+      (data) => { data.budgetHistory.years.splice(2, 1); },
+      "2014: Jahre sind nicht lückenlos sortiert"
+    ],
+    [
       "Orte außerhalb der Stadt",
       (data) => { data.projectPlaces.places[0].lat = 48; },
       "Koordinaten liegen nicht in Rothenburg"

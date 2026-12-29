@@ -65,6 +65,7 @@ const fileNames = {
   projectLinks: "project-links.json",
   pastMeetings: "past-meetings.json",
   budget: "budget.json",
+  budgetHistory: "budget-history.json",
   investments: "investments.json",
   facilities: "facilities.json",
   projectPlaces: "project-places.json"
@@ -159,6 +160,45 @@ function validateAgendaTags(tags, agendas) {
 
 // Nennt der Titel einen Fraktionsantrag, darf der Eintrag nicht fehlen.
 const MOTION_TITLE = /Antr(ag|äge)\b.*Fraktion/;
+
+// Ältere Haushalte: jede Zahl braucht eine Sitzung als Quelle.
+function validateBudgetHistory({ years }, agendas, budget) {
+  const file = "budget-history.json";
+  const errors = [];
+  const isAmount = (value) => Number.isFinite(value) && value >= 0;
+
+  years.forEach((entry, index) => {
+    const { year, plan, result, debt, tradeTaxRate, adopted, changes } = entry;
+    const amounts = [
+      plan.operating,
+      plan.capital,
+      plan.loans,
+      tradeTaxRate,
+      ...(result ? [result.operating, result.capital] : []),
+      ...(debt === null ? [] : [debt])
+    ];
+
+    if (index > 0 && year !== years[index - 1].year + 1) {
+      errors.push(`${file}: ${year}: Jahre sind nicht lückenlos sortiert`);
+    }
+
+    if (budget.entries.some((current) => current.year === year)) {
+      errors.push(`${file}: ${year} steht schon in budget.json`);
+    }
+
+    if (!amounts.every(isAmount)) {
+      errors.push(`${file}: ${year}: ungültiger Betrag`);
+    }
+
+    for (const { meeting, item } of [adopted, ...changes, result].filter(Boolean)) {
+      if (!agendas[meeting]?.items.some(({ number }) => number === item)) {
+        errors.push(`${file}: ${year}: ${meeting}, Punkt ${item} gibt es nicht`);
+      }
+    }
+  });
+
+  return errors;
+}
 
 function validateFactionMotions(motions, agendas, factions) {
   const errors = [];
@@ -649,6 +689,7 @@ export function validateData(data) {
     ...validateAgendaTags(data.agendaTags, data.agendas),
     ...validateResolutions(data.resolutions, data.resolutionIndex, data.agendas),
     ...validateFactionMotions(data.factionMotions, data.agendas, data.factions),
+    ...validateBudgetHistory(data.budgetHistory, data.agendas, data.budget),
     ...validateProjectLinks(data.projectLinks, data.agendas, data.investments),
     ...validatePastMeetings(data.pastMeetings),
     ...validateBudget(data.budget),
