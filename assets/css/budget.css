@@ -1,7 +1,6 @@
 /* Haushaltsseite, ergänzt seatmap.css */
 
 .budget-page {
-  max-width: 1080px;
   line-height: 1.55;
 }
 
@@ -510,7 +509,9 @@
 
 .budget-charts {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr));
+
+  /* Höchstens zwei nebeneinander, sonst stoßen die Jahreszahlen zusammen. */
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 430px), 1fr));
   gap: 24px 36px;
 }
 
@@ -726,7 +727,7 @@
 
 @media (max-width: 600px) {
   .budget-page {
-    width: calc(100% - 24px);
+    width: calc(100% - 36px);
   }
 
   .budget-page .intro {

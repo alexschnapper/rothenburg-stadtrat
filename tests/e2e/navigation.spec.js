@@ -80,6 +80,41 @@ test.describe("Navigation", () => {
     await expect(footer).toContainText("Build 42 · Stand 04.08.2026");
   });
 
+  test("Inhalt und Fußzeile beginnen auf jeder Seite an derselben Kante", async ({
+    page
+  }) => {
+    for (const width of [320, 390, 768, 844, 1200, 1600]) {
+      await page.setViewportSize({ width, height: 700 });
+
+      for (const path of PAGES) {
+        await page.goto(path);
+
+        const { header, heading, footer } = await page.evaluate(() => {
+          const left = (selector) => {
+            const range = document.createRange();
+
+            range.selectNodeContents(document.querySelector(selector));
+
+            return Math.round(range.getBoundingClientRect().left);
+          };
+
+          return {
+            header: left(".site-header ul"),
+            heading: left("main h1"),
+            footer: left(".site-footer p")
+          };
+        });
+
+        expect(heading, `${path} bei ${width} Pixeln`).toBe(footer);
+
+        // Auf Smartphones füllt die Navigation die ganze Breite.
+        if (width > 600) {
+          expect(heading, `${path} bei ${width} Pixeln`).toBe(header);
+        }
+      }
+    }
+  });
+
   for (const width of [320, 390, 768, 844, 1280]) {
     test(`passt auf ${width} Pixel Breite`, async ({ page }) => {
       await page.setViewportSize({ width, height: 700 });
