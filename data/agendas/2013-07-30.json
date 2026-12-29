@@ -1,0 +1,64 @@
+{
+  "meeting": {
+    "committee": "council",
+    "date": "2013-07-30",
+    "time": "18:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2013-07-29",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Neubau einer Kindertagesstätte, Herterichweg, Wirtschaftlichkeitsuntersuchung, Festlegung des Investitionsmodells",
+      "reference": "VL-252/2013",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Von der Fa. VBD (Beratungsgesellschaft für Behörden, München) wurde eine Wirtschaftlichkeitsuntersuchung (WU) für den Bau und den Betrieb einer Kindertagesstätte durchgeführt. Die verschiedenen Realisierungsvarianten und das Ergebnis der WU werden durch Herrn Dr. Eckart Reicherter und den Geschäftsführer, Herrn Hartmut Fischer, in der Sitzung vorgestellt.",
+          "Geprüft wurden 3 mögliche Realisierungsvarianten:",
+          "a) Konventionell durch die Stadt als Bauherr b) ÖPP-Inhabermodell c) Investorenmodell.",
+          "Derzeit prüft die Verwaltung zusammen mit der Regierung noch die Fördermöglichkeiten nach dem Finanzausgleichsgesetz (FAG) für den Bereich der Gruppen der über 3-jährigen und nach dem Sonderfinanzierungsprogramm \"Kinderbetreuungsfinanzierung 2008-2014\" für die Krippengruppen. Das Ergebnis wird in der Sitzung bekannt gegeben."
+        ],
+        "costs": [
+          "Die geschätzten Kosten liegen je nach Variante zwischen 2,5 und 3,0 Mio. EUR abzüglich der möglichen Förderung. Für die weitere Begleitung des Ausschreibungsverfahrens ist die Inanspruchnahme der VBD vorgesehen (siehe hierzu VL-179/2013)."
+        ],
+        "decision": [
+          "Der Stadtrat stimmt der Realisierung der Kindertagesstätte am Herterichweg im Rahmen des Investorenmodells zu. Die Verwaltung wird beauftragt, das Ausschreibungsverfahren in Zusammenarbeit mit der VBD München vorzunehmen."
+        ]
+      }
+    },
+    {
+      "number": "2",
+      "title": "Zuschuss für WC-Umbau in der Kinderkrippe Alter Stadtgraben",
+      "reference": "VL-254/2013",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Die Evang.-Luth. Kirchengemeinde St. Jakob, als Träger der Kinderkrippe Alter Stadtgraben, beabsichtigt die WC-Anlage der 2006 eingerichteten Kinderkrippe umzubauen. Insbesondere sollen kleinere Kindertoiletten eingebaut und die vorhandenen Waschbecken durch eine Waschrinne ersetzt werden. Seitens der Kindergartenaufsicht des Landkreises Ansbach wird der Umbau befürwortet.",
+          "Zu den veranschlagten Umbaukosten von 8.475 € beantragt der Träger einen städtischen Zuschuss. Aus Sicht der Verwaltung sollten die darin vorgesehenen Kostenanteile für begleitende Maßnahmen, Baureinigung und das Architektenhonorar in Höhe von 1.700 € nicht bezuschusst werden. Für die verbleibenden Kosten von 6.750 € wird vorgeschlagen einen städtischen Zuschuss in Höhe von 25% (~ 1.690 €) zu gewähren."
+        ],
+        "costs": [
+          "Haushaltsmittel hierfür sind bei der HhSt. 0.4641.7060 in 2013 nicht eingeplant. Die überplanmäßige Ausgabe in Höhe von 1.690 € kann durch Einsparung bei der HhSt. 0.4641.7064 (Zuschuss für Praktikantinnen) gedeckt werden."
+        ],
+        "decision": [
+          "Der Stadtrat gewährt der Evang.-Luth. Kirchengemeinde St. Jakob, zu den Kosten für den Umbau des Sanitärbereiches der Kinderkrippe im Alten Stadtgraben einen Zuschuss in Höhe von 1.690 EUR."
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "4",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

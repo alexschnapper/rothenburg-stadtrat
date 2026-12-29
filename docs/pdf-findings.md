@@ -1,7 +1,7 @@
 # Erkenntnisse beim Auslesen der Sitzungspakete
 
-Stand: 29.12.2026. Grundlage sind 17 öffentliche Sitzungspakete des Stadtrats:
-13 aus den Jahren 2011 und 2012 und vier aus den Jahren 2025 und 2026.
+Stand: 29.12.2026. Grundlage sind öffentliche Sitzungspakete des Stadtrats
+und seiner Ausschüsse aus den Jahren 2011 bis 2013, 2025 und 2026.
 
 Die Notizen helfen beim nächsten Import. Der zweite Teil enthält Tipps, wie
 solche PDFs noch leichter nutzbar wären. Sie sind als Anregung gemeint, nicht als
@@ -23,6 +23,9 @@ Kritik: Die Pakete sind öffentlich, zum größten Teil durchsuchbar und seit
 | Manche Anlagen sind eingescannt, einzelne Seiten enthalten keinen Text | nicht oder nur fehlerhaft lesbar | Anlagen werden nicht übernommen |
 | Vorlagen enthalten vereinzelt Namen und Anschriften | sollen hier nicht erneut erscheinen | `--remove-name` und `--remove-address` |
 | Seltene Vorlagen heißen anders, etwa „Dringlichkeitsentscheidung“ | Text hing am vorherigen Punkt oder fehlte | alles außer „Anlage“ gilt als neue Vorlage |
+| Die Tagesordnung wurde nach dem Export der Vorlagen umnummeriert (November und Dezember 2013) | Vorlage und Punkt passten nicht zusammen, der Text fehlte | dann zählt die Vorlagennummer, wenn sie nur einmal vorkommt |
+| Bei langen Titeln steht „1. Ergänzung“ erst in einer Folgezeile | Zusatz landete im Titel, der Text fehlte | Zusatz kommt zur Vorlagennummer |
+| „Sondersitzung“ statt „Sitzung“, Uhrzeit „20.30“ statt „20:30“ | Paket wurde nicht erkannt | beide Schreibweisen gelten |
 | Einzelne Vorlagen stehen in der Tagesordnung, aber nicht im Paket | Punkt erscheint ohne Vorlage | bleibt so, das Original ist maßgeblich |
 
 **Vor dem Übernehmen prüfen**

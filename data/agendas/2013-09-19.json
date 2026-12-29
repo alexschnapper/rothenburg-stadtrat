@@ -1,0 +1,81 @@
+{
+  "meeting": {
+    "committee": "council",
+    "date": "2013-09-19",
+    "time": "20:30",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2013-09-13",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Hotelprojekt Rothenburg ob der Tauber KPB GmbH & Co. KG, Antrag auf Einleitung des Satzungsverfahrens zur Aufstellung des vorhabenbezogenen Bebauungsplans XXVI - Hotelprojekt auf dem ehemaligen Brauhausgelände",
+      "reference": "VL-249/2013",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Verwaltung",
+        "background": [
+          "Die Hotelprojekt Rothenburg ob der Tauber KPB GmbH & Co. KG hat am 16.08.2013 einen Antrag auf Einleitung des Satzungsverfahrens zur Aufstellung des vorhabenbezogenen Bebauungsplans XXVI - Hotelprojekt auf dem ehemaligen Brauhausgelände eingereicht. Hierzu wurden die anliegenden Planunterlagen am 15.07.2013 mit einer Maßnahmenbeschreibung vorab übergeben.",
+          "Geplant ist ein Hotel im baulichen Standard eines Fünf-Sterne-Hotels (nach DEHOGA-Richtlinie 2009). Insoweit wird Bezug auf die vorgelegte Beschreibung genommen.",
+          "Der Geltungsbereich des vorhabenbezogenen Bebauungsplans umfasst die Grundstücke mit den Fl.Nrn. 1081, 1082, 1083, 1669/4 sowie eine Teilfläche der Fl.Nr. 1084/2, allesamt Gemarkung Rothenburg ob der Tauber. Es ist die Ausweisung eines Sondergebietes – Zweckbestimmung Hotel vorgesehen.",
+          "Insoweit wird Bezug auf die beigefügten Planunterlagen genommen.",
+          "Im Flächennutzungsplan ist der betroffene Bereich als gemischte Baufläche ausgewiesen. Der Flächennutzungsplan ist im Parallelverfahren gem. § 8 Abs. 3 BauGB in eine Sonderbaufläche zu ändern."
+        ],
+        "costs": [],
+        "decision": [
+          "Der Stadtrat beschließt, dass gem. § 12 Abs. 2 des BauGB das Bebauungsplanverfahren für den vorhabenbezogenen Bebauungsplan XXVI – Hotelprojekt auf dem ehemaligen Brauhausgelände einzuleiten ist. Grundlage ist der Antrag vom 16.08.2013 sowie der vorgelegte Vorhaben- und Erschließungsplan der Hotelprojekt Rothenburg ob der Tauber KPB GmbH & Co. KG vom 15.07.2013."
+        ]
+      }
+    },
+    {
+      "number": "2",
+      "title": "Zuschuss für die Flag Attack Footballer der Franken Knights e.V.",
+      "reference": "VL-271/2013",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Die jüngsten Footballer der Franken Knights e.V. haben es geschafft, sich für die Teilnahme an der Deutschen Meisterschaft in Hildesheim Ende September vom 28.09./29.09.13 zu qualifizieren. Teilnehmen werden ca. 35 Kinder und 10 Betreuer. Einen Großteil der Kosten für Bustransfer, Unterkunft und Verpflegung übernimmt der Verein. Daneben soll auch ein Unkostenbeitrag von den Eltern erhoben werden. Da ein Teil der Kinder aus sozial schwächeren Familien stammt, die diesen finanziellen Mehraufwand nicht oder nur schwer leisten können, bitten die Franken Knights e.V. um einen städtischen Zuschuss von 500 €.",
+          "Die Verwaltung schlägt vor, dem Antrag stattzugeben."
+        ],
+        "costs": [
+          "Haushaltsmittel sind nicht eingeplant. Zuschuss erfolgt über die HhSt. 0.5500.7090. Deckung der Mehrausgaben durch Mehreinnahmen bei der Grundsteuer A."
+        ],
+        "decision": [
+          "Die Franken Knights e.V. erhalten für die Teilnahme der \"Flag Attack\" Footballer des Vereins an der Deutschen Meisterschaft in Hildesheim einen städtischen Zuschuss von 500 EUR."
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "title": "Fachworkshop TTG Incontri 17.-19.10.2013",
+      "reference": "VL-273/2013",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Rothenburg Tourismus Service",
+        "background": [
+          "Ein Vertreter des Rothenburg Tourismus Service, Frau Doris Gröner (Italienischkenntnisse), soll gemeinsam mit der Firma Käthe Wohlfahrt an der B2B Messe TTG Incontri in Rimini Italien, vom 17.-19.10.2013 teilnehmen. Der Fachworkshop TTG Incontri ist die wichtigste Veranstaltung im B2B Bereich Italiens, mit insgesamt 50.685 Fachbesuchern im Jahr 2012. Die Messe dient der Intensivierung der Kontakte und der Zusammenarbeit mit der italienischen Reisebranche zur Erweiterung des Deutschland-Angebotes der Veranstalter und zur Erweiterung der Kenntnisse bei den Reisevermittlern. Für Rothenburg ob der Tauber ist Italien nach den Niederlanden der zweitstärkste europäische Auslandsmarkt (13.927 ÜN im Jahr 2012)."
+        ],
+        "costs": [
+          "Die Kosten belaufen sich voraussichtlich auf 1.800 € Anschließerkosten am DTZ (Deutsche Zentrale für Tourismus) Stand und ca. 1.000 € Reisekosten. Gesamtkosten ca. 2.800 €"
+        ],
+        "decision": [
+          "Die Dienstreise von Frau Gröner wird genehmigt."
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "5",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

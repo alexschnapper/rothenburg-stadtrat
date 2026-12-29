@@ -4,6 +4,7 @@ import { committeeOf, meetingId } from "../../scripts/committees.mjs";
 test.each([
   ["Stadtrat – 1. Lesung Haushalt", "council"],
   ["Sitzung des Stadtrates", "council"],
+  ["Sondersitzung des Stadtrates", "council"],
   ["Sitzung des Ferienausschusses", "ferien"],
   ["a) Sitzung des Ausschusses für Bau, Umwelt und Klimaschutz sowie", "bau"],
   ["Bau-, Umwelt-, Liegenschafts- und Stadtentwicklungsausschuss", "bau"],
