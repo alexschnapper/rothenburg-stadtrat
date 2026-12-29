@@ -9,7 +9,7 @@ Die Versionsnummern folgen [Semantic Versioning](https://semver.org/lang/de/).
 
 ### Added
 
-- Übersicht als neue Startseite mit Einstieg in Sitzplan, Sitzungen und Haushalt
+- Übersicht als neue Startseite mit Fraktionen, nächster Sitzung und Haushaltssumme
 - eigene Seite für Sitzungen mit nächstem Termin und Tagesordnung
 - gleiche Navigation und Fußzeile auf allen Seiten, dazu ein Sprunglink zum Inhalt
 
