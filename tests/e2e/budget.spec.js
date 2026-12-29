@@ -318,6 +318,43 @@ test.describe("Seiten der Haushaltsjahre", () => {
     await expect(page.locator("#budgetGrants")).toHaveCount(0);
   });
 
+  test("vergleichen die Vorhaben mit dem Entwurf davor", async ({ page }) => {
+    await openYear(page, 2027);
+
+    // Die Gruppen ergeben zusammen die Investitionen beider Entwürfe.
+    const groups = page.locator("#budgetChangeGroups");
+    await expect(groups.getByRole("row", { name: /Alle Vorhaben/ })).toContainText(
+      /12\.593\.030\u00a0€.*11\.910\.760\u00a0€.*\u2212682\.270\u00a0€/
+    );
+    await expect(
+      groups.getByRole("row", { name: /Höherer Betrag/ })
+    ).toContainText("38 Vorhaben");
+
+    const changes = page.locator("#budgetChanges > li");
+    await expect(changes).toHaveCount(10);
+    await expect(changes.first()).toContainText(
+      "\u22121.455.000\u00a0€ · bisher 2.125.000\u00a0€, jetzt 670.000\u00a0€"
+    );
+    await changes.first().locator("summary").focus();
+    await page.keyboard.press("Enter");
+    await expect(
+      changes.first().getByRole("row", { name: /Zusammen/ })
+    ).toContainText(/7\.525\.000.*6\.020\.000/);
+
+    // Gleiche Nummer, aber ein anderes Vorhaben: nicht vergleichen
+    await page.getByText("Alle 55 geänderten Beträge").click();
+    await expect(
+      page.getByRole("table", { name: /^Geänderte Beträge/ })
+    ).not.toContainText("Vorbachstraße");
+    await page.getByText("Gleiche Nummer, anderer Name (5)").click();
+    await expect(
+      page.getByRole("row", { name: /^6358/ })
+    ).toContainText(/Fußgängerampel.*Vorbachstraße/);
+
+    await openYear(page, 2026);
+    await expect(page.locator("#budgetChanges")).toHaveCount(0);
+  });
+
   test("sind über die Übersicht und untereinander erreichbar", async ({
     page
   }) => {

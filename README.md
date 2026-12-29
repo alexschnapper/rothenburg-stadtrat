@@ -81,6 +81,7 @@ fehlt er noch; die Seite weist dann darauf hin.
 - eigene Seiten für die Jahre 2021 bis 2027 mit Entwurf, Plan und Ergebnis, soweit vorhanden
 - dort Aufgabenbereiche, Einrichtungen und größte Investitionen, jeweils mit Verlauf
 - beim Haushalt 2027 Zuschüsse bis 2030 nach Geldgeber und Vorhaben
+- Investitionen 2027 im Vergleich mit der früheren Planung
 
 ![Startseite zum Haushalt mit Karten für jedes Jahr und einem Liniendiagramm zur Entwicklung](docs/images/budget-overview.png)
 

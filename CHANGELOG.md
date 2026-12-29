@@ -13,6 +13,7 @@ Die Versionsnummern folgen [Semantic Versioning](https://semver.org/lang/de/).
 - Haushalt: geplante und tatsächliche Gewerbesteuer von 2020 bis 2025 mit Abweichung in Euro und Prozent
 - Haushalt 2027: Zuschüsse bis 2030 nach Geldgeber und je Vorhaben, neben den Ausgaben desselben Jahres
 - Haushalt: geplante und tatsächliche Investitionen von 2020 bis 2025, auf den Seiten der Jahre mit Ergebnis auch je Vorhaben
+- Haushalt 2027: Vergleich der Investitionen mit der Vorausschau aus dem Entwurf 2026, mit den größten Änderungen und den Vorhaben, die sich nicht vergleichen lassen
 - 43 Tagesordnungen aus 2014 und 2015: 28 vom Stadtrat, 15 von Ausschüssen, mit Schlagwörtern und Fraktionsanträgen
 - 43 Tagesordnungen aus 2025 und 2026: 22 vom Stadtrat, 21 von Ausschüssen; alle Stadtratssitzungen seit Januar 2025 sind damit eingepflegt
 - 15 Tagesordnungen aus 2016: zwölf vom Stadtrat, drei von Ausschüssen

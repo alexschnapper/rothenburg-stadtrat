@@ -448,6 +448,18 @@
   margin-top: 20px;
 }
 
+/* Bisheriger und neuer Betrag eines Vorhabens untereinander */
+.change-bar {
+  height: 12px;
+  min-width: 3px;
+  margin-top: 4px;
+  border-radius: 0 4px 4px 0;
+}
+
+.change-bar.is-empty {
+  visibility: hidden;
+}
+
 #budgetInvestmentsRest,
 #budgetOutlookRest {
   margin: 14px 0 0;
@@ -755,6 +767,7 @@
   .year-card-bar,
   .grant-bar,
   .plan-result-bar,
+  .change-bar,
   .area-bar > span {
     forced-color-adjust: none;
   }

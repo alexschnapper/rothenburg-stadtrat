@@ -447,6 +447,7 @@ function renderBudgetYear(budget, investments, facilities) {
     renderKeyFigures(budget);
     renderOutlook(investments, year);
     renderGrants(investments, year);
+    renderProjectChanges(investments, year);
   }
 }
 
