@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project
 
-Interactive, accessible SVG seating plan for the Rothenburg ob der Tauber city council. It is a static site (vanilla JS, no framework, no bundler, no build step) deployed to GitHub Pages, intended to become reusable for other municipalities.
+Independent, accessible site about the Rothenburg ob der Tauber city council: interactive SVG seating plan, meetings and agenda, and the city budget. It is a static site (vanilla JS, no framework, no bundler, no build step) deployed to GitHub Pages, intended to become reusable for other municipalities.
 
 UI texts, docs, test names, and code comments/error messages are in German. Commit messages are preferably in English.
 

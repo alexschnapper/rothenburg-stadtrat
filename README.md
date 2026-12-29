@@ -1,4 +1,6 @@
-# Interaktiver Sitzplan für kommunale Gremien
+# Stadtrat Rothenburg ob der Tauber
+
+Sitzplan, Sitzungen und Haushalt verständlich dargestellt.
 
 [![Tests](https://github.com/alexschnapper/rothenburg-stadtrat/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/alexschnapper/rothenburg-stadtrat/actions/workflows/tests.yml)
 [![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-online-success)](https://alexschnapper.github.io/rothenburg-stadtrat/)
@@ -6,12 +8,20 @@
 ![Playwright](https://img.shields.io/badge/Tested%20with-Playwright-45ba4b)
 ![Vitest](https://img.shields.io/badge/Unit%20tests-Vitest-6e9f18)
 
-Referenzimplementierung für den Stadtrat Rothenburg ob der Tauber.
-
 > [!NOTE]
-> Dies ist ein Testprojekt in aktiver Entwicklung. Die
-> [Demo auf GitHub Pages](https://alexschnapper.github.io/rothenburg-stadtrat/)
-> zeigt den aktuellen Stand von `main`.
+> Dies ist ein unabhängiges Testprojekt in aktiver Entwicklung und kein Angebot
+> der Stadt. Maßgeblich sind immer die Originale im
+> [Ratsinformationssystem](https://ratsinfo.rothenburg.de/).
+
+## Was die Seite zeigt
+
+| Bereich | Inhalt |
+|---------|--------|
+| [Sitzplan](https://alexschnapper.github.io/rothenburg-stadtrat/) | Fraktionen mit Mitgliedern, Stadtspitze und Verwaltung im Sitzungssaal |
+| [Sitzungen](https://alexschnapper.github.io/rothenburg-stadtrat/#agenda) | nächste Stadtratssitzung mit Countdown, dazu eine lesbare Tagesordnung |
+| [Haushalt](https://alexschnapper.github.io/rothenburg-stadtrat/haushalt.html) | Entwurf 2027, Entwicklung von 2019 bis 2030, Investitionen und Einrichtungen |
+
+Die Demo auf GitHub Pages zeigt den aktuellen Stand von `main`.
 
 ## Dokumentation
 
@@ -28,33 +38,65 @@ Referenzimplementierung für den Stadtrat Rothenburg ob der Tauber.
 
 ## Ziel des Projekts
 
-Viele kommunale Sitzpläne werden ausschließlich als PDF oder Bild oder auch gar nicht veröffentlicht.
+Informationen aus dem Stadtrat sind öffentlich, stecken aber oft in langen
+PDF-Dateien. Dieses Projekt bereitet sie so auf, dass man sie ohne Vorwissen
+versteht, auch auf dem Smartphone und mit Hilfsmitteln.
 
-Dieses Projekt verfolgt das Ziel, eine moderne, interaktive und barrierearme Darstellung zu entwickeln, die langfristig auch für andere Kommunen wiederverwendbar sein kann.
-
-Als Referenz dient der Sitzungssaal des Stadtrats Rothenburg ob der Tauber.
+Rothenburg ob der Tauber ist das erste Beispiel. Langfristig sollen auch andere
+Kommunen die Bausteine nutzen können.
 
 ## Funktionen
 
+### Sitzplan
+
 - interaktiver Plan des Sitzungssaals mit fünf Fraktionsbereichen
-- konfigurierbare Plätze für Stadtspitze, Verwaltung und Gäste
-- Fraktionsdetails mit Name, Mitgliederliste und Link zum Ratsinformationssystem
-- Desktop: Name und Mitgliederzahl im zentralen Monitor, Mitgliederliste im Seitenpanel
-- Tablet und Smartphone: vollständige Details unterhalb des Plans
-- große Knöpfe für Fraktionen und Stadtspitze unter dem Plan als Alternative zu den Flächen im Plan
-- nächste Stadtratssitzung mit Countdown und Link zur Tagesordnung
-- lesbare Tagesordnung mit Beschlussvorschlägen zum Aufklappen
-- Bedienung per Maus, Touch und Tastatur (Enter, Leertaste, Escape)
-- Screenreader-Semantik für Auswahl und Detailaktualisierung
-- automatisierte Tests für Desktop, Android und iPhone, siehe [Tests](#tests)
-- automatische Veröffentlichung über GitHub Actions
+- Mitgliederliste je Fraktion mit Link zum Ratsinformationssystem
+- Plätze für Stadtspitze, Verwaltung und Gäste
+- Auswahl im Plan oder über große Knöpfe darunter
+- Details auf dem Desktop neben dem Plan, auf Tablet und Smartphone darunter
 
 Die Ansicht zeigt Fraktionsbereiche statt einzelner Personensitze. Die
 Mitgliederliste sagt nichts über den genauen Sitzplatz aus.
 
+### Sitzungen
+
+- nächste Stadtratssitzung mit Countdown, täglich aus dem Kalender der Stadt
+- Tagesordnung mit Beschlussvorschlägen, Kosten und Sachverhalt zum Aufklappen
+
+Die Beschlussvorschläge stammen von der Verwaltung. Abstimmungsergebnisse zeigt
+die Seite noch nicht.
+
+### Haushalt
+
+- Überblick mit Eckwerten, Rücklage und Schulden
+- zehn Aufgabenbereiche von 2019 bis 2030
+- eigene Seiten für die Jahre 2021 bis 2027 mit Entwurf, Plan und Ergebnis, soweit vorhanden
+- größte Investitionen und Kosten städtischer Einrichtungen
+- jedes Diagramm auch als Tabelle
+
+### Überall
+
+- Bedienung per Maus, Touch und Tastatur
+- Semantik für Screenreader, siehe
+  [Barrierefreiheit](https://alexschnapper.github.io/rothenburg-stadtrat/barrierefreiheit.html)
+- automatisierte Tests für Desktop, Android und iPhone, siehe [Tests](#tests)
+
+## Datenquellen
+
+| Daten | Quelle | Aktualisierung |
+|-------|--------|----------------|
+| Sitzungstermine | Kalender-Abo der Stadt | automatisch, täglich |
+| Tagesordnung | Sitzungspaket (PDF) | von Hand, siehe [Tagesordnung](#tagesordnung) |
+| Haushalt | Haushaltspläne der Stadt (PDF) | von Hand, siehe [Haushalt importieren](#haushalt-importieren) |
+| Fraktionen und Personen | öffentliche Angaben | von Hand in `data/` |
+
 ## Projektstatus
 
 - **v0.5.0:** Sitzungstermine, Tagesordnung und Haushalt, aktuelle Version
+- **Als Nächstes:** gemeinsame Navigation und Übersichtsseite
+  ([Issue 112](https://github.com/alexschnapper/rothenburg-stadtrat/issues/112)),
+  feste Regeln für Gestaltung, Texte und Code
+  ([Issue 110](https://github.com/alexschnapper/rothenburg-stadtrat/issues/110))
 - **Zurückgestellt:** konfigurierbarer Raum
 
 Den aktuellen Stand zeigen die
@@ -65,7 +107,7 @@ Weitere Ausbaustufen stehen in der [Roadmap](ROADMAP.md), alle Änderungen im
 ## Projektstruktur
 
 ```text
-index.html                  Seite mit SVG-Grundgerüst
+index.html                  Startseite mit Terminen, Sitzplan und Tagesordnung
 haushalt.html               Haushalt der Stadt in Zahlen und Diagrammen
 haushalt/                   Seiten je Haushaltsjahr, automatisch erzeugt
 barrierefreiheit.html       Informationen zur Barrierefreiheit
@@ -85,7 +127,7 @@ data/
 ├── facilities.json         Einrichtungen, aus den Haushaltsplänen erzeugt
 └── ui-texts.json           Texte der Oberfläche
 docs/                       Konzepte und Datenmodell
-scripts/                    Datenprüfung, Sitzungstermine und Buildinformationen
+scripts/                    Importe, Datenprüfung, Seitenerzeugung und lokaler Server
 tests/                      Unit- und Browser-Tests
 ```
 
@@ -97,6 +139,7 @@ Dieses Projekt folgt einigen einfachen Grundsätzen:
 - 🏷️ Release-Version aus `package.json`, Buildinformationen aus GitHub Actions
 - 🧩 Trennung von Daten und Darstellung
 - 🏛️ Raumkonfiguration über `room.json`
+- 📄 Zahlen und Texte aus öffentlichen Originalen, beim Import geprüft
 - 🧪 Automatisierte Tests mit Vitest und Playwright
 - ♿ Fokus auf Barrierefreiheit und Wiederverwendbarkeit
 
@@ -150,10 +193,10 @@ Ratsinformationssystem automatische Abrufe dieser Seiten ablehnt:
 Übernommen werden nur der öffentliche Teil und die Texte öffentlicher Vorlagen,
 keine Anlagen. Das PDF selbst gehört nicht ins Repository.
 
-### Haushalt
+### Haushalt importieren
 
-`data/budget.json`, `data/investments.json` und `data/facilities.json` entstehen aus den Haushaltsplänen der Stadt. Die PDFs werden
-von Hand aus dem Ratsinformationssystem heruntergeladen und gehören nicht ins
+`data/budget.json`, `data/investments.json` und `data/facilities.json` entstehen
+aus den Haushaltsplänen der Stadt. Die PDFs werden von Hand aus dem Ratsinformationssystem heruntergeladen und gehören nicht ins
 Repository. Beim Import immer alle Jahre ohne Lücke angeben:
 
 ```bash
@@ -207,7 +250,7 @@ npx playwright test tests/e2e/touch.spec.js
 | Ort | Inhalt |
 |-----|--------|
 | `scripts/validate-data.mjs` | Pflichtfelder, eindeutige IDs und Verweise in den Daten |
-| `tests/unit/` | Daten, UI-Texte, Raumkonfiguration, Kalenderimport und Buildinformationen |
+| `tests/unit/` | Daten, UI-Texte, Importe, erzeugte Seiten, lokaler Server und Buildinformationen |
 | `tests/e2e/seatmap.spec.js` | Auswahl, Tastatur, Layout in mehreren Breiten, Größe der Tippflächen |
 | `tests/e2e/meetings.spec.js` | nächste Sitzung, Countdown, Zeitumstellung und fehlende Termine |
 | `tests/e2e/agenda.spec.js` | Tagesordnung vor, am und nach dem Sitzungstag |
@@ -226,6 +269,8 @@ npx playwright test tests/e2e/touch.spec.js
   ansehen.
 
 ## Einbindung per iFrame
+
+Eingebettet wird die ganze Startseite, also auch Termine und Tagesordnung.
 
 ```html
 <iframe
