@@ -134,7 +134,9 @@ nach `room.json` verschoben werden.
 
 ## factions.json
 
-Beschreibt ausschließlich Fraktionen, keine Personen:
+Beschreibt ausschließlich Fraktionen, keine Personen. Alle Seiten übernehmen die
+Reihenfolge der Datei: größte Fraktion zuerst, bei gleich vielen Sitzen nach dem
+Alphabet. `npm run validate:data` prüft das.
 
 - Name und Kurzname
 - Hintergrund- und Textfarbe

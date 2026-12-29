@@ -208,8 +208,8 @@ Die Bereiche zwischen den Kommentaren „Kopf“ und „Fußzeile“ nicht von H
 ### Sitzungstermine
 
 Die Termine stammen aus dem öffentlichen Kalender-Abo der Stadt. GitHub Actions
-ruft ihn täglich und bei jedem Deployment ab und veröffentlicht daraus
-`data/meetings.json`. Die Datei liegt nicht im Repository, lokal fehlt der
+ruft es einmal täglich ab und veröffentlicht daraus `data/meetings.json`. Andere
+Veröffentlichungen übernehmen diese Datei, ohne die Stadt abzufragen. Die Datei liegt nicht im Repository, lokal fehlt der
 Terminbereich deshalb zunächst. Für eine Vorschau:
 
 ```bash

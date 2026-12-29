@@ -43,7 +43,7 @@ ESLint knows the top-level names of the other classic scripts in `assets/js/`, s
 Entities are joined by ID at runtime:
 
 - `room.json`: geometry only (viewBox, `factionAreas`)
-- `factions.json`: names, colors, info URL (member counts are derived, not stored)
+- `factions.json`: names, colors, info URL (member counts are derived, not stored); every page shows the factions in file order, largest first, which `validate:data` checks
 - `people.json`: personal master data
 - `council-members.json`: person ↔ faction, office, roles, committees, `sortOrder` within the faction
 - `officials.json`: mayors, administration, guests; still includes its own `x`/`y`/`radius` (planned to move to `room.json`)
@@ -57,7 +57,7 @@ Data conventions: empty text is `""`, missing references are `null`, lists are a
 
 ### Meetings
 
-`scripts/update-meetings.mjs` turns the city's public iCal feed into the gitignored `data/meetings.json` (daily schedule and every deployment). `assets/js/meetings.js` renders the next meeting on `sitzungen.html`; without the file a notice appears instead. A failed scheduled fetch aborts the deployment so the published site stays; other runs reuse the published file. Do not scrape other ratsinfo pages: they reject automated requests. Preview locally with `npm run update:meetings`.
+`scripts/update-meetings.mjs` turns the city's public iCal feed into the gitignored `data/meetings.json` (only the daily schedule and manual runs ask the city). `assets/js/meetings.js` renders the next meeting on `sitzungen.html`; without the file a notice appears instead. A failed scheduled fetch aborts the deployment so the published site stays; deployments after a push reuse the published file (`--reuse`). Do not scrape other ratsinfo pages: they reject automated requests, and a firewall blocks clients that ask too often. Preview locally with `npm run update:meetings`.
 
 ### Agenda
 

@@ -964,6 +964,10 @@ test.describe("Fraktionsknöpfe", () => {
 
       const buttons = page.locator(".legend-button");
       await expect(buttons).toHaveCount(8);
+      // Wie auf der Übersicht: größte Fraktion zuerst
+      await expect(page.locator("#legend .legend-label")).toHaveText(
+        [/CSU/, /SPD/, /FRV/, /Grüne/, /UR/]
+      );
 
       for (const button of await buttons.all()) {
         const box = await button.boundingBox();
