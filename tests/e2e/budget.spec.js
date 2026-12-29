@@ -37,6 +37,26 @@ test.describe("Haushaltsseite", () => {
     await expect(page.locator("#budgetDocuments li")).toHaveCount(7);
   });
 
+  test("kennzeichnet frühere Jahre ohne eigene Seite", async ({ page }) => {
+    await open(page);
+
+    const section = page.getByRole("region", { name: /^Frühere Jahre/ });
+    const tiles = section.getByRole("listitem");
+
+    await expect(tiles).toHaveCount(10);
+    await expect(tiles.first()).toContainText("2020");
+    await expect(tiles.filter({ hasText: "2016" })).toContainText(
+      "Ergebnis fehlt noch"
+    );
+    await expect(tiles.filter({ hasText: "2018" })).toContainText(
+      "Noch keine Daten"
+    );
+    await expect(tiles.getByRole("link")).toHaveCount(0);
+
+    await section.getByRole("link", { name: "Ältere Haushalte" }).click();
+    await expect(page.locator("#historyTitle")).toBeInViewport();
+  });
+
   test("zeigt die Entwicklung als Linien und Tabelle", async ({ page }) => {
     await open(page);
 

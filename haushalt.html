@@ -83,7 +83,7 @@
       <h2 id="budgetYearsTitle">Einzelne Haushaltsjahre</h2>
       <p>
         Aufgabenbereiche, Einrichtungen und Investitionen stehen beim
-        jeweiligen Jahr.
+        jeweiligen Jahr. Die Beträge sind die gesamten Ausgaben.
       </p>
       <!-- Jahre: erzeugt von scripts/generate-budget-pages.mjs -->
       <ul class="year-cards" role="list">
@@ -133,6 +133,72 @@
       <!-- Ende Jahre -->
     </nav>
 
+    <section
+      class="budget-overview earlier-years-section"
+      aria-labelledby="earlierYearsTitle"
+    >
+      <h3 id="earlierYearsTitle">Frühere Jahre: nur Eckwerte</h3>
+      <p>
+        Diese Jahre haben keine eigene Seite, weil ihre Haushaltspläne hier
+        nicht vorliegen. Die Ergebnisse 2019 und 2020 stehen in den
+        Haushaltsplänen 2021 und 2022, die Zahlen davor in
+        Sitzungsunterlagen. Mehr zur Zeit vor 2019 unter
+        <a href="#budgetHistory">Ältere Haushalte</a>.
+      </p>
+      <!-- Frühere Jahre: erzeugt von scripts/generate-budget-pages.mjs -->
+      <ul class="earlier-years" role="list">
+        <li>
+          <strong>2020</strong>
+          <span class="earlier-year-total">46,8&nbsp;Mio.&nbsp;€</span>
+          <span>Ergebnis</span>
+        </li>
+        <li>
+          <strong>2019</strong>
+          <span class="earlier-year-total">49,2&nbsp;Mio.&nbsp;€</span>
+          <span>Ergebnis</span>
+        </li>
+        <li>
+          <strong>2018</strong>
+          <span>Noch keine Daten</span>
+        </li>
+        <li>
+          <strong>2017</strong>
+          <span>Noch keine Daten</span>
+        </li>
+        <li>
+          <strong>2016</strong>
+          <span class="earlier-year-total">43,3&nbsp;Mio.&nbsp;€</span>
+          <span>Plan, Ergebnis fehlt noch</span>
+        </li>
+        <li>
+          <strong>2015</strong>
+          <span class="earlier-year-total">45,3&nbsp;Mio.&nbsp;€</span>
+          <span>Ergebnis</span>
+        </li>
+        <li>
+          <strong>2014</strong>
+          <span class="earlier-year-total">37,3&nbsp;Mio.&nbsp;€</span>
+          <span>Ergebnis</span>
+        </li>
+        <li>
+          <strong>2013</strong>
+          <span class="earlier-year-total">43,8&nbsp;Mio.&nbsp;€</span>
+          <span>Ergebnis</span>
+        </li>
+        <li>
+          <strong>2012</strong>
+          <span class="earlier-year-total">39,1&nbsp;Mio.&nbsp;€</span>
+          <span>Ergebnis</span>
+        </li>
+        <li>
+          <strong>2011</strong>
+          <span class="earlier-year-total">34,4&nbsp;Mio.&nbsp;€</span>
+          <span>Ergebnis</span>
+        </li>
+      </ul>
+      <!-- Ende frühere Jahre -->
+    </section>
+
     <p class="budget-map-link">
       <a href="vorhabenkarte.html">Karte der Vorhaben</a>: wo die Stadt von 2027
       bis 2030 investieren will.
@@ -155,6 +221,11 @@
         <p>
           Eine große Einnahme und zwei große Ausgaben im Vergleich. Zeigen
           oder Antippen nennt die Werte eines Jahres.
+        </p>
+        <p>
+          Jeder Haushaltsplan nennt auch das Ergebnis von zwei Jahren davor und
+          eine Vorausschau auf die drei Jahre danach. Aus den Plänen 2021 bis
+          2027 ergibt sich so der Zeitraum 2019 bis 2030.
         </p>
         <div id="budgetFigures"></div>
 

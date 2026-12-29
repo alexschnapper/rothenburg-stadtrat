@@ -5,11 +5,14 @@ import { createFooter, createHeader } from "./site-layout.mjs";
 
 /*
  * Erzeugt aus data/budget.json eine Seite je Haushaltsjahr (haushalt/*.html)
- * und die Jahresauswahl in haushalt.html. Die Seiten nicht von Hand ändern.
+ * und die Jahresauswahl in haushalt.html, dort auch die früheren Jahre ohne
+ * eigene Seite, ergänzt aus data/budget-history.json. Die Seiten nicht von Hand ändern.
  */
 const root = new URL("../", import.meta.url);
 const YEARS_BLOCK =
   /(<!-- Jahre: erzeugt [^\n]*-->\n)[\s\S]*?(\n *<!-- Ende Jahre -->)/;
+const EARLIER_YEARS_BLOCK =
+  /(<!-- Frühere Jahre: erzeugt [^\n]*-->\n)[\s\S]*?(\n *<!-- Ende frühere Jahre -->)/;
 
 const germanDate = (value) => value.split("-").reverse().join(".");
 
@@ -90,6 +93,12 @@ function yearList(years, currentYear) {
   return `      <ul role="list">\n${items.join("\n")}\n      </ul>`;
 }
 
+const formatTotal = (total) =>
+  (total / 1e6).toLocaleString("de-DE", {
+    minimumFractionDigits: 1,
+    maximumFractionDigits: 1
+  }) + "&nbsp;Mio.&nbsp;€";
+
 // Karten der Startseite, das neueste Jahr zuerst
 function yearCards(budget) {
   const items = budget.documents
@@ -101,21 +110,68 @@ function yearCards(budget) {
     })
     .reverse();
   const maximum = Math.max(...items.map(({ total }) => total));
-  const cards = items.map(({ year, kind, total }) => {
-    const millions = (total / 1e6).toLocaleString("de-DE", {
-      minimumFractionDigits: 1,
-      maximumFractionDigits: 1
-    });
-
-    return `        <li class="overview-card year-card">
+  const cards = items.map(({ year, kind, total }) =>
+    `        <li class="overview-card year-card">
           <a href="haushalt/${year}.html">Haushalt ${year}</a>
-          <span class="year-card-total">${millions}&nbsp;Mio.&nbsp;€</span>
+          <span class="year-card-total">${formatTotal(total)}</span>
           <span class="year-card-kind">${KIND_NAMES[kind]}</span>
           <span class="year-card-bar bar-${kind}" style="width: ${((total / maximum) * 100).toFixed(1)}%" aria-hidden="true"></span>
+        </li>`
+  );
+
+  return `      <ul class="year-cards" role="list">\n${cards.join("\n")}\n      </ul>`;
+}
+
+/*
+ * Jahre ohne eigene Seite, das neueste zuerst: Ergebnisse aus späteren
+ * Haushaltsplänen, davor die Eckwerte aus den Sitzungsunterlagen. Kommen Daten
+ * dazu, ändert sich die Kachel beim nächsten Erzeugen.
+ */
+function earlierYears(budget, history) {
+  const ownPages = new Set(budget.documents.map(({ year }) => year));
+  const items = new Map();
+
+  for (const { year, plan, result } of history.years) {
+    const source = result ?? plan;
+
+    items.set(year, {
+      year,
+      kind: result ? "result" : "plan",
+      total: source && source.operating + source.capital
+    });
+  }
+
+  for (const { year } of budget.entries) {
+    if (year < budget.documents[0].year) {
+      const { kind, operating, capital } = latestEntry(budget, year);
+
+      items.set(year, {
+        year,
+        kind,
+        total: operating.expenses.total + capital.expenses.total
+      });
+    }
+  }
+
+  return [...items.values()]
+    .filter(({ year }) => !ownPages.has(year))
+    .sort((first, second) => second.year - first.year);
+}
+
+function earlierYearCards(budget, history) {
+  const cards = earlierYears(budget, history).map(({ year, kind, total }) => {
+    const figures = total
+      ? `<span class="earlier-year-total">${formatTotal(total)}</span>
+          <span>${kind === "result" ? "Ergebnis" : "Plan, Ergebnis fehlt noch"}</span>`
+      : "<span>Noch keine Daten</span>";
+
+    return `        <li>
+          <strong>${year}</strong>
+          ${figures}
         </li>`;
   });
 
-  return `      <ul class="year-cards" role="list">\n${cards.join("\n")}\n      </ul>`;
+  return `      <ul class="earlier-years" role="list">\n${cards.join("\n")}\n      </ul>`;
 }
 
 function sourceItems(budget, document) {
@@ -578,19 +634,24 @@ ${isNewest ? changesScript : ""}${isNewest ? `  <script
   return insertContents(page, hasYearEnd ? [] : ["yearEndTitle"]);
 }
 
-export function insertYearList(html, budget) {
-  if (!YEARS_BLOCK.test(html)) {
+export function insertYearList(html, budget, history) {
+  if (!YEARS_BLOCK.test(html) || !EARLIER_YEARS_BLOCK.test(html)) {
     throw new Error("In haushalt.html fehlt der Bereich für die Jahre.");
   }
 
-  return html.replace(
-    YEARS_BLOCK,
-    (_, start, end) => start + yearCards(budget) + end
-  );
+  return html
+    .replace(YEARS_BLOCK, (_, start, end) => start + yearCards(budget) + end)
+    .replace(
+      EARLIER_YEARS_BLOCK,
+      (_, start, end) => start + earlierYearCards(budget, history) + end
+    );
 }
 
 export async function writeBudgetPages(budget) {
   const overview = new URL("haushalt.html", root);
+  const history = JSON.parse(
+    await readFile(new URL("data/budget-history.json", root), "utf8")
+  );
 
   await mkdir(new URL("haushalt/", root), { recursive: true });
 
@@ -604,7 +665,7 @@ export async function writeBudgetPages(budget) {
 
   await writeFile(
     overview,
-    insertYearList(await readFile(overview, "utf8"), budget),
+    insertYearList(await readFile(overview, "utf8"), budget, history),
     "utf8"
   );
 }

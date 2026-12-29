@@ -142,6 +142,7 @@
 }
 
 .budget-overview h2,
+.budget-overview h3,
 .budget-overview p {
   margin: 0;
 }
@@ -181,6 +182,41 @@
   height: 10px;
   margin-top: 6px;
   border-radius: 0 4px 4px 0;
+}
+
+/* Jahre ohne eigene Seite: gestrichelt und ohne Link */
+
+.earlier-years-section {
+  margin-top: 24px;
+}
+
+.earlier-years {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 130px), 1fr));
+  gap: 8px;
+  margin: 14px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.earlier-years li {
+  display: grid;
+  align-content: start;
+  padding: 10px 14px;
+  font-size: var(--text-sm);
+  color: var(--text-soft);
+  border: 1px dashed var(--control-line);
+  border-radius: var(--radius-md);
+}
+
+.earlier-years strong {
+  color: var(--ink);
+}
+
+.earlier-year-total {
+  font-size: var(--text-lg);
+  font-weight: 750;
+  color: var(--ink);
 }
 
 /* Tagesordnungspunkte zu einem Vorhaben */
