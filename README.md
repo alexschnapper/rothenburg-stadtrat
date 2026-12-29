@@ -151,6 +151,7 @@ data/
 ├── agenda-tags.json        Schlagwörter der Tagesordnungspunkte, von Hand vergeben
 ├── faction-motions.json    Punkte mit Anträgen der Fraktionen, von Hand erfasst
 ├── project-links.json      Tagesordnungspunkte zu Vorhaben im Haushalt, von Hand geprüft
+├── meeting-counts.json     Zahl der Punkte und Beschlusstexte je Sitzung, erzeugt
 ├── past-meetings.json      Vergangene Sitzungen von Stadtrat und Ausschüssen aus dem Kalender der Stadt
 ├── budget.json             Haushaltszahlen, aus den Haushaltsplänen erzeugt
 ├── investments.json        Investitionen, aus den Haushaltsplänen erzeugt
@@ -274,6 +275,9 @@ Prüfen, ob der Text ein anderes Jahr meint, zum Beispiel den Entwurf für das
 nächste. Ein leerer Eintrag `{}` heißt: geprüft, gehört zu keinem Vorhaben.
 `npm run validate:data` nennt fehlende Punkte. Danach `npm run generate:pages`
 ausführen, auch nach neuen Beschlüssen.
+
+Nach jedem Import von Tagesordnungen oder Beschlüssen `npm run generate:pages`
+ausführen. Das aktualisiert auch die Zahlen in der Liste der Sitzungen.
 
 **Vergangene Sitzungen nachtragen:** Der Import funktioniert genauso, die Adresse
 kann dabei entfallen. Jede Sitzung bekommt eine eigene Datei. Ein erneuter Import

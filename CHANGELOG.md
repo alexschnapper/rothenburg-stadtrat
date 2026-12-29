@@ -27,6 +27,7 @@ Die Versionsnummern folgen [Semantic Versioning](https://semver.org/lang/de/).
 
 ### Changed
 
+- Die Liste vergangener Sitzungen nennt je Sitzung die Zahl der Punkte und der Beschlusstexte statt „Tagesordnung eingepflegt“
 - vergangene Sitzungen stehen auf der Seite „Sitzungen“ direkt unter der Suche
 - die Tagesordnung einer vergangenen Sitzung erscheint nur noch, wenn sie ausgewählt wurde, nicht mehr von selbst
 - Startseite zum Haushalt zeigt den aktuellen Stand, Karten für alle Jahre und die Entwicklung seit 2019: Gewerbesteuer, Kreisumlage und Personal als Liniendiagramm, dazu Investitionen, Schlüsselzuweisungen, Schulden und Rücklage

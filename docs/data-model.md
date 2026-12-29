@@ -236,6 +236,12 @@ erkennt die Seite, ob die Tagesordnung zur letzten Sitzung gehört.
 Kalender, im selben Format wie `past-meetings.json`. Bürgerversammlungen und der
 Schulverband gehören nicht dazu.
 
+## meeting-counts.json
+
+Zahl der Tagesordnungspunkte (`items`) und der Punkte mit Beschlusstext
+(`resolutions`) je Sitzung. `npm run generate:pages` erzeugt die Datei aus den
+Tagesordnungen und Beschlüssen. Reine Überschriften zählen nicht mit.
+
 ## past-meetings.json
 
 Vergangene Sitzungen mit `date`, `committee`, `title` und `agendaUrl` (oder `null`).

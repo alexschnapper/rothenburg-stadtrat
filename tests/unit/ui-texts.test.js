@@ -184,6 +184,9 @@ describe("UI-Texte", () => {
       "archive.older",
       "archive.progressTitle",
       "archive.available",
+      "archive.oneItem",
+      "archive.items",
+      "archive.withResolution",
       "archive.missing",
       "archive.original",
 
