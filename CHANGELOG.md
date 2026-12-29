@@ -49,6 +49,7 @@ Die Versionsnummern folgen [Semantic Versioning](https://semver.org/lang/de/).
 ### Fixed
 
 - Haushalt: Links zu einem Abschnitt, zum Beispiel zu den Begriffen, springen auch beim ersten Laden an die richtige Stelle
+- Haushalt: Überschriften und Einleitung nennen nicht mehr „seit 2019“, weil es auch ältere Eckwerte gibt; bei den Diagrammen steht der Zeitraum weiterhin
 - Haushalt: Ergebnisse heißen nicht mehr „ausgegeben“, weil sie auch Geld enthalten können, das für später zurückgelegt ist
 - Peter Wack heißt im Sitzplan „Bürgermeister“ statt „Dritter Bürgermeister“, wie in den Beschlüssen vom 12.05. und 25.06.2026
 - Kontrastmodus: Nur der gewählte Knopf trägt ein Häkchen, aktuelle Seite und gewähltes Jahr sind hervorgehoben, Texte im Sitzplan sind lesbar
