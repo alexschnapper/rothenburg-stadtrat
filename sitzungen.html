@@ -156,7 +156,14 @@
       </h2>
       <p data-ui-text="archive.notice">
         Diese Seite zeigt nur Tagesordnungen, die bisher übernommen wurden. Die
-        Termine stammen aus dem Kalender der Stadt.
+        Termine seit 2025 stammen aus dem Kalender der Stadt, ältere aus den
+        Sitzungspaketen.
+      </p>
+      <p class="archive-filter">
+        <label for="archiveFilter" data-ui-text="archive.filterLabel">
+          Gremium
+        </label>
+        <select id="archiveFilter"></select>
       </p>
       <div
         id="archiveTabs"
@@ -188,10 +195,7 @@
       <h2 id="archiveProgressTitle" data-ui-text="archive.progressTitle">
         Stand der Tagesordnungen
       </h2>
-      <p id="archiveSummary"></p>
-      <div class="archive-track" aria-hidden="true">
-        <div id="archiveBar" class="archive-bar"></div>
-      </div>
+      <ul id="archiveSummary" class="archive-list" role="list"></ul>
       <p id="archiveOlder" class="archive-older" hidden></p>
     </section>
   </main>

@@ -12,6 +12,12 @@ function agendaState(agenda, calendar, now) {
   const [year, month, dayOfMonth] = agenda.meeting.date.split("-").map(Number);
   const day = Date.UTC(year, month - 1, dayOfMonth) / 86_400_000;
   const today = meetingDayNumber(now);
+
+  // "Letzte" und "Nächste Sitzung" meint immer den Stadtrat.
+  if (agenda.meeting.committee !== "council") {
+    return day < today ? "past" : "future";
+  }
+
   const meetings = Array.isArray(calendar?.meetings) ? calendar.meetings : [];
   const councilDays = [
     calendar?.previousCouncil,
@@ -123,8 +129,9 @@ function createAgendaItem(item) {
   return element;
 }
 
-function agendaTexts(state, date) {
+function agendaTexts(state, date, committee) {
   const withDate = (text) => text.replace("{date}", date);
+  const isCommittee = committee !== "council";
   const isPast = state === "last" || state === "past";
   const titles = {
     today: uiText("agenda.todayTitle", "Heute im Stadtrat: Tagesordnung"),
@@ -144,7 +151,12 @@ function agendaTexts(state, date) {
     link:
       links[state] ??
       withDate(uiText("agenda.datedLink", "Tagesordnung vom {date} lesen")),
-    notice: isPast
+    notice: isCommittee
+      ? uiText(
+          "agenda.committeeNotice",
+          "Die Beschlussvorschläge stammen von der Verwaltung. Wie der Ausschuss entschieden hat oder entscheidet, steht hier nicht."
+        )
+      : isPast
       ? uiText(
           "agenda.pastNotice",
           "Die Beschlussvorschläge stammen von der Verwaltung. Wie der Stadtrat entschieden hat, steht hier nicht."
@@ -159,7 +171,11 @@ function agendaTexts(state, date) {
 function updateAgendaState(agenda, calendar, now = new Date()) {
   const state = agendaState(agenda, calendar, now);
   const date = agenda.meeting.date.split("-").reverse().join(".");
-  const { title, link, notice } = agendaTexts(state, date);
+  const { title, link, notice } = agendaTexts(
+    state,
+    date,
+    agenda.meeting.committee
+  );
 
   document
     .getElementById("agenda")
@@ -183,6 +199,7 @@ function setupAgenda(agenda, calendar) {
   setMeetingText(
     "agendaMeeting",
     [
+      uiText(`committees.${agenda.meeting.committee}`, ""),
       `${formatMeetingDate(date, { weekday: "long", day: "numeric", month: "long", year: "numeric" })}, ` +
       `${agenda.meeting.time}\u00a0${uiText("meetings.hourLabel", "Uhr")}`,
       agenda.meeting.location

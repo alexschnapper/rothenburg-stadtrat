@@ -1,5 +1,6 @@
 import { readdirSync, readFileSync } from "node:fs";
 import { pathToFileURL } from "node:url";
+import { COMMITTEE_IDS, meetingId } from "./committees.mjs";
 
 const isString = (value) => typeof value === "string";
 const isText = (value) => isString(value) && value.trim().length > 0;
@@ -57,7 +58,7 @@ const fileNames = {
   officials: "officials.json",
   room: "room.json",
   agendaIndex: "agendas/index.json",
-  councilMeetings: "council-meetings.json",
+  pastMeetings: "past-meetings.json",
   budget: "budget.json",
   investments: "investments.json",
   facilities: "facilities.json"
@@ -75,41 +76,44 @@ function findDuplicates(values) {
 
 const isDate = (value) => /^\d{4}-\d{2}-\d{2}$/.test(value ?? "");
 
-function validateCouncilMeetings(meetings) {
+function validatePastMeetings(meetings) {
   const errors = [];
 
-  for (const { date, title, agendaUrl, manual } of meetings) {
+  for (const { date, committee, title, agendaUrl, manual } of meetings) {
     if (
+      !COMMITTEE_IDS.includes(committee) ||
       !isDate(date) ||
       !isText(title) ||
       !(agendaUrl === null || agendaUrl?.startsWith?.("https://")) ||
       ![undefined, true].includes(manual)
     ) {
-      errors.push(`council-meetings.json: ${date ?? "?"} ist unvollständig`);
+      errors.push(`past-meetings.json: ${date ?? "?"} ist unvollständig`);
     }
   }
 
-  for (const date of findDuplicates(meetings.map((meeting) => meeting.date))) {
-    errors.push(`council-meetings.json: ${date} ist mehrfach vorhanden`);
+  for (const date of findDuplicates(
+    meetings.map((meeting) => meetingId(meeting.date, meeting.committee))
+  )) {
+    errors.push(`past-meetings.json: ${date} ist mehrfach vorhanden`);
   }
 
   return errors;
 }
 
 function validateAgendas(agendas, index) {
-  const dates = Object.keys(agendas).sort();
-  const errors = Object.entries(agendas).flatMap(([date, agenda]) =>
-    validateAgenda(`agendas/${date}.json`, date, agenda)
+  const ids = Object.keys(agendas).sort();
+  const errors = Object.entries(agendas).flatMap(([id, agenda]) =>
+    validateAgenda(`agendas/${id}.json`, id, agenda)
   );
 
-  if (JSON.stringify(dates) !== JSON.stringify(index)) {
+  if (JSON.stringify(ids) !== JSON.stringify(index)) {
     errors.push("agendas/index.json passt nicht zu den Dateien im Ordner");
   }
 
   return errors;
 }
 
-function validateAgenda(file, date, { meeting, exportedAt, sourceUrl, items }) {
+function validateAgenda(file, id, { meeting, exportedAt, sourceUrl, items }) {
   const errors = [];
   const check = (isValid, message) => {
     if (!isValid) {
@@ -117,7 +121,12 @@ function validateAgenda(file, date, { meeting, exportedAt, sourceUrl, items }) {
     }
   };
 
-  check(meeting?.date === date, "meeting.date passt nicht zum Dateinamen");
+  check(
+    isDate(meeting?.date) &&
+      COMMITTEE_IDS.includes(meeting.committee) &&
+      meetingId(meeting.date, meeting.committee) === id,
+    "Datum oder Gremium passt nicht zum Dateinamen"
+  );
   check(/^\d{2}:\d{2}$/.test(meeting?.time ?? ""), "meeting.time ist ungültig");
   check(isString(meeting?.location), "meeting.location ist ungültig");
   check(isDate(exportedAt), "exportedAt ist ungültig");
@@ -379,7 +388,7 @@ function validateInvestments({ documents }, budget) {
 export function validateData(data) {
   const errors = [
     ...validateAgendas(data.agendas, data.agendaIndex),
-    ...validateCouncilMeetings(data.councilMeetings),
+    ...validatePastMeetings(data.pastMeetings),
     ...validateBudget(data.budget),
     ...validateInvestments(data.investments, data.budget),
     ...validateFacilities(data.facilities, data.budget)

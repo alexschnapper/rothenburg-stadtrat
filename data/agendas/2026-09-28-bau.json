@@ -1,0 +1,183 @@
+{
+  "meeting": {
+    "committee": "bau",
+    "date": "2026-09-28",
+    "time": "18:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2026-09-21",
+  "sourceUrl": "https://ratsinfo.rothenburg.de/tops/?__=UGhVM0hpd2NXNFdFcExjZSDjvyLdrjw9GMILyIQlzto",
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 20.07.2026",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Bauausschuss mit Baubeirat",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2.1",
+      "title": "Spitalgasse 12, Sanierung sowie Änderung bestehende Balkonanlage",
+      "reference": "VL-175/2026",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Vorhaben:",
+          "Das Gebäude Spitalgasse 12 soll umfassend saniert werden. Im Zuge der Maßnahme soll der Garten eine direkte Erschließung von den beiden bestehenden Balkonen durch eine geradlinige Treppe vom Erdgeschoss in das I. Obergeschoss und eine Spindeltreppe vom I. Obergeschoss zum Dachgeschoss erhalten. Die Fenster hinter den Balkonbrüstungen sollen zu Fenstertüren umgebaut werden. Das Schuppendach soll den bestehenden Balkon erweitern.",
+          "Bauplanungsrecht:",
+          "Die vorgesehene Wohnnutzung ist nach den textlichen Festsetzungen des Bebauungsplans Bebauungsplan Nr. XII B – Äußere Altstadt in dem Allgemeinen Wohngebiet zulässig.",
+          "Bauordnungsrecht:",
+          "Es müssen keine zusätzlichen Stellplätze abgelöst werden. Auf dem Grundstück ist eine Garage, welche von Mühlacker aus angefahren werden kann, vorhanden.",
+          "Der Ausbildung der beiden weiteren Fenstertüren kann zugestimmt werden, da diese durch die Balkonbrüstungen verdeckt werden.",
+          "Die beiden Außentreppen werden in Stahl ausgebildet. Hierfür ist nach § 3 Abs. 4 der Baugestaltungssatzung eine Abweichung erforderlich. Diese kann aus Sicht der Verwaltung erteilt werden, da die Spindeltreppe mit Holz verkleidet wird und die Treppe vom Garten und das Erdgeschoß quer zur öffentlicher Verkehrsfläche steht und von dieser aus kaum einsehbar ist.",
+          "Stellungnahme von Fachbehörden:",
+          "Die Stellungnahme des Bayer. Landesamtes für Denkmalpflege liegt vor."
+        ],
+        "costs": [],
+        "decision": [
+          "Das gemeindliche Einvernehmen zur Sanierung sowie Änderung der bestehenden Balkonanlage wird mit der notwendigen Abweichung von § 3 Abs. 4 der Baugestaltungssatzung erteilt."
+        ]
+      }
+    },
+    {
+      "number": "2.2",
+      "title": "Galgengasse 3, Nutzungsänderung - Laden in Schank- und Speisewirtschaft",
+      "reference": "VL-228/2026",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Vorhaben:",
+          "Das bestehende Ladengeschäft im Erdgeschoss Galgengasse 3 soll in eine Schank- und Speisewirtschaft umgenutzt werden. Eine Außenbestuhlung ist nicht beabsichtigt.",
+          "Bauplanungsrecht:",
+          "Das Vorhaben liegt im Geltungsbereich des Bebauungsplans Nr. XII B – Äußere Altstadt. In dem festgesetzten Mischgebiet sind neue Schank- und Speisewirtschaften allgemein zulässig.",
+          "Bauordnungsrecht:",
+          "Es sind vier Stellplätze gemäß der Satzung abzulösen.",
+          "Die Abluft wird über Dach geführt und ein Fettabscheider muss eingebaut werden.",
+          "Die Beteiligung der Grundstücksnachbarn sowie der einzelnen Wohnungseigentümer fand statt."
+        ],
+        "costs": [],
+        "decision": [
+          "Das gemeindliche Einvernehmen zur Nutzungsänderung - Laden in Schank- und Speisewirtschaft wird erteilt. Die notwendigen vier zusätzlichen Stellplätze können abgelöst werden."
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "title": "Bauausschuss mit Umweltbeirat",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "3.1",
+      "title": "Spitalgasse Rothenburg ob der Tauber - Begrünung",
+      "reference": "BV-17/2026",
+      "proposal": {
+        "kind": "Beratungsvorlage",
+        "department": "Tiefbau Technik",
+        "background": [
+          "Auf Antrag der Fraktion Bündnis 90 / Die Grünen wurde vom Stadtbauamt die Möglichkeit einer Begrünung der Spitalgasse überprüft. Die Prüfung der Standorte erfolgte unter Berücksichtigung des Merkblattes Bäume, unterirdische Leitungen und Kanäle, Merkblatt FGSV 939 (Ausgabe 2013), welches als Anlage beigefügt ist.",
+          "Aus verschiedenen Gründen, die in diesem Merkblatt ausgeführt werden, können auf den bestehenden Leitungstrassen keine Bäume gepflanzt werden. Vom Stadtbauamt wird deshalb vorgeschlagen zwei Pflanzinseln in der Größe 250 cm x 400 cm im Gehwegbereich zu realisieren. Die Bepflanzung soll mit Stauden und Sträucher mit geringer Wurzeltiefe erfolgen. Der Aufenthaltscharakter der Spitalgasse kann durch zusätzliche Sitzbänke an den Pflanzinseln verbessert werden. Eine Umsetzung der Maßnahme ist erst nach Abschluss der Kanalarbeiten 2027 möglich.",
+          "Grundsätzlich gibt es im Programm KfW 444 – Natürlicher Klimaschutz in Kommunen unter bestimmten Voraussetzungen eine Förderung für Entsiegelungsmaßnahmen. Für die Förderung besteht eine Bagatellgrenze, das heißt, die Förderhöhe muss mindestens 15.000,00 € betragen. Bei einer Kostenschätzung in Höhe von 45.000,00 € und einen geringen Anteil an förderfähigen Kosten, kann davon ausgegangen werden, dass die Bagatellgrenze nicht überschritten wird, daher ist hier vermutlich mit keiner Förderung zu rechnen."
+        ],
+        "costs": [],
+        "decision": []
+      }
+    },
+    {
+      "number": "4",
+      "title": "Bauausschuss",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "4.1",
+      "title": "Außenbestuhlung Untere Schmiedgasse 17",
+      "reference": "VL-201/2026",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Einwohnermeldeamt",
+        "background": [
+          "Es wurde für das Anwesen Untere Schmiedgasse 17, 91541 Rothenburg ob der Tauber ein Antrag auf Außenbestuhlung gestellt. Hierzu hat der Antragsteller 6 Varianten eingereicht.",
+          "Variante 1: Die Außenbestuhlung soll auf dem gehfreundlichen Belag direkt an der Häuserfront auf einer Fläche von 7,2m² (1,2m x 6,0m) erfolgen. Vom gehfreundlichen Belag zur Verkehrsfläche würden ca. 0,20m bzw. 0,45m verbleiben.",
+          "Variante 2 Die Außenbestuhlung soll auf dem gehfreundlichen Belag (in der Front des städtischen Blumentrogs) auf einer Fläche von 7,2m² (1,2m x 6m) erfolgen. Die bisherige Durchgangsbreite zwischen Blumentrog und Hausfront auf dem gehfreundlichen Belag beträgt mindestens 1,32 m. Die Durchgangsbreite zwischen der Außenbestuhlung und Hausfront beträgt ca. 0,20m bzw. 0,45m.",
+          "Variante 3 Die Außenbestuhlung soll auf der Verkehrsfläche auf einer Fläche von 7,2m² (1,2m x 6m) erfolgen.",
+          "Variante 4:",
+          "Die Außenbestuhlung soll auf dem gehfreundlichen Belag direkt an der Häuserfront auf einer Fläche von 4,2m² (0,70m x 6m) erfolgen. Vom gehfreundlichen Belag zur Verkehrsfläche würden ca. 0,70m bzw. 0,95m verbleiben.",
+          "Variante 5: Die Außenbestuhlung soll auf dem gehfreundlichen Belag (in der Front des städtischen Blumentrogs) auf einer Fläche von 4,2m² (0,70m x 6m) erfolgen. Vom gehfreundlichen Belag würden zur Hausfront ca. 0,70m bzw. 0,95m verbleiben.",
+          "Variante 6: Die Außenbestuhlung soll auf der Verkehrsfläche auf einer Fläche von 4,2m² (0,70m x 6m) erfolgen.",
+          "Zur Antragstellung der Außenbestuhlung wurden Stellungnahmen von Feuerwehr, Polizei und Rettungsdienst eingeholt.",
+          "Ergebnisse der Stellungnahmen:",
+          "Feuerwehr:",
+          "Aus Sicht der Feuerwehr wäre Variante 1 und Variante 4 denkbar.",
+          "Polizei:",
+          "Es bestehen von Seiten der Polizei keine verkehrsrechtlichen Bedenke, solange eine Restfahrbahnbreite von mindestens 3m gegeben ist. Es werden aber Varianten 1, 2, 4 und 5 empfohlen.",
+          "Varianten 3 und 6 erschweren die Zufahrten, insbesondere durch den entstehenden Busverkehr eines Nachbarbetriebes.",
+          "BRK-Rettungsdienst:",
+          "Die Rettungsdienstleitung schließt sich der Stellungnahme der Feuerwehr an.",
+          "Denkbar nach den Stellungnahmen wären nur die Varianten 1und 4. Beide Varianten wären eine Außenbestuhlung auf dem gehfreundlichen Belag.",
+          "Der Ausschuss für Bau-, Umwelt- und Klimaschutz sowie Liegenschaftsangelegenheiten hat in den letzten Jahren zunehmend mehr Wert auf die Freihaltung des gehfreundlichen Belags gelegt.",
+          "Bereits im Jahr 2025 wurde für das Anwesen Untere Schmiedgasse 17, 91541 Rothenburg ob der Tauber die Variante 1 beantragt. Der Bau-, Umwelt-, Liegenschafts- und Stadtentwicklungsausschuss hat in seiner Sitzung vom 07.07.2025 (VL-161/2025) dies nicht erlaubt."
+        ],
+        "costs": [],
+        "decision": [
+          "Die Außenbestuhlung am Anwesen Untere Schmiedgasse 17, 91541 Rothenburg ob der Tauber wird nicht erlaubt."
+        ]
+      }
+    },
+    {
+      "number": "4.2",
+      "title": "Veranstaltung Winterglühen; Alternativer Weihnachtsmarkt vom 11.12.-23.12.2026 im Burggarten",
+      "reference": "VL-207/2026",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Straßenverkehrsamt / Verkehrs überwachung",
+        "background": [
+          "Der Veranstalter formatF möchte in der Vorweihnachtszeit vom 11.12.-23.12.2026 im Burggarten die Veranstaltung „Winterglühen – Alternativer Weihnachtsmarkt“ durchführen. Die Veranstaltung wurde bereits in den letzten Jahren durchgeführt. Die Konzeption wurde dem Stadtrat am 18.10.2021 (VL 233/2021) und dem Ausschuss für Kultur und Tourismus am 18.03.2024 (MI 13/2024) vorgestellt und soll beibehalten werden. Es handelt sich um eine Kulturveranstaltung mit „alternativen Charakter“. Ein tägliches Kulturangebot ist wesentlicher Bestandteil, wie auch eine alternative Produktauswahl im kulinarischen Bereich. Die Leitsätze sind: Lokal. Nachhaltig. Vegetarisch. Fair. Das Veranstaltungsgelände wird wie in der Vergangenheit bei anderen Veranstaltungen von formatF mit Lichttechnik in Szene gesetzt. Der Veranstalter beantragt folgende Öffnungszeiten: Veranstaltungsbeginn soll unter der Woche um 16 Uhr und am Wochenende um 14 Uhr sein. Veranstaltungsende soll unter der Woche 22 Uhr und am Wochenende 23 Uhr sein. Bis zum Jahr 2024 waren die täglichen Öffnungszeiten von 17 Uhr bis 22 Uhr. Im Jahr 2025 wurden die Anfangszeiten zum ersten Mal wie beantragt erlaubt. Das Veranstaltungsende wurde weiterhin auf 22 Uhr festgesetzt (VL 239/2025). Die Erfahrung aus dem vergangenen Jahr hat gezeigt, dass die früheren Anfangszeiten nur zu einer geringen und verträglichen Konkurrenzsituation geführt haben. Aus Immissionsschutzgründen sollte das Musikende auf 22 Uhr und das Veranstaltungsende auf 22.30 Uhr festgesetzt werden."
+        ],
+        "costs": [
+          "Einnahmen von 1.000 Euro"
+        ],
+        "decision": [
+          "Der Veranstaltung „Winterglühen – Alternativer Weihnachtsmarkt“ vom 11.12.-23.12.2026 im Burggarten wird zugestimmt. Der Veranstaltungsbeginn wird unter der Woche auf 16 Uhr und am Wochenende (Samstag und Sonntag) auf 14 Uhr festgelegt. Das Musikende wird auf 22 Uhr und das Veranstaltungsende auf 22.30 Uhr festgelegt."
+        ]
+      }
+    },
+    {
+      "number": "4.3",
+      "title": "Veranstaltung Silvesterfunkeln am 31.12.2026 auf dem Marktplatz",
+      "reference": "VL-208/2026",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Straßenverkehrsamt / Verkehrs überwachung",
+        "background": [
+          "Der Veranstalter formatF möchte vom 31.12.2026, 18 Uhr bis 01.01.2027, 3 Uhr die Veranstaltung „Silvesterfunkeln“ auf dem Marktplatz durchführen. Die Veranstaltung hat das primäre Ziel, den Marktplatz als Anlaufpunkt für sämtliche Menschen zu bieten, um gemeinsam in das neue Jahr zu starten. Die Erfahrungen aus den Vorjahren haben gezeigt, dass dieses Veranstaltungsformat eine breite positive Resonanz hervorgerufen hat. Ebenfalls hat sich gezeigt, dass sowohl seitens der lokalen Gastronomie als auch der Hotellerie eine entsprechende zentrale Veranstaltung auf dem Marktplatz gern gesehen wird. Neben der positiven Resonanz der Besucher hatte gleichfalls die Polizeiinspektion Rothenburg ob der Tauber nichts zu beanstanden. Vielmehr kam hier die positive Rückmeldung, dass der Marktplatz durch die Verantwortung des Veranstalters formatF und den eingesetzten Sicherheitsdienst besser kontrollierbar wurde. Die Veranstaltung zeichnet sich ferner durch den hohen Anspruch an eine ökologische und soziale Nachhaltigkeit aus. Das Feuerwerk wird durch eine Lichtinszenierung ersetzt und damit werden sämtliche negativen Emissionen, die mit konventioneller Pyrotechnik verbunden sind, vermieden. Das gastronomische Angebot zeichnet sich durch eine faire, ökologische Produktauswahl aus. Dies geht mit einem rein vegetarisch/veganen Abend einher. Die Veranstaltung wurde für das Jahr 2025 vom Bauausschuss genehmigt (VL 240/2025)."
+        ],
+        "costs": [
+          "Einnahmen 150 Euro"
+        ],
+        "decision": [
+          "Die Veranstaltung „Silvesterfunkeln“ auf dem Marktplatz in Rothenburg ob der Tauber vom 31.12.2026, 18 Uhr bis 01.01.2027, 3 Uhr wird erlaubt."
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "6",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

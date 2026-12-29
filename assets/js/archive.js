@@ -1,55 +1,70 @@
 /*
- * Vergangene Stadtratssitzungen und ob ihre Tagesordnung eingepflegt ist.
+ * Vergangene Sitzungen von Stadtrat und Ausschüssen und ob ihre Tagesordnung eingepflegt ist.
  * Nutzt site.js, meetings.js und agendaElement() aus agenda.js.
  */
-const DATE_PATTERN = /^\d{4}-\d{2}-\d{2}$/;
+// Stadtrat: "2026-11-26", Ausschüsse mit Kürzel: "2026-09-28-bau".
+const AGENDA_ID_PATTERN = /^\d{4}-\d{2}-\d{2}(-[a-z]+)?$/;
+const isCouncilId = (id) => id.length === 10;
+
+const meetingId = ({ date, committee }) =>
+  committee === "council" ? date : `${date}-${committee}`;
 
 // Mittags in UTC liegt in Rothenburg immer derselbe Kalendertag.
 const archiveDate = (date) => new Date(`${date}T12:00:00Z`);
 
 /*
  * Verbindet die gespeicherten Termine mit dem aktuellen Kalender. Bei
- * gleichem Datum gilt der Kalender.
+ * gleicher Sitzung gilt der Kalender.
  */
 function archiveMeetings(history, calendar) {
   const meetings = new Map();
 
-  for (const list of [history, calendar?.pastCouncil]) {
+  for (const list of [history, calendar?.pastMeetings]) {
     for (const meeting of Array.isArray(list) ? list : []) {
-      meetings.set(meeting.date, meeting);
+      meetings.set(meetingId(meeting), meeting);
     }
   }
 
   return [...meetings.values()].sort((first, second) =>
-    second.date.localeCompare(first.date)
+    meetingId(second).localeCompare(meetingId(first))
   );
 }
 
-// Ohne Auswahl erscheint die nächste Tagesordnung, sonst die neueste.
-function selectAgendaDate(dates, requested, now = new Date()) {
+/*
+ * Ohne Auswahl erscheint die nächste Tagesordnung des Stadtrats, sonst die
+ * neueste. Ausschüsse erscheinen nur auf Wunsch.
+ */
+function selectAgendaId(ids, requested, now = new Date()) {
   if (requested) {
-    return dates.includes(requested) ? requested : null;
+    return ids.includes(requested) ? requested : null;
   }
 
-  const sorted = [...dates].sort();
+  const dates = ids.filter(isCouncilId).sort();
 
   return (
-    sorted.find(
+    dates.find(
       (date) => meetingDayNumber(archiveDate(date)) >= meetingDayNumber(now)
     ) ??
-    sorted.at(-1) ??
+    dates.at(-1) ??
     null
   );
 }
 
-function createArchiveItem({ date, title, agendaUrl }, isAvailable, isShown) {
+const committeeLabel = (committee) =>
+  uiText(`committees.${committee}`, "Ausschuss");
+
+function createArchiveItem(meeting, isAvailable, isShown) {
+  const { date, committee, title, agendaUrl } = meeting;
   const item = agendaElement("li", "archive-item");
   const longDate = formatMeetingDate(archiveDate(date), {
     day: "numeric",
     month: "long",
     year: "numeric"
   });
-  const subject = title.replace(/^Stadtrat\s*–?\s*/, "");
+  const label = committeeLabel(committee);
+  // Beim Stadtrat nennt der Kalender den Anlass, etwa "2. Lesung Haushalt".
+  const subject =
+    committee === "council" ? title.replace(/^Stadtrat\s*–?\s*/, "") : "";
   const name = agendaElement("p", "archive-date");
   const status = agendaElement(
     "p",
@@ -62,7 +77,8 @@ function createArchiveItem({ date, title, agendaUrl }, isAvailable, isShown) {
   if (isAvailable) {
     const link = agendaElement("a", "", longDate);
 
-    link.href = `?sitzung=${date}#agenda`;
+    link.href = `?sitzung=${meetingId(meeting)}#agenda`;
+    link.setAttribute("aria-label", `${longDate}, ${label}`);
 
     if (isShown) {
       link.setAttribute("aria-current", "true");
@@ -72,6 +88,15 @@ function createArchiveItem({ date, title, agendaUrl }, isAvailable, isShown) {
   } else {
     name.append(longDate);
   }
+
+  name.append(
+    " ",
+    agendaElement(
+      "span",
+      `committee-tag${committee === "council" ? " committee-council" : ""}`,
+      label
+    )
+  );
 
   if (subject) {
     name.append(agendaElement("span", "archive-subject", ` ${subject}`));
@@ -89,7 +114,7 @@ function createArchiveItem({ date, title, agendaUrl }, isAvailable, isShown) {
     original.rel = "noopener";
     original.setAttribute(
       "aria-label",
-      `${original.textContent}: ${longDate}`
+      `${original.textContent}: ${longDate}, ${label}`
     );
     status.append(" · ", original);
   }
@@ -99,77 +124,71 @@ function createArchiveItem({ date, title, agendaUrl }, isAvailable, isShown) {
   return item;
 }
 
-function countAvailable(meetings, dates) {
-  return meetings.filter(({ date }) => dates.includes(date)).length;
-}
-
-const fillCounts = (text, count, total) =>
-  text.replace("{count}", String(count)).replace("{total}", String(total));
-
 /*
  * "manual" steht bei Sitzungen, die nur durch einen Import bekannt sind. Für
  * diese Jahre fehlt eine Terminliste, also auch eine Gesamtzahl.
  */
 const isListed = ({ manual }) => !manual;
+const isCouncil = ({ committee }) => committee === "council";
+
+const countAvailable = (meetings, ids) =>
+  meetings.filter((meeting) => ids.includes(meetingId(meeting))).length;
+
+const fillCounts = (text, count, total) =>
+  text.replace("{count}", String(count)).replace("{total}", String(total));
 
 // Ein Reiter mit Jahr und Stand und der zugehörige Bereich mit der Liste.
-function createArchiveYear(year, meetings, dates, shownDate) {
+function createArchiveYear(year, isComplete, ids, shownId) {
   const tab = agendaElement("button", "archive-tab");
+  const count = agendaElement("span", "archive-tab-count");
   const panel = agendaElement("div", "archive-panel");
+  const notice = agendaElement("p", "archive-incomplete");
+  const empty = agendaElement(
+    "p",
+    "archive-incomplete",
+    uiText("archive.empty", "Für diese Auswahl sind keine Sitzungen bekannt.")
+  );
   const list = agendaElement("ul", "archive-list");
-  const isComplete = meetings.every(isListed);
 
   tab.type = "button";
   tab.id = `archiveTab${year}`;
   tab.setAttribute("role", "tab");
   tab.setAttribute("aria-controls", `archivePanel${year}`);
-  tab.append(
-    agendaElement("span", "archive-tab-year", year),
-    " ",
-    agendaElement(
-      "span",
-      "archive-tab-count",
-      fillCounts(
-        isComplete
-          ? uiText("archive.year", "{count} von {total}")
-          : uiText("archive.yearIncomplete", "{count} eingepflegt"),
-        countAvailable(meetings, dates),
-        meetings.length
-      )
-    )
-  );
+  tab.append(agendaElement("span", "archive-tab-year", year), " ", count);
 
   panel.id = `archivePanel${year}`;
   panel.setAttribute("role", "tabpanel");
   panel.setAttribute("aria-labelledby", tab.id);
   panel.tabIndex = 0;
+  notice.textContent = uiText(
+    "archive.incomplete",
+    "Für {year} liegt keine vollständige Terminliste vor. Weitere Sitzungen können fehlen."
+  ).replace("{year}", year);
   list.setAttribute("role", "list");
-  list.append(
-    ...meetings.map((meeting) =>
-      createArchiveItem(
-        meeting,
-        dates.includes(meeting.date),
-        meeting.date === shownDate
-      )
-    )
-  );
+  panel.append(notice, empty, list);
 
-  if (!isComplete) {
-    panel.append(
-      agendaElement(
-        "p",
-        "archive-incomplete",
-        uiText(
-          "archive.incomplete",
-          "Für {year} liegt keine vollständige Terminliste vor. Weitere Sitzungen können fehlen."
-        ).replace("{year}", year)
+  const update = (meetings) => {
+    count.textContent = fillCounts(
+      isComplete
+        ? uiText("archive.year", "{count} von {total}")
+        : uiText("archive.yearIncomplete", "{count} eingepflegt"),
+      countAvailable(meetings, ids),
+      meetings.length
+    );
+    notice.hidden = isComplete;
+    empty.hidden = meetings.length > 0;
+    list.replaceChildren(
+      ...meetings.map((meeting) =>
+        createArchiveItem(
+          meeting,
+          ids.includes(meetingId(meeting)),
+          meetingId(meeting) === shownId
+        )
       )
     );
-  }
+  };
 
-  panel.append(list);
-
-  return { tab, panel };
+  return { tab, panel, update };
 }
 
 // Nur der gewählte Reiter liegt in der Tab-Reihenfolge, Pfeiltasten wechseln.
@@ -202,19 +221,81 @@ function setupArchiveTabs(years, selectedIndex) {
   select(selectedIndex);
 }
 
+// Auswahl nach Gremium. Angeboten wird nur, was in der Liste vorkommt.
+function setupArchiveFilter(meetings, onChange) {
+  const select = document.getElementById("archiveFilter");
+  const committees = [...new Set(meetings.map(({ committee }) => committee))];
+  const options = committees
+    .map((committee) => [committee, committeeLabel(committee)])
+    .sort(
+      ([first, firstLabel], [second, secondLabel]) =>
+        (second === "council") - (first === "council") ||
+        firstLabel.localeCompare(secondLabel, "de")
+    );
+
+  select.replaceChildren(
+    new Option(uiText("archive.filterAll", "Alle Gremien"), ""),
+    ...options.map(([committee, label]) => new Option(label, committee))
+  );
+  select.addEventListener("change", () => onChange(select.value));
+}
+
 // Der Balken ist nur Bild, der Satz darüber nennt dieselben Zahlen.
-function renderArchiveProgress(allMeetings, dates) {
-  const meetings = allMeetings.filter(isListed);
-  const count = countAvailable(meetings, dates);
-  const older = countAvailable(
-    allMeetings.filter((meeting) => !isListed(meeting)),
-    dates
+function createProgress(text, meetings, ids) {
+  const count = countAvailable(meetings, ids);
+  const item = agendaElement("li", "archive-progress-item");
+  const track = agendaElement("div", "archive-track");
+  const bar = agendaElement("div", "archive-bar");
+
+  bar.style.width = `${(count / meetings.length) * 100}%`;
+  track.setAttribute("aria-hidden", "true");
+  track.append(bar);
+  item.append(
+    agendaElement(
+      "p",
+      "",
+      fillCounts(text, count, meetings.length).replace(
+        "{since}",
+        formatMeetingDate(archiveDate(meetings.at(-1).date), {
+          month: "long",
+          year: "numeric"
+        })
+      )
+    ),
+    track
   );
 
-  if (meetings.length === 0) {
-    return;
-  }
+  return item;
+}
 
+function renderArchiveProgress(meetings, ids) {
+  const listed = meetings.filter(isListed);
+  const older = countAvailable(
+    meetings.filter((meeting) => !isListed(meeting)),
+    ids
+  );
+  const groups = [
+    [
+      uiText(
+        "archive.summary",
+        "{count} von {total} Stadtratssitzungen seit {since} sind eingepflegt."
+      ),
+      listed.filter(isCouncil)
+    ],
+    [
+      uiText(
+        "archive.summaryCommittees",
+        "{count} von {total} Ausschusssitzungen seit {since} sind eingepflegt."
+      ),
+      listed.filter((meeting) => !isCouncil(meeting))
+    ]
+  ].filter(([, group]) => group.length > 0);
+
+  document
+    .getElementById("archiveSummary")
+    .replaceChildren(
+      ...groups.map(([text, group]) => createProgress(text, group, ids))
+    );
   setMeetingText(
     "archiveOlder",
     older > 0
@@ -224,30 +305,10 @@ function renderArchiveProgress(allMeetings, dates) {
         ).replace("{count}", String(older))
       : ""
   );
-
-  setMeetingText(
-    "archiveSummary",
-    fillCounts(
-      uiText(
-        "archive.summary",
-        "{count} von {total} Stadtratssitzungen seit {since} sind eingepflegt."
-      ),
-      count,
-      meetings.length
-    ).replace(
-      "{since}",
-      formatMeetingDate(archiveDate(meetings.at(-1).date), {
-        month: "long",
-        year: "numeric"
-      })
-    )
-  );
-  document.getElementById("archiveBar").style.width =
-    `${(count / meetings.length) * 100}%`;
-  document.getElementById("archiveProgress").hidden = false;
+  document.getElementById("archiveProgress").hidden = groups.length === 0;
 }
 
-function setupArchive(history, calendar, dates, shownDate) {
+function setupArchive(history, calendar, ids, shownId) {
   const meetings = archiveMeetings(history, calendar);
 
   if (meetings.length === 0) {
@@ -258,11 +319,21 @@ function setupArchive(history, calendar, dates, shownDate) {
   const years = names.map((year) =>
     createArchiveYear(
       year,
-      meetings.filter(({ date }) => date.startsWith(year)),
-      dates,
-      shownDate
+      meetings.filter(({ date }) => date.startsWith(year)).every(isListed),
+      ids,
+      shownId
     )
   );
+  const show = (committee) =>
+    years.forEach(({ update }, index) =>
+      update(
+        meetings.filter(
+          (meeting) =>
+            meeting.date.startsWith(names[index]) &&
+            (!committee || meeting.committee === committee)
+        )
+      )
+    );
 
   document
     .getElementById("archiveTabs")
@@ -270,10 +341,9 @@ function setupArchive(history, calendar, dates, shownDate) {
   document
     .getElementById("archivePanels")
     .replaceChildren(...years.map(({ panel }) => panel));
-  setupArchiveTabs(
-    years,
-    Math.max(0, names.indexOf(shownDate?.slice(0, 4)))
-  );
-  renderArchiveProgress(meetings, dates);
+  setupArchiveTabs(years, Math.max(0, names.indexOf(shownId?.slice(0, 4))));
+  setupArchiveFilter(meetings, show);
+  show("");
+  renderArchiveProgress(meetings, ids);
   document.getElementById("archive").hidden = false;
 }

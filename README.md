@@ -21,7 +21,7 @@ Sitzplan, Sitzungen und Haushalt verständlich dargestellt.
 | Bereich | Inhalt |
 |---------|--------|
 | [Sitzplan](https://alexschnapper.github.io/rothenburg-stadtrat/sitzplan.html) | Fraktionen mit Mitgliedern, Stadtspitze und Verwaltung im Sitzungssaal |
-| [Sitzungen](https://alexschnapper.github.io/rothenburg-stadtrat/sitzungen.html) | nächste Stadtratssitzung mit Countdown, dazu eine lesbare Tagesordnung |
+| [Sitzungen](https://alexschnapper.github.io/rothenburg-stadtrat/sitzungen.html) | nächste Stadtratssitzung mit Countdown, dazu lesbare Tagesordnungen von Stadtrat und Ausschüssen |
 | [Haushalt](https://alexschnapper.github.io/rothenburg-stadtrat/haushalt.html) | Entwurf 2027, Entwicklung von 2019 bis 2030, Investitionen und Einrichtungen |
 
 Einstieg ist die [Übersicht](https://alexschnapper.github.io/rothenburg-stadtrat/). Die Demo auf GitHub Pages zeigt den aktuellen Stand von `main`.
@@ -128,7 +128,7 @@ data/
 ├── council-members.json    Zuordnung von Personen und Fraktionen
 ├── officials.json          Stadtspitze, Verwaltung und Gäste
 ├── agendas/                Tagesordnungen je Sitzung, aus den Sitzungspaketen erzeugt
-├── council-meetings.json   Vergangene Stadtratssitzungen aus dem Kalender der Stadt
+├── past-meetings.json      Vergangene Sitzungen von Stadtrat und Ausschüssen aus dem Kalender der Stadt
 ├── budget.json             Haushaltszahlen, aus den Haushaltsplänen erzeugt
 ├── investments.json        Investitionen, aus den Haushaltsplänen erzeugt
 ├── facilities.json         Einrichtungen, aus den Haushaltsplänen erzeugt
@@ -214,13 +214,18 @@ Ratsinformationssystem automatische Abrufe dieser Seiten ablehnt:
 Übernommen werden nur der öffentliche Teil und die Texte öffentlicher Vorlagen,
 keine Anlagen. Das PDF selbst gehört nicht ins Repository.
 
+**Ausschüsse:** Der Import erkennt das Gremium selbst und kennzeichnet die
+Sitzung. Die Gremien stehen in `scripts/committees.mjs`, ihre Anzeigenamen in
+`committees` in `data/ui-texts.json`. Bauanträge nennen oft Grundstücke, deshalb
+dort besonders auf private Angaben achten.
+
 **Vergangene Sitzungen nachtragen:** Der Import funktioniert genauso, die Adresse
 kann dabei entfallen. Jede Sitzung bekommt eine eigene Datei. Ein erneuter Import
 derselben Sitzung überschreibt sie, `--remove-address` und `--remove-name` müssen
 dann wieder angegeben werden. `sitzungen.html` zeigt, welche Sitzungen eingepflegt sind und welche fehlen.
 
 `npm run update:past-meetings` übernimmt vergangene Termine aus dem Kalender der
-Stadt nach `data/council-meetings.json`. So bleiben sie erhalten, wenn die Stadt
+Stadt nach `data/past-meetings.json`. So bleiben sie erhalten, wenn die Stadt
 sie dort entfernt. Am besten bei jedem Import mit ausführen.
 
 Was beim Auslesen der PDFs zu beachten ist, steht in

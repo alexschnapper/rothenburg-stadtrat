@@ -137,7 +137,9 @@ describe("Import der Tagesordnung", () => {
   const agenda = parseAgenda(pages, SOURCE);
 
   test("nimmt die Adresse aus den gespeicherten Sitzungen", () => {
-    const meetings = [{ date: "2026-11-26", agendaUrl: SOURCE }];
+    const meetings = [
+      { date: "2026-11-26", committee: "council", agendaUrl: SOURCE }
+    ];
 
     expect(parseAgenda(pages, undefined, meetings).sourceUrl).toBe(SOURCE);
     expect(parseAgenda(pages, undefined, []).sourceUrl).toBeNull();
@@ -196,8 +198,8 @@ describe("Import der Tagesordnung", () => {
       "--source-url"
     );
     expect(() =>
-      parseAgenda([page("Gremium: Ausschuss für Kultur")], SOURCE)
-    ).toThrow("Stadtratssitzung");
+      parseAgenda([page("Gremium: Bürgerversammlung")], SOURCE)
+    ).toThrow("bekannten Gremiums");
   });
 });
 

@@ -1,6 +1,7 @@
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
+import { committeeOf, meetingId } from "./committees.mjs";
 
 /*
  * Erzeugt data/meetings.json aus dem öffentlichen Sitzungskalender der
@@ -82,25 +83,27 @@ function toMeeting(event) {
   };
 }
 
-// Vergangene Stadtratssitzungen mit Kalendertag in Rothenburg.
-function toPastCouncil({ start, title, agendaUrl }) {
+// Vergangene Sitzung mit Kalendertag in Rothenburg.
+function toPastMeeting({ start, title, agendaUrl }) {
   const date = new Intl.DateTimeFormat("sv-SE", {
     timeZone: "Europe/Berlin"
   }).format(new Date(start));
 
-  return { date, title, agendaUrl };
+  return { date, committee: committeeOf(title), title, agendaUrl };
 }
 
 /*
  * Ergänzt gespeicherte Sitzungen um neue. Alte bleiben erhalten, auch wenn
  * die Stadt sie aus dem Kalender entfernt.
  */
-export function mergeCouncilMeetings(saved, current) {
+export function mergePastMeetings(saved, current) {
+  const id = ({ date, committee }) => meetingId(date, committee);
+
   return [
     ...new Map(
-      [...saved, ...current].map((meeting) => [meeting.date, meeting])
+      [...saved, ...current].map((meeting) => [id(meeting), meeting])
     ).values()
-  ].sort((first, second) => first.date.localeCompare(second.date));
+  ].sort((first, second) => id(first).localeCompare(id(second)));
 }
 
 export function createMeetings(calendar, now = new Date()) {
@@ -135,9 +138,9 @@ export function createMeetings(calendar, now = new Date()) {
     .sort((first, second) => first.start.localeCompare(second.start));
   const isOver = ({ end }) => new Date(end) <= now;
   const meetings = allMeetings.filter((meeting) => !isOver(meeting));
-  const pastCouncil = allMeetings.filter(
-    (meeting) => meeting.type === "council" && isOver(meeting)
-  );
+  const over = allMeetings.filter(isOver);
+  // Bürgerversammlungen und Schulverband sind keine Gremien des Stadtrats.
+  const pastMeetings = over.filter(({ title }) => committeeOf(title));
 
   if (meetings.length === 0) {
     throw new Error("Der Kalender enthält keine künftigen Sitzungen.");
@@ -146,8 +149,8 @@ export function createMeetings(calendar, now = new Date()) {
   return {
     updatedAt: now.toISOString(),
     // Damit die Seite weiß, welche Tagesordnung zur letzten Sitzung gehört.
-    previousCouncil: pastCouncil.at(-1)?.start ?? null,
-    pastCouncil: pastCouncil.map(toPastCouncil),
+    previousCouncil: over.filter(({ type }) => type === "council").at(-1)?.start ?? null,
+    pastMeetings: pastMeetings.map(toPastMeeting),
     meetings
   };
 }
@@ -237,10 +240,10 @@ async function updateMeetingsFile(args = process.argv.slice(2)) {
 
   // Nur auf Wunsch, weil diese Datei zum Repository gehört.
   if (args.includes("--save-past")) {
-    const historyPath = resolve(projectRoot, "data/council-meetings.json");
-    const history = mergeCouncilMeetings(
+    const historyPath = resolve(projectRoot, "data/past-meetings.json");
+    const history = mergePastMeetings(
       JSON.parse(await readFile(historyPath, "utf8")),
-      data.pastCouncil ?? []
+      data.pastMeetings ?? []
     );
 
     await writeFile(

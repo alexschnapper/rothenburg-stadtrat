@@ -1,7 +1,8 @@
 import { readdir, readFile, writeFile } from "node:fs/promises";
 import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
-import { mergeCouncilMeetings } from "./update-meetings.mjs";
+import { committeeOf, meetingId } from "./committees.mjs";
+import { mergePastMeetings } from "./update-meetings.mjs";
 
 /*
  * Erzeugt data/agendas/<Datum>.json aus dem "Gesamten Sitzungspaket" (PDF) des
@@ -193,7 +194,28 @@ function parseItems(lines) {
   }));
 }
 
-function parseProposal(lines) {
+/*
+ * Der Titel steht unter der Beratungsfolge, deren Gremien auch mehrere Zeilen
+ * füllen. Er beginnt wie in der Bekanntmachung.
+ */
+function findTitleStart(lines, agendaTitle) {
+  const table = lines.findIndex(({ text }) => /^Beratungsfolge/.test(text));
+  const start = withoutSpaces(agendaTitle ?? "").slice(0, 12);
+  const index = lines.findIndex(
+    ({ text }, position) =>
+      position > table && start && withoutSpaces(text).startsWith(start)
+  );
+
+  return index !== -1
+    ? index
+    : lines.findIndex(
+        ({ text }, position) =>
+          position > table &&
+          !/^\p{Lu}\S*(rat|ausschuss|ausschusses|senat)( .*)? \d{2}\.\d{2}\.\d{4}( |$)/u.test(text)
+      );
+}
+
+function parseProposal(lines, agendaItems) {
   const [, kind, reference, number] = lines[0].text.match(PROPOSAL_START);
   const isPublic = lines.some(({ text }) =>
     /^Drucksache:.*- öffentlich -$/.test(text)
@@ -240,11 +262,9 @@ function parseProposal(lines) {
       }))
   ).replace(/^([IVX]+\/\d+|[A-Z]{2,4}) /, "");
 
-  // Der Titel steht zwischen Beratungsfolge und Anlagen.
-  const titleStart = lines.findIndex(
-    ({ text }, index) =>
-      index > indexOf(/^Beratungsfolge/) &&
-      !/^\p{Lu}\S*(rat|ausschuss|ausschusses|senat)( .*)? \d{2}\.\d{2}\.\d{4}( |$)/u.test(text)
+  const titleStart = findTitleStart(
+    lines,
+    agendaItems.find((item) => item.reference === reference)?.title
   );
 
   return {
@@ -262,10 +282,10 @@ function parseProposal(lines) {
 }
 
 /*
- * Ohne sourceUrl gilt der Link, der für das Datum in councilMeetings
- * (data/council-meetings.json) steht.
+ * Ohne sourceUrl gilt der Link, der für das Datum in pastMeetings
+ * (data/past-meetings.json) steht.
  */
-export function parseAgenda(pages, sourceUrl, councilMeetings = []) {
+export function parseAgenda(pages, sourceUrl, pastMeetings = []) {
   const cover = [];
   const proposalLines = [];
   let current = cover;
@@ -287,24 +307,32 @@ export function parseAgenda(pages, sourceUrl, councilMeetings = []) {
     );
   });
 
-  const committee = fieldValue(cover, "Gremium:") ?? "";
+  const committee = committeeOf(fieldValue(cover, "Gremium:") ?? "");
   const date = germanDate(fieldValue(cover, "Sitzungsdatum:"));
   const time = fieldValue(cover, "Sitzungsbeginn:")?.match(/\d{2}:\d{2}/)?.[0];
 
-  if (!/Stadtrat/.test(committee) || !date || !time) {
-    throw new Error("Keine Bekanntmachung einer Stadtratssitzung gefunden.");
+  if (!committee || !date || !time) {
+    throw new Error(
+      "Keine Bekanntmachung eines bekannten Gremiums gefunden. " +
+      "Die Gremien stehen in scripts/committees.mjs."
+    );
   }
 
   const url =
     sourceUrl ??
-    councilMeetings.find((meeting) => meeting.date === date)?.agendaUrl;
+    pastMeetings.find(
+      (meeting) => meeting.date === date && meeting.committee === committee
+    )?.agendaUrl;
 
   if (url && !url.startsWith(SOURCE_PREFIX)) {
     throw new Error(`--source-url muss mit ${SOURCE_PREFIX} beginnen.`);
   }
 
-  const proposals = proposalLines.map(parseProposal).filter(Boolean);
-  const items = parseItems(cover).map((item) => {
+  const agendaItems = parseItems(cover);
+  const proposals = proposalLines
+    .map((lines) => parseProposal(lines, agendaItems))
+    .filter(Boolean);
+  const items = agendaItems.map((item) => {
     const match = proposals.find(
       ({ number, reference }) =>
         number === item.number && reference === item.reference
@@ -319,6 +347,7 @@ export function parseAgenda(pages, sourceUrl, councilMeetings = []) {
 
   return {
     meeting: {
+      committee,
       date,
       time,
       location: fieldValue(cover, "Sitzungsort:") ?? ""
@@ -458,7 +487,7 @@ async function importAgenda(args = process.argv.slice(2)) {
     dirname(fileURLToPath(import.meta.url)),
     "../data"
   );
-  const historyPath = resolve(dataPath, "council-meetings.json");
+  const historyPath = resolve(dataPath, "past-meetings.json");
   const history = JSON.parse(await readFile(historyPath, "utf8"));
   const agenda = parseAgenda(
     await readPages(resolve(pdfPath)),
@@ -481,18 +510,31 @@ async function importAgenda(args = process.argv.slice(2)) {
   }
 
   const agendasPath = resolve(dataPath, "agendas");
-  const outputPath = resolve(agendasPath, `${agenda.meeting.date}.json`);
+  const outputPath = resolve(
+    agendasPath,
+    `${meetingId(agenda.meeting.date, agenda.meeting.committee)}.json`
+  );
   await writeFile(outputPath, `${json}\n`, "utf8");
 
   // Sitzungen, die älter sind als der Kalender der Stadt, fehlen dort.
-  const { date } = agenda.meeting;
+  const { date, committee } = agenda.meeting;
 
   if (
     date < new Date().toISOString().slice(0, 10) &&
-    !history.some((meeting) => meeting.date === date)
+    !history.some(
+      (meeting) => meeting.date === date && meeting.committee === committee
+    )
   ) {
-    const meetings = mergeCouncilMeetings(history, [
-      { date, title: "Stadtrat", agendaUrl: agenda.sourceUrl, manual: true }
+    const meetings = mergePastMeetings(history, [
+      {
+        date,
+        committee,
+        title: JSON.parse(
+          await readFile(resolve(dataPath, "ui-texts.json"), "utf8")
+        ).committees[committee],
+        agendaUrl: agenda.sourceUrl,
+        manual: true
+      }
     ]);
     await writeFile(
       historyPath,
@@ -503,7 +545,7 @@ async function importAgenda(args = process.argv.slice(2)) {
 
   // Der Browser kann kein Verzeichnis lesen und braucht diese Liste.
   const dates = (await readdir(agendasPath))
-    .filter((file) => /^\d{4}-\d{2}-\d{2}\.json$/.test(file))
+    .filter((file) => /^\d{4}-\d{2}-\d{2}(-[a-z]+)?\.json$/.test(file))
     .map((file) => file.replace(".json", ""))
     .sort();
   await writeFile(

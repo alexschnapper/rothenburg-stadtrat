@@ -1020,6 +1020,58 @@ dl div[hidden] {
   font-size: 0.875rem;
 }
 
+.archive-filter {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+  align-items: center;
+  font-weight: 750;
+}
+
+.archive .archive-filter {
+  margin-top: 16px;
+}
+
+.archive-filter select {
+  max-width: 100%;
+  min-height: 44px;
+  padding: 8px 12px;
+  font: inherit;
+  font-weight: 400;
+  color: var(--ink);
+  background: var(--surface);
+  border: 1px solid var(--muted);
+  border-radius: 10px;
+}
+
+.archive-filter select:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+}
+
+.committee-tag {
+  display: inline-block;
+  padding: 0 10px;
+  font-size: 0.875rem;
+  background: var(--paper);
+  border: 1px solid var(--muted);
+  border-radius: 999px;
+}
+
+.committee-council {
+  color: var(--surface);
+  background: var(--ink);
+  border-color: var(--ink);
+}
+
+.archive-progress-item + .archive-progress-item {
+  margin-top: 16px;
+}
+
+.archive [hidden] {
+  display: none;
+}
+
 .archive .archive-incomplete {
   margin-bottom: 12px;
 }
