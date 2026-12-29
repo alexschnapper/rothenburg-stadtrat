@@ -1,0 +1,138 @@
+{
+  "meeting": {
+    "committee": "kultur",
+    "date": "2026-03-23",
+    "time": "18:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2026-03-16",
+  "sourceUrl": "https://ratsinfo.rothenburg.de/tops/?__=UGhVM0hpd2NXNFdFcExjZXGA23K5bpmZGSWo28KIcns",
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 01.12.25",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Rothenburg ob der Tauber – die Märchenstadt?",
+      "reference": "BV-6/2026",
+      "proposal": {
+        "kind": "Beratungsvorlage",
+        "department": "Rothenburg Tourismus Service",
+        "background": [
+          "Im Rahmen seiner langjährigen Kooperation mit dem Campus Rothenburg der Hochschule Ansbach arbeitet der Tourismus Service mit Prof. Dr. Alexander Piazza im Kurs „Data Science“ immer wieder eng zusammen. Neben Wissenstransfer in digitalen Projekten und regelmäßigen Besucherumfragen fokussiert die Zusammenarbeit insbesondere auf frische Ideen von außen für Innovationen im Tourismus und darauf aufbauend ggfs. neue touristische Produkte. Im Wintersemester 2025/2026 war die Ansprache von Millennials (Geburtsjahrgänge von ca. 1981 bis ca. 1996, auch „Generation Y“ genannt) im deutschen Markt als studentische Projektarbeit definiert. Im mündlichen Sachvortrag stellen vier Studentinnen und Prof. Dr. Piazza die Kernaussagen der entwickelten Konzepte vor."
+        ],
+        "costs": [],
+        "decision": []
+      }
+    },
+    {
+      "number": "3",
+      "title": "Bilanz und Ausblick RothenburgMuseum, inklusive Ausblick \"Kultur im Klosterhof\" 2026",
+      "reference": "MI-13/2026",
+      "proposal": {
+        "kind": "Mitteilungsvorlage",
+        "department": "Rothenburg Tourismus Service",
+        "background": [
+          "Die Städtische Beauftragte für Kunst und Kultur, Franziska Krause, berichtet im mündlichen Sachvortrag über ihre Interimstätigkeit im RothenburgMuseum. Sie präsentiert die abschließenden Besucherzahlen für das Museumsjahr 2025 sowie die aktuellen Besucherzahlen. Darüber hinaus stellt Frau Krause die aktuellen Projekte des Museums vor und gibt einen Ausblick auf die Veranstaltungen der Reihe „Kultur im Klosterhof“ für diesen Sommer."
+        ],
+        "costs": [
+          "Auf der Haushaltsstelle 0.3000.6319 sind für das Haushaltsjahr 2026 für das Format „Kultur im Klosterhof“ 10.000 Euro eingestellt."
+        ],
+        "decision": []
+      }
+    },
+    {
+      "number": "4",
+      "title": "Bilanz des Tourismusjahrs 2025 und Ausblick auf 2026",
+      "reference": "MI-14/2026",
+      "proposal": {
+        "kind": "Mitteilungsvorlage",
+        "department": "Rothenburg Tourismus Service",
+        "background": [
+          "Im mündlichen Sachvortrag bilanziert Tourismusdirektor Dr. Jörg Christöphler das Tourismusjahr 2025 und gibt einen Ausblick auf 2026 und 2027."
+        ],
+        "costs": [],
+        "decision": []
+      }
+    },
+    {
+      "number": "5",
+      "title": "Gastronomische Leistungen auf dem Gelände des Spitalhofs während der Bayerischen Landesausstellung 2028 – Festlegung von Zulassungskriterien",
+      "reference": "VL-51/2026",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Zentrale Vergabestelle",
+        "background": [
+          "Für die vom 08. April bis 05. November 2028 stattfindende Landesausstellung „Kinder im Mittelalter“ ist eine Konzession über das gastronomische Angebot zu vergeben. Die Anforderungen wurden vom Rothenburg Tourismus Service (RTS) in Zusammenarbeit mit dem Haus der Bayerischen Geschichte zusammengestellt.",
+          "Aufgrund der personellen Engpässe in der Gastronomie und angesichts des gebotenen zeitlichen Vorlaufs muss die Ausschreibung zeitnah erfolgen. Bewerbungsschluss soll der 30. April 2026 sein. Die eingehenden Bewerbungen sollen wie folgt bewertet werden:",
+          "– themengerechte Attraktivität und Vielfalt der Waren max. 40 Punkte",
+          "– Personalkonzept max. 30 Punkte",
+          "– Entsorgung, Nachhaltigkeit max. 20 Punkte",
+          "– Angebot zur pauschalen Pacht max. 10 Punkte",
+          "Sämtliche Bewerbungen, die am Auswahlverfahren teilnehmen, werden durch eine Kommission bewertet. Die Auswahlkommission besteht aus 3 Mitarbeitern der Stadtverwaltung, die vom Oberbürgermeister benannt werden."
+        ],
+        "costs": [
+          "Bereitstellung von 4-5 Buden aus dem Weihnachtsmarktbestand"
+        ],
+        "decision": [
+          "Der Kultur- und Tourismusausschuss stimmt der Vergaberichtlinie mit den dargestellten Zulassungskriterien für die gastronomische Versorgung der Veranstaltung „Kinder im Mittelalter“ zu."
+        ]
+      }
+    },
+    {
+      "number": "6",
+      "title": "Nachfolgeregelung für den Original Rothenburger Nachtwächter",
+      "reference": "VL-64/2026",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Rothenburg Tourismus Service",
+        "background": [
+          "Am 31. Oktober 2026 wird Hans Georg Baumgartner als Original Rothenburger Nachtwächter nach mehr als 30 Jahren erfolgreicher selbständiger Tätigkeit seine beiden letzten Führungen um 20 Uhr und 21:30 Uhr anbieten. Die Ära einer „bayerischen Marke“ (so der ehem. Wirtschaftsminister Martin Zeil 2012 auf der ITB) geht damit zu Ende.",
+          "Der Rothenburger Nachtwächter ist für Rothenburgs Tourismus ein bedeutender, positiv assoziierter Imageträger. Dieses positive Image, gerade im englischsprachigen Raum, darf nicht verspielt werden, und die Nachfolge von Hans Georg Baumgartner sollte durch ein strukturiertes und transparentes Verfahren geklärt werden.",
+          "Bis zum Kultur- und Tourismusausschuss am 6. Juli 2026 sollten daher von einer durch den Kultur- und Tourismusausschuss bestellten Findungskommission Kriterien für die Nachtwächter-Nachfolge festgelegt und im Ausschuss am 6. Juli beschlossen werden. Im Anschluss kann dann die Ausschreibung des Rothenburger Nachtwächters öffentlich erfolgen.",
+          "Der RTS schlägt als Mitglieder der Findungskommission dem Tourismus und dem städtischen Marketing nahestehende Personen vor:",
+          "– Hans Georg Baumgartner",
+          "– Claudia Brand, 1. Vorsitzende des Vereins Rothenburger Gästeführer",
+          "– Markus Meinold, 1. Vorsitzender des Bayerischen Hotel- und Gaststättenverbandes Rothenburg ob der Tauber",
+          "– Jutta Striffler, 2. Vorsitzende des Rothenburger Verkehrsvereins e.V.",
+          "– Brigitte Orf, Geschäftsführerin des Stadtmarketing e.V.",
+          "– Stefanie Mälzer, Wirtschaftsförderung",
+          "– Oliver Raapke, Leiter der Tourist Information",
+          "– Claudia Weisbrod, Vertrieb und Marketing RTS",
+          "Zentrale Kriterien für die Nachbesetzung werden u.a. sein:",
+          "– Selbständige, unternehmerische Tätigkeit",
+          "– Konstanz / Verlässlichkeit (Einhaltung der kommunizierten öffentlichen Führungstermine)",
+          "– Kontinuität des Führungslaufs",
+          "– Konsistenz der \"Marke\": Es wird keine Rolle gespielt, die Person IST der Nachtwächter – ein eigenständiger „Character“",
+          "– Kohärenz und Dramaturgie (Skript und Pointen/\"punchlines\")",
+          "– Nachweisliche Kenntnis der Funktionen eines Nachtwächters in vormoderner Zeit",
+          "– Gründliche Kenntnisse der Rothenburger Stadtgeschichte",
+          "– Ausbildung zum zertifizierten Gästeführer",
+          "– Klare und sehr gute Artikulation im öffentlichen Raum",
+          "– Nachweislich sehr gutes US-Englisch",
+          "– Eine der Funktion und der historischen Rolle entsprechende Gewandung samt Accessoires (Hellebarde und Laterne)",
+          "– Sonstiges"
+        ],
+        "costs": [],
+        "decision": [
+          "Der Kultur- und Tourismusausschuss beschließt die Einrichtung einer Findungskommission mit den benannten Mitgliedern und das vom RTS vorgeschlagene Verfahren."
+        ]
+      }
+    },
+    {
+      "number": "7",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "8",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

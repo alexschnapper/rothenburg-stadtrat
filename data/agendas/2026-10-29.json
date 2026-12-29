@@ -1,0 +1,140 @@
+{
+  "meeting": {
+    "committee": "council",
+    "date": "2026-10-29",
+    "time": "19:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2026-10-22",
+  "sourceUrl": "https://ratsinfo.rothenburg.de/tops/?__=UGhVM0hpd2NXNFdFcExjZXYOa7Kl_oWC91QrAGfBUok",
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 01.10.2026",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Städtebaufördermittel für die Sanierung der Herrngasse 11 Rückgebäude",
+      "reference": "VL-74/2026 1. Ergänzung",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Das Anwesen Herrngasse 11 Rückgebäude soll instandgesetzt und saniert werden. Das Anwesen liegt im Sanierungsgebiet Altstadt.",
+          "Zu den Gesamtkosten der Sanierung i.H.v. 1.464.193,04 € wird die Bewilligung von Fördermitteln aus dem Städtebauförderungsprogramm beantragt. Die Regierung hat im Vorfeld die eingereichten Unterlagen geprüft und stellt grundsätzlich eine Förderung in Aussicht.",
+          "Es wird auf die Vorlage VL-196/2026 verwiesen. Nach diesem Beschluss ist die städtische Förderobergrenze bei privaten unternehmerischen Nutzungszwecken in der Städtebauförderung auf max. 50.000 € begrenzt (Gesamtförderung 125.000 €). Dies ist beim vorliegenden Antrag einschlägig.",
+          "Bei Investitionsobjekten mit besonderer städtebaulicher Bedeutung und überragendem öffentlichen Interesse sind Einzelfallentscheidungen möglich.",
+          "Die Verwaltung schlägt vor, den Antrag mit der genannten Förderobergrenze zu unterstützen."
+        ],
+        "costs": [
+          "Entsprechende Mittel sind in der Finanzplanung 2027ff bei HHSt. 1.3650.9880 eingeplant. Zur Finanzierung wird auf die Beschlussvorlage zur Jahresmeldung zur Städtebauförderung im Herbst 2026 verwiesen. Entsprechende Mittel sind für den Haushaltsplan 2027 vorzusehen."
+        ],
+        "decision": [
+          "Das Sanierungsvorhaben Herrngasse 11 Rückgebäude wird mit einem städtischen Eigenanteil in Höhe von max. 50.000 € aus Mitteln der Städtebauförderung gefördert (Gesamtförderung 125.000 €). Mit dem Eigentümer ist eine entsprechende Modernisierungsvereinbarung abzuschließen."
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "title": "Anpassung der Eintrittsgebühren für den Rathausturm",
+      "reference": "VL-157/2026",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Nachdem der Rathausturm auf Grund der Corona-Pandemie temporär immer wieder geschlossen werden musste, steigen seit 2022 langsam wieder die Besucherzahlen. Im vergangenen Jahr besuchten den Turm 1.700 Kinder unter 14 Jahren, 35.991 Erwachsene, 492 Besucher mit Schwerbehinderung, 1.776 Familien, 606 Personen im Gruppentarif und 91 Besucher mit Ehrenamtskarte. Insgesamt wurden 168.108,00 € an Eintrittsgebühren vereinnahmt.",
+          "Die letzte Anpassung der Eintrittsgebühren erfolgte zum 01.06.2024. Auf Grund der Verteuerung im Allgemeinen (Löhne, Strom etc.), schlägt die Verwaltung eine Anpassung der Eintrittsgebühren ab dem 01.02.27 wie folgt vor:",
+          "-Erwachsene von 4,00 € auf 5,00 € -Kinder U14 Jahren von 2,00 € auf 3,00 € -Gruppen ab 10 Personen von 3,00 € auf 4,00 € -Schwerbehinderte Personen von 2,00 € auf 3,00 € -Familientarif (2 Erw. + 2 oder mehr Kinder) von 10,00 € auf 13,00 €",
+          "Inhaber der bayer. Ehrenamtskarte erhalten nach wie vor eine Vergünstigung von 50% auf den regulären Eintrittspreis."
+        ],
+        "costs": [
+          "Erwartete Mehreinnahmen von rd. 60.000 € bei HHSt. 0.3650.1100"
+        ],
+        "decision": [
+          "Für den Rathausturm gelten ab 01. Februar 2027 folgende Eintrittspreise:",
+          "-Erwachsene 5,00 € -Kinder unter 14 Jahren 3,00 € -Gruppen ab 10 Personen 4,00 € -Schwerbehinderte Personen 3,00 €. -Familien (2 Erw. + 2 oder mehr Kinder) 13,00 €."
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Erlass einer neuen Hundesteuersatzung",
+      "reference": "VL-236/2026",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Einwohnermeldeamt",
+        "background": [
+          "Aufgrund des Art. 3 Abs. 1 des Kommunalabgabengesetzes hat die Stadt Rothenburg ob der Tauber eine Satzung für die Erhebung der Hundesteuer (Hundesteuersatzung) erlassen (letzte Änderung 01.01.2007).",
+          "Gemäß Berichtigung der Bekanntmachung zur Änderung der Bekanntmachung über eine Mustersatzung zur Erhebung einer Hundesteuer vom 22.07.2025 soll eine neue angepasste Hundesteuersatzung der Stadt Rothenburg ob der Tauber ab 01.01.2027 erlassen werden.",
+          "Im Rahmen dieser Anpassung sollen auch die Steuersätze angepasst werden, da diese seit 2007 nicht mehr erhöht wurden.",
+          "Bisher:",
+          "– für den ersten Hund 40€",
+          "– für den zweiten Hund 70€",
+          "– für jeden weiteren Hund 100€",
+          "– Kampfhunde 500€",
+          "Es wird deshalb vorgeschlagen die Hundesteuer ab 01.01.2027 (Fälligkeit ab 15.02.2027) wie folgt zu erhöhen",
+          "– für den ersten Hund 50€",
+          "– für den zweiten Hund 80€",
+          "– für jeden weiteren Hund 120€",
+          "– Kampfhunde 600€",
+          "Die neue Hundesteuersatzung der Stadt Rothenburg ob der Tauber sieht in Anlehnung an die Mustersatzung folgende weitere wesentliche Änderungen vor:",
+          "– Züchtersteuer",
+          "– Bisher: Von Hundezüchtern, die mindestens zwei rassereine Hunde der gleichen Rasse in zuchtfähigem Alter, darunter eine Hündin, zu Zuchtzwecken halten, wird die Steuer für Hunde dieser Rasse in der Form der Züchtersteuer erhoben. Die Züchtersteuer beträgt für jeden Hund, der zu Zuchtzwecken gehalten wird, die Hälfte des Steuersatzes. Die Züchtung von Kampfhunden ist davon ausgenommen.",
+          "– Neu: keine Ermäßigung vorgesehen",
+          "– Hunde, die in Weiler gehalten werden",
+          "– Bisher: Als Weiler gilt eine Mehrzahl benachbarter Anwesen, die zusammen nicht mehr als 300 Einwohner zählen und deren Wohngebäude mehr als 500 m von jedem anderen Wohngebäude entfernt sind. Die Steuer wird um die Hälfte ermäßigt.",
+          "– Neu: keine Ermäßigung vorgesehen",
+          "– Hunde, die aus Tierheimen übernommen werden",
+          "– Bisher: Steuerfreiheit im Jahr der Übernahme und dem darauffolgenden Kalenderjahr. Maßgebend ist die Vorlage einer Bescheinigung des Tierheims. Kampfhunde i.S.v. § 5 a sind hiervon ausgenommen.",
+          "– Neu: Die Mustersatzung sieht hier nur eine Ermäßigung für die Übernahme aus inländischen Einrichtungen für die ersten zwölf Monate vor.",
+          "– Fälligkeit",
+          "– Bisher: Die Hundesteuer wird am 01.02. eines jeden Kalenderjahres fällig.",
+          "– Neu: Die Hundesteuer wird am 15.02. eines jeden Kalenderjahres fällig."
+        ],
+        "costs": [
+          "ca. 4.850€ Mehreinnahmen jährlich",
+          "Ausgaben Neuerstellung Bescheide einmalig ca. 750€"
+        ],
+        "decision": [
+          "Die neue Hundesteuersatzung ab 01.01.2027 wird beschlossen."
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "title": "Festlegung der Maßnahmen aus dem aktuellen Radverkehrswegekonzept der Stadt Rothenburg ob der Tauber",
+      "reference": "VL-243/2026",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Straßenverkehrsamt / Verkehrs überwachung",
+        "background": [
+          "Durch das Stadt- und Verkehrsplanungsbüro Kaulen wurde für die Stadt Rothenburg ob der Tauber ein Radverkehrswegekonzept erstellt und bereits im Oktober 2025 dem Stadtrat vorgestellt (MI-97/2025). Die erarbeitenden Maßnahmen wurden den Stadträten zugeschickt und den Bürgern über die Homepage der Stadt Rothenburg ob der Tauber zur Verfügung gestellt. Ebenfalls fand im März 2026 noch eine öffentliche Bürgerinformation statt, bei der Herr Kaulen vom Planungsbüro das Ergebnis der Untersuchung vorstellte.",
+          "Das Straßenverkehrsamt der Stadt Rothenburg ob der Tauber hat die umzusetzenden Maßnahmen aus den einzelnen Übersichten herausgearbeitet. Bei der Übersicht über die punktuellen Maßnahmen sollen die Mängel, die mit Priorität 1 festgelegt wurden, sukzessive im Jahr 2027 umgesetzt werden. Bei den aufgeführten Mängeln sind bereits Maßnahmen abgearbeitet worden (siehe Nr. 2 – Alter Stadtgraben oder Nr. 40 – Geh- und Radwegbrücke Nördlinger Straße). Es sollte aber auch hierbei erwähnt werden, dass nicht alle Maßnahmen durch die Stadt Rothenburg ob der Tauber umgesetzt werden können. Einige Verbesserungsmaßnahmen betreffen Staatsstraßen im Stadtgebiet. Die Zuständigkeit liegt hier beim Staatlichen Bauamt Ansbach. Die Maßnahmen werden dem Staatlichen Bauamt Ansbach zur Prüfung vorgelegt.",
+          "Als weitere Maßnahme - auch zur Schulwegsicherung - sollen der Topplerweg und der Friedrich-Hörner-Weg für eine Umgestaltung zur Fahrradstraße untersucht werden. Die Verkehrsplanung und gegebenenfalls auch die Umsetzung sollen im Jahr 2027 durchgeführt werden. In diesem Zuge soll auch die Verkehrsführung vor dem Rödertor und die Kreuzung Ansbacher Straße / Erlbacher Straße untersucht werden."
+        ],
+        "costs": [
+          "Haushaltsmittel für die Umsetzung der Maßnahmen für das Radwegeverkehrskonzept sind auf Haushaltsstelle 1.5941.9510 mit 10.000,00 € veranschlagt. Haushaltsmittel für die Planung und Umsetzung der Fahrradstraße Topplerweg sind auf Haushaltsstelle 1.5941.9510 mit 20.000,00 € (Planung) und 70.000,00 € (Umsetzung) eingeplant.",
+          "Je nach förderfähigen Kosten und Förderprogramm können für die Fahrradstraße ca. 60-80 % Fördergelder beantragt werden."
+        ],
+        "decision": [
+          "1. Das Straßenverkehrsamt wird beauftragt, die punktuellen Maßnahmen mit Priorität 1 sukzessive umzusetzen.",
+          "2. Die Verkehrsplanung für die Fahrradstraße Topplerweg / Friedrich-Hörner-Weg und die Planung der Verkehrsführung vor dem Rödertor und der Kreuzung Ansbacher Straße / Erlbacher sollen weiterverfolgt werden."
+        ]
+      }
+    },
+    {
+      "number": "6",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "7",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

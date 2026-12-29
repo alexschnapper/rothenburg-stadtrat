@@ -31,22 +31,21 @@ function archiveMeetings(history, calendar) {
 }
 
 /*
- * Ohne Auswahl erscheint die nächste Tagesordnung des Stadtrats, sonst die
- * neueste. Ausschüsse erscheinen nur auf Wunsch.
+ * Ohne Auswahl erscheint nur die Tagesordnung einer bevorstehenden
+ * Stadtratssitzung. Vergangene Sitzungen und Ausschüsse erscheinen auf Wunsch.
  */
 function selectAgendaId(ids, requested, now = new Date()) {
   if (requested) {
     return ids.includes(requested) ? requested : null;
   }
 
-  const dates = ids.filter(isCouncilId).sort();
-
   return (
-    dates.find(
-      (date) => meetingDayNumber(archiveDate(date)) >= meetingDayNumber(now)
-    ) ??
-    dates.at(-1) ??
-    null
+    ids
+      .filter(isCouncilId)
+      .sort()
+      .find(
+        (date) => meetingDayNumber(archiveDate(date)) >= meetingDayNumber(now)
+      ) ?? null
   );
 }
 
@@ -219,30 +218,68 @@ function setupArchiveTabs(years, selectedIndex) {
   });
 
   select(selectedIndex);
+
+  return select;
 }
 
-// Auswahl nach Gremium. Angeboten wird nur, was in der Liste vorkommt.
-function committeeOptions(meetings) {
+// Angeboten wird nur, was in der Liste vorkommt, der Stadtrat zuerst.
+function usedCommittees(meetings) {
   const committees = [...new Set(meetings.map(({ committee }) => committee))];
-  const options = committees
+
+  return committees
     .map((committee) => [committee, committeeLabel(committee)])
     .sort(
       ([first, firstLabel], [second, secondLabel]) =>
         (second === "council") - (first === "council") ||
         firstLabel.localeCompare(secondLabel, "de")
     );
-
-  return [
-    new Option(uiText("archive.filterAll", "Alle Gremien"), ""),
-    ...options.map(([committee, label]) => new Option(label, committee))
-  ];
 }
 
-function setupArchiveFilter(meetings, onChange) {
-  const select = document.getElementById("archiveFilter");
+const committeeOptions = (meetings) => [
+  new Option(uiText("archive.filterAll", "Alle Gremien"), ""),
+  ...usedCommittees(meetings).map(
+    ([committee, label]) => new Option(label, committee)
+  )
+];
 
-  select.replaceChildren(...committeeOptions(meetings));
-  select.addEventListener("change", () => onChange(select.value));
+/*
+ * Ein Knopf je Gremium, mehrere lassen sich verbinden. "Alle Gremien" setzt
+ * die Auswahl zurück, ein zweiter Klick auf ein Gremium nimmt es heraus.
+ */
+function setupArchiveFilter(meetings, onChange) {
+  const selected = new Set();
+  const chips = [
+    ["", uiText("archive.filterAll", "Alle Gremien")],
+    ...usedCommittees(meetings)
+  ].map(([committee, label]) => {
+    const chip = agendaElement("button", "archive-chip", label);
+
+    chip.type = "button";
+    chip.addEventListener("click", () => {
+      if (!committee) {
+        selected.clear();
+      } else if (!selected.delete(committee)) {
+        selected.add(committee);
+      }
+
+      update();
+      onChange(selected);
+    });
+
+    return [committee, chip];
+  });
+  const update = () =>
+    chips.forEach(([committee, chip]) =>
+      chip.setAttribute(
+        "aria-pressed",
+        String(committee ? selected.has(committee) : selected.size === 0)
+      )
+    );
+
+  document
+    .getElementById("archiveFilter")
+    .replaceChildren(...chips.map(([, chip]) => chip));
+  update();
 }
 
 // Der Balken ist nur Bild, der Satz darüber nennt dieselben Zahlen.
@@ -329,16 +366,30 @@ function setupArchive(history, calendar, ids, shownId) {
       shownId
     )
   );
-  const show = (committee) =>
-    years.forEach(({ update }, index) =>
-      update(
-        meetings.filter(
-          (meeting) =>
-            meeting.date.startsWith(names[index]) &&
-            (!committee || meeting.committee === committee)
-        )
-      )
+  const show = (committees) => {
+    const matches = meetings.filter(
+      ({ committee }) => committees.size === 0 || committees.has(committee)
     );
+    const inYear = names.map((year) =>
+      matches.filter(({ date }) => date.startsWith(year))
+    );
+    const shown = years.findIndex(({ panel }) => !panel.hidden);
+
+    years.forEach(({ update }, index) => update(inYear[index]));
+
+    // Manche Gremien gab es nur in einzelnen Jahren.
+    if (inYear[shown].length === 0) {
+      selectYear(inYear.findIndex((list) => list.length > 0));
+    }
+
+    document.getElementById("archiveStatus").textContent =
+      committees.size === 0
+        ? ""
+        : (matches.length === 1
+            ? uiText("archive.filterOne", "1 Sitzung in dieser Auswahl.")
+            : uiText("archive.filterMany", "{count} Sitzungen in dieser Auswahl.")
+          ).replace("{count}", String(matches.length));
+  };
 
   document
     .getElementById("archiveTabs")
@@ -346,9 +397,14 @@ function setupArchive(history, calendar, ids, shownId) {
   document
     .getElementById("archivePanels")
     .replaceChildren(...years.map(({ panel }) => panel));
-  setupArchiveTabs(years, Math.max(0, names.indexOf(shownId?.slice(0, 4))));
+
+  const selectYear = setupArchiveTabs(
+    years,
+    Math.max(0, names.indexOf(shownId?.slice(0, 4)))
+  );
+
   setupArchiveFilter(meetings, show);
-  show("");
+  show(new Set());
   renderArchiveProgress(meetings, ids);
   document.getElementById("archive").hidden = false;
 }

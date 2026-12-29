@@ -1,0 +1,377 @@
+{
+  "meeting": {
+    "committee": "council",
+    "date": "2026-10-01",
+    "time": "19:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2026-09-24",
+  "sourceUrl": "https://ratsinfo.rothenburg.de/tops/?__=UGhVM0hpd2NXNFdFcExjZXRJs3VATcwWDd7BPw4W-UM",
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 30.07.2026",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "34. Änderung des Regionalplans der Region Westmittelfranken (8); Teilkapitel 6.2.2 Windenergie - Beteiligung der Stadt Rothenburg ob der Tauber",
+      "reference": "VL-216/2026",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Im Rahmen der 34. Änderung des Regionalplans der Region Westmittelfranken (8), Teilkapitel 6.2.2 Windenergie erhielt die Stadt Rothenburg ob der Tauber im Beteiligungsverfahren Gelegenheit zur Stellungnahme.",
+          "Die Stadt Rothenburg ob der Tauber ist mit dem Vorbehaltsgebiet WK 240 (ehemals WK 38) für Windenergie des Regionalplans Region Westmittelfranken (8) – 34. Änderung – Teilkapitel 6.2.2 „Windenergie“ Beteiligte am Verfahren.",
+          "Das Vorbehaltsgebiet WK 240 ist im Zuge der Gesamtfortschreibung des Kap. RP8 6.2.2 Windenergie eine gebietsgleiche Überprüfung des bestehenden Vorbehaltsgebietes WK 38, welches im Zuge der 15./16. Änderung des RP8 (in Kraft getreten am 01.09.2012) ausgewiesen wurde und mit Windenergieanlagen vollbelegt ist.",
+          "Innerhalb der WK 240 besteht nach Kenntnisstand bei Planerstellung keine verändert abwägungserhebliche Sachlage gegenüber der Erstausweisung. Das Gebiet entspricht demnach den Maßgaben gem. Anlage zu 6.2.2 Kriterienkatalog Windenergie.",
+          "Erheblich entgegenstehende Fachbelange sind nicht ersichtlich.",
+          "Von einer Erweiterung des Gebietes wurde aufgrund diverser, im Umfeld wirkender Restriktionen (insbesondere Siedlungsabstand, Regionsgrenze, VR/VB Bodenschätze) abgesehen.",
+          "Aufgrund der vollumfänglichen Überlagerung mit dem Vorbehaltsgebiet CA 104 zum Abbau von Kalkstein, welche als Erweiterungsfläche eines westlich gelegenen, aktiven Abbaus vorgesehen ist, wird das Gebiet nicht zum Vorranggebiet aufgestuft. Zwischen beiden Nutzungen besteht eine zeitlich-räumliche Nutzungskoordination, welche eine vorrangige Nutzung der Windenergie in diesem Bereich ausschließt.",
+          "Die Änderungsbegründung des Vorbehaltsgebiets WK 240 sowie Planausschnitte sind aus der Anlage ersichtlich."
+        ],
+        "costs": [],
+        "decision": [
+          "Die Stadt Rothenburg ob der Tauber nimmt die Planungen zur 34. Änderung des Regionalplans de Region Westmittelfranken (8), Teilkapitel 6.2.2 „Windenergie“ zur Kenntnis und erhebt keine Einwände.",
+          "Eine Stellungnahme im Beteiligungsverfahren wird nicht abgegeben."
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "title": "Bauleitplanung der Stadt Rothenburg ob der Tauber; Bebauungsplan XLI \"Wohn- und Mischgebiet Ansbacher Straße\" und 20. Tektur des Flächennutzungsplans - Aufhebung Aufstellungsbeschluss",
+      "reference": "VL-180/2026",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Der Stadtrat der Stadt Rothenburg ob der Tauber hat in seiner Sitzung am 30.11.2023 die Aufstellung des Bebauungsplans XLI „Wohn- und Mischgebiet Ansbacher Straße“ und die 20. Tektur des Flächennutzungsplans beschlossen. Der genaue Lageplan der geplanten Flächen kann der Anlage entnommen werden.",
+          "Die Eigentümer der privaten Eigentumsflächen standen dem Vorhaben, hier Baurecht durch ein Bauleitplanverfahren zu schaffen, nicht positiv gegenüber.",
+          "Weiterhin lagen Erkenntnisse bezüglich der Kanalerschließung vor, dass eine Umsetzung des Bebauungsplans hohe Kosten verursachen würde, die nicht mehr in Relation zu dem geplanten Baugebiet stehen.",
+          "Um für die in städtischem Eigentum befindlichen FlNrn 2439 und 2440 Baurecht zu schaffen, wurden die beiden Vorhaben nach § 34 BauGB Innenbereich genehmigt. Die Voraussetzung der gesicherten Erschließung war hierbei erfüllt.",
+          "Der Aufstellungsbeschluss vom 30.11.2023 für den Bebauungsplan XLI „Wohn- und Mischgebiet Ansbacher Straße“ und die 20. Tektur des Flächennutzungsplans sind nun aufzuheben."
+        ],
+        "costs": [
+          "Vermessungskosten, Voruntersuchung Erschließungsplanung ca. 8.000,00 €."
+        ],
+        "decision": [
+          "Der Aufstellungsbeschluss vom 30.11.2023 für den Bebauungsplan XLI „Wohn- und Mischgebiet Ansbacher Straße“ und die 20. Tektur des Flächennutzungsplans wird aufgehoben."
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Schrannenplatz, Rothenburg ob der Tauber - Begrünung",
+      "reference": "VL-224/2026",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Tiefbau Technik",
+        "background": [
+          "Bereits seit mehreren Jahren gibt es den Wunsch der Fraktionen, konkretisiert auch durch einen Antrag der CSU, mehr Begrünung in der Altstadt zu realisieren. Die Verwaltung prüft bei jeder Baumaßnahme diese Umsetzbarkeit, stellt aber immer wieder fest, dass Baumpflanzungen im historischen Altstadtbereich extrem schwierig und kostenintensiv sind.",
+          "Archäologie und flächendeckende Leitungstrassen sind hier das Problem. Die Baumpflanzungen am Kapellenplatz sind ein Beispiel hierfür.",
+          "Dennoch soll in der Altstadt weiterhin sowohl der Aufenthaltscharakter, als auch das Mikroklima verbessert werden. Dafür hat das Stadtbauamt die Möglichkeiten für eine Begrünung am Schrannenplatz überprüft. Es wurde eine Lösung erarbeitet, die den verschiedenen Nutzungen Rechnung trägt. Auf Grund der historischen Vorprägung des Platzes wird aber auch hier eine hohe Dichte an Bodendenkmälern erwartet, weshalb auf großflächige Eingriffe zur Entsiegelung verzichtet wird. Die vorhandenen Leitungstrassen sind jedoch überschaubar.",
+          "Vorschläge zur Umsetzung:",
+          "1. Verbesserung der Bestandspflanzungen:",
+          "Aktuell wird der Schrannenplatz im Süden und Norden von zwei Grünflächen mit Bäumen eingefasst. Das Problem besteht darin, dass diese nicht mit ausreichend Wasser versorgt werden. In einem ersten Schritt sollen deshalb die Grünflächen umstrukturiert und die Standorte für die Bäume im Bestand verbessert werden. Dazu wird der bodennahe Bewuchs unter den Bäumen entfernt, um die Wasser- Konkurrenz zu reduzieren. Die Querungen aus Gehwegplatten werden entnommen, Oberboden wird aufgelockert, um das Oberflächenwasser besser in den Wurzelbereich zu transportieren. Langfristig soll durch das Anpflanzen von geeigneten Dünge- Pflanzen (wie Lupinen) eine Humusschicht aufgebaut werden, welche die Bäume natürlich nutzen können. Der Bestand von 10 Bäumen soll so gestützt und erhalten werden.",
+          "2. Neue Baumpflanzungen:",
+          "Zentral in der Mitte des Schrannenplatzes sollen drei Pflanzinseln angelegt werden. Die Größe der Pflanzflächen mit Einfassungen wurde so gewählt, dass sie sich in das Raster der bestehenden Parkstände einreiht. Die Pflanzinseln besitzen eine Breite von 250 cm und eine Länge von 400 cm. Somit entfallen bei der Umsetzung im Ganzen sechs Parkplätze. Durch einen Fachplaner wird empfohlen, dass im Winter anfallende und durch Streusalz belastete Oberflächen- Tauwasser aus den Pflanzinseln fern zu halten. Daher empfiehlt sich eine Einfassung durch Bordstein bzw. Beet- Einfassungen. Beim vorgestellten System (s. Anlage) wird die Einfassung zugleich als Sitzbank angeboten, was später eine Nutzung im Schattenbereich der Bäume ermöglicht.",
+          "Bei der Entscheidung für die Neupflanzungen wurden die verschiedenen Nutzungen des Platzes berücksichtigt. Die Herbstmesse kann weiterhin stattfinden. Weiterhin wurden die Standorte nach der unterirdischen Infrastruktur ausgewählt. Sowohl auf Kanalleitungen als auch auf Sparten der Versorgung wurde Rücksicht genommen. Es wird eine archäologische Betreuung der Bauarbeiten erforderlich sein.",
+          "Die Kostenschätzung in der Anlage beinhaltet sowohl die Maßnahmen zur Verbesserung des vorhandenen Baumbestandes, als auch die Kosten für die neu anzulegenden Pflanzinseln. Die Kostenschätzung beruht auf Erfahrungswerten aus vergleichbaren Baumaßnahmen. Auf Grundlage der Kostenschätzung kann von der Stadt ein Förderantrag gemäß KfW-444 „NKK - Natürlicher Klimaschutz in Kommunen\" gestellt werden. Unter bestimmten Voraussetzungen sind in diesem Programm Neupflanzungen, die Entwicklungspflege bei Neupflanzungen und die Standortoptimierung bei Bestandsbäumen förderfähig; für finanzschwache Kommunen beträgt die Förderung bis zu 80% der zuwendungsfähigen Kosten."
+        ],
+        "costs": [
+          "Die Kostenschätzung gesamt beläuft sich auf ca. 120.000,00 Euro brutto, davon entfallen ca. 17.000,00 € auf den Erhalt der Bestandsbäume, ca. 58.000,00 € für Neupflanzungen und ca. 44.000,00 € auf die Archäologie.",
+          "2026 sind zum Erhalt der Bestandsbäume Mittel unter der Haushaltsstelle 0.5811.5165 vorhanden und zusätzlich sind unter der Haushaltsstelle 0.6300.5130 Mittel für neue Baumpflanzungen in Höhe von 100.000,00 Euro eingeplant.",
+          "Alle Abrechnungen im Zusammenhang mit dieser Maßnahme, die im Jahre 2026 nicht mehr kassenwirksam werden, sind neu als Mittel im Haushalt 2027 unter der Haushaltsstelle 1.6300.9510 einzuplanen und müssen im Vorgriff auf dem Haushalt 2027 freigegeben werden. Die Förderung ist beantragt. In diesem Programm sind für die zuwendungsfähigen Kosten bis zu 80 % Förderung möglich."
+        ],
+        "decision": [
+          "Die Stadtverwaltung wird beauftragt die Begrünung des Schrannenplatzes umzusetzen und das Vergabeverfahren einzuleiten. Die notwendigen Haushaltsmittel werden im Vorgriff auf den Haushalt 2027 freigegeben."
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "title": "Kostenbeteiligung an der Errichtung einer Lichtsignalanlage an der Kreuzung ST 1022 / Schnepfendorf / Bettenfeld - Vereinbarung über die Änderung und den künftigen Unterhalt",
+      "reference": "VL-229/2026",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Tiefbau Technik",
+        "background": [
+          "In Zusammenarbeit mit dem Staatlichen Bauamt Ansbach und dem Landratsamt Ansbach soll an der Kreuzung ST 1022 / Schnepfendorf / Bettenfeld eine Lichtsignalanlage errichtet werden. Auf die Vorlage VL-257/2025 wird verwiesen.",
+          "Die Vereinbarung über die Änderung und den künftigen Unterhalt der bestehenden Kreuzung liegt inzwischen vor und ist als Anlage angefügt."
+        ],
+        "costs": [
+          "Der Kostenanteil der Stadt Rothenburg liegt nach der aktuellsten Kostenteilung (s. Anlage 2) bei 108.219,22 €. Hierfür stehen im Haushalt 2026 Mittel in Höhe von 75.000,00 € zur Verfügung. Weitere Haushaltsmittel von ca. 35.000,00 € sind im Haushalt 2027 einzuplanen."
+        ],
+        "decision": [
+          "Der beiliegenden Vereinbarung vom 31.08.2026 wird zugestimmt. Die benötigten Mittel in Höhe von 35.000,00 € werden im Vorgriff auf dem Haushalt 2027 freigegeben."
+        ]
+      }
+    },
+    {
+      "number": "6",
+      "title": "Festlegung von Maßgaben für die Städtebauförderung/Förderobergrenze",
+      "reference": "VL-196/2026",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Es wird auf die Vorlage BV-9/2026 und BV-12/2026 verwiesen.",
+          "Wie in den Exceltabellen dargestellt, waren bis 2019 keine hohen Fördersummen in der Städtebauförderung für Privatmaßnahmen notwendig. Seit 2020 stiegen diese Fördersummen rasant an. Auf Dauer sind diese Fördersummen in der angespannten Haushaltslage durch das vorhandene strukturelle Problem des Verwaltungshaushaltes und dem daraus resultierenden Aufschub von Instandhaltungen/Investitionen im Pflichtaufgabenbereich (Feuerwehren, Kindergärten, Straßen etc.), nicht darstellbar.",
+          "Auf Grund der genannten Haushaltssituation und der steigenden Fördersummen in der Städtebauförderung bei Privatmaßnahmen ist es notwendig grundsätzlich eine Förderobergrenze festzulegen. Dies soll einerseits die Planbarkeit bei Sanierungsobjekten für Vorhabenträger ermöglichen, andererseits die Finanzierbarkeit im Haushalt dauerhaft gewährleisten.",
+          "Aus den ausführlichen Vorberatungen in den Sitzungen vom 26.06.2026, vom 13.07.2026 und vom 30.07.2026 sowie nach Rücksprache mit der Regierung von Mittelfranken am 17.07.2026 schlägt die Verwaltung folgende mögliche Rahmenbedingungen vor:",
+          "– Die folgenden Maßgaben gelten für private unternehmerische Nutzungszwecke.",
+          "– Eine Förderung ist grundsätzlich vorstellbar, sofern die allgemeinen Voraussetzungen der Städtebauförderung eingehalten werden. Dies ist vom Vorhabenträger vorab mit dem städtischen Bauamt und der Regierung von Mittelfranken abzuklären. Auf die Zuschussgewährung besteht kein Rechtsanspruch, es handelt sich um eine freiwillige Leistung.",
+          "– Es gilt eine Förderobergrenze für den städtischen Eigenanteils von max. 50.000 € pro Investitionsobjekt unabhängig von der Kostenerstattungsbetragsberechnung der Regierung von Mittelfranken.",
+          "– Bei Investitionsobjekten mit besonderer städtebaulicher Bedeutung und überragendem öffentlichen Interesse kann davon abgewichen werden (Vorbehalt der Einzelfallentscheidung).",
+          "– Die Förderungen über das Sanierungsvorbereitungs- und ergänzungsprogramm (Fassaden, Fenster etc.) nach der Richtlinie vom 01.05.2013 bleiben hiervon unberührt."
+        ],
+        "costs": [
+          "max. 50.000 € im Einzelfall"
+        ],
+        "decision": [
+          "Der Stadtrat beschließt im Bereich der Städtebauförderung für private unternehmerische Nutzungen nachfolgende Maßgaben.",
+          "– Die folgenden Maßgaben gelten für private unternehmerische Nutzungszwecke.",
+          "– Eine Förderung ist grundsätzlich vorstellbar, sofern die allgemeinen Voraussetzungen der Städtebauförderung eingehalten werden. Dies ist vom Vorhabenträger vorab mit dem städtischen Bauamt und der Regierung von Mittelfranken abzuklären. Auf die Zuschussgewährung besteht kein Rechtsanspruch, es handelt sich um eine freiwillige Leistung.",
+          "– Es gilt eine Förderobergrenze für den städtischen Eigenanteils von max. 50.000 € pro Investitionsobjekt unabhängig von der Kostenerstattungsbetragsberechnung der Regierung von Mittelfranken.",
+          "– Bei Investitionsobjekten mit besonderer städtebaulicher Bedeutung und überragendem öffentlichen Interesse kann davon abgewichen werden (Vorbehalt der Einzelfallentscheidung).",
+          "– Die Förderungen über das Sanierungsvorbereitungs- und ergänzungsprogramm (Fassaden, Fenster etc.) nach der Richtlinie vom 01.05.2013 bleiben hiervon unberührt."
+        ]
+      }
+    },
+    {
+      "number": "7",
+      "title": "13. Änderung der Verordnung über den Naturpark Frankenhöhe im Landkreis Ansbach - Beteiligung der Stadt am Verfahren",
+      "reference": "VL-232/2026",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Die Gemeinde Oberdachstetten beantragt beim Landkreis Ansbach die Herausnahme und Eingliederung bestimmter Flächen im Geltungsbereich der Verordnung über den Naturpark Frankenhöhe mit dem Ziel der Erweiterung eines landwirtschaftlichen Großbetriebs im Rahmen einer Bauleitplanung.",
+          "In der Gemeinde Oberdachstetten, Gemarkung Mitteldachstetten, soll dazu eine Fläche von insgesamt ca. 6,68 ha aus dem Naturpark herausgenommen werden. Im Austausch sollen in den Gemarkungen Mitteldachstetten und Oberdachstetten Flächen von insgesamt ca. 3,43 ha in den Naturpark integriert werden.",
+          "Die Größendifferenz zwischen der Entnahmefläche und der Ersatzfläche ergibt sich aus einer bereits erteilten Befreiung für Teile des landwirtschaftlichen Betriebs im Umfang von ca. 3,28 ha.",
+          "Der Landkreis Ansbach beabsichtigt daher, die Verordnung über den Naturpark Frankenhöhe vom 6. Dezember 1988 entsprechend zu ändern.",
+          "Die Stadt Rothenburg ob der Tauber wird hierzu am Verfahren beteiligt. Zusätzlich werden die Verordnungsentwürfe für die Dauer eines Monats öffentlich bei der Stadt Rothenburg ob der Tauber im Auftrag des Landkreises Ansbach ausgelegt. Bei der Stadt können dann Bedenken und Anregungen hierzu vorgebracht werden."
+        ],
+        "costs": [],
+        "decision": [
+          "Der Stadtrat nimmt von der 13. Änderung der Verordnung über den Naturpark Frankenhöhe Kenntnis.",
+          "Seitens der Stadt Rothenburg ob der Tauber werden keine Bedenken bzw. Anregungen hierzu vorgetragen."
+        ]
+      }
+    },
+    {
+      "number": "8",
+      "title": "Kommunale Wärmeplanung - Beschlussfassung",
+      "reference": "VL-186/2026",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Klimaschutzmanagement Stadt Rothenburg",
+        "background": [
+          "Gemäß Stadtratsbeschluss vom 24.10.2024 wurde vom November 2024 bis März 2026 der Prozess der Kommunalen Wärmeplanung [KWP] für die Stadt Rothenburg gemäß den Vorgaben des Gesetzes für die Wärmeplanung und zur Dekarbonisierung der Wärmenetze (Wärmeplanungsgesetz – WPG) des Bundes durchgeführt.",
+          "Am 26. März 2026 war dem Stadtrat der vorläufige Endbericht vom beauftragten Dienstleister vorgestellt und erläutert worden [MI-16/2026); der Bericht wurde gemäß Vorgabe des WPG dann öffentlich ausgelegt und der für das begleitende Förderverfahren zuständigen Förderstelle ZUG, Berlin zur Prüfung übermittelt. Von Seiten der Förderstelle wurden Prozess und Bericht der KWP als technisch und inhaltlich einwandfrei beurteilt, von Seiten der Bürgerschaft gab es nach Auslegung des Berichtes vier Rückmeldungen, die vom Dienstleister bearbeitet, beantwortet und – in einem Punkt – in die KWP übernommen wurden.",
+          "Am 13. Juli 2026 hat die Verwaltung im Ausschuss für Finanz-, Wirtschafts-, Personalangelegenheiten, Stadtentwicklung und soziale Angelegenheiten nochmals Ablauf, Status und Auswirkungen der KWP vorgestellt: Dabei wurde erläutert, dass die KWP ein strategisches Planungsinstrument darstellt, aus dem sich keine einklagbaren Rechte oder Verpflichtungen ergeben, das allerdings bei künftigen Planungsverfahren, etwa bei Flächennutzungsplanungen, Bauleitplanungen, oder die Integrierte städtische Entwicklungsplanung zu berücksichtigten ist. Zwischenzeitlich wurde das Heizpotenzial des jährlich anfallenden Waldrestholzes, welches ursprünglich auf einer statistischen Hochrechnung basierte, auf Grundlage von Angaben des Stadtförsters um das tatsächliche technische Potenzial ergänzt und an entsprechender Stelle ersetzt. Schließlich wurde erläutert, dass die beim Projekt entstandenen Kosten komplett durch Fördermittel gedeckt und der Kommunale Wärmeplan noch vom Stadtrat zu beschließen ist, damit er formell in Kraft gesetzt wird und gleichsam die Fördermittel gesichert würden."
+        ],
+        "costs": [
+          "Keine"
+        ],
+        "decision": [
+          "Der Kommunale Wärmeplan für die Große Kreisstadt Rothenburg ob der Tauber wird in der Endfassung vom 25. August 2026 beschlossen."
+        ]
+      }
+    },
+    {
+      "number": "9",
+      "title": "Bestellung von Beiräten für den Ausschuss für Kultur und Tourismus",
+      "reference": "VL-153/2026 2. Ergänzung",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "OB/RD Vorzimmer OB und RD",
+        "background": [
+          "Der Stadtrat hat in der Sitzung am 25.06.2026 die Schaffung von Beiräten für den Ausschuss für Bau, Umwelt und Klimaschutz sowie Liegenschaftsangelegenheiten und den Ausschuss für Kultur und Tourismus für die Stadtratsperiode 2026 – 2032 beschlossen. Auch wurde die Möglichkeit gegeben, eine/n Vertreter/in im Verhinderungsfall zu benennen.",
+          "In der Sitzung des Stadtrats am 30.07.2026 wurden bereits die Beiräte und ihre Vertreterinnen und Vertreter für den Ausschuss für Bau, Umwelt und Klimaschutz sowie Liegenschaftsangelegenheiten einstimmig bestellt.",
+          "Folgende Personen wurden von den Vorschlagsberechtigten für den Ausschuss für Kultur und Tourismus benannt. Die Mitglieder müssen noch vom Stadtrat förmlich bestellt werden:",
+          "Ausschuss für Kultur und Tourismus",
+          "– Hotel- und Gaststättenverband Christian Deeg ----",
+          "– Genießen ob der Tauber e.V. Dr. Rüdiger Hahn Manfred Lebert",
+          "– Grenzkunst e.V. Johannes Keitel Oliver Götz",
+          "– Verkehrsverein Rothenburg e.V. Jutta Striffler ----",
+          "– Verein der Rothenburger Gästeführer Claudia Brand Daniel Weber",
+          "– Firma KARO Volker Hirsch ----",
+          "– Toppler-Theater e.V. Jürgen Klatte Hans-Gerhard Gross",
+          "– der/die jeweilige Tourismuspfarrer/in Dr. Oliver Gußmann ----",
+          "– Künstlerbund e.V. Luise Limburg ----",
+          "– Historisches Festspiel Martin Wegele Laura Roeder Gonzalez „Der Meistertrunk“ e.V.",
+          "– Stadtmarketing e.V. Ingeborg Mayr-Hettenbach Alexander Baß",
+          "– Rothenburger Stadt- und Dr. Wolfgang Scheurer Elisa Hardung Jugendblasorchester"
+        ],
+        "costs": [],
+        "decision": [
+          "Der Stadtrat bestellt für die Stadtratsperiode 2026 – 2032 folgende Personen zu Beiräten und Vertretern für den Ausschuss für Kultur und Tourismus.",
+          "– Hotel- und Gaststättenverband Christian Deeg ----",
+          "– Genießen ob der Tauber e.V. Dr. Rüdiger Hahn Manfred Lebert",
+          "– Grenzkunst e.V. Johannes Keitel Oliver Götz",
+          "– Verkehrsverein Rothenburg e.V. Jutta Striffler ----",
+          "– Verein der Rothenburger Gästeführer Claudia Brand Daniel Weber",
+          "– Firma KARO Volker Hirsch ----",
+          "– Toppler-Theater e.V. Jürgen Klatte Hans-Gerhard Gross",
+          "– der/die jeweilige Tourismuspfarrer/in Dr. Oliver Gußmann ----",
+          "– Künstlerbund e.V. Luise Limburg ----",
+          "– Historisches Festspiel Martin Wegele Laura Roeder Gonzalez „Der Meistertrunk“ e.V.",
+          "– Stadtmarketing e.V. Ingeborg Mayr-Hettenbach Alexander Baß",
+          "– Rothenburger Stadt- und Dr. Wolfgang Scheurer Elisa Hardung Jugendblasorchester"
+        ]
+      }
+    },
+    {
+      "number": "10",
+      "title": "Einführung von Fahrradleasing für städtische Beschäftigte im Wege der Entgeltumwandlung",
+      "reference": "VL-211/2026",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Personalamt",
+        "background": [
+          "Durch einen zwischen der Vereinigung der kommunalen Arbeitgeberverbände (VKA) und der Vereinten Dienstleistungsgewerkschaft (ver.di) geschlossenen Tarifvertrag wurde für die Tarifbeschäftigten die Möglichkeit eröffnet, Bestandteile des Entgelts zur Nutzung steuerlicher sowie sozialversicherungsrechtlicher Vorteile zum Zwecke des Leasings von Fahrrädern, Lastenrädern und E-Bikes umzuwandeln. Auch für die Beamten ist eine gesetzliche Grundlage im bayerischen Beamtenrecht hierfür geschaffen worden.",
+          "Hierfür spezialisierte Leasinganbieter sind beispielsweise Jobrad, Eurorad, Businessbike, Lease-A-Bike, Mein-Dienstrad, Bikeleasing und Deutsche Dienstrad GmbH. Aufgrund der Vielzahl von Anbietern muss die Dienstleistung des Fahrradleasings ausgeschrieben werden. Mit dem bestbietenden Anbieter wird die Stadt Rothenburg ob der Tauber schließlich einen Rahmenvertrag schließen, der die Grundlage für die späteren einzelvertraglichen Vereinbarungen mit interessierten Beschäftigten darstellt.",
+          "Die Leasinggeber verfügen in der Regel flächendeckend über Vertragshändler, bei denen sich interessierte Beschäftigte ein Fahrrad aussuchen können. Die Leasingverträge laufen drei Jahre und beinhalten einen Versicherungsschutz, beispielsweise für Unfall, Diebstahl, Beschädigungen und Störfälle wie Langzeiterkrankung, Erwerbsunfähigkeit, Elternzeit und Kündigung. Die monatliche Leasingrate ist abhängig vom ausgewählten Fahrradmodell. Diese wird zunächst vom Arbeitgeber als Leasingnehmer gezahlt. Mit den betreffenden Beschäftigten wird ein Überlassungsvertrag als Zusatz zum Arbeitsvertrag geschlossen, in dem die Entgeltumwandlung in Höhe der Leasingrate vereinbart und das Fahrrad zur privaten Nutzung überlassen wird.",
+          "Durch die Entgeltumwandlung sinkt die Bruttovergütung und damit auch die Bemessungsgrundlage für die Lohnsteuer und die Sozialversicherung, so dass sich bei den Tarifbeschäftigten sowohl die Abzüge für Lohnsteuer als auch für die Renten-, Kranken-, Pflege- und Arbeitslosenversicherung reduzieren. Da bei den Beamten keine Sozialversicherungsbeiträge anfallen, würde hier nur die Lohnsteuer sinken.",
+          "Nach Ablauf der dreijährigen Leasinglaufzeit besteht die Möglichkeit, das Fahrrad zu einem Restwert dauerhaft zu übernehmen oder an den ausliefernden Händler zurückzugeben.",
+          "Die Eröffnung der Möglichkeit des Fahrradleasings im Wege der Entgeltumwandlung für städtische Beschäftigte stellt einen Beitrag zur Steigerung der Arbeitgeberattraktivität des öffentlichen Dienstes dar, von dem die Stadt Rothenburg ob der Tauber ohne finanziellen Aufwand profitieren kann. Dieses zusätzliche Instrument der Mitarbeiterbindung bzw. -gewinnung dient zudem der Gesundheitsförderung der Beschäftigten.",
+          "Der Personalrat hat bei Fragen der betrieblichen Lohngestaltung ein Mitbestimmungsrecht. Die Zustimmung wird eingeholt.",
+          "Die Verwaltung schlägt vor, den Beschäftigten der Stadt Rothenburg ob der Tauber das Fahrradleasing als weiteren Weg der Entgeltumwandlung zu eröffnen."
+        ],
+        "costs": [
+          "Einsparungen bei den Sozialversicherungs- und Zusatzversorgungsausgaben des Arbeitgebers. Der für die Betreuung des Fahrradleasings anfallende Personalaufwand kann derzeit noch nicht abgeschätzt werden. Es wird aber davon ausgegangen, dass sich beides ausgleicht."
+        ],
+        "decision": [
+          "Der Stadtrat beschließt, den Tarifbeschäftigten und Beamten der Stadt Rothenburg ob der Tauber das Fahrradleasing als weiteren Weg der Entgeltumwandlung zu eröffnen. Die Verwaltung wird beauftragt, das Ausschreibungsverfahren zu veranlassen und mit dem favorisierten Leasinganbieter einen entsprechenden Rahmenvertrag abzuschließen."
+        ]
+      }
+    },
+    {
+      "number": "11",
+      "title": "Bevollmächtigung des Vertreters der Stadt zur Beschlussfassung in der Gesellschafterversammlung der Stadtwerke Rothenburg o.d.T. GmbH: 1. Feststellung des Jahresabschlusses 2025 2. Verwendung des Jahresüberschusses 2025",
+      "reference": "VL-202/2026",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "OB/RD Vorzimmer OB und RD",
+        "background": [
+          "Der Aufsichtsrat der Stadtwerke Rothenburg o.d.T. GmbH hat den durch die Wirtschaftsprüfungsgesellschaft Göken, Pollak und Partner Treuhandgesellschaft mbH, Würzburg, geprüften Jahresabschluss, den Prüfbericht für das Geschäftsjahr 2025 sowie den Konzernabschluss der Stadtwerke Rothenburg o.d.T. GmbH und ihrer Tochtergesellschaften geprüft. Der uneingeschränkte Bestätigungsvermerk wurde durch den Wirtschaftsprüfer am 08.06.2026 erteilt.",
+          "Der Aufsichtsrat hat in seiner Sitzung vom 30.06.2025 beschlossen, der Gesellschafterversammlung der Stadtwerke Rothenburg o.d.T. GmbH zu empfehlen, den vorgelegten und geprüften Jahresabschluss 2025 festzustellen.",
+          "Der Jahresüberschuss der Stadtwerke Rothenburg o.d.T. GmbH für das Geschäftsjahr 2025 liegt bei 2.415.047,62 Euro. Gemäß Stadtratsbeschluss vom 25.09.2025 (VL-196/2025) wird für das Geschäftsjahr 2024 und die nachfolgenden fünf Jahre von einer Gewinnausschüttung abgesehen, um den Unterdeckungen für den Erhalt des Hotel Wildbad Rechnung zu tragen. Der Jahresüberschuss des Geschäftsjahres 2025 in Höhe von 2.415.047,62 Euro wird somit vollumfänglich in die Gewinnrücklagen der Stadtwerke Rothenburg o.d.T. GmbH eingelegt.",
+          "Im Geschäftsbericht der Stadtwerke Rothenburg o.d.T. GmbH für das Geschäftsjahr 2025 ist ausgeführt, dass der Jahresüberschuss wie schon in den Vorjahren in erster Linie aufgrund der Beteiligungserträge aus den Ausschüttungen der Erneuerbare-Energien-Gesellschaften in Höhe von 374 Tausend Euro sowie der Tochtergesellschaft SWR Energie . Service . Bau GmbH in Höhe von 3.206 Tausend Euro generiert wurde (vgl. Seite 7 des Geschäftsberichts)."
+        ],
+        "costs": [
+          "Eine Gewinnabführung für die Geschäftsjahre 2024 bis 2029 ist ausgesetzt."
+        ],
+        "decision": [
+          "Der Vertreter der Stadt wird beauftragt und bevollmächtigt, in einer einzuberufenden Gesellschafterversammlung der Stadtwerke Rothenburg o.d.T. GmbH nachfolgende Beschlüsse zu fassen:",
+          "1. Den geprüften Jahresabschluss der Stadtwerke Rothenburg o.d.T. GmbH zum 31.12.2025 wie folgend festzustellen:",
+          "a) Bilanzsumme 69.072 Tausend Euro",
+          "b) Jahresüberschuss 2.415 Tausend Euro",
+          "2. Der Jahresüberschuss des Geschäftsjahres 2025 in Höhe von 2.415.047,62 Euro wird vollumfänglich in die Gewinnrücklagen der Stadtwerke Rothenburg o.d.T. GmbH eingelegt."
+        ]
+      }
+    },
+    {
+      "number": "12",
+      "title": "Bevollmächtigung des Vertreters der Stadt zur Beschlussfassung in der Gesellschafterversammlung der Stadtwerke Rothenburg o.d.T. GmbH: Entlastung des Aufsichtsrates",
+      "reference": "VL-203/2026",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "OB/RD Vorzimmer OB und RD",
+        "background": [
+          "Es wird inhaltlich Bezug genommen auf die Vorlage VL-202/2026.",
+          "Durch den Wirtschaftsprüfer wurde am 08.06.2026 der uneingeschränkte Bestätigungsvermerk erteilt."
+        ],
+        "costs": [],
+        "decision": [
+          "Der Vertreter der Stadt wird beauftragt und bevollmächtigt, in einer einzuberufenden Gesellschafterversammlung der Stadtwerke Rothenburg o.d.T. GmbH nachfolgenden Beschluss zu fassen:",
+          "Dem Aufsichtsrat wird für das Geschäftsjahr 2025 die Entlastung erteilt."
+        ]
+      }
+    },
+    {
+      "number": "13",
+      "title": "Vergaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "13.1",
+      "title": "Energetische Sanierung der Reichsstadthalle – Vergabe der Elektroarbeiten (RSH 440)",
+      "reference": "VL-140/2026",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Zentrale Vergabestelle",
+        "background": [
+          "Im Rahmen der energetischen Sanierung wurden weitere Ausschreibungsverfahren zur Erneuerung der veralteten technischen Gebäudeausrüstung durchgeführt und stehen nun zur Beauftragung an. Das Gewerk Elektro umfasst Installationsarbeiten einer Standschrankanlage samt Standverteilern und der Beleuchtungssteuerung. Darüberhinaus beinhaltet der Leistungsumfang das Verlegen von ca. 1.700 m Starkstromkabel, ca. 6.750 m Steuer-, Daten- und Sicherheitsleitungen, die Montage von 125 St. eingelagerten Bestandsleuchten sowie die Montage von 153 St. neuer Leuchten und der Sicherheitsbeleuchtungsanlage.",
+          "Mit den Arbeiten soll zeitnah nach der Beauftragung begonnen werden, die Fertigstellung ist in der KW 43/2027 vorgesehen.",
+          "1. Verfahren:",
+          "Auf Grundlage der Vergabe- und Vertragsordnung für Bauleistungen (VOB/A) erfolgte ein öffentliches Ausschreibungsverfahren, bei dem deutschlandweit die Möglichkeit einer Teilnahme bestand.",
+          "2. Anzahl der Bieter:",
+          "Insgesamt wurden 2 Angebote eingereicht.",
+          "3. Vergabevorschlag:",
+          "Die Prüfung und Wertung der eingegangenen Angebote in rechnerischer, technischer und wirtschaftlicher Hinsicht wurde vom beauftragten Ingenieurbüro FC-Planung GmbH aus Bad Windsheim durchgeführt. Einziges Zuschlagskriterium ist der Preis.",
+          "Bestplatzierter ist die ortsansässige Firma Hornung Elektrotechnik GmbH mit einer Auftragssumme in Höhe von 490.690,87 € brutto. Darin enthalten sind Kosten der Wartung der Sicherheitsbeleuchtung, die für 4 Jahre insgesamt 11.690,56 € betragen und laut Empfehlung der FC-Planung mit beauftragt werden sollten.",
+          "Alle erforderlichen Nachweise wurden fristgerecht eingereicht und die angebotenen Fabrikate und Hersteller entsprechen den geplanten Richtprodukten. Die Firma Hornung ist von früheren Projekten bekannt und bereits als ausführende Elektrofirma vor Ort involviert.",
+          "Die Auftragssumme liegt ca. 5,5 % über der Kostenberechnung, was auf allgemeine Preissteigerungen im Elektrobereich zurückzuführen ist.",
+          "Der Vergabevorschlag des Ingenieurbüros sieht vor, den Auftrag an die Firma Hornung aus Rothenburg ob der Tauber zu vergeben.",
+          "Das Stadtbauamt und die Vergabestelle schließen sich der Empfehlung an."
+        ],
+        "costs": [
+          "Haushaltsstellen: 1.7621. 9400 und 1.7621.9401",
+          "Kostenberechnung: 465.103,31 € brutto",
+          "Auftragssumme: 490.690,87 € brutto",
+          "Mehrkosten: 25.587,56 €"
+        ],
+        "decision": [
+          "Der Auftrag für die Elektroinstallationen (RSH 440) im Zuge der energetischen Sanierung der Reichsstadthalle Rothenburg ob der Tauber wird der Firma Hornung Elektrotechnik GmbH, [Anschrift im Original] ob der Tauber erteilt. Auftragsgrundlage ist das Angebot vom 24.06.2026. Die Auftragssumme beträgt brutto 490.690,87 € inklusive Wartungskosten in Höhe von 11.690,56 € für die Dauer von 4 Jahren."
+        ]
+      }
+    },
+    {
+      "number": "13.2",
+      "title": "Energetische Sanierung der Reichsstadthalle – Vergabe der Trockenbauarbeiten (2)",
+      "reference": "VL-223/2026",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Zentrale Vergabestelle",
+        "background": [
+          "Im Zuge der laufenden Sanierung der Reichsstadthalle wurden die erforderlichen Trockenbauarbeiten ausgeschrieben. Zur Gewährleistung eines planmäßigen Baufortschritts ist die Beauftragung dringlich. Im Wesentlichen umfasst der Leistungsumfang das Herstellen von Vorsatzschalen für WCs und Waschbecken, Trockenbauwänden, Abhangdecken und Installationsverkleidungen. Mit der Ausführung soll direkt nach der Beauftragung begonnen werden.",
+          "1. Verfahren:",
+          "Auf Grundlage der Vergabe- und Vertragsordnung für Bauleistungen (VOB/A) erfolgte ein öffentliches Ausschreibungsverfahren, bei dem deutschlandweit die Möglichkeit einer Teilnahme bestand. Das erste Verfahren wurde Mitte Juni 2026 veröffentlicht. Beim Submissionstermin am 16.07.2026 lag lediglich 1 Angebot vor. Die ermittelte Wertungssumme überschritt das Budget der Kostenschätzung um ca. 38 %. Das beauftragte Architekturbüro Feulner und Häffner aus Ellingen hat aufgrund des unwirtschaftlichen Ergebnisses gemäß § 17 Abs. 1 Nr. 3 VOB/A eine Aufhebung empfohlen, die unverzüglich durchgeführt wurde.",
+          "In zweiter Runde wurde ein beschränktes Verfahren eingeleitet, bei dem ein Bieterkreis aus 8 geeigneten Firmen zur Teilnahme aufgefordert wurde.",
+          "Das Leistungsverzeichnis wurde in einigen Teilen überarbeitet und Anfang August versandt.",
+          "2. Bieter:",
+          "Es beteiligten sich am zweiten Verfahren dann 3 Firmen und reichten form- und fristgerecht ihr Angebot ein. Eine Zusammenstellung mit den nachgerechneten Summen liegt bei.",
+          "Dabei ist anzumerken, dass die höchstbietende Firma ein nur geringfügig geändertes Angebot im Vergleich zur ersten (aufgehobenen) Runde abgab.",
+          "3. Vergabevorschlag:",
+          "Auch diese Prüfung und Wertung der eingegangenen Angebote in rechnerischer, technischer und wirtschaftlicher Hinsicht erfolgte durch das Architekturbüro Feulner und Häffner. Einziges Zuschlagskriterium ist der Preis.",
+          "Das wirtschaftlichste Angebot in Höhe von brutto 84.345,42 € stammt von der Firma Karl Schmidt GmbH aus Großharbach, die als leistungsstarke und zuverlässige Firma bekannt ist. Die Auftragssumme trifft die Kostenberechnung.",
+          "Es wird daher empfohlen, die Firma Karl Schmidt GmbH zu beauftragen."
+        ],
+        "costs": [
+          "Haushaltsstellen: 1.7621. 9400 und 1.7621.9401",
+          "Kostenberechnung: 84.168,70 € brutto",
+          "Auftragssumme: 84.345,42 € brutto"
+        ],
+        "decision": [
+          "Der Auftrag für die Trockenbauarbeiten (RSH 38039) im Zuge der energetischen Sanierung der Reichsstadthalle Rothenburg ob der Tauber wird der Firma Karl Schmidt GmbH, [Anschrift im Original] erteilt. Auftragsgrundlage ist das Angebot vom 04.09.2026. Die Auftragssumme beträgt brutto 84.345,42 €."
+        ]
+      }
+    },
+    {
+      "number": "14",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "15",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

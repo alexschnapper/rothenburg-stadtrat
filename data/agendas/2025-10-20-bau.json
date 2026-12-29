@@ -1,0 +1,216 @@
+{
+  "meeting": {
+    "committee": "bau",
+    "date": "2025-10-20",
+    "time": "18:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2025-10-13",
+  "sourceUrl": "https://ratsinfo.rothenburg.de/tops/?__=UGhVM0hpd2NXNFdFcExjZcnqbPTuONYonl7LgjeViVE",
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 22.09.25",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Bauausschuss mit Baubeirat",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2.1",
+      "title": "Galgengasse 37 – Nutzungsänderung",
+      "reference": "VL-231/2025",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Vorhaben:",
+          "Das Erdgeschoss wird in einem Teilbereich schon als Logopädiepraxis genutzt. Diese Nutzung soll nun auf das gesamte Erdgeschoss ausgedehnt werden.",
+          "Bauplanungsrecht:",
+          "Das Anwesen liegt im Geltungsbereich des Bebauungsplans Bebauungsplan Nr. XII B – Äußere Altstadt. Für den betroffenen Bereich ist ein Mischgebiet ausgewiesen. Die Logopädiepraxis ist nach den textlichen Festsetzungen allgemein zulässig.",
+          "Bauordnungsrecht:",
+          "Da die notwendigen Stellplätze nicht nachgewiesen werden können, sollte die Ablöse zugelassen werden."
+        ],
+        "costs": [],
+        "decision": [
+          "Das gemeindliche Einvernehmen zur Nutzungsänderung im Erdgeschoss des Anwesens Galgengasse 37 wird erteilt. Die notwendigen Stellplätze können abgelöst werden."
+        ]
+      }
+    },
+    {
+      "number": "2.2",
+      "title": "Pfäffleinsgäßchen 1, Umbau und Sanierung",
+      "reference": "VL-234/2025",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Vorhaben:",
+          "Das Anwesen Pfäffleinsgäßchen 1 soll umfassend saniert werden.",
+          "Hierfür gab es bereits eine Genehmigung von 2015, welche die Nutzungsänderung im Erdgeschoss für ein Ladengeschäft und in den beiden Obergeschossen für Ferienwohnungen vorsah. Diese Baugenehmigung ist zwischenzeitlich erloschen.",
+          "Die jetzt beabsichtigte Nutzung sieht im Erdgeschoss einen Laden vor. Die beiden Obergeschosse sollen für dauerhaftes Wohnen (eine Wohneinheit) genutzt werden.",
+          "Bauplanungsrecht:",
+          "Das Gebäude liegt im Geltungsbereich des Bebauungsplans Nr. XII A – Innere Altstadt. Der betroffene Bereich ist als Allgemeines Wohngebiet ausgewiesen. Sowohl der im Erdgeschoss geplante Laden als auch die Wohnnutzung sind allgemein zulässig.",
+          "Bauordnungsrecht:",
+          "Es sind keine Abweichungen von den Bestimmungen der Baugestaltungssatzung beantragt.",
+          "Ein zusätzlich erforderlicher Stellplatz muss abgelöst werden.",
+          "In einem vorgelegten Brandschutzkonzept wurde eine Abweichung beantragt."
+        ],
+        "costs": [],
+        "decision": [
+          "Das gemeindliche Einvernehmen zum Umbau und zur Sanierung des Anwesens Pfäffleinsgäßchen 1 wird mit den vorgesehenen Nutzungen erteilt."
+        ]
+      }
+    },
+    {
+      "number": "2.3",
+      "title": "Spitalgasse 20, Anbringen einer Markise",
+      "reference": "VL-236/2025",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "An der Westfassade soll im I. Obergeschoss unterhalb eines vorhandenen Balkons eine kleine Markise angebracht werden. Diese dient der Beschattung des Balkons im I. Obergeschoss.",
+          "Nach § 7 Abs. 1 der Baugestaltungssatzung sind Markisen jeglicher Art unzulässig. Im Wege der Abweichung können gem. Art. 14 der Baugestaltungssatzung Markisen an Schaufenstern unter Beachtung der Leitsätze (Anlage 3 zur Baugestaltungssatzung) zugelassen werden. Vorliegend müsste eine generelle Abweichung erteilt werden, da die Markise nicht gewerblichen Zwecken dient.",
+          "Nach Angabe des Antragstellers soll die Markise tatsächlich nur bei Sonnenschein zur Beschattung ausgefahren werden.",
+          "In dem Bereich des Mühlackers sind schon einige Markisen vorhanden. Für diese bestehenden Markisen wurde eine Ausnahmegenehmigung erteilt.",
+          "Aufgrund der geringen Einsehbarkeit und der relativ kleinen Markise ist hier eine Abweichung von § 7 der Baugestaltungssatzung aus Sicht der Verwaltung möglich.",
+          "Das Bayer. Landesamt für Denkmalpflege wurde am Verfahren beteiligt und hat keine Bedenken geäußert."
+        ],
+        "costs": [],
+        "decision": [
+          "Das gemeindliche Einvernehmen zur Anbringung einer Markise im I. Obergeschoss an der Westfassade des Gebäudes Spitalgasse 20 wird mit der notwendigen Abweichung von § 7 der Baugestaltungssatzung erteilt."
+        ]
+      }
+    },
+    {
+      "number": "2.4",
+      "title": "Hirtengasse 2a, 2b und 2 c, Antrag auf Nachtragsgenehmigung",
+      "reference": "VL-241/2025",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Mit Bescheid vom 15.02.2022 wurde die Genehmigung zum Neubau von Mehrfamilienwohnhäusern erteilt.",
+          "Abweichend von der ursprünglichen Baugenehmigung wurden bereits einige Änderungen vorgenommen.",
+          "Der PKW-Aufzug zur Tiefgarage entfällt und diese wurde aus technischen Gründen verkleinert. Dadurch entfallen zwei Stellplätze.",
+          "In der Sitzung des Bauausschusses am 17.03.2025 wurde das gemeindliche Einvernehmen zu den Planänderungen mit Ausnahme der vorgeschlagenen Lösung für die Stellplätze erteilt.",
+          "Der Ablöse der Stellplätze wurde nicht zugestimmt.",
+          "In einem geänderten Antrag auf Erteilung einer Nachtragsgenehmigung werden die Stellplätze nun zwischen den beiden Gebäuden Schrannengasse 4 und Schrannengasse 6 hintereinander nachgewiesen.",
+          "Gemäß § 6 der Stellplatzsatzung sind sogenannte „gefangene“ Stellplätze dann ausnahmsweise möglich, wenn es sich um ein Einfamilienhaus handelt und die Stellplätze nicht auf andere Weise hergestellt werden können.",
+          "In dem neu zu errichtenden Gebäude Schrannengasse 6 ist eine eigenständige Wohneinheit vorgesehen, für die aufgrund der Wohnfläche zwei Stellplätze nachgewiesen werden müssen.",
+          "Diese beiden Stellplätze müssen dem hier entstehenden Einfamilienhaus zugeordnet werden.",
+          "Bauplanungsrecht:",
+          "Das Vorhaben liegt im Geltungsbereich des Bebauungsplans Nr. XII B - Äußere Altstadt und ist nach den textlichen Festsetzungen allgemein zulässig.",
+          "Bauordnungsrecht:",
+          "Die Bestimmungen der Baugestaltungssatzung sind einzuhalten. Dies betrifft insbesondere die Gestaltung der Tore in der Schrannengasse.",
+          "Für den „gefangenen“ Stellplatz kann eine Ausnahme von den Bestimmungen der Garagen- und Stellplatzsatzung (GaStS) erteilt werden."
+        ],
+        "costs": [],
+        "decision": [
+          "Das gemeindliche Einvernehmen zu den Planänderungen wird mit der notwendigen Ausnahme von den Bestimmungen der Garagen- und Stellplatzsatzung (GaStS) hinsichtlich der Errichtung eines „gefangenen“ Stellplatzes erteilt."
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "title": "Bauausschuss",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "3.1",
+      "title": "Erlbacher Straße 112, Antrag auf Nutzungsänderung – Werkhallen zu Logistikhallen",
+      "reference": "VL-247/2025",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Vorhaben:",
+          "Die bestehenden Werkhallen sollen künftig durch verschiedene Logistikunternehmen als Lager- und Logistikhallen für allgemeines Speditionsgut genutzt werden.",
+          "Bauplanungsrecht:",
+          "Das Betriebsgelände befindet sich im Geltungsbereich des Bebauungsplans XI – Gewerbegebiet Südost. Die vorgesehene Nutzung ist nach den textlichen Festsetzungen des Bebauungsplans als Gewerbegebiet zulässig.",
+          "Bauordnungsrecht:",
+          "Die notwendigen Stellplätze wurden nachgewiesen.",
+          "Der bauliche Brandschutz wird durch einen Prüfsachverständigen bescheinigt.",
+          "Die Stellungnahmen von Fachbehörden werden eingeholt."
+        ],
+        "costs": [],
+        "decision": [
+          "Das gemeindliche Einvernehmen zur Nutzungsänderung von Werkhallen zu Logistikhallen wird erteilt."
+        ]
+      }
+    },
+    {
+      "number": "3.2",
+      "title": "Errichtung einer Polleranlage in der Kirchgasse und Errichtung eines Pollers am Markt",
+      "reference": "VL-251/2025",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Einwohnermeldeamt",
+        "background": [
+          "Im Rahmen der Sanierung der Georgengasse (VL 228/2025) sollen auch eine Polleranlage in der Kirchgasse auf Höhe des Hotel Reichsküchenmeister und ein zusätzlicher Poller am Markt eingebaut werden. Die Polleranlage in der Kirchgasse soll aus 2 festverbauten Pollern und einem versenkbaren Poller bestehen. Der bestehende versenkbare Poller am Markt soll durch einen zusätzlichen festverbauten Poller ergänzt werden. Die Poller sollen dem Veranstaltungsschutz dienen."
+        ],
+        "costs": [
+          "Kostenschätzung ca. 105.000 Euro. Die erforderlichen Mittel sollen in den Haushalt 2026 und 2027 eingeplant werden."
+        ],
+        "decision": [
+          "Der Bauausschuss stimmt der geplanten Polleranlage in der Kirchgasse und dem feststehenden Poller am Markt zu."
+        ]
+      }
+    },
+    {
+      "number": "3.3",
+      "title": "Alternativer Weihnachtsmarkt vom 12.12.-23.12.2025 im Burggarten",
+      "reference": "VL-239/2025",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Straßenverkehrsamt / Verkehrs überwachung",
+        "background": [
+          "Der Veranstalter formatF möchte in der Vorweihnachtszeit vom 12.12.-23.12.2025 im Burggarten die Veranstaltung „Winterglühen – Alternativer Weihnachtsmarkt“ durchführen. Die Veranstaltung wurde bereits in den letzten Jahren durchgeführt. Die Konzeption wurde dem Stadtrat bereits am 18.10.2021 (VL 233/2021) und dem Ausschuss für Kultur und Tourismus am 18.03.2024 (MI 13/2024) vorgestellt und soll beibehalten werden. Es handelt sich um eine Kulturveranstaltung mit „alternativem Charakter“. Ein tägliches Kulturangebot ist wesentlicher Bestandteil, wie auch eine alternative Produktauswahl im kulinarischen Bereich. Die Leitsätze sind: Lokal. Nachhaltig. Vegetarisch. Fair. Das Veranstaltungsgelände wird wie in der Vergangenheit bei anderen Veranstaltungen von formatF mit Lichttechnik in Szene gesetzt.",
+          "Der Veranstalter beantragt abweichend folgende Öffnungszeiten: Veranstaltungsbeginn soll unter der Woche um 16 Uhr und am Wochenende um 14 Uhr sein. Veranstaltungsende soll unter der Woche weiterhin 22 Uhr sein. Am Wochenende soll das Veranstaltungsende auf 23 Uhr verschoben werden. Um keine Konkurrenzsituation mit dem Rothenburger Reiterlesmarkt zu schaffen, sollten die Öffnungszeiten wie die erlaubten Zeiten vom Vorjahr von 17 Uhr bis 22 Uhr sein."
+        ],
+        "costs": [
+          "Einnahmen von 1.000 Euro"
+        ],
+        "decision": [
+          "Der Veranstaltung „Winterglühen – Alternativer Weihnachtsmarkt“ vom 12.12.-23.12.2025 im Burggarten wird zugestimmt. Der Veranstaltungsbeginn wird auf 17 Uhr und das Veranstaltungsende auf 22 Uhr festgesetzt."
+        ]
+      }
+    },
+    {
+      "number": "3.4",
+      "title": "Veranstaltung Silvesterfunkeln am 31.12.2025 auf dem Marktplatz",
+      "reference": "VL-240/2025",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Straßenverkehrsamt / Verkehrs überwachung",
+        "background": [
+          "Der Veranstalter formatF möchte am 31.12.2025 von 20 Uhr bis 03 Uhr die Veranstaltung „Silvesterfunkeln“ auf dem Marktplatz durchführen. Die Veranstaltung hat das primäre Ziel, den Marktplatz als Anlaufpunkt für sämtliche Menschen zu bieten, um gemeinsam in das neue Jahr zu starten. Die Erfahrungen aus den vergangenen Jahren haben gezeigt, dass dieses Veranstaltungsformat eine breite positive Resonanz hervorgerufen hat. Ebenfalls hat sich gezeigt, dass sowohl seitens der lokalen Gastronomie als auch der Hotellerie eine entsprechende zentrale Veranstaltung auf dem Marktplatz gern gesehen wird. Neben der positiven Resonanz der Besucher hatte gleichfalls die Polizeiinspektion Rothenburg ob der Tauber nichts zu beanstanden. Vielmehr kam hier die positive Rückmeldung, dass der Marktplatz durch die Verantwortung des Veranstalters formatF und den eingesetzten Sicherheitsdienst besser kontrollierbar wurde. Die Veranstaltung zeichnet sich ferner durch den hohen Anspruch an eine ökologische und soziale Nachhaltigkeit aus. Das Feuerwerk wird durch eine Lichtinszenierung ersetzt und damit werden sämtliche negative Emissionen, die mit konventioneller Pyrotechnik verbunden sind, vermieden. Das gastronomische Angebot zeichnet sich durch eine faire, ökologische Produktauswahl aus. Dies geht mit einem rein vegetarischen/veganen Abend einher. Die Veranstaltung wurde für das Jahr 2024 vom Bauausschuss genehmigt (vgl. VL 213/2024)."
+        ],
+        "costs": [
+          "Einnahmen 150 Euro"
+        ],
+        "decision": [
+          "Die Veranstaltung „Silvesterfunkeln“ auf dem Marktplatz in Rothenburg ob der Tauber vom 31.12.2025, 20 Uhr bis zum 01.01.2026, 3 Uhr wird genehmigt."
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "5",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

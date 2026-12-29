@@ -1,0 +1,225 @@
+{
+  "meeting": {
+    "committee": "bau",
+    "date": "2025-03-17",
+    "time": "18:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2025-03-10",
+  "sourceUrl": "https://ratsinfo.rothenburg.de/tops/?__=UGhVM0hpd2NXNFdFcExjZXOf52Oj63ADFiwsMcpT9cw",
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 10.02.2025",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Bauausschuss mit Baubeirat",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2.1",
+      "title": "Hirtengasse 2a, 2b und 2c sowie Schrannengasse 6, Antrag auf Nachtragsgenehmigung",
+      "reference": "VL-45/2025",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Vorhaben:",
+          "Mit Bescheid vom 15.02.2022 wurde die Genehmigung zum Neubau von Mehrfamilienwohnhäusern erteilt.",
+          "Abweichend von der Baugenehmigung wurden bereits einige Änderungen vorgenommen bzw. sind noch notwendig.",
+          "Der Aufzug zur Tiefgarage entfällt und die Tiefgarage wurde aus technischen Gründen verkleinert. Dadurch entfallen zwei Stellplätze. Diese beiden Stellplätze werden auf dem Grundstück Schrannengasse 4 auf einer Freifläche bzw. im Erdgeschoss des geplanten Gebäudes Schrannengasse 6 nachgewiesen, falls eine Ablöse nicht möglich ist.",
+          "Hierbei kommt es dann auch zu einer Änderungen in den Grundrissen. Die genehmigten Grundrisse sind in den Plänen gelb unterlegt. Die Planänderungen gegenüber den genehmigten Plänen sind rot dargestellt.",
+          "Bauplanungsrecht:",
+          "Das Vorhaben liegt im Geltungsbereich des Bebauungsplans Nr. XII B - Äußere Altstadt und ist nach den textlichen Festsetzungen allgemein zulässig.",
+          "Bauordnungsrecht:",
+          "Die Bestimmungen der Baugestaltungssatzung sind einzuhalten. Dies betrifft dann vornehmlich die Gestaltung der Tore in der Schrannengasse.",
+          "Stellungnahme von Fachbehörden:",
+          "Die Stellungnahme des Bayer. Landesamtes für Denkmalpflege liegt vor.",
+          "Der Stellplatz im Erdgeschoss des noch zu errichtenden Gebäudes Schrannengasse 6 sollte nicht verwirklicht werden, da das Holztor die Fassadenabwicklung negativ beeinträchtigt. Der entfallende Stellplatz sollte abgelöst werden."
+        ],
+        "costs": [],
+        "decision": [
+          "Das gemeindliche Einvernehmen zu den Planänderungen wird erteilt. Der Ablöse des entfallenden Stellplatzes wird zugestimmt."
+        ]
+      }
+    },
+    {
+      "number": "2.2",
+      "title": "Weinsteige 10, Austausch von Fenstern, Antrag auf Abweichung",
+      "reference": "VL-48/2025",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Vorhaben:",
+          "Im Anwesen Weinsteige 10 sollen sämtliche Fenster ausgetauscht werden. Die bisherigen Fenster haben einen braunen Lasuranstrich.",
+          "Der Antragsteller möchte die neuen Fenster ebenfalls in einer „Naturholzfarbe“ ausführen. Hierzu wurden zwei Muster vorgelegt. Aus Sicht der Verwaltung sollte der dunklere Farbton zur Ausführung kommen. Als Begründung wird ausgeführt, dass die Naturholzfarbe besser zur Innengestaltung des Hauses und zum Fachwerk passen würde.",
+          "Der Antragsteller benötigt eine Abweichung von § 6 Abs. 3 Buchst. d) i.V.m. § 14 der Baugestaltungssatzung.",
+          "Das Landesamt für Denkmalpflege hat in seiner Stellungnahme empfohlen, im Sinne der Baugestaltungssatzung zu beraten."
+        ],
+        "costs": [],
+        "decision": [
+          "Das gemeindliche Einvernehmen zur Erteilung der Abweichung von § 6 Abs. 3 Buchst. d) der Baugestaltungssatzung wird für den Austausch aller Fenster am Anwesen Weinsteige 10 erteilt."
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "title": "Bauausschuss",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "3.1",
+      "title": "Erweiterung der bestehenden Außenbestuhlungsfläche am Anwesen Markt 8, 91541 Rothenburg ob der Tauber",
+      "reference": "VL-30/2025",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Einwohnermeldeamt",
+        "background": [
+          "Es wurde am 31. Januar 2025 ein Antrag auf Erweiterung der Außenbestuhlungsfläche am Anwesen Markt 8, 91541 Rothenburg ob der Tauber gestellt.",
+          "Die bisher genehmigte Außenbestuhlung findet auf einer Fläche von 10,4m² (8m Länge x 1,3m Breite) statt.",
+          "Bei einer Kontrolle am 23.07.2024 wurde eine unerlaubte Erweiterung auf eine Länge von 8,90m x eine Breite von 1,5m (13,35m²) festgestellt. Diese Erweiterung wurde im Jahr 2024 durch die Verwaltung nachberechnet.",
+          "Die erweiterte Außenbestuhlungsfläche stellt keine Behinderung des Verkehrs dar. Es wird nicht über die Hausfront hinaus bestuhlt. Die Restfahrbahnbreite von mindestens 3,50m ist vorhanden.",
+          "Ab 2025 soll die Außenbestuhlung weiterhin auf einer erweiterten Fläche von 13,5m² (9m x 1,50m) stattfinden."
+        ],
+        "costs": [
+          "Mehreinnahme von 372,00€"
+        ],
+        "decision": [
+          "Die Erweiterung der Außenbestuhlung am Anwesen Markt 8, 91541 Rothenburg ob der Tauber wird erlaubt."
+        ]
+      }
+    },
+    {
+      "number": "3.2",
+      "title": "Erweiterung der bestehenden Außenbestuhlungsfläche am Anwesen Obere Schmiedgasse 23, 91541 Rothenburg ob der Tauber",
+      "reference": "VL-35/2025",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Einwohnermeldeamt",
+        "background": [
+          "Es wurde am 16.09.2024 ein Antrag auf Erweiterung der Außenbestuhlungsfläche auf 13,5m² ab 2025 am Anwesen Obere Schmiedgasse 23, 91541 Rothenburg ob der Tauber gestellt.",
+          "Die bisher genehmigte Außenbestuhlung findet auf einer Fläche von 3m² (3m x 1m) statt.",
+          "Bei einer Kontrolle am 24.07.2024 wurde eine unerlaubte Erweiterung auf 13,63m² festgestellt. Diese Erweiterung wurde im Jahr 2024 durch die Verwaltung nachberechnet.",
+          "Die erweiterte Außenbestuhlungsfläche stellt keine Behinderung des Verkehrs dar.",
+          "Ab 2025 soll die Außenbestuhlung auf einer erweiterten Fläche von 13,5m² stattfinden."
+        ],
+        "costs": [
+          "Mehreinnahmen von 1.260,00€"
+        ],
+        "decision": [
+          "Die Erweiterung der Außenbestuhlung am Anwesen Obere Schmiedgasse 23, 91541 Rothenburg ob der Tauber wird erlaubt."
+        ]
+      }
+    },
+    {
+      "number": "3.3",
+      "title": "Erweiterung der bestehenden Außenbestuhlungsfläche am Anwesen Obere Schmiedgasse 21, 91541 Rothenburg ob der Tauber",
+      "reference": "VL-39/2025",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Einwohnermeldeamt",
+        "background": [
+          "Es wurde am 30.10.2024 ein Antrag auf Erweiterung der Außenbestuhlungsfläche auf 34,65m² (7,70m x 4,5m) ab 2025 am Anwesen Obere Schmiedgasse 21, 91541 Rothenburg ob der Tauber gestellt.",
+          "Die bisher genehmigte Außenbestuhlung findet auf einer Fläche von 28m² (7m x 4m) statt.",
+          "Bei einer Kontrolle am 24.07.2024 wurde eine unerlaubte Erweiterung auf 34,65m² festgestellt. Diese Erweiterung wurde im Jahr 2024 durch die Verwaltung nachberechnet.",
+          "Die erweiterte Außenbestuhlung stellt keine Behinderung des Verkehrs dar.",
+          "Ab 2025 soll die Außenbestuhlung weiterhin auf einer erweiterten Fläche von 34,65m² stattfinden."
+        ],
+        "costs": [
+          "Mehreinnahmen von 798€"
+        ],
+        "decision": [
+          "Die Erweiterung der Außenbestuhlung am Anwesen Obere Schmiedgasse 21, 91541 Rothenburg ob der Tauber wird wie auf dem beiliegenden Plan auf einer Fläche von 34,65m² erlaubt."
+        ]
+      }
+    },
+    {
+      "number": "3.4",
+      "title": "Erweiterung der bestehenden Außenbestuhlungsfläche an den Anwesen Herrngasse 3 und Herrngasse 5, 91541 Rothenburg ob der Tauber",
+      "reference": "VL-40/2025",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Einwohnermeldeamt",
+        "background": [
+          "Es wurde am 27.07.2024 ein Antrag auf Erweiterung der Außenbestuhlungsfläche auf 36m² (5m x 2,8m und 10m x 2,2m) ab 2025 an den Anwesen Herrngasse 3 und Herrngasse 5, 91541 Rothenburg ob der Tauber gestellt.",
+          "Die bisher genehmigte Außenbestuhlung findet auf einer Fläche von 20m² (10m x 2m) statt.",
+          "Bei einer Kontrolle am 23.07.2024 wurde eine unerlaubte Erweiterung auf 36,5m² festgestellt. Diese Erweiterung wurde im Jahr 2024 durch die Verwaltung nachberechnet.",
+          "Die erweiterte Außenbestuhlung stellt keine Behinderung des Verkehrs dar.",
+          "Ab 2025 soll die Außenbestuhlung weiterhin auf einer erweiterten Fläche von 36m² stattfinden."
+        ],
+        "costs": [
+          "Mehreinnahmen von 1.920€"
+        ],
+        "decision": [
+          "Die Erweiterung der Außenbestuhlung an den Anwesen Herrngasse 3 und Herrngasse 5, 91541 Rothenburg ob der Tauber wird wie auf dem beiliegenden Antrag und Plan auf einer Fläche von 36m² erlaubt."
+        ]
+      }
+    },
+    {
+      "number": "3.5",
+      "title": "Erweiterung der bestehenden Außenbestuhlungsfläche am Anwesen Alter Stadtgraben 2, 91541 Rothenburg ob der Tauber",
+      "reference": "VL-41/2025",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Einwohnermeldeamt",
+        "background": [
+          "Es wurde am 12.02.2025 ein Antrag auf Erweiterung der Außenbestuhlungsfläche auf 37,39m² ab 2025 am Anwesen Alter Stadtgraben 2, 91541 Rothenburg ob der Tauber gestellt.",
+          "Die bisher genehmigte Außenbestuhlung findet auf einer Fläche von 18m² (6m x 3m) statt.",
+          "Bei einer Kontrolle am 24.07.2024 wurde eine unerlaubte Erweiterung auf 37,39m² festgestellt. Diese Erweiterung wurde im Jahr 2024 durch die Verwaltung nachberechnet.",
+          "Die erweiterte Außenbestuhlung stellt keine Behinderung des Verkehrs dar.",
+          "Ab 2025 soll die Außenbestuhlung weiterhin auf einer erweiterten Fläche von 37,39m² stattfinden."
+        ],
+        "costs": [
+          "Mehreinnahmen von 1.357,30€"
+        ],
+        "decision": [
+          "Die Erweiterung der Außenbestuhlung am Anwesen Alter Stadtgraben 2, 91541 Rothenburg ob der Tauber wird wie auf dem beiliegenden Plan auf einer Fläche von 37,39 m² erlaubt."
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Vergaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "4.1",
+      "title": "Feuerwehrgerätehaus Bettenfeld – Vergabe der Metallbau- und Schlosserarbeiten – Nachgenehmigung",
+      "reference": "VL-46/2025",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Zentrale Vergabestelle",
+        "background": [
+          "In Bettenfeld soll ein neues Feuerwehrgerätehaus entstehen.",
+          "In der letzten Sitzung des Bau-, Umwelt-, Liegenschafts- und Stadtentwicklungsausschusses am 10.02.2025 wurden die Metallbau- und Schlosserarbeiten an die Firma Hochdanner Sanitär- und Heizung GmbH, 91572 Bechhofen vergeben (VL-19/2025).",
+          "Die Sachverhaltsdarstellung wie auch die finanziellen Auswirkungen enthalten die richtigen Angaben, allerdings wurde im Beschlussvorschlag die Auftragssumme nicht korrekt angegeben. Somit ist eine Nachgenehmigung vonnöten.",
+          "Das Auftragsschreiben an die Firma Hochdanner Sanitär- und Heizung GmbH wurde mit der korrekten Auftragssumme in Höhe von 162.224,44 € versandt.",
+          "Es wird nun um eine erneute Zustimmung gebeten."
+        ],
+        "costs": [],
+        "decision": [
+          "Der Auftrag über die Metall- und Schlosserarbeiten am Feuerwehrgerätehaus Bettenfeld wird der Firma Hochdanner Sanitär & Heizung GmbH, [Anschrift im Original] erteilt. Auftragsgrundlage ist das Angebot vom 08.01.2025. Die Auftragssumme beträgt brutto 162.244,44 €"
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "6",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

@@ -40,7 +40,7 @@ async function open(page, now, meetings = [committee, january, april]) {
     })
   );
   await page.goto("/sitzungen.html");
-  await expect(page.locator("#agenda")).toBeVisible();
+  await expect(page.locator("#archive")).toBeVisible();
 }
 
 test.describe("Nächste Sitzung", () => {
@@ -142,8 +142,9 @@ test.describe("Nächste Sitzung", () => {
       );
       await page.goto("/sitzungen.html");
 
-      // Die Tagesordnung erscheint trotzdem.
-      await expect(page.locator("#agenda")).toBeVisible();
+      // Suche und vergangene Sitzungen erscheinen trotzdem.
+      await expect(page.locator("#search")).toBeVisible();
+      await expect(page.locator("#archive")).toBeVisible();
       await expect(page.locator("#nextMeeting")).toBeHidden();
       await expect(page.locator("#meetingsEmpty")).toBeVisible();
       await expect(page.getByRole("alert")).toHaveCount(0);

@@ -1,0 +1,246 @@
+{
+  "meeting": {
+    "committee": "bau",
+    "date": "2026-07-20",
+    "time": "18:30",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2026-07-13",
+  "sourceUrl": "https://ratsinfo.rothenburg.de/tops/?__=UGhVM0hpd2NXNFdFcExjZUWQ1inSE16qO0yHyvX-la8",
+  "items": [
+    {
+      "number": "1",
+      "title": "Bauausschuss",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "1.1",
+      "title": "Außenbestuhlung am Anwesen Rödergasse 1",
+      "reference": "VL-178/2026",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Einwohnermeldeamt",
+        "background": [
+          "Es wurde für das Anwesen Rödergasse 1, 91541 Rothenburg ob der Tauber ein Antrag auf Außenbestuhlung gestellt.",
+          "Die Bestuhlung soll in der Rödergasse und im Pfeiffersgäßchen entlang der Hausfront des Anwesens stattfinden.",
+          "1. Der Bereich in der Rödergasse wird normalerweise als Anfahrtszone für Übernachtungsgäste genutzt. Aus diesem Grund ist hier eine klappbare und an der Hauswand befestigte Lösung angedacht. Erst in den Abendstunden oder bei geringem Gästewechsel wird diese aufgestellt. Die Bestuhlung soll auf einer Fläche von ca. 6,72m² (ca. 5,60m Länge x 1,20m Breite) erfolgen.",
+          "Die Durchfahrtsbreite in der Rödergasse bis zur gegenüberliegenden Warenpräsentation wird mit 5m im Antrag angegeben (Mindestanforderung 3,50m).",
+          "2. Im Pfeiffersgäßchen sollen Sitzgelegenheiten auch direkt an der Fassade angebracht und aufgestellt werden. Die Gesamtfläche beträgt ca. 11 m² (11m Länge, 0,85m/1,20m Breite). Die Durchfahrtsbreite bis zu den Parkflächen wird mit ca. 4m – 4,50m angegeben (Mindestanforderung 3,50m).",
+          "Es wurden Stellungnahmen von Feuerwehr, BRK und Polizei eingeholt.",
+          "Stellungnahme Feuerwehr:",
+          "Für die Ausführung in der Rödergasse bestehen keine Einwedungen, sofern die Umsetzung wie angekündigt erfolgt.",
+          "Anders stellt sich die Situation im Pfeiffersgässchen dar.",
+          "Nach den Messungen vor Ort ist eine Außenbestuhlung gemäß den vorliegenden Planungen nur möglich, wenn die dargestellten Parkplätze entfallen.",
+          "Es ist davon auszugehen, dass die markierten Flächen beim Parken nicht eingehalten werden.",
+          "Sollten die Parkplätze bestehen bleiben, meldet die Feuerwehr im Hinblick auf einen möglichen Einsatzfall Bedenken an.",
+          "Stellungnahme BRK:",
+          "Verweis auf die Stellungnahme der Feuerwehr.",
+          "Stellungnahme Polizeiinspektion:",
+          "Für die Ausführung in der Rödergasse bestehen keine Einwendungen. Die Polizeiinspektion verweist im Pfeiffersgäßchen auch auf die Durchfahrtsbreite und die Problematik mit dortigen Parkvorgängen ab einer Bestuhlungsbreite von über 1m Breite."
+        ],
+        "costs": [
+          "Rödergasse: ca. 470€",
+          "Pfeifersgäßchen: ca. 154,70€"
+        ],
+        "decision": [
+          "1. Die Außenbestuhlung am Anwesen Rödergasse 1, 91541 Rothenburg ob der Tauber in der Rödergasse wird erlaubt.",
+          "2. Die Außenbestuhlung am Anwesen Rödergasse 1, 91541 Rothenburg ob der Tauber im Pfeiffersgäßchen wird nicht erlaubt."
+        ]
+      }
+    },
+    {
+      "number": "1.2",
+      "title": "Hafengasse 16, Nutzungsänderung - Ladengeschäft zu Café",
+      "reference": "VL-174/2026",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Vorhaben:",
+          "Die gewerblich genehmigte Fläche im Erdgeschoss soll zu einem Café umgebaut werden. Die gewerblich genehmigte Fläche im I. Obergeschoss bleibt ungenutzt. Im II. Obergeschoss und Dachgeschoss bleibt die bestehende Wohnung erhalten.",
+          "Bauplanungsrecht:",
+          "Die vorgesehene Nutzung als Schank- und Speisewirtschaft ist nach den textlichen Festsetzungen des Bebauungsplans Bebauungsplan Nr. XII A – Innere Altstadt in dem Mischgebiet allgemein zulässig.",
+          "Bauordnungsrecht:",
+          "Von den Bestimmungen der Baugestaltungssatzung wurde keine Abweichung beantragt.",
+          "Für das Anwesen wurden bereits drei Stellplätze abgelöst. Die neue Nutzung löst keinen Mehrbedarf an Stellplätzen aus."
+        ],
+        "costs": [],
+        "decision": [
+          "Das gemeindliche Einvernehmen zur Nutzungsänderung - Ladengeschäft zu Café wird erteilt."
+        ]
+      }
+    },
+    {
+      "number": "1.3",
+      "title": "Antrag auf Vorbescheid - Umnutzung und Sanierung der Anwesen auf dem Grundstück Pürckhauerstraße 4",
+      "reference": "VL-181/2026",
+      "proposal": null
+    },
+    {
+      "number": "1.4",
+      "title": "Sanierung Großer Lindleinsee, Rothenburg ob der Tauber - Nachtrag 06",
+      "reference": "VL-168/2026",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Tiefbau Technik",
+        "background": [
+          "Die Firma Johann Stein GmbH, Neusitz, hat den Auftrag für die Sanierung des Großen Lindleinsees auf Grundlage des Angebotes vom 22.04.2025 in Höhe von 463.945,30 € (brutto) erhalten.",
+          "Die Nachträge 01 – 05 der Firma Johann Stein GmbH, Neusitz, mit einer gesamten Nachtragssumme in Höhe von 43.959,45 € (brutto), wurden bereits genehmigt.",
+          "Durch den Nachtrag 02 sind aus dem ursprünglichen LV die Positionen 3.13, 4.1 und ein Teil von 3.14 entfallen. Dadurch haben sich Minderkosten in Höhe von 12.552,12 € (brutto) ergeben.",
+          "Ein weiterer Nachtrag (06) wurde von der Firma Johann Stein GmbH, Neusitz, am 27.03.2026 in Höhe von 10.399,15 € (brutto) vorgelegt.",
+          "Während der Baumaßnahme wurde festgestellt, dass die Stabilität des Gewölbes nicht mehr gegeben ist. Um die Sicherheit wiederherzustellen, müssen die Fugen erneuert und neu ausgefugt werden.",
+          "Es ergibt sich durch alle Nachträge eine gesamte Auftragserhöhung in Höhe von 41.806,48 € (brutto) und eine Gesamtvergütung in Höhe von 505.751,78 € (brutto).",
+          "Die Arbeiten wurden vom Ingenieurbüro BFI Zeiser, Ellwangen, fachlich und rechnerisch geprüft; die Preise sind angemessen.",
+          "Die Zentrale Vergabestelle wurde hierzu mit eingebunden."
+        ],
+        "costs": [
+          "Mittel stehen auf der HHSt. 1.6900.9520 – Umsetzung Gewässerentwicklungskonzept Lindleinsee – zur Verfügung."
+        ],
+        "decision": [
+          "Die Beauftragung des Nachtrages 06 der Firma Johann Stein GmbH, Neusitz, in Höhe von 10.399,15 € (brutto), auf Grundlage des Angebotes vom 27.03.2026, wird genehmigt."
+        ]
+      }
+    },
+    {
+      "number": "1.5",
+      "title": "Hirtengasse 12, Neubau eines Zweifamilienwohnhauses",
+      "reference": "VL-177/2026",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Vorhaben:",
+          "Der bestehende Garagenhof wird abgebrochen. Auf dem Baugrundstück ist ein Zweifamilienwohnhaus mit fünf Stellplätzen im Innenhof geplant.",
+          "Bauplanungsrecht:",
+          "Die vorgesehene Wohnnutzung ist nach den textlichen Festsetzungen des Bebauungsplans Bebauungsplan Nr. XII B – Äußere Altstadt in dem Allgemeinen Wohngebiet zulässig.",
+          "Nach dem Maß der baulichen Nutzung fügt sich das Vorhaben in die nähere Umgebung ein. Die Traufhöhen der benachbarten und gegenüberliegenden Gebäude wurden dargestellt.",
+          "Bauordnungsrecht:",
+          "Die notwendigen Stellplätze sind auf dem eigenen Grundstück nachgewiesen.",
+          "Abweichungen von der Baugestaltungssatzung:",
+          "Im Innenhof soll ein bekiestes Flachdach ausgebildet werden. Da dieses nicht von öffentlicher Verkehrsfläche aus einsehbar ist, kann der beantragten Abweichung von § 3 Abs. 1 der Baugestaltungssatzung zugestimmt werden.",
+          "Von den Bestimmungen der Baugestaltungssatzung ist eine Abweichung hinsichtlich der Ausbildung der Dachgauben erforderlich. Nach § 5 Abs. 2 dürfen Dachgauben insgesamt nur höchstens 1/3 der gesamten Firstlänge einnehmen. Breitere Gauben oder Doppelgauben sind nur im Wege der Abweichung gem. § 14 möglich. Dachgauben müssen sich der Dachfläche deutlich unterordnen und nach zurückhaltenden gestalterischen Prinzipien angeordnet sein sowie in einem ausgewogenen Verhältnis zur gesamten Fassadenfläche des Gebäudes und der umgebenden Bebauung stehen. Die Dachneigung einer Schleppgaube soll mindestens 35° betragen.",
+          "Die Firstlänge beträgt 16,70m, die Summe der Gauben 7,00m. Damit wird das Maß um ca. 1,40 m überschritten. Eine Abweichung wäre hier denkbar, da sich in der näheren Umgebung bereits vergleichbare Fälle befinden. Gleiches gilt für die Ausbildung von zwei Doppelgauben. Hier ist eine Abweichung vertretbar.",
+          "Die Dachneigung der Schleppgauben beträgt 22 °. Nach den Vorgaben der Baugestaltungssatzung müsste die Dachneigung mindestens 35 ° betragen. Die Abweichung ist vertretbar, da bei einer größeren Dachneigung die Schleppgauben zu nahe an der Firstlinie liegen würden.",
+          "Bei den Fensterumrahmungen sind Putzfaschen vorgesehen. Dies bedarf einer Abweichung von § 6 Abs. 2 der Baugestaltungssatzung. Diese ist vertretbar, da hiervon schon bei vergleichbaren Bauvorhaben eine Abweichung erteilt wurde.",
+          "Die Hoffläche soll mit einem Beton-Rasenpflaster gestaltet werden. Da diese von öffentlicher Verkehrsfläche aus nicht einsehbar ist, kann einer Abweichung von § 11 Abs. 2 zugestimmt werden.",
+          "Hinsichtlich der beiden Haustüren sollen die beiden Glasfüllungen mehr als ein Drittel der Türblattfläche betragen. Dieser Abweichung von § 6 Abs. 5 Buchstabe a) sollte nicht zugestimmt werden. Vielmehr sollten für die Türen vor deren Ausführung Detailpläne zur Freigabe vorgelegt werden.",
+          "Stellungnahmen von Fachbehörden:",
+          "Die Stellungnahme des Bayer. Landesamt für Denkmalpflege liegt vor.",
+          "Die Stellungnahme des Stadtheimatpflegers liegt vor."
+        ],
+        "costs": [],
+        "decision": [
+          "Das gemeindliche Einvernehmen zum Neubau eines Zweifamilienwohnhauses wird erteilt.",
+          "Die notwendigen Abweichungen von § 3 Abs. 1 (Flachdach) § 5 Abs. 1 und Abs. 2 (Dachgauben) § 6 Abs. 2 (Putzfaschen) § 11 Abs. 2 (Hofbefestigung)",
+          "der Baugestaltungssatzung werden erteilt.",
+          "Die Abweichung von § 6 Abs. 5 Buchstabe a) Baugestaltungssatzung (Glasfüllung in Türen) wird versagt."
+        ]
+      }
+    },
+    {
+      "number": "1.6",
+      "title": "Losentscheid zwischen Bewerbern für Bauplätze",
+      "reference": "BV-11/2026",
+      "proposal": {
+        "kind": "Beratungsvorlage",
+        "department": "Zentrales Immobilienmanagement",
+        "background": [
+          "Das Grundstück Philosophenweg 41 wurde im Juni 2026 vom Käufer an die Stadt zurückgegeben. Es gibt drei Interessenten für das Grundstück. Der Bauausschuss hat am 10.02.2020 beschlossen, dass die Baugrundstücke im Philosophenweg Ost anhand des Kriteriums „Anzahl der minderjährigen Kinder“ vergeben werden. Über die weitere Rangfolge soll das Los entscheiden. Alle drei Bewerber haben keine minderjährigen Kinder.",
+          "Es soll daher ein Losentscheid durchgeführt werden.",
+          "Bislang wurde noch kein Losverfahren bei der Vergabe von Bauplätzen durchgeführt. Da zu erwarten ist, dass auch bei der Vergabe der Bauplätze im Baugebiet Himmelweiher ein Losverfahren erforderlich wird, muss grundsätzlich festgelegt werden, wie ein Losverfahren durchgeführt werden soll. Dabei ist zu bedenken, dass das Verfahren eventuell für zahlreiche Grundstücke durchgeführt werden muss. (Vergabekriterien für das Baugebiet Himmelweiher werden zu einem späteren Zeitpunkt gesondert behandelt)",
+          "Das Losverfahren soll öffentlich durchgeführt werden, um Transparenz zu wahren.",
+          "Zeit und Ort der Verlosung sollen öffentlich bekannt gemacht werden und den Bewerbern mitgeteilt werden.",
+          "Aus Datenschutzgründen erhält jeder Bewerber eine Nummer. Die Nummer wird dem jeweiligen Bewerber mitgeteilt.",
+          "Alle Nummern kommen in einen Lostopf.",
+          "Die Ziehung kann entweder im öffentlichen Teil einer Sitzung des Bauausschusses/dem Stadtrat oder öffentlich in der Verwaltung erfolgen. Das muss noch festgelegt werden.",
+          "Außerdem sollte festgelegt werden, wer die Ziehung durchführt.",
+          "Das Ergebnis der Ziehung ist für den Stadtrat bindend.",
+          "Für Bewerber besteht keine Anwesenheitspflicht. Nach der Ziehung werden die Bewerber benachrichtigt und ein entsprechender Kaufvertrag vorbereitet.",
+          "Der Kaufvertrag muss vom Bauausschuss/Stadtrat beschlossen werden, allerdings ist das Ergebnis der Verlosung, also wer Käufer wird, bindend."
+        ],
+        "costs": [],
+        "decision": []
+      }
+    },
+    {
+      "number": "2",
+      "title": "Vergaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2.1",
+      "title": "Energetische Sanierung der Reichsstadthalle – Vergabe der Gebäudeautomation (RSH 480)",
+      "reference": "VL-141/2026",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Zentrale Vergabestelle",
+        "background": [
+          "Im Rahmen der energetischen Sanierung wurden weitere Ausschreibungsverfahren zur Erneuerung der veralteten technischen Gebäudeausrüstung durchgeführt und stehen nun zur Beauftragung an. Das Gewerk Gebäudeautomation umfasst 4 Schaltschränke.",
+          "Mit den Arbeiten soll in der KW 38/2026 begonnen werden, die Fertigstellung ist in der KW 43/2027 vorgesehen.",
+          "1. Verfahren:",
+          "Auf Grundlage der Vergabe- und Vertragsordnung für Bauleistungen (VOB/A) erfolgte ein öffentliches Ausschreibungsverfahren, bei dem deutschlandweit die Möglichkeit einer Teilnahme bestand.",
+          "2. Anzahl der Bieter:",
+          "Für die Vergabe interessierten sich 9 Firmen. Insgesamt wurden 3 Angebote form- und fristgerecht eingereicht.",
+          "3. Vergabevorschlag:",
+          "Die Prüfung und Wertung der eingegangenen Angebote in rechnerischer, technischer und wirtschaftlicher Hinsicht wurde vom beauftragten Ingenieurbüro FC-Planung GmbH aus Bad Windsheim durchgeführt. Es konnte kein offenes Missverhältnis in Bezug auf die zu erbringende Leistung festgestellt werden. Einziges Zuschlagskriterium ist der Preis. Die Wartungskosten sind realistisch und angemessen.",
+          "Bestplatzierter ist die Firma Neuberger Gebäudeautomation GmbH aus Rothenburg ob der Tauber mit einer Auftragssumme in Höhe von 170.238,21 € brutto inklusive eines Nachlasses von 2,5% und Wartungskosten in Höhe von 9.253,44 € für vier Jahre. Die Firma hat alle erforderlichen Nachweise fristgerecht vorgelegt. Die Auftragssumme liegt 93.914,79 € brutto unter der Kostenberechnung.",
+          "Der Vergabevorschlag des Ingenieurbüros sieht vor, den Auftrag an die örtliche Firma Neuberger Gebäudeautomation GmbH, [Anschrift im Original] ob der Tauber zu vergeben.",
+          "Das Stadtbauamt und die Vergabestelle schließen sich diesem an."
+        ],
+        "costs": [
+          "Haushaltsstellen: 1.7621. 9400 und 1.7621.9401",
+          "Kostenschätzung: 264.180,00 brutto € bepreistes Leistungsverzeichnis: 249.379,73 €",
+          "Auftragssumme: 170.238,21 brutto € inklusive Wartung für 4 Jahre",
+          "Minderkosten: 93.941,79 brutto €"
+        ],
+        "decision": [
+          "Der Auftrag für die Gebäudeautomation (RSH 480) im Zuge der energetischen Sanierung der Reichsstadthalle Rothenburg ob der Tauber wird der Firma Neuberger Gebäudeautomation GmbH, [Anschrift im Original] ob der Tauber erteilt. Auftragsgrundlage ist das Angebot vom 26.06.2026 Die Auftragssumme inklusive eines 2,5%igen bedingungslosen Preisnachlasses beträgt brutto 170.238,21 € inklusive Wartungskosten in Höhe von 9.253,44 € für die Dauer von 4 Jahren"
+        ]
+      }
+    },
+    {
+      "number": "2.2",
+      "title": "Erweiterungsbau Toppler-Grundschule – Vergabe des Gewerks 6.27 Ausstattung – loses Mobiliar",
+      "reference": "VL-150/2026",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Zentrale Vergabestelle",
+        "background": [
+          "Für den Erweiterungsbau der Toppler-Grundschule wurde als eine der letzten Ausschreibungen die Beschaffung von Ausstattungsgegenständen für den Schulbetrieb und den Ganztagesbereich auf den Markt gebracht. Darunter fallen u.a. Stühle, Tische, Regale sowie Küchenutensilien und -geräte und sonstiger Lehrbedarf.",
+          "1. Verfahren:",
+          "Die Lieferleistung wurde im Rahmen eines offenen Verfahrens gemäß der Vergabeverordnung (VgV) durchgeführt.",
+          "1. Anzahl der Bieter:",
+          "Insgesamt zeigten 41 Firmen Interesse. Es reichten allerdings nur 2 Unternehmen ein Angebot ein.",
+          "3. Vergabevorschlag:",
+          "Die Prüfung und Wertung der Angebote, insbesondere in rechnerischer, technischer und wirtschaftlicher Hinsicht wurde vom beauftragen Architekturbüro Grellmann Architekten BDA aus Würzburg vorgenommen. Alleiniges Wertungskriterium ist der Preis. Das günstigere Angebot stammt von der Firma Resch Möbelwerkstätten GmbH, Dreisesselbergstraße 34, 4160 Aigen-Schlägl aus Österreich und endet mit einer Angebotssumme in Höhe von brutto 134.452,15 € inklusive eines 2%igen Nachlasses ohne Bedingungen. Eine vertragsmäßige Erfüllung ist zu erwarten.",
+          "Das Architekturbüro Grellmann Architekten BDA empfiehlt daher, den Auftrag an die Firma Resch zu erteilen. Es wird allerdings darauf hingewiesen, dass die Fa. Resch nicht die von uns vorgeschlagenen Leitfabrikate anbietet, sondern dem Rahmen der produktneutralen Ausschreibung folgend, dem Leitfabrikat gleichwertige Produkte angeboten hat.",
+          "Das Stadtbauamt und die Zentrale Vergabestelle schließen sich dem Vorschlag an."
+        ],
+        "costs": [
+          "Haushaltsmittel stehen bei der HhSt. 1.2110.9400 zur Verfügung.",
+          "Kostenfortschreibung: brutto 171.645,60 € brutto",
+          "Auftragssumme: brutto 134.452,15 € brutto",
+          "Minderkosten: 37.193,45 €"
+        ],
+        "decision": [
+          "Mit dem Gewerk 6.27 Ausstattung – loses Mobiliar im Rahmen des Erweiterungsbaus der Toppler-Grundschule in Rothenburg ob der Tauber wird die Firma Resch Möbelwerkstätten GmbH, Dreisesselbergstraße 34, A-4160 Aigen-Schlägl nach Ablauf der gesetzlichen Wartefrist gemäß § 134 GWB beauftragt.",
+          "Auftragsgrundlage ist das Angebot vom 26.06.2026. Die Auftragssumme beträgt brutto 134.452,15 € inklusive bedingungsloser Preisnachlass von 2%."
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "4",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

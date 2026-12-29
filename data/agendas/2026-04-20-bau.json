@@ -1,0 +1,141 @@
+{
+  "meeting": {
+    "committee": "bau",
+    "date": "2026-04-20",
+    "time": "20:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2026-04-15",
+  "sourceUrl": "https://ratsinfo.rothenburg.de/tops/?__=UGhVM0hpd2NXNFdFcExjZRDMbQWMVTEJp2uNlq-uS5w",
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 16.03.2026",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Bauausschuss mit Baubeirat",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2.1",
+      "title": "Herrngasse 11, Sanierung Rückgebäude mit überdachtem Balkon",
+      "reference": "VL-81/2026",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Vorhaben:",
+          "Das rückwärtige Gebäude der Herrngasse 11 soll umfassend saniert werden. Es entstehen zwei neue Wohneinheiten. Im Süden vorgelagert soll ein zweistöckiger überdachter Anbau errichtet werden, welcher den beiden Wohneinheiten als Freisitz dient.",
+          "Bauplanungsrecht:",
+          "Die vorgesehene Wohnnutzung ist in dem Mischgebiet des Bebauungsplans Nr. XII A – Innere Altstadt allgemein zulässig.",
+          "Bauordnungsrecht:",
+          "Zusätzliche Stellplätze sind nicht erforderlich, da die Flächen schon bisher einer Wohnnutzung zugeführt waren.",
+          "Der überdachte Anbau ist als Balkon nach den Bestimmungen der Baugestaltungssatzung zulässig, da er nicht zur Straßenseite hin gelegen und zudem von öffentlicher Verkehrsfläche aus nicht einsehbar ist.",
+          "Da im zweiten Obergeschoss eine Fenster-Tür Kombination ausgebildet wird muss eine Abweichung von § 6 Abs. 3 Buchstabe e) der Baugestaltungssatzung erteilt werden.",
+          "Die Abweichung kann aus Sicht der Verwaltung erteilt werden, da die Fenster-Türkombination vom Balkongeländer teilweise verdeckt wird und auch nicht von öffentlicher Verkehrsfläche aus einsehbar ist."
+        ],
+        "costs": [],
+        "decision": [
+          "Das gemeindliche Einvernehmen zur Sanierung des Rückgebäudes mit überdachtem Balkon wird mit der notwendigen Abweichung von § 6 Abs. 3 Buchstabe e) der Baugestaltungssatzung erteilt."
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "title": "Bauausschuss",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "3.1",
+      "title": "Aufstellung Riesenrad am P1 (Parkplatz am Friedrich-Hörner-Weg) in Rothenburg ob der Tauber",
+      "reference": "VL-103/2026",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Einwohnermeldeamt",
+        "background": [
+          "Ab Ende April 2026 bis 05.07.2026 soll der Betrieb eines Riesenrads am P1, 91541 Rothenburg ob der Tauber stattfinden. Der Aufbau des Riesenrads beginnt Ende April und der Abbau endet am 09.07.2026.",
+          "Während der Sommermesse wird das Riesenrad in die Veranstaltung eingebunden.",
+          "Durch die Aufstellung und den Betrieb des Riesenrads entfallen in diesem Zeitraum ca. 40 – 60 gebührenpflichtige Parkplätze."
+        ],
+        "costs": [
+          "Einnahmen durch Sondernutzungsgebühr Einnahmeausfall bei Parkgebühren"
+        ],
+        "decision": [
+          "Die Aufstellung des Riesenrads am P1 (Parkplatz am Friedrich-Hörner-Weg), 91541 Rothenburg ob der Tauber wird ab Ende April 2026 bis zum 09.07.2026 erlaubt. Während der Sommermesse vom 26.06.2026 – 01.07.2026 wird das Riesenrad in die Veranstaltung integriert."
+        ]
+      }
+    },
+    {
+      "number": "3.2",
+      "title": "Kapellenplatz, Rothenburg ob der Tauber – Schlussrechnung",
+      "reference": "VL-88/2026",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Tiefbau Technik",
+        "background": [
+          "Die Grabungsfirma Kohler & Tomo Archäologie GbR aus Neumarkt in der Oberpfalz hat den Auftrag für die archäologische Begleitung am Kapellenplatz auf Grundlage des Angebotes vom 17.01.2025 in Höhe von 1.204,99 € brutto erhalten.",
+          "Der Nachtrag 01 in Höhe von 89.689,51 € brutto wurde bereits genehmigt. Dies begründete sich durch die voraussichtliche Kostenermittlung von der Firma Kohler & Tomo vom 09.07.2025 und stellte Massenmehrungen dar (Verweis auf VL-172/2025)",
+          "Von der Firma Kohler & Tomo liegt nun die Schlussrechnung von 132.132,28 € brutto vor. Daraus ergibt sich ein weiterer Nachtrag (02) in Höhe von 41.237,78 € brutto.",
+          "Die Grabungsarbeiten waren deutlich aufwendiger als im Juli angenommen. Insbesondere die komplexe Befundsituation erforderte eine intensivere Freilegung, Dokumentation und Nachbearbeitung, als in der Kostenschätzung kalkuliert wurde.",
+          "Ein weiterer Faktor für die zusätzlichen Kosten waren die überdurchschnittlichen und teils anhaltenden Niederschläge, die zu einem erheblichen Mehraufwand, insbesondere durch wiederholtes Ab- und Aufplanen sowie durch das fortlaufende Instandhalten der Grabungsfläche, geführt haben.",
+          "Da die Maßnahme in einem hohen öffentlichen und medialen Interesse stand, ist in diesem Zusammenhang auch eine deutlich erhöhte Berichtspflicht hinzugekommen. Für die wissenschaftliche und historische Bedeutung des Befundes war eine besonders sorgfältige, lückenlose und qualitativ hochwertige Dokumentation erforderlich, die entsprechend mehr Zeit- und Arbeitsaufwand in Anspruch nahm.",
+          "Es ergibt sich durch alle Nachträge eine gesamte Auftragserhöhung in Höhe von 130.927,29 € brutto und eine Gesamtvergütung in Höhe von 132.132,28 € brutto.",
+          "Die Vergabestelle wurde hierzu miteingebunden."
+        ],
+        "costs": [
+          "Mittel stehen auf der HHSt. 0.6300.5131 – Unterhalt Straßen – zur Verfügung.",
+          "Vom Bayerischen Landesamt für Denkmalpflege wurde eine Förderung in Höhe von 25 % in Aussicht gestellt."
+        ],
+        "decision": [
+          "Der Nachtrag 02 durch Massenmehrungen bei der Archäologie am Kapellenplatz in Höhe von 41.237,78 € brutto wird genehmigt."
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Vergaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "4.1",
+      "title": "Erweiterung Toppler-Grundschule – erneute Vergabe der Sanitärarbeiten, Gewerk 4.42",
+      "reference": "VL-72/2026",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Zentrale Vergabestelle",
+        "background": [
+          "Die für den Erweiterungsbau der Toppler-Grundschule notwendigen Sanitärinstallationsarbeiten mussten bei unverändertem Leistungsumfang nochmal ausgeschrieben werden.",
+          "Das Erfordernis der Neuausschreibung wurde im nichtöffentlichen Teil der Sitzung des Stadtrates vom 26.03.2026 bekannt gegeben.",
+          "1. Verfahren:",
+          "Die Bauleistungen wurden als Offenes Verfahren nach den Bestimmungen im Anwendungsbereich des Abschnitt 2 der Vergabe- und Vertragsordnung für Bauleistungen (VOB/A-EU) ausgeschrieben. Die Frist zur Einreichung von Angeboten wurde in diesem Ausnahmefall auf 15 Tage verkürzt. Die Dringlichkeit gründet sich darauf, dass der ursprünglich für Ende Februar 2026 eingeplante Montagebeginn nicht weiter als auf den Beginn nach Pfingsten (KW 22/2026) hinausgeschoben werden kann, ohne dass der gesamte Bauablauf gefährdet ist.",
+          "Als Submissionstermin ist der 14.04.2026 anberaumt. Die Prüfung und Wertung obliegt dem beauftragten Ingenieurbüro Herzner und Schröder aus Gunzenhausen. Um den avisierten Ausführungsbeginn umsetzen zu können, wird vorgeschlagen, die Befugnis zur Beauftragung auf den Oberbürgermeister zu übertragen."
+        ],
+        "costs": [
+          "Haushaltsmittel stehen bei der HhSt. 1.2110.9400 zur Verfügung.",
+          "Kostenberechnung: brutto 124.228,50 €"
+        ],
+        "decision": [
+          "Die Befugnis zur Beauftragung des Gewerks 4.42 Sanitärarbeiten (2) im Rahmen des Erweiterungsbaus der Toppler-Grundschule in Rothenburg ob der Tauber wird auf den Oberbürgermeister bis zu einer Höhe von 130.000 € übertragen."
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "6",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "meeting": {
+    "committee": "finanz",
+    "date": "2026-11-16",
+    "time": "18:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2026-11-09",
+  "sourceUrl": "https://ratsinfo.rothenburg.de/tops/?__=UGhVM0hpd2NXNFdFcExjZRFVpZfzSbO4igniiL93jH4",
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 13.07.2026",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Denkmalpflegezuschuss Sanierung Gartenvilla Topplerweg 9 Rothenburg o.d.T.",
+      "reference": "VL-240/2026",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Der Eigentümer beantragt für die Sanierung der Gartenvilla einen städtischen Denkmalpflegezuschuss.",
+          "Bei Vorliegen eines denkmalpflegerischen Mehraufwandes (kurz DMA) kann nach den städt. Denkmalpflegerichtlinien ein Zuschuss gewährt werden.",
+          "Lt. E-Mail vom 24.04.2026 des Bayer. Landesamts für Denkmalpflege (BLfD) beträgt der denkmalpflegerische Mehraufwand (DMA) rd. 150.000 € bei Gesamtkosten von rd. 520.000,00 €.",
+          "Lt. den städtischen Zuschussrichtlinien für Denkmalpflege entscheidet der Stadtrat/Hauptausschuss bei einem DMA größer 50.000 € im Einzelfall.",
+          "Der Eigentümer beabsichtigt auch einen entsprechenden Denkmalpflegezuschuss beim Landkreis Ansbach und Bezirk zu beantragen.",
+          "Laut der Richtlinie für die Gewährung von Kreiszuschüssen zur Förderung der Denkmalpflege vom 01.03.2016 beteiligt sich der Landkreis bei eine DMA bis 150.000 € mit 4,5 % des denkmalpflegerischen Mehraufwandes, mindestens jedoch 5.000 €. Voraussetzung der Gewährung eines Landkreiszuschusses ist, dass die betreffende Gemeinde einen gleich hohen Zuschuss wie der Landkreis gewährt.",
+          "Seitens der Verwaltung wird vorgeschlagen, einen städt. Denkmalpflegezuschuss in Höhe des vom Landkreis Ansbach festgelegten Kreiszuschusses zu gewähren."
+        ],
+        "costs": [
+          "6.750 €",
+          "Derzeit stehen bei der HhSt. 1.3650.9881 noch Haushaltsmittel in Höhe von 20.000 € (inkl. Reste 10.000 €) zur Verfügung."
+        ],
+        "decision": [
+          "Für die Sanierung Gartenvilla Topplerweg 9 in Rothenburg o.d.T. wird ein städt. Denkmalpflegezuschuss in gleicher Höhe gewährt, wie ihn der Landkreis Ansbach gewährt."
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "title": "Zuschussantrag Evang.-Luth. VZV Westmittelfranken/Nordschwaben",
+      "reference": "VL-249/2026",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Im November 2024 teilte die Evang.-Luth. Kirchgemeinde (Frau Pfarrerin Bezzel) mit, dass in der Kindertagesstätte Heckenacker einen erheblichen Wasserschaden entstanden sei und bat zum damaligen Zeitpunkt bereits um einen Sofortzuschuss von 30.000 €. Auf Grund der Größe des Schadens mussten jedoch Gutachter etc. eingeschaltet werden und die Versicherungsleistungen abgeklärt werden. Es wurde vereinbart, dass nach der endgültigen Abrechnung eine ggf. entstandene Differenz eingereicht werden soll.",
+          "Zwischenzeitlich wurde die Maßnahme durchgeführt und abgerechnet. Mit E-Mail vom 15.10.2026 wurde ein Antrag zur Übernahme des Differenzbetrages mit nunmehr 21.276,29 € eingereicht. Entsprechende Unterlagen wurden vorgelegt. Der Defizitausgleich im Jahr 2024 belief sich auf unter 4.000 € und wurde bereits durch die Stadt ausgeglichen. Für 2025 liegt kein Defizit vor.",
+          "In der Vergangenheit wurden solchen Maßnahmen mit einem Zuschuss i.H.v. 10% bis 25% der Kosten bewilligt. Auf Grund der damaligen Notsituation und den daraus erhöhten Kosten schlägt die Verwaltung als Ausnahme von der bisherigen Kostenbeteiligung eine Kostenbeteiligung von max. 50% vor."
+        ],
+        "costs": [
+          "Ausgaben von 10.638,15 €; Haushaltsmittel stehen im Verwaltungshaushalt unter 0.4641.7064 zur Verfügung"
+        ],
+        "decision": [
+          "Zum Wasserschaden der Kindertagesstätte Heckenacker wird der Evang.-Luth. VZV Kita-Verwaltung Westmittelfranken/Nordbayern ein städtischer Zuschuss in Höhe von 10.638,15 € gewährt."
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Integriertes Städtebauliches Entwicklungskonzept \"ISEK\" für die Stadt Rothenburg ob der Tauber; Vorberatung über die Festlegung von Zuschlagskriterien und deren Gewichtung im Rahmen des Ausschreibungsverfahrens",
+      "reference": "BV-22/2026",
+      "proposal": {
+        "kind": "Beratungsvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Der Stadtrat hat in seiner Sitzung am 03.09.2025 die Beauftragung des Integrierten städtebaulichen Entwicklungskonzepts (ISEK) für das Gebiet Rothenburg ob der Tauber beschlossen.",
+          "Ein ISEK dient als strategischer Fahrplan und Steuerungsinstrument für die zukünftige Stadtentwicklung und ist gleichzeitig formelle Voraussetzung für den Erhalt von Städtebaufördermitteln.",
+          "Der geschätzte Auftragswert für die Beauftragung zur Erstellung des ISEK liegt bei 200.000 €. Dazu werden Fördermittel in Höhe von 60 – 80 % durch die Regierung von Mittelfranken in Aussicht gestellt. Mittel für das Haushaltsjahr 2027 sind unter der Haushaltsstelle 1.6151.9511 eingeplant.",
+          "Das Ausschreibungsverfahren wird durch die Zentrale Vergabestelle aufgrund der geltenden Wertgrenze in einem öffentlichen Verfahren nach der Unterschwellenvergabeverordnung (UvGO) in die Wege geleitet.",
+          "Die Verwaltung schlägt folgende Zuschlagskriterien und folgende Gewichtungen vor:",
+          "– Angebotspreis – Gewichtung 30 %",
+          "– Inhalte des ISEK-Prozesses inklusive persönlicher Vorstellung – Gewichtung 25 %",
+          "– Bürodarstellung (wirtschaftliche Leistungsfähigkeit) – Gewichtung 20 %",
+          "– Referenzen (ISEK, Bauleitplanung, Städtebauförderung) – Gewichtung 25 % Empfehlung:",
+          "Der Hauptausschuss stimmt den Zuschlagskriterien und deren Gewichtung gemäß Verwaltungsvorschlag zu und empfiehlt dem Stadtrat, in seiner nächsten Sitzung am 26.11.2026 hierüber zu beschließen."
+        ],
+        "costs": [],
+        "decision": []
+      }
+    },
+    {
+      "number": "5",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "6",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

@@ -10,6 +10,13 @@ Die Versionsnummern folgen [Semantic Versioning](https://semver.org/lang/de/).
 ### Added
 
 - 43 Tagesordnungen aus 2014 und 2015: 28 vom Stadtrat, 15 von Ausschüssen, mit Schlagwörtern und Fraktionsanträgen
+- 43 Tagesordnungen aus 2025 und 2026: 22 vom Stadtrat, 21 von Ausschüssen; alle Stadtratssitzungen seit Januar 2025 sind damit eingepflegt
+- vergangene Sitzungen lassen sich mit einem Klick nach einem oder mehreren Gremien filtern; „Alle Gremien“ setzt die Auswahl zurück
+
+### Changed
+
+- vergangene Sitzungen stehen auf der Seite „Sitzungen“ direkt unter der Suche
+- die Tagesordnung einer vergangenen Sitzung erscheint nur noch, wenn sie ausgewählt wurde, nicht mehr von selbst
 
 ### Fixed
 

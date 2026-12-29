@@ -18,7 +18,7 @@ export const COMMITTEE_IDS = COMMITTEES.map(([id]) => id);
 // Liefert null bei allem, was kein Gremium des Stadtrats ist.
 export function committeeOf(name) {
   const text = name
-    .replace(/^(a\) )?((Sonders|S)itzung de[sr] |Ortsbesichtigung(en)? de[sr] )?/, "")
+    .replace(/^(a\.?\) )?((Sonders|(Konstituierende )?S)itzung de[sr] |Ortsbesichtigung(en)? de[sr] )?/, "")
     .trim();
 
   return COMMITTEES.find(([, pattern]) => pattern.test(text))?.[0] ?? null;

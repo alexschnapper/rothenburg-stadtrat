@@ -49,13 +49,11 @@ async function initSessions() {
     factions: factions ?? []
   });
 
-  for (const [contentId, emptyId] of [
-    ["nextMeeting", "meetingsEmpty"],
-    ["agenda", "agendaEmpty"]
-  ]) {
-    document.getElementById(emptyId).hidden =
-      !document.getElementById(contentId).hidden;
-  }
+  document.getElementById("meetingsEmpty").hidden =
+    !document.getElementById("nextMeeting").hidden;
+  // Ohne gewählte oder bevorstehende Sitzung fehlt hier nichts.
+  document.getElementById("agendaEmpty").hidden =
+    Boolean(agenda) || !(requested || agendaId);
 
   // Beim Laden war das Ziel noch ausgeblendet.
   if (location.hash === "#agenda" && agenda) {

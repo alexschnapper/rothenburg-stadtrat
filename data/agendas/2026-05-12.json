@@ -1,0 +1,407 @@
+{
+  "meeting": {
+    "committee": "council",
+    "date": "2026-05-12",
+    "time": "19:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2026-05-05",
+  "sourceUrl": "https://ratsinfo.rothenburg.de/tops/?__=UGhVM0hpd2NXNFdFcExjZag9DKIs4sEp-Gr0RXukaWg",
+  "items": [
+    {
+      "number": "1",
+      "title": "Vereidigung des Oberbürgermeisters",
+      "reference": "MI-36/2026",
+      "proposal": {
+        "kind": "Mitteilungsvorlage",
+        "department": "OB/RD Vorzimmer OB und RD",
+        "background": [
+          "Gem. Art. 27 KWBG ist der neu gewählte Oberbürgermeister bis spätestens zu Beginn der ersten Stadtratssitzung zu vereidigen.",
+          "Der Diensteid wird durch das lebensälteste anwesende Stadtratsmitglied abgenommen.",
+          "Die Eidesformel lautet:",
+          "„Ich schwöre Treue dem Grundgesetz für die Bundesrepublik Deutschland und der Verfassung des Freistaates Bayern, Gehorsam den Gesetzen und gewissenhaften Erfüllung meiner Amtspflichten, so wahr mir Gott helfe.“",
+          "Der Diensteid kann auch ohne die Worte „so wahr mir Gott helfe“ geleistet werden. Anstelle der Worte „ich schwöre“ können auch die Worte „ich gelobe“ oder das Gelöbnis mit einer dem Bekenntnis einer Religionsgemeinschaft oder der Überzeugung einer Weltanschauungsgemeinschaften entsprechenden, gleichwertigen Beteuerungsformel eingeleitet werden."
+        ],
+        "costs": [],
+        "decision": []
+      }
+    },
+    {
+      "number": "2",
+      "title": "Vereidigung der neu gewählten ehrenamtlichen Stadträte und Stadträtinnen",
+      "reference": "MI-37/2026",
+      "proposal": {
+        "kind": "Mitteilungsvorlage",
+        "department": "OB/RD Vorzimmer OB und RD",
+        "background": [
+          "Gem. Art. 31 Abs. 4 GO sind die neu gewählten Stadträtinnen und Stadträte zu vereidigen. Für die wieder gewählten Stadtratsmitglieder entfällt die Eidesleistung.",
+          "Die Eidesformel lautet:",
+          "„Ich schwöre Treue dem Grundgesetz für die Bundesrepublik Deutschland und der Verfassung des Freistaates Bayern.",
+          "Ich schwöre, den Gesetzen gehorsam zu sein und meine Amtspflichten gewissenhaft zu erfüllen. Ich schwöre, die Rechte der Selbstverwaltung zu wahren und ihren Pflichten nachzukommen, so wahr mir Gott helfe.“",
+          "Der Eid kann auch ohne die Worte „so wahr mir Gott helfe“ geleistet werden. Möglich ist auch anstelle der Worte „ich schwöre“ die Worte „ich gelobe“ zu sprechen oder das Gelöbnis mit einer dem Bekenntnis einer Religionsgemeinschaft oder der Überzeugung einer Weltanschauungsgemeinschaft entsprechenden, gleichwertigen Beteuerungsformel einzuleiten."
+        ],
+        "costs": [],
+        "decision": []
+      }
+    },
+    {
+      "number": "3",
+      "title": "Abfrage der Fraktionsvorsitzenden und Stellvertreter",
+      "reference": "MI-38/2026",
+      "proposal": {
+        "kind": "Mitteilungsvorlage",
+        "department": "OB/RD Vorzimmer OB und RD",
+        "background": [
+          "Die Fraktionen teilen ihre Vorsitzenden und Stellvertreter mit:",
+          "Fraktionsvorsitzende/r Stellvertreter/in",
+          "CSU-Fraktion",
+          "SPD-Fraktion",
+          "FRV-Fraktion",
+          "UR-Fraktion",
+          "Grüne-Fraktion"
+        ],
+        "costs": [],
+        "decision": []
+      }
+    },
+    {
+      "number": "4",
+      "title": "Beschlussfassung über die Zahl der weiteren Bürgermeister/innen",
+      "reference": "VL-106/2026",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "OB/RD Vorzimmer OB und RD",
+        "background": [
+          "Gem. Art. 35 Abs. 1 Satz 1 GO wählt der Stadtrat aus seiner Mitte für die Dauer seiner Wahlzeit einen oder zwei weitere Bürgermeister/innen.",
+          "Die Wahl von mehr als zwei weiteren Bürgermeister/innen ist rechtlich nicht zulässig.",
+          "Empfohlen wird die Wahl von zwei weiteren Bürgermeistern/innen."
+        ],
+        "costs": [],
+        "decision": [
+          "Der Stadtrat beschließt für die Wahlperiode 2026 – 2032 zwei weitere Bürgermeister/innen („Bürgermeister/in“ und „Zweite/r Bürgermeister/in“) zu wählen."
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "title": "Wahl des weiteren Bürgermeisters / der weiteren Bürgermeisterin",
+      "reference": "MI-39/2026",
+      "proposal": {
+        "kind": "Mitteilungsvorlage",
+        "department": "OB/RD Vorzimmer OB und RD",
+        "background": [
+          "Der Bürgermeister / die Bürgermeisterin wird vom Stadtrat in geheimer Abstimmung gem. Art. 51 Abs. 3 GO gewählt."
+        ],
+        "costs": [],
+        "decision": []
+      }
+    },
+    {
+      "number": "6",
+      "title": "Wahl des 2. Bürgermeisters / der 2. Bürgermeisterin",
+      "reference": "MI-40/2026",
+      "proposal": {
+        "kind": "Mitteilungsvorlage",
+        "department": "OB/RD Vorzimmer OB und RD",
+        "background": [
+          "Der 2. Bürgermeister / die 2. Bürgermeisterin wird vom Stadtrat in geheimer Abstimmung gem. Art. 51 Abs. 3 GO gewählt."
+        ],
+        "costs": [],
+        "decision": []
+      }
+    },
+    {
+      "number": "7",
+      "title": "Bestellung der Stellvertretung der Bürgermeisterinnen und Bürgermeister",
+      "reference": "VL-107/2026",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "OB/RD Vorzimmer OB und RD",
+        "background": [
+          "Zur Gewährleistung der Handlungsfähigkeit der Stadt wird wiederum die Bestellung von drei Stellvertretungen des Oberbürgermeisters und der Bürgermeisterinnen und Bürgermeister i.S.d. Art. 39 Abs. 1 Satz 2 GO vorgeschlagen."
+        ],
+        "costs": [],
+        "decision": [
+          "Als Stellvertretung im Sinne des Art. 39 Abs. 1 Satz 2 GO bestellt der Stadtrat aus seiner Mitte Mitglieder in nachfolgender Reihenfolge:",
+          "1.",
+          "2.",
+          "3."
+        ]
+      }
+    },
+    {
+      "number": "8",
+      "title": "Satzung zur Regelung von Fragen des örtlichen Gemeindeverfassungsrechts",
+      "reference": "VL-108/2026",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "OB/RD Vorzimmer OB und RD",
+        "background": [
+          "Die Satzung zur Regelung der Fragen des örtlichen Gemeindeverfassungsrechts enthält insbesondere Regelungen zu den zu bildenden Ausschüssen und die Anzahl der Ausschussmitglieder sowie zur Entschädigung der ehrenamtlichen Stadtratsmitglieder."
+        ],
+        "costs": [],
+        "decision": [
+          "Der Stadtrat beschließt die Satzung zur Regelung von Fragen des örtlichen Gemeindeverfassungsrechts gemäß dem beiliegenden Satzungsentwurf."
+        ]
+      }
+    },
+    {
+      "number": "9",
+      "title": "Erlass der Geschäftsordnung des Stadtrates",
+      "reference": "VL-109/2026",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "OB/RD Vorzimmer OB und RD",
+        "background": [
+          "Der Stadtrat gibt sich gem. Art. 45 Abs. 1 GO eine Geschäftsordnung."
+        ],
+        "costs": [],
+        "decision": [
+          "Der Stadtrat beschließt die in der Anlage beigefügte Geschäftsordnung."
+        ]
+      }
+    },
+    {
+      "number": "10",
+      "title": "Bestellung der Mitglieder der Ausschüsse",
+      "reference": "VL-110/2026",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "OB/RD Vorzimmer OB und RD",
+        "background": [
+          "Der Stadtrat bestellt aus seiner Mitte die Mitglieder seiner Ausschüsse. Die Bestellung anderer als der von den Parteien oder Wählergruppen vorgeschlagenen Personen ist nicht zulässig (Art. 33 Abs. 1 Satz 4 GO).",
+          "Aus der Satzung zur Regelung von Fragen des örtlichen Gemeindeverfassungsrechtes ergibt sich die Mitgliederanzahl der jeweiligen Ausschüsse.",
+          "Nach Proporz ergibt sich demnach eine Verteilung der Fraktionen im Haupt- und Stadtentwicklungsausschuss sowie im Bauausschuss wie folgt:",
+          "– CSU 3 Sitze",
+          "– SPD 3 Sitze",
+          "– FRV 2 Sitze",
+          "– UR 1 Sitz",
+          "– Grüne 1 Sitz",
+          "Nach Proporz ergibt sich demnach eine Verteilung der Fraktionen im Ausschuss für Kultur und Tourismus sowie Ferienausschuss wie folgt:",
+          "– CSU 2 Sitze",
+          "– SPD 2 Sitze",
+          "– FRV 2 Sitze",
+          "– UR 1 Sitz",
+          "– Grüne 1 Sitz",
+          "Im Rechnungsprüfungsausschuss ergibt sich folgende Verteilung:",
+          "– CSU 2 Sitze",
+          "– SPD 2 Sitze",
+          "– FRV 1 Sitz",
+          "– UR 1 Sitz",
+          "– Grüne 1 Sitz",
+          "Nach der Geschäftsordnung ist vorgesehen, dass je Fraktion zwei Vertreter für sämtliche Ausschussmitglieder einer Fraktion benannt werden."
+        ],
+        "costs": [],
+        "decision": [
+          "1. Als Ausschussmitglieder für den Ausschuss für Finanz-, Wirtschafts-, Personalangelegenheiten, Stadtentwicklung und soziale Angelegenheiten (Haupt- und Stadtentwicklungsausschuss) werden folgende Stadtratsmitglieder bestellt:",
+          "Mitglied",
+          "CSU-Fraktion .............",
+          "CSU-Fraktion .............",
+          "CSU-Fraktion .............",
+          "SPD-Fraktion .............",
+          "SPD-Fraktion .............",
+          "SPD-Fraktion .............",
+          "FRV-Fraktion .............",
+          "FRV-Fraktion .............",
+          "UR-Fraktion .............",
+          "Grüne-Fraktion .............",
+          "Allgemeine Stellvertretung im Ausschuss:",
+          "[Leere Felder im Original]",
+          "2. Als Mitglieder für den Ausschuss für Bau-, Umwelt- und Klimaschutz sowie Liegenschaftsangelegenheiten (Bauausschuss) werden folgende Stadtratsmitglieder bestellt:",
+          "Mitglied",
+          "CSU-Fraktion .............",
+          "CSU-Fraktion .............",
+          "CSU-Fraktion .............",
+          "SPD-Fraktion .............",
+          "SPD-Fraktion .............",
+          "SPD-Fraktion .............",
+          "FRV-Fraktion .............",
+          "FRV-Fraktion .............",
+          "UR-Fraktion .............",
+          "Grüne-Fraktion .............",
+          "Allgemeine Stellvertretung im Ausschuss:",
+          "[Leere Felder im Original]",
+          "3. Als Mitglieder des Ausschusses für Kultur und Tourismus werden folgende Stadtratsmitglieder bestellt:",
+          "Mitglied",
+          "[Leere Felder im Original]",
+          "Allgemeine Stellvertretung im Ausschuss:",
+          "[Leere Felder im Original]",
+          "4. Als Mitglieder des Ferienausschusses werden folgende Stadtratsmitglieder bestellt:",
+          "Mitglied",
+          "[Leere Felder im Original]",
+          "Allgemeine Stellvertretung im Ausschuss:",
+          "[Leere Felder im Original]",
+          "5. Als Mitglieder des Rechnungsprüfungsausschusses werden folgende Stadtratsmitglieder bestellt:",
+          "Mitglied",
+          "[Leere Felder im Original]",
+          "Allgemeine Stellvertretung im Ausschuss:",
+          "[Leere Felder im Original]"
+        ]
+      }
+    },
+    {
+      "number": "11",
+      "title": "Bestellung des/der Vorsitzenden und des Stellvertreters / der Stellvertreterin des Rechnungsprüfungsausschusses",
+      "reference": "VL-111/2026",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "OB/RD Vorzimmer OB und RD",
+        "background": [
+          "Der/die Vorsitzende und sein/ihr Stellvertreter/in sind aus der Mitte der Mitglieder des Rechnungsprüfungsausschusses durch den Stadtrat zu bestellen (Art. 103 Abs. 2 GO)."
+        ],
+        "costs": [],
+        "decision": [
+          "1. … wird zum/zur Vorsitzenden des Rechnungsprüfungsausschusses bestellt.",
+          "2. … wird zum/zur Stellvertreter/in des/der Vorsitzenden des Rechnungsprüfungsausschusses bestellt."
+        ]
+      }
+    },
+    {
+      "number": "12",
+      "title": "Bestellung der Verbandsräte/Verbandsrätinnen des Zweckverbands Industrie-/Gewerbepark Rothenburg und Umland",
+      "reference": "VL-112/2026",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "OB/RD Vorzimmer OB und RD",
+        "background": [
+          "Gem. Art. 31 Abs. 1 KommZG i.V.m. der Satzung des Zweckverbandes Industrie-/Gewerbepark Rothenburg und Umland entsendet die Stadt Rothenburg ob der Tauber vier Verbandsräte in die Verbandsversammlung des Zweckverbandes. Bei einem Verbandsrat muss es sich um den gesetzlichen Vertreter des Verbandsmitgliedes, demnach den Oberbürgermeister, handeln."
+        ],
+        "costs": [],
+        "decision": [
+          "In die Zweckverbandsversammlung des Zweckverbands Industrie-/Gewerbepark Rothenburg und Umland werden folgende Verbandsräte / Verbandsrätinnen bestellt:",
+          "1. Oberbürgermeister Rösch",
+          "1. Stellvertreter/in: 2. Stellvertreter/in:",
+          "2.",
+          "3.",
+          "4."
+        ]
+      }
+    },
+    {
+      "number": "13",
+      "title": "Bestellung der Verbandsräte/Verbandsrätinnen des Schulverbands Valentin-Ickelsamer-Mittelschule",
+      "reference": "VL-113/2026",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "OB/RD Vorzimmer OB und RD",
+        "background": [
+          "Die Anzahl der Vertreter/innen der Stadt Rothenburg ob der Tauber in der Schulverbandsversammlung richtet sich nach Art. 9 Abs. 3 des Bayer. Schulfinanzierungsgesetztes (BaySchFG). Danach hat die Stadt Rothenburg ob der Tauber in der Schulverbandsversammlung aktuell drei Vertreter/innen. Gesetzlich vorgesehen ist die Mitgliedschaft des Oberbürgermeisters in der Schulverbandsversammlung, so dass durch den Stadtrat zwei weitere Vertreter/innen für die Dauer der Wahlperiode des Stadtrates zu bestellen sind."
+        ],
+        "costs": [],
+        "decision": [
+          "Für die Schulverbandsversammlung des Schulverbandes Valentin-Ickelsamer-Mittelschule werden folgende Verbandsräte/Verbandsrätinnen bestellt:",
+          "1. Oberbürgermeister Rösch",
+          "1. Stellvertreter/in: 2. Stellvertreter/in:",
+          "2.",
+          "3."
+        ]
+      }
+    },
+    {
+      "number": "14",
+      "title": "Bestellung der Verbandsräte/Verbandsrätinnen des Zweckverbands der Fernwasserversorgung Franken",
+      "reference": "VL-114/2026",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "OB/RD Vorzimmer OB und RD",
+        "background": [
+          "Gemäß § 9 Abs. 1 der Verbandssatzung der Fernwasserversorgung Franken entsendet jedes Verbandsmitglied zwei Verbandsräte in die Verbandsversammlung.",
+          "Gemäß Art. 31 Abs. 2 Satz 1 KommZG ist der Oberbürgermeister kraft seines Amtes Verbandsrat der FWF.",
+          "Ein weiterer Verbandsrat ist vom Stadtrat zu bestellen, der gleichzeitig im Falle der Verhinderung des Oberbürgermeisters diesen im Werkausschuss vertritt."
+        ],
+        "costs": [],
+        "decision": [
+          "Neben Oberbürgermeister Rösch wird als weiterer Verbandsrat / weitere Verbandsrätin für den Zweckverband Fernwasserversorgung Franken ... bestellt. Als Stellvertreter/in wird ... bestellt."
+        ]
+      }
+    },
+    {
+      "number": "15",
+      "title": "Bestellung der Mitglieder des Aufsichtsrates der Stadtwerke Rothenburg GmbH",
+      "reference": "VL-115/2026",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "OB/RD Vorzimmer OB und RD",
+        "background": [
+          "Gemäß § 8 Abs. 2 des Gesellschaftsvertrages der Stadtwerke Rothenburg ob der Tauber GmbH besteht der Aufsichtsrat der Stadtwerke aus dem Oberbürgermeister und so vielen weiteren Mitgliedern, wie der jeweilige Hauptausschuss einer Wahlperiode (weitere) Mitglieder zählt.",
+          "Der Stadtrat hat sich bei der Verteilung der Ausschusssitze bislang daran orientiert, im Aufsichtsrat möglichst ein Spiegelbild der Verteilung im Stadtrat abzubilden. Hinzuweisen ist in diesem Zusammenhang darauf, dass aus rechtlicher Sicht bei der Besetzung des Aufsichtsrats keine zwingende Bindung an die Sitzverteilung nach Hare-Niemeyer oder einem anderen Verfahren besteht."
+        ],
+        "costs": [],
+        "decision": [
+          "Als Aufsichtsräte/Aufsichtsrätinnen der Stadtwerke Rothenburg ob der Tauber GmbH werden folgende Mitglieder des Stadtrates bestellt:",
+          "1. Oberbürgermeister Rösch",
+          "2.",
+          "3.",
+          "4.",
+          "5.",
+          "6.",
+          "7.",
+          "8.",
+          "9.",
+          "10.",
+          "11."
+        ]
+      }
+    },
+    {
+      "number": "16",
+      "title": "Bestellung der Pflegschaften",
+      "reference": "VL-116/2026",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "OB/RD Vorzimmer OB und RD",
+        "background": [
+          "Es wird vorgeschlagen, Pflegschaften für folgende Einrichtungen bzw. Tätigkeitsgebiete zu schaffen:",
+          "Grundschule; Sportanlagen; Spielplätze, Grünanlagen und Friedhof; Bäder; RothenburgMuseum; Jugendzentrum u. -beauftragte; Musikschule; Stadtarchiv; Stadtbücherei."
+        ],
+        "costs": [],
+        "decision": [
+          "1. Der Stadtrat beschließt, dass für die Wahlperiode 2026 – 2032 Pflegschaften für folgende Bereiche geschaffen werden sollen:",
+          "1. Schule und Erziehung, 2. Sportanlagen, 3. Spielplätze, Grünanlagen und Friedhof, 4. Bäder, 5. RothenburgMuseum, 6. Jugendzentrum u. -beauftragte, 7. Musikschule, 8. Stadtarchiv, 9. Stadtbücherei",
+          "2. Als Pfleger werden folgende Stadträte/Stadträtinnen bestellt:",
+          "1. Schule und Erziehung:",
+          "2. Sportanlagen:",
+          "3. Spielplätze, Grünanlagen u. Friedhof:",
+          "4. Bäder:",
+          "5. RothenburgMuseum:",
+          "6. Jugendzentrum u. -beauftragte:",
+          "7. Musikschule:",
+          "8. Stadtarchiv:",
+          "9. Stadtbücherei:"
+        ]
+      }
+    },
+    {
+      "number": "17",
+      "title": "Bestellung der Mitglieder des Vereins für Städtepartnerschaften und internationale Begegnungen Rothenburg ob der Tauber e.V.",
+      "reference": "VL-120/2026",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "OB/RD Vorzimmer OB und RD",
+        "background": [
+          "Die Stadt ist Mitglied im Städtepartnerschaftsverein. Gem. § 11 der Vereinssatzung sind neben dem Oberbürgermeister vom Stadtrat drei weitere Mitglieder zu benennen."
+        ],
+        "costs": [],
+        "decision": [
+          "Vom Stadtrat werden neben Herrn Oberbürgermeister Christoph Rösch folgende Mitglieder für den Verein für Städtepartnerschaften und internationale Begegnungen Rothenburg ob der Tauber e.V. bestellt:",
+          "Mitglied",
+          "1.",
+          "2.",
+          "3."
+        ]
+      }
+    },
+    {
+      "number": "18",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "19",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

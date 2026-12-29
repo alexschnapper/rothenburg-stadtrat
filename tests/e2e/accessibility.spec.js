@@ -85,8 +85,9 @@ test.describe("Automatische Prüfung auf Barrieren", () => {
   });
 
   test("Sitzungen mit geöffneter Vorlage", async ({ page }) => {
-    await page.goto("/sitzungen.html");
+    await page.goto("/sitzungen.html?sitzung=2026-11-26");
     await page.locator("#agenda summary").first().click();
+    await page.getByRole("button", { name: "Bauausschuss" }).first().click();
     await expectNoViolations(page);
   });
 

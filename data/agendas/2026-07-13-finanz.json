@@ -1,0 +1,194 @@
+{
+  "meeting": {
+    "committee": "finanz",
+    "date": "2026-07-13",
+    "time": "18:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2026-07-06",
+  "sourceUrl": "https://ratsinfo.rothenburg.de/tops/?__=UGhVM0hpd2NXNFdFcExjZcktcs5E8z0sITGxQRUEW6Y",
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 13.04.2026",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Aktueller Sachstand zum Thema Bürgerbus",
+      "reference": "MI-64/2026",
+      "proposal": {
+        "kind": "Mitteilungsvorlage",
+        "department": "OB/RD Vorzimmer OB und RD",
+        "background": [
+          "Herr Hannes Bürckmann von der Umsetzungsbegleitung Region ROTHENBURG ob der Tauber gibt einen kurzen Überblick über den aktuellen Sachstand zum Thema Bürgerbus."
+        ],
+        "costs": [],
+        "decision": []
+      }
+    },
+    {
+      "number": "3",
+      "title": "Freiwillige Feuerwehr Leuzenbronn Bestätigung Feuerwehrkommandant und Stellvertreter",
+      "reference": "VL-158/2026",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Einwohnermeldeamt",
+        "background": [
+          "Der Kommandant und dessen Stellvertreter der Freiwilligen Feuerwehr Leuzenbronn bedürfen gem. Art. 8 Abs. 4 und 5 des Bayerischen Feuerwehrgesetzes (BayFwG) der Bestätigung der Gemeinde im Benehmen mit dem Kreisbrandrat.",
+          "Die Bestätigung ist zu versagen, wenn er fachlich, gesundheitlich oder aus sonstigen wichtigen Gründen ungeeignet ist.",
+          "Die Wahl des Kommandanten und dessen Stellvertreter der Freiwilligen Feuerwehr Leuzenbronn fand am 17.04.2026 statt. Gewählt wurden Herr Volker Hufnagel als Kommandant und Herr Wolfgang Gillig als stellvertretender Kommandant. Die fachliche Eignung wurde durch das am 10.06.2026 eingegangene Benehmen des Kreisbrandrates festgestellt. Als Auflage für Herrn Gillig wurde durch den Kreisbrandrat festgelegt, dass innerhalb von einem Jahr der Lehrgang „Leiter einer Feuerwehr“ nachzuweisen ist.",
+          "Gesundheitliche oder sonstige wichtige Gründe, die gegen eine Bestätigung sprechen könnten, sind nicht bekannt."
+        ],
+        "costs": [
+          "Keine finanziellen Auswirkungen"
+        ],
+        "decision": [
+          "Für die Freiwillige Feuerwehr Leuzenbronn werden als Kommandant Herr Volker Hufnagel und als Stellvertreter Herr Wolfgang Gillig bestätigt."
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Überplanmäßige Ausgabe Haushaltsstelle 0.2130.7130 (Verwaltungsumlage Schulverband Mittelschule)",
+      "reference": "VL-156/2026",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Siehe Anlage."
+        ],
+        "costs": [
+          "Deckung durch Mehreinnahmen bei 0.7000.1620 und 0.7901.1220"
+        ],
+        "decision": [
+          "Die überplanmäßige Ausgabe bei der Haushaltsstelle 0.2130.7130 (Verwaltungsumlage Schulverband Mittelschule) in Höhe von 79.302,25 € wird genehmigt. Die Deckung erfolgt über Mehreinnahmen bei den HHSt. 0.7000.1620 und 0.7901.1220."
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "title": "Grundlegende Informationen zur Städtebauförderung",
+      "reference": "BV-9/2026",
+      "proposal": {
+        "kind": "Beratungsvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Informationsmaterial dient zur Kenntnisnahme und Vorbereitung für den Entwurf einer städtischen Städtebauförderrichtlinie. Weiterführendes Material ist auf dem genannten Link zu finden. www.staedtebaufoerderung.bayern.de",
+          "Zweck und Ziel",
+          "Städtebauförderung ist eine Gemeinschaftsaufgabe von Bund, Ländern und Städten/Gemeinden mit dem Ziel, gemeinsam städtebauliche und funktionelle Missstände in förmlich festgelegten Sanierungsgebieten, Entwicklungsgebieten und abgegrenzten Fördergebieten (städtebauliche Gesamtmaßnahmen) zu beseitigen, Entwicklungsdefizite abzubauen und die Lebensbedingungen allgemein zu verbessern.",
+          "Wer wird gefördert?",
+          "Städte/Gemeinden",
+          "Was wird gefördert?",
+          "Seit dem Programmjahr 2020 stehen drei neue Programme zur Verfügung. Diese sind:",
+          "– Lebendige Zentren – Erhalt und Entwicklung der Orts- und Stadtkerne –",
+          "– Sozialer Zusammenhalt – Zusammenleben im Quartier gemeinsam gestalten Wachstum und nachhaltige Erneuerung",
+          "– Lebenswerte Quartiere gestalten",
+          "Die Große Kreisstadt Rothenburg befindet sich aktuell im Programmbereich „Bund-Länder-Programm Sozialer Zusammenhalt“.",
+          "Wie wird gefördert?",
+          "Die Zuwendungen werden als vorläufig bewilligte Zuschüsse für die jeweilige Gesamtmaßnahme im Wege der Anteilfinanzierung gewährt. Die Bewilligung erfolgt vorbehaltlich der Abrechnung der Gesamtmaßnahme. Die Standardförderung liegt bei 60% Bund/Land und 40% Kommune der förderfähigen Kosten (nicht Gesamtkosten). In Ausnahmefällen ist eine bis zu 90%/10 % Beteiligung möglich, sofern entsprechende Mittel zur Verfügung stehen.",
+          "Wie ist das Antragsverfahren?",
+          "Für die Aufnahme in die jährlichen Städtebauförderprogramme in Bayern stellen Städte/Gemeinden nach Maßgabe der geltenden Richtlinien einen Antrag für das Folgejahr bei der zuständigen Regierung (Mittelfranken). Diese Aufnahme ist grundsätzliche Voraussetzung für eine Förderung mit gleichzeitiger Verpflichtung zur Übernahme eines programmabhängigen Finanzierungsanteils.",
+          "Private Bauherren beantragen ihre Einzelmaßnahmen unmittelbar bei den Kommunen. Auf die Gewährung von Finanzhilfen im Rahmen der Städtebauförderung besteht kein Rechtsanspruch.",
+          "Siehe auch jährliche Jahresanmeldung zur Städtebauförderung (Bsp. VL-275/2024)"
+        ],
+        "costs": [],
+        "decision": []
+      }
+    },
+    {
+      "number": "6",
+      "title": "Denkmalpflegezuschuss Hafengasse 8 Rothenburg o.d.T. Dachsanierung",
+      "reference": "VL-135/2026",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Der Eigentümer beantragt für die Dachsanierung der Hafengasse 8 einen städtischen Denkmalpflegezuschuss.",
+          "Bei Vorliegen eines denkmalpflegerischen Mehraufwandes (kurz DMA) kann nach den städt. Denkmalpflegerichtlinien ein Zuschuss gewährt werden.",
+          "Lt. E-Mail vom 19.05.2026 des Bayer. Landesamts für Denkmalpflege (BLfD) beträgt der denkmalpflegerische Mehraufwand (DMA) rd. 100.000 € bei Gesamtkosten von rd. 181.161,21 €.",
+          "Lt. den städtischen Zuschussrichtlinien für Denkmalpflege entscheidet der Stadtrat bei einem DMA größer 50.000 € im Einzelfall.",
+          "Der Eigentümer beabsichtigt auch, einen entsprechenden Denkmalpflegezuschuss beim Landkreis Ansbach und Bezirk zu beantragen.",
+          "Laut der Richtlinie für die Gewährung von Kreiszuschüssen zur Förderung der Denkmalpflege vom 01.03.2016 beteiligt sich der Landkreis bei einem DMA bis 100.000 € mit 5 % des denkmalpflegerischen Mehraufwandes. Das entspricht einem Betrag von 5.000 €. Voraussetzung der Gewährung eines Landkreiszuschusses ist, dass die betreffende Gemeinde einen gleich hohen Zuschuss wie der Landkreis gewährt.",
+          "Seitens der Verwaltung wird vorgeschlagen, einen städt. Denkmalpflegezuschuss in Höhe des vom Landkreis Ansbach festgelegten Kreiszuschusses zu gewähren."
+        ],
+        "costs": [
+          "5.000 €",
+          "Derzeit stehen bei der HhSt. 1.3650.9881 noch Haushaltsmittel in Höhe von 20.000 € (inkl. Reste 10.000 €) zur Verfügung."
+        ],
+        "decision": [
+          "Für die Dachsanierung der Hafengasse 8 wird ein städt. Denkmalpflegezuschuss in gleicher Höhe gewährt, wie ihn der Landkreis Ansbach gewährt."
+        ]
+      }
+    },
+    {
+      "number": "7",
+      "title": "Zuschussantrag Evang.-Luth. Kirchengemeinde Rothenburg Heilig Geist",
+      "reference": "VL-101/2026",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Im April 2026 stellte die Evang.-Luth. Kirchengemeinde Rothenburg Heilig Geist den Antrag, die voraussichtlichen Reparaturkosten der Heizung der Kindertagesstätte Rappelkiste in Höhe von 6.615,33 € zu übernehmen. Zum damaligen Zeitpunkt konnte keine Entscheidung getroffen werden, da es sich nur um eine Angebotssumme handelte.",
+          "Zwischenzeitlich wurde die Maßnahme durchgeführt. Mit E-Mail vom 30.06.2026 wurde die Rechnung mit nunmehr 7.169,35 € eingereicht und um abschließende Bearbeitung gebeten.",
+          "In der Vergangenheit wurden solchen Maßnahmen mit einem Zuschuss i.H.v. 10% bis 25% der Kosten bewilligt. Die Verwaltung schlägt daher vor, auch den vorliegenden Antrag mit 10% der Kosten von 716,94 € zu unterstützen."
+        ],
+        "costs": [
+          "Ausgaben von 716,94 €; Haushaltsmittel stehen im Verwaltungshaushalt unter 0.4641.7064 zur Verfügung"
+        ],
+        "decision": [
+          "Zu der Heizungsreparatur des Kindergartens „Rappelkiste“ wird der Evang.-Luth. Kirchengemeinde Heilig Geist ein städtischer Zuschuss in Höhe von 716,94 € gewährt."
+        ]
+      }
+    },
+    {
+      "number": "8",
+      "title": "Vergaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "8.1",
+      "title": "Freiwillige Feuerwehr Rothenburg ob der Tauber — europaweite Ausschreibung zur Beschaffung eines Tragkraftspritzenfahrzeug - Wasser (TSF-W)",
+      "reference": "VL-164/2026",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Zentrale Vergabestelle",
+        "background": [
+          "Nach Fertigstellung des Feuerwehrgerätehauses im Ortsteil Bettenfeld soll ein Ausschreibungsverfahren zur Beschaffung eines Feuerwehrfahrzeuges in die Wege geleitet werden. Ein früherer Erwerb war nicht möglich, da der staatliche Zuschuss von der Schaffung eines Unfallverhütungsvorschriften-konformen Stellplatzes abhängig ist.",
+          "Der Feuerwehrbedarfsplan für die Stadt Rothenburg ob der Tauber und ihre Ortsteile sah eine Ersatzbeschaffung für das vorhandene Tragkraftspritzenfahrzeug TSF (Baujahr 1992) bereits für das Jahr 2024 vor. Im Bedarfsplan ist dazu näher erläutert:",
+          "„Für die Feuerwehr Bettenfeld ergibt der Geräteabgleich die Notwendigkeit nach einem wasserführenden Fahrzeug mit Atemschutz. Die Bedarfsplanung empfiehlt, um einer Führerscheinproblematik hier aus dem Weg gehen zu können, ein Fahrzeug mit maximal zulässigem Gesamtgewicht von 7.500 kg. Bei der Konzeptionierung des Fahrzeuges sollte auf Grund der Entfernung zu anderen Feuerwehren und deren Eingriffszeiten viel Wert auf einen möglichst großen Löschwassertank gelegt werden.“",
+          "Dieser Empfehlung wird mit der vorgesehenen Beschaffung eines TSF-W umfänglich entsprochen. Im Leistungsverzeichnis wird auf einen möglichst großen Löschwassertank explizit hingewiesen. Zudem ist dieses Fahrzeug nach Norm mit einer Atemschutzausrüstung ausgestattet. Die alte vorhandene Tragkraftspritze soll auf dem neuen Fahrzeug verlastet werden (Kostenersparnis von ca. 15.000 €).",
+          "Aufgrund der geltenden Wertgrenzen muss ein europaweites Vergabeverfahren durchgeführt werden. Das beauftragte Ingenieurbüro Alexander Diem aus Pielenhofen schlägt vor, 3 Lose zu bilden:",
+          "Los 1 Fahrgestell",
+          "Los 2 feuerwehrtechnischer Aufbau",
+          "Los 3 feuerwehrtechnische Beladung - Atemschutz",
+          "Bei den Losen 1-2 werden seitens der Zentralen Vergabestelle in Absprache mit der Freiwilligen Feuerwehr folgende Zuschlagskriterien (leicht abweichend vom beiliegenden Entwurf des Ingenieurbüros) empfohlen:",
+          "Preis 50% Leistungskriterien (Technik) 40 % Kundendienst 10%",
+          "In der Anlage befindet sich die Bewertungsmatrix mit detaillierten Angaben."
+        ],
+        "costs": [
+          "Bei der HhSt. 1.1300.9357 sind Mittel in Höhe von insgesamt 450.000 € im Haushalt 2026 eingeplant. Diese sind für die Beschaffung des TSF-W (360.000 €) und eines MTW (voraussichtlich im Herbst) vorgesehen.",
+          "Eine Festbetragsförderung durch die Regierung von Mittelfranken in Höhe von 69.380 € für das TSF-W wird erwartet."
+        ],
+        "decision": [
+          "1. Den dargestellten Zuschlagskriterien und deren Gewichtung wird zugestimmt.",
+          "2. Die Verwaltung wird beauftragt, das offene Verfahren nach der Vergabeverordnung (VgV) durchzuführen und die Ergebnisse zur Entscheidung vorzulegen."
+        ]
+      }
+    },
+    {
+      "number": "9",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "10",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

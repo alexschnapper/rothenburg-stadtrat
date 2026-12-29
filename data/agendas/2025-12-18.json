@@ -1,0 +1,103 @@
+{
+  "meeting": {
+    "committee": "council",
+    "date": "2025-12-18",
+    "time": "19:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2025-12-11",
+  "sourceUrl": "https://ratsinfo.rothenburg.de/tops/?__=UGhVM0hpd2NXNFdFcExjZXAcU0c4WmJ_UzroPBG4jl4",
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 27.11.2025",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Haushaltsvorlage 2026 der Stadt Rothenburg ob der Tauber und der von ihr verwalteten rechtsfähigen Stiftungen",
+      "reference": "MI-76/2025",
+      "proposal": {
+        "kind": "Mitteilungsvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Hinweise:",
+          "Mit der heutigen Vorlage werden die Haushalte 2026 der Stadt und der von der Stadt verwalteten Stiftungen zur Beratung in den Stadtrat eingebracht.",
+          "Die Haushalte sind als pdf-Datei im Ratsinfo-System ab 19.12.2025 hinterlegt. Diese enthält die Haushaltspläne für die Stadt und die von der Stadt verwalteten rechtsfähigen Stiftungen (jeweils Gesamtplan, Haushaltsquerschnitt, Einzelpläne, Finanzplan usw. lt. vorangestelltem Inhaltsverzeichnis).",
+          "In den Anlagen zu den Haushaltsplanentwürfen befinden sich u.a. die Erläuterungen zum Investitionsprogramm und der Bauhaushalt (siehe im Einzelnen das Inhaltsverzeichnis zum Anlagenband).",
+          "Auf Grund des Jahreswechsels und dem damit einhergehenden engen Zeitfenster bittet die Stadtkämmerei bereits um Mitteilung in der Sitzung, soweit die Haushaltspläne als gedruckte Version benötigt werden (erfordert Bestellung bei der AKDB mit entsprechendem Vorlauf).",
+          "Die weiteren Beratungen der Haushalte 2026 erfolgen am 22.01.2026 und 05.02.2026. Die Verabschiedung der Haushalte ist für den 26.02.2026 terminiert.",
+          "Die Kämmerei bittet höflichst, die Anfragen der Fraktionen für die erste Lesung bis zum 15.01.2026 sowie zur zweiten Lesung bis zum 29.01.2026 bei der Verwaltung einzureichen, um eine rechtzeitige Bearbeitung gewährleisten zu können. Besten Dank im Voraus!"
+        ],
+        "costs": [],
+        "decision": []
+      }
+    },
+    {
+      "number": "3",
+      "title": "Abwasserbeseitigung; Neukalkulation der Herstellungsbeiträge und Benutzungsgebühren für die Entwässerungseinrichtung für die Jahre 2026 bis 2029",
+      "reference": "VL-163/2025",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "1. Die letzte Gebührenkalkulation für die Schmutzwasser- und Niederschlagswassergebühr erfolgte 2021 (siehe VL-279/2021) mit Anpassung ab 01.01.2022. Der vierjährige Kalkulationszeitraum endet 2025. Somit ist eine neue Kalkulation notwendig. Mit der Neukalkulation wurde nach erfolgter Ausschreibung das Büro Ingrid A. Hannemann, Kommunalberatung/Rechtsanwältin und Bankkauffrau, Olching beauftragt. Das Ergebnis der Neukalkulation liegt nunmehr vor. Die Änderungen sollen zum 01.01.2026 in Kraft treten.",
+          "Die Ergebnisse der Nachkalkulation für die Jahre 2021 bis 2025 sowie der Vorauskalkulation 2026 bis 2029 ergeben folgende Gebührenanpassungen:",
+          "Schmutzwassergebühr bisher 2,18 €/m³ neu 2,33 €/m³ Niederschlagswassergebühr bisher 0,11 €/m² neu 0,12 €/m².",
+          "2. Die letzte Beitragskalkulation erfolgte 2021. Seitdem wurden laufend Investitionen in die Abwasserbeseitigung getätigt. Zudem haben sich die zu entwässernden Flächen durch neu ausgewiesene Baugebiete verändert. Daher wurde das Büro im Zuge der Gebührenkalkulation auch gebeten, die Beitragssätze für den Kanalherstellungsbeitrag neu zu kalkulieren.",
+          "Das Ergebnis der Neukalkulation der Herstellungsbeiträge ergibt folgende Beitragsanpassungen:",
+          "Beitrag für Grundstücksfläche (GF) bisher 2,60 €/m² neu 2,54 €/m²",
+          "Beitrag für Geschossflächen (GS) bisher 11,18 €/m² neu 13,21 €/m².",
+          "Die Kalkulation wird in der Sitzung von Frau Hannemann vom Beratungsbüro erläutert.",
+          "Das Berechnungsergebnis der Beiträge und Gebühren ist als Anlage beigefügt.",
+          "Abwassergebührenvergleich mit anderen Städten und Gemeinden (jeweils €/m³)",
+          "Bad Windsheim 3,41 (zzgl. Grundgebühr)",
+          "Dinkelsbühl 3,95",
+          "Feuchtwangen 3,40",
+          "Herrieden 3,22",
+          "Ansbach 2,57 (zzgl. Niederschlagswassergebühr 0,57)",
+          "Alle genannten Städte erheben daneben auch Beiträge wie folgt (jeweils €/m²):",
+          "Bad Windsheim GF 2,00 GS 6,00 Dinkelsbühl GF 1,95 GS 14,00 Feuchtwangen GF 1,05 GS 11,25 Herrieden GF 1,53 GS 10,53 Ansbach GF 1,23 GS 3,76",
+          "Mit Ausnahme von Ansbach erheben die o.g. Städte keine Niederschlagswassergebühr."
+        ],
+        "costs": [
+          "Mindereinnahmen bei den Gebühren werden durch die angesammelte Sonderrücklage zum Ausgleich von Gebührenschwankungen ausgeglichen."
+        ],
+        "decision": [
+          "Der Stadtrat stimmt dem Ergebnis der Neukalkulation der Entwässerungsgebühren und der Kanalherstellungsbeiträge zu."
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Abwasserbeseitigung; Änderung der Beitrags- und Gebührensatzung zur Entwässerungssatzung (BGS/EWS)",
+      "reference": "VL-262/2025",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Auf Grund der vorgelegten Neukalkulation der Entwässerungsgebühren und Kanalherstellungsbeiträge ist eine Änderung der derzeit gültigen Beitrags- und Gebührensatzung vom 23.12.2013 i.d.F. der dritten Änderungssatzung vom 17.12.2021 notwendig."
+        ],
+        "costs": [
+          "Siehe VL-163/2025 in dieser Sitzung."
+        ],
+        "decision": [
+          "Der Stadtrat beschließt die beigefügte vierte Satzung zur Änderung der Beitrags- und Gebührensatzung vom 23.12.2013."
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "6",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

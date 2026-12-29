@@ -1,0 +1,226 @@
+{
+  "meeting": {
+    "committee": "bau",
+    "date": "2026-10-19",
+    "time": "18:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2026-10-13",
+  "sourceUrl": "https://ratsinfo.rothenburg.de/tops/?__=UGhVM0hpd2NXNFdFcExjZRqdbUPZjzWkl-rnRRWRsqQ",
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 15.06.26",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Bauausschuss mit Baubeirat",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2.1",
+      "title": "Klingengasse 23, Sanierung Hauptgebäude und Scheune, Nutzungsänderung der Scheune für Beherbergungszwecke",
+      "reference": "VL-166/2026",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Vorhaben:",
+          "Aufgrund eines Urteils des Verwaltungsgerichts Ansbach wurde die ursprüngliche Baugenehmigung aufgehoben.",
+          "Die Planung wurde daraufhin abgeändert, insbesondere sollen der Innenhof und die Scheune nun nicht mehr für gastronomische Zwecke genutzt werden.",
+          "Das Anwesen Klingengasse 23 soll umfassend saniert werden. Mit den Arbeiten hierzu wurde bereits begonnen, welche zuletzt im Rahmen eines denkmalschutzrechtlichen Erlaubnisverfahrens genehmigt wurden.",
+          "In der bestehenden Scheune soll dabei im Erdgeschoss die Haustechnik und Nebenräume für den Beherbergungsbetrieb untergebracht werden. Im Obergeschoss sind zwei Gästezimmer vorgesehen.",
+          "Das Erdgeschoss des Hauptgebäudes soll als Schank- und Speisewirtschaft genutzt werden. Das Obergeschoss und das Dachgeschoss des Hauptgebäudes sowie das Obergeschoss des Zwischenbaus sollen für Beherbergungszwecke genutzt werden.",
+          "Der teilweise überdachte Innenhof soll als Rezeption genutzt werden.",
+          "Bauplanungsrecht:",
+          "Das Vorhaben liegt im Geltungsbereich des Bebauungsplans XII B – Äußere Altstadt. Nach den textlichen Festsetzungen sind für folgende Nutzungen Ausnahmen bzw. Befreiungen erforderlich:",
+          "Hauptgebäude mit Zwischenbau:",
+          "Für die Fläche im Erdgeschoss ist hinsichtlich der Nutzung als Schank- und Speisewirtschaft der historische bauliche Bestandsschutz nach der Art der baulichen Nutzung gegeben.",
+          "Es ist daher möglich, diese Fläche als Schank- und Speisewirtschaften zu nutzen. Hierfür ist keine Befreiung erforderlich.",
+          "Die Nutzung des I. OG für Gästezimmer ist möglich, die hier schon Gästezimmer vorhanden sind. Es besteht ein baulicher Bestandsschutz.",
+          "Im I. Obergeschosses des Zwischenbaus sollen drei Zimmer für Beherbergungszwecke umgebaut werden. Hier kann die notwendige Ausnahme für die Erweiterung eines bestehenden Beherbergungsbetriebes erteilt werden. Der Antragsteller legte eine detaillierte Begründung vor, in der belegt wird, dass die Erweiterung der Sicherung des historischen Bestandes dient.",
+          "Das Dachgeschoss soll zu Beherbergungszwecken genutzt werden.",
+          "Nach den textlichen Festsetzungen des Bebauungsplanes Nr. XII B – Äußere Altstadt ist ab dem II. Obergeschoss nur eine Wohnnutzung zulässig. Zusätzlich sind neue Beherbergungsbetriebe in dem Allgemeinen Wohngebiet nur ausnahmsweise zulässig. Der Antrag auf eine Befreiung sowie auf eine Ausnahme wird damit begründet, dass der Zugang zu den Flächen im Dachgeschoss nur über die Flächen des Treppenraums und der Diele der Gaststätte sowie des Beherbergungsbetriebes im I. Obergeschoss führt. Dieser Zustand sei unzumutbar. Die Schaffung eines eigenen Zugangs würde einen erheblichen Eingriff in die historische Bausubstanz und eine Veränderung der Dachlandschaft im Innenhof bedeuten. Es wird angeführt, dass die Nutzung des Dachgeschosses zu Beherbergungszwecken „die sinnhafteste Nutzung ist, um den Bestand zu sichern“. Die erforderliche Befreiung und die erforderliche Ausnahme sollten erteilt werden, da das Dachgeschoss aufgrund der Erschließungssituation nicht von der geplanten Gastwirtschaft und dem geplanten Beherbergungsbetrieb getrennt zugänglich ist. Auch hierfür legte der Antragsteller eine detaillierte Begründung vor, in der belegt wird, dass die Erweiterung der Sicherung des historischen Bestandes dient.",
+          "Scheune:",
+          "Für die Nutzung des I. Obergeschosses kann die notwendige Ausnahme für die Erweiterung des bestehenden Beherbergungsbetriebes erteilt werden. Der Antragsteller legte eine detaillierte Begründung vor, in der belegt wird, dass die Erweiterung der Sicherung des historischen Bestandes dient.",
+          "Bauordnungsrecht:",
+          "Hinsichtlich der Stellplätze müssen keine weiteren abgelöst werden, da diese durch den Bestand abgedeckt sind.",
+          "Bezüglich der erforderlichen Abstandsflächen werden Abweichungen beantragt. Die betreffen im Wesentlichen die Scheune, da aufgrund der neuen Nutzung die Abstandsflächen neu zu betrachten sind. Ein Schutzziel der Abstandsflächen ist der vorbeugende Brandschutz. Dieser wird durch die Erstellung eines umfassenden Brandschutznachweises sichergestellt.",
+          "Von der Baugestaltungssatzung werden folgende Abweichungen beantragt:",
+          "1. § 3 Baukörper, Baumaterialien, Dachform: Abs. 1 und Abs. 3",
+          "2. § 4 Fassaden: Abs. 4",
+          "3. § 4a Energetische Sanierungen: Abs. 1",
+          "4. § 5 Dachaufbauten, Dacheindeckung, Kaminköpfe: Abs. 1 Buchst. b + Abs. 2 Buchst. c",
+          "5. § 6 Gewände, Fenster, Schaufenster, Türen und Tore: Abs. 3 Buchst. a und Buchst. e",
+          "Begründung der Abweichung Nr. 1– Anbau im Innenhof (Bestand) mit Flachdach, Aufsparrendämmung aller Baukörper (Haus + Laubengang + Scheune):",
+          "Der bereits jetzt bestehende Anbau im Innenhof aus der Mitte des 20.Jahrhunderts ist mit einem Flachdach ausgeführt, der an gleicher Stelle geplante Anbau wird in gleicher Kubatur und wieder mit Flachdach errichtet. Durch die teilweise geplante Stahl-Glas Fassade nimmt sich das neue Gebäude jedoch stärker zurück und lässt den historischen Laubengang wieder in den Vordergrund rücken. Hier ist die Flachdachform eine zurückhaltende Wahl und greift lediglich die schon vorhandene Struktur wieder auf. Des Weiteren ist der Anbau von der Straße aus nicht einsehbar. Eine Aufsparrendämmung ist bei allen historischen Dächern geplant, um die Dachkonstruktion von Innen ablesbar und die Dächer nach den heutigen bauphysikalischen Standards nutzbar machen zu können.",
+          "Begründung zu Abweichung Nr. 2 – Freilegung von Sichtfachwerken an der Süd- und Nordfassade des Laubenganges und Südfassade der Scheune:",
+          "Eine Freilegung des Fachwerks am Laubengang ist aus gestalterischer Sicht vorteilhaft, da dies eine noch ursprünglich erhaltene Fassade wieder präsentieren kann und die sehr langgezogene Nordansicht des Gebäudekomplexes aus Haus, Laubengang und Scheune am Krebengäßchen optisch untergliedert und die einzelnen Gebäudeteile besser ablesbar macht. Eine Freilegung des Fachwerks an der Südfassade der Scheune würde die aus 1420 stammende wertvolle, angeblattete Fachwerkkonstruktion auch nach außen hin zeigen und somit auch eine ursprüngliche Konstruktion wieder sichtbar machen, was gleichzeitig eine gestalterische Verbesserung des Baukörpers darstellt.",
+          "Begründung zu Abweichung Nr. 3 – außenliegende Wärmedämmung der Giebelfassade der Scheune im Bereich des Dachgeschosses:",
+          "Im Bereich des Giebeldreiecks der Giebelfassade der Scheune soll eine Außendämmung der Wohnung einen angemessen Wärmeschutz bieten, hier soll die Holzkonstruktion innen sichtbar bleiben, um diese von Innen erlebbar zu machen. Es handelt sich um einen kleinen Bereich und er ist nur vom Innenhof einsehbar. Der geplante profilierte Balken als unterer Abschluss gliedert die Fassade weiter und bringt gestalterische Vorteile mit sich.",
+          "Begründung zu Abweichung Nr. 4 – Dachgaubenhöhe ca. 2,40m / Summe der Gauben der Scheune überschreiten jeweils 1/3 der Firstlänge und Dacheindeckung aus Glas, Blech und Flachdachabdichtung am Anbau im Innenhof:",
+          "Die abweichende Dacheindeckung aus Glas/Blech und Folie ergibt sich aus dem Bestands Flachdachbau, bei dem diese Dacheindeckung unumgänglich und damit eng verbunden ist. Eine einzelne Gaube im Dachgeschoss der Scheune (Nordfassade) muss höher als die vorge schriebenen 1,20m sein (etwa 2,10 m), damit die Feuerwehr im Brandfall an dieses Fenster von der Straße aus anleitern und Bewohner retten kann. Die Lösung zur Gewährleistung des 2. Flucht- und Rettungsweg ist die am wenigsten in die Substanz eingreifende. Die Bestandsgauben auf der Westseite des Vorderhauses wurden in ihrer Höhe vergrößert (ca. 1,90m), um die Dachgeschosswohnung ausreichend belichten zu können, da die Fledermausgauben auf der Ostseite erhalten bleiben sollen ist hier die einzige Möglichkeit einen angemessenen Lichteintrag zu gewährleisten. Die Gauben der Scheune nehmen je etwa die Hälfte des Firstes ein, dies ist jedoch notwendig, um ausreichend Belichtung des Scheunendaches zu gewährleisten, zu dem ist dies ein Walmdach, welches die Firstlänge verkürzt. In der Ansicht erscheint die Dachfläche größer und die Gauben proportional angemessen.",
+          "Begründung zu Abweichung Nr. 5 – Fenster mit einem Verhältnis von Höhe zu Breite von 5:12 am Anbau im Innenhof sowie Fenster-Tür-Kombinationen aus Stahl-Glas am Anbau im Innenhof und an der Süd- und Ostfassade der Scheune:",
+          "Das Fenster/die Fenstertür mit der abweichend langgezogenen Proportion ist am Anbau angesiedelt, welcher von der Straße nicht einsehbar ist und gestalterisch zum \"modernen\" Konzept dieses Baukörpers passt. Ziel ist es sich von den historischen Gebäudeteilen abzusetzen. Fenster-Tür Kombinationen werden ebenfalls entweder nur am neuen Anbau errichtet oder im Bereich der Scheune an bereits durch nachträgliche Einbauten zerstörten Teilen der Außen wand (Südfassade) sowie hinter dem historischen Scheunentor, versteckt in zweiter Ebene um einen angemessenen Wärmeschutz bieten zu können, um eine durchgängige Nutzung des Erdgeschosses möglich zu machen. Insgesamt kann den fünf beantragten Abweichungen zugestimmt werden.",
+          "Stellungnahmen von Fachbehörden: Die Stellungnahme des Bayer. Landesamtes für Denkmalpflege liegt vor.",
+          "Das bereits vorhandene Immissionsschutzgutachten wurde an die neuen Nutzungen sowie an die geplante Geothermie angepasst und durch das Landratsamt Ansbach geprüft.",
+          "Gleichzeitig wurde eine umfassende Betriebsbeschreibung vorgelegt, welche Gegenstand der Baugenehmigung ist.",
+          "Die umfassende Nachbarbeteiligung wurde durchgeführt."
+        ],
+        "costs": [],
+        "decision": [
+          "Das gemeindliche Einvernehmen wird für Sanierung des Hauptgebäudes und der Scheune wird erteilt.",
+          "Für die Nutzung des I. Obergeschosses des Anbaus wird die notwendige Ausnahme für die Erweiterung des Beherbergungsbetriebes gemäß § 2 Abs. 2 Nr. 2 der textlichen Festsetzungen des Bebauungsplanes Nr. XII B - Äußere Altstadt erteilt.",
+          "Für die Nutzung des Obergeschosses der Bestandsscheune wird eine Ausnahme von Festsetzungen des Bebauungsplanes Nr. XII B - Äußere Altstadt für die Erweiterung des Beherbergungsbetriebes erteilt.",
+          "Für die Nutzung des Dachgeschosses des Hauptgebäudes zu Beherbergungszwecken wird die erforderliche Befreiung von § 2 Abs. IV Nr. 2 der textlichen Festsetzungen sowie die erforderliche Ausnahme von § 2 Abs. II Nr. 2 des Bebauungsplans Nr. XII B - Äußere Altstadt erteilt.",
+          "Von § 3 Abs. 1 und Abs. 3 Baukörper, Baumaterialien, Dachform, § 4 Abs. 4 Fassaden § 4a Abs. 1 Energetische Sanierungen, § 5 Abs. 1 Buchst. b + Abs. 2 Buchst. c Dachaufbauten, Dacheindeckung, Kaminköpfe und § 6 Abs. 3 Buchst. a und Buchst. e Gewände, Fenster, Schaufenster, Türen und Tore der Baugestaltungssatzung wird jeweils antragsgemäß eine Abweichung erteilt."
+        ]
+      }
+    },
+    {
+      "number": "2.2",
+      "title": "Topplerweg 2, Umbau und Dachaufbauten",
+      "reference": "VL-235/2026",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Vorhaben:",
+          "Das Wohngebäude soll umfassend saniert werden. Zusätzlich werden im Dachgeschoss die bestehenden Gauben im Schleppgauben umgewandelt und auf der Westseite noch durch eine Doppelgaube ergänzt. Das Zwerchhaus auf der Westseite wird vergrößert.",
+          "Bauplanungsrecht:",
+          "Das Wohngebäude befindet sich im Geltungsbereich des Bebauungsplans III A, welcher ein reines Wohngebiet vorsieht. Die Wohnnutzung ist hier allgemein zulässig.",
+          "Bauordnungsrecht:",
+          "Das Vorhaben liegt im Geltungsbereich der Baugestaltungssatzung. Hinsichtlich der Doppelgaube auf der Westseite ist eine Abweichung von § 5 Abs. 1 Buchstabe a) der Baugestaltungssatzung erforderlich. Diese kann aus Sicht der Verwaltung gewährt werden, da die Westseite von öffentlicher Verkehrsfläche aus nur bedingt einsehbar ist.",
+          "Stellungnahmen von Fachbehörden:",
+          "Die Stellungnahme des Bayer. Landesamt für Denkmalpflege liegt vor."
+        ],
+        "costs": [],
+        "decision": [
+          "Das gemeindliche Einvernehmen zum Umbau sowie für die Dachaufbauten wird erteilt. Die notwendige Abweichung von § 5 Abs. 1 Buchstabe a) der Baugestaltungssatzung wird erteilt."
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "title": "Bauausschuss",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "3.1",
+      "title": "Open-Air-Konzerte mit „Rock meets Classic“ vom 09.07.-11.07.2027 auf dem Rothenburger Marktplatz",
+      "reference": "VL-244/2026",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Straßenverkehrsamt / Verkehrs überwachung",
+        "background": [
+          "Der Veranstalter „Art-Con Kulturereignisse und Events“, Herr Herbert Löw, Sommerhausen plant vom 09.07. – 11.07.2027 auf dem Rothenburger Marktplatz eine Open-Air Veranstaltung mit „Cinema meets Opera“ am 09.07.2027 und der Veranstaltung „Rock meets Classic“ am 10.07. und 11.07.2027.",
+          "Die erwartete Teilnehmerzahl wurde mit jeweils 924 und Reihenbestuhlung angegeben. Der Einlass soll an den drei Veranstaltungstagen ab 18 Uhr stattfinden, Veranstaltungsbeginn ist um 20:00 Uhr und das Ende auf 22:30 Uhr vorgesehen. Ein Sicherheitsdienst ist obligatorisch.",
+          "Der Veranstalter hat in den letzten Jahren bereits Open-Air-Konzerte auf dem Rothenburger Marktplatz organisiert. Die Resonanz der Besucher, der Anwohner und der anliegenden Betriebe war positiv. Beanstandungen seitens der Polizei, des Sanitätsdienstes, der Feuerwehr oder auch des Ordnungsamtes gab es nicht."
+        ],
+        "costs": [
+          "Einnahmen aus Sondernutzungsgebühren"
+        ],
+        "decision": [
+          "Der Marktplatz wird für das Open-Air vom 09.07.-11.07.2027 zur Verfügung gestellt. Der Veranstaltungsbeginn wird an den drei Veranstaltungstagen auf 20:00 Uhr festgesetzt. Das Musikende wird auf 22:00 Uhr und das Veranstaltungsende auf 22:30 Uhr festgelegt."
+        ]
+      }
+    },
+    {
+      "number": "3.2",
+      "title": "Erweiterungsbau Toppler Grundschule – Beauftragung Nachtrag 02 LV TOP 3.39 Gewerk Trockenbau und Akustik-Abhangdecken, Fa. Lindner SE",
+      "reference": "VL-234/2026",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Technik",
+        "background": [
+          "Die Leistungen des Nachtrages 02 resultieren aus erforderlichen Planungsanpassungen bei der Unterkonstruktion der Stegfassade (als Grundlage des Wärmedämmungsverbundsystems), zusätzliche Stahlstützen in den freistehenden Trockenbauwänden als notwendige Wandverstärkung und in die Abhangdecke integrierte Vorhang- und Bilderschienen.",
+          "Der Nachtrag 02 bündelt mehrere Nachtragsangebote. Diese setzen sich aus Nachtrag 3 Stegfassade, Nachtrag 2 Stahlstützen, Nachtrag 6 Vorhangschienen und Nachtrag 1 Bilderschienen zusammen.",
+          "Eine genaue fachliche Begründung zur Notwendigkeit der einzelnen Nachtragsangebote und den finanziellen Auswirkungen kann dem ausführlichen Vergabevorschlag des beauftragten und zuständigen Architekturbüros Grellmann Architekten BDA in der Anlage entnommen werden."
+        ],
+        "costs": [
+          "Die Auftragssumme des Nachtrags 02 beläuft sich auf 55.819,94 Euro brutto. Durch die Beauftragung des Nachtrags 02 erhöht sich der bisherige Gesamtauftrag von 274.245,70 Euro brutto (inkl. Nachtrag 01) um 55.819,94 Euro brutto auf 330.065,64 Euro brutto.",
+          "Nach Kostenfortschreibung Stand 25.09.2026 bedeutet dies eine Überschreitung des Kostenansatzes für Trockenbauarbeiten um 19.608,68 Euro brutto.",
+          "Gemäß beigefügten Vergabevorschlags können diese Mehrkosten im Hinblick auf die Gesamtbaukosten durch Budgetunterschreitungen bei der Vergabe im Gewerk Ausstattung, Loses Mobiliar u. Ausstattungsgegenstände in Höhe von 37.193,45 Euro brutto kompensiert werden. Haushaltsmittel stehen auf der HHSt. 1.2110.9400 zur Verfügung.",
+          "Auftragssumme: 55.819,94 Euro brutto"
+        ],
+        "decision": [
+          "Der Nachtrag 02, wie im Sachverhalt und im Vergabevorschlag des Architekturbüros Grellmann Architekten BDA beschrieben, in Höhe von 55.819,94 Euro brutto wird genehmigt. Auftragnehmer ist die Fa. Lindner SE, [Anschrift im Original]."
+        ]
+      }
+    },
+    {
+      "number": "3.3",
+      "title": "Erlbacher Straße 108 - Voranfrage Produktion und Errichtung von Wohnmobilstellplätzen",
+      "reference": "VL-238/2026",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Vorhaben:",
+          "Der bestehende Gewerbebetrieb soll zur Produktion von Ausrüstung, Komponenten und Zubehör für Wohnmobile und Campercaravans genutzt werden.",
+          "Die bestehende Halle soll in ihrer Struktur nicht geändert werden.",
+          "Zusätzlich sollen 20 Kunden-Stellplätze für Wohnmobile und Campercaravans errichtet werden, auf denen sich dann sogenannte Living Labs befinden. Die Kunden können die Produkte gleich am eigenen Fahrzeug testen. Die Aufenthaltsdauer wird für die Erprobung auf maximal drei Tage beschränkt.",
+          "Bauplanungsrecht:",
+          "Die Produktionsstätte liegt im Geltungsbereich des Bebauungsplans VIII B – Gewerbegebiet Südwest. Nach den textlichen Festsetzungen ist die vorgesehene Nutzung allgemein zulässig.",
+          "Hinsichtlich der geplanten Stellplätze ist zu beachten, dass kein klassischer Campingplatz entstehen darf. Dieser ist in einem Gewerbegebiet aufgrund des Wohnverbotes nicht zulässig. Erholungssuchende übernachten dort typischerweise wohnähnlich.",
+          "Die Stellplätze für die Wohnmobile und Campercaravans können genehmigt werden, wenn diese als untergeordnete Nebenanlagen direkt an einen passenden Gewerbebetrieb (hier Zubehörhandel) angebunden sind.",
+          "Hinsichtlich der vorgesehenen Stellplätze für die Wohnmobile und Campercaravans besagt ein Urteil des VGH Mannheim vom 07.06.2016, dass 18 Wohnmobilstellplätze mit Übernachtungsmöglichkeit als Nebenanlage eines Gewerbebetriebes in einem Gewerbebetrieb zulässig sind.",
+          "Die in der Voranfrage gestellten Fragen können wir folgt beantwortet werden:",
+          "Ist die Nutzung der bestehenden Produktions- und Lagerhalle für einen gewerblichen Produktionsbetrieb (Herstellung, Bearbeitung, Montage und Entwicklung von Wohnmobil-Zubehör) inklusive additive Fertigung (3D-Druck) sowie CNC und Pulverbeschichtung als Produktionsverfahren in der bestehenden Halle zulässig?",
+          "Aus bauplanungsrechtlicher Sicht ist die vorgesehene Nutzung der Produktions- und Lagerhalle wie beschrieben zulässig.",
+          "Ist die damit verbundene Lagerung zulässig?",
+          "Aus bauplanungsrechtlicher Sicht ist die Lagerung in diesem Gewerbegebiet zulässig.",
+          "Ist die Einrichtung betriebsbezogener Büro-, Sozial- und Technikräume als untergeordneter Bestandteil des Hauptbetriebs zulässig?",
+          "Aus bauplanungsrechtlicher Sicht ist die Einrichtung dieser Räumlichkeiten zulässig.",
+          "Ist die Errichtung von 20 Stellplätzen für Wohnmobile und Campervans als dem Produktionsbetrieb zugeordnete betriebliche Nebenanlage zulässig, wenn die Nutzung ausschließlich Kunden zur zeitlich begrenzten Erprobung der im Betrieb hergestellten Produkte dient und auf maximal drei Nächte je Aufenthalt begrenzt ist?",
+          "Aus bauplanungsrechtlicher Sicht ist die Errichtung von Stellplätzen als Nebenanlage grundsätzlich zulässig. Die Anzahl der Stellplätze sollte jedoch auf 18 begrenzt werden.",
+          "Ist die Nutzung von WCs und Dusche im Rahmen der Praxiserprobung der Produkte durch Stellplatz Kunden des Living-Labs zulässig?",
+          "Aus bauplanungsrechtlicher Sicht ist die Nutzung dieser Räumlichkeiten als Nebenanlage für die Stellplätze möglich.",
+          "Stehen der gewerblichen Nutzung hinsichtlich Art, Betriebsumfang und Immissionsverhalten grundsätzliche bauplanungsrechtliche Bedenken entgegen?",
+          "Die Fragen des Immissionsschutzes können erst in einem regulären Baugenehmigungsverfahren geprüft werden, da es hierzu weiterer Unterlagen (Betriebsbeschreibung mit Angabe der einzelnen Maschinen etc.) bedarf."
+        ],
+        "costs": [],
+        "decision": [
+          "Das gemeindliche Einvernehmen zur eingereichten Voranfrage - Produktion und Errichtung von Wohnmobilstellplätzen – wird mit der Maßgabe erteilt, dass maximal 18 Stellplätze für Wohnmobile und Campercaravans errichtet werden können."
+        ]
+      }
+    },
+    {
+      "number": "3.4",
+      "title": "Stadtgebiet Rothenburg ob der Tauber - Erneuerung der Straßenbeleuchtung (Altstadt) – Nachtrag 01",
+      "reference": "VL-237/2026",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Tiefbau Technik",
+        "background": [
+          "In einer Sitzung des Stadtrates wurde die Umrüstung der Straßenbeleuchtung auf LED beschlossen. Die Stadtwerke Rothenburg o.d.T. GmbH erhielten am 30.03.2026 den Auftrag für die Umrüstung in der Altstadt mit einer Auftragssumme von 774.766,23 € (brutto).",
+          "Von den Stadtwerken Rothenburg o.d.T. GmbH wurde ein Nachtragsangebot 01 in Höhe von 85.496,27 € vorgelegt. Dieses beinhaltet neben Mastaufnahmehülsen vor allem Zylinder aus opalem PMMA (Polymethylmethacrylat) mit Metallgewebe. Diese Zylinder bestehen aus Acrylglas in einer milchigweißen, lichtdurchlässigen, aber nicht durchsichtigen Optik mit einem Metallgewebe.",
+          "Die Gesamtkosten hierfür betragen 79.082,64 € (brutto).",
+          "Die Vorteile dieser Zylinder liegen neben der verbesserten Haltbarkeit und der zielgerichteten Ausleuchtung auch darin, dass die Blendung der Leuchten um ein Vielfaches reduziert wird. Zudem wird durch die Kombination der opalenen Zylinder mit dem Metallgewebe ein harmonischeres Lichtbild erzeugt, welches das Ambiente der Altstadt verbessert."
+        ],
+        "costs": [
+          "Mehrkosten in Höhe von 85.496,27 €. Mittel stehen aktuell unter der HhSt. 1.6709.9600 zur Verfügung."
+        ],
+        "decision": [
+          "Die Beauftragung des Nachtrages 01 der Stadtwerke Rothenburg o.d.T. GmbH aufgrund des Angebotes vom 05.10.2026 in Höhe von 85.496,27 € wird genehmigt."
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "5",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}
