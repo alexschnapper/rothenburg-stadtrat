@@ -231,6 +231,7 @@ describe("UI-Texte", () => {
       "legend.seatsLabel",
 
       "audience.label",
+      "audience.note",
 
       "explanation.overviewTitle",
       "explanation.overviewText",

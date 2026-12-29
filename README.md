@@ -54,7 +54,7 @@ Kommunen die Bausteine nutzen können.
 
 - interaktiver Plan des Sitzungssaals mit fünf Fraktionsbereichen
 - Mitgliederliste je Fraktion mit Link zum Ratsinformationssystem
-- Plätze für Stadtspitze, Verwaltung und Gäste
+- Plätze für Stadtspitze, Verwaltung und geladene Gäste, dazu der öffentliche Gästebereich entlang der Wand
 - Auswahl im Plan oder über große Knöpfe darunter
 - Details auf dem Desktop neben dem Plan, auf Tablet und Smartphone darunter
 

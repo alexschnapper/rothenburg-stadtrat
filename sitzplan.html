@@ -56,7 +56,7 @@
         data-ui-text="page.lead"
       >
         Die Darstellung orientiert sich am tatsächlichen Sitzungssaal
-        aus Sicht der Besuchertribüne. Einen Fraktionsbereich anklicken
+        aus Sicht des Gästebereichs. Einen Fraktionsbereich anklicken
         oder mit der Tastatur auswählen, um Details anzuzeigen.
       </p>
     </header>
@@ -110,8 +110,9 @@
               data-ui-text="seatmap.svgDescription"
             >
               U-förmige Sitzordnung mit fünf farbigen Fraktionsbereichen,
-              Stadtspitze, Verwaltung, Gästeplätzen und einer
-              Informationsanzeige in der Mitte.
+              Stadtspitze, Verwaltung, Plätzen für geladene Gäste und einer
+              Informationsanzeige in der Mitte. Der öffentliche Gästebereich
+              liegt entlang der unteren und eines Teils der linken Wand.
             </desc>
 
             <defs>
@@ -407,22 +408,41 @@
             ></g>
 
             <!--
-              Vorläufige Darstellung des öffentlichen Bereichs.
-              Eine realitätsnähere Darstellung als Gästebereich entlang
-              der unteren und linken Raumwand folgt in einem eigenen Issue.
+              Öffentlicher Gästebereich: Sitzreihe entlang der unteren und
+              eines Teils der linken Wand. Schematisch, die Zahl der Stühle
+              hat keine Bedeutung. Nicht mit den Plätzen für geladene Gäste
+              (G) verwechseln.
             -->
             <g class="audience">
               <path
-                d="M315 846 Q520 814 725 846"
+                class="audience-wall"
+                d="M82 560 V844 H915"
+                aria-hidden="true"
+              />
+
+              <path
+                class="audience-seats"
+                d="M98 560 V808 M109 828 H915"
+                aria-hidden="true"
               />
 
               <text
                 x="520"
-                y="870"
+                y="868"
                 text-anchor="middle"
                 data-ui-text="audience.label"
               >
-                BESUCHERTRIBÜNE · ZUHÖREN, KEIN REDERECHT WÄHREND DER SITZUNG
+                GÄSTEBEREICH
+              </text>
+
+              <text
+                class="audience-note"
+                x="520"
+                y="888"
+                text-anchor="middle"
+                data-ui-text="audience.note"
+              >
+                ZUHÖREN, KEIN REDERECHT WÄHREND DER SITZUNG
               </text>
             </g>
           </svg>

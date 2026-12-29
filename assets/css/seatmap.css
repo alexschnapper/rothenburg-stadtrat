@@ -634,13 +634,21 @@ h1 {
   opacity: 1;
 }
 
-/* Besuchertribüne */
+/* Öffentlicher Gästebereich entlang der Wand */
 
 .audience path {
   fill: none;
-  stroke: #958a7e;
-  stroke-width: 5;
-  stroke-linecap: round;
+  stroke: #7d7266;
+}
+
+.audience-wall {
+  stroke-width: 4;
+}
+
+/* Jeder Strich ist ein Stuhl */
+.audience-seats {
+  stroke-width: 18;
+  stroke-dasharray: 22 9;
 }
 
 /* Informationsbereich */
@@ -1789,7 +1797,16 @@ code {
 
   .zone-label,
   .audience text {
-    font-size: 15px;
+    font-size: 24px;
+    letter-spacing: 0.08em;
+  }
+
+  .audience text {
+    transform: translateY(5px);
+  }
+
+  .audience .audience-note {
+    transform: translateY(12px);
   }
 
   .faction-area-label,

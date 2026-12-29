@@ -34,7 +34,6 @@ Dort stehen die zugehörigen Issues und ihr aktueller Stand.
 ## Konfigurierbarer Raum (zurückgestellt, ohne feste Version)
 
 - Tischgeometrie, Monitor und Funktionsplätze nach `room.json` auslagern
-- Gästebereich realitätsnäher darstellen
 - manuelle Prüfung der Barrierefreiheit
 
 ## v0.7.0 – Wiederverwendbares Widget

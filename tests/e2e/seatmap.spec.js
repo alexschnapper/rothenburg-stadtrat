@@ -1195,9 +1195,61 @@ test.describe("Plan auf Smartphones", () => {
     await expect(page.locator("#mobileSummary")).toBeVisible();
     await expect(page.locator("#seatmap")).toHaveAttribute(
       "viewBox",
-      "112 10 816 880"
+      "79 10 840 900"
     );
   });
+});
+
+test.describe("Gästebereich", () => {
+  for (const [width, height] of [
+    [320, 568],
+    [844, 390],
+    [1280, 800]
+  ]) {
+    test(`liegt bei ${width}px frei neben den Tischen`, async ({ page }) => {
+      await page.setViewportSize({ width, height });
+      await page.goto("/sitzplan.html");
+      await expect(page.locator(".faction-area")).toHaveCount(5);
+
+      const audience = page.locator(".audience");
+      await expect(audience).toContainText("GÄSTEBEREICH");
+      await expect(audience).toContainText("KEIN REDERECHT");
+      // Er ist nur Bild, keine Schaltfläche.
+      await expect(audience.locator("[role], [tabindex]")).toHaveCount(0);
+
+      const { plan, table, parts, seats } = await page.evaluate(() => {
+        const box = (selector) =>
+          [...document.querySelectorAll(selector)].map((element) => {
+            const { left, right, top, bottom } =
+              element.getBoundingClientRect();
+            return { left, right, top, bottom };
+          });
+
+        const line = document.querySelector(".audience-seats");
+        const { x, y, width, height } = line.getBBox();
+        const half = parseFloat(getComputedStyle(line).strokeWidth) / 2;
+
+        return {
+          plan: box("#seatmap")[0],
+          table: box(".table-surface")[0],
+          parts: box(".audience text, .audience-wall"),
+          seats: { right: x + half, top: y + height - half, x, width }
+        };
+      });
+
+      // Tischplatte: von x = 125 bis y = 800
+      expect(seats.right).toBeLessThan(125);
+      expect(seats.top).toBeGreaterThan(800);
+
+      for (const part of parts) {
+        expect(part.left).toBeGreaterThanOrEqual(plan.left);
+        expect(part.right).toBeLessThanOrEqual(plan.right);
+        expect(part.bottom).toBeLessThanOrEqual(plan.bottom);
+      }
+
+      expect(table.right).toBeLessThanOrEqual(plan.right);
+    });
+  }
 });
 
 test.describe("Zurück zur Auswahl", () => {

@@ -1106,7 +1106,7 @@ function setupResponsiveViewBox({ width, height }) {
     seatmap.setAttribute(
       "viewBox",
       smallScreen.matches
-        ? "112 10 816 880"
+        ? "79 10 840 900"
         : `0 0 ${width} ${height}`
     );
   };

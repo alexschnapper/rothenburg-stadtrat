@@ -441,7 +441,7 @@ Enthält die redaktionellen Texte, gegliedert nach Oberflächenbereichen:
 - `details` für den Informationsbereich
 - `categories` für Bezeichnungen der Official-Typen
 - `legend` für die Knöpfe unter dem Plan
-- `audience` für den Besucherbereich
+- `audience` für den öffentlichen Gästebereich
 - `explanation` für die Hinweise unter dem Plan
 - `footer` für Version, Build und Repository-Link
 - `errors` für Fehlermeldungen
