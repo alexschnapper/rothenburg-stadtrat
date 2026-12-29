@@ -24,15 +24,22 @@ const agenda = {
   ]
 };
 
+async function mockAgenda(page) {
+  await page.route("**/data/agendas/index.json", (route) =>
+    route.fulfill({ json: ["2027-01-28"] })
+  );
+  await page.route("**/data/agendas/2027-01-28.json", (route) =>
+    route.fulfill({ json: agenda })
+  );
+}
+
 async function open(
   page,
   now = "2027-01-25T12:00:00Z",
   { councilDates = ["2027-01-28", "2027-02-18"], previousCouncil = null } = {}
 ) {
   await page.clock.install({ time: new Date(now) });
-  await page.route("**/data/agenda.json", (route) =>
-    route.fulfill({ json: agenda })
-  );
+  await mockAgenda(page);
   await page.route("**/data/meetings.json", (route) =>
     route.fulfill({
       json: {
@@ -117,7 +124,7 @@ test.describe("Tagesordnung", () => {
   });
 
   test("weist auf eine fehlende Tagesordnung hin", async ({ page }) => {
-    await page.route("**/data/agenda.json", (route) =>
+    await page.route("**/data/agendas/*.json", (route) =>
       route.fulfill({ status: 500 })
     );
     await page.goto("/sitzungen.html");

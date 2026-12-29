@@ -1,9 +1,10 @@
-import { readFile, writeFile } from "node:fs/promises";
+import { readdir, readFile, writeFile } from "node:fs/promises";
 import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
+import { mergeCouncilMeetings } from "./update-meetings.mjs";
 
 /*
- * Erzeugt data/agenda.json aus dem "Gesamten Sitzungspaket" (PDF) des
+ * Erzeugt data/agendas/<Datum>.json aus dem "Gesamten Sitzungspaket" (PDF) des
  * Ratsinformationssystems. Übernommen werden nur die öffentliche
  * Tagesordnung und der Text öffentlicher Vorlagen, keine Anlagen.
  */
@@ -200,11 +201,11 @@ function parseProposal(lines) {
   };
 }
 
-export function parseAgenda(pages, sourceUrl) {
-  if (!sourceUrl?.startsWith(SOURCE_PREFIX)) {
-    throw new Error(`--source-url muss mit ${SOURCE_PREFIX} beginnen.`);
-  }
-
+/*
+ * Ohne sourceUrl gilt der Link, der für das Datum in councilMeetings
+ * (data/council-meetings.json) steht.
+ */
+export function parseAgenda(pages, sourceUrl, councilMeetings = []) {
   const cover = [];
   const proposalLines = [];
   let current = cover;
@@ -234,6 +235,17 @@ export function parseAgenda(pages, sourceUrl) {
     throw new Error("Keine Bekanntmachung einer Stadtratssitzung gefunden.");
   }
 
+  const url =
+    sourceUrl ??
+    councilMeetings.find((meeting) => meeting.date === date)?.agendaUrl;
+
+  if (!url?.startsWith(SOURCE_PREFIX)) {
+    throw new Error(
+      `Sitzung vom ${date}: Bitte --source-url angeben, ` +
+      `beginnend mit ${SOURCE_PREFIX}`
+    );
+  }
+
   const proposals = proposalLines.map(parseProposal).filter(Boolean);
   const items = parseItems(cover).map((item) => {
     const match = proposals.find(
@@ -255,7 +267,7 @@ export function parseAgenda(pages, sourceUrl) {
       location: fieldValue(cover, "Sitzungsort:") ?? ""
     },
     exportedAt: germanDate(cover[0].text) ?? date,
-    sourceUrl,
+    sourceUrl: url,
     items
   };
 }
@@ -380,14 +392,21 @@ async function importAgenda(args = process.argv.slice(2)) {
 
   if (!pdfPath || pdfPath.startsWith("--")) {
     throw new Error(
-      "Aufruf: npm run import:agenda -- <PDF> --source-url <Adresse> " +
+      "Aufruf: npm run import:agenda -- <PDF> [--source-url <Adresse>] " +
       '[--remove-address "<Anschrift>"]'
     );
   }
 
+  const dataPath = resolve(
+    dirname(fileURLToPath(import.meta.url)),
+    "../data"
+  );
+  const historyPath = resolve(dataPath, "council-meetings.json");
+  const history = JSON.parse(await readFile(historyPath, "utf8"));
   const agenda = parseAgenda(
     await readPages(resolve(pdfPath)),
-    optionValues(args, "--source-url")[0]
+    optionValues(args, "--source-url")[0],
+    history
   );
   let json = JSON.stringify(agenda, null, 2);
 
@@ -399,11 +418,37 @@ async function importAgenda(args = process.argv.slice(2)) {
     json = json.replaceAll(address, REMOVED_ADDRESS);
   }
 
-  const outputPath = resolve(
-    dirname(fileURLToPath(import.meta.url)),
-    "../data/agenda.json"
-  );
+  const agendasPath = resolve(dataPath, "agendas");
+  const outputPath = resolve(agendasPath, `${agenda.meeting.date}.json`);
   await writeFile(outputPath, `${json}\n`, "utf8");
+
+  // Sitzungen, die älter sind als der Kalender der Stadt, fehlen dort.
+  const { date } = agenda.meeting;
+
+  if (
+    date < new Date().toISOString().slice(0, 10) &&
+    !history.some((meeting) => meeting.date === date)
+  ) {
+    const meetings = mergeCouncilMeetings(history, [
+      { date, title: "Stadtrat", agendaUrl: agenda.sourceUrl }
+    ]);
+    await writeFile(
+      historyPath,
+      `${JSON.stringify(meetings, null, 2)}\n`,
+      "utf8"
+    );
+  }
+
+  // Der Browser kann kein Verzeichnis lesen und braucht diese Liste.
+  const dates = (await readdir(agendasPath))
+    .filter((file) => /^\d{4}-\d{2}-\d{2}\.json$/.test(file))
+    .map((file) => file.replace(".json", ""))
+    .sort();
+  await writeFile(
+    resolve(agendasPath, "index.json"),
+    `${JSON.stringify(dates, null, 2)}\n`,
+    "utf8"
+  );
 
   const count = agenda.items.filter(({ proposal }) => proposal).length;
   console.log(

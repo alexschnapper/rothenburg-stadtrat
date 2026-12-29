@@ -977,6 +977,65 @@ dl div[hidden] {
   color: var(--muted);
 }
 
+/* Vergangene Sitzungen */
+
+.archive {
+  margin-bottom: 16px;
+}
+
+.archive-year {
+  border-top: 1px solid var(--line);
+}
+
+.archive #archiveYears {
+  margin-top: 16px;
+}
+
+.archive-year summary {
+  padding: 12px 0;
+  font-weight: 750;
+  cursor: pointer;
+}
+
+.archive-list {
+  margin: 0 0 12px;
+  padding: 0;
+  list-style: none;
+}
+
+.archive-item {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 24px;
+  justify-content: space-between;
+  padding: 10px 0;
+  border-top: 1px solid var(--line);
+}
+
+.archive-item a {
+  color: #004a9f;
+  text-underline-offset: 0.2em;
+}
+
+.archive-item a[aria-current] {
+  font-weight: 750;
+}
+
+.archive-available {
+  font-weight: 750;
+}
+
+.archive-subject,
+.archive-missing {
+  color: var(--muted);
+}
+
+.archive-year summary:focus-visible,
+.archive-item a:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+}
+
 /* Übersicht */
 
 .overview-grid {

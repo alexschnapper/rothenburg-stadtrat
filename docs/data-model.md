@@ -209,6 +209,9 @@ versioniert. Fehlt sie, steht auf der Seite ein Hinweis.
 {
   "updatedAt": "2026-12-28T03:17:00.000Z",
   "previousCouncil": "2026-12-17T18:00:00.000Z",
+  "pastCouncil": [
+    { "date": "2026-12-17", "title": "Stadtrat", "agendaUrl": "https://ratsinfo.rothenburg.de/tops/?__=…" }
+  ],
   "meetings": [
     {
       "id": "2027012788",
@@ -229,10 +232,25 @@ die Anzeige rechnet sie in `Europe/Berlin` um. `agendaUrl` kann `null` sein.
 `previousCouncil` ist der Beginn der letzten Stadtratssitzung oder `null`. Damit
 erkennt die Seite, ob die Tagesordnung zur letzten Sitzung gehört.
 
-## agenda.json
+`pastCouncil` enthält alle vergangenen Stadtratssitzungen im Kalender, im selben
+Format wie `council-meetings.json`.
 
-Tagesordnung einer Stadtratssitzung, erzeugt von `scripts/import-agenda.mjs` aus
-dem Sitzungspaket. Die Datei ist versioniert und enthält immer nur eine Sitzung.
+## council-meetings.json
+
+Vergangene Stadtratssitzungen mit `date`, `title` und `agendaUrl` (oder `null`).
+Die Datei ist versioniert, damit Termine erhalten bleiben, die im Kalender der
+Stadt später fehlen. `npm run update:past-meetings` ergänzt sie. Die Seite
+verbindet sie mit `pastCouncil`; bei gleichem Datum gilt der Kalender.
+
+## agendas/
+
+`index.json` listet die Daten aller vorhandenen Tagesordnungen. Der Import
+erzeugt sie, `validate:data` vergleicht sie mit den Dateien im Ordner. Jede
+Sitzung steht in einer eigenen Datei wie `2026-11-26.json`.
+
+
+Eine Tagesordnung wird erzeugt von `scripts/import-agenda.mjs` aus
+dem Sitzungspaket und ist versioniert.
 
 ```json
 {
@@ -366,7 +384,7 @@ Enthält die redaktionellen Texte, gegliedert nach Oberflächenbereichen:
 - `site` für Navigation und Hinweis in der Fußzeile, eingesetzt von
   `scripts/site-layout.mjs`
 - `page` für Seitentitel und Einführung des Sitzplans
-- `sessions`, `meetings` und `agenda` für die Seite mit den Sitzungen
+- `sessions`, `meetings`, `agenda` und `archive` für die Seite mit den Sitzungen
 - `seatmap` für den Sitzplan und seine Bedienung
 - `display` für den zentralen Informationsbildschirm
 - `details` für den Informationsbereich

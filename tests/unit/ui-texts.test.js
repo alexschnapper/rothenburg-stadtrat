@@ -24,6 +24,7 @@ describe("UI-Texte", () => {
     expect(Object.keys(uiTexts).sort()).toEqual(
       [
         "agenda",
+        "archive",
         "audience",
         "categories",
         "details",
@@ -91,6 +92,13 @@ describe("UI-Texte", () => {
       "agenda.backgroundLabel",
       "agenda.sourceNotice",
       "agenda.sourceLink",
+      "archive.title",
+      "archive.summary",
+      "archive.notice",
+      "archive.year",
+      "archive.available",
+      "archive.missing",
+      "archive.original",
 
       "seatmap.title",
       "seatmap.summary",

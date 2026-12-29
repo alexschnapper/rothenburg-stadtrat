@@ -1,4 +1,4 @@
-import { readFileSync } from "node:fs";
+import { readdirSync, readFileSync } from "node:fs";
 import { pathToFileURL } from "node:url";
 
 const isString = (value) => typeof value === "string";
@@ -56,7 +56,8 @@ const fileNames = {
   councilMembers: "council-members.json",
   officials: "officials.json",
   room: "room.json",
-  agenda: "agenda.json",
+  agendaIndex: "agendas/index.json",
+  councilMeetings: "council-meetings.json",
   budget: "budget.json",
   investments: "investments.json",
   facilities: "facilities.json"
@@ -72,16 +73,50 @@ function findDuplicates(values) {
   ];
 }
 
-function validateAgenda({ meeting, exportedAt, sourceUrl, items }) {
+const isDate = (value) => /^\d{4}-\d{2}-\d{2}$/.test(value ?? "");
+
+function validateCouncilMeetings(meetings) {
   const errors = [];
-  const isDate = (value) => /^\d{4}-\d{2}-\d{2}$/.test(value ?? "");
+
+  for (const { date, title, agendaUrl } of meetings) {
+    if (
+      !isDate(date) ||
+      !isText(title) ||
+      !(agendaUrl === null || agendaUrl?.startsWith?.("https://"))
+    ) {
+      errors.push(`council-meetings.json: ${date ?? "?"} ist unvollständig`);
+    }
+  }
+
+  for (const date of findDuplicates(meetings.map((meeting) => meeting.date))) {
+    errors.push(`council-meetings.json: ${date} ist mehrfach vorhanden`);
+  }
+
+  return errors;
+}
+
+function validateAgendas(agendas, index) {
+  const dates = Object.keys(agendas).sort();
+  const errors = Object.entries(agendas).flatMap(([date, agenda]) =>
+    validateAgenda(`agendas/${date}.json`, date, agenda)
+  );
+
+  if (JSON.stringify(dates) !== JSON.stringify(index)) {
+    errors.push("agendas/index.json passt nicht zu den Dateien im Ordner");
+  }
+
+  return errors;
+}
+
+function validateAgenda(file, date, { meeting, exportedAt, sourceUrl, items }) {
+  const errors = [];
   const check = (isValid, message) => {
     if (!isValid) {
-      errors.push(`agenda.json: ${message}`);
+      errors.push(`${file}: ${message}`);
     }
   };
 
-  check(isDate(meeting?.date), "meeting.date ist ungültig");
+  check(meeting?.date === date, "meeting.date passt nicht zum Dateinamen");
   check(/^\d{2}:\d{2}$/.test(meeting?.time ?? ""), "meeting.time ist ungültig");
   check(isString(meeting?.location), "meeting.location ist ungültig");
   check(isDate(exportedAt), "exportedAt ist ungültig");
@@ -91,7 +126,7 @@ function validateAgenda({ meeting, exportedAt, sourceUrl, items }) {
   );
 
   if (!Array.isArray(items) || items.length === 0) {
-    return [...errors, "agenda.json: enthält keine Tagesordnungspunkte"];
+    return [...errors, `${file}: enthält keine Tagesordnungspunkte`];
   }
 
   for (const { number, title, reference, proposal } of items) {
@@ -112,7 +147,7 @@ function validateAgenda({ meeting, exportedAt, sourceUrl, items }) {
   }
 
   for (const number of findDuplicates(items.map((item) => item.number))) {
-    errors.push(`agenda.json: Punkt ${number} ist mehrfach vorhanden`);
+    errors.push(`${file}: Punkt ${number} ist mehrfach vorhanden`);
   }
 
   return errors;
@@ -341,7 +376,8 @@ function validateInvestments({ documents }, budget) {
  */
 export function validateData(data) {
   const errors = [
-    ...validateAgenda(data.agenda),
+    ...validateAgendas(data.agendas, data.agendaIndex),
+    ...validateCouncilMeetings(data.councilMeetings),
     ...validateBudget(data.budget),
     ...validateInvestments(data.investments, data.budget),
     ...validateFacilities(data.facilities, data.budget)
@@ -471,14 +507,23 @@ export function validateData(data) {
 }
 
 export function loadData() {
-  return Object.fromEntries(
-    Object.entries(fileNames).map(([key, file]) => [
-      key,
-      JSON.parse(
-        readFileSync(new URL(`../data/${file}`, import.meta.url), "utf8")
-      )
-    ])
-  );
+  const read = (file) =>
+    JSON.parse(readFileSync(new URL(`../data/${file}`, import.meta.url), "utf8"));
+  const agendaFiles = readdirSync(
+    new URL("../data/agendas", import.meta.url)
+  ).filter((file) => file.endsWith(".json") && file !== "index.json");
+
+  return {
+    ...Object.fromEntries(
+      Object.entries(fileNames).map(([key, file]) => [key, read(file)])
+    ),
+    agendas: Object.fromEntries(
+      agendaFiles.map((file) => [
+        file.replace(".json", ""),
+        read(`agendas/${file}`)
+      ])
+    )
+  };
 }
 
 if (

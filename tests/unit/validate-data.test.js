@@ -20,13 +20,28 @@ describe("Datenprüfung", () => {
   test.each([
     [
       "doppelte Tagesordnungspunkte",
-      (data) => { data.agenda.items[1].number = "1"; },
+      (data) => { data.agendas["2026-11-26"].items[1].number = "1"; },
       "Punkt 1 ist mehrfach vorhanden"
     ],
     [
       "unvollständige Vorlagen",
-      (data) => delete data.agenda.items[1].proposal.decision,
+      (data) => delete data.agendas["2026-11-26"].items[1].proposal.decision,
       "Vorlage ist unvollständig"
+    ],
+    [
+      "Tagesordnungen, die in der Liste fehlen",
+      (data) => data.agendaIndex.pop(),
+      "passt nicht zu den Dateien"
+    ],
+    [
+      "Tagesordnungen unter falschem Datum",
+      (data) => { data.agendas["2026-11-26"].meeting.date = "2026-11-27"; },
+      "passt nicht zum Dateinamen"
+    ],
+    [
+      "doppelte vergangene Sitzungen",
+      (data) => data.councilMeetings.push(data.councilMeetings[0]),
+      "2025-01-16 ist mehrfach vorhanden"
     ],
     [
       "falsche Haushaltssummen",

@@ -1,4 +1,4 @@
-import { mkdir, writeFile } from "node:fs/promises";
+import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -82,6 +82,27 @@ function toMeeting(event) {
   };
 }
 
+// Vergangene Stadtratssitzungen mit Kalendertag in Rothenburg.
+function toPastCouncil({ start, title, agendaUrl }) {
+  const date = new Intl.DateTimeFormat("sv-SE", {
+    timeZone: "Europe/Berlin"
+  }).format(new Date(start));
+
+  return { date, title, agendaUrl };
+}
+
+/*
+ * Ergänzt gespeicherte Sitzungen um neue. Alte bleiben erhalten, auch wenn
+ * die Stadt sie aus dem Kalender entfernt.
+ */
+export function mergeCouncilMeetings(saved, current) {
+  return [
+    ...new Map(
+      [...saved, ...current].map((meeting) => [meeting.date, meeting])
+    ).values()
+  ].sort((first, second) => first.date.localeCompare(second.date));
+}
+
 export function createMeetings(calendar, now = new Date()) {
   if (!calendar.includes("BEGIN:VCALENDAR")) {
     throw new Error("Die Antwort ist kein iCal-Kalender.");
@@ -114,6 +135,9 @@ export function createMeetings(calendar, now = new Date()) {
     .sort((first, second) => first.start.localeCompare(second.start));
   const isOver = ({ end }) => new Date(end) <= now;
   const meetings = allMeetings.filter((meeting) => !isOver(meeting));
+  const pastCouncil = allMeetings.filter(
+    (meeting) => meeting.type === "council" && isOver(meeting)
+  );
 
   if (meetings.length === 0) {
     throw new Error("Der Kalender enthält keine künftigen Sitzungen.");
@@ -122,10 +146,8 @@ export function createMeetings(calendar, now = new Date()) {
   return {
     updatedAt: now.toISOString(),
     // Damit die Seite weiß, welche Tagesordnung zur letzten Sitzung gehört.
-    previousCouncil:
-      allMeetings
-        .filter((meeting) => meeting.type === "council" && isOver(meeting))
-        .at(-1)?.start ?? null,
+    previousCouncil: pastCouncil.at(-1)?.start ?? null,
+    pastCouncil: pastCouncil.map(toPastCouncil),
     meetings
   };
 }
@@ -212,6 +234,22 @@ async function updateMeetingsFile(args = process.argv.slice(2)) {
   console.log(
     `${data.meetings.length} Sitzungstermine gespeichert: ${outputPath}`
   );
+
+  // Nur auf Wunsch, weil diese Datei zum Repository gehört.
+  if (args.includes("--save-past")) {
+    const historyPath = resolve(projectRoot, "data/council-meetings.json");
+    const history = mergeCouncilMeetings(
+      JSON.parse(await readFile(historyPath, "utf8")),
+      data.pastCouncil ?? []
+    );
+
+    await writeFile(
+      historyPath,
+      `${JSON.stringify(history, null, 2)}\n`,
+      "utf8"
+    );
+    console.log(`${history.length} vergangene Sitzungen: ${historyPath}`);
+  }
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {

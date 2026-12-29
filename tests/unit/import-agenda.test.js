@@ -65,6 +65,13 @@ const pages = [
 describe("Import der Tagesordnung", () => {
   const agenda = parseAgenda(pages, SOURCE);
 
+  test("nimmt die Adresse aus den gespeicherten Sitzungen", () => {
+    const meetings = [{ date: "2026-11-26", agendaUrl: SOURCE }];
+
+    expect(parseAgenda(pages, undefined, meetings).sourceUrl).toBe(SOURCE);
+    expect(() => parseAgenda(pages, undefined, [])).toThrow("--source-url");
+  });
+
   test("liest Sitzung, Stand und Quelle", () => {
     expect(agenda).toMatchObject({
       meeting: {
