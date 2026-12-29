@@ -7,6 +7,7 @@ import {
 
 const read = (path) => readFileSync(path, "utf8");
 const budget = JSON.parse(read("data/budget.json"));
+const history = JSON.parse(read("data/budget-history.json"));
 const years = budget.documents.map(({ year }) => year);
 
 // Schlägt der Test fehl: npm run generate:pages
@@ -20,7 +21,7 @@ test("die Jahresseiten passen zu Daten und Vorlage", () => {
   }
 
   const overview = read("haushalt.html");
-  expect(insertYearList(overview, budget)).toBe(overview);
+  expect(insertYearList(overview, budget, history)).toBe(overview);
 });
 
 test("das Inhaltsverzeichnis nennt alle Abschnitte in ihrer Reihenfolge", () => {
@@ -43,4 +44,34 @@ test("nur der aktuelle Haushalt ist als Entwurf gekennzeichnet", () => {
       year === budget.year
     );
   }
+});
+
+test("frühere Jahre passen sich den Daten an", () => {
+  const tiles = (years) =>
+    [
+      ...insertYearList(read("haushalt.html"), budget, { years })
+        .match(/<ul class="earlier-years"[\s\S]*?<\/ul>/)[0]
+        .matchAll(/<li[\s\S]*?<\/li>/g)
+    ].map(([tile]) =>
+      tile
+        .replace(/<[^>]+>/g, " ")
+        .replaceAll("&nbsp;", " ")
+        .replace(/\s+/g, " ")
+        .trim()
+    );
+  const plan = { operating: 30000000, capital: 5000000 };
+
+  expect(
+    tiles([
+      { year: 2016, plan: null, result: null },
+      { year: 2017, plan, result: { operating: 31000000, capital: 5100000 } },
+      { year: 2018, plan, result: null }
+    ])
+  ).toEqual([
+    "2020 46,8 Mio. € Ergebnis",
+    "2019 49,2 Mio. € Ergebnis",
+    "2018 35,0 Mio. € Plan, Ergebnis fehlt noch",
+    "2017 36,1 Mio. € Ergebnis",
+    "2016 Noch keine Daten"
+  ]);
 });
