@@ -96,6 +96,47 @@ test.describe("Haushaltsseite", () => {
     );
   });
 
+  test("zeigt ältere Haushalte mit ihren Beschlüssen", async ({ page }) => {
+    await open(page);
+
+    const section = page.getByRole("region", { name: /^Ältere Haushalte/ });
+    await expect(section).toContainText("noch nicht eingepflegt");
+    await expect(section.locator(".chart-block")).toHaveCount(2);
+    await expect(section.locator(".chart-readout").first()).toHaveText(
+      "2015: Plan 32,38\u00a0Mio.\u00a0€ · Ergebnis 31,29\u00a0Mio.\u00a0€"
+    );
+    await section.locator(".chart-group").nth(6).click();
+    await expect(section.locator(".chart-readout").first()).toHaveText(
+      "2017: Plan noch nicht eingepflegt · Ergebnis noch nicht eingepflegt"
+    );
+
+    await section.locator(".budget-values > summary").nth(1).click();
+    await expect(section.getByRole("row", { name: /^2016/ })).toContainText(
+      "fehlt noch"
+    );
+
+    const decisions = section.locator("#budgetHistoryDecisions > li");
+    await expect(decisions).toHaveCount(8);
+    await expect(decisions.last()).toHaveText(
+      "Haushalt 2018: noch nicht eingepflegt."
+    );
+    await decisions
+      .filter({ hasText: "Haushalt 2014" })
+      .getByRole("link", { name: "geändert am 22.05.2014" })
+      .click();
+    await expect(page.locator('[id="top-14"] details')).toHaveAttribute("open", "");
+  });
+
+  test("zeigt ohne ältere Haushalte den Rest der Seite", async ({ page }) => {
+    await page.route("**/data/budget-history.json", (route) =>
+      route.fulfill({ status: 500 })
+    );
+    await open(page);
+
+    await expect(page.locator("#budgetFigures .chart")).toBeVisible();
+    await expect(page.locator("#budgetHistory")).toBeHidden();
+  });
+
   test("meldet fehlende Daten", async ({ page }) => {
     await page.route("**/data/budget.json", (route) =>
       route.fulfill({ status: 500 })

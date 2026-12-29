@@ -356,6 +356,16 @@
   border: 1.5px solid var(--wood);
 }
 
+/* Platzhalter über die ganze Höhe, damit er nicht wie ein Betrag wirkt */
+.bar-missing {
+  background: transparent;
+  border: 1.5px dashed #8a8378;
+}
+
+.chart-bar.bar-missing {
+  height: 100%;
+}
+
 .bar-forecast {
   background: #ffffff;
   border: 1.5px dashed var(--wood);

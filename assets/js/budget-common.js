@@ -182,20 +182,34 @@ function createYearChart(title, groups, initialYear, { values, scale, describe, 
 }
 
 // Säulen je Jahr. "groups" enthält pro Jahr eine oder mehrere Säulen.
+// Der Wert null steht für eine Zahl, die noch nicht eingepflegt ist.
 function createColumnChart(title, groups, initialYear, scale = MILLIONS) {
   return createYearChart(title, groups, initialYear, {
-    values: groups.flatMap(({ columns }) => columns.map(({ value }) => value)),
+    values: groups.flatMap(({ columns }) =>
+      columns.map(({ value }) => value ?? 0)
+    ),
     scale,
     describe: ({ year, columns }) =>
       `${year}: ` +
       columns
-        .map(({ kind, value }) => `${KIND_LABELS[kind]} ${scale.format(value)}`)
+        .map(
+          ({ kind, value }) =>
+            `${KIND_LABELS[kind]} ` +
+            (value === null ? "noch nicht eingepflegt" : scale.format(value))
+        )
         .join(" · "),
     draw: ({ elements, position }) => {
       groups.forEach(({ columns }, index) => {
         elements[index].prepend(
           ...columns.map(({ kind, value }) => {
-            const bar = budgetElement("span", `chart-bar bar-${kind}`);
+            const bar = budgetElement(
+              "span",
+              `chart-bar bar-${value === null ? "missing" : kind}`
+            );
+
+            if (value === null) {
+              return budgetElement("span", "chart-slot", bar);
+            }
 
             bar.style.height = `${Math.abs(position(value) - position(0))}%`;
             bar.style.bottom = `${position(Math.min(value, 0))}%`;
@@ -287,6 +301,7 @@ function createLineLegend(series) {
 function createKindLegend(kinds) {
   const labels = {
     ...KIND_LABELS,
+    missing: "Noch nicht eingepflegt",
     plan: kinds.includes("draft") ? "Plan und Entwurf" : "Plan"
   };
   const legend = budgetElement(
