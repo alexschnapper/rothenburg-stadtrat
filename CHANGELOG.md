@@ -39,7 +39,8 @@ Die Versionsnummern folgen [Semantic Versioning](https://semver.org/lang/de/).
 
 - Haushalt: Links zu einem Abschnitt, zum Beispiel zu den Begriffen, springen auch beim ersten Laden an die richtige Stelle
 - Haushalt: Ergebnisse heißen nicht mehr „ausgegeben“, weil sie auch Geld enthalten können, das für später zurückgelegt ist
-- Dritter Bürgermeister Peter Wack zählt zur CSU-Fraktion, wie im Beschluss vom 12.05.2026; sie hat damit sieben Sitze
+- Peter Wack heißt im Sitzplan „Bürgermeister“ statt „Dritter Bürgermeister“, wie in den Beschlüssen vom 12.05. und 25.06.2026
+- Bürgermeister Peter Wack zählt zur CSU-Fraktion, wie im Beschluss vom 12.05.2026; sie hat damit sieben Sitze
 - Listenpunkte in Sachverhalt, Kosten und Beschluss stehen in allen Tagesordnungen einzeln untereinander statt in einem Absatz
 - Eintrittspreise für den Rathausturm (29.10.2026) stehen einzeln untereinander
 - eingescannte Anlagen ohne Kopfzeile landen nicht mehr im Text; Punkt 5.1 vom 19.12.2013 sowie zwei Punkte vom 26.01.2012 und 25.04.2013 sind bereinigt

@@ -891,7 +891,7 @@ test("zeigt die Namen der Stadtspitze", async ({
   for (const { name, office } of [
     { name: "Christoph Rösch", office: "Oberbürgermeister" },
     { name: "Michaela Ebner", office: "Zweite Bürgermeisterin" },
-    { name: "Peter Wack", office: "Dritter Bürgermeister" }
+    { name: "Peter Wack", office: "Bürgermeister" }
   ]) {
     await page
       .getByRole("button", { name: `${name}, ${office}` })
@@ -1003,7 +1003,7 @@ test("Knöpfe der Stadtspitze wählen denselben Platz wie der Plan", async ({
   await expect(buttons).toHaveText([
     /Christoph Rösch\s*Oberbürgermeister/,
     /Michaela Ebner\s*Zweite Bürgermeisterin/,
-    /Peter Wack\s*Dritter Bürgermeister/
+    /Peter Wack\s*Bürgermeister/
   ]);
 
   const seat = page.locator(".official.lord-mayor");

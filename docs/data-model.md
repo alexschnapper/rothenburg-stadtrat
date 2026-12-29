@@ -195,7 +195,7 @@ Beschreibt die Plätze der Stadtspitze, der Verwaltung und der Gäste.
 | `seat` | String | Eindeutige Platzkennung |
 | `personId` | String oder null | Verweis auf `people.json` |
 | `shortLabel` | String | Kürzel im Sitzplan |
-| `office` | String | Amt oder Funktion |
+| `office` | String | Amt oder Funktion, wie in den Beschlüssen des Stadtrats |
 | `type` | String | `administration`, `mayor`, `lord-mayor` oder `guest` |
 | `roles` | Array | Weitere Rollen |
 | `x`, `y` | Number | SVG-Position |
