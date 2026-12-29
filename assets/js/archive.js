@@ -53,6 +53,13 @@ function selectAgendaId(ids, requested, now = new Date()) {
 const committeeLabel = (committee) =>
   uiText(`committees.${committee}`, "Ausschuss");
 
+const createCommitteeTag = (committee) =>
+  agendaElement(
+    "span",
+    `committee-tag${committee === "council" ? " committee-council" : ""}`,
+    committeeLabel(committee)
+  );
+
 function createArchiveItem(meeting, isAvailable, isShown) {
   const { date, committee, title, agendaUrl } = meeting;
   const item = agendaElement("li", "archive-item");
@@ -89,14 +96,7 @@ function createArchiveItem(meeting, isAvailable, isShown) {
     name.append(longDate);
   }
 
-  name.append(
-    " ",
-    agendaElement(
-      "span",
-      `committee-tag${committee === "council" ? " committee-council" : ""}`,
-      label
-    )
-  );
+  name.append(" ", createCommitteeTag(committee));
 
   if (subject) {
     name.append(agendaElement("span", "archive-subject", ` ${subject}`));
@@ -222,8 +222,7 @@ function setupArchiveTabs(years, selectedIndex) {
 }
 
 // Auswahl nach Gremium. Angeboten wird nur, was in der Liste vorkommt.
-function setupArchiveFilter(meetings, onChange) {
-  const select = document.getElementById("archiveFilter");
+function committeeOptions(meetings) {
   const committees = [...new Set(meetings.map(({ committee }) => committee))];
   const options = committees
     .map((committee) => [committee, committeeLabel(committee)])
@@ -233,10 +232,16 @@ function setupArchiveFilter(meetings, onChange) {
         firstLabel.localeCompare(secondLabel, "de")
     );
 
-  select.replaceChildren(
+  return [
     new Option(uiText("archive.filterAll", "Alle Gremien"), ""),
     ...options.map(([committee, label]) => new Option(label, committee))
-  );
+  ];
+}
+
+function setupArchiveFilter(meetings, onChange) {
+  const select = document.getElementById("archiveFilter");
+
+  select.replaceChildren(...committeeOptions(meetings));
   select.addEventListener("change", () => onChange(select.value));
 }
 

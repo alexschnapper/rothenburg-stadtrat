@@ -1032,6 +1032,8 @@ dl div[hidden] {
   margin-top: 16px;
 }
 
+.search-field input,
+.search-field select,
 .archive-filter select {
   max-width: 100%;
   min-height: 44px;
@@ -1044,6 +1046,11 @@ dl div[hidden] {
   border-radius: 10px;
 }
 
+.search-field input:focus-visible,
+.search-field select:focus-visible,
+.search-button:focus-visible,
+.search-status:focus-visible,
+.search-result a:focus-visible,
 .archive-filter select:focus-visible {
   outline: 3px solid var(--focus);
   outline-offset: 2px;
@@ -1078,6 +1085,75 @@ dl div[hidden] {
 
 .archive-progress .archive-older {
   margin-top: 12px;
+}
+
+.search-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: flex-end;
+  margin-top: 16px;
+}
+
+.search-field {
+  display: grid;
+  gap: 4px;
+  font-weight: 750;
+}
+
+.search-query {
+  flex: 1 1 260px;
+}
+
+.search-field input {
+  width: 100%;
+}
+
+.search-button {
+  min-height: 44px;
+  padding: 8px 20px;
+  font: inherit;
+  font-weight: 750;
+  color: var(--surface);
+  cursor: pointer;
+  background: var(--ink);
+  border: 1px solid var(--ink);
+  border-radius: 10px;
+}
+
+.search-status {
+  margin: 24px 0 12px;
+  overflow-wrap: anywhere;
+}
+
+.search-result {
+  padding: 12px 0;
+  border-top: 1px solid var(--line);
+}
+
+.search-result a {
+  font-weight: 750;
+  color: #004a9f;
+  text-underline-offset: 3px;
+}
+
+.search .search-meta {
+  margin-top: 4px;
+}
+
+.search-reference {
+  white-space: nowrap;
+}
+
+.search-excerpt {
+  display: block;
+  margin-top: 4px;
+  overflow-wrap: anywhere;
+}
+
+.search mark {
+  color: inherit;
+  background: #ffe9a8;
 }
 
 .archive-track {

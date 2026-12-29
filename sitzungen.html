@@ -116,6 +116,63 @@
       Zurzeit ist hier keine Tagesordnung verfügbar.
     </p>
 
+    <!-- Füllt assets/js/search.js -->
+    <section
+      id="search"
+      class="agenda search"
+      aria-labelledby="searchTitle"
+      hidden
+    >
+      <h2 id="searchTitle" data-ui-text="search.title">
+        Tagesordnungen durchsuchen
+      </h2>
+      <p id="searchHint" data-ui-text="search.hint">
+        Findet Punkte, in denen alle Suchwörter vorkommen, auch als Wortteil.
+        Durchsucht werden nur die bisher eingepflegten Sitzungen.
+      </p>
+      <form id="searchForm" class="search-form" role="search">
+        <p class="search-field search-query">
+          <label for="searchQuery" data-ui-text="search.queryLabel">
+            Suchbegriff
+          </label>
+          <input
+            id="searchQuery"
+            name="suche"
+            type="search"
+            minlength="2"
+            maxlength="100"
+            autocomplete="off"
+            aria-describedby="searchHint"
+            required
+          >
+        </p>
+        <p class="search-field">
+          <label for="searchCommittee" data-ui-text="archive.filterLabel">
+            Gremium
+          </label>
+          <select id="searchCommittee" name="gremium"></select>
+        </p>
+        <p class="search-field">
+          <label for="searchYear" data-ui-text="search.yearLabel">Jahr</label>
+          <select id="searchYear" name="jahr"></select>
+        </p>
+        <button class="search-button" type="submit" data-ui-text="search.submit">
+          Suchen
+        </button>
+      </form>
+      <h3 id="searchStatus" class="search-status" tabindex="-1" hidden></h3>
+      <ul id="searchResults" class="archive-list" role="list"></ul>
+      <button
+        id="searchMore"
+        class="search-button"
+        type="button"
+        data-ui-text="search.more"
+        hidden
+      >
+        Weitere Treffer anzeigen
+      </button>
+    </section>
+
     <!-- Erscheint nur, wenn eine Tagesordnung geladen wurde -->
     <section
       id="agenda"
@@ -246,6 +303,10 @@
   ></script>
   <script
     src="assets/js/archive.js"
+    defer
+  ></script>
+  <script
+    src="assets/js/search.js"
     defer
   ></script>
   <script

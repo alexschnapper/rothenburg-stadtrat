@@ -90,8 +90,12 @@ function createAgendaTitle(item) {
   return title;
 }
 
+const agendaItemId = ({ number }) => `top-${number}`;
+
 function createAgendaItem(item) {
   const element = agendaElement("li", "agenda-item");
+
+  element.id = agendaItemId(item);
 
   if (item.number.includes(".")) {
     element.classList.add("agenda-subitem");
@@ -185,6 +189,28 @@ function updateAgendaState(agenda, calendar, now = new Date()) {
   setMeetingText("agendaTitle", title);
   setMeetingText("agendaNotice", notice);
   setMeetingText("agendaLink", link);
+}
+
+// "#top-5.1" öffnet einen Punkt und springt hin.
+function showAgendaTarget() {
+  const item = location.hash.startsWith("#top-")
+    ? document.getElementById(location.hash.slice(1))
+    : null;
+
+  if (!item) {
+    return;
+  }
+
+  const details = item.querySelector("details");
+
+  if (details) {
+    details.open = true;
+  } else {
+    item.tabIndex = -1;
+  }
+
+  (details?.querySelector("summary") ?? item).focus({ preventScroll: true });
+  item.scrollIntoView();
 }
 
 function setupAgenda(agenda, calendar) {

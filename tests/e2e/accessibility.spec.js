@@ -90,6 +90,12 @@ test.describe("Automatische Prüfung auf Barrieren", () => {
     await expectNoViolations(page);
   });
 
+  test("Suche mit Treffern", async ({ page }) => {
+    await page.goto("/sitzungen.html#suche=Zuschuss");
+    await expect(page.locator(".search-result")).toHaveCount(20);
+    await expectNoViolations(page);
+  });
+
   test("Seite zur Barrierefreiheit", async ({ page }) => {
     await page.goto("/barrierefreiheit.html");
     await expectNoViolations(page);

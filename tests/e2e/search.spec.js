@@ -1,0 +1,165 @@
+import { expect, test } from "@playwright/test";
+
+const agenda = (date, committee, items) => ({
+  meeting: { committee, date, time: "19:00", location: "Rathaus" },
+  exportedAt: date,
+  sourceUrl: null,
+  items: items.map(([title, background], index) => ({
+    number: String(index + 1),
+    title,
+    reference: background ? `VL-${index + 1}/${date.slice(0, 4)}` : null,
+    proposal: background
+      ? {
+          kind: "Beschlussvorlage",
+          department: "Kämmerei",
+          background: [background],
+          costs: [],
+          decision: []
+        }
+      : null
+  }))
+});
+
+const agendas = {
+  "2012-05-24": agenda("2012-05-24", "council", [
+    ["Kanalarbeiten", "Die Straße <b>Vorbach</b> wird saniert."],
+    ["Anfragen"]
+  ]),
+  "2026-09-28-bau": agenda("2026-09-28", "bau", [
+    ["Spielplatz", `${"Vorher steht viel Text. ".repeat(20)}Dann folgt der Kanal.`],
+    ["Weg", "Der Fußgängerweg wird breiter."]
+  ]),
+  "2026-11-26": agenda(
+    "2026-11-26",
+    "council",
+    Array.from({ length: 25 }, (_, index) => [`Zuschuss ${index + 1}`])
+  )
+};
+
+async function open(page, hash = "", failing = []) {
+  const requested = [];
+
+  await page.route("**/data/agendas/*.json", (route) => {
+    const id = route.request().url().match(/([^/]+)\.json/)[1];
+
+    if (id === "index") {
+      return route.fulfill({ json: Object.keys(agendas) });
+    }
+
+    requested.push(id);
+
+    return failing.includes(id)
+      ? route.fulfill({ status: 500 })
+      : route.fulfill({ json: agendas[id] });
+  });
+  await page.goto(`/sitzungen.html${hash}`);
+  await expect(page.locator("#search")).toBeVisible();
+
+  return requested;
+}
+
+async function search(page, query) {
+  await page.getByLabel("Suchbegriff").fill(query);
+  await page.getByRole("button", { name: "Suchen" }).click();
+}
+
+test.describe("Suche in Tagesordnungen", () => {
+  test("findet Punkte aus allen Sitzungen", async ({ page }) => {
+    const requested = await open(page);
+
+    // Erst die Suche lädt die übrigen Tagesordnungen.
+    expect(requested).toEqual(["2026-11-26"]);
+    await search(page, "kanal");
+
+    const status = page.locator("#searchStatus");
+    await expect(status).toHaveText("2 Treffer für „kanal“");
+    await expect(status).toBeFocused();
+    await expect(page).toHaveURL(/sitzungen\.html#suche=kanal$/);
+
+    const results = page.locator(".search-result");
+    await expect(results.nth(0)).toContainText("28. September 2026 Bauausschuss");
+    await expect(results.nth(0)).toContainText("… ");
+    await expect(results.nth(0).locator("mark")).toHaveText("Kanal");
+    await expect(results.nth(1).locator("a mark")).toHaveText("Kanal");
+  });
+
+  test("beachtet weder Umlaute noch Großschreibung", async ({ page }) => {
+    await open(page);
+    await search(page, "FUSSGANGER breiter");
+    await expect(page.locator(".search-result mark")).toHaveText([
+      "Fußgänger",
+      "breiter"
+    ]);
+
+    // Text aus den Daten bleibt Text.
+    await search(page, "strasse");
+    await expect(page.locator(".search-excerpt")).toContainText("<b>Vorbach</b>");
+  });
+
+  test("grenzt nach Gremium und Jahr ein", async ({ page }) => {
+    await open(page);
+    const form = page.locator("#searchForm");
+
+    await form.getByLabel("Gremium").selectOption("bau");
+    await search(page, "kanal");
+    await expect(page.locator(".search-result")).toHaveCount(1);
+
+    await form.getByLabel("Jahr").selectOption("2012");
+    await search(page, "kanal");
+    await expect(page.locator("#searchStatus")).toHaveText(
+      "Keine Treffer für „kanal“."
+    );
+  });
+
+  test("öffnet den gefundenen Punkt und führt zurück", async ({ page }) => {
+    await open(page);
+    await search(page, "vorbach");
+    await page.getByRole("link", { name: "Kanalarbeiten" }).click();
+
+    await expect(page).toHaveURL(/\?sitzung=2012-05-24#top-1$/);
+    await expect(page.locator("#top-1 details")).toHaveAttribute("open", "");
+    await expect(page.locator("#top-1 summary")).toBeFocused();
+    await expect(page.locator("#top-1")).toBeInViewport();
+
+    await page.goBack();
+    await expect(page.getByLabel("Suchbegriff")).toHaveValue("vorbach");
+    await expect(page.locator(".search-result")).toHaveCount(1);
+  });
+
+  test("zeigt viele Treffer schrittweise", async ({ page }) => {
+    await open(page, "#suche=zuschuss&jahr=2026&gremium=unbekannt");
+    const results = page.locator(".search-result");
+
+    await expect(page.locator("#searchStatus")).toHaveText(
+      "25 Treffer für „zuschuss“"
+    );
+    await expect(results).toHaveCount(20);
+    await page.getByRole("button", { name: "Weitere Treffer" }).click();
+    await expect(results).toHaveCount(25);
+    await expect(results.nth(20).locator("a")).toBeFocused();
+    await expect(page.locator("#searchMore")).toBeHidden();
+  });
+
+  test("weist auf fehlende Dateien hin", async ({ page }) => {
+    await open(page, "#suche=kanal", ["2012-05-24"]);
+
+    await expect(page.locator("#searchStatus")).toHaveText(
+      "1 Treffer für „kanal“ Nicht alle Tagesordnungen konnten geladen werden, " +
+      "es können Treffer fehlen."
+    );
+  });
+
+  test("passt auf schmale Bildschirme", async ({ page }) => {
+    await page.setViewportSize({ width: 320, height: 700 });
+    await open(page, `#suche=${"x".repeat(100)}`);
+    await expect(page.locator("#searchStatus")).toContainText("Keine Treffer");
+
+    expect(
+      await page.evaluate(
+        () =>
+          document.documentElement.scrollWidth -
+          document.documentElement.clientWidth
+      )
+    ).toBeLessThanOrEqual(0);
+  });
+});
