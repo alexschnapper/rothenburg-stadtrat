@@ -147,7 +147,7 @@ function agendaTexts(state, date) {
     notice: isPast
       ? uiText(
           "agenda.pastNotice",
-          "Die Beschlussvorschläge stammen aus der Zeit vor der Sitzung. Wie der Stadtrat entschieden hat, steht hier nicht."
+          "Die Beschlussvorschläge stammen von der Verwaltung. Wie der Stadtrat entschieden hat, steht hier nicht."
         )
       : uiText(
           "agenda.nextNotice",

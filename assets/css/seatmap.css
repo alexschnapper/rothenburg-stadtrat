@@ -1020,6 +1020,14 @@ dl div[hidden] {
   font-size: 0.875rem;
 }
 
+.archive .archive-incomplete {
+  margin-bottom: 12px;
+}
+
+.archive-progress .archive-older {
+  margin-top: 12px;
+}
+
 .archive-track {
   height: 12px;
   margin-top: 12px;

@@ -12,12 +12,22 @@ const past = (date, title = "Stadtrat") => ({
   agendaUrl: `https://ratsinfo.rothenburg.de/tops/?__=${date}`
 });
 
-async function open(page, path = "/sitzungen.html", calendar = null) {
+async function open(
+  page,
+  path = "/sitzungen.html",
+  calendar = null,
+  older = []
+) {
   const files = {
-    "agendas/index.json": ["2025-03-27", "2026-11-26"],
+    "agendas/index.json": [
+      ...older.map(({ date }) => date),
+      "2025-03-27",
+      "2026-11-26"
+    ],
     "agendas/2025-03-27.json": agenda("2025-03-27", "Alter Punkt"),
     "agendas/2026-11-26.json": agenda("2026-11-26", "Neuer Punkt"),
     "council-meetings.json": [
+      ...older,
       past("2025-02-27", "Stadtrat – Verabschiedung Haushalt"),
       past("2025-03-27"),
       past("2026-11-26")
@@ -120,6 +130,31 @@ test.describe("Vergangene Sitzungen", () => {
 
     await expect(page.locator("#agendaEmpty")).toBeVisible();
     await expect(page.locator("#agenda")).toBeHidden();
+  });
+
+  test("nennt Jahre ohne vollständige Terminliste", async ({ page }) => {
+    await page.route("**/data/agendas/2011-01-27.json", (route) =>
+      route.fulfill({
+        json: { ...agenda("2011-01-27", "Uralt"), sourceUrl: null }
+      })
+    );
+    await open(page, "/sitzungen.html?sitzung=2011-01-27", null, [
+      { date: "2011-01-27", title: "Stadtrat", agendaUrl: null, manual: true }
+    ]);
+
+    await expect(page.getByRole("tab", { name: "2011" })).toHaveText(
+      "2011 1 eingepflegt"
+    );
+    await expect(page.getByRole("tabpanel")).toContainText(
+      "Für 2011 liegt keine vollständige Terminliste vor."
+    );
+    await expect(page.locator("#agendaList")).toContainText("Uralt");
+    await expect(page.locator("#agendaSource")).toBeHidden();
+    // Ältere Sitzungen zählen nicht zur bekannten Gesamtzahl.
+    await expect(page.locator("#archiveSummary")).toContainText("2 von 4");
+    await expect(page.locator("#archiveOlder")).toContainText(
+      "eingepflegt: 1."
+    );
   });
 
   test("funktioniert ohne Kalender", async ({ page }) => {

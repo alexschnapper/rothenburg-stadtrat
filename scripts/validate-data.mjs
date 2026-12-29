@@ -78,11 +78,12 @@ const isDate = (value) => /^\d{4}-\d{2}-\d{2}$/.test(value ?? "");
 function validateCouncilMeetings(meetings) {
   const errors = [];
 
-  for (const { date, title, agendaUrl } of meetings) {
+  for (const { date, title, agendaUrl, manual } of meetings) {
     if (
       !isDate(date) ||
       !isText(title) ||
-      !(agendaUrl === null || agendaUrl?.startsWith?.("https://"))
+      !(agendaUrl === null || agendaUrl?.startsWith?.("https://")) ||
+      ![undefined, true].includes(manual)
     ) {
       errors.push(`council-meetings.json: ${date ?? "?"} ist unvollständig`);
     }
@@ -121,7 +122,8 @@ function validateAgenda(file, date, { meeting, exportedAt, sourceUrl, items }) {
   check(isString(meeting?.location), "meeting.location ist ungültig");
   check(isDate(exportedAt), "exportedAt ist ungültig");
   check(
-    isString(sourceUrl) && sourceUrl.startsWith("https://"),
+    sourceUrl === null ||
+      (isString(sourceUrl) && sourceUrl.startsWith("https://")),
     "sourceUrl ist ungültig"
   );
 

@@ -242,6 +242,10 @@ Die Datei ist versioniert, damit Termine erhalten bleiben, die im Kalender der
 Stadt später fehlen. `npm run update:past-meetings` ergänzt sie. Die Seite
 verbindet sie mit `pastCouncil`; bei gleichem Datum gilt der Kalender.
 
+`manual: true` steht bei Sitzungen vor Januar 2025, die nur durch einen Import
+bekannt sind. Für ihre Jahre fehlt eine vollständige Terminliste, deshalb nennt
+die Seite dort keine Gesamtzahl.
+
 ## agendas/
 
 `index.json` listet die Daten aller vorhandenen Tagesordnungen. Der Import

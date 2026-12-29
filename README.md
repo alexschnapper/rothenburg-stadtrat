@@ -208,19 +208,23 @@ Ratsinformationssystem automatische Abrufe dieser Seiten ablehnt:
    ```
 
 3. Die neue Datei in `data/agendas/` durchlesen. Das Skript meldet mögliche Anschriften. Private
-   Angaben lassen sich mit `--remove-address "Straße 1, 12345 Ort"` entfernen.
+   Angaben lassen sich mit `--remove-address "Straße 1, 12345 Ort"` und
+   `--remove-name "Vorname Nachname"` entfernen. Namen findet das Skript nicht selbst.
 
 Übernommen werden nur der öffentliche Teil und die Texte öffentlicher Vorlagen,
 keine Anlagen. Das PDF selbst gehört nicht ins Repository.
 
 **Vergangene Sitzungen nachtragen:** Der Import funktioniert genauso, die Adresse
 kann dabei entfallen. Jede Sitzung bekommt eine eigene Datei. Ein erneuter Import
-derselben Sitzung überschreibt sie, `--remove-address` muss dann wieder angegeben
-werden. `sitzungen.html` zeigt, welche Sitzungen eingepflegt sind und welche fehlen.
+derselben Sitzung überschreibt sie, `--remove-address` und `--remove-name` müssen
+dann wieder angegeben werden. `sitzungen.html` zeigt, welche Sitzungen eingepflegt sind und welche fehlen.
 
 `npm run update:past-meetings` übernimmt vergangene Termine aus dem Kalender der
 Stadt nach `data/council-meetings.json`. So bleiben sie erhalten, wenn die Stadt
 sie dort entfernt. Am besten bei jedem Import mit ausführen.
+
+Was beim Auslesen der PDFs zu beachten ist, steht in
+[docs/pdf-findings.md](docs/pdf-findings.md), dazu Tipps für leichter nutzbare PDFs.
 
 ### Haushalt importieren
 

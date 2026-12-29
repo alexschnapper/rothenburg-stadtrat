@@ -1,0 +1,72 @@
+# Erkenntnisse beim Auslesen der Sitzungspakete
+
+Stand: 29.12.2026. Grundlage sind 17 öffentliche Sitzungspakete des Stadtrats:
+13 aus den Jahren 2011 und 2012 und vier aus den Jahren 2025 und 2026.
+
+Die Notizen helfen beim nächsten Import. Der zweite Teil enthält Tipps, wie
+solche PDFs noch leichter nutzbar wären. Sie sind als Anregung gemeint, nicht als
+Kritik: Die Pakete sind öffentlich, zum größten Teil durchsuchbar und seit
+2011 so einheitlich, dass sie sich mit einem einzigen Skript lesen lassen.
+
+## Was beim Auslesen auffiel
+
+| Beobachtung | Folge | Lösung in `scripts/import-agenda.mjs` |
+|---|---|---|
+| Lange Wörter sind am Zeilenende getrennt, zum Teil mit unsichtbarem Trennstrich | Wörter wären zerrissen, etwa „Bun- desmittel“ | Trennungen werden wieder zusammengesetzt |
+| Tabellen enthalten keine Angaben zu Zeilen und Spalten | Zahlen geraten durcheinander | Hinweis „[Tabelle im Original]“ statt falscher Zahlen |
+| Die hochgestellte Ziffer bei „m²“ steht als eigene Zeile über dem Text | aus „1 m²“ wird „1 m“ und eine lose „2“ | Ziffer wird wieder eingesetzt |
+| Vorlagen heißen „exportiert“ oder „aktualisiert“ | Vorlagen wurden nicht erkannt | beide Wörter gelten |
+| Der Zusatz „1. Ergänzung“ steht in der rechten Spalte auf zwei Zeilen | „Ergänzung“ landete mitten im Titel | Zusatz kommt zur Vorlagennummer |
+| Eingerückte Aufzählungen und Datumsangaben sehen aus wie Punktnummern | „22.03.2026“ wurde ein Tagesordnungspunkt | Einrückung entscheidet |
+| Bei „1.1.1.Umwandlung“ fehlt der Abstand | Punkt und alle folgenden fielen weg | Abstand ist bei Unterpunkten nicht nötig |
+| „Anlagen:“ steht allein oder mit Text in derselben Zeile | Anlagen gerieten in den Titel | beide Formen gelten |
+| Manche Anlagen sind eingescannt, einzelne Seiten enthalten keinen Text | nicht oder nur fehlerhaft lesbar | Anlagen werden nicht übernommen |
+| Vorlagen enthalten vereinzelt Namen und Anschriften | sollen hier nicht erneut erscheinen | `--remove-name` und `--remove-address` |
+| Zwei Vorlagen stehen in der Tagesordnung, aber nicht im Paket | Punkt erscheint ohne Vorlage | bleibt so, das Original ist maßgeblich |
+
+**Vor dem Übernehmen prüfen**
+
+1. Sind alle Punktnummern lückenlos vorhanden?
+2. Hat jeder Punkt mit Vorlagennummer auch einen Text?
+3. Welche Absätze wurden als Tabelle ersetzt? Ein Beschluss darf nie dabei sein.
+4. Kommen Namen, Anschriften oder andere private Angaben vor? Die Warnung des
+   Skripts findet nur Anschriften mit Postleitzahl, keine Namen.
+
+**Technische Eigenschaften** (acht Pakete geprüft): PDF 1.7, Titel im Dokument
+gesetzt, seit 2012 mit Sprachangabe Deutsch. Keines enthält Strukturangaben
+(„Tags“) für Überschriften, Absätze und Tabellen.
+
+## Tipps für die Erstellung
+
+Vieles davon hilft vor allem Menschen, die mit Vorleseprogrammen, auf dem
+Smartphone oder mit der Suche arbeiten. Ob und wie sich die Punkte im
+Ratsinformationssystem einstellen lassen, ist uns nicht bekannt.
+
+**Kleine Schritte beim Schreiben der Vorlagen**
+
+- **Formatvorlagen für Überschriften nutzen,** zum Beispiel für „Sachverhalt“ und
+  „Beschlussvorschlag“, statt Text nur fett zu setzen.
+- **Tabellen als echte Tabellen anlegen,** mit Kopfzeile und ohne verbundene
+  Zellen. Mit Leerzeichen oder Tabulatoren ausgerichtete Spalten gehen verloren.
+- **„m²“ als Zeichen eingeben** statt einer hochgestellten 2.
+- **Das Wichtigste aus einer Tabelle zusätzlich in einem Satz nennen,** zum
+  Beispiel die Gesamtkosten.
+- **Private Anschriften weglassen,** wenn sie für die Entscheidung nicht nötig
+  sind. Oft reicht „der Eigentümer des Anwesens“.
+
+**Beim Erzeugen der PDF-Datei**
+
+- **Strukturangaben mit ausgeben.** In Word heißt die Option beim Speichern als
+  PDF „Dokumentstrukturtags für Barrierefreiheit“. Werden Dateien danach
+  zusammengefügt, sollten die Tags erhalten bleiben. Der passende Standard ist
+  PDF/UA.
+- **Lesezeichen je Tagesordnungspunkt setzen.** Das hilft besonders bei Paketen
+  mit mehreren Hundert Seiten.
+- **Anlagen möglichst digital übernehmen** statt ausgedruckt und eingescannt.
+  Bei Scans hilft eine Texterkennung.
+
+**Als Ergänzung zum PDF**
+
+- **Tagesordnung zusätzlich als Daten anbieten,** etwa als CSV oder JSON oder über
+  die Schnittstelle [OParl](https://oparl.org/) für Ratsinformationssysteme. Der
+  Kalender der Stadt ist bereits als iCal-Datei abrufbar und funktioniert sehr gut.

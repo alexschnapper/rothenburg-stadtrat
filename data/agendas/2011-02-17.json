@@ -1,0 +1,116 @@
+{
+  "meeting": {
+    "date": "2011-02-17",
+    "time": "19:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2011-02-10",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Haushaltsberatung Teil 1",
+      "reference": "BV-1/2011",
+      "proposal": {
+        "kind": "Beratungsvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "1. Mündlicher Bericht.",
+          "2. Beratungsfolge:",
+          "a) 1. Fortschreibung zum Haushaltsentwurf vom 20.01.2011 b) Verwaltungshaushalt (graue Seiten S. 56 bis S. 230) c) Bauhaushalt (rosa Seiten S. 55 bis S. 64) d) Zuschüsse und Mietwerte (blaue Seiten S. 5 bis S. 13)."
+        ],
+        "costs": [],
+        "decision": []
+      }
+    },
+    {
+      "number": "2",
+      "title": "Ausgliederung der städtischen Liegenschaften",
+      "reference": "MI-4/2011",
+      "proposal": {
+        "kind": "Mitteilungsvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "In der Sitzung des Stadtrates am 19.07.2010 haben Frau Dr. Schrallhammer und Herr Pötzinger vom Verband bayerischer Wohnungsunternehmen e.V. Handlungsszenarien für die künftige Organisation der städtischen Liegenschaften vorgestellt.",
+          "Dabei wurde auch deutlich, dass es notwendig wäre, hinsichtlich der Grunderwerbssteuerproblematik bei der Übertragung der städtischen Liegenschaften, vom zuständigen Finanzamt eine rechtsverbindliche Auskunft nach § 89 der Abgabenordnung einzuholen. Hierfür würden Kosten zwischen 6.000 bis 8.000 EUR anfallen, je nachdem wie hoch der Gegenstandswert vom Finanzamt festgesetzt wird.",
+          "Ein weiteres Problem bei einer Ausgliederung wäre die genaue Erfassung und Bewertung der städtischen Liegenschaften sowie der zuzuordnenden Vermögensgegenstände und Schulden. Diese bewertungsrelevanten Daten sind wichtig für die Erstellung der Eröffnungsbilanz. Da solche Daten in der kameralen Buchführung nicht vorhanden sind, müssten diese aufwändig erhoben werden. Dies ist mit der derzeitigen Stellenbesetzung in der Stadtkämmerei nicht möglich. Somit müsste diese Aufgabe extern vergeben werden. Die Kosten hierfür dürften sich zwischen 50-70 Tsd. EUR belaufen.",
+          "Die Verwaltung wird daher die Ausgliederung der städtischen Liegenschaften vorerst zurückstellen."
+        ],
+        "costs": [],
+        "decision": []
+      }
+    },
+    {
+      "number": "3",
+      "title": "Außenbewirtschaftung Hofbronnengasse 4",
+      "reference": "VL-38/2011",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Einwohnermelde- und Ordnungsamt",
+        "background": [
+          "Ein Hotel in der Hofbronnengasse 9 beantragte im Jahr 2010 eine Außenbewirtschaftung mit 2 Tischen und 4 Stühlen auf einer Fläche von 5 m². Diese Bestuhlung soll nun vom 01.05. bis zum 30.09. erweitert werden auf die gegenüber liegende Seite vor das sich dort befindliche Gästehaus. Auf einer Fläche von 12 m² sollen 4 Tische und 16 Stühle aufgestellt werden. Ein Parkplatz würde entfallen. Das Gästehaus selbst ist nicht als Gaststätte konzessioniert."
+        ],
+        "costs": [
+          "ca. 250 Euro"
+        ],
+        "decision": [
+          "Die Außenbestuhlung wird auf der beantragten Fläche vor dem Gästehaus in der Hofbronnengasse 4 erlaubt."
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Ländliche Entwicklung in Dorf und Flur, Verfahren Leuzenbronn - Ausbau Dorfstraße mit Dorfplatz, Bettenfelder Straße",
+      "reference": "VL-34/2011",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Technik",
+        "background": [
+          "Im Rahmen des o.g. Programms sind für 2011 der weitere Ausbau der Dorfstraße mit Dorfplatz sowie der Bettenfelder Straße vorgesehen. Für die Durchführung ist der Abschluss einer Vereinbarung notwendig."
+        ],
+        "costs": [
+          "Baukosten EUR 374.000,--; Anteil der Stadt Rothenburg ob der Tauber EUR 201.960,-- zuzüglich anteilige Planungs- und Baukosten EUR 23.225,-- Gesamtanteil der Stadt Rothenburg ob der Tauber EUR 225.185,-- Mittel sind im Haushalt 2011 bei HhSt. 1.6150.9510 in Höhe von EUR 200.000,-- eingeplant bzw. werden aus einem Haushaltsrest aus 2010 abgedeckt."
+        ],
+        "decision": [
+          "Der Vereinbarung mit der Teilnehmergemeinschaft Leuzenbronn und dem Amt für Ländliche Entwicklung Mittelfranken über den Ausbau der Dorfstraße mit Dorfplatz und dem Ausbau der Bettenfelder Straße wird zugestimmt."
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "title": "Zuschussantrag des Reichsstadt-Gymnasiums für den Gegenbesuch der polnischen Schüler",
+      "reference": "VL-36/2011",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Rothenburg Tourismus Service",
+        "background": [
+          "In der Zeit vom 02. Mai bis 06. Mai 2011 erwarten wir eine Schülergruppe aus der Stadt Czerwiensk- Die Reise wird von Frau [Name im Original] vom Reichsstadt-Gymnasium Rothenburg organisiert. Für die Gestaltung des Aufenthaltsprogramms beantragt Frau [Name im Original] einen Zuschuss von 200,-- €. Weiterhin bittet sie um die Übernahme der Übernachtungskosten für 4 Personen."
+        ],
+        "costs": [
+          "400,-- € gebucht auf Konto Städtepartnerschaften"
+        ],
+        "decision": [
+          "Frau [Name im Original] erhält für die Durchführung des Schüleraustausches einen Betrag in Höhe von 400,-- €. Damit sind auch die Übernachtungskosten abgegolten. Wir kommen in diesem Falle Frau [Name im Original] entgegen, da bei den anderen Schüleraustauschprogrammen keine Übernachtungskosten übernommen werden."
+        ]
+      }
+    },
+    {
+      "number": "6",
+      "title": "Vergaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "7",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "8",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

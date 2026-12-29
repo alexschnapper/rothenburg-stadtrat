@@ -46,7 +46,7 @@
     "datedLink": "Tagesordnung vom {date} lesen",
     "pastLink": "Tagesordnung der letzten Sitzung lesen",
     "nextLink": "Tagesordnung hier lesen",
-    "pastNotice": "Die Beschlussvorschläge stammen aus der Zeit vor der Sitzung. Wie der Stadtrat entschieden hat, steht hier nicht.",
+    "pastNotice": "Die Beschlussvorschläge stammen von der Verwaltung. Wie der Stadtrat entschieden hat, steht hier nicht.",
     "nextNotice": "Die Beschlussvorschläge stammen von der Verwaltung. Der Stadtrat kann anders entscheiden.",
     "decisionLabel": "Beschlussvorschlag der Verwaltung",
     "costsLabel": "Finanzielle Auswirkungen",
@@ -60,6 +60,9 @@
     "notice": "Diese Seite zeigt nur Tagesordnungen, die bisher übernommen wurden. Die Termine stammen aus dem Kalender der Stadt.",
     "progressTitle": "Stand der Tagesordnungen",
     "year": "{count} von {total}",
+    "yearIncomplete": "{count} eingepflegt",
+    "incomplete": "Für {year} liegt keine vollständige Terminliste vor. Weitere Sitzungen können fehlen.",
+    "older": "Dazu kommen ältere Sitzungen ohne vollständige Terminliste, eingepflegt: {count}.",
     "available": "Tagesordnung eingepflegt",
     "missing": "Noch nicht eingepflegt",
     "original": "Original ansehen"

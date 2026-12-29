@@ -1,0 +1,194 @@
+{
+  "meeting": {
+    "date": "2011-02-24",
+    "time": "19:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2011-02-17",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Haushaltsberatung Teil 2",
+      "reference": "BV-2/2011",
+      "proposal": {
+        "kind": "Beratungsvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Beratungsfolge:",
+          "a) Beantwortung der Anfragen aus der letzten Sitzung; b) 2. Fortschreibung zum Haushaltsentwurf vom 20.01.2011; c) Vermögensplan der Stadt (graue Seiten S. 234 bis S. 391); d) Stellenplan; e) Einzelanträge; f) Verwaltungs- und Vermögenshaushalt der Hospitalstiftung z.Hl. Geist (graue Seiten S.26 bis S. 69); g) Verwaltungs- und Vermögenshaushalte der sonstigen rechtlich selbständigen Stiftungen (weiße Seiten ab S. 84 bis S. 89).",
+          "zu a) mündlicher Sachvortrag;",
+          "zu b) siehe Anlage;",
+          "zu c) siehe Haushaltsplanentwurf vom 20.01.2011;",
+          "zu d) siehe Stellenplanentwurf (lavendelfarbene Seiten S.66 bis S. 74);",
+          "zu e) Folgende Einzelanträge liegen vor:",
+          "1) Stadtratsfraktion der SPD: Es liegt kein schriftlicher Antrag vor.",
+          "2) Stadtratsfraktion der CSU: siehe Anlage.",
+          "3) Stadtratsfraktion der UR: Keine Wünsche.",
+          "4) Bündnis 90/Die Grünen: Es liegt kein schriftlicher Antrag vor.",
+          "5) Blaues Kreuz Ortsverein Rothenburg o.d.T. e.V.: auf Gewährung eines Zuschusses für Prävention und Suchthilfe im Jahr 2011 in Höhe von 1.000 EUR. Bei der HhSt. 0.5400.7096 sind im Haushaltsentwurf wie im vergangenen Haushaltsjahr 1.000 EUR eingeplant.",
+          "6) Rothenburger Projektschmiede e.V.: a) auf Gewährung eines Zuschusses von 5.000 EUR (wie in den vergangenen Jahren) zu den Personalkosten. Im Haushaltsentwurf sind bei der HhSt. 0.4987.7885 hierfür 5.000 EUR eingeplant. b) auf Gewährung eines Zuschusses für die Neugestaltung des vorderen Einkaufsbereiches. Die Höhe des Zuschusses ist nicht angegeben, da noch keine Kosten bekannt sind. Haushaltsmittel sind im Haushaltsentwurf nicht vorgesehen.",
+          "Neben dem Zuschuss zu a) erhält die Projektschmiede einen weiteren Zuschuss in Form einer Mietwertverrechnung für das Gebäude Schlachthof in Höhe von 9.200 EUR (siehe HhSt. 0.4987.7090).",
+          "7) KMD Knörr für die Evang.-Luth. Kirchengemeinde St. Jakob: auf Gewährung von Zuschüssen für a) Kirchenmusikalische Veranstaltungen in Höhe von 4.500 EUR (wie 2010); im Haushaltsentwurf sind bei der HhSt. 0.3320.7090 hierfür 4.500 EUR eingeplant. b) ein Konzert in Zusammenarbeit mit dem RTS in Höhe von 2.000 EUR (wie Vorjahre); im Haushaltsentwurf sind bei der HhSt. 0.3320.7170 hierfür 2.000 EUR eingeplant. c) Orgelmusik im Rahmen des Wintermärchenprogramms in Höhe von 600 EUR (wie Vorjahre); im Haushaltsentwurf sind hierfür bei der HhSt. 0.7901.6317 Mittel eingeplant. d) Adventschoräle an der Rathausaltane im Rahmen des Wintermärchenprogramms in Höhe von 300 EUR; im Haushaltsentwurf sind hierfür bei der HhSt. 0.7901.6317 Mittel eingeplant.",
+          "8) Verkehrsverein Rothenburg o.d.T. e.V.: auf Gewährung eines Zuschusses in Höhe von 2.500 EUR zur Erfüllung ihrer satzungsgemäßen Aufgaben in Zusammenarbeit mit der Stadt; im Haushaltsplanentwurf ist hierfür bei der HhSt. 0.7901.7099 ein Ansatz von 2.500 EUR eingeplant.",
+          "9) Kulturforum Rothenburg e.V.: a) auf Gewährung eines Zuschusses für die allgemeine Kulturarbeit des Vereins ich Höhe von 3.000 EUR (wie Vorjahre); im Haushaltsplanentwurf ist hierfür bei der HhSt. 0.3000.7090 ein Ansatz von 3.000 EUR eingeplant. b) auf Ausgleich eines möglichen Defizits beim Topplertheater in der Spielsaison 2011. Im Haushaltsplanentwurf ist hierfür bei der HhSt. 0.3310.7090 ein Ansatz von 40.000 EUR eingeplant.",
+          "Das Kulturforum bzw. das Topplertheater erhalten außerdem weitere Zuschüsse in Form von Mietwertverrechnung in Höhe von 3.000 EUR (HhSt. 0.3310.5300) und für die Mitnutzung des Reichsstadtmuseums in Höhe von 2.000 EUR (HhSt. 0.3310.6799).",
+          "10) Aktionsgemeinschaft \"Liebenswertes Rothenburg o.d.T. e.V.\": auf Gewährung eines Zuschusses von 6.200 EUR (wie Vorjahre) für die im Jahr 2011 vorgesehenen Aktionen; im Haushaltsplanentwurf ist hierfür bei der HhSt. 0.7911.7099 ein Ansatz von 6.200 EUR eingeplant.",
+          "11) EJSA Rothenburg gGmbH: auf Gewährung eines Zuschusses von 14.000 EUR für die Weiterführung präventiver Maßnahmen der Jugendsozialarbeit (insbesondere Fortführung des Ausbildungscoachings); im Haushaltsplanentwurf ist hierfür bei der HhSt. 0.4987.7888 ein Ansatz von 14.000 EUR eingeplant.",
+          "12) Evang.-Luth. Pfarramt St. Jakob: auf Gewährung von Zuschüssen für a) bauliche Änderungen im Kindergarten Alter Stadtgraben mit voraussichtlichen Gesamtkosten von ca. 64.600 EUR; b) Umsetzung von Brandschutzmaßnahmen im Kindergarten Heckenacker mit voraussichtlichen Kosten von 28.700 EUR; Haushaltsmittel hierfür sind im vorliegenden Haushaltsplanentwurf nicht eingeplant.",
+          "13) Kunst und Kultur Korn: auf Gewährung eines Zuschusses für die Veranstaltungsreihe Kunst Kultur Korn in Höhe von 10.000 EUR; für das HJ 2010 hat der Stadtrat im Rahmen der damaligen Beratungen den Zuschuss von 2.556,46 EUR auf 5.000 EUR erhöht. Im Haushaltsplanentwurf ist bei der HhST. 0.3320.7170 ein Ansatz von 5.000 EUR eingeplant.",
+          "14) Kath. Pfarramt St. Johannis: auf Gewährung eines Zuschusses zur a) Sanierung des Kindergarten St. Josef, Rosengasse; Gesamtkosten ca. ? EUR (waren bei Versand der Tagesordnung noch nicht bekannt); b) Beseitigung von Schäden im Dachbereich bzw. Zaunsanierungsarbeiten im Kindergarten St. Johannis, Erlbacher Straße, mit Kosten in Höhe von ca. 50.000 EUR. Haushaltsmittel sind im vorliegenden Haushaltsplanentwurf noch nicht eingeplant.",
+          "15) Diakonisches Werk des Evang.-Luth. Dekanatsbezirks Rothenburg e.V.: auf Gewährung eines Barzuschusses für die Rothenburger Tafel in Höhe von ?? EUR. Im Jahr 2010 wurde ein Fahrtkostenzuschuss in Höhe von 1.000 EUR und ein Zuschuss für die Gebühr von 2 Mülltonnen in Höhe von 336 EUR gewährt. Im Haushaltsplanentwurf ist bei der HhSt. 0.4987.7889 ein Ansatz von 1.336 EUR eingeplant."
+        ],
+        "costs": [],
+        "decision": []
+      }
+    },
+    {
+      "number": "1.1",
+      "title": "Stellenplanänderungen 2011",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "1.1.1",
+      "title": "Umwandlung des eigenständigen Rechnungsprüfungsamtes in eine Controllingstelle (siehe BV-3/2011) - Verschiebung einer 0,5-Planstelle A 13 im Stellenplan Beamte von UA 0100 in den UA 0202 mit Reduzierung auf A 11",
+      "reference": "VL-48/2011",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Personalamt",
+        "background": [
+          "Der bisherige Leiter des Rechnungsprüfungsamtes wurde zum 01.11.2010 in den Ruhestand versetzt. Seit dieser Zeit ist die RPA-Leiterstelle vakant.",
+          "Nach Art. 104 Abs. 1 GO sind wir nicht verpflichtet ein eigenständiges Rechnungsprüfungsamt zu unterhalten, sondern dies kann eingerichtet werden, soweit hierfür ein Bedürfnis besteht und die Kosten im angemessenen Verhältnis zum Umfang der Verwaltung stehen.",
+          "Wie aus der in Anlage beigefügten Umfrage ersichtlich, gibt es in Bayern keine Große Kreisstadt in unserer Größenordnung, die ein eigenes RPA unterhält. Inzwischen haben auch bereits einige erheblich einwohnerstärkere Städte ihr eigenständiges RPA aufgelöst. Zudem haben bereits viele Städte Controlling in ihren Verwaltungsablauf integriert (z. B. Landsberg/Lech, Lindau, Königsbrunn).",
+          "Deshalb wird im Stellenplan 2011 vorgeschlagen, das eigenständige RPA aufzulösen und dafür eine Controllingstelle einzurichten. Die 0,5-Planstelle nach Besoldungsgruppe A 13 des/r RPA-Leiters/in wurde deshalb von UA 0100 Beamte nach UA 0202 verschoben und auf A 11 reduziert.",
+          "Während das RPA überwiegend die Prüfungen im Nachhinein vorgenommen hat und somit der Einfluss auf den laufenden Dienstbetrieb sehr eingeschränkt war, wäre die Controllingstelle in den Dienstablauf integriert und könnte die Fachabteilungen permanent unterstützen und auch verwaltungsübergreifend Entscheidungsgrundlagen erarbeiten. Die Controllingstelle sollte weiterhin Ansprechpartner für den RPA-Ausschussvorsitzenden sein und entsprechende Daten und Auswertungen zuliefern. Zudem soll dem Rechnungsprüfungssauschuss bzw. dessen Vorsitzenden auch künftig die Möglichkeit eingeräumt werden, den Controller/in mit Einzelfallprüfungen zu beauftragen.",
+          "Wie im Rahmen der Haushaltsvorbesprechung mit den Fraktionsvorsitzenden und Bürgermeistern am 20.12.2010 vereinbart, fand hierüber eine Vorberatung in der Sitzung des Hauptausschusses am 03.02.2011 statt.",
+          "Der Rechnungsprüfungsausschuss hat sich in seiner Sitzung am 08.02.2011 ebenfalls mit diesem Thema beschäftigt und mehrheitlich folgenden Empfehlungsbeschluss getroffen:",
+          "„Der Rechnungsprüfungsausschuss empfiehlt dem Stadtrat folgenden Beschluss zu fassen: Das Rechnungsprüfungsamt wird beibehalten. Die Stelle wird nach dem Stellenplan 2010 ausgeschrieben. Der Stellenplan 2011 wird abgeändert. Die Stellenausschreibung erfolgt mit dem Schwerpunkt „betriebswirtschaftliche Ausrichtung“.",
+          "Die Verwaltung bleibt allerdings weiterhin bei ihrem Vorschlag, das RPA in eine Controllingstelle umzuwandeln, somit dem Beschluss des Rechnungsprüfungsausschusses nicht zu folgen und die beabsichtigte Stellenplanänderung vorzunehmen."
+        ],
+        "costs": [
+          "Jährliche Einsparung ca. 10.000 € (A 13 – A 11)"
+        ],
+        "decision": [
+          "Das eigenständige Rechnungsprüfungsamt wird in eine Controllingsstelle umgewandelt. Deshalb wird im Stellenplan Beamte 2011 eine 0,5-Planstelle A 13 von UA 0100 nach UA 0202 verschoben und dabei auf A 11 reduziert."
+        ]
+      }
+    },
+    {
+      "number": "1.1.2",
+      "title": "Erhöhung der Arbeitszeit einer Planstelle EG 9 TVöD Beschäftigte im UA 3330 von bisher 9 auf 16 Unterrichtsstunden",
+      "reference": "VL-49/2011",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Personalamt",
+        "background": [
+          "Die Planstelle des Leiters der Musikschule ist derzeit im UA 3330 des Stellenplanes Beschäftigte mit 9 zu leistenden Unterrichtsstunden in EG 9 TVöD enthalten. Daneben erhält das Stadt- und Jugendblasorchester e. V. einen Zuschuss i. H. v. monatlich 700,- € zweckgebunden für Orchesterproben und Ensemblestunden. Diese Regelung findet allerdings erst seit 01.08.2008 Anwendung und wurde auf Wunsch des Stelleninhabers, der dies aus persönlichen Gründen beantragt hatte (siehe VL-252/2008), vom Stadtrat am 24.07.2008 beschlossen. Bis dahin war der Musikschulleiter für beide Bereiche mit insgesamt 16 zu leistenden Unterrichtsstunden beschäftigt.",
+          "Um bei der Suche eines geeigneten Nachfolgers attraktivere Rahmenbedingungen anbieten zu können, wurde die Stelle (wie früher) mit 16 Unterrichtsstunden ausgeschrieben, was auch zu einer ansehnlichen Resonanz geführt hat. Um den Nachfolger/in entsprechend einstellen zu können, wird die Erhöhung der wöchentlichen Unterrichtsstunden von 9 auf 16 vorgeschlagen."
+        ],
+        "costs": [
+          "Kostenneutral, da der bisherige Zuschuss an das Stadt- und Jugendblasorchester e. V. nicht mehr ausbezahlt würde, sondern als interne Verrechnung die Mehrkosten im Bereich Musikschule ausgleichen könnte."
+        ],
+        "decision": [
+          "Die Arbeitszeit einer Planstelle EG 9 TVöD Beschäftigte im UA 3330 (Musikschulleiter/in) wird von bisher 9 auf 16 Unterrichtsstunden erhöht."
+        ]
+      }
+    },
+    {
+      "number": "2",
+      "title": "Bauleitplanung; 1. Aufstellungsbeschluss zur Änderung des Bebauungsplans X - Gewerbegebiet Ost 2. Durchführung der öffentlichen Auslegung und der Beteiligung der Behörden und sonstigen Träger öffentlicher Belange",
+      "reference": "VL-429/2010 1. Ergänzung",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Verwaltung",
+        "background": [
+          "Es ist vorgesehen, die textlichen Festsetzungen des Bebauungsplans X – Gewerbegebiet Ost zu ändern, um die Entwicklung des produzierenden Gewerbes in Rothenburg ob der Tauber zu stärken. Außerdem ist die Änderung zur Umsetzung des am 16.12.2010 vom Stadtrat beschlossenen Spielhallenrahmenplans nötig. Der gesamte Plan soll unter Berücksichtigung der Tektur 1 neu gezeichnet werden und erhält nunmehr die Bezeichnung „Bebauungsplan X – Gewerbegebiet Ost – Tektur 2“. Die Straßenführung und die Baugrenzen sollen den tatsächlichen Gegebenheiten angepasst werden.",
+          "Der Geltungsbereich des Bebauungsplans X – Gewerbegebiet Ost ergibt sich aus dem Lageplan M 1:1000 und wird durch die Änderung des Bebauungsplans nicht berührt.",
+          "Die Gründe zur Änderung des Bebauungsplans sind zum Zeitpunkt des Aufstellungsbeschlusses folgende: Der Bebauungsplan ist in der jetzigen Fassung seit dem 06.02.2006 rechtskräftig. In § 2 Nr. 1 der textlichen Festsetzungen ist bestimmt, dass der Geltungsbereich ein Gewerbegebiet gem. § 8 BauNVO ist. Somit sind Gewerbebetriebe aller Art zulässig; ausgenommen werden nur Einzelhandelsbetriebe für Versorgungsgüter des täglichen Bedarfs. Dadurch kann es in dem Planbereich zu städtebaulich derzeit nicht mehr erwünschten Entwicklungen kommen. Wie bereits bei anderen Bebauungsplänen der Stadt Rothenburg ob der Tauber soll deswegen eine gewisse Einschränkung erfolgen, wobei der Grundsatz des § 8 BauNVO, dass Gewerbegebiete vorwiegend der Unterbringung von nicht erheblich belästigenden Gewerbebetrieben dienen, gewahrt bleibt. Im Übrigen waren bereits bisher Spielhallen im Geltungsbereich des Bebauungsplans X – Gewerbegebiet Ost nicht vorgesehen. Es wird jetzt lediglich auf Grund der erhöhten Nachfrage nach Standorten für nötig gehalten, eine klare Regelung zu treffen.",
+          "Im Umgriff des Gewerbegebietes Ost bestehen bereits mehrere faktische Mischgebiete, in denen die hier ausgeschlossenen Nutzungen größtenteils zulässig sind. Um die klare Abgrenzung der Gebiete zu erhalten und negative Konzentrationswirkungen zu vermeiden, soll sichergestellt werden, dass das Gewerbegebiet Ost auch künftig vorwiegend dem produzierenden und verarbeitenden Gewerbe dient. Auf Grund der Nutzungsstruktur der bestehenden Betriebe und der verkehrlichen Situation ist der Planbereich gut zur Ansiedlung weiterer Betriebe des produzierenden Gewerbes geeignet. Die Ansiedlung von Betrieben, die hohen Ziel- und Quellverkehr hervorrufen (wie z.B. Einzelhandelsbetriebe), erscheint hier weniger sinnvoll.",
+          "Außerdem sollen Nutzungen mit hohem Konfliktpotenzial aus städtebaulichen Gründen nicht zulässig sein. Auf die Ausführungen im Spielhallenrahmenplan wird insoweit verwiesen.",
+          "Der Bebauungsplan X – Gewerbegebiet Ost ist daher entsprechend zu ändern; die Grundzüge der Planung werden nicht berührt. Deswegen kommt das vereinfachte Verfahren (§ 13 BauGB) zur Anwendung. Von der frühzeitigen Unterrichtung und Erörterung nach § 3 Abs. 1 und § 4 Abs. 1 BauGB wird abgesehen (vgl. § 13 Abs. 2 Satz 1 Nr. 1 BauGB). Er wird nunmehr als Bebauungsplan X – Gewerbegebiet Ost – Tektur 2 bezeichnet. Die textlichen Festsetzungen über die Art der baulichen Nutzung in § 2 Nr. 1 erhalten folgende Fassung:",
+          "a) Zulässig sind folgende Nutzungen: − Gewerbebetriebe aller Art, ausgenommen § 2 Nr. 1 Buchstabe c) − Geschäfts-, Büro- und Verwaltungsgebäude − Anlagen für sportliche Zwecke − Anlagen für kirchliche, kulturelle, soziale und gesundheitliche Zwecke",
+          "b) Ausnahmsweise können folgende Nutzungen zugelassen werden: − Wohnungen für Aufsichts- und Bereitschaftspersonen sowie für Betriebsinhaber und Betriebsleiter, die dem Gewerbebetrieb zugeordnet und ihm gegenüber in Grundfläche und Baumasse untergeordnet sind",
+          "c) Unzulässig sind folgende Nutzungen: − Schank- und Speisewirtschaften − Vergnügungsstätten − Bordelle und bordellartige Betriebe − Einzelhandelsbetriebe für folgende Warensortimente: Nahrungs- und Genussmittel, Textilien, Schuh- und Lederwaren, Haushaltswaren − Videotheken − Betriebe des Beherbergungsgewerbes − Tankstellen",
+          "Als nächster Schritt ist die öffentliche Auslegung (§ 3 Abs. 2 BauGB) sowie die Beteiligung der Behörden und sonstigen Träger öffentlicher Belange (§ 4 Abs. 2 BauGB) durchzuführen."
+        ],
+        "costs": [],
+        "decision": [
+          "1. Die textlichen Festsetzungen des Bebauungsplans X – Gewerbegebiet Ost sind entsprechend der Verwaltungsvorlage zu ändern. 2. Die öffentliche Auslegung und die Beteiligung der Behörden und sonstigen Träger öffentlicher Belange ist durchzuführen."
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "title": "Gemeinde Gebsattel, Aufstellung des Bebauungsplans Gewerbegebiet Nordost, Beteiligung der Stadt am Verfahren - Bezug VL 411/2010",
+      "reference": "VL-31/2011",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Verwaltung",
+        "background": [
+          "Für die Ausweisung des Gewerbegebietes Nordost wird die öffentliche Auslegung durchgeführt. Die Versorgung des Plangebietes mit Strom und Wasser sowie die Entsorgung sollen über das Gemeindegebiet der Stadt Rothenburg ob der Tauber erfolgen. Mit der Gemeinde Gebsattel ist daher noch eine entsprechende Zweckvereinbarung zu schließen, welche im Stadtrat beraten und beschlossen werden muss. Aus städteplanerischer Sicht bestehen keine Bedenken gegen die Ausweisung des Plangebietes."
+        ],
+        "costs": [],
+        "decision": [
+          "Hinsichtlich der Ausweisung des Gewerbegebietes Nordost bestehen seitens der Stadt Rothenburg ob der Tauber keine Bedenken. Die Stadt Rothenburg ob der Tauber erklärt ihre grundsätzliche Bereitschaft, die dazu notwendige Zweckvereinbarung mit der Gemeinde Gebsattel abzuschließen. Die Details hierzu sind noch gesondert zu beraten und zu beschließen."
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Resolution zur Neuordnung des Kreislaufwirtschafts- und Abfallrechts",
+      "reference": "VL-53/2011",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "I/1b Vorzimmer OB und RR",
+        "background": [
+          "Die Bundesregierung setzt derzeit die EU-Abfallrahmenrichtlinie in nationales Recht um. Der Bayerische Städtetag hat bereits mehrfach davor gewarnt, die Entsorgung des Abfalls der privaten Haushalte weiter zu liberalisieren. Der Bayerische Städtetag hat seine Mitglieder mit Schreiben vom 28.12.2010 (Anlage) aufgerufen, sich einer Resolution zur Neuordnung des Kreislaufwirtschafts- und Abfallrechts anzuschließen. Im Kern geht es darum, zu vermeiden, dass die Kommunen im Bereich der Abfallentsorgung auf eine Art Lückenbüßerfunktion zurückgedrängt werden. Der bisherige Referentenentwurf sieht eine Stärkung der gewerblichen Sammlung und somit der privatwirtschaftlichen Tätigkeit vor, mit der Folge, dass bei den Kommunen die Entsorgung unrentabler Abfallsorten verbleibt.",
+          "Neben nachteiligen ökologischen Folgen hätte eine fortschreitende Liberalisierung des Abfallrechts zudem einen Anstieg der Entsorgungsgebühren zu Lasten der Bürger zur Folge.",
+          "Die Verwaltung empfiehlt daher, beiliegende Resolution zur Neuordnung des Kreislaufwirtschafts- und Abfallrechts zu verabschieden."
+        ],
+        "costs": [
+          "Keine"
+        ],
+        "decision": [
+          "Anliegende Resolution zur Neuordnung des Kreislaufwirtschafts- und Abfallrechts wird beschlossen."
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "title": "Bewerbung um die Anerkennung als UNESCO-Welterbe",
+      "reference": "VL-54/2011",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "I/1b Vorzimmer OB und RR",
+        "background": [
+          "Die Bemühungen zur Anerkennung der Stadt als UNESCO-Welterbe gehen bis in das Jahr 1997 zurück. Im November des Jahres hatte seinerzeit der Stadtrat sein Einverständnis erklärt, diese Angelegenheit zu verfolgen. Da bereits kurz zuvor die neue Tentativliste (Vorschlagsliste) abgeschlossen wurde, war dieses Bemühen erfolglos.",
+          "Mit Schreiben vom 21.10.2010 teilte das Bayer. Staatsministerium für Wissenschaft, Forschung und Kunst mit, dass die Tentativliste von 1998 in diesem Jahrzehnt abgearbeitet sein wird und im Anschluss daran eine neue deutsche Vorschlagsliste von der Kultusministerkonferenz beschlossen werden soll. Hierzu hat die Kultusministerkonferenz festgelegt, dass jedes Bundesland bis Herbst 2012 zwei Vorschläge aus dem Bereich Kulturerbe vorlegen kann. Zur Vorbereitung der bayerischen Vorschlagsliste wird deshalb ein offenes bayernweites Interessenbekundungsverfahren durchgeführt. Bei Interesse an der Teilnahme wird gebeten, bis zum 01.03.2011 entsprechende Vorschläge einzureichen. Die eingehenden Vorschläge werden durch eine vom Staatsministerium eingerichtete Expertenkommission ausschließlich anhand festgelegter Kriterien und der Erfolgsaussichten bei der Antragstellung an die UNESCO bewertet und in einer Vorschlagsliste zusammengestellt, die den Anforderungen der Kultusministerkonferenz Rechnung trägt.",
+          "Zu erwähnen ist hierbei, dass gegenüber der aktuellen Tentativliste die UNESCO die Kriterien für eine Anerkennung als Welterbe verändert hat. Die für Kulturgüter maßgebenden Kriterien sind in Anlage 1 dargestellt.",
+          "Zur Vorbereitung einer Interessensbekundung wurde eine Arbeitsgruppe gebildet, der folgende Personen angehörten: Herr Landgraf (Kulturforum), Herr Knoll (Stadtheimatpfleger), Herr Dr. Schnurrer und Herr Dr. Möhring. Die Arbeitsgruppe stellte sich der Aufgabe, die Aspekte herauszuarbeiten, die voraussichtlich die größte Chance bieten, das Auswahlverfahren zu bestehen. Mit der in Anlage 2 dargestellten Ausarbeitung soll nun das Interesse der Stadt Rothenburg gegenüber der Staatsregierung zur Aufnahme in die neu zu erstellende Tentativliste bekundet werden (Anlage 2).",
+          "Sollte das Land Bayern unserer Interessenbekundung entsprechen, sind umfangreiche Erhebungen und Ausarbeitungen durchzuführen, die fremd vergeben werden müssen. Aussagen über die dafür nötigen finanziellen Mittel können derzeit nicht getroffen werden."
+        ],
+        "costs": [
+          "Siehe oben angeführte Ausführungen"
+        ],
+        "decision": [
+          "Die Stadt Rothenburg ob der Tauber bekundet gegenüber dem Bayerischen Staatsministerium für Wissenschaft, Forschung und Kunst ihr Interesse an der Aufnahme in die neu zu erstellende Tentativliste zur Anerkennung als UNESCO-Welterbe."
+        ]
+      }
+    },
+    {
+      "number": "6",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "7",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

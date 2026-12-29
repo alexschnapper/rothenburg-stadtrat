@@ -1,5 +1,10 @@
 import { describe, expect, test } from "vitest";
-import { joinLines, parseAgenda } from "../../scripts/import-agenda.mjs";
+import {
+  joinLines,
+  joinSuperscripts,
+  parseAgenda,
+  replaceTables
+} from "../../scripts/import-agenda.mjs";
 
 const SOURCE = "https://ratsinfo.rothenburg.de/tops/?__=abc";
 
@@ -62,6 +67,72 @@ const pages = [
   proposal("VL-2/2026", "3.1", "nichtöffentlich")
 ];
 
+describe("Aufbereitung", () => {
+  test("ersetzt nur Tabellen, die ihre Spalten verloren haben", () => {
+    expect(
+      replaceTables([
+        "Summe I 1.195 1.060 220",
+        "Summe II 130 120 120 120",
+        "Die Arbeitszeit steigt von 9 auf 16 Stunden, siehe 1.3650.9880.",
+        "TSV 2000 4.032,00 € Tennisclub 295,00 €"
+      ])
+    ).toEqual([
+      "[Tabelle im Original]",
+      "Die Arbeitszeit steigt von 9 auf 16 Stunden, siehe 1.3650.9880.",
+      "TSV 2000 4.032,00 € Tennisclub 295,00 €"
+    ]);
+  });
+
+  test("setzt hochgestellte Ziffern wieder ein", () => {
+    const lines = ["Fläche", "2", "maximal 1 m betragen"].map((text) => ({
+      text
+    }));
+
+    expect(joinSuperscripts(lines).map(({ text }) => text)).toEqual([
+      "Fläche",
+      "maximal 1 m² betragen"
+    ]);
+  });
+
+  test("liest ältere Pakete mit Ergänzungen und Listen im Titel", () => {
+    const line = (text, x = 71) => ({ text, x, y: 0, isBroken: false });
+    const old = parseAgenda(
+      [
+        [
+          ["17.11.2011"],
+          ["Gremium: Sitzung des Stadtrates"],
+          ["Sitzungsdatum: Donnerstag, 24.11.2011"],
+          ["Sitzungsbeginn: 19:00 Uhr"],
+          ["Öffentliche Sitzung"],
+          ["1. Bauleitplanung; VL-370/2011 2."],
+          ["1. Änderung des Plans Ergänzung", 99],
+          ["22.03.2012 Aufstellung", 99],
+          ["1.1.Unterpunkt", 99],
+          ["2. Anfragen"]
+        ].map((entry) => line(...entry)),
+        [
+          "Beschlussvorlage VL-370/2011 2. Ergänzung zum TOP 1. (aktualisiert: 30.01.2012)",
+          "Drucksache: VL-370/2011 2. Ergänzung - öffentlich -",
+          "Beratungsfolge Termin Bemerkungen",
+          "Stadtrat 24.11.2011",
+          "Änderung der Satzung vom 01.01.2011",
+          "Anlagen: ---",
+          "Sachverhalt:",
+          "Text."
+        ].map((text) => line(text))
+      ],
+      SOURCE
+    );
+
+    expect(old.items.map(({ number }) => number)).toEqual(["1", "1.1", "2"]);
+    expect(old.items[0]).toMatchObject({
+      reference: "VL-370/2011 2. Ergänzung",
+      title: "Änderung der Satzung vom 01.01.2011",
+      proposal: { background: ["Text."] }
+    });
+  });
+});
+
 describe("Import der Tagesordnung", () => {
   const agenda = parseAgenda(pages, SOURCE);
 
@@ -69,7 +140,7 @@ describe("Import der Tagesordnung", () => {
     const meetings = [{ date: "2026-11-26", agendaUrl: SOURCE }];
 
     expect(parseAgenda(pages, undefined, meetings).sourceUrl).toBe(SOURCE);
-    expect(() => parseAgenda(pages, undefined, [])).toThrow("--source-url");
+    expect(parseAgenda(pages, undefined, []).sourceUrl).toBeNull();
   });
 
   test("liest Sitzung, Stand und Quelle", () => {
