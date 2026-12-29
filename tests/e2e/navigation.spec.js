@@ -1,7 +1,7 @@
 import { expect, test } from "@playwright/test";
 
 const SECTIONS = [
-  ["Übersicht", /\/(index\.html)?$/, "Stadtrat Rothenburg verständlich"],
+  ["Übersicht", /\/(index\.html)?$/, "Stadtrat Rothenburg – direkt durchstöbern"],
   ["Sitzplan", /\/sitzplan\.html$/, "Sitzordnung des Rothenburger Stadtrats"],
   ["Sitzungen", /\/sitzungen\.html$/, "Sitzungen des Stadtrats"],
   ["Haushalt", /\/haushalt\.html$/, "Haushalt der Stadt"]
@@ -74,9 +74,9 @@ test.describe("Navigation", () => {
     await page.goto("/haushalt/2025.html");
 
     const footer = page.getByRole("contentinfo");
-    await expect(footer).toContainText("kein Angebot der Stadt");
+    await expect(footer).toContainText("kein offizielles Angebot der Stadt");
     await expect(footer).toContainText("ohne Gewähr");
-    await expect(footer).toContainText("ohne Anspruch auf Vollständigkeit");
+    await expect(footer).toContainText("Lücken oder Abweichungen");
     await expect(footer).toContainText("Build 42 · Stand 04.08.2026");
   });
 

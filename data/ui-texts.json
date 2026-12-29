@@ -6,18 +6,18 @@
     "seatmapLink": "Sitzplan",
     "sessionsLink": "Sitzungen",
     "budgetLink": "Haushalt",
-    "independence": "Freiwilliges, unabhängiges Projekt, kein Angebot der Stadt Rothenburg ob der Tauber.",
-    "disclaimer": "Alle Angaben ohne Gewähr und ohne Anspruch auf Vollständigkeit. Grundlage sind nur öffentlich zugängliche Unterlagen, zum Beispiel PDF-Dateien zu Sitzungen und Haushalt. Maßgeblich sind die Originale der Stadt."
+    "independence": "Freiwilliges Civic-Tech-Projekt – kein offizielles Angebot der Stadt Rothenburg ob der Tauber.",
+    "disclaimer": "Grundlage sind öffentlich zugängliche Unterlagen (u. a. PDFs), die heruntergeladen, eingelesen und für die Ansicht aufbereitet werden. Je nach Stand und Format einzelner Dokumente kann es Lücken oder Abweichungen geben; maßgeblich sind immer die Originale der Stadt. Alle Angaben ohne Gewähr."
   },
   "page": {
-    "documentTitle": "Sitzplan – Stadtrat Rothenburg verständlich",
+    "documentTitle": "Sitzplan – Stadtrat Rothenburg",
     "description": "Interaktiver Sitzplan des Stadtrats Rothenburg ob der Tauber",
-    "eyebrow": "Kommunalpolitik verständlich dargestellt",
+    "eyebrow": "Fraktionen, Stadtspitze und Verwaltung",
     "title": "Sitzordnung des Rothenburger Stadtrats",
     "lead": "Die Darstellung orientiert sich am tatsächlichen Sitzungssaal aus Sicht des Gästebereichs. Einen Fraktionsbereich anklicken oder mit der Tastatur auswählen, um Details anzuzeigen."
   },
   "sessions": {
-    "documentTitle": "Sitzungen – Stadtrat Rothenburg verständlich",
+    "documentTitle": "Sitzungen – Stadtrat Rothenburg",
     "description": "Nächste Sitzung und Tagesordnung des Stadtrats Rothenburg ob der Tauber",
     "eyebrow": "Termine und Tagesordnung",
     "title": "Sitzungen des Stadtrats",
