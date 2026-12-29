@@ -97,7 +97,8 @@ die Seite noch nicht.
 
 ## Projektstatus
 
-- **v0.5.0:** Sitzungstermine, Tagesordnung und Haushalt, aktuelle Version
+- **v0.6.0:** Startseite, Sitzungsarchiv mit Suche, Schlagwörtern und
+  Fraktionsanträgen, aktuelle Version
 - **Als Nächstes:** feste Regeln für Gestaltung, Texte und Code
   ([Issue 110](https://github.com/alexschnapper/rothenburg-stadtrat/issues/110))
 - **Zurückgestellt:** konfigurierbarer Raum

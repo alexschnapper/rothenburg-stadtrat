@@ -67,7 +67,7 @@ test.describe("Navigation", () => {
   }) => {
     await page.route("**/data/build-info.json", (route) =>
       route.fulfill({
-        json: { version: "0.5.0", buildNumber: "42", buildDate: "04.08.2026" }
+        json: { version: "0.6.0", buildNumber: "42", buildDate: "04.08.2026" }
       })
     );
     await page.goto("/haushalt/2025.html");
