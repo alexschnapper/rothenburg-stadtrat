@@ -22,13 +22,22 @@ const overviewMain = (text) => overviewElement("p", "overview-main", text);
 const overviewNote = (text) => overviewElement("p", "overview-note", text);
 
 function showSeatmapOverview([factions, councilMembers]) {
+  // Größte Fraktion zuerst, bei gleich vielen Sitzen nach dem Alphabet
+  const sorted = factions
+    .map((faction) => ({
+      ...faction,
+      seats: councilMembers.filter(({ factionId }) => factionId === faction.id)
+        .length
+    }))
+    .sort(
+      (first, second) =>
+        second.seats - first.seats ||
+        first.shortName.localeCompare(second.shortName, "de")
+    );
   const list = overviewElement(
     "ul",
     "overview-factions",
-    ...factions.map(({ id, shortName, color, textColor }) => {
-      const seats = councilMembers.filter(
-        ({ factionId }) => factionId === id
-      ).length;
+    ...sorted.map(({ shortName, color, textColor, seats }) => {
       const item = overviewElement("li", "", `${shortName} ${seats}`);
 
       item.style.backgroundColor = color;
