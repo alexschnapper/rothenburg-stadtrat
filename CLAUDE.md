@@ -31,7 +31,7 @@ ESLint knows the top-level names of the other classic scripts in `assets/js/`, s
 
 ## Architecture
 
-- `index.html` is a static overview. `sitzplan.html` (`seatmap.js`), `sitzungen.html` (`sessions.js`, `meetings.js`, `agenda.js`), and the budget pages each cover one section. `assets/js/site.js` loads first on every page: data loading, UI texts, and the build info in the footer.
+- `index.html` is an overview: static cards that `overview.js` fills from the data files, each independently, so missing data only hides its own figures. `sitzplan.html` (`seatmap.js`), `sitzungen.html` (`sessions.js`, `meetings.js`, `agenda.js`), and the budget pages each cover one section. `assets/js/site.js` loads first on every page: data loading, UI texts, and the build info in the footer.
 - The header with navigation and the footer are generated into every page by `scripts/site-layout.mjs`. Edit it (or `site`/`footer` in `ui-texts.json`), then run `npm run generate:pages`; a unit test fails if a page is stale. A new page needs the marker comments, an entry in `PAGES`, and the deploy workflow.
 - `sitzplan.html` contains the static SVG scaffold (tables, central monitor, empty layers `#seatsLayer` and `#officialsLayer`) and the details panel.
 - `assets/js/seatmap.js` is a single classic script. `init()` fetches all data files in parallel, then renders the layers. Selecting something updates two places: the details panel (`showDetailsPanel`) and the central SVG monitor (`show*InMonitor`).

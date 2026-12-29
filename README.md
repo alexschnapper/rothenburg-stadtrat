@@ -94,9 +94,7 @@ die Seite noch nicht.
 ## Projektstatus
 
 - **v0.5.0:** Sitzungstermine, Tagesordnung und Haushalt, aktuelle Version
-- **Als Nächstes:** Übersicht mit nächster Sitzung und Haushaltszahlen
-  ([Issue 112](https://github.com/alexschnapper/rothenburg-stadtrat/issues/112)),
-  feste Regeln für Gestaltung, Texte und Code
+- **Als Nächstes:** feste Regeln für Gestaltung, Texte und Code
   ([Issue 110](https://github.com/alexschnapper/rothenburg-stadtrat/issues/110))
 - **Zurückgestellt:** konfigurierbarer Raum
 
@@ -108,7 +106,7 @@ Weitere Ausbaustufen stehen in der [Roadmap](ROADMAP.md), alle Änderungen im
 ## Projektstruktur
 
 ```text
-index.html                  Übersicht
+index.html                  Übersicht mit aktuellen Angaben aus allen Bereichen
 sitzplan.html               Sitzplan mit SVG-Grundgerüst
 sitzungen.html              nächster Termin und Tagesordnung
 haushalt.html               Haushalt der Stadt in Zahlen und Diagrammen
@@ -116,7 +114,7 @@ haushalt/                   Seiten je Haushaltsjahr, automatisch erzeugt
 barrierefreiheit.html       Informationen zur Barrierefreiheit
 assets/
 ├── css/                    seatmap.css (gemeinsam), budget.css (Haushalt)
-└── js/                     site.js (gemeinsam), seatmap.js (Plan),
+└── js/                     site.js (gemeinsam), overview.js (Übersicht), seatmap.js (Plan),
                             sessions.js, meetings.js, agenda.js (Sitzungen),
                             budget-common.js, budget.js, budget-year.js (Haushalt)
 data/
@@ -269,6 +267,7 @@ npx playwright test tests/e2e/touch.spec.js
 | `eslint.config.mjs`, `.stylelintrc.json`, `.htmlhintrc` | Regeln für JavaScript, CSS und HTML |
 | `scripts/validate-data.mjs` | Pflichtfelder, eindeutige IDs und Verweise in den Daten |
 | `tests/unit/` | Daten, UI-Texte, Importe, erzeugte Seiten, lokaler Server und Buildinformationen |
+| `tests/e2e/overview.spec.js` | Angaben auf der Übersicht, auch wenn Daten fehlen |
 | `tests/e2e/navigation.spec.js` | Navigation, Sprunglink, Fußzeile und Bedienung ohne JavaScript |
 | `tests/e2e/seatmap.spec.js` | Auswahl, Tastatur, Layout in mehreren Breiten, Größe der Tippflächen |
 | `tests/e2e/meetings.spec.js` | nächste Sitzung, Countdown, Zeitumstellung und fehlende Termine |
