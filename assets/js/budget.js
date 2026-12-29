@@ -126,9 +126,55 @@ function renderDebt({ yearEnds, year }, timeline) {
   );
 }
 
-function renderComparison(entries) {
-  const container = document.getElementById("budgetComparison");
-  const pairs = entries
+// Laufender Betrieb je Einwohner, soweit Einwohnerzahlen vorliegen
+function renderPerResident({ yearEnds, year }, timeline) {
+  const points = yearEnds.map(({ year: pointYear, residents }) => {
+    const entry = timeline.find((candidate) => candidate.year === pointYear);
+    const { total } = netAreas(entry);
+
+    return {
+      year: pointYear,
+      kind: entry.kind,
+      total,
+      residents,
+      value: total / residents
+    };
+  });
+  const current = points.find((point) => point.year === year);
+  const block = createColumnChart(
+    "Kosten je Einwohner und Jahr",
+    points.map(({ year: pointYear, kind, value }) => ({
+      year: pointYear,
+      columns: [{ kind, value }]
+    })),
+    year,
+    { unit: "in Euro", divisor: 1, format: formatEuro }
+  );
+
+  document.getElementById("budgetPerResidentText").textContent =
+    `${KIND_LABELS[current.kind]} ${year}: ${formatEuro(current.value)} ` +
+    `je Einwohner im Jahr, das sind ${formatPerDay(current.value, year)} am Tag.`;
+  block.append(
+    createValueTable(
+      "Kosten des laufenden Betriebs nach Abzug der Einnahmen, in Euro",
+      ["Jahr", "Gesamt", "Einwohner", "je Einwohner", "am Tag"],
+      points.map((point) => [
+        kindedYear(point),
+        formatNumber(point.total),
+        formatNumber(point.residents),
+        formatNumber(point.value),
+        formatNumber(perDay(point.value, point.year), 2)
+      ])
+    )
+  );
+  document
+    .getElementById("budgetPerResident")
+    .append(createKindLegend(["result", "plan", "draft"]), block);
+}
+
+// Jahre, zu denen Plan und Ergebnis vorliegen
+function planResultPairs(entries) {
+  return entries
     .filter(({ kind }) => kind === "plan")
     .map((plan) => ({
       plan,
@@ -137,6 +183,53 @@ function renderComparison(entries) {
       )
     }))
     .filter(({ result }) => result);
+}
+
+function renderTradeTax(pairs) {
+  const amounts = pairs.map(({ plan, result }) => ({
+    year: plan.year,
+    planned: plan.figures.tradeTax,
+    actual: result.figures.tradeTax
+  }));
+  const signed = (value, text) => (value > 0 ? "+" : "") + text;
+  const block = createColumnChart(
+    "Gewerbesteuer",
+    amounts.map(({ year, planned, actual }) => ({
+      year,
+      columns: [
+        { kind: "plan", value: planned },
+        { kind: "result", value: actual }
+      ]
+    })),
+    amounts.at(-1).year,
+    { ...MILLIONS, unit: "Einnahmen in Mio. Euro" }
+  );
+
+  block.append(
+    createValueTable(
+      "Gewerbesteuer: Einnahmen in Euro",
+      ["Jahr", "Plan", "Ergebnis", "Unterschied", "in Prozent"],
+      amounts.map(({ year, planned, actual }) => {
+        const difference = Math.round(actual) - Math.round(planned);
+        const percent = (difference / planned) * 100;
+
+        return [
+          String(year),
+          formatNumber(planned),
+          formatNumber(actual),
+          signed(difference, formatNumber(difference)),
+          signed(percent, `${formatNumber(percent)}\u00a0%`)
+        ];
+      })
+    )
+  );
+  document
+    .getElementById("budgetTradeTax")
+    .append(createKindLegend(["plan", "result"]), block);
+}
+
+function renderComparison(pairs) {
+  const container = document.getElementById("budgetComparison");
 
   container.before(createKindLegend(["plan", "result"]));
 
@@ -204,7 +297,11 @@ function renderBudget(budget, investments) {
   renderFigures(timeline, budget.year);
   renderTrends(timeline, investments, budget.year);
   renderDebt(budget, timeline);
-  renderComparison(budget.entries);
+  renderPerResident(budget, timeline);
+
+  const pairs = planResultPairs(budget.entries);
+  renderTradeTax(pairs);
+  renderComparison(pairs);
   renderDocuments(budget);
 }
 

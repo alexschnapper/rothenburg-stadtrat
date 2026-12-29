@@ -9,6 +9,8 @@ Die Versionsnummern folgen [Semantic Versioning](https://semver.org/lang/de/).
 
 ### Added
 
+- Haushalt: Kosten je Einwohner im Jahr und am Tag seit 2022, auf den Jahresseiten nach Aufgabenbereichen
+- Haushalt: geplante und tatsächliche Gewerbesteuer von 2020 bis 2025 mit Abweichung in Euro und Prozent
 - 43 Tagesordnungen aus 2014 und 2015: 28 vom Stadtrat, 15 von Ausschüssen, mit Schlagwörtern und Fraktionsanträgen
 - 43 Tagesordnungen aus 2025 und 2026: 22 vom Stadtrat, 21 von Ausschüssen; alle Stadtratssitzungen seit Januar 2025 sind damit eingepflegt
 - 15 Tagesordnungen aus 2016: zwölf vom Stadtrat, drei von Ausschüssen

@@ -459,6 +459,33 @@ function sortedAreas(areas) {
     .sort((first, second) => areas[second] - areas[first]);
 }
 
+/*
+ * Was die neun Aufgabenbereiche nach Abzug ihrer Einnahmen kosten. Den Rest
+ * decken allgemeine Mittel aus der Finanzwirtschaft, zum Beispiel Steuern.
+ */
+function netAreas({ operating: { income, expenses } }) {
+  const areas = sortedAreas(expenses.areas)
+    .map((area) => ({
+      area,
+      income: income.areas[area],
+      expenses: expenses.areas[area],
+      cost: expenses.areas[area] - income.areas[area]
+    }))
+    .sort((first, second) => second.cost - first.cost);
+
+  return { areas, total: areas.reduce((sum, { cost }) => sum + cost, 0) };
+}
+
+// Betrag je Tag, auch für Schaltjahre
+function perDay(value, year) {
+  const isLeapYear = new Date(Date.UTC(year, 1, 29)).getUTCMonth() === 1;
+
+  return value / (isLeapYear ? 366 : 365);
+}
+
+const formatPerDay = (value, year) =>
+  `${formatNumber(perDay(value, year), 2)}\u00a0€`;
+
 /* Einrichtungen */
 
 /*
