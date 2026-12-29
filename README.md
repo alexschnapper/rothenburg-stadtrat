@@ -65,7 +65,7 @@ Mitgliederliste sagt nichts über den genauen Sitzplatz aus.
 
 - nächste Stadtratssitzung mit Countdown, täglich aus dem Kalender der Stadt
 - Tagesordnung mit Beschlussvorschlägen, Kosten und Sachverhalt zum Aufklappen
-- Suche über alle eingepflegten Tagesordnungen, einzugrenzen nach Gremium und Jahr
+- Suche über alle eingepflegten Tagesordnungen, einzugrenzen nach Schlagwort, Gremium und Jahr
 
 Die Beschlussvorschläge stammen von der Verwaltung. Abstimmungsergebnisse zeigt
 die Seite noch nicht.
@@ -129,6 +129,7 @@ data/
 ├── council-members.json    Zuordnung von Personen und Fraktionen
 ├── officials.json          Stadtspitze, Verwaltung und Gäste
 ├── agendas/                Tagesordnungen je Sitzung, aus den Sitzungspaketen erzeugt
+├── agenda-tags.json        Schlagwörter der Tagesordnungspunkte, von Hand vergeben
 ├── past-meetings.json      Vergangene Sitzungen von Stadtrat und Ausschüssen aus dem Kalender der Stadt
 ├── budget.json             Haushaltszahlen, aus den Haushaltsplänen erzeugt
 ├── investments.json        Investitionen, aus den Haushaltsplänen erzeugt
@@ -219,6 +220,11 @@ keine Anlagen. Das PDF selbst gehört nicht ins Repository.
 Sitzung. Die Gremien stehen in `scripts/committees.mjs`, ihre Anzeigenamen in
 `committees` in `data/ui-texts.json`. Bauanträge nennen oft Grundstücke, deshalb
 dort besonders auf private Angaben achten.
+
+**Schlagwörter:** Jeder Punkt mit Vorlagennummer bekommt ein oder zwei Schlagwörter
+in `data/agenda-tags.json`. Die Liste steht in `scripts/tags.mjs`.
+`npm run validate:data` nennt Punkte ohne Schlagwort. Nach einem erneuten Import
+prüfen, ob die Nummern noch passen.
 
 **Vergangene Sitzungen nachtragen:** Der Import funktioniert genauso, die Adresse
 kann dabei entfallen. Jede Sitzung bekommt eine eigene Datei. Ein erneuter Import

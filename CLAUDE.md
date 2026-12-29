@@ -65,6 +65,8 @@ Data conventions: empty text is `""`, missing references are `null`, lists are a
 
 `search.js` searches all agendas in the browser and loads them on the first search. The query lives in the hash (`#suche=…&gremium=…&jahr=…`) so it never reaches a server; keep it there. `#top-<number>` opens an item.
 
+Tags live in `data/agenda-tags.json` (meeting → item number → one or two IDs from `scripts/tags.mjs`), separate from the city's wording so an import never overwrites them. Assign them by hand after each import; `validate:data` fails for items with a reference but no tag. If a re-import changes item numbers, move the tags.
+
 Committee IDs and the patterns that recognize them live in `scripts/committees.mjs`; display names are `committees` in `ui-texts.json`. Only council meetings count as last or next.
 
 `archive.js` lists all past council and committee meetings, tagged and filterable, and which agendas are missing. The dates come from `data/past-meetings.json` (committed, extended by `npm run update:past-meetings`) merged with `pastMeetings` in `meetings.json`. `sitzungen.html?sitzung=<file name without .json>#agenda` shows a specific agenda.

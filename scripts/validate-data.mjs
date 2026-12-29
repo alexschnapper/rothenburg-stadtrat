@@ -1,6 +1,7 @@
 import { readdirSync, readFileSync } from "node:fs";
 import { pathToFileURL } from "node:url";
 import { COMMITTEE_IDS, meetingId } from "./committees.mjs";
+import { MAX_TAGS, TAG_IDS, needsTags } from "./tags.mjs";
 
 const isString = (value) => typeof value === "string";
 const isText = (value) => isString(value) && value.trim().length > 0;
@@ -58,6 +59,7 @@ const fileNames = {
   officials: "officials.json",
   room: "room.json",
   agendaIndex: "agendas/index.json",
+  agendaTags: "agenda-tags.json",
   pastMeetings: "past-meetings.json",
   budget: "budget.json",
   investments: "investments.json",
@@ -108,6 +110,44 @@ function validateAgendas(agendas, index) {
 
   if (JSON.stringify(ids) !== JSON.stringify(index)) {
     errors.push("agendas/index.json passt nicht zu den Dateien im Ordner");
+  }
+
+  return errors;
+}
+
+function validateAgendaTags(tags, agendas) {
+  const errors = [];
+
+  for (const [id, items] of Object.entries(tags)) {
+    const numbers = (agendas[id]?.items ?? []).map((item) => item.number);
+
+    for (const [number, list] of Object.entries(items)) {
+      if (!numbers.includes(number)) {
+        errors.push(`agenda-tags.json: ${id}: Punkt ${number} gibt es nicht`);
+      }
+
+      if (
+        !Array.isArray(list) ||
+        list.length === 0 ||
+        list.length > MAX_TAGS ||
+        findDuplicates(list).length > 0 ||
+        !list.every((tag) => TAG_IDS.includes(tag))
+      ) {
+        errors.push(
+          `agenda-tags.json: ${id}: Punkt ${number} hat ungültige Schlagwörter`
+        );
+      }
+    }
+  }
+
+  for (const [id, { items }] of Object.entries(agendas)) {
+    for (const item of items.filter(needsTags)) {
+      if (!tags[id]?.[item.number]) {
+        errors.push(
+          `agenda-tags.json: ${id}: Punkt ${item.number} hat kein Schlagwort`
+        );
+      }
+    }
   }
 
   return errors;
@@ -388,6 +428,7 @@ function validateInvestments({ documents }, budget) {
 export function validateData(data) {
   const errors = [
     ...validateAgendas(data.agendas, data.agendaIndex),
+    ...validateAgendaTags(data.agendaTags, data.agendas),
     ...validatePastMeetings(data.pastMeetings),
     ...validateBudget(data.budget),
     ...validateInvestments(data.investments, data.budget),

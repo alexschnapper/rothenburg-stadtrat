@@ -1,4 +1,5 @@
 import { COMMITTEE_IDS } from "../../scripts/committees.mjs";
+import { TAG_IDS } from "../../scripts/tags.mjs";
 import { describe, expect, test } from "vitest";
 import { readFileSync } from "node:fs";
 import { resolve } from "node:path";
@@ -21,6 +22,10 @@ function valueAtPath(source, path) {
 }
 
 describe("UI-Texte", () => {
+  test("nennt jedes Schlagwort", () => {
+    expect(Object.keys(uiTexts.tags).sort()).toEqual([...TAG_IDS].sort());
+  });
+
   test("nennt jedes Gremium", () => {
     expect(Object.keys(uiTexts.committees).sort()).toEqual(
       [...COMMITTEE_IDS].sort()
@@ -46,7 +51,8 @@ describe("UI-Texte", () => {
         "search",
         "seatmap",
         "sessions",
-        "site"
+        "site",
+        "tags"
       ].sort()
     );
   });
@@ -85,6 +91,15 @@ describe("UI-Texte", () => {
       "search.item",
       "search.example",
       "search.clear",
+      "search.tagLabel",
+      "search.allTags",
+      "search.tagNone",
+      "search.tagOne",
+      "search.tagMany",
+      "search.required",
+      "agenda.tagsLabel",
+      "agenda.tagLink",
+      "agenda.tagsNotice",
 
       "page.documentTitle",
       "page.description",

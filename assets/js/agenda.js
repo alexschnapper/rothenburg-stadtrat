@@ -92,7 +92,35 @@ function createAgendaTitle(item) {
 
 const agendaItemId = ({ number }) => `top-${number}`;
 
-function createAgendaItem(item) {
+const tagLabel = (tag) => uiText(`tags.${tag}`, tag);
+
+// Jedes Schlagwort führt zu allen Punkten mit demselben Schlagwort.
+function createAgendaTags(tags) {
+  const list = agendaElement("ul", "agenda-tags");
+
+  list.setAttribute("role", "list");
+  list.setAttribute("aria-label", uiText("agenda.tagsLabel", "Schlagwörter"));
+  list.append(
+    ...tags.map((tag) => {
+      const entry = agendaElement("li");
+      const link = agendaElement("a", "", tagLabel(tag));
+
+      link.href = `#schlagwort=${tag}`;
+      link.setAttribute(
+        "aria-label",
+        uiText("agenda.tagLink", "{tag}: alle Punkte anzeigen")
+          .replace("{tag}", tagLabel(tag))
+      );
+      entry.append(link);
+
+      return entry;
+    })
+  );
+
+  return list;
+}
+
+function createAgendaItem(item, tags = []) {
   const element = agendaElement("li", "agenda-item");
 
   element.id = agendaItemId(item);
@@ -103,6 +131,10 @@ function createAgendaItem(item) {
 
   if (!item.proposal) {
     element.append(createAgendaTitle(item));
+
+    if (tags.length > 0) {
+      element.append(createAgendaTags(tags));
+    }
 
     return element;
   }
@@ -129,6 +161,10 @@ function createAgendaItem(item) {
     )
   );
   element.append(details);
+
+  if (tags.length > 0) {
+    element.append(createAgendaTags(tags));
+  }
 
   return element;
 }
@@ -213,7 +249,7 @@ function showAgendaTarget() {
   item.scrollIntoView();
 }
 
-function setupAgenda(agenda, calendar) {
+function setupAgenda(agenda, calendar, tags = {}) {
   if (!agenda?.items?.length || !agenda.meeting?.date) {
     return;
   }
@@ -233,7 +269,9 @@ function setupAgenda(agenda, calendar) {
   );
   document
     .getElementById("agendaList")
-    .replaceChildren(...agenda.items.map(createAgendaItem));
+    .replaceChildren(
+      ...agenda.items.map((item) => createAgendaItem(item, tags[item.number]))
+    );
   setMeetingText(
     "agendaUpdated",
     `${uiText("meetings.updatedLabel", "Stand")} ` +
@@ -241,7 +279,10 @@ function setupAgenda(agenda, calendar) {
     uiText(
       "agenda.sourceNotice",
       "Nur öffentlicher Teil, ohne Anlagen. Maßgeblich ist das Original."
-    )
+    ) +
+    (Object.keys(tags).length > 0
+      ? ` ${uiText("agenda.tagsNotice", "Die Schlagwörter vergibt dieses Projekt, nicht die Stadt.")}`
+      : "")
   );
   setMeetingLink("agendaSource", agenda.sourceUrl);
 

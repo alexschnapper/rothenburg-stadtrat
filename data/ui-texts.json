@@ -53,7 +53,10 @@
     "backgroundLabel": "Worum geht es?",
     "sourceNotice": "Nur öffentlicher Teil, ohne Anlagen. Maßgeblich ist das Original.",
     "sourceLink": "Original im Ratsinformationssystem",
-    "committeeNotice": "Die Beschlussvorschläge stammen von der Verwaltung. Wie der Ausschuss entschieden hat oder entscheidet, steht hier nicht."
+    "committeeNotice": "Die Beschlussvorschläge stammen von der Verwaltung. Wie der Ausschuss entschieden hat oder entscheidet, steht hier nicht.",
+    "tagsLabel": "Schlagwörter",
+    "tagLink": "{tag}: alle Punkte anzeigen",
+    "tagsNotice": "Die Schlagwörter vergibt dieses Projekt, nicht die Stadt."
   },
   "archive": {
     "title": "Vergangene Sitzungen",
@@ -149,7 +152,7 @@
   },
   "search": {
     "title": "Tagesordnungen durchsuchen",
-    "hint": "Findet Punkte, in denen alle Suchwörter vorkommen, auch als Wortteil. Durchsucht werden nur die bisher eingepflegten Sitzungen.",
+    "hint": "Findet Punkte, in denen alle Suchwörter vorkommen, auch als Wortteil. Ein Schlagwort allein zeigt alle Punkte dazu. Durchsucht werden nur die bisher eingepflegten Sitzungen.",
     "queryLabel": "Suchbegriff",
     "yearLabel": "Jahr",
     "allYears": "Alle Jahre",
@@ -162,6 +165,24 @@
     "incomplete": "Nicht alle Tagesordnungen konnten geladen werden, es können Treffer fehlen.",
     "item": "Punkt",
     "example": "z. B. Stadion",
-    "clear": "Suche löschen"
+    "clear": "Suche löschen",
+    "tagLabel": "Schlagwort",
+    "allTags": "Alle Schlagwörter",
+    "tagNone": "Keine Punkte zum Schlagwort „{query}“.",
+    "tagOne": "1 Punkt zum Schlagwort „{query}“",
+    "tagMany": "{count} Punkte zum Schlagwort „{query}“",
+    "required": "Bitte einen Suchbegriff eingeben oder ein Schlagwort wählen."
+  },
+  "tags": {
+    "bauen": "Bauen & Wohnen",
+    "verkehr": "Verkehr",
+    "finanzen": "Finanzen",
+    "bildung": "Bildung & Kinder",
+    "soziales": "Soziales",
+    "kultur": "Kultur & Tourismus",
+    "sport": "Sport & Freizeit",
+    "umwelt": "Umwelt & Energie",
+    "wirtschaft": "Wirtschaft",
+    "verwaltung": "Verwaltung & Recht"
   }
 }
