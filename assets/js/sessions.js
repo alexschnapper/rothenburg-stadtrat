@@ -1,7 +1,7 @@
 /*
- * Seite "Sitzungen": nächster Termin, Tagesordnung und vergangene Sitzungen.
- * Fehlt etwas, erscheint das andere trotzdem. "?sitzung=2026-11-26" zeigt
- * eine bestimmte Tagesordnung, bei Ausschüssen mit Kürzel wie "-bau".
+ * Seite "Sitzungen": nächster Termin, Tagesordnung, Suche und vergangene
+ * Sitzungen. Fehlt etwas, erscheint das andere trotzdem.
+ * "?sitzung=2026-11-26" zeigt eine bestimmte Tagesordnung, bei Ausschüssen mit Kürzel wie "-bau".
  */
 async function initSessions() {
   const [texts, meetings, agendaIndex, history] = await Promise.all(
@@ -28,6 +28,7 @@ async function initSessions() {
   setupMeetings(meetings);
   setupAgenda(agenda, meetings);
   setupArchive(history, meetings, ids, agenda ? agendaId : null);
+  setupSearch(ids);
 
   for (const [contentId, emptyId] of [
     ["nextMeeting", "meetingsEmpty"],
@@ -44,6 +45,9 @@ async function initSessions() {
     section.focus({ preventScroll: true });
     section.scrollIntoView();
   }
+
+  showAgendaTarget();
+  window.addEventListener("hashchange", showAgendaTarget);
 }
 
 initSessions();

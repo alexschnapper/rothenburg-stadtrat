@@ -1,0 +1,366 @@
+/*
+ * Suche über alle eingepflegten Tagesordnungen. Sie läuft im Browser und lädt
+ * die Dateien erst bei der ersten Suche. Der Suchbegriff steht hinter dem "#",
+ * damit er verlinkbar ist, aber nie beim Server ankommt:
+ * "sitzungen.html#suche=Stadion&gremium=bau&jahr=2012".
+ */
+const SEARCH_PAGE_SIZE = 20;
+const SEARCH_MIN_LENGTH = 2;
+const SEARCH_EXCERPT_LENGTH = 160;
+
+let searchEntries = null;
+let searchRun = 0;
+
+// Groß- und Kleinschreibung, Akzente und "ß" spielen keine Rolle.
+const foldText = (text) =>
+  text
+    .toLowerCase()
+    .replaceAll("ß", "ss")
+    .normalize("NFD")
+    .replace(/\p{M}/gu, "");
+
+const searchTerms = (query) => foldText(query).split(/\s+/).filter(Boolean);
+
+/*
+ * Findet Suchwörter im Originaltext. Beim Vereinfachen ändert sich die Länge,
+ * deshalb merkt sich "origins" zu jedem Zeichen die Stelle im Original.
+ */
+function findMatches(text, terms) {
+  const origins = [];
+  let folded = "";
+  let position = 0;
+
+  for (const character of text) {
+    const part = foldText(character);
+
+    folded += part;
+    origins.push(...Array(part.length).fill(position));
+    position += character.length;
+  }
+
+  origins.push(text.length);
+
+  const ranges = terms
+    .flatMap((term) => {
+      const found = [];
+      let start = folded.indexOf(term);
+
+      while (start !== -1) {
+        const last = origins[start + term.length - 1];
+
+        found.push([
+          origins[start],
+          last + String.fromCodePoint(text.codePointAt(last)).length
+        ]);
+        start = folded.indexOf(term, start + term.length);
+      }
+
+      return found;
+    })
+    .sort(([first], [second]) => first - second);
+
+  return ranges.reduce((merged, [start, end]) => {
+    const previous = merged.at(-1);
+
+    if (previous && start <= previous[1]) {
+      previous[1] = Math.max(previous[1], end);
+    } else {
+      merged.push([start, end]);
+    }
+
+    return merged;
+  }, []);
+}
+
+function createMarkedText(className, text, terms) {
+  const element = agendaElement("span", className);
+  let position = 0;
+
+  for (const [start, end] of findMatches(text, terms)) {
+    element.append(
+      text.slice(position, start),
+      agendaElement("mark", "", text.slice(start, end))
+    );
+    position = end;
+  }
+
+  element.append(text.slice(position));
+
+  return element;
+}
+
+// Ein Ausschnitt um den ersten Treffer, an Wortgrenzen gekürzt.
+function searchExcerpt(paragraphs, terms) {
+  for (const text of paragraphs) {
+    const match = findMatches(text, terms)[0];
+
+    if (match) {
+      const from = Math.max(0, match[0] - SEARCH_EXCERPT_LENGTH / 3);
+      const start = from > 0 ? text.indexOf(" ", from) + 1 : 0;
+      const safeStart = start > match[0] ? match[0] : start;
+      const limit = Math.max(safeStart + SEARCH_EXCERPT_LENGTH, match[1]);
+      const space = text.lastIndexOf(" ", limit);
+      const end =
+        limit >= text.length
+          ? text.length
+          : space >= match[1] ? space : limit;
+
+      return (
+        (safeStart > 0 ? "… " : "") +
+        text.slice(safeStart, end) +
+        (end < text.length ? " …" : "")
+      );
+    }
+  }
+
+  return "";
+}
+
+function createSearchEntries(id, agenda) {
+  return agenda.items.map((item) => {
+    const { background = [], costs = [], decision = [], department = "" } =
+      item.proposal ?? {};
+    const paragraphs = [...decision, ...background, ...costs];
+
+    return {
+      id,
+      date: agenda.meeting.date,
+      committee: agenda.meeting.committee,
+      item,
+      paragraphs,
+      folded: foldText(
+        [item.title, item.reference ?? "", department, ...paragraphs].join("\n")
+      )
+    };
+  });
+}
+
+// Fehlgeschlagene Dateien werden bei der nächsten Suche erneut versucht.
+async function loadSearchEntries(ids) {
+  searchEntries ??= new Map();
+
+  await Promise.all(
+    ids
+      .filter((id) => !searchEntries.has(id))
+      .map(async (id) => {
+        const agenda = await loadOptionalJson(`data/agendas/${id}.json`);
+
+        if (agenda?.items) {
+          searchEntries.set(id, createSearchEntries(id, agenda));
+        }
+      })
+  );
+
+  return {
+    entries: [...ids]
+      .sort()
+      .reverse()
+      .flatMap((id) => searchEntries.get(id) ?? []),
+    missing: ids.filter((id) => !searchEntries.has(id)).length
+  };
+}
+
+function createSearchResult({ id, date, committee, item, paragraphs }, terms) {
+  const element = agendaElement("li", "search-result");
+  const link = agendaElement("a");
+  const meta = agendaElement("p", "search-meta");
+  const excerpt = searchExcerpt(paragraphs, terms);
+
+  link.href = `?sitzung=${id}#${agendaItemId(item)}`;
+  link.append(createMarkedText("", item.title, terms));
+  meta.append(
+    formatMeetingDate(archiveDate(date), {
+      day: "numeric",
+      month: "long",
+      year: "numeric"
+    }),
+    " ",
+    createCommitteeTag(committee),
+    ` ${uiText("search.item", "Punkt")} ${item.number}`
+  );
+
+  if (item.reference) {
+    meta.append(
+      " · ",
+      agendaElement("span", "search-reference", item.reference)
+    );
+  }
+
+  element.append(link, meta);
+
+  if (excerpt) {
+    element.append(createMarkedText("search-excerpt", excerpt, terms));
+  }
+
+  return element;
+}
+
+function renderSearchResults(results, terms) {
+  const list = document.getElementById("searchResults");
+  const more = document.getElementById("searchMore");
+
+  const showMore = () => {
+    const shown = list.children.length;
+    const next = results.slice(shown, shown + SEARCH_PAGE_SIZE);
+
+    list.append(...next.map((entry) => createSearchResult(entry, terms)));
+    more.hidden = list.children.length >= results.length;
+
+    return list.children[shown];
+  };
+
+  list.replaceChildren();
+  showMore();
+  more.onclick = () => showMore().querySelector("a").focus();
+}
+
+function searchStatusText(count, query, missing) {
+  const text =
+    count === 0
+      ? uiText("search.none", "Keine Treffer für „{query}“.")
+      : count === 1
+        ? uiText("search.one", "1 Treffer für „{query}“")
+        : uiText("search.many", "{count} Treffer für „{query}“");
+  const missingText =
+    missing > 0
+      ? ` ${uiText(
+          "search.incomplete",
+          "Nicht alle Tagesordnungen konnten geladen werden, es können Treffer fehlen."
+        )}`
+      : "";
+
+  // Als Funktion, damit Zeichen wie "$&" in der Eingabe nichts auslösen.
+  return (
+    text.replace("{count}", String(count)).replace("{query}", () => query) +
+    missingText
+  );
+}
+
+function readSearchHash() {
+  if (!location.hash.startsWith("#suche=")) {
+    return null;
+  }
+
+  const values = new URLSearchParams(location.hash.slice(1));
+
+  return {
+    query: values.get("suche").trim(),
+    committee: values.get("gremium") ?? "",
+    year: values.get("jahr") ?? ""
+  };
+}
+
+// Das "x" erscheint nur, wenn es etwas zu löschen gibt.
+function updateSearchClear() {
+  document.getElementById("searchClear").hidden =
+    document.getElementById("searchQuery").value === "";
+}
+
+async function runSearch(ids) {
+  const status = document.getElementById("searchStatus");
+  const search = readSearchHash();
+  const run = ++searchRun;
+
+  if (!search || search.query.length < SEARCH_MIN_LENGTH) {
+    status.hidden = true;
+    renderSearchResults([], []);
+
+    return;
+  }
+
+  const fields = document.getElementById("searchForm").elements;
+
+  fields.suche.value = search.query;
+  updateSearchClear();
+  fields.gremium.value = search.committee;
+  fields.jahr.value = search.year;
+  // Unbekannte Werte aus der Adresse gelten wie "alle".
+  fields.gremium.selectedIndex = Math.max(0, fields.gremium.selectedIndex);
+  fields.jahr.selectedIndex = Math.max(0, fields.jahr.selectedIndex);
+
+  const committee = fields.gremium.value;
+  const year = fields.jahr.value;
+
+  status.textContent = uiText("search.loading", "Suche läuft …");
+  status.hidden = false;
+  renderSearchResults([], []);
+
+  const { entries, missing } = await loadSearchEntries(ids);
+
+  // Inzwischen wurde neu gesucht.
+  if (run !== searchRun) {
+    return;
+  }
+
+  const terms = searchTerms(search.query);
+  const results = entries.filter(
+    (entry) =>
+      (!committee || entry.committee === committee) &&
+      (!year || entry.date.startsWith(year)) &&
+      terms.every((term) => entry.folded.includes(term))
+  );
+
+  status.textContent = searchStatusText(results.length, search.query, missing);
+  renderSearchResults(results, terms);
+  // Schließt auch die Bildschirmtastatur und liest die Trefferzahl vor.
+  status.focus();
+}
+
+function setupSearch(ids) {
+  if (ids.length === 0) {
+    return;
+  }
+
+  const form = document.getElementById("searchForm");
+  const years = [...new Set(ids.map((id) => id.slice(0, 4)))].sort().reverse();
+  const committees = ids.map((id) => ({ committee: id.slice(11) || "council" }));
+
+  form.elements.gremium.replaceChildren(...committeeOptions(committees));
+  form.elements.jahr.replaceChildren(
+    new Option(uiText("search.allYears", "Alle Jahre"), ""),
+    ...years.map((year) => new Option(year, year))
+  );
+  form.addEventListener("submit", (event) => {
+    event.preventDefault();
+
+    const values = new URLSearchParams();
+
+    for (const [name, value] of new FormData(form)) {
+      if (value.trim()) {
+        values.set(name, value.trim());
+      }
+    }
+
+    // Gleiche Suche noch einmal: Die Adresse ändert sich nicht.
+    if (location.hash === `#${values}`) {
+      runSearch(ids);
+    } else {
+      location.hash = String(values);
+    }
+  });
+  form.elements.suche.addEventListener("input", updateSearchClear);
+  document.getElementById("searchClear").addEventListener("click", () => {
+    form.elements.suche.value = "";
+    updateSearchClear();
+
+    // Ohne "#" in der Adresse springt die Seite nicht nach oben.
+    if (readSearchHash()) {
+      history.pushState(null, "", location.pathname + location.search);
+      runSearch(ids);
+    }
+
+    form.elements.suche.focus();
+  });
+  window.addEventListener("hashchange", () => {
+    if (location.hash === "" || readSearchHash()) {
+      runSearch(ids);
+    }
+  });
+  // Der Browser kann das Feld beim Zurückgehen selbst gefüllt haben.
+  updateSearchClear();
+  document.getElementById("search").hidden = false;
+
+  if (readSearchHash()) {
+    runSearch(ids);
+  }
+}

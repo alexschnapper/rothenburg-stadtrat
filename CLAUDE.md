@@ -31,7 +31,7 @@ ESLint knows the top-level names of the other classic scripts in `assets/js/`, s
 
 ## Architecture
 
-- `index.html` is an overview: static cards that `overview.js` fills from the data files, each independently, so missing data only hides its own figures. `sitzplan.html` (`seatmap.js`), `sitzungen.html` (`sessions.js`, `meetings.js`, `agenda.js`, `archive.js`), and the budget pages each cover one section. `assets/js/site.js` loads first on every page: data loading, UI texts, and the build info in the footer.
+- `index.html` is an overview: static cards that `overview.js` fills from the data files, each independently, so missing data only hides its own figures. `sitzplan.html` (`seatmap.js`), `sitzungen.html` (`sessions.js`, `meetings.js`, `agenda.js`, `search.js`, `archive.js`), and the budget pages each cover one section. `assets/js/site.js` loads first on every page: data loading, UI texts, and the build info in the footer.
 - The header with navigation and the footer are generated into every page by `scripts/site-layout.mjs`. Edit it (or `site`/`footer` in `ui-texts.json`), then run `npm run generate:pages`; a unit test fails if a page is stale. A new page needs the marker comments, an entry in `PAGES`, and the deploy workflow.
 - `sitzplan.html` contains the static SVG scaffold (tables, central monitor, empty layers `#seatsLayer` and `#officialsLayer`) and the details panel.
 - `assets/js/seatmap.js` is a single classic script. `init()` fetches all data files in parallel, then renders the layers. Selecting something updates two places: the details panel (`showDetailsPanel`) and the central SVG monitor (`show*InMonitor`).
@@ -63,6 +63,8 @@ Data conventions: empty text is `""`, missing references are `null`, lists are a
 
 `data/agendas/<date>.json` (council) or `<date>-<committee>.json` is committed, one file per meeting, listed in `data/agendas/index.json`. Create one with `npm run import:agenda -- <pdf>` from the "Gesamtes Sitzungspaket" PDF the user downloads (`--source-url` only if `past-meetings.json` lacks the date); never commit the PDF, and review the output for private data. Re-importing overwrites the file, so repeat its `--remove-address` and `--remove-name` options; search the existing file for `im Original]` first. Known parsing pitfalls and the review checklist are in `docs/pdf-findings.md`. Meetings before 2025 are not in the calendar and get `manual: true`, which keeps them out of the overall total. `assets/js/agenda.js` renders it on `sitzungen.html` and calls it last, today, or next only if the meeting calendar (`previousCouncil` and `meetings` in `meetings.json`) confirms it; otherwise the heading just names the date. Texts are the original wording and proposals, not results.
 
+`search.js` searches all agendas in the browser and loads them on the first search. The query lives in the hash (`#suche=…&gremium=…&jahr=…`) so it never reaches a server; keep it there. `#top-<number>` opens an item.
+
 Committee IDs and the patterns that recognize them live in `scripts/committees.mjs`; display names are `committees` in `ui-texts.json`. Only council meetings count as last or next.
 
 `archive.js` lists all past council and committee meetings, tagged and filterable, and which agendas are missing. The dates come from `data/past-meetings.json` (committed, extended by `npm run update:past-meetings`) merged with `pastMeetings` in `meetings.json`. `sitzungen.html?sitzung=<file name without .json>#agenda` shows a specific agenda.
@@ -73,7 +75,7 @@ Committee IDs and the patterns that recognize them live in `scripts/committees.m
 
 ### UI texts
 
-Static markup binds to `ui-texts.json` through `data-ui-text` / `data-ui-aria-label` attributes holding a dot path; JS uses `uiText("path", "fallback")`. The text in the HTML is a fallback, so change both. `index.html` and the budget pages keep their own texts in the HTML. Required keys are listed in `tests/unit/ui-texts.test.js`.
+Static markup binds to `ui-texts.json` through `data-ui-text` / `data-ui-aria-label` / `data-ui-placeholder` attributes holding a dot path; JS uses `uiText("path", "fallback")`. The text in the HTML is a fallback, so change both. `index.html` and the budget pages keep their own texts in the HTML. Required keys are listed in `tests/unit/ui-texts.test.js`.
 
 ### Version and build info
 

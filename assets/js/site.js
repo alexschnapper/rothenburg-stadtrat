@@ -59,6 +59,7 @@ function applyUiTexts(texts) {
   for (const [attribute, apply] of [
     ["data-ui-text", (element, text) => { element.textContent = text; }],
     ["data-ui-aria-label", (element, text) => element.setAttribute("aria-label", text)],
+    ["data-ui-placeholder", (element, text) => { element.placeholder = text; }],
     ["data-ui-content", (element, text) => { element.content = text; }]
   ]) {
     for (const element of document.querySelectorAll(`[${attribute}]`)) {

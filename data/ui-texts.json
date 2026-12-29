@@ -146,5 +146,22 @@
     "finanz": "Finanzausschuss",
     "kultur": "Kulturausschuss",
     "pruefung": "Rechnungsprüfungsausschuss"
+  },
+  "search": {
+    "title": "Tagesordnungen durchsuchen",
+    "hint": "Findet Punkte, in denen alle Suchwörter vorkommen, auch als Wortteil. Durchsucht werden nur die bisher eingepflegten Sitzungen.",
+    "queryLabel": "Suchbegriff",
+    "yearLabel": "Jahr",
+    "allYears": "Alle Jahre",
+    "submit": "Suchen",
+    "more": "Weitere Treffer anzeigen",
+    "loading": "Suche läuft …",
+    "one": "1 Treffer für „{query}“",
+    "many": "{count} Treffer für „{query}“",
+    "none": "Keine Treffer für „{query}“.",
+    "incomplete": "Nicht alle Tagesordnungen konnten geladen werden, es können Treffer fehlen.",
+    "item": "Punkt",
+    "example": "z. B. Stadion",
+    "clear": "Suche löschen"
   }
 }

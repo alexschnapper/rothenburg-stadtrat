@@ -177,7 +177,7 @@ test.describe("Vergangene Sitzungen", () => {
       "1 von 2 Ausschusssitzungen seit Mai 2025 sind eingepflegt."
     ]);
 
-    const filter = page.getByLabel("Gremium");
+    const filter = page.locator("#archive").getByLabel("Gremium");
     await expect(filter.locator("option")).toHaveText([
       "Alle Gremien", "Stadtrat", "Bauausschuss", "Kulturausschuss"
     ]);
