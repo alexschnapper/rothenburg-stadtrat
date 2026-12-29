@@ -1285,6 +1285,123 @@ dl div[hidden] {
   background: var(--wood);
 }
 
+/* Themen im Stadtrat */
+
+.topics {
+  margin-bottom: 16px;
+}
+
+.topics .topics-year {
+  justify-items: start;
+  margin-top: 16px;
+}
+
+.topics .topics-basis {
+  margin: 12px 0;
+}
+
+.topic {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 4px 16px;
+  padding: 10px 0;
+  border-top: 1px solid var(--line);
+}
+
+.topic a {
+  font-weight: 750;
+  color: #004a9f;
+  text-underline-offset: 3px;
+}
+
+.topic-count {
+  font-weight: 750;
+}
+
+.topic-track {
+  grid-column: 1 / -1;
+  height: 12px;
+}
+
+.topic-bar {
+  min-width: 3px;
+  height: 100%;
+  background: var(--wood);
+  border-radius: 0 4px 4px 0;
+}
+
+.topics-values summary {
+  display: inline-block;
+  min-height: 44px;
+  padding: 8px 0;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+
+.topics-values summary::before {
+  content: "▸ " / "";
+}
+
+.topics-values[open] summary::before {
+  content: "▾ " / "";
+}
+
+.topics-table-wrap {
+  overflow-x: auto;
+}
+
+.topic a:focus-visible,
+.topics-values summary:focus-visible,
+.topics-table-wrap:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+}
+
+.topic-table {
+  width: 100%;
+  font-variant-numeric: tabular-nums;
+  border-collapse: collapse;
+}
+
+.topic-table caption {
+  padding: 8px 0;
+  font-weight: 750;
+  text-align: left;
+}
+
+.topic-table th,
+.topic-table td {
+  padding: 8px 10px;
+  text-align: right;
+  border-bottom: 1px solid var(--line);
+}
+
+.topic-table th:first-child {
+  padding-left: 0;
+  text-align: left;
+}
+
+.topic-total > * {
+  border-top: 2px solid var(--ink);
+}
+
+.topics h3 {
+  margin: 20px 0 8px;
+}
+
+.topics-limits {
+  max-width: 850px;
+  margin: 0 0 12px;
+  padding-left: 1.2em;
+}
+
+@media (forced-colors: active) {
+  .topic-bar {
+    forced-color-adjust: none;
+  }
+}
+
 .archive-list {
   margin: 0 0 12px;
   padding: 0;

@@ -200,6 +200,26 @@
     "votesOpposed": ", davon {count} mit Gegenstimmen",
     "changed": "anders als vorgeschlagen"
   },
+  "topics": {
+    "title": "Themen im Stadtrat",
+    "lead": "Wie viele Tagesordnungspunkte zu einem Thema gehören. Ein Thema führt zu den gezählten Punkten.",
+    "yearLabel": "Zeitraum",
+    "allYearsText": "aller Jahre",
+    "basis": "Eingepflegte Stadtratssitzungen {year}: {count} von {total}. Punkte mit Schlagwort: {items}.",
+    "basisIncomplete": "Eingepflegte Stadtratssitzungen {year}: {count}, weitere können fehlen. Punkte mit Schlagwort: {items}.",
+    "tableTitle": "Alle Jahre als Tabelle",
+    "tableLabel": "Themen aller Jahre als Tabelle",
+    "tableCaption": "Punkte je Thema und Jahr",
+    "tableTopic": "Thema",
+    "tableItems": "Punkte mit Schlagwort",
+    "tableMeetings": "Eingepflegte Sitzungen",
+    "limitsTitle": "Was die Zahlen nicht sagen",
+    "limitTags": "Die Schlagwörter vergibt dieses Projekt. Viele Punkte haben zwei und zählen dann bei beiden Themen.",
+    "limitCommittees": "Ausschüsse sind nicht mitgezählt, weil dort viele Tagesordnungen fehlen. Auch nichtöffentliche Punkte fehlen.",
+    "limitMeaning": "Die Zahl der Punkte sagt nichts über Dauer, Bedeutung oder Kosten.",
+    "limitBudget": "Ausgaben stehen hier nicht daneben: Die Themen passen nicht genau zu den Aufgabenbereichen im Haushalt.",
+    "budgetLink": "Ausgaben nach Aufgabenbereichen im Haushalt"
+  },
   "tags": {
     "bauen": "Bauen & Wohnen",
     "verkehr": "Verkehr",

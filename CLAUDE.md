@@ -31,7 +31,7 @@ ESLint knows the top-level names of the other classic scripts in `assets/js/`, s
 
 ## Architecture
 
-- `index.html` is an overview: static cards that `overview.js` fills from the data files, each independently, so missing data only hides its own figures. `sitzplan.html` (`seatmap.js`), `sitzungen.html` (`sessions.js`, `meetings.js`, `agenda.js`, `search.js`, `archive.js`), and the budget pages each cover one section. `assets/js/site.js` loads first on every page: data loading, UI texts, and the build info in the footer.
+- `index.html` is an overview: static cards that `overview.js` fills from the data files, each independently, so missing data only hides its own figures. `sitzplan.html` (`seatmap.js`), `sitzungen.html` (`sessions.js`, `meetings.js`, `agenda.js`, `search.js`, `archive.js`, `topics.js`), and the budget pages each cover one section. `assets/js/site.js` loads first on every page: data loading, UI texts, and the build info in the footer.
 - The header with navigation and the footer are generated into every page by `scripts/site-layout.mjs`. Edit it (or `site`/`footer` in `ui-texts.json`), then run `npm run generate:pages`; a unit test fails if a page is stale. A new page needs the marker comments, an entry in `PAGES`, and the deploy workflow.
 - `sitzplan.html` contains the static SVG scaffold (tables, central monitor, empty layers `#seatsLayer` and `#officialsLayer`) and the details panel.
 - `assets/js/seatmap.js` is a single classic script. `init()` fetches all data files in parallel, then renders the layers. Selecting something updates two places: the details panel (`showDetailsPanel`) and the central SVG monitor (`show*InMonitor`).
@@ -74,6 +74,8 @@ Faction motions live in `data/faction-motions.json` (meeting → item number →
 Committee IDs and the patterns that recognize them live in `scripts/committees.mjs`; display names are `committees` in `ui-texts.json`. Only council meetings count as last or next.
 
 `archive.js` lists all past council and committee meetings, tagged and filterable, and which agendas are missing. The dates come from `data/past-meetings.json` (committed, extended by `npm run update:past-meetings`) merged with `pastMeetings` in `meetings.json`. `sitzungen.html?sitzung=<file name without .json>#agenda` shows a specific agenda.
+
+`topics.js` counts tagged items of past council meetings per year; each topic links to the search with the same selection, so both counts match. Committees are left out because many agendas are missing. Do not put spending next to it: tags and budget areas do not map onto each other (almost half of the items carry two tags, and "Bildung & Kinder" spans three areas).
 
 ### Budget
 

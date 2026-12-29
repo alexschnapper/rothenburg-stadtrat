@@ -16,6 +16,7 @@ Die Versionsnummern folgen [Semantic Versioning](https://semver.org/lang/de/).
 - 15 Tagesordnungen aus 2016: zwölf vom Stadtrat, drei von Ausschüssen
 - gefasste Beschlüsse und Abstimmungsergebnisse zu 204 Tagesordnungspunkten aus 63 Sitzungen, neben dem Vorschlag der Verwaltung; fehlt ein Ergebnis, steht das dabei
 - Suche findet auch gefasste Beschlüsse und nennt das Ergebnis der Abstimmung; als Filter gibt es „Mit Gegenstimmen“ und „Anders als vorgeschlagen“
+- Sitzungen: Themen im Stadtrat zeigt je Jahr, wie viele Tagesordnungspunkte zu welchem Schlagwort gehören, mit Links zu den Punkten
 - vergangene Sitzungen lassen sich mit einem Klick nach einem oder mehreren Gremien filtern; „Alle Gremien“ setzt die Auswahl zurück
 
 ### Changed

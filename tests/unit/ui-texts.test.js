@@ -52,7 +52,8 @@ describe("UI-Texte", () => {
         "seatmap",
         "sessions",
         "site",
-        "tags"
+        "tags",
+        "topics"
       ].sort()
     );
   });
@@ -75,6 +76,25 @@ describe("UI-Texte", () => {
       "sessions.meetingsEmpty",
       "sessions.agendaEmpty",
       "sessions.sourceLink",
+
+      "topics.title",
+      "topics.lead",
+      "topics.yearLabel",
+      "topics.allYearsText",
+      "topics.basis",
+      "topics.basisIncomplete",
+      "topics.tableTitle",
+      "topics.tableLabel",
+      "topics.tableCaption",
+      "topics.tableTopic",
+      "topics.tableItems",
+      "topics.tableMeetings",
+      "topics.limitsTitle",
+      "topics.limitTags",
+      "topics.limitCommittees",
+      "topics.limitMeaning",
+      "topics.limitBudget",
+      "topics.budgetLink",
 
       "search.title",
       "search.hint",

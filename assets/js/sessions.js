@@ -50,6 +50,7 @@ async function initSessions() {
     resolutions: resolutions ?? {}
   });
   setupArchive(history, meetings, ids, agenda ? agendaId : null);
+  setupTopics(ids, tags ?? {}, history, meetings);
   setupSearch(ids, {
     tags: tags ?? {},
     motions: motions ?? {},
