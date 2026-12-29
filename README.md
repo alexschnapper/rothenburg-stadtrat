@@ -138,7 +138,7 @@ haushalt/                   Seiten je Haushaltsjahr, automatisch erzeugt
 vorhabenkarte.html          Karte und Liste der geplanten Investitionen
 barrierefreiheit.html       Informationen zur Barrierefreiheit
 assets/
-├── css/                    seatmap.css (gemeinsam), budget.css (Haushalt)
+├── css/                    tokens.css (Farben, Größen), seatmap.css (gemeinsam), budget.css (Haushalt)
 └── js/                     site.js (gemeinsam), overview.js (Übersicht), seatmap.js (Plan),
                             sessions.js, meetings.js, agenda.js, archive.js, topics.js
                             (Sitzungen),

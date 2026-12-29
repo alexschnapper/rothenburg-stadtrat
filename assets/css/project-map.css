@@ -20,9 +20,9 @@
   display: block;
   width: 100%;
   height: auto;
-  background: #f8f5ef;
+  background: var(--surface-soft);
   border: 1px solid var(--line);
-  border-radius: 12px;
+  border-radius: var(--radius-md);
 }
 
 .project-map path {
@@ -95,7 +95,7 @@
 }
 
 .map-marker:hover .map-disc {
-  fill: #f0e2d3;
+  fill: var(--surface-wood);
 }
 
 /* Auswahl: gefüllt und mit weißer Zahl */
@@ -116,8 +116,8 @@
   min-height: 9em;
   margin: 16px 0;
   padding: 14px 18px;
-  background: #f8f5ef;
-  border-radius: 12px;
+  background: var(--surface-soft);
+  border-radius: var(--radius-md);
 }
 
 .place-details > p,
@@ -140,9 +140,9 @@
 .place-projects small,
 .place-list small {
   display: block;
-  font-size: 0.9375rem;
+  font-size: var(--text-md);
   font-weight: 400;
-  color: #5f5b55;
+  color: var(--text-soft);
 }
 
 .place-list {
@@ -161,7 +161,7 @@
 
 .budget-page .place-list h3 {
   margin: 0;
-  font-size: 1rem;
+  font-size: var(--text-base);
 }
 
 @media (max-width: 600px) {

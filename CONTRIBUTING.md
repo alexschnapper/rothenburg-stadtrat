@@ -207,6 +207,11 @@ Dabei ist insbesondere zu prüfen:
 - Texte werden nicht abgeschnitten,
 - Hoch- und Querformat bleiben nutzbar.
 
+## Gestaltung
+
+Farben, Schriftgrößen und Rundungen kommen aus `assets/css/tokens.css`. Regeln
+und Ausnahmen stehen in [docs/design.md](docs/design.md).
+
 ## Barrierefreiheit
 
 Interaktive Änderungen sollen mindestens folgende Anforderungen berücksichtigen:
