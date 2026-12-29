@@ -2067,3 +2067,35 @@ code {
     padding: 16px 0 24px;
   }
 }
+
+/*
+ * Kontrastmodus: Der Browser ersetzt die Farben, auch durchsichtige. Ohne
+ * diese Regeln sähe jeder Knopf und jeder Navigationspunkt ausgewählt aus.
+ */
+@media (forced-colors: active) {
+  .site-header a:not([aria-current]) {
+    border-bottom-color: Canvas;
+  }
+
+  .legend-marker {
+    forced-color-adjust: none;
+  }
+
+  .legend-button[aria-pressed="true"] {
+    border-color: Highlight;
+  }
+
+  .archive-tab[aria-selected="true"],
+  .archive-chip[aria-pressed="true"] {
+    color: HighlightText;
+    forced-color-adjust: none;
+    background: Highlight;
+    border-color: Highlight;
+  }
+
+  .zone-label,
+  .audience text,
+  .mobile-summary text {
+    fill: CanvasText;
+  }
+}
