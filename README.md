@@ -217,7 +217,7 @@ in `haushalt.html` und `assets/js/budget.js`.
 npx playwright install chromium webkit   # einmalig, lädt die Testbrowser
 
 npm run test:all        # alle Prüfungen nacheinander
-npm run lint:html       # nur HTML
+npm run lint            # nur HTML, JavaScript und CSS
 npm run validate:data   # nur Daten
 npm test                # nur Unit-Tests
 npm run test:e2e        # nur Browser-Tests
@@ -249,6 +249,7 @@ npx playwright test tests/e2e/touch.spec.js
 
 | Ort | Inhalt |
 |-----|--------|
+| `eslint.config.mjs`, `.stylelintrc.json`, `.htmlhintrc` | Regeln für JavaScript, CSS und HTML |
 | `scripts/validate-data.mjs` | Pflichtfelder, eindeutige IDs und Verweise in den Daten |
 | `tests/unit/` | Daten, UI-Texte, Importe, erzeugte Seiten, lokaler Server und Buildinformationen |
 | `tests/e2e/seatmap.spec.js` | Auswahl, Tastatur, Layout in mehreren Breiten, Größe der Tippflächen |

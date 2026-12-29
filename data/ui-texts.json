@@ -100,8 +100,8 @@
       "repositoryLink": "Projekt auf GitHub"
     },
     "errors": {
-      "dataLoadTitle": "Hinweis:",
-      "dataLoadText": "Die Daten konnten nicht geladen werden. Starte die Seite über einen lokalen Webserver oder GitHub Pages.",
+      "dataLoadTitle": "Der Sitzplan ist gerade nicht verfügbar.",
+      "dataLoadText": "Bitte die Seite neu laden oder es später noch einmal versuchen.",
       "missingOfficialsLayer": "Das SVG-Element #officialsLayer wurde nicht gefunden.",
       "missingSeatsLayer": "Das SVG-Element #seatsLayer wurde nicht gefunden."
     }

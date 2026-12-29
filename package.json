@@ -12,13 +12,16 @@
     "update:meetings": "node scripts/update-meetings.mjs",
     "validate:data": "node scripts/validate-data.mjs",
     "lint:html": "htmlhint index.html haushalt.html barrierefreiheit.html \"haushalt/*.html\"",
+    "lint:js": "eslint .",
+    "lint:css": "stylelint \"assets/css/*.css\"",
+    "lint": "npm run lint:html && npm run lint:js && npm run lint:css",
     "test": "vitest run",
     "test:watch": "vitest",
     "test:e2e": "playwright test",
     "test:e2e:headed": "playwright test --headed",
     "test:e2e:ui": "playwright test --ui",
     "test:report": "playwright show-report",
-    "test:all": "npm run lint:html && npm run validate:data && npm test && npm run test:e2e"
+    "test:all": "npm run lint && npm run validate:data && npm test && npm run test:e2e"
   },
   "repository": {
     "type": "git",
@@ -40,9 +43,14 @@
   "homepage": "https://github.com/alexschnapper/rothenburg-stadtrat#readme",
   "devDependencies": {
     "@axe-core/playwright": "^4.14.1",
+    "@eslint/js": "^10.0.1",
     "@playwright/test": "^1.62.1",
+    "eslint": "^10.17.0",
+    "globals": "^17.15.1",
     "htmlhint": "^1.9.2",
     "pdfjs-dist": "^6.5.438",
+    "stylelint": "^18.3.0",
+    "stylelint-config-standard": "^41.1.0",
     "vitest": "^4.1.10"
   }
 }

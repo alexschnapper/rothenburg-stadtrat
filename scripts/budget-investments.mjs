@@ -93,7 +93,7 @@ function readProjects(pages, year) {
   let project = null;
   let isTitle = false;
   let side = null;
-  let item = null;
+  let item;
 
   for (const [index, lines] of pages.entries()) {
     if (!isProgram(lines)) {

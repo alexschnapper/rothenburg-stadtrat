@@ -131,7 +131,9 @@ test.describe("Haushaltsseite", () => {
     );
     await page.goto("/haushalt.html");
 
-    await expect(page.locator("#budgetError")).toBeVisible();
+    await expect(page.getByRole("alert")).toContainText(
+      "Haushaltszahlen sind gerade nicht verfügbar"
+    );
     await expect(page.locator("#budgetContent")).toBeHidden();
   });
 

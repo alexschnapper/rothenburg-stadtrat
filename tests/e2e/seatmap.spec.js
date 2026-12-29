@@ -1294,3 +1294,21 @@ test("Beschriftungen passen in die Fraktionsflächen", async ({ page }) => {
     expect(label).toBeLessThanOrEqual(segment);
   }
 });
+
+for (const file of ["people.json", "ui-texts.json"]) {
+  test(`meldet Ladefehler verständlich, wenn ${file} fehlt`, async ({
+    page
+  }) => {
+    await page.route(`**/data/${file}`, (route) =>
+      route.fulfill({ status: 500 })
+    );
+    await page.goto("/");
+
+    const alert = page.getByRole("alert");
+    await expect(alert).toHaveText(
+      "Der Sitzplan ist gerade nicht verfügbar. " +
+      "Bitte die Seite neu laden oder es später noch einmal versuchen."
+    );
+    await expect(alert).toBeVisible();
+  });
+}

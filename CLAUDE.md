@@ -13,11 +13,11 @@ UI texts, docs, test names, and code comments/error messages are in German. Comm
 ```bash
 npm ci
 npm run serve            # scripts/serve.mjs on :8080 (needed: the app fetches JSON, file:// won't work)
-npm run lint:html        # htmlhint on all HTML pages
+npm run lint             # htmlhint, ESLint, and Stylelint (lint:html, lint:js, lint:css)
 npm run validate:data    # checks the live data files
 npm test                 # Vitest unit tests
 npm run test:e2e         # Playwright; starts or reuses the server on :8080
-npm run test:all         # lint:html + validate:data + unit + e2e
+npm run test:all         # lint + validate:data + unit + e2e
 
 # Single tests
 npx vitest run tests/unit/room.test.js -t "ViewBox"
@@ -26,6 +26,8 @@ npx playwright install chromium webkit   # once, if the browsers are missing
 ```
 
 Playwright projects are `desktop-chromium`, `mobile-chromium` (Pixel 7), and `mobile-webkit` (iPhone 15); every e2e test runs in all three unless it skips itself. `touch.spec.js` uses real taps and skips desktop; `accessibility.spec.js` runs axe. Accessible names must contain the visible text.
+
+ESLint knows the top-level names of the other classic scripts in `assets/js/`, so an undefined name is a real mistake. It forbids `innerHTML`, `outerHTML`, and `insertAdjacentHTML` there: use `textContent` and `append`.
 
 ## Architecture
 
