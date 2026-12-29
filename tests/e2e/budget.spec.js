@@ -15,7 +15,7 @@ test.describe("Haushaltsseite", () => {
     await page.goto("/");
     await page.getByRole("main").getByRole("link", { name: "Haushalt" }).click();
 
-    await expect(page.locator("h1")).toHaveText("Haushalt der Stadt");
+    await expect(page.locator("h1")).toHaveText("Haushalt der Stadt Rothenburg ob der Tauber");
     await expect(page.locator("#budgetContent")).toBeVisible();
   });
 
@@ -433,7 +433,7 @@ test.describe("Seiten der Haushaltsjahre", () => {
     await expect(page.locator("h1")).toHaveText("Haushalt 2025");
 
     await page.getByRole("link", { name: "Zurück zur Haushaltsübersicht" }).click();
-    await expect(page.locator("h1")).toHaveText("Haushalt der Stadt");
+    await expect(page.locator("h1")).toHaveText("Haushalt der Stadt Rothenburg ob der Tauber");
   });
 
   test("vergleichen Entwurf, Plan und Ergebnis", async ({ page }) => {

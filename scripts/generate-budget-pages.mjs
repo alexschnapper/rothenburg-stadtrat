@@ -451,7 +451,7 @@ ${createHeader({ section: "haushalt.html", prefix: "../" })}
     </p>
 
     <header class="intro">
-      <p class="eyebrow">Haushalt der Stadt Rothenburg</p>
+      <p class="eyebrow">Haushalt der Stadt Rothenburg ob der Tauber</p>
       <h1>Haushalt ${year}</h1>
     </header>
 
