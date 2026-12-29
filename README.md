@@ -1,6 +1,7 @@
 # Stadtrat Rothenburg ob der Tauber
 
-Sitzplan, Sitzungen und Haushalt verständlich dargestellt.
+Direkt durchstöbern: Sitzplan, Sitzungen und Haushalt, schneller zu finden und
+durchsuchbar.
 
 [![Tests](https://github.com/alexschnapper/rothenburg-stadtrat/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/alexschnapper/rothenburg-stadtrat/actions/workflows/tests.yml)
 [![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-online-success)](https://alexschnapper.github.io/rothenburg-stadtrat/)
@@ -9,12 +10,13 @@ Sitzplan, Sitzungen und Haushalt verständlich dargestellt.
 ![Vitest](https://img.shields.io/badge/Unit%20tests-Vitest-6e9f18)
 
 > [!NOTE]
-> Dies ist ein unabhängiges Testprojekt in aktiver Entwicklung und kein Angebot
+> Freiwilliges Civic-Tech-Projekt in aktiver Entwicklung, kein offizielles Angebot
 > der Stadt. Maßgeblich sind immer die Originale im
 > [Ratsinformationssystem](https://ratsinfo.rothenburg.de/).
 >
-> Alle Angaben sind ohne Gewähr und ohne Anspruch auf Vollständigkeit. Grundlage
-> sind nur öffentlich zugängliche Unterlagen.
+> Grundlage sind öffentlich zugängliche Unterlagen, die heruntergeladen, eingelesen
+> und für die Ansicht aufbereitet werden. Je nach Stand und Format einzelner
+> Dokumente kann es Lücken oder Abweichungen geben. Alle Angaben ohne Gewähr.
 
 ## Was die Seite zeigt
 
@@ -41,9 +43,10 @@ Einstieg ist die [Übersicht](https://alexschnapper.github.io/rothenburg-stadtra
 
 ## Ziel des Projekts
 
-Informationen aus dem Stadtrat sind öffentlich, stecken aber oft in langen
-PDF-Dateien. Dieses Projekt bereitet sie so auf, dass man sie ohne Vorwissen
-versteht, auch auf dem Smartphone und mit Hilfsmitteln.
+Wer sitzt im Gremium, was steht auf der Tagesordnung und wo geht das Geld hin?
+Dieses Projekt macht öffentliche Infos aus dem Stadtrat schneller auffindbar und
+durchsuchbar, ohne dass man erst PDF-Pakete herunterladen und öffnen muss. Es soll
+zum Stöbern einladen, ohne Vorwissen, auch auf dem Smartphone und mit Hilfsmitteln.
 
 Rothenburg ob der Tauber ist das erste Beispiel. Langfristig sollen auch andere
 Kommunen die Bausteine nutzen können.
