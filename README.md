@@ -68,6 +68,7 @@ Mitgliederliste sagt nichts über den genauen Sitzplatz aus.
 - gefasste Beschlüsse und Abstimmungsergebnisse, soweit der Beschlusstext eingepflegt ist
 - Suche über alle eingepflegten Tagesordnungen und Beschlüsse, einzugrenzen nach Schlagwort, Fraktionsantrag, Ergebnis (Gegenstimmen, anders als vorgeschlagen), Gremium und Jahr
 - vergangene Sitzungen je Jahr, mit einem Klick nach Gremien gefiltert
+- Themen im Stadtrat: Zahl der Tagesordnungspunkte je Schlagwort und Jahr, ohne Ausschüsse
 
 Die Beschlussvorschläge stammen von der Verwaltung. Beschluss und Ergebnis der
 Abstimmung stehen daneben, soweit ein Beschlusstext vorliegt. Bei vielen Punkten
@@ -135,7 +136,7 @@ barrierefreiheit.html       Informationen zur Barrierefreiheit
 assets/
 ├── css/                    seatmap.css (gemeinsam), budget.css (Haushalt)
 └── js/                     site.js (gemeinsam), overview.js (Übersicht), seatmap.js (Plan),
-                            sessions.js, meetings.js, agenda.js, archive.js
+                            sessions.js, meetings.js, agenda.js, archive.js, topics.js
                             (Sitzungen),
                             budget-*.js (Haushalt),
                             project-map.js (Karte der Vorhaben)
@@ -365,6 +366,7 @@ npx playwright test tests/e2e/touch.spec.js
 | `tests/e2e/seatmap.spec.js` | Auswahl, Tastatur, Layout in mehreren Breiten, Größe der Tippflächen |
 | `tests/e2e/meetings.spec.js` | nächste Sitzung, Countdown, Zeitumstellung und fehlende Termine |
 | `tests/e2e/archive.spec.js` | Eingepflegte und fehlende Sitzungen, ältere Tagesordnungen |
+| `tests/e2e/topics.spec.js` | Themen im Stadtrat: Zahlen, Links in die Suche, Tabelle |
 | `tests/e2e/agenda.spec.js` | Tagesordnung vor, am und nach dem Sitzungstag, Beschlüsse |
 | `tests/e2e/project-map.spec.js` | Karte der Vorhaben, Liste und Bedienung per Tastatur |
 | `tests/e2e/budget.spec.js` | Haushaltsübersicht und Jahresseiten, Diagramme und Tabellen |

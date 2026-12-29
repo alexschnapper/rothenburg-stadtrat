@@ -239,6 +239,64 @@
       <div id="archivePanels"></div>
     </section>
 
+    <!-- Füllt assets/js/topics.js -->
+    <section
+      id="topics"
+      class="agenda topics"
+      aria-labelledby="topicsTitle"
+      hidden
+    >
+      <h2 id="topicsTitle" data-ui-text="topics.title">
+        Themen im Stadtrat
+      </h2>
+      <p data-ui-text="topics.lead">
+        Wie viele Tagesordnungspunkte zu einem Thema gehören. Ein Thema führt zu
+        den gezählten Punkten.
+      </p>
+      <p class="search-field topics-year">
+        <label for="topicsYear" data-ui-text="topics.yearLabel">Zeitraum</label>
+        <select id="topicsYear"></select>
+      </p>
+      <p id="topicsBasis" class="topics-basis" role="status"></p>
+      <ul id="topicsList" class="archive-list topics-list" role="list"></ul>
+      <details class="topics-values">
+        <summary data-ui-text="topics.tableTitle">Alle Jahre als Tabelle</summary>
+        <div
+          id="topicsTable"
+          class="topics-table-wrap"
+          role="region"
+          aria-label="Themen aller Jahre als Tabelle"
+          data-ui-aria-label="topics.tableLabel"
+          tabindex="0"
+        ></div>
+      </details>
+      <h3 data-ui-text="topics.limitsTitle">Was die Zahlen nicht sagen</h3>
+      <ul class="topics-limits">
+        <li data-ui-text="topics.limitTags">
+          Die Schlagwörter vergibt dieses Projekt. Viele Punkte haben zwei und
+          zählen dann bei beiden Themen.
+        </li>
+        <li data-ui-text="topics.limitCommittees">
+          Ausschüsse sind nicht mitgezählt, weil dort viele Tagesordnungen
+          fehlen. Auch nichtöffentliche Punkte fehlen.
+        </li>
+        <li data-ui-text="topics.limitMeaning">
+          Die Zahl der Punkte sagt nichts über Dauer, Bedeutung oder Kosten.
+        </li>
+        <li data-ui-text="topics.limitBudget">
+          Ausgaben stehen hier nicht daneben: Die Themen passen nicht genau zu
+          den Aufgabenbereichen im Haushalt.
+        </li>
+      </ul>
+      <a
+        class="next-meeting-link"
+        href="haushalt.html"
+        data-ui-text="topics.budgetLink"
+      >
+        Ausgaben nach Aufgabenbereichen im Haushalt
+      </a>
+    </section>
+
     <!-- Erscheint für eine gewählte oder eine bevorstehende Sitzung -->
     <section
       id="agenda"
@@ -339,6 +397,10 @@
   ></script>
   <script
     src="assets/js/archive.js"
+    defer
+  ></script>
+  <script
+    src="assets/js/topics.js"
     defer
   ></script>
   <script

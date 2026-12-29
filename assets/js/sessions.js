@@ -54,6 +54,7 @@ async function initSessions() {
     projectNames: projectLinks?.projects
   });
   setupArchive(history, meetings, ids, agenda ? agendaId : null);
+  setupTopics(ids, tags ?? {}, history, meetings);
   setupSearch(ids, {
     tags: tags ?? {},
     motions: motions ?? {},
