@@ -3,7 +3,7 @@ import { readFile, writeFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 
 /*
- * Kopf mit Navigation und Fußzeile für alle Seiten. Die Texte stehen in
+ * Sicherheitsregel, Kopf mit Navigation und Fußzeile für alle Seiten. Die Texte stehen in
  * data/ui-texts.json, die Version in package.json. In den Seiten stehen die
  * Bereiche zwischen Kommentaren und werden nicht von Hand geändert.
  */
@@ -27,6 +27,40 @@ export const PAGES = [
   "barrierefreiheit.html",
   "vorhabenkarte.html"
 ];
+
+/*
+ * Erlaubt dem Browser nur Inhalte dieser Website. Die Breite der Balken auf
+ * den Jahreskarten steht als style-Attribut im HTML, deshalb die Ausnahme
+ * "style-src-attr". Weitere Quellen nur mit Begründung ergänzen.
+ */
+const CONTENT_POLICY = [
+  "default-src 'none'",
+  "script-src 'self'",
+  "style-src 'self'",
+  "style-src-attr 'unsafe-inline'",
+  "img-src 'self'",
+  "connect-src 'self'",
+  "form-action 'self'",
+  "base-uri 'none'"
+].join("; ");
+
+// Zeichensatz und Regel stehen vor allem, was der Browser laden könnte.
+export const HEAD_START = `  <meta charset="utf-8">
+  <meta
+    http-equiv="Content-Security-Policy"
+    content="${CONTENT_POLICY}"
+  >`;
+
+function insertHeadStart(html) {
+  const pattern =
+    / *<meta charset="utf-8">(\n *<meta\s+http-equiv="Content-Security-Policy"[^>]*>)?/;
+
+  if (!pattern.test(html)) {
+    throw new Error("Die Angabe zum Zeichensatz fehlt.");
+  }
+
+  return html.replace(pattern, () => HEAD_START);
+}
 
 // Unterseiten im Hauptverzeichnis und der Bereich, zu dem sie gehören
 const PARENT_SECTIONS = { "vorhabenkarte.html": "haushalt.html" };
@@ -106,11 +140,14 @@ function replaceBlock(html, name, content) {
 }
 
 export function insertLayout(html, page) {
-  return replaceBlock(
-    replaceBlock(html, "Kopf", createHeader({ page, section: PARENT_SECTIONS[page] })),
+  const header = createHeader({ page, section: PARENT_SECTIONS[page] });
+  const framed = replaceBlock(
+    replaceBlock(html, "Kopf", header),
     "Fußzeile",
     createFooter({ page })
   );
+
+  return insertHeadStart(framed);
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {

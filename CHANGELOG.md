@@ -10,6 +10,7 @@ Die Versionsnummern folgen [Semantic Versioning](https://semver.org/lang/de/).
 ### Added
 
 - Haushalt: Pläne 2011 bis 2016 und Ergebnisse 2011 bis 2015 aus den Sitzungsunterlagen, dazu Kredite, Schulden, Hebesatz der Gewerbesteuer und Links zu den Beschlüssen; 2017 und 2018 stehen als „noch nicht eingepflegt“
+- Sicherheit: Der Browser lädt nur noch Inhalte dieser Website (Content Security Policy)
 - Haushalt: Kacheln für die früheren Jahre 2011 bis 2020 mit den vorhandenen Eckwerten und Hinweis, was noch fehlt
 - Übersicht: Suchfeld für Tagesordnungen und Beschlüsse, dazu Links zu den Themen im Stadtrat und zur Karte der Vorhaben
 - Haushalt: Inhaltsverzeichnis „Auf dieser Seite“ auf den Jahresseiten
