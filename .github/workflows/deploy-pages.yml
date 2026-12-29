@@ -37,7 +37,7 @@ jobs:
       - name: Statische Website vorbereiten
         run: |
           mkdir -p _site
-          cp index.html sitzplan.html sitzungen.html haushalt.html barrierefreiheit.html package.json _site/
+          cp index.html sitzplan.html sitzungen.html haushalt.html vorhabenkarte.html barrierefreiheit.html package.json _site/
           cp -R assets data haushalt _site/
 
       - name: CSS und JavaScript mit Buildnummer versehen

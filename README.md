@@ -86,6 +86,9 @@ fehlt er noch; die Seite weist dann darauf hin.
 ![Startseite zum Haushalt mit Karten für jedes Jahr und einem Liniendiagramm zur Entwicklung](docs/images/budget-overview.png)
 
 - jedes Diagramm auch als Tabelle
+- Karte der Vorhaben: wo die Stadt von 2027 bis 2030 investieren will, auch als Liste
+
+![Zwei Karten mit nummerierten Orten, daneben die Vorhaben eines Orts](docs/images/project-map.png)
 
 ### Überall
 
@@ -103,6 +106,7 @@ fehlt er noch; die Seite weist dann darauf hin.
 | Tagesordnung | Sitzungspaket (PDF) | von Hand, siehe [Tagesordnung](#tagesordnung) |
 | Beschlüsse und Ergebnisse | Beschlusstexte (PDF) | von Hand, siehe [Beschlüsse](#beschlüsse) |
 | Haushalt | Haushaltspläne der Stadt (PDF) | von Hand, siehe [Haushalt importieren](#haushalt-importieren) |
+| Karte und Orte der Vorhaben | [OpenStreetMap](https://www.openstreetmap.org/copyright), ODbL 1.0 | von Hand, siehe [Karte der Vorhaben](#karte-der-vorhaben) |
 | Fraktionen und Personen | öffentliche Angaben | von Hand in `data/` |
 
 ## Projektstatus
@@ -126,13 +130,15 @@ sitzplan.html               Sitzplan mit SVG-Grundgerüst
 sitzungen.html              nächster Termin und Tagesordnung
 haushalt.html               Haushalt der Stadt in Zahlen und Diagrammen
 haushalt/                   Seiten je Haushaltsjahr, automatisch erzeugt
+vorhabenkarte.html          Karte und Liste der geplanten Investitionen
 barrierefreiheit.html       Informationen zur Barrierefreiheit
 assets/
 ├── css/                    seatmap.css (gemeinsam), budget.css (Haushalt)
 └── js/                     site.js (gemeinsam), overview.js (Übersicht), seatmap.js (Plan),
                             sessions.js, meetings.js, agenda.js, archive.js
                             (Sitzungen),
-                            budget-*.js (Haushalt)
+                            budget-*.js (Haushalt),
+                            project-map.js (Karte der Vorhaben)
 data/
 ├── room.json               Raumgeometrie und Fraktionsbereiche
 ├── factions.json           Fraktionen
@@ -147,6 +153,8 @@ data/
 ├── past-meetings.json      Vergangene Sitzungen von Stadtrat und Ausschüssen aus dem Kalender der Stadt
 ├── budget.json             Haushaltszahlen, aus den Haushaltsplänen erzeugt
 ├── investments.json        Investitionen, aus den Haushaltsplänen erzeugt
+├── project-places.json     Orte der Vorhaben, von Hand zugeordnet
+├── project-map.json        Grundkarte aus OpenStreetMap, erzeugt
 ├── facilities.json         Einrichtungen, aus den Haushaltsplänen erzeugt
 └── ui-texts.json           Texte der Oberfläche
 docs/                       Konzepte und Datenmodell
@@ -297,6 +305,20 @@ Haushaltsjahr oder der beschlossene Haushalt braucht zusätzlich angepasste Text
 Stand und Termin oben in `haushalt.html`, dazu `COUNCIL_NOTES` und `YEAR_NOTES` in
 `scripts/generate-budget-pages.mjs`.
 
+### Karte der Vorhaben
+
+`data/project-places.json` nennt die Orte mit Koordinaten und Quelle (`osm`) und
+ordnet ihnen je Haushalt die Nummern der Vorhaben zu. Nur belegte Orte eintragen:
+ohne Beleg bleibt das Vorhaben weg und steht auf der Seite unter „Ohne Ort auf der
+Karte“. `note` erklärt, wenn ein Punkt nur ungefähr stimmt. Bei einem neuen Haushalt
+alle Zuordnungen prüfen, weil Nummern wiederverwendet werden.
+
+Die Grundkarte `data/project-map.json` erzeugt `scripts/generate-project-map.mjs`,
+die Aufrufe stehen dort am Anfang. Beide Dateien enthalten Daten von
+OpenStreetMap und stehen unter der
+[ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/), nicht unter der
+MIT-Lizenz.
+
 ## Tests
 
 ```bash
@@ -344,6 +366,7 @@ npx playwright test tests/e2e/touch.spec.js
 | `tests/e2e/meetings.spec.js` | nächste Sitzung, Countdown, Zeitumstellung und fehlende Termine |
 | `tests/e2e/archive.spec.js` | Eingepflegte und fehlende Sitzungen, ältere Tagesordnungen |
 | `tests/e2e/agenda.spec.js` | Tagesordnung vor, am und nach dem Sitzungstag, Beschlüsse |
+| `tests/e2e/project-map.spec.js` | Karte der Vorhaben, Liste und Bedienung per Tastatur |
 | `tests/e2e/budget.spec.js` | Haushaltsübersicht und Jahresseiten, Diagramme und Tabellen |
 | `tests/e2e/touch.spec.js` | Antippen, Scrollen zu den Details und zurück (nur Smartphone-Projekte) |
 | `tests/e2e/accessibility.spec.js` | automatische Prüfung mit [axe](https://github.com/dequelabs/axe-core) nach WCAG 2.2 A/AA |
