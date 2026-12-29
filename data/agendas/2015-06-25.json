@@ -1,0 +1,269 @@
+{
+  "meeting": {
+    "committee": "council",
+    "date": "2015-06-25",
+    "time": "19:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2015-06-18",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 21.05.15",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Campus Rothenburg ob der Tauber Finanzierung Stiftungsprofessur",
+      "reference": "VL-165/2015",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "I/1b Vorzimmer OB und ORR",
+        "background": [
+          "Der vom Bayerischen Staatsministerium für Bildung und Kultus, Wissenschaft und Kunst ausgeschriebene Wettbewerb „Partnerschaft Hochschule und Region“ beinhaltete als wesentliches Kriterium auch die Forderung, dass sich die örtliche Wirtschaft mit einbringt und möglichst eine Stiftungsprofessur installiert werden kann. Zu diesem Zweck wurden die Unternehmen der Region um eine entsprechende finanzielle Unterstützung gebeten. Bisher sind hierzu finanzielle Zusagen in Höhe von etwa 65.000 € pro Jahr für die Dauer von 5 Jahren eingegangen.",
+          "In einem Schreiben von Herrn Staatsminister Dr. Spaenle vom 29.04.2015 wies dieses darauf hin, dass bei einer Stiftungsprofessur mit Kosten in Höhe von 110.000-125.000 € jährlich auszugehen ist.",
+          "Um die Einrichtung einer Stiftungsprofessur zu ermöglichen, hatte der Stadtrat in nichtöffentlicher Diskussion in der Sitzung vom 21.05.2015 mit deutlicher Mehrheit seine Bereitschaft signalisiert, die nicht durch private Sponsoren gedeckten Mitteln für eine Stiftungsprofessur von städtischer Seite aus zu finanzieren. Oberbürgermeister Walter Hartl wurde gebeten, dies dem Wissenschaftsministerium mitzuteilen, was mit Schreiben vom 22.05.2015 erfolgte.",
+          "Hierüber ist nun Beschluss zu fassen.",
+          "Bis zur Einrichtung des Campus bemüht sich die Verwaltung zusätzliche Sponsorenzusagen zu erhalten."
+        ],
+        "costs": [
+          "Nach aktuellem Stand entstehen Kosten von bis zu 60.000 € pro Jahr, auf die Dauer von 5 Jahren."
+        ],
+        "decision": [
+          "Zur Einrichtung einer Stiftungsprofessur für den Campus Rothenburg ob der Tauber finanziert die Stadt auf die Dauer von 5 Jahren den nicht durch private Sponsorenmittel gedeckten Restbetrag."
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "title": "Antrag der Fraktion Bündnis 90/Die Grünen und der Fraktion Unabhängige Rothenburger: Resolution zu den Freihandelsabkommen TTIP, CETA und TISA",
+      "reference": "AT-1/2015",
+      "proposal": {
+        "kind": "Sitzungsantrag",
+        "department": "I/1b Vorzimmer OB und ORR",
+        "background": [
+          "Die Fraktion Bündnis 90/Die Grünen und die Fraktion Unabhängige Rothenburger haben mit Schreiben vom 16.6.2015 einen Antrag zur Beschlussfassung einer Resolution zu den Freihandelsabkommen TTIP, CETA und TISA gestellt. Auf das Antragsschreiben vom 16.6.2015 und den dortigen Beschlussantrag und die beigefügten Begründungen wird verwiesen.",
+          "Zudem wird zu Informationszwecken ein Positionspapier des Bundesministeriums für Wirtschaft und Energie und der kommunalen Spitzenverbände, sowie ein Informationsschreiben des Bayerischen Wirtschaftsministeriums beigefügt.",
+          "Beantragt wird wie folgt zu beschließen:",
+          "Die Stadt Rothenburg ob der Tauber lehnt die Abkommen TTIP, CETA und TISA ab.",
+          "Es handelt sich bei diesen Abkommen um Handelsverträge, die einen massiven Eingriff in die kommunale Selbstverwaltung darstellen. Die Stadt Rothenburg ob der Tauber wird diese ablehnende Haltung in geeigneter Weise gegenüber dem Gemeindetag, der Landes- und Bundesregierung sowie dem Europäischen Parlament deutlich machen.",
+          "Stattdessen sollen sich die politischen Gremien für ein alternatives Verhandlungsmandat der Europäischen Kommission in der Handelspolitik einsetzen, bei dem auch die kommunalen Spitzenverbände in die Verhandlungen mit einbezogen werden.",
+          "Der Bereich der öffentlichen Daseinsvorsorge unter Einschluss der öffentlichen Dienstleistungen (zum Beispiel Wasserversorgung und Abfallentsorgung) soll vom Geltungsbereich des Freihandelsabkommens ausgeschlossen werden.",
+          "Die Stadt Rothenburg ob der Tauber lehnt private Schiedsgerichtsverfahren ab, die keiner gerichtlichen Überprüfung unterzogen werden können."
+        ],
+        "costs": [],
+        "decision": []
+      }
+    },
+    {
+      "number": "4",
+      "title": "Generalsanierung und Erweiterung der Luitpold-Grundschule Rothenburg o.d.T., Topplerschulhaus, Topplerweg 15, Rothenburg ob der Tauber - Entscheidung über die kontrollierte Gebäudeentlüftung (Altbau)",
+      "reference": "VL-179/2015 1. Ergänzung",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Technik",
+        "background": [
+          "In die erste Kostenschätzung vom Büro Knoll & Konopatzki für o.g. Baumaßnahme war keine kontrollierte Be- und Entlüftungsanlage eingearbeitet, da eine Lüftungsanlage nicht zwingend erforderlich war und somit die Kosten nicht förderfähig waren.",
+          "Vom Stadtbauamt und vom Planungsbüro wurde jedoch vorgeschlagen, Lüftungsanlagen einzubauen.",
+          "Der Stadtrat hat mit Beschluss vom 27.09.2012 den Mehrkosten für den Einbau einer Lüftungsanlage in Höhe von EUR 918.000,-- gegenüber der ersten Kostenschätzung zugestimmt.",
+          "Im Zuge der Werkplanung Altbau wurde festgestellt, dass die geplante Variante der Klassenraumentlüftung als Einzellüftungsgeräte zur Deckenmontage aufwendiger ist als ursprünglich angenommen. Basierend auf dieser Feststellung wurden die Fachplaner und auch das Kollegium angewiesen, die Art der Ausführung sowie die Notwendigkeit einer Klassenraumlüftung im Altbau nochmals zu prüfen.",
+          "Das Ingenieurbüro Bautz (technische Gebäudeausrüstung) teilt mit, dass es keine verbindliche Richtlinie gibt, die eine Lüftungsanlage zwingend erfordert.",
+          "In einer Stellungnahme vom 15.05.2015 (siehe Anlage) teilt die Schulleitung folgendes mit: -„in den Fachräumen kann auf die Belüftung verzichtet werden, wenn die Fenster entsprechend zu öffnen sind.“ -„Wenn diese Voraussetzungen (Öffnen der Fenster) gegeben sind, kann auch in den Klassenzimmern auf die Belüftungsanlage verzichtet werden.“",
+          "Seitens des Architekturbüros wird auf die hohen Kosten und den hohen baulichen Aufwand für eine Lüftungsanlage im Altbau hingewiesen. In Anbetracht der gestalterischen und technischen Problempunkte im Inneren und Äußeren des Gebäudes ist der Einbau einer Lüftungsanlage in Frage zu stellen.",
+          "Das Architekturbüro Christl + Bruchhäuser schlägt vor auf die bisher geplante Klassenraumlüftung im Altbau entsprechend der Stellungnahme der Schulleitung komplett zu verzichten."
+        ],
+        "costs": [
+          "Entfall der kompletten Raumlüftungsanlage im Altbau gemäß der Stellungnahme/Wunsch des Schulleitungsteams und Lehrerkollegiums vom 15.05.2015",
+          "Einsparung Heizung, Lüftung, Sanitär ca. EUR 210.000,00",
+          "Einsparung bei weiteren betroffenen Gewerken ca. EUR 55.000,00 Summe ca. EUR 265.000,00"
+        ],
+        "decision": [
+          "Der Empfehlung des Architekturbüros wird zugestimmt; die Lüftungsanlage kann im Altbau komplett entfallen."
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "title": "Beteiligung der Stadt Rothenburg ob der Tauber an baulichen Maßnahmen für öffentliche Nutzung eines Raumes im Gebäude Kirchplatz 13 (Jakobsschulhaus) und Ermächtigung des Oberbürgermeisters zum Abschluss einer Vereinbarung mit der Ev.luth. Kirchengemeinde St. Jakob",
+      "reference": "VL-190/2015",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Technik",
+        "background": [
+          "Durch den Umbau des hosp. Gebäudes Spitalgasse 48 zum Schülerwohnheim sind Räume, die für verschiedene Treffen und Arbeitsgruppen (wie Arbeitskreis Inklusion, Sprachkurse, etc. siehe beigefügte Aufstellung) genutzt wurden, dauerhaft weggefallen.",
+          "Da die Stadt Rothenburg ob der Tauber nicht über Räume verfügt, wurde mit dem Evang. Luth. Pfarramt St. Jakob ein Raum im ehemaligen Jakobsschulhaus besichtigt. Der Raum ist sehr gut geeignet (Aufzug, Teeküche) muss aber für ca. EUR 10.000,-- hergerichtet werden (s. Anlage). Für die Regelung der Nutzungsmodalitäten soll eine Vereinbarung mit der Ev.-Luth. Kirchengemeinde St. Jakob geschlossen werden."
+        ],
+        "costs": [
+          "Mittel sind nicht im Haushalt 2015 eingeplant."
+        ],
+        "decision": [
+          "Herr Oberbürgermeister Walter Hartl wird ermächtigt, eine Vereinbarung mit der Evang. Luth. Kirchengemeinde St. Jakob abzuschließen. Diese soll die öffentliche Nutzung des Raumes im Gebäude Kirchplatz 13 und die finanzielle Beteiligung der Stadt Rothenburg ob der Tauber an den für die Nutzung notwendigen baulichen Maßnahmen beinhalten.",
+          "Die erforderlichen Haushaltsmittel in Höhe von ca. EUR 10.000,-- werden außerplanmäßig bereitgestellt."
+        ]
+      }
+    },
+    {
+      "number": "6",
+      "title": "Vergaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "6.1",
+      "title": "Neubau einer Kindertagesstätte, Herterichweg 21, Rothenburg ob der Tauber - Müllhaus - Lieferung und Montage einer Stahlkonstruktion - Nachtrag",
+      "reference": "VL-181/2015",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Technik",
+        "background": [
+          "Die Fa. Haag, Bettwar erhielt am 17.12.2014 den Auftrag über o.g. Arbeiten mit einer Auftragssumme von EUR 5.280,51.",
+          "Von der Fa. Haag wurde einen Nachtrag über EUR 1.176,20 vorgelegt. Der Nachtrag begründet sich wie folgt:",
+          "Der ursprünglich geplante Standort des Müllhauses musste aus Sicherheitsgründen nachträglich geändert werden.",
+          "Aufgrund der Nord- Südausrichtung und der notwendigen Größe des Baukörpers wäre die Einsicht von Westen auf den Haupteingang der Kindertagesstätte nahezu vollständig versperrt. Ein sicheres Überqueren der Straße wäre nicht mehr gewährleistet.",
+          "Durch Drehung des Baukörpers um 90° kann dieses Sicherheitsrisiko behoben werden. Ein ausreichender Abstand zur Straße und somit ausreichend Einsicht auf den Haupteingang wären gegeben.",
+          "Aufgrund dieser Drehung müssen Änderungen an der Stahlkonstruktion vorgenommen werden."
+        ],
+        "costs": [
+          "Mittel stehen im Rahmen der Gesamtbaumaßnahme zur Verfügung."
+        ],
+        "decision": [
+          "Der Nachtragsauftrag für Änderungen an der Stahlkonstruktion des Müllhauses der Kindertagesstätte wird der Fa. Haag, Bettwar erteilt. Auftragsgrundlage ist das Angebot vom 08.06.2015; die Auftragssumme beträgt EUR 1.176,20."
+        ]
+      }
+    },
+    {
+      "number": "6.2",
+      "title": "Stadtarchiv, Milchmarkt 2, Rothenburg ob der Tauber - Ertüchtigung einer Trockenbauwand zu F 90-Wand u.Einbau von Brandschutztüren T 30 Nachtrag",
+      "reference": "VL-182/2015",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Technik",
+        "background": [
+          "Die Fa. Pevak, Nordenberg, erhielt am 18.05.2015 den Auftrag zur Ausführung o.g. Arbeiten mit einer Auftragssumme von EUR 3.796,61.",
+          "Im Zuge der Arbeiten wurde nach Ausbau der Fenster und der Türe festgestellt, dass die vorhandene Wandkonstruktion aus standsicherheitstechnischen Gründen verstärkt werden muss. Der Aufwand hierfür beträgt EUR 314,58. Durch die Wandverstärkung wird ein breiteres Türfutter erforderlich. Die Mehrkosten für das Türfutter betragen EUR 613,56. Das Nachtragsangebot der Fa. Pevak vom 29.05.2015 beläuft sich somit insgesamt auf EUR 928,14."
+        ],
+        "costs": [
+          "Mittel stehen zur Verfügung."
+        ],
+        "decision": [
+          "Der Nachtragsauftrag für die Verstärkung der Wandkonstruktion und ein breiteres Türfutter im Stadtarchiv wird der Fa. Pevak, Nordenberg, erteilt. Auftragsgrundlage ist das Nachtragsangebot vom 29.05.2015; die Auftragssumme beträgt EUR 928,14."
+        ]
+      }
+    },
+    {
+      "number": "6.3",
+      "title": "Brunnen im Heringsbronnengäßchen (an der Franziskanerkirche), Rothenburg ob der Tauber; Brunnensanierung - Natursteinsanierungs- und -restaurierungsarbeiten - Nachträge 1 und 2",
+      "reference": "VL-183/2015",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Technik",
+        "background": [
+          "Das Steinatelier Herzig, Rot am See, erhielt am 27.05.2014 den Auftrag zur Ausführung der o.g. Arbeiten mit einer Auftragssumme von EUR 46.699,97 ./. 2 % Nachlass ohne Bedingung.",
+          "Die Fa. Herzig hat am 04.05.2015 ein Nachtragsangebot Nr. 1 über EUR 20.397,66 vorgelegt. Der Nachtrag begründet sich wie folgt:",
+          "Nachdem der Abbau des Brunnens durch die anstehenden statischen Maßnahmen an der Franziskanerkirche unumgänglich geworden ist, wurde das tatsächliche Ausmaß der Schäden am durch Altergänzung überformten Brunnenaufbau sichtbar. Eine herkömmliche Konservierung bzw. Restaurierung der stark geschädigten Sandsteinteile ist demnach nicht sinnvoll. Sämtliche Altantragungen und Reprofilierungen aus früheren Restaurierungsmaßnahmen haben sich aufgrund unterschiedlicher Dehnungsparameter vom Untergrund abgelöst und liegen nur noch hohl auf. Eine langfristige restauratorische Behandlung der Steinbauteile scheidet hier aus, da weder mit dem Einsatz von Kieselsäureester, noch mit dem Antrag von Steinersatzmassen eine zufriedenstellende und vor allem nachhaltige Sanierung erreicht werden kann. Der Austausch der defekten Sandsteinelemente durch Neuteile ist unumgänglich!",
+          "Eine Stellungnahme des Bayerischen Landesamtes für Denkmalpflege (BLfD) kommt zum gleichen Ergebnis und befürwortet den Austausch durch Neuteile. Das vorliegende Nachtragsangebot des Steinateliers Herzig ist nach Auskunft des BLfD wirtschaftlich.",
+          "Das Nachtragsangebot Nr. 2 des Steinateliers Herzig vom 18.05.2015 über EUR 13.466,58 beinhaltet den Abbau des Brunnens, den dadurch notwendigen Transport, die Einlagerung und den Rücktransport."
+        ],
+        "costs": [
+          "Mittel stehen zur Verfügung."
+        ],
+        "decision": [
+          "Die Nachtragsaufträge Nr. 1 und Nr. 2 für Natursteinsanierungs- und -restaurierungsarbeiten, Transporte und Einlagerung des Brunnens im Heringsbronnengäßchen werden dem Steinatelier Herzig, Rot am See erteilt. Auftragsgrundlage sind die Angebote vom 04.05.2015 und 18.05.2015; die Auftragssummen betragen EUR 20.397,66 und EUR 13.466,58 also insgesamt EUR 33.864,24."
+        ]
+      }
+    },
+    {
+      "number": "6.4",
+      "title": "Hosp. Gebäude Spitalgasse 48, Rothenburg ob der Tauber; Umbau zum Schülerwohnheim - Installationsarbeiten (Heizung, Lüftung, Sanitär) und Demontagearbeiten im Musterzimmer",
+      "reference": "VL-184/2015",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Technik",
+        "background": [
+          "Die Fa. Wenz, Rothenburg ob der Tauber, erhielt am 26.03.2015 den Auftrag für die Heizungsbau-, Lüftungsbau- und Sanitärarbeiten für das Musterzimmer im o.g. Gebäude. Die Auftragssumme beträgt EUR 10.439,17. Der erste Nachtrag in Höhe von EUR 1.021,39 (Brause- und Waschtischarmatur mit Zubehör) wurde bereits genehmigt. Im Auftrag wurden auch erforderliche Rückbauarbeiten der vorhandenen Installationen im Bereich des Musterzimmers berücksichtigt.",
+          "Die Fa. Wenz hat einen zweiten Nachtrag über EUR 7.121,19 vorgelegt. Dieser wurde vom beauftragen Ingenieurbüro geprüft. Die Mehrungen begründen sich wie folgt:",
+          "Aufgrund der sehr starken Schädigungen an den Deckenbalken im Musterzimmer mussten vom beauftragten Zimmerer umfangreiche Reparaturmaßnahmen an Deckenbalken und Fachwerkwand durchgeführt werden. Dazu musste mehr Bestandsinstallation als im Hauptangebot berücksichtigt rückgebaut werden. Wegen der vorhandenen umständlichen Leitungsführungen Wasser und fehlender, bzw. nicht mehr funktionierender Absperrventile, mussten u. a. die Leitungen im DG „vereist“ werden, um diese im 2.OG abtrennen, zurückbauen und verschließen zu können.",
+          "Für die vorgezogenen Rückbauarbeiten der Oberböden und neuzeitlichen Einbauten und Verkleidungen musste in allen betroffenen Bereichen „Medienfreiheit“ sichergestellt werden. D. h. die Strom- und Wasser- und Heizleitungen mussten für die Abbrucharbeiten „stillgelegt“ werden."
+        ],
+        "costs": [
+          "Mittel stehen im Rahmen der Gesamtbaumaßnahme zur Verfügung."
+        ],
+        "decision": [
+          "Der Nachtragsauftrag für Installationsarbeiten (Heizung-, Lüftung, Sanitar) und Demontagearbeiten im Musterzimmer für das Schülerwohnheim im hosp. Gebäude Spitalgasse 48 wird der Fa. Wenz, Rothenburg ob der Tauber, erteilt. Auftragsgrundlage ist das Angebot vom 20.05.2015; die Auftragssumme beträgt EUR 7.121,19."
+        ]
+      }
+    },
+    {
+      "number": "6.5",
+      "title": "Verwaltungsgebäude Grüner Markt 1, Rothenburg ob der Tauber; Umbau EG \"barrierefrei\" - Trockenbau, Putz- und Malerarbeiten - Auftragserweiterung",
+      "reference": "VL-185/2015",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Technik",
+        "background": [
+          "Die Fa. Bauereiß GmbH; Rothenburg ob der Tauber erhielt am 10.09.2014 den Auftrag zur Ausführung der Trockenbau-, Putz- und Malerarbeiten für den „barrierefreien“ Umbau EG Grüner Markt 1 mit einer Auftragssumme von EUR 16.602,76.",
+          "Das abschließende Aufmaß liegt vor. Die Gesamtmaßnahmen schließen mit EUR 20.243,04 ab. Gegenüber dem Leistungsverzeichnis wurden mehr Wand- und Deckenflächen überarbeitet, bzw. Zusatzarbeiten ausgeführt. U. a. wurden die Oberflächen des an das Eingangsbüro des Standesamtes anschließenden Gewölberaumes und die Fenster und Heizkörper überarbeitet."
+        ],
+        "costs": [
+          "Kostenhochrechnung EUR 20.000,--. Mittel stehen im Rahmen der Gesamtbaumaßnahme zur Verfügung."
+        ],
+        "decision": [
+          "Der Überschreitung der Auftragssumme für Trockenbau-, Putz- und Malerarbeiten beim Umbau des Verwaltungsgebäudes Grüner Markt 1, EG, in Höhe von EUR 3.640,28 wird zugestimmt."
+        ]
+      }
+    },
+    {
+      "number": "6.6",
+      "title": "Neubau einer Kindertagesstätte, Herterichweg 21, Rothenburg ob der Tauber - Bodenbelagsarbeiten - Auftragserweiterung",
+      "reference": "VL-188/2015",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Technik",
+        "background": [
+          "Die Fa. Toman, Ansbach, erhielt am 22.01.2015 den Auftrag über o.g. Arbeiten mit einer Auftragssumme von EUR 14.451,72.",
+          "Von der Fa. Toman wurde am 04.05.2015 ein Nachtragsangebot über EUR 2.781,39 vorgelegt. Der Nachtrag begründet sich wie folgt:",
+          "Die Ausschreibungen sind grundsätzlich produktneutral zu verfassen. Durch die Fa. Toman wurde ein Bodenbelag des Herstellers „Tarkett“ angeboten. Dieser ist als technisch gleichwertig zu den Bodenbelägen von „Forbo“ anzusehen. Jedoch verfügt jeder Hersteller nur über eine gewisse Farbpalette. Nach Bemusterung der bei Tarkett verfügbaren Beläge musste festgestellt werden, dass diese keineswegs mit dem Gesamtfarbkonzept vereinbar sind. Folglich wurde auf einen Belag eines anderen Herstellers zurückgegriffen. Dadurch sind der Fa. Toman Mehrkosten (EUR 6,20/m² netto) im Einkauf entstanden. Außerdem sollen die Sockelleisten zusätzlich mit Außeneckschutzprofilen (Mehrpreis EUR 384,30 zuzügl. MwSt.) versehen werden. Unter Berücksichtigung dieser Mehrkosten liegt die Gesamtangebotssumme der Fa. Toman noch immer unter der Angebotssumme dies Bieters der Rangfolge 2."
+        ],
+        "costs": [
+          "Mittel stehen im Rahmen der Gesamtbaumaßnahme zur Verfügung."
+        ],
+        "decision": [
+          "Die Mehrkosten durch Produktwechsel und zusätzliche Schutzprofile für die Sockelleisten im Rahmen der Bodenbelagsarbeiten beim Neubau der Kindertagesstätte Herterichweg 21, werden genehmigt. Grundlage ist das Angebot der Fa. Toman, Ansbach vom 04.05.2015; die Auftragssumme beträgt EUR 2.781,39."
+        ]
+      }
+    },
+    {
+      "number": "7",
+      "title": "Änderung der Geschäftsordnung",
+      "reference": "VL-187/2015",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "I/1b Vorzimmer OB und ORR",
+        "background": [
+          "Der neu konstituierte Stadtrat hat sich im Jahr 2014 eine neue Geschäftsordnung gegeben, die gegenüber der bisherigen Geschäftsordnung verschiedene Änderungen, Ergänzungen und Konkretisierungen enthielt. Die Geschäftsordnung orientiert sich in weiten Teilen an einer Empfehlung des Bayerischen Gemeindetages.",
+          "Mit der neuen Geschäftsordnung wurden nun über den Zeitraum von einem Jahr Erfahrungen gesammelt. Dabei hat sich an einzelnen Stellen gezeigt, dass weitre Konkretisierungen aus Sicht der Verwaltungspraxis sinnvoll erscheinen.",
+          "Insoweit wurde eine Umfrage in den einzelnen Referaten in der Verwaltung vorgenommen.",
+          "Es wird daher vorgeschlagen die Geschäftsordnung wie in der Anlage ausgewiesen zu ändern. Die Änderungen gegenüber der bisher aktuellen Geschäftsordnung sind farbig rot markiert."
+        ],
+        "costs": [],
+        "decision": [
+          "Der Stadtrat beschließt anliegende Geschäftsordnung und deren Inkrafttreten mit Wirkung zum 1.7.2015. Gleichzeitig tritt die Geschäftsordnung vom 9.5.2014 außer Kraft."
+        ]
+      }
+    },
+    {
+      "number": "8",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "9",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

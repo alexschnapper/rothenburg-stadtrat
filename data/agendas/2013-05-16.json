@@ -16,7 +16,8 @@
         "kind": "Beschlussvorlage",
         "department": "Hochbau-Technik",
         "background": [
-          "Nachdem der Auftrag für die Architektenleistungen für o.g. Baumaßnahme an das Büro Christl + Bruchhäuser, Frankfurt vergeben wurde, fanden Gespräche mit dem Stadtbauamt, den Fachingenieuren Heizung-, Lüftung- und Elektrotechnik, Brandschutzplaner, Bauphysiker, SiGeKo, Küchenplaner, usw. statt. Außerdem wurde die neue Schulleitung Frau Schirner eingebunden. Die überarbeitete Planung wurde mit der Regierung von Mittelfranken abgesprochen. Die Umplanungen entsprechen weitgehend den Präsentationen des VOF-Verfahrens durch das Büro Christl + Bruchhäuser, Frankfurt. Die einzelnen Wünsche und Anregungen wurden abgestimmt und in die Planung eingearbeitet.",
+          "Nachdem der Auftrag für die Architektenleistungen für o.g. Baumaßnahme an das Büro Christl + Bruchhäuser, Frankfurt vergeben wurde, fanden Gespräche mit dem Stadtbauamt, den Fachingenieuren Heizung-, Lüftung- und Elektrotechnik, Brandschutzplaner, Bauphysiker, SiGeKo, Küchenplaner, usw. statt. Außerdem wurde die neue Schulleitung Frau Schirner eingebunden. Die überarbeitete Planung wurde mit der Regierung von Mittelfranken abgesprochen. Die Umplanungen entsprechen weitgehend den Präsentationen des VOF-Verfahrens durch das Büro Christl + Bruchhäuser, Frankfurt.",
+          "Die einzelnen Wünsche und Anregungen wurden abgestimmt und in die Planung eingearbeitet.",
           "Für die technische Gebäudeausrüstung wurde vom Büro ibb Bautz, Ansbach ein Lüftungskonzept mit Einzelraumlüftungen erarbeitet. Vorteil der Einzelraumlüftung ist eine einfachere Handhabung der Wartung sowie die flexiblere Steuerung für die einzelnen Klassenzimmer. Im Altbau sind durch die gewählte Variante (Montage jeweils unter der Decke) geringe Eingriffe in die Bausubstanz notwendig.",
           "Die genaue Vorstellung des momentanen Planungsstandes und der dazu ermittelten vorläufigen Kosten erfolgt durch das Büro Christl + Bruchhäuser, Frankfurt und dem Büro ibb Bautz, Ansbach, in der Sitzung."
         ],
@@ -124,9 +125,12 @@
           "Die Beitragsschuld entsteht mit Ablauf des Kalenderjahres, auf das sie sich bezieht.",
           "Bisheriger Text § 7 Nr. 1:",
           "Auf die Beitragsschuld werden die für den Veranlagungszeitraum entrichteten Vorauszahlungen angerechnet.",
-          "Neufassung (redaktionelle Anpassung): Auf die Beitragsschuld wird die für den Veranlagungszeitraum entrichtete Vorauszahlung angerechnet.",
-          "Bisheriger Text § 7 Nr. 2: Waren die Vorauszahlungen höher als die im Bescheid festgesetzte Beitragsschuld, so wird dem Beitragsschuldner der Unterschiedsbetrag unverzüglich nach Zustellung des Bescheides gutgebracht.",
-          "Neufassung (inhaltliche Anpassung): War die Vorauszahlung höher als der festgesetzte Beitrag, so wird der Unterschiedsbetrag unverzüglich nach Bekanntgabe des Bescheides erstattet.",
+          "Neufassung (redaktionelle Anpassung):",
+          "Auf die Beitragsschuld wird die für den Veranlagungszeitraum entrichtete Vorauszahlung angerechnet.",
+          "Bisheriger Text § 7 Nr. 2:",
+          "Waren die Vorauszahlungen höher als die im Bescheid festgesetzte Beitragsschuld, so wird dem Beitragsschuldner der Unterschiedsbetrag unverzüglich nach Zustellung des Bescheides gutgebracht.",
+          "Neufassung (inhaltliche Anpassung):",
+          "War die Vorauszahlung höher als der festgesetzte Beitrag, so wird der Unterschiedsbetrag unverzüglich nach Bekanntgabe des Bescheides erstattet.",
           "Da die inhaltlichen Anpassungen keine Schlechterstellung der Abgabenpflichtigen nach sich zieht, ist ein rückwirkender Erlass der Satzung möglich."
         ],
         "costs": [
@@ -152,16 +156,31 @@
         "department": "Hochbau-Technik",
         "background": [
           "Vom Ingenieurbüro Baumann, Sachverständiger für Sportplatzbau (u.a. Planung und Ausschreibung Kunstrasenspielfeld) wurde im Spätsommer 2010 eine fachliche Flächenbeurteilung mit Renovierungs- und Regenerationsempfehlung ausgesprochen.",
-          "Das Spielfeld weist Funktionseinschränkungen mit mangelhafter Flächenstabilität auf. Als Grund der Einschränkung ist die mangelhafte mechanische Regenerationsbearbeitung zu nennen, wobei der Pflegezustand der Rasenfläche als gut zu bezeichnen ist. Die Rasendeckschicht bis ca. 5/6 cm ist normal verdichtet, die Rasentragschicht ab ca. 5/6 cm weist eine deutlich höhere Verdichtung auf. Die Oberschicht des Spielfeldes weist eine intensive Filzschicht von 4,5 bis 5 cm auf, die im unteren Bereich bereits kompostiert ist. Die Ursachen hierfür sind:",
+          "Das Spielfeld weist Funktionseinschränkungen mit mangelhafter Flächenstabilität auf. Als Grund der Einschränkung ist die mangelhafte mechanische Regenerationsbearbeitung zu nennen, wobei der Pflegezustand der Rasenfläche als gut zu bezeichnen ist.",
+          "Die Rasendeckschicht bis ca. 5/6 cm ist normal verdichtet, die Rasentragschicht ab ca. 5/6 cm weist eine deutlich höhere Verdichtung auf. Die Oberschicht des Spielfeldes weist eine intensive Filzschicht von 4,5 bis 5 cm auf, die im unteren Bereich bereits kompostiert ist.",
+          "Die Ursachen hierfür sind:",
           "– Verdichtung durch intensive Nutzung",
           "– unzureichende Tiefenlockerung bei mechanischer Flächenbearbeitung",
           "– unzureichende mechanische Flächenbearbeitung, insbesondere fehlendes oder sehr mangelhaftes Vertikutieren (dadurch intensive Filzentwicklung).",
           "Wird beim jetzigen Zustand keine Rasenrenovierung und –regeneration durchgeführt, wird eine Generalsanierung für das Rasenspielfeld fällig. Hierbei würden Kosten von mehr als EUR 110.000,-- anfallen und der Platz wäre für mind. eine Saison nicht nutzbar. Beim Einsatz von Rollrasen, um die Dauer der Ausfallzeit um 12 Wochen zu verkürzen, würden nochmals ca. EUR 65.000,-- dazukommen.",
-          "Für die Rasenrenovierung und –regeneration wurden 5 Angebote eingeholt. Von 4 Firmen wurde ein entsprechendes Angebot abgegeben. Die nachgerechneten Angebotsendsummen lauten: Angebot 1: Rasenrenovierung und –regeneration 2013 1. Firma a) EUR 16.568,37 2. Firma b) EUR 23.178,34 3. Firma c) Objekt und Landschaft, Hausheim EUR 24.008,85 4. Firma d) EUR 24.825,15 Angebot 2: Rasenregeneration für 5 Jahre",
-          "1. Firma a) EUR 31.613,55 = 6.322,71 EUR/Jahr 2. Firma c) Objekt und Landschaft, Hausheim EUR 40.399,31 = 8.079,86 EUR/Jahr 3. Firma d) EUR 43.968,42 = 8.793,68 EUR/Jahr 4. Firma b) EUR 65.513,49 = 13.102,70 EUR/Jahr",
-          "Da die Firma a) bei beiden Angeboten jeweils weit unter den Mitbietern lag, wurden Erkundigungen über die Firma bzw. die Arbeits- und Ausführungsweise eingeholt. Die Auskünfte ergaben, dass oft über Nachträge und Stundenleistungen Nachforderungen gestellt werden. Des Weiteren werden die Leistungen nicht in der Art wie ausgeschrieben ausgeführt.",
+          "Für die Rasenrenovierung und –regeneration wurden 5 Angebote eingeholt. Von 4 Firmen wurde ein entsprechendes Angebot abgegeben. Die nachgerechneten Angebotsendsummen lauten:",
+          "Angebot 1: Rasenrenovierung und –regeneration 2013",
+          "1. Firma a) EUR 16.568,37",
+          "2. Firma b) EUR 23.178,34",
+          "3. Firma c) Objekt und Landschaft, Hausheim EUR 24.008,85",
+          "4. Firma d) EUR 24.825,15",
+          "Angebot 2: Rasenregeneration für 5 Jahre",
+          "1. Firma a) EUR 31.613,55 = 6.322,71 EUR/Jahr",
+          "2. Firma c) Objekt und Landschaft, Hausheim EUR 40.399,31 = 8.079,86 EUR/Jahr",
+          "3. Firma d) EUR 43.968,42 = 8.793,68 EUR/Jahr",
+          "4. Firma b) EUR 65.513,49 = 13.102,70 EUR/Jahr",
+          "Da die Firma a) bei beiden Angeboten jeweils weit unter den Mitbietern lag, wurden Erkundigungen über die Firma bzw. die Arbeits- und Ausführungsweise eingeholt.",
+          "Die Auskünfte ergaben, dass oft über Nachträge und Stundenleistungen Nachforderungen gestellt werden. Des Weiteren werden die Leistungen nicht in der Art wie ausgeschrieben ausgeführt.",
           "Angebot 1 und 2 zusammengefasst:",
-          "1. Firma a) EUR 48.181,91 2. Firma c) Objekt und Landschaft, Hausheim EUR 64.408,16 3. Firma d) EUR 68.793,57 4. Firma b) EUR 88.691,83",
+          "1. Firma a) EUR 48.181,91",
+          "2. Firma c) Objekt und Landschaft, Hausheim EUR 64.408,16",
+          "3. Firma d) EUR 68.793,57",
+          "4. Firma b) EUR 88.691,83",
           "Die Rasenrenovierung und –regeneration 2013 sowie die Rasenregeneration für die Jahre 2014 – 2018 sollen an einen Auftragnehmer vergeben werden, da die Ausführungsart mit Pflege und Düngung aufeinander abgestimmt sind und die Kosten für die Rasenregeneration für die Jahre 2014 – 2018 festgeschrieben werden soll.",
           "Die Firma Objekt und Landschaft, Hausheim liegt mit ihren Angeboten 1 und 2 an zweiter Stelle. Die Preise entsprechen dem aktuellen Preisgefüge und entsprechen der Kostenschätzung. Des Weiteren hat die Firma Objekt und Landschaft, Hausheim bereits mehrere Aufträge für den Schulverband Rothenburg ob der Tauber Hauptschule zur vollsten Zufriedenheit ausgeführt.",
           "Es wird vorgeschlagen, der Firma Objekt und Landschaft, Hausheim, den Auftrag auf der Grundlage der Angebote vom 07.03.2013 zu erteilen."
@@ -170,7 +189,8 @@
           "Mittel für die Rasenrenovierung und –regeneration 2013 sind im Haushalt 2013 eingeplant. Die Mittel für die Rasenregeneration für die Jahre 2014 – 2018 sind jährlich in Höhe von EUR 8.500,-- einzuplanen."
         ],
         "decision": [
-          "Der Auftrag für die Ausführung der Rasenrenovierung und –regeneration 2013 sowie für die Rasenregeneration für 5 Jahre (2014 – 2018) soll an die Firma Objekt und Landschaft, Hausheim, vergeben werden. Auftragsgrundlage sind die Angebote vom 07.03.2013; die Auftragssumme beträgt für Angebot 1 EUR 24.008,85; für Angebot 2 insgesamt EUR 40.399,31 (jährlich EUR 8.079,86). Die Mittel für die Jahre 2014 – 2018 sind bereitzustellen."
+          "Der Auftrag für die Ausführung der Rasenrenovierung und –regeneration 2013 sowie für die Rasenregeneration für 5 Jahre (2014 – 2018) soll an die Firma Objekt und Landschaft, Hausheim, vergeben werden. Auftragsgrundlage sind die Angebote vom 07.03.2013; die Auftragssumme beträgt für Angebot 1 EUR 24.008,85; für Angebot 2 insgesamt EUR 40.399,31 (jährlich EUR 8.079,86).",
+          "Die Mittel für die Jahre 2014 – 2018 sind bereitzustellen."
         ]
       }
     },
@@ -182,7 +202,8 @@
         "kind": "Beschlussvorlage",
         "department": "Tiefbau-Technik",
         "background": [
-          "In letzter Zeit wurden vom Stadtbauamt die Mäharbeiten im Stadtgebiet und in den Ortsteilen jährlich ausgeschrieben. Immer mit dem gleichen Ergebnis, dass die Diakonie Neuendettelsau bei weitem das günstigste Angebot hierfür abgab. Vom Stadtbauamt und der Diakonie wurde nun angedacht, um hier gegenseitige Synergieeffekte zu nutzen, eine längerfristige Vereinbarung (3 Jahre) über die Mäharbeiten abzuschließen. Für die Stadt sind die günstigen Preise für diese Zeit gesichert, die jährliche Ausschreibung kann eingespart werden und das soziale Engagement im Bereich der Behinderten ist gewahrt. Für die Diakonie ist somit eine langfristige Fortführung des Beschäftigungsprogrammes für behinderte Personen in Rothenburg o.d.Tbr. gesichert. Die jährlichen Kosten für die Mäharbeiten liegen bei 15.190,39 €. Für die gesamte Laufzeit von 3 Jahren fallen Kosten von 45.571,17 € an."
+          "In letzter Zeit wurden vom Stadtbauamt die Mäharbeiten im Stadtgebiet und in den Ortsteilen jährlich ausgeschrieben. Immer mit dem gleichen Ergebnis, dass die Diakonie Neuendettelsau bei weitem das günstigste Angebot hierfür abgab. Vom Stadtbauamt und der Diakonie wurde nun angedacht, um hier gegenseitige Synergieeffekte zu nutzen, eine längerfristige Vereinbarung (3 Jahre) über die Mäharbeiten abzuschließen. Für die Stadt sind die günstigen Preise für diese Zeit gesichert, die jährliche Ausschreibung kann eingespart werden und das soziale Engagement im Bereich der Behinderten ist gewahrt. Für die Diakonie ist somit eine langfristige Fortführung des Beschäftigungsprogrammes für behinderte Personen in Rothenburg o.d.Tbr. gesichert.",
+          "Die jährlichen Kosten für die Mäharbeiten liegen bei 15.190,39 €. Für die gesamte Laufzeit von 3 Jahren fallen Kosten von 45.571,17 € an."
         ],
         "costs": [
           "Mittel sind im Haushalt 2013 eingeplant."
@@ -200,14 +221,18 @@
         "kind": "Beschlussvorlage",
         "department": "Hochbau-Technik",
         "background": [
-          "Im Hinblick auf die zunehmende Nachfrage nach Kindergarten- und Krippenplätzen in Rothenburg ob der Tauber hat der Stadtrat am 31.01.2013 die Errichtung einer viergruppigen, altersgeöffneten Kindertageseinrichtung mit zwei Krippengruppen und zwei Regelgruppen im neuen Baugebiet Heckenacker Mitte beschlossen. Der Bebauungsplan XXII Heckenacker Mitte ist mittlerweile rechtskräftig. Gemäß v.g. Stadtratsbeschluss soll die Planung, Bauausführung, Finanzierung und Trägerschaft an einen Betreiber übertragen werden. Die Leistungen sind auszuschreiben. Von der Beratungsgesellschaft für Behörden mbH, Büro München, wurde ein Angebot für eine Wirtschaftlichkeitsuntersuchung und für die Begleitung des Ausschreibungsverfahrens für den Neubau der Kindertagesstätte eingeholt. Danach beträgt die Vergütung für Leistungsmodul 1 vorläufige Wirtschaftlichkeitsuntersuchung EUR 10.710,-- Leistungsmodul 2 Begleitung des Ausschreibungsverfahrens EUR 53.788,- abschließende Wirtschaftlichkeitsuntersuchg. EUR 4.998,- EUR 58.786,--. Gesamtsumme EUR 69.496,-- Die Leistungsmodule können getrennt voreinander beauftragt werden. Derzeit soll lediglich Leistungsmodul 1 beauftragt werden. Ob das Modul 2 erforderlich wird, ist von dem Ergebnis der vorläufigen Wirtschaftlichkeitsuntersuchung abhängig."
+          "Im Hinblick auf die zunehmende Nachfrage nach Kindergarten- und Krippenplätzen in Rothenburg ob der Tauber hat der Stadtrat am 31.01.2013 die Errichtung einer viergruppigen, altersgeöffneten Kindertageseinrichtung mit zwei Krippengruppen und zwei Regelgruppen im neuen Baugebiet Heckenacker Mitte beschlossen. Der Bebauungsplan XXII Heckenacker Mitte ist mittlerweile rechtskräftig. Gemäß v.g. Stadtratsbeschluss soll die Planung, Bauausführung, Finanzierung und Trägerschaft an einen Betreiber übertragen werden. Die Leistungen sind auszuschreiben.",
+          "Von der Beratungsgesellschaft für Behörden mbH, Büro München, wurde ein Angebot für eine Wirtschaftlichkeitsuntersuchung und für die Begleitung des Ausschreibungsverfahrens für den Neubau der Kindertagesstätte eingeholt. Danach beträgt die Vergütung für Leistungsmodul 1 vorläufige Wirtschaftlichkeitsuntersuchung EUR 10.710,-- Leistungsmodul 2 Begleitung des Ausschreibungsverfahrens EUR 53.788,- abschließende Wirtschaftlichkeitsuntersuchg. EUR 4.998,-",
+          "EUR 58.786,--. Gesamtsumme EUR 69.496,-- Die Leistungsmodule können getrennt voreinander beauftragt werden.",
+          "Derzeit soll lediglich Leistungsmodul 1 beauftragt werden. Ob das Modul 2 erforderlich wird, ist von dem Ergebnis der vorläufigen Wirtschaftlichkeitsuntersuchung abhängig."
         ],
         "costs": [
           "Mittel stehen nicht zur Verfügung. Die Kosten sind außerplanmäßige Ausgaben des Vermögenshaushaltes. Als Deckung kann HhSt. 1.6311.9513 – Südosttangente Ansbacher Straße – Erlbacher Straße (eingeplant EUR 200.000,--) herangezogen werden, da ein Großteil der Ausgaben voraussichtlich erst 2014 kassenwirksam werden."
         ],
         "decision": [
           "Der Auftrag für die vorläufige Wirtschaftlichkeitsuntersuchung sowie für die Begleitung des Ausschreibungsverfahrens wird der Beratungsgesellschaft für Behörden mbH, München, erteilt.",
-          "Auftragsgrundlage ist das Angebot vom 14.05.2013; die Auftragssumme für alle Leistungen beträgt EUR 69.496,--. Die außerplanmäßige Ausgabe wird genehmigt. Mit der vorgeschlagenen Deckung durch HhSt. 1.6311.9513 besteht Einverständnis."
+          "Auftragsgrundlage ist das Angebot vom 14.05.2013; die Auftragssumme für alle Leistungen beträgt EUR 69.496,--.",
+          "Die außerplanmäßige Ausgabe wird genehmigt. Mit der vorgeschlagenen Deckung durch HhSt. 1.6311.9513 besteht Einverständnis."
         ]
       }
     },
@@ -222,7 +247,9 @@
           "Von dem vom Stadtbauamt im Rahmen einer beschränkten Ausschreibung zur Angebotsabgabe aufgeforderten Firmen hat sich an der Submission 1 Firma beteiligt. Nach Wertung des eingereichten Angebotes durch das Architekturbüro Jechnerer, Herrieden, wird vorgeschlagen, der Fa. Weinhardt, Gebsattel, den Autrag auf der Grundlage des Angebotes vom 26.04.2013 zu erteilen."
         ],
         "costs": [
-          "Kostenschätzung: EUR 48.444,90; Auftragssumme: EUR 52.192,21; Mehrkosten: EUR 3.747,31. Die Mehrkosten entstanden hauptsächlich durch allgemeine Kostensteigerungen. Mittel sind im Haushalt 2013 eingeplant."
+          "Kostenschätzung: EUR 48.444,90; Auftragssumme: EUR 52.192,21; Mehrkosten: EUR 3.747,31.",
+          "Die Mehrkosten entstanden hauptsächlich durch allgemeine Kostensteigerungen.",
+          "Mittel sind im Haushalt 2013 eingeplant."
         ],
         "decision": [
           "Der Auftrag für die Schreinerarbeiten – Holzfenster bei der Sanierung der Ratstrinkstube, Marktplatz 2, Rothenburg ob der Tauber wird der Fa. Weinhardt, Gebsattel erteilt. Auftragsgrundlage ist das Angebot vom 26.04.2013; die Auftragssumme beträgt EUR 52.192,21."

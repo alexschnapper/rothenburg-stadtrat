@@ -1,0 +1,375 @@
+{
+  "meeting": {
+    "committee": "council",
+    "date": "2015-12-17",
+    "time": "19:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2015-12-10",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 26.11.15",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Einrichtung des Gemeinschaftsbeirats und der des Familien-, Senioren-, Inklusions-, Migrations- und Jugendbeirats – Satzungsbeschluss und Anpassung der Geschäftsordnung",
+      "reference": "VL-396/2015",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "I/1b Vorzimmer OB und ORR",
+        "background": [
+          "Der Stadtrat hat in der Oktobersitzung der Einrichtung des Gemeinschaftsbeirates sowie des Familien-, Senioren-, Inklusions-, Migrations- und Jugendbeirats einstimmig zugestimmt und die Verwaltung mit der Umsetzung beauftragt (VL-322/2015).",
+          "Bei den zu schaffenden Beiräten handelt es sich um Einrichtungen der Stadt zur Organisation der bürgerschaftlichen Teilhabe. Um eine feste Organisationsstruktur zu schaffen, sollte dies in einer Satzung geregelt werden. (s.u. Ziff. 1)",
+          "Des Weiteren ist satzungsgemäß vorgesehen, den Vertretern des Gemeinschaftsbeirates ein Antrags- und Rederecht im Stadtrat einzuräumen. Hierfür ist die Anpassung der bestehenden Geschäftsordnung erforderlich. (s.u. Ziff. 2)",
+          "Bei den Informationsveranstaltungen in den Schulen hat sich für den Bereich des Jugendbeirats herausgestellt, dass eine geringfügige Anpassung des ursprünglich vorgelegten Konzepts in Hinblick auf die Wählbarkeit der Jugendlichen sinnvoll ist. Auf anliegende Modifizierung des Konzepts für den Jugendbeirat wird verwiesen (Änderungen rot, s.u. Ziff. 3)."
+        ],
+        "costs": [],
+        "decision": [
+          "1. Der Stadtrat beschließt anliegenden Entwurf für den Gemeinschaftsbeirat und den Familien-, Senioren-, Inklusions-, Migrations- und Jugendbeirat als Satzung (Anlage 1).",
+          "2. Der Stadtrat beschließt die 2. Änderung der Geschäftsordnung vom 30.06.2015 (gem. Anlage 2).",
+          "3. Der Anpassung des Konzeptes für den Jugendbeirat gemäß Anlage 3 wird zugestimmt."
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "title": "Campus Rothenburg der Hochschule Ansbach Übernahme der Betriebskosten",
+      "reference": "VL-382/2015",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "I/1b Vorzimmer OB und ORR",
+        "background": [
+          "Nach Mitteilung der Hochschule Ansbach erwartet das Wissenschaftsministerium noch einen Stadtratsbeschluss dahingehend, dass die Stadt Rothenburg ob der Tauber für die Dauer von 5 Jahren auch die Betriebskosten des Campus Rothenburg der Hochschule Ansbach übernimmt.",
+          "Die Stadtverwaltung führte in anderen Städten und Gemeinden, die über einen Hochschul-Campus verfügen, eine Abfrage durch, ob dort die gleichen Lasten zu tragen sind. Das Ergebnis der Umfrage liegt bei. Es zeigt sich, dass die Betriebskosten auch andernorts von der Kommune bzw. Dritten übernommen werden müssen."
+        ],
+        "costs": [
+          "Können noch nicht ermittelt werden."
+        ],
+        "decision": [
+          "Die Stadt Rothenburg ob der Tauber übernimmt die für den Campus Rothenburg ob der Tauber der Hochschule Ansbach entstehenden Betriebskosten für die Dauer von 5 Jahren erwartet aber, dass sie nicht schlechter gestellt wird, als andere Städte und Gemeinden, in denen ein Campus einer Hochschule gegründet wurde."
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Antrag des Kulturforums Rothenburg o.d.T. e. V. auf Erlass der noch nicht erstatteten Personalkosten und des städtischen Personal- und Sachaufwandes für das Topplertheater in der Spielsaison 2015",
+      "reference": "VL-397/2015",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Personalamt",
+        "background": [
+          "Für die Spielsaison 2015 des Topplertheaters hat die Stadt für Personal- und Sachausgaben insgesamt 76.859,58 € verauslagt. Vom Kulturforum Rothenburg o.d.T. e. V. wurden bereits 40.000 € erstattet.",
+          "Im Rahmen der Haushaltsberatungen zum Haushalt 2015 hat der Stadtrat der Einplanung eines Zuschusses für das Topplertheater in Höhe von 28.000 € zugestimmt.",
+          "Das Kulturforum Rothenburg o.d.T. e. V. hat nun beantragt, die von der Stadt Rothenburg o.d.T. in der Spielsaison 2015 erbrachten, noch nicht beglichenen städtischen Personal- und Sachkosten, sowie die von der Stadt vorfinanzierten Personalausgaben (v. a. Gehälter an Schauspieler/innen) i. H. v. 28.000 € zu erlassen. Der verbleibende Restbetrag wird vom Kulturforum Rothenburg o.d.T. e. V. noch beglichen werden.",
+          "Im Hinblick auf die hohe kulturelle Bedeutung des Topplertheaters und der damit verbunden positiven Auswirkungen für die Stadt, wird vorgeschlagen dem Antrag zu entsprechen und dem Kulturforum e. V. damit eine unvorbelastete neue Spielsaison zu ermöglichen."
+        ],
+        "costs": [
+          "Haushaltsmittel stehen unter HHst. 0.3310.7090 i. H. v. 28.000 € zur Verfügung."
+        ],
+        "decision": [
+          "Die für das Topplertheater in der Spielsaison 2015 erbrachten städt. Personal- und Sachkosten und die noch nicht erstatteten (von der Stadt vorfinanzierten) Personalkosten werden dem Kulturforum Rothenburg o.d.T. e. V. i. H. v. 28.000,- € erlassen. Der verbleibende Restbetrag ist dem Kulturforum Rothenburg o.d.T. e. V. noch in Rechnung zu stellen."
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "title": "Zuschüsse zu den Nutzungskosten an Sportvereine für die Dreifachturnhalle des Schulverbandes Valentin-Ickelsamer-Mittelschule",
+      "reference": "VL-373/2015",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Amt für Schul- und Sportangelegenheiten",
+        "background": [
+          "Der TSV 2000 Rothenburg o.d.T. sowie die Franken Knights Rothenburg o.d.T. erhalten aufgrund früherer Stadtratsbeschlüsse aus dem Stadthaushalt einen Zuschuss von jährlich insgesamt 9.000,00 € zu den Kosten, die den Vereinen durch die Benützung der Dreifachturnhalle des Schulverbandes Valentin-Ickelsamer-Mittelschule in Rechnung gestellt werden. Für den TSV 2000 wurde der Höchstzuschuss auf 8.750,00 € und für die Franken Knights auf 250,00 € festgelegt.",
+          "Für das Haushaltsjahr 2015 werden",
+          "dem TSV 2000 Rothenburg o.d.T. 21.661,50 € (Vorjahr: 16.128,75 €) den Franken Knights Rothenburg o.d.T. 1.695,00 € (Vorjahr: 1.035,00 €)",
+          "für die Benutzung der Dreifachturnhalle des Schulverbandes Valentin-Ickelsamer-Mittelschule in Rechnung gestellt. Die Steigerung der Kosten gegenüber dem Vorjahr wurde im Wesentlichen durch eine Erhöhung der Nutzungsgebühren der Sporthalle mit Wirkung ab 01.01.2015 verursacht."
+        ],
+        "costs": [
+          "Im Haushalt 2015 sind bei der Haushaltsstelle 0.5500.7093 für die Zuschüsse an Sportvereine insgesamt 44.150,00 € eingeplant. Davon sind 9.000,00 € als Höchstzuschuss für die Sporthallenbenutzung der Mittelschule für den TSV 2000 und die Franken Knights vorgesehen."
+        ],
+        "decision": [
+          "Als Zuschuss zu den Nutzungskosten der Dreifachturnhalle des Schulverbandes Valentin-Ickelsamer-Mittelschule werden für das Jahr 2015 gewährt:",
+          "TSV 2000 Rothenburg o.d.T. 8.750,00 € Franken Knights Rothenburg o.d.T. 250,00 €"
+        ]
+      }
+    },
+    {
+      "number": "6",
+      "title": "Vergaberichtlinien Reiterlesmarkt",
+      "reference": "VL-393/2015",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Gewerbeamt",
+        "background": [
+          "Das Vergabeverfahren zur Zulassung zum Rothenburger Reiterlesmarkt (Weihnachtsmarkt) ist in diesem Jahr das erste Mal erfolgreich angewendet worden. Die 4. Kammer des Verwaltungsgerichts Ansbach hat im September 2015 im Zuge einer Verwaltungsstreitsache bestätigt, dass die Rothenburger „Vergaberichtlinien und Zulassungskriterien zum Rothenburger Reiterlesmarkt“ nunmehr die rechtlichen Anforderungen mit der Einführung eines Punktekatalogs erfüllen. Die zugrundeliegenden Auswahlentscheidungen sind transparent und nachvollziehbar dargestellt.",
+          "Aus den ersten praktischen Erfahrungen dieser konkreten Umsetzung der Richtlinien haben sich lediglich redaktionelle Ergänzungen ergeben."
+        ],
+        "costs": [],
+        "decision": [
+          "Der Stadtrat beschließt die in der Anlage beigefügten redaktionellen Ergänzungen der „Vergaberichtlinien und Zulassungskriterien zum Rothenburger Reiterlesmarkt“."
+        ]
+      }
+    },
+    {
+      "number": "7",
+      "title": "Haushaltsvorlage 2016 der Stadt Rothenburg ob der Tauber und der von ihr verwalteten rechtsfähigen Stiftungen",
+      "reference": "BV-20/2015",
+      "proposal": {
+        "kind": "Beratungsvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Hinweise:",
+          "Der Ordner, der in der Sitzung aufgelegt wird, enthält die von der AKDB ausgedruckten Haushaltspläne für die Stadt und die Hospitalstiftung z.Hl. Geist (jeweils Gesamtplan, Haushaltsquerschnitt, Einzelpläne, Finanzplan usw. lt. vorangestelltem Inhaltsverzeichnis) sowie die von der Stadtkämmerei manuell gefertigten Haushaltspläne der weiteren rechtsfähigen Stiftungen.",
+          "In der Anlage zu den Haushaltsplanentwürfen befinden sich u.a. die Erläuterungen zum Investitionsprogramm, die Stellenpläne, eine Schuldenübersicht und der Bauhaushalt. Zur besseren Übersicht wurden die einzelnen Anlagen teilweise wieder auf farbiges Papier gedruckt (siehe im Einzelnen das Inhaltsverzeichnis zum Anlagenband). Mit der Umstellung des Finanzwesens ist es nunmehr auch möglich, die Haushalte (ohne Anlagen) als pdf-Datei zur Verfügung zu stellen.",
+          "Weitere Erläuterungen erfolgen mündlich in den Haushaltsberatungen am 28.01., 18.02. und 25.02.2016."
+        ],
+        "costs": [],
+        "decision": []
+      }
+    },
+    {
+      "number": "8",
+      "title": "Vollzug des Bayerischen Straßen- und Wegegesetzes (BayStrWG); Widmung von Ortsstraßen, beschränkt öffentlichen Wegen und öffentlichen Feld- und Waldwegen",
+      "reference": "VL-392/2015",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Tiefbau-Technik",
+        "background": [
+          "Die im Beschlussvorschlag aufgeführten neugebauten bzw. noch nicht gewidmeten Straßen bzw. Wege sind nach den Vorschriften des Bayerischen Straßen- und Wegegesetzes mit Wirkung vom 01.01.2016 dem Verkehr zu widmen (Art. 6 Abs. 1 BayStrWG i.V.m. Art. 46 und Art. 53 BayStrWG)."
+        ],
+        "costs": [],
+        "decision": [
+          "Ortsstraßen",
+          "Gemarkung Rothenburg ob der Tauber",
+          "1. Verbindungsstraße Hindenburgstraße / Walnußweg",
+          "Fl.Nr. 1731/7",
+          "Anfangspunkt: Einmündung Hindenburgstraße",
+          "Endpunkt: Einmündung Walnußweg",
+          "Länge: 0,082 km",
+          "2. Karl-Rahn-Weg",
+          "Fl.Nr. 1666",
+          "Anfangspunkt: Einmündung Heckenackerstraße",
+          "Endpunkt: Westgrenze Fl.Nr. 1666/12",
+          "Länge: 0,151 km",
+          "3. Elise-Mahler-Weg",
+          "Fl.Nr. 2945, 2946, 2947, 3297/8, 3287/9",
+          "Anfangspunkt: Einmündung Wilhelm-Schacht-Straße",
+          "Endpunkt: Einmündung Wilhelm-Schacht-Straße",
+          "Länge: 0,310 km",
+          "4. Zufahrtsstraße Süd zu den Einkaufsmärkten an der Würzburger Straße",
+          "Fl.Nr. 2629/3",
+          "Anfangspunkt: Einmündung Würzburger Straße, St 2419",
+          "Endpunkt: Einmündung öffentl. Feldweg Nähe Würzburger Straße, Fl.Nr. 2629/2",
+          "Länge: 0,065 km",
+          "5. Zufahrtsstraße Nord zu den Einkaufsmärkten an der Würzburger Straße",
+          "Fl.Nr. 2643 teilweise",
+          "Anfangspunkt: Einmündung Würzburger Straße, St 2419",
+          "Endpunkt: Einmündung öffentl. Feldweg Nähe Würzburger Straße, Fl.Nr. 2643 teilw.",
+          "Länge: 0,131 km",
+          "6. Zufahrtsstraße zur Bauschuttdeponie an der Reutsächser Steige",
+          "Fl.Nr. 1866, 1896 teilw., 1900 teilw., 1906 teilw.",
+          "Anfangspunkt: Einmündung Hindenburgstraße St 1020",
+          "Endpunkt: Einmündung ehemaliger Steinbruch, Fl.Nr. 1906",
+          "Länge: 0,279 km",
+          "7. Zufahrtsstraße zur Kleingartenanlage an der Leonhardshöh",
+          "Fl.Nr. 2242/2, 2244/6",
+          "Anfangspunkt: Einmündung Parkfläche Fl.Nr. 2259/10",
+          "Endpunkt: Einmündung Wilhelm-Staudacher-Straße",
+          "Länge: 0,075 km",
+          "Gemarkung Leuzenbronn",
+          "8. In Leuzenbronn 1, Fl.Nr. 205 *) mit Stichstraße Fl.Nr. 204/1",
+          "Anfangspunkt: Einmündung In Leuzenbronn, Fl.Nr. 53/2",
+          "Endpunkt: Einmündung öffentl. Feldweg Forst, Fl.Nr. 205/1",
+          "Länge: 0,163 km",
+          "*) hier: Aufstufung von Straßen (Art. 7 BayStrWG)",
+          "Der öffentliche Feld- und Waldweg Storchgassenweg, Fl.Nr. 205 hat durch das Neubaugebiet an Verkehrsbedeutung gewonnen. Er wird mit Wirkung vom 01.01.2016 zur Ortsstraße aufgestuft.",
+          "beschränkt öffentliche Wege",
+          "Gemarkung Rothenburg ob der Tauber",
+          "1. Geh- und Radweg am Bezoldweg",
+          "Fl.Nr. 1517/3 teilw., 1517/4, 1567/19, 1567/21, 1567/22, 1567/25,1567/27,",
+          "1567/28, 1567/29, 1567/30, 1567/32, 1567/35, 1567/36, 1567/39, 3995/11",
+          "Anfangspunkt: Einmündung Nuschweg",
+          "Endpunkt: Einmündung Vorm Würzburger Tor",
+          "Länge: 0,709 km",
+          "2. Gehweg am Bezoldweg",
+          "Fl.Nr. 1567/20 teilw., 1567/34, 1567/41, 1567/42, 1567/43, 1567/46, 1571/19,",
+          "1572/7 teilw., 1573, 1573/1, 1573/2, 1573/3, 1573/4 teilw., 1573/5, 1600/1,",
+          "1644/5 teilw., 1644/6",
+          "Anfangspunkt: Einmündung Pürckhauerstraße",
+          "Endpunkt: Einmündung Nähe Vorm Würzburger Tor",
+          "Länge: 0,704 km",
+          "3. Verbindungsweg Wolffstraße / Schreckenbachstraße 1",
+          "Fl.Nr. 2705/38 teilw., 2705 teilw.",
+          "Anfangspunkt: Einmündung Schreckenbachstraße",
+          "Endpunkt: Einmündung Wolffstraße",
+          "Länge: 0,054 km",
+          "4. Verbindungsweg Wolffstraße / Schreckenbachstraße 2",
+          "Fl.Nr. 2705/38 teilw., 2705 teilw.",
+          "Anfangspunkt: Einmündung Schreckenbachstraße",
+          "Endpunkt: Einmündung Wolffstraße",
+          "Länge: 0,051 km",
+          "5. Gehweg Nähe Ansbacher Straße",
+          "Fl.Nr. 2695/5",
+          "Anfangspunkt: Einmündung Ansbacher Straße",
+          "Endpunkt: Einmündung Egerländer Straße",
+          "Länge: 0,067 km",
+          "6. Gehweg an der Mergentheimer Straße (östlich)",
+          "Fl.Nr. 3995/8",
+          "Anfangspunkt: Einmündung Pürckhauerstraße",
+          "Endpunkt: Einmündung Gartenstraße",
+          "Länge: 0,060 km",
+          "7. Gehweg am Elise-Mahler-Weg nördlich",
+          "Fl.Nr. 2947/9",
+          "Anfangspunkt: Einmündung Elise-Mahler-Weg",
+          "Endpunkt: Einmündung öffentl. Feldweg Kreuzfeld 8, Fl.Nr. 3034",
+          "Länge: 0,022 km",
+          "8. Gehweg am Elise-Mahler-Weg südlich",
+          "Fl.Nr. 2946/7, 2945/4",
+          "Anfangspunkt: Einmündung Elise-Mahler-Weg",
+          "Endpunkt: Einmündung öffentl. Feldweg Kreuzfeld 8, Fl.Nr. 3034",
+          "Länge: 0,038 km",
+          "9. Gehweg Nähe Karl-Rahn-Weg",
+          "Fl.Nr. 1666/14",
+          "Anfangspunkt: Einmündung Philosophenweg",
+          "Endpunkt: Einmündung Karl-Rahn-Weg",
+          "Länge: 0,053 km",
+          "10. Gehweg Nähe Beim Schießhaus",
+          "Fl.Nr. 5165 teilw., 5162/1",
+          "Anfangspunkt: Einmündung Gehweg Nähe Habelseeweg, Fl.Nr. 5141",
+          "Endpunkt: südlich: Einmündung Lichtelweg östlich: Einmündung Reichardsrother Weg",
+          "Länge: 0,238 km",
+          "Gemarkung Leuzenbronn",
+          "11. In Leuzenbronn (böW)",
+          "Fl.Nr. 204/4 teilw.",
+          "Anfangspunkt: Einmündung Sportplatz, Fl.Nr. 22/2",
+          "Endpunkt: Einmündung In Leuzenbronn 1, Fl.Nr. 204/1",
+          "Länge: 0,028 km",
+          "öffentliche Feld- und Waldwege",
+          "Gemarkung Rothenburg ob der Tauber",
+          "1. Nähe Würzburger Straße (öFW) 1",
+          "Fl.Nr. 2629/2",
+          "Anfangspunkt: Einmündung Zufahrtsstraße Süd zu den Einkaufsmärkten an der Würzburger Straße, Fl.Nr. 2629/3",
+          "Endpunkt: Einmündung öffentl. Feldweg Lehmgrube 3, Fl.Nr. 2624",
+          "Länge: 0,103 km",
+          "2. Nähe Würzburger Straße (öFW) 2",
+          "Fl.Nr. 2643 teilw.",
+          "Anfangspunkt: Einmündung Zufahrtsstraße Nord zu den Einkaufsmärkten an der Würzburger Straße, Fl.Nr. 2643 teilw.",
+          "Endpunkt: Einmündung öffentl. Feldweg Lehmgrube 4, Fl.Nr. 2625/1",
+          "Länge: 0,071 km",
+          "3. Lehmgrube 4",
+          "Fl.Nr. 2625/1",
+          "Anfangspunkt: Westgrenze Würzburger Straße 52, Fl.Nr. 2629",
+          "Endpunkt: Einmündung öffentl. Feldweg Am Breiten Weg 2, Fl.Nr. 2753",
+          "Länge: 0,160 km",
+          "Gemarkung Leuzenbronn",
+          "4. In Leuzenbronn (öFW) 2",
+          "Fl.Nr. 22/2",
+          "Anfangspunkt: Einmündung In Leuzenbronn 1, Fl.Nr. 205",
+          "Endpunkt: Einmündung Sportplatz, Fl.Nr. 22/2 teilw.",
+          "Länge: 0,044 km",
+          "Träger der Straßenbaulast für diese Ortsstraßen, beschränkt öffentlichen Wege und öffentlichen Feld- und Waldwege ist die Stadt Rothenburg ob der Tauber (Art. 47 Abs. 1 BayStrWG)."
+        ]
+      }
+    },
+    {
+      "number": "9",
+      "title": "Genehmigung von Auslands-Dienstreisen",
+      "reference": "VL-400/2015",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Rothenburg Tourismus Service",
+        "background": [
+          "Städtepartnerschaftsreise vom 20. -30. März 2016",
+          "Die Kontakte zwischen Rothenburg und Uchiko haben sich seit 1986 sehr positiv entwickelt und seit 2011 besteht die offizielle Städtepartnerschaft. Passend zum 30jährigen Jubiläum soll die größte Gruppe, die wir hier je zusammenbekamen im März 2016 zur Kirschblüte nach Uchiko und weiter über Hiroshima und Kyoto nach Tokyo reisen.",
+          "Es sind nach aktuellem Stand jetzt 9 Jugendliche und 23 Erwachsene.",
+          "Im Rahmen der Reise wird am 27. März im Flughafen Haneda eine Rothenburg-Ausstellung eröffnet. Neben der touristischen Darstellung der Stadt gibt es eine Gemäldeausstellung von Eiichi Takeyama, einen Warenverkauf mit Rothenburg-Artikeln, Frankenwein und deutschem Bier. Partner sind dabei die Lufthansa und ANA, die Deutsche Zentrale für Tourismus in Tokyo und der Flughafen selbst.",
+          "Bei der Ausstellung, die uns eine ausgezeichnete Werbeplattform bietet, denn es ist kein anderer deutscher Ort dabei, wird vom 27.03. bis 16.04.2016 im Terminal 2 auf der Besucherebene gezeigt.",
+          "Dienstreise Herr Stadtbaumeister Knappe:",
+          "1986 war der damalige OB Schubart zum ersten zum ersten Denkmalschutz-Symposium nach Uchiko eingeladen. Nach dreißig Jahren möchte man das gemeinsame Thema in Uchiko wieder angreifen und eine Fachveranstaltung organisieren. Im Vorgang dazu war bei der letzten Gruppe im Oktober Frau Midori Ono, die Kuratorin der Kamihaga-Residenz und des Wachsmuseums in Rothenburg auf Informationsreise dabei.",
+          "Für die Veranstaltung in Uchiko liegt eine offizielle Einladung an den Stadtbaumeister vor. Herr Knappe soll zum Thema „Denkmalpflege und Altstadtsanierung in Rothenburg“ für aus-Gewählte Fachleute und Einwohner referieren.",
+          "Als Gegenleistung für den Vortrag wird die Stadt Uchiko die Kosten für den fünftägigen Aufenthalt von Herrn Knappe übernehmen.",
+          "Jugendreise:",
+          "Während wir bei den Erwachsenen regelmäßig Besuchsgruppen in Uchiko hatten, war die letzte Jugendgruppe aus Rothenburg im Jahr 2012 in Uchiko. Für 2016 haben sich erfreulicherweise neun Jugendliche angemeldet, weil der Reisepreis in der Ausschreibung mit 1.100.- EUR dank der eingeplanten Zuschüsse niedrig gehalten werden konnte. Die Kosten für die Reise selbst liegen wegen der hohen Flugpreise für Reisegruppen und Hotelkosten in Tokyo bei 1.850.-- EUR pro Person.",
+          "Die Zuschüsse zur Reise pro Person:",
+          "Stadt Rothenburg 250.-- EUR, wird hiermit beantragt Partnerschaftsverein 250.--EUR, vom Verein schon zugesagt",
+          "Flughafen Haneda 250.--EUR, aus Spende an die Stadt",
+          "Wir bitten den Zuschuss an die Jugendlichen in Höhe von insgesamt 2.250.-- EUR zu genehmigen.",
+          "Der Betrag wird auf das Konto Städtepartnerschaften gebucht.",
+          "Frau Gröner soll die Jugendlichen begleiten und auf der Reise in Uchiko und Tokyo betreuen, da die Gruppe ein eigenes Programm mit fünf Übernachtungen in Uchiko und drei ÜN in Tokyo hat."
+        ],
+        "costs": [
+          "Kosten für die Dienstreisen der offiziellen Begleiter:",
+          "OB Hartl 2.640,-- EUR",
+          "Frau Gröner 2.050.—EUR als Begleiterin der Jugendlichen Herr Knappe 2.050.—EUR",
+          "6.740.-- EUR"
+        ],
+        "decision": [
+          "Die Auslandsreisen im Rahmen der Städtepartnerschaft Rothenburg – Uchiko werden wie beantragt genehmigt.",
+          "Der Zuschuss der Stadt zu den Reisekosten der Jugendlichen in Höhe von 250.--EUR pro Person wird genehmigt."
+        ]
+      }
+    },
+    {
+      "number": "10",
+      "title": "Vergaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "10.1",
+      "title": "Spielplatz Hornburgweg Rothenburg ob der Tauber – Neugestaltung (Spielgerätelieferung und Montage)",
+      "reference": "VL-394/2015",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Technik",
+        "background": [
+          "Vom Stadtbauamt wurden im Rahmen einer beschränkten Ausschreibung nach Leistungsprogramm 5 Firmen zur Angebotsabgabe aufgefordert. An der Submission beteiligten sich alle 5 Firmen. Nach gemeinsamer Prüfung der eingereichten Angebote durch das Büro für Freiraumplanung Kerstin Gruber, Neustadt a.d.Aisch, und das Stadtbauamt wird vorgeschlagen, der Fa. Eibe Produktion + Vertrieb GmbH & Co. KG, Röttingen, den Auftrag auf der Grundlage des Angebotes vom 22.09.2015 zu erteilen."
+        ],
+        "costs": [
+          "Mittel stehen im Rahmen der Gesamtbaumaßnahme zur Verfügung. Gesamtkosten ca. EUR 140.000,--.",
+          "Kostenschätzung EUR 120.000,--; Auftragssumme EUR 107.355,16; Minderkosten EUR 12.644,84."
+        ],
+        "decision": [
+          "Der Auftrag für die Lieferung und Montage der Spielgeräte bei der Neugestaltung des Spielplatzes am Hornburgweg wird vorbehaltlich der Zustimmung durch die Förderstelle bei der Regierung von Mittelfranken der Firma Eibe Produktion + Vertrieb GmbH & Co. KG, Röttingen, erteilt. Auftragsgrundlage ist das Angebot vom 22.09.2015; die Auftragssumme beträgt EUR 107.355,16."
+        ]
+      }
+    },
+    {
+      "number": "10.2",
+      "title": "Generalsanierung und Erweiterung der Luitpold-Grundschule Rothenburg o.d.T., Topplerschulhaus, Topplerweg 15, Rothenburg ob der Tauber - Holzfenster und Außentüren",
+      "reference": "VL-395/2015",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Technik",
+        "background": [
+          "Von den Firmen, die im Rahmen einer öffentlichen Ausschreibung Angebotsunterlagen angefordert hatten, beteiligten sich an der Submission 14 Bieter. Das Architekturbüro Christl + Bruchhäuser, Frankfurt/Main, schlägt nach Wertung der eingereichten Angebote vor, der Fa. Straßner, Steinbach am Wald, den Auftrag auf der Grundlage des Angebotes vom 26.11.2015 zu erteilen. Nach Prüfung aller Kriterien schließt sich das Stadtbauamt dem Vergabevorschlag des Architekturbüros an.",
+          "Nach einer Begehung wurde vom Bayer. Landesamt für Denkmalpflege (BLfD) der Vorschlag geäußert, die Fenster als Kreuzstockfenster ohne zusätzliche Sprossen auszuführen.",
+          "Das Stadtbauamt empfiehlt eine kleinteiligere Aufteilung mit höher liegendem Kämpfer. Ein detaillierteres Fenster würde das Erscheinungsbild des Gebäudes verbessern. Zudem soll der Lüftungsquerschnitt eines gekippten Fensters maximal groß sein. Der höher liegende Kämpfer würde dies gewährleisten, da somit ca. zwei Drittel des Fensterquerschnittes zur Lüftung herangezogen werden können. Bei dem Vorschlag des BLfD müsste ein Öffnungsgestänge für die oberen Flügel eingebaut werden. Diese Mechanik ist aber sehr wartungsintensiv und auch bei den aktuellen Fenstern nicht praktikabel."
+        ],
+        "costs": [
+          "Mittel stehen im Rahmen der Gesamtbaumaßnahme zur Verfügung.",
+          "Kostenschätzung EUR 207.542,48; Auftragssumme EUR 247.852,01; Mehrkosten EUR 40.309,53."
+        ],
+        "decision": [
+          "Der Auftrag für die Holzfenster und Außentüren bei der Generalsanierung der Luitpold-Grundschule Rothenburg o.d.T., Topplerweg 15, wird der Fa. Straßner, Steinbach am Wald, erteilt. Auftragsgrundlage ist das Angebot vom 26.11.2015; die Auftragssumme beträgt EUR 247.852,01."
+        ]
+      }
+    },
+    {
+      "number": "11",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "12",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

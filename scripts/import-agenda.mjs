@@ -21,6 +21,7 @@ const PARAGRAPH_GAP = 20;
 const REMOVED_ADDRESS = "[Anschrift im Original]";
 const REMOVED_NAME = "[Name im Original]";
 const REMOVED_TABLE = "[Tabelle im Original]";
+const EMPTY_FORM = "[Leere Felder im Original]";
 
 /* Zeilen und Absätze */
 
@@ -47,14 +48,78 @@ export function joinLines(first, second, isBroken = false) {
   return `${first} ${second}`;
 }
 
-function toParagraphs(lines) {
-  const paragraphs = [];
+// "2. OG" und "1. Stellvertreter" am Zeilenanfang sind keine Listenpunkte.
+const ORDINAL =
+  /^\d+\. (OG|UG|Obergeschoss|Stock|Stellvertreter|Bürgermeister|Fortschreibung|Änderung|Ergänzung|Beratung|Lesung|Nachtrag|Bauabschnitt|BA|Halbjahr|Quartal|Januar|Februar|März|April|Mai|Juni|Juli|August|September|Oktober|November|Dezember)\b/;
+
+/*
+ * Erkennt Zeilen, mit denen ein nummerierter Punkt beginnt ("1.", "2)",
+ * "a)"). Eine Zahl zählt nur in der richtigen Reihenfolge, sonst würde ein
+ * umbrochenes Datum als Punkt gelten.
+ */
+export function createListDetector() {
+  const last = {};
+
+  return (text) => {
+    const [, marker, sign] = text.match(/^(\d{1,2}|[a-z])([.)]) \S/) ?? [];
+
+    if (!marker || ORDINAL.test(text)) {
+      return false;
+    }
+
+    const isNumber = /\d/.test(marker);
+    const value = isNumber ? Number(marker) : marker.charCodeAt(0) - 96;
+    const kind = (isNumber ? "1" : "a") + sign;
+
+    if (value !== 1 && value !== last[kind] + 1) {
+      return false;
+    }
+
+    last[kind] = value;
+
+    return true;
+  };
+}
+
+// Danach geht der Satz weiter, auch wenn die Zeile früh endet.
+const OPEN_ENDING =
+  / (der|die|das|den|dem|des|und|oder|von|vom|für|mit|im|in|zu|zum|zur|am|an|auf|bei|durch|Herrn?|Frau|Dr\.|Fa\.|Nr\.|Abs\.|Art\.|ca\.)$/;
+
+// Hätte das nächste Wort noch in die Zeile gepasst, ist der Umbruch gewollt.
+function endsEarly(previous, line, right) {
+  const [word] = line.text.split(" ");
+  const letterWidth = (line.end - line.x) / line.text.length;
+
+  return (
+    /^[\p{Lu}\d„]/u.test(word) &&
+    !OPEN_ENDING.test(previous.text) &&
+    previous.end + (word.length + 3) * letterWidth * 1.2 < right
+  );
+}
+
+/*
+ * Setzt Zeilen zu Absätzen zusammen. Ein Block reicht bis zum nächsten
+ * Abstand und enthält oft mehrere Absätze, etwa die Punkte einer Liste.
+ * Tabellen sind nur am ganzen Block zu erkennen, nicht an einer Zeile.
+ */
+export function toParagraphs(rawLines) {
+  const blocks = [];
+  const startsListItem = createListDetector();
+  // Aufzählungszeichen aus Symbolschriften zeigt der Browser als Kästchen.
+  const lines = rawLines.map((line) => ({
+    ...line,
+    text: line.text
+      .replace(/^([•·\uE000-\uF8FF] ?|o (?=\p{L}))/u, "- ")
+      .replace(/ ?[\uE000-\uF8FF]/gu, "")
+  }));
+  const right = Math.max(...lines.map(({ end = 0 }) => end));
   let previous = null;
 
   for (const line of lines) {
     const isNewPage = previous && previous.page !== line.page;
     const gap = previous ? previous.y - line.y : 0;
-    const startsParagraph =
+    const isListItem = startsListItem(line.text);
+    const startsBlock =
       !previous ||
       /^- /.test(line.text) ||
       /^\p{Lu}[\p{L}-]+: /u.test(line.text) ||
@@ -63,18 +128,32 @@ function toParagraphs(lines) {
         ? /[.:!?“]$/.test(previous.text)
         : gap > PARAGRAPH_GAP);
 
-    if (startsParagraph) {
-      paragraphs.push(line.text);
+    if (startsBlock) {
+      blocks.push([line.text]);
+    } else if (isListItem || endsEarly(previous, line, right)) {
+      blocks.at(-1).push(line.text);
     } else {
-      paragraphs.push(
-        joinLines(paragraphs.pop(), line.text, previous.isBroken)
-      );
+      const block = blocks.at(-1);
+
+      block.push(joinLines(block.pop(), line.text, previous.isBroken));
     }
 
     previous = line;
   }
 
-  return paragraphs.map((text) => text.replace(/^- /, "– "));
+  return replaceTables(
+    blocks.flatMap((block) =>
+      isTable(block.join(" ")) ? [REMOVED_TABLE] : block
+    )
+  ).map((text) => text.replace(/^- /, "– "));
+}
+
+// Drei Zahlen oder Währungen hintereinander stammen aus Spalten.
+function isTable(text) {
+  return (
+    /(^| )([+-]?\d[\d.,]*\d|\d)( ([+-]?\d[\d.,]*\d|\d)){2}( |$)/.test(text) ||
+    /(^| )(€|EUR)( (€|EUR)){2}( |$)/.test(text)
+  );
 }
 
 /*
@@ -82,15 +161,18 @@ function toParagraphs(lines) {
  * geratener Zahlen steht dort ein Hinweis.
  */
 export function replaceTables(paragraphs) {
-  // Drei Zahlen oder Währungen hintereinander stammen aus Spalten.
-  const isTable = (text) =>
-    /(^| )([+-]?\d[\d.,]*\d|\d)( ([+-]?\d[\d.,]*\d|\d)){2}( |$)/.test(text) ||
-    /(^| )(€|EUR)( (€|EUR)){2}( |$)/.test(text);
+  // Zeilen wie "SPD-Fraktion ………… …………" sind Vordrucke ohne Inhalt.
+  const isEmptyForm = (text) =>
+    /…[.…]{2,}/.test(text) &&
+    text.replace(/-Fraktion|Stellvertreter|[^\p{L}]/gu, "").length <= 12;
 
   return paragraphs
-    .map((text) => (isTable(text) ? REMOVED_TABLE : text))
+    .map((text) =>
+      isTable(text) ? REMOVED_TABLE : isEmptyForm(text) ? EMPTY_FORM : text
+    )
     .filter(
-      (text, index, all) => text !== REMOVED_TABLE || all[index - 1] !== text
+      (text, index, all) =>
+        ![REMOVED_TABLE, EMPTY_FORM].includes(text) || all[index - 1] !== text
     );
 }
 
@@ -250,13 +332,11 @@ function parseProposal(lines, agendaItems) {
       return [];
     }
 
-    return replaceTables(
-      toParagraphs(
-        joinSuperscripts(
-          lines.slice(
-            headings[position][1] + 1,
-            headings[position + 1]?.[1] ?? lines.length
-          )
+    return toParagraphs(
+      joinSuperscripts(
+        lines.slice(
+          headings[position][1] + 1,
+          headings[position + 1]?.[1] ?? lines.length
         )
       )
     ).filter((text) => !/^[-–—_ ]+$/.test(text));
@@ -305,7 +385,13 @@ export function parseAgenda(pages, sourceUrl, pastMeetings = []) {
     if (isStart) {
       current = [];
       proposalLines.push(current);
-    } else if (lines.some(({ text }) => ATTACHMENT_START.test(text))) {
+    } else if (
+      lines.some(({ text }) => ATTACHMENT_START.test(text)) ||
+      // Bei gedrehten oder eingescannten Anlagen fehlt die Kopfzeile. Weitere
+      // Seiten einer Vorlage enden dagegen immer mit "… Seite 2".
+      (current !== cover &&
+        !lines.some(({ text }) => PAGE_FOOTER.test(text)))
+    ) {
       current = null;
     }
 
@@ -318,7 +404,10 @@ export function parseAgenda(pages, sourceUrl, pastMeetings = []) {
 
   const committee = committeeOf(fieldValue(cover, "Gremium:") ?? "");
   const date = germanDate(fieldValue(cover, "Sitzungsdatum:"));
-  const time = fieldValue(cover, "Sitzungsbeginn:")
+  // Vor der Sitzung kann eine Ortsbesichtigung mit eigener Uhrzeit stehen.
+  const time = (
+    fieldValue(cover, "für b) Sitzung:") ?? fieldValue(cover, "Sitzungsbeginn:")
+  )
     ?.match(/\d{2}[:.]\d{2}/)?.[0]
     .replace(".", ":");
 
@@ -450,6 +539,7 @@ function toLines(items, breaks) {
 
       return {
         x: parts[0].x,
+        end: Math.max(...parts.map((part) => part.end)),
         y,
         text: text.replace(/\s+/g, " ").trim(),
         isBroken: isBrokenRow(parts, breaks)

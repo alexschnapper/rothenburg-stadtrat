@@ -1,0 +1,302 @@
+{
+  "meeting": {
+    "committee": "bau",
+    "date": "2015-03-09",
+    "time": "18:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2015-03-03",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 19.01.15",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Bauausschuss",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2.1",
+      "title": "Friedhofweg 1, Herrichten von Stellplätzen an der alten Leichenhalle",
+      "reference": "VL-75/2015",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Technik",
+        "background": [
+          "Die besagte Fläche soll auf Wunsch des Friedhofsträgers zur Aufstellung der Container für Grüngutabfall befestigt werden. Allerdings wird der Bereich jetzt schon oft für Besucherparkplätze genutzt. Bei einer Befestigung der Fläche wird dieses ungewollte Parken noch unterstützt. Daher sollte die Fläche nicht gepflastert werden."
+        ],
+        "costs": [
+          "Mittel sind im Haushalt nicht vorhanden."
+        ],
+        "decision": [
+          "An der alten Leichenhalle, Friedhofweg 1, sind keine Stellplätze herzurichten."
+        ]
+      }
+    },
+    {
+      "number": "2.2",
+      "title": "Neugasse 10, Errichtung von Dachgauben und Freisitz",
+      "reference": "VL-44/2015",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Verwaltung",
+        "background": [
+          "Vorhaben:",
+          "Das Dachgeschoß des Nebengebäudes soll ausgebaut werden. Zwischen dem Hauptgebäude und dem Nebengebäude entsteht eine Verbindung mit Freisitz.",
+          "Bauplanungsrecht:",
+          "Das Vorhaben liegt im Geltungsbereich des Bebauungsplans Nr. XII B - Äußere Altstadt -. Die vorgesehene Wohnnutzung ist hier allgemein zulässig.",
+          "Bauordnungsrecht:",
+          "Die Dachgauben entsprechen nicht den Vorgaben der Baugestaltungssatzung. Vor Baubeginn werden nach Rücksprache mit dem Bauherrn Detailpläne für die Gauben vorgelegt, damit diese satzungskonform errichtet werden können."
+        ],
+        "costs": [],
+        "decision": [
+          "Das gemeindliche Einvernehmen zur Errichtung von Dachgauben sowie zur Errichtung eines Freisitzes wird erteilt."
+        ]
+      }
+    },
+    {
+      "number": "2.3",
+      "title": "Steinbach 8, Ausbau Lagerhalle zu Wohnraum",
+      "reference": "VL-62/2015",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Verwaltung",
+        "background": [
+          "Vorhaben:",
+          "In der bestehenden Lagerhalle soll eine zweite Wohneinheit zur Eigennutzung eingerichtet werden. Dazu wird an der Nordseite (Hangseite) ein Anbau errichtet. Das Vorhaben liegt nicht im Ensemblebereich und ist nicht denkmalgeschützt.",
+          "Bauplanungsrecht:",
+          "Das Grundstück liegt im unbeplanten Innenbereich des Ortsteils Steinbach. Die private Wohnnutzung ist zweifelsfrei zulässig, das Vorhaben fügt sich im Sinne des § 34 Abs. 1 BauGB in die nähere Umgebung ein.",
+          "Bauplanungsrecht:",
+          "Ist im vereinfachten Verfahren nicht zu prüfen. Besondere Problemstellungen sind nicht ersichtlich. Stellplätze stehen in ausreichender Zahl im Hof zur Verfügung."
+        ],
+        "costs": [],
+        "decision": [
+          "Das gemeindliche Einvernehmen wird antragsgemäß erteilt."
+        ]
+      }
+    },
+    {
+      "number": "2.4",
+      "title": "Philosophenweg 9, Neubau Wohnhaus mit Carport",
+      "reference": "VL-73/2015",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Verwaltung",
+        "background": [
+          "Vorhaben:",
+          "Das Grundstück Philosophenweg 9 soll mit einem Wohnhaus mit Carport bebaut werden.",
+          "Bauplanungsrecht:",
+          "Das Grundstück liegt im Geltungsbereich des Bebauungsplans XVII – Philosophenweg. Für das Bauvorhaben sind drei Befreiungen beantragt.",
+          "– Die Fertigfußbodenhöhe soll um 35 cm gegenüber den Festsetzungen im Bebauungsplan angehoben werden. Bereits bei dem westlich angrenzenden Grundstück hat man einer Erhöhung der EFH um 0,50 m zugestimmt. Somit kann man dieser Erhöhung auch zustimmen.",
+          "– Der Überschreitung der Baugrenze in westliche Richtung um 1,65 m kann zugestimmt werden, da die Baugrenze an anderer Stelle unterschritten wird. Aufgrund des Grundstückszuschnittes hätte die Baugrenze im Bebauungsplan weiter nach Westen gelegt werden sollen.",
+          "– Das Carport soll mit einem Flachdach ausgebildet werden. Bei dem östlich angrenzenden Grundstück wurde hierfür bereits eine Befreiung erteilt. Somit ergibt sich ein einheitliches Erscheinungsbild bei der Dachform der Nebengebäude.",
+          "Aus städtebaulicher Sicht kann sämtlichen beantragten Befreiungen zugestimmt werden.",
+          "Bauordnungsrecht:",
+          "Bauordnungsrechtliche Gesichtspunkte sind nicht Gegenstand es Prüfungsumfangs."
+        ],
+        "costs": [],
+        "decision": [
+          "Das gemeindliche Einvernehmen zur Errichtung eines Wohnhauses mit Carport wird mit den drei beantragten Befreiungen von den Festsetzungen des Bebauungsplans XVII - Philosophenweg erteilt."
+        ]
+      }
+    },
+    {
+      "number": "2.5",
+      "title": "Karl-Rahn-Weg 6, Neubau Wohnhaus mit Garage und Carport",
+      "reference": "VL-74/2015",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Verwaltung",
+        "background": [
+          "Vorhaben:",
+          "Das Grundstück Karl-Rahn-Weg 6 soll mit einem Einfamilienwohnhaus mit Carport und Garage bebaut werden.",
+          "Bauplanungsrecht:",
+          "Das Grundstück liegt im Geltungsbereich des Bebauungsplans XVII – Philosophenweg. Es werden zwei Befreiungen von den Festsetzungen des Bebauungsplans beantragt:",
+          "– Die Erdgeschoßfußbodenhöhe soll gegenüber der im Bebauungsplan festgelegten Höhe um 0,60 m angehoben werden. Aus städtebaulicher Sicht kann einer Anhebung zugestimmt werden, jedoch sollte diese, wie bereits beim östlich angrenzenden Grundstück lediglich 0,40 m betragen.",
+          "– Die Farbe der Dacheindeckung wird abweichend von der im Bebauungsplan festgesetzten ziegelroten bzw. rotbraunen Farbe in anthrazit gewünscht. Dieser Befreiung sollte nicht zugestimmt werden, da bisher im gesamten Baugebiet eine ziegelrote bzw. rotbraune Dacheindeckung vorzufinden ist."
+        ],
+        "costs": [],
+        "decision": [
+          "Das gemeindliche Einvernehmen zur Errichtung eines Wohnhauses mit Garage und Carport wird für die beantragte Erhöhung der Erdgeschoßfußbodenhöhe (EFH) um 0,60 m gegenüber der im Bebauungsplan festgelegten EFH nicht erteilt. Es wird mit der Maßgabe erteilt, dass die Erdgeschoßfußbodenhöhe (EFH) um 0,40 m gegenüber der im Bebauungsplan festgesetzten EFH erhöht werden kann. Für die beantragte Befreiung hinsichtlich der Farbe der Dacheindeckung wird das gemeindliche Einvernehmen nicht erteilt."
+        ]
+      }
+    },
+    {
+      "number": "2.6",
+      "title": "Erlbacher Straße 107, Umnutzung eines Teils der Verkaufsfläche zu Lacklager",
+      "reference": "VL-78/2015",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Verwaltung",
+        "background": [
+          "Vorhaben:",
+          "Auf einer Teilfläche der genutzten Verkaufsfläche soll ein Lacklager eingebaut werden.",
+          "Bauplanungsrecht:",
+          "Das Vorhaben liegt im Geltungsbereich des Bebauungsplans XI – Gewerbegebiet Südost. Die vorgesehene Nutzung ist im Plangebiet allgemein zulässig.",
+          "Bauordnungsrecht:",
+          "Nach Erstellung eines Brandschutznachweises muß dieser gesondert geprüft werden. Der Antrag wurde bereits an die beteiligten Behörden weitergeleitet."
+        ],
+        "costs": [],
+        "decision": [
+          "Das gemeindliche Einvernehmen zur Umnutzung eines Teils der Verkaufsfläche zu Lacklager wird erteilt."
+        ]
+      }
+    },
+    {
+      "number": "2.7",
+      "title": "Lichtelweg 2, Errichtung Wohnhaus mit Doppelcarport, Antrag auf Befreiung",
+      "reference": "VL-79/2015",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Verwaltung",
+        "background": [
+          "Vorhaben:",
+          "Auf dem Grundstück soll ein zweigeschossiges Wohngebäude errichtet werden, welches von zwei Familien bewohnt werden kann.",
+          "Bauplanungsrecht:",
+          "Das Vorhaben liegt im Geltungsbereich des Bebauungsplans XIII. Die Festsetzungen werden bis auf die beantragte Befreiung hinsichtlich der abweichenden Dachneigung von 22 ° eingehalten. Zur Begründung wird Bezug auf das beiliegende Schreiben der Eheleute [Name im Original] sowie des Planungsbüros genommen. Im Geltungsbereich des Bebauungsplans XIII gab es bisher bei vergleichbaren Gebäudetypen keine Befreiung hinsichtlich der Reduzierung der Dachneigung. Ein vergleichbarer Antrag auf Erteilung eines Vorbescheides (Reduzierung der Dachneigung von 38 ° auf 28 °) wurde in der Sitzung des Bauausschusses am 16.04.2012 (VL-109/2012) abgelehnt.",
+          "Bauordnungsrecht:",
+          "Bauordnungsrechtliche Gesichtspunkte werden im vereinfachten Verfahren nicht geprüft."
+        ],
+        "costs": [],
+        "decision": [
+          "Das gemeindliche Einvernehmen zur Errichtung eines Wohnhauses mit Doppelcarport wird mit der notwendigen Befreiung hinsichtlich der Dachneigung des Hauptgebäudes von 22 ° nicht erteilt."
+        ]
+      }
+    },
+    {
+      "number": "2.8",
+      "title": "Mannstraße 9, Sanierung und Aufstockung Topplerhaus",
+      "reference": "VL-61/2015",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Verwaltung",
+        "background": [
+          "Vorhaben:",
+          "Das bestehende Gästehaus des Hotelbetriebes im Gebäude des ehemaligen Vermessungsamtes soll saniert und erweitert werden. Dazu wird das Gebäude aufgestockt und dadurch gestalterisch an das benachbarte Finanzamt angepasst (gleiche Höhe, sowie Dachform und Dachneigung). Das derzeit als zweiter Flucht- und Rettungsweg angebaute Stahltreppenhaus wird nach innen verlegt.",
+          "Bauplanungsrecht:",
+          "Das Grundstück ist im Flächennutzungsplan auf Grund der Vorgängernutzung noch als Fläche für den Gemeinbedarf dargestellt. Ein Bebauungsplan existiert nicht, es handelt sich um ein faktisches Mischgebiet. Das Gebäude ist bereits als Gästehaus genutzt. Auch nach der Aufstockung fügt sich die Baumasse in die nähere Umgebung ein. Es sind hier bereits mehrere, teilweise sogar noch größere, Gebäude mit erheblichen Baumassen vorhanden. Somit ist die Erhöhung der Bettenzahl zulässig.",
+          "Bauordnungsrecht:",
+          "Beantragt sind zwei Abweichungen von den Abstandsflächenvorschriften, da an zwei Stellen geringfügig die Mitte der Straße überschritten wird. Der Begründung des Antragsstellers kann angesichts der Geringfügigkeit gefolgt werden.",
+          "Stellplätze sind für dieses Vorhaben mehr als genug vorhanden. Die übrigen Stellplätze werden für die kommenden Vorhaben benötigt. Für Hotelbetriebe ist ein Stellplatz je 4 Betten erforderlich. Es werden u.a. 4 Busstellplätze geschaffen. Bei einer durchschnittlichen Besetzung mit 40 Personen entspricht 1 Busstellplatz somit 10 PKW-Stellplätzen. Es errechnet sich ein Überschuss von 31 Stellplätzen."
+        ],
+        "costs": [],
+        "decision": [
+          "Das gemeindliche Einvernehmen wird antragsgemäß erteilt."
+        ]
+      }
+    },
+    {
+      "number": "2.9",
+      "title": "Kapellenplatz 7 und 8, Herstellen von barrierefreien Pflasterflächen im Umgriff der Gebäude - Fassadenbeleuchtung",
+      "reference": "VL-285/2014 1. Ergänzung",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Verwaltung",
+        "background": [
+          "Die Stadt- und Kreissparkasse Rothenburg ob der Tauber als Antragstellerin möchte um die Bankgebäude am Milchmarkt einen Streifen mit barrierefreiem Natursteingranitpflaster einbauen (Anlage 1).",
+          "Die Art des Pflasters soll dem von der Stadt verbauten Pflaster entsprechen. Das alte Muschelkalkpflaster verbleibt im Eigentum der Stadt. Ein solcher Umbau erscheint sinnvoll und verursacht der Stadt keinerlei Kosten.",
+          "Außerdem möchte die Antragstellerin ihre Gebäude zum Kapellenplatz hin mit Bodenstrahlern beleuchten (Anlage 2).",
+          "Bei einem Ortstermin mit dem Bauausschuss und Vertretern der Sparkasse am Milchmarkt hatte der Bauherr und dessen Architekt ein Farbkonzept vorgestellt, welches in einem dunklen Farbton realisiert werden sollte. In der Diskussion wurde das Problem thematisiert, dass dies in der Dämmerung als „schwarze“ Fassade wirken könnte. Um dem zu begegnen kam der Vorschlag einer Fassadenbeleuchtung im Sinne des Lichtmasterplanes auf. Die Sparkasse erklärte sich dazu bereit, das Gebäude auf der Grundlage des Lichtmasterplans zu beleuchten. Die Mehrheit der anwesenden Mitglieder des Bauausschusses erklärte sich daraufhin mit dem Farbvorschlag der Sparkasse einverstanden, auch weil als zusätzlich positiver Effekt davon ausgegangen wurde, dass die Brunnensäule sich vor diesem Hintergrund besser abheben würde. Von der Verwaltung wurde daraufhin diese Mehrheitsmeinung respektiert. Die Beleuchtung des Gebäudes war damit eine zentrale Voraussetzung für die Genehmigung des Farbvorschlages.",
+          "Die Planungen hierfür sind mit dem Bauamt abgestimmt und von dem Lichtplaner erarbeitet, den auch die Stadt beauftragt hat. Die Art und der Umfang der Beleuchtung entspricht dem Lichtmasterplan.",
+          "Die Fassadenfront ist von städtebaulicher Dominanz, eine Illumination der Flächen ist durchaus positiv zu sehen.",
+          "Auch die Beleuchtung des Seelhausbrunnens auf dem Kapellenplatz soll im Sinne des Lichtkonzeptes 2015 umgesetzt werden. Die Anstrahlung des Brunnens soll ähnlich der Beleuchtung des Georgsbrunnens erfolgen, jedoch nicht mit bunt anzusteuernden LEDs, sondern in Warmweiß.",
+          "Nach § 4 Abs. 10 der Baugestaltungssatzung sind Beleuchtungskörper an der Fassade nur insoweit zulässig, als sie zur Beleuchtung von Eingängen notwendig sind. Für die Fassadenbeleuchtung ist daher eine Abweichung gem. § 14 der Baugestaltungssatzung erforderlich, welche nach den oben genannten Gründen erteilt werden kann.",
+          "Auch in der Altstadtwerbeanlagensatzung ist gemäß § 12 Abs. 1 ein Anstrahlen ganzer Hausfassaden nicht zulässig. Auch hiervon ist daher eine Abweichung gem. § 13 der Satzung erforderlich, welche nach den oben genannten Gründen ebenfalls erteilt werden kann."
+        ],
+        "costs": [
+          "Für die Stadt Rothenburg ob der Tauber fallen für die Maßnahmen der Sparkasse keine Kosten an. Für die Beleuchtung des Brunnens sind Haushaltsreste vorhanden. Außerdem hat die Sparkasse ein Spende hierfür zugesagt."
+        ],
+        "decision": [
+          "Es besteht Einverständnis mit den o.a. Maßnahmen zur Fassadenbeleuchtung und dem Einbau von barrierefreiem Granitpflaster. Die erforderlichen Abweichungen von § 4 Abs. 10 der Baugestaltungssatzung und § 12 Abs. 1 der Altstadtwerbeanlagensatzung werden erteilt."
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "3.1",
+      "title": "Pflasterarbeiten Klingentorbastei",
+      "reference": "MI-7/2015",
+      "proposal": {
+        "kind": "Mitteilungsvorlage",
+        "department": "Hochbau-Technik",
+        "background": [
+          "Die Fa. Hauf & Hauf, Garten- und Landschaftsbau, Colmberg, wurde vom Stadtbauamt mit Pflasterarbeiten in der Klingentorbastei beauftragt (Angebot vom 15.10.2014, EUR 9.021,63). Die Pflasterarbeiten sollten unter Mithilfe der Fa. Hauf & Hauf durch den städt. Bauhof ausgeführt werden. Dies konnte wegen anderweitiger Beanspruchung des Bauhofes nur bedingt verwirklicht werden. Des Weiteren wurden größere Flächen gepflastert als ursprünglich vorgesehen. Deshalb musste der Auftrag um EUR 12.763,99 auf EUR 21.785,62 erweitert werden.",
+          "Da die begonnenen Bauarbeiten schnellstmöglich fertiggestellt werden mussten, damit die Klingentorbastei wieder frei begeh- und befahrbar war, wurde die Auftragserweiterung an die Fa. Hauf & Hauf, Colmberg sofort genehmigt."
+        ],
+        "costs": [
+          "Mittel stehen im Haushalt bei HhSt. 06300.5131, laufender Straßenunterhalt zur Verfügung."
+        ],
+        "decision": []
+      }
+    },
+    {
+      "number": "3.2",
+      "title": "Lichtkonzept Fleischhaus, Marktplatz 9, Herterich- oder Georgsbrunnen und Marienapotheke, Marktplatz 10",
+      "reference": "MI-8/2015",
+      "proposal": {
+        "kind": "Mitteilungsvorlage",
+        "department": "Hochbau-Verwaltung",
+        "background": [
+          "Mit der Abwicklung und Ausführung der Beleuchtungsinstallation am Fleischhaus, am Georgsbrunnen und der Marienapotheke wurden die Städtischen Werke Rothenburg ob der Tauber beauftragt. Der Auftrag umfasste die Lieferung der Beleuchtungskomponenten, inkl. Kabelverlegung, sowie der Erd- und Pflasterarbeiten durch die Vertragsfirma für Kleinaufträge.",
+          "Die Angebotssumme betrug EUR 66.297,28 (brutto).",
+          "Die Abrechnungssumme beläuft sich auf EUR 83.022,66 (brutto), dies entspricht Mehrkosten von EUR 16.725,38 (brutto).",
+          "Die Mehrkosten wurden von den Stadtwerke Rothenburg ob der Tauber GmbH wie folgt begründet:",
+          "„Bezugnehmend auf den Kostenvoranschlag vom 03.07.2014 für das Bauvorhaben und der letztendlich resultierenden Rechnung vom 08.12.2014, lässt sich die Kostenmehrung wie folgt erklären:",
+          "1. Die Kernbohrung im Fleischhaus für die Kabeleinführung/Leerrohr war nicht Bestandteil des Kostenvoranschlages.",
+          "2. Es wurde ein weiteres Leerrohr für das Lichtkonzept Rathaus verlegt (größere Kernbohrung/Graben/Oberfläche)",
+          "3. Zusätzliche Pflasterarbeiten am Wassertrog Hofbronnengäßchen.",
+          "4. Es hat sich eine größere Pflasterverlegung in Beton ergeben als angeboten.",
+          "5. Bei der Apotheke haben sich auf Grund des Kellers eine größere Flächenaufnahme und letztendlich auch eine Trassenänderung ergeben, welches vorher nicht eingeplant war.",
+          "6. Weiterhin wurde mehr Handarbeit geleistet als kalkuliert.",
+          "7. Bei den Montagestunden kam es auf Grund von Erfahrungssammlung ebenfalls zu einer Kostenerhöhung.“",
+          "Da die Rechnung an die Stadtwerke Rothenburg o.d.T. GmbH dringend angewiesen werden musste, wurde die Auftragsüberschreitung für die Lieferung und Erstellung der Beleuchtung im Rahmen der Realisierung des Lichtkonzeptes Fleischhaus, Marktplatz 9, Herterich- oder Georgsbrunnen und Marienapotheke, Marktplatz 10 genehmigt."
+        ],
+        "costs": [
+          "Im gesamten kam es aus den genannten Gründen zu Mehrkosten von EUR 16.725,38 (brutto). Mittel stehen im Rahmen der Gesamtmaßnahme unter HhSt. 1.6159.9401 zur Verfügung. Für den Bereich Marienapotheke ist zudem noch eine Rückvergütung mit dem Eigentümer zu vereinbaren. Geschätzte Rückvergütungssumme ca. EUR 20.000,--."
+        ],
+        "decision": []
+      }
+    },
+    {
+      "number": "3.3",
+      "title": "Durchgang Klosterweth zur neuen Burg; Sanierung der Treppenanlage und Reparatur des angrenzenden Brunnenbeckens",
+      "reference": "MI-9/2015",
+      "proposal": {
+        "kind": "Mitteilungsvorlage",
+        "department": "Hochbau-Verwaltung",
+        "background": [
+          "Bei der oben genannten Baumaßnahme kam es nach dem Abbau und dem Wiederaufbau der Treppenanlage durch nicht vorher erkennbare Schäden und mangelhafte Gründung zu folgender Auftragsüberschreitung:",
+          "Auftragssumme Fa. Wüst-Nagala, Schweinsdorf: EUR 7.664,77 Abrechnungssumme der Fa. Wüst-Nagala, Schweinsdorf: EUR 13.670,71",
+          "Auftragsüberschreitung: EUR 6.005,94",
+          "Nach Abbau der Treppenstufen stellte sich heraus, dass die seitlichen Treppenuntermauerungen ebenfalls schadhaft waren und mit zurückgebaut werden mussten, was wiederum auf eine mangelhafte Gründung zurückzuführen war. Die seitlichen Treppenuntermauerungen mussten neu gegründet und auf gemauert werden. Im Zuge des Ausbaues der Blockstufen war auch der Belag des Podestes zu erneuern, da hier starke Frostschäden erkennbar wurden, verursacht durch mangelhaften Unterbau.",
+          "Bei der Sanierung der oben genannten Treppenanlage war vorgesehen, das an die Treppenanlage angrenzende Brunnenbecken (Undichtheit) mit zu reparieren.",
+          "Bei Beginn der Reparaturarbeiten stellte sich heraus, dass die Beckenwandung teilweise abgebaut werden muss. Um die Dichtheit des halbrunden, unter den Treppenpodest hausragenden Beckens herzustellen, wurde innen eine Betonwanne vorbetoniert und die Brunnenbrüstung mit Muschelkalksteinen wieder vorgemauert.",
+          "Die Abrechnung erfolgt nach den Stundensäten des Angebotes zur Sanierung der Treppenanlage; der Auftrag wird entsprechend erweitert.",
+          "Die Sanierungskosten für das Brunnenbecken belaufen sich auf EUR 5.719,09 (brutto).",
+          "Da die Rechnungen dringend angewiesen werden mussten, wurde die Genehmigung der Auftragsüberschreitung für die Sanierung der Treppenanlage am Durchgang Klosterweth zur neuen Burg in Höhe von EUR 6.005,94 (brutto) und die Auftragserweiterung für die Reparatur des angrenzenden Brunnenbeckens in Höhe von EUR 5.719,09 (brutto) genehmigt."
+        ],
+        "costs": [
+          "Die Mehrkosten für die Auftragsüberschreitung in Höhe von EUR 6.005,94 (brutto) sind unter HhSt. 0.3650.5090 sonstiger Unterhalt (Mauern und Türme) abgedeckt.",
+          "Die Kosten für die Reparatur des angrenzenden Brunnenbeckens in Höhe von EUR 5.719,09 (brutto) sind unter HhSt. 0.7691.5110 Unterhalt öffentlicher Brunnen abgedeckt."
+        ],
+        "decision": []
+      }
+    },
+    {
+      "number": "4",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

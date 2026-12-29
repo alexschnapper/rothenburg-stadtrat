@@ -1,0 +1,160 @@
+{
+  "meeting": {
+    "committee": "bau",
+    "date": "2015-12-14",
+    "time": "18:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2015-12-08",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 16.11.15",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Bauausschuss",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2.1",
+      "title": "Johannitergasse 18a, Nutzungsänderung Scheune zu Betsaal; Änderung der Planung, Abbruch des Anwesens Pfürdtstraße 6",
+      "reference": "MI-86/2015",
+      "proposal": {
+        "kind": "Mitteilungsvorlage",
+        "department": "Hochbau-Verwaltung",
+        "background": [
+          "Auf Grund der beengten Situation hat der Bauherr jetzt nochmals umgeplant und möchte das Anwesen Pfürdtstraße 6 abbrechen. Dadurch gewinnt er Platz für zusätzliche Stellplätze, einen breiteren Rettungsweg und eine großzügigere Gestaltung des WC-Anbaus. Zudem wird das Gebetszentrum künftig von Westen (Johannitergasse) und von Norden (Pfürdtstraße) her anfahrbar sein, sodass sich die Verkehrsbelastung der Anlieger besser verteilt. Zudem können in der Ostfassade Fenster zur Belichtung geschaffen werden."
+        ],
+        "costs": [],
+        "decision": []
+      }
+    },
+    {
+      "number": "2.2",
+      "title": "Schrannengasse 1, Antrag auf Abweichung hinsichtlich Dacheindeckung",
+      "reference": "VL-381/2015",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Verwaltung",
+        "background": [
+          "Vorhaben:",
+          "Die Dacheindeckung des Nebengebäudes wurde mit roten Dachpfannen gedeckt. Die Arbeiten sind zum größten Teil bereits ausgeführt, für den restlichen Bereich wurde eine Baueinstellung verfügt.",
+          "Vom Eigentümer wird nun eine Abweichung beantragt.",
+          "Nach § 5 Abs. 2 Buchstabe a) der Baugestaltungssatzung sind Dachflächen mit naturroten Ton-Biberschwanzziegeln einzudecken.",
+          "Nach den Bauakten liegt eine Genehmigung von 1965 vor, welche eine Eindeckung der Dachfläche mit Dachpfannen vorsieht. Erst mit Inkrafttreten der Baugestaltungssatzung vom 01.02.1973 wurde verbindlich die Dacheindeckung mit Biberschwanzziegeln vorgeschrieben.",
+          "Demnach sind bei Umdeckungen von Dächern nur naturrote Ton-Biberschwanzziegel zulässig. Die vorhandene Dachneigung von 30 ° erlaubt eine Eindeckung mit Biberschwanzziegeln.",
+          "Es sollte daher keine Abweichung ausgesprochen werden.",
+          "Alternativ wird eine Teilfreigabe für die Eindeckung der rückwärtigen Dachfläche mit Dachpfannen beantragt, welche auch schon größtenteils so gedeckt ist."
+        ],
+        "costs": [],
+        "decision": [
+          "Das gemeindliche Einvernehmen zur Erteilung einer Abweichung von § 5 Abs. 2 der Baugestaltungssatzung hinsichtlich der Eindeckung der Dachfläche mit Dachpfannen wird versagt.",
+          "Für die Eindeckung des Bereiches der nördlichen Dachfläche, welche von öffentlicher Verkehrsfläche aus nicht einsehbar ist, mit roten Dachpfannen wird eine Abweichung von § 5 Abs. 2 der Baugestaltungssatzung erteilt / nicht erteilt."
+        ]
+      }
+    },
+    {
+      "number": "2.3",
+      "title": "Topplerweg 1, Anbau eines Balkons im 1. Obergeschoss",
+      "reference": "VL-385/2015",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Verwaltung",
+        "background": [
+          "Vorhaben:",
+          "Der Investor möchte an der Südwestfassade einen zusätzlichen Balkon für das Obergeschoss anbringen.",
+          "Bauplanungsrecht:",
+          "Nicht berührt.",
+          "Bauordnungsrecht:",
+          "Die Abstandsflächen werden weiterhin eingehalten und auch ansonsten sind keine weiteren Fragestellungen erkennbar."
+        ],
+        "costs": [],
+        "decision": [
+          "Das gemeindliche Einvernehmen wird antragsgemäß erteilt."
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "title": "Vergaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "3.1",
+      "title": "Generalsanierung und Erweiterung der Luitpold-Grundschule Rothenburg o.d.T., Topplerschulhaus, Topplerweg 15, Rothenburg ob der Tauber - Nachtrag Rohbau",
+      "reference": "VL-384/2015",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Technik",
+        "background": [
+          "Die Fa. Pümmerlein GmbH, Insingen, erhielt am 05.11.2013 den Auftrag über o.g. Bauleistung mit einer Auftragssumme von EUR 1.023.256,31 ./. 2,5 % N. ergibt EUR 997.674,90. Bereits genehmigt wurden die Nachträge 1 bis 7 (unter anderem für Fugenbleche, Fettabscheider, fettdichte Rohrleitungen, zusätzliche Isokörbe und eine Ringdrainage) mit einer Summe von insgesamt EUR 23.423,68.",
+          "Auf Grund des erforderlichen Einbaus eines Gerüstturmes zur Abstützung der Deckenschalung in einer Achse (hier war eine Höhe von ca. 7,50 Meter zu überbrücken), kam es zu einem weiteren Nachtrag.",
+          "Das Nachtragsangebot der Fa. Pümmerlein für die v.g. Arbeiten vom 15.10.2014 beläuft sich auf EUR 7.284,76. Es wurde vom beauftragten Architekturbüro fachlich und rechnerisch geprüft, die Preise sind angemessen.",
+          "Die Notwendigkeit der Maßnahme wurde auch vom Stadtbauamt geprüft. Der Nachtrag war erforderlich um die Baumaßnahme durchführen zu können. Die Firma Pümmerlein stellte den Nachtrag 8 in der 10. Abschlagszahlung vom 11.11.2015 in Rechnung. Der Nachtrag ist rückwirkend freizugeben."
+        ],
+        "costs": [
+          "Mittel stehen im Rahmen der Gesamtbaumaßnahme zur Verfügung. Nachtrag 8 EUR 7.284,76"
+        ],
+        "decision": [
+          "Der Nachtrag 8 für die Rohbauarbeiten bei der Erweiterung der Luitpold-Grundschule Rothenburg o.d.T., Topplerschulhaus, wird genehmigt.",
+          "Grundlage ist das Angebot der Fa. Pümmerlein GmbH, Insingen, vom 15.10.2014; die Auftragssumme beträgt EUR 7.284,76."
+        ]
+      }
+    },
+    {
+      "number": "3.2",
+      "title": "Hosp. Gebäude Spitalgasse 48, Rothenburg ob der Tauber; Umbau zum Schülerwohnheim - Schreinerarbeiten Schutzmaßnahmen",
+      "reference": "VL-386/2015",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Verwaltung",
+        "background": [
+          "Vom Stadtbauamt wurden im Rahmen einer beschränkten Ausschreibung 8 Firmen zur Angebotsabgabe aufgefordert. An der Submission beteiligten sich 4 Firmen. Das Architekturbüro Grellmann Kriebel Teichmann, Würzburg, schlägt nach Wertung der eingereichten Angebote vor, der Fa. Lederer Zimmerei, Flachslanden, den Auftrag auf der Grundlage des Angebotes vom 19.11.2015 zu erteilen. Nach Prüfung aller Kriterien schließt sich das Stadtbauamt dem Vergabevorschlag des Architekturbüros an."
+        ],
+        "costs": [
+          "Mittel stehen im Rahmen der Gesamtbaumaßnahme zur Verfügung.",
+          "Kostenschätzung EUR 55.596,80; Auftragssumme EUR 50.616,83; Minderkosten EUR 4.979,97."
+        ],
+        "decision": [
+          "Der Auftrag für die Schreinerarbeiten Schutzmaßnahmen beim Umbau des Hosp. Gebäudes Spitalgasse 48, Rothenburg ob der Tauber, zum Schülerwohnheim wird der Fa. Lederer Zimmerei, Flachslanden, erteilt. Auftragsgrundlage ist das Angebot vom 19.11.2015; die Auftragssumme beträgt EUR 50.616,83."
+        ]
+      }
+    },
+    {
+      "number": "3.3",
+      "title": "Hosp. Gebäude Spitalgasse 48, Rothenburg ob der Tauber; Umbau zum Schülerwohnheim - Abbrucharbeiten",
+      "reference": "VL-387/2015",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Verwaltung",
+        "background": [
+          "Vom Stadtbauamt wurden im Rahmen einer beschränkten Ausschreibung 9 Firmen zur Angebotsabgabe aufgefordert. An der Submission beteiligten sich alle 9 Firmen. Das Architekturbüro Grellmann Kriebel Teichmann, Würzburg, schlägt nach Wertung der eingereichten Angebote vor, der Fa. Akin Sanierung, Nürnberg, den Auftrag auf der Grundlage des Angebotes vom 17.11.2015 zu erteilen. Nach Prüfung aller Kriterien schließt sich das Stadtbauamt dem Vergabevorschlag des Architekturbüros an."
+        ],
+        "costs": [
+          "Mittel stehen im Rahmen der Gesamtbaumaßnahme zur Verfügung. Kostenschätzung EUR 56.507,15; Auftragssumme EUR 48.371,88; Minderkosten EUR 8.135,27."
+        ],
+        "decision": [
+          "Der Auftrag für die Abbrucharbeiten beim Umbau des Hosp. Gebäudes Spitalgasse 48, Rothenburg ob der Tauber, zum Schülerwohnheim wird der Fa. Akin Sanierung, Nürnberg, erteilt. Auftragsgrundlage ist das Angebot vom 17.11.2015; die Auftragssumme beträgt EUR 50.917,77 ./. 5 % Nachlass ohne Bedingung."
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "5",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

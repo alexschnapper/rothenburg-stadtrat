@@ -1,0 +1,159 @@
+{
+  "meeting": {
+    "committee": "finanz",
+    "date": "2015-04-16",
+    "time": "19:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2015-04-16",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 04.12.2014",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "BayKiBiG; Freiwillige Förderung von unter 3 jährigen Kindergartenkindern in den Kindergartenjahren 2014/2015 und 2015/2016",
+      "reference": "VL-103/2015",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Nach dem Förderrecht erhalten Kinder unter 3 Jahren, die nicht in einer Krippe untergebracht sind, den Förderfaktor 2,0 bis zu Erreichen des dritten Lebensjahres. Danach werden sie förderrechtlich zu sog. Regelkindern (Förderfaktor 1,0).",
+          "Wie in den vergangenen Jahren beantragen die Evang.-Luth. Kirchengemeinde St. Jakob, der Kindergarten Rappelkiste sowie die AWO Bezirksverband Ober- und Mittelfranken für diese Kinder den Förderfaktor 2,0 analog der Krippenförderung bis zum Ende des Kindergartenjahres beibehalten zu können. Dies stellt eine freiwillige Leistung der Stadt Rothenburg dar und ist vom zuständigen Gremium zu beschließen.",
+          "Der Stadtrat hat in den vergangenen Jahren der freiwilligen Förderung für alle freien Träger zugestimmt."
+        ],
+        "costs": [
+          "Der auf die Stadt entfallende Mehraufwand beträgt für das Förderjahr 2014/2015 rd. 56.000 EUR (Anzahl der unter diese freiwillige Leistung fallenden Kinder ist ggü. den Vorjahren angestiegen)."
+        ],
+        "decision": [
+          "Die Stadt Rothenburg ob der Tauber fördert in analoger Anwendung des Art. 21 Abs. 5 Satz 6 BayKiBiG Kinder unter 3 Jahren, die nicht in einer Krippe untergebracht sind, über die Vollendung des dritten Lebensjahres hinaus bis zum Ende des jeweiligen Kindergartenjahres mit dem Gewichtungsfaktor 2,0. Dies gilt befristet für die Kindergartenjahre 2014/2015 und 2015/2016."
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "title": "Vergaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "3.1",
+      "title": "Verwaltungsgebäude Rathaus, Marktplatz 1, Rothenburg ob der Tauber; Instandsetzung der Büroräume EG (Arkaden) - Heizungsbauarbeiten",
+      "reference": "VL-117/2015",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Technik",
+        "background": [
+          "Die Büroräume in den Rathausarkaden werden instand gesetzt. U. a. werden an den feuchtebelasteten Außenwänden Wandheizleitungen im Sockelbereich eingebaut. Alle Oberflächen der Räume werden überarbeitet.",
+          "Die Auftragssumme vom 06. Oktober 2014 an die Fa. Eggler beträgt EUR 16.062,69.",
+          "In diesem Angebot waren noch nicht alle erforderlichen Arbeiten enthalten. Das Angebot enthält die neuen Leitungen vom Heizraum im 2. OG des Rathauses bis in die EG-Arkadenräume, die erforderlichen Hauptleitungen und die Wandheizleitungen. Diese Arbeiten wurden im ersten Arbeitsabschnitt im Herbst 2014 durchgeführt.",
+          "Im zweiten Abschnitt werden alle 4 Räume der Arkaden mit neuen Zuleitungen für die Wandheizungen und neuen Heizkörper versorgt. Nach dem Ausräumen der nördlichen Büroräume und dem Abnehmen der salzbelasteten Sockelputze wurden die weiteren Heizungsbauarbeiten abschließend detailliert. Für eine möglichst variable Nutzung sollten die Innenwände von Heizkörpern frei bleiben. Die vorhandenen Heizkörper können aufgrund des Alters und der Abnutzung nicht wiederverwendet werden. Es werden Röhrenradiatoren in den Außenwandnischen eingebaut. Alle Zuleitungen werden erneuert.",
+          "Laut Angebot der Fa. Eggler vom 31.03.2015 beträgt die Auftragserweiterung EUR 9.265,44. Darin enthalten sind alle Heizkörper und die dazu erforderlichen Anschluss- und Verteilerleitungen. Nach Prüfung durch das Stadtbauamt wird vorgeschlagen, der Fa. Eggler den Auftrag zu erteilen."
+        ],
+        "costs": [
+          "Unter der HhSt. 0.0689.5000 sind für die erforderliche Auftragserweiterung und alle weiteren Gewerke ausreichend Haushaltsmittel eingeplant.",
+          "Im Haushalt vorgesehen sind dafür insgesamt EUR 56.200,--.",
+          "Die geschätzten voraussichtlichen Gesamtkosten liegen nach aktuellem Stand für 2015 bei ca. EUR 53.000,--."
+        ],
+        "decision": [
+          "Der Auftragserweiterung für Heizungsbauarbeiten bei der Instandsetzung der Büroräume im Rathaus EG an die Fa. Eggler, Rothenburg ob der Tauber, wird zugestimmt. Auftragsgrundlage ist das Angebot vom 31.03.2015; die Auftragssumme beträgt EUR 9.265,44."
+        ]
+      }
+    },
+    {
+      "number": "3.2",
+      "title": "Generalsanierung und Erweiterung der Luitpold-Grundschule Rothenburg o.d.T., Topplerschulhaus, Topplerweg 15, Rothenburg ob der Tauber - Mobile Trennwände, Nachtrag",
+      "reference": "VL-119/2015",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Technik",
+        "background": [
+          "Die Fa. Hufcor, Dessau-Roßlau erhielt am 10.12.2014 den Auftrag für o.g. Bauleistung mit einer Auftragssumme von EUR 32.149,04.",
+          "Eine Laufschienenverkleidung war nicht ausgeschrieben. Außerdem muss wegen des Brandschutzes eine Türe als Fluchttüre mit Panikfunktion E ausgebildet werden. Ein Gegenvorschlag für die Auskofferung durch den Trockenbauer kann nicht erfolgen, da die Verkleidung nicht hängend ausgebildet werden kann, bzw . der Trockenbauer nicht an der Schiene bohren darf. Es ist gewährleistungstechnisch auch schwierig, bei möglichen Mängeln an der Schienenabhängung den Verursacher festzustellen. Aus diesem Grund verzichtet die Trockenbaufirma auf ein Angebot. Das Nachtragsangebot der Fa. Hufcor vom 19.02.2015 mit einer Endsumme von EUR 5.463,29 wurde vom beauftragten Architekturbüro fachlich und rechnerisch geprüft, die Preise sind angemessen.",
+          "Das Stadtbauamt schließt sich nach Prüfung aller Kriterien dem Vorschlag des Architekturbüros zur Vergabe des Nachtrags an."
+        ],
+        "costs": [
+          "Mittel stehen im Rahmen der Gesamtbaumaßnahme zur Verfügung. Kostenschätzung mobile Trennwände EUR 53.653,53; ursprüngliche Auftragssumme EUR 32.149,04. Nachtragssumme EUR 5.463,29."
+        ],
+        "decision": [
+          "Der Nachtragsauftrag für die Fluchttüre und die Laufschienenverkleidung bei der Generalsanierung und dem Neubau der Luitpold-Grundschule Rothenburg o.d.T., Topplerschulhaus, wird der Fa. Hufcor, Dessau-Roßlau, erteilt. Auftragsgrundlage ist das Nachtragsangebot vom 19.02.2015; die Auftragssumme beträgt EUR 5.463,29."
+        ]
+      }
+    },
+    {
+      "number": "3.3",
+      "title": "Neubau Kindertagesstätte, Herterichweg 21, Rothenburg ob der Tauber - Malerarbeiten, Nachtrag",
+      "reference": "VL-121/2015",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Technik",
+        "background": [
+          "Die Fa. Blach, Ansbach, erhielt am 06.11.2014 den Auftrag über o.g. Bauleistung mit einer Auftragssumme von EUR 19.927,62.",
+          "Da die Ausschreibung Malerarbeiten vor der Ausschreibung Innentüren angefertigt wurde, ist das Lackieren der Türblätter im Auftrag an die Fa. Blach nicht enthalten. Nach letzten Erfahrungen haben lackierfähige Türen den Vorteil, dass Beschädigungen leichter ausgebessert werden können. HPL-beschichtete Türen sind bei, z.B. durch Bobby-Cars verursachten, Schäden nicht oder nur schwer auszubessern. Im Gegenzug für die Lackierung der Türblätter wurden diese nun mit der günstigeren Grundierfolie anstelle einer HPL-Beschichtung geliefert.",
+          "Das Nachtragsangebot der Fa. Blach für das Lackieren von 27 Türblättern vom 23.03.2015 beläuft sich auf EUR 5.462,10. Es wurde von beauftragten Architekturbüro fachlich und rechnerisch geprüft, die Preise sind angemessen.",
+          "Das Stadtbauamt schließt sich nach Prüfung aller Kriterien dem Vorschlag des Architekturbüro über die Vergabe des Nachtrags an."
+        ],
+        "costs": [
+          "Mittel stehen im Rahmen der Gesamtbaumaßnahme zur Verfügung. Kostenschätzung Malerarbeiten EUR 28.390,43; ursprüngliche Auftragssumme EUR 19.927,62; Nachtrag EUR 5.462,10."
+        ],
+        "decision": [
+          "Der Nachtragsauftrag für das Lackieren der Türblätter beim Neubau der Kindertagesstätte, Herterichweg 21, Rothenburg ob der Tauber, wird der Fa. Blach, Ansbach, erteilt. Auftragsgrundlage ist das Nachtragsangebot vom 23.03.2015; die Auftragssumme beträgt EUR 5.462,10."
+        ]
+      }
+    },
+    {
+      "number": "3.4",
+      "title": "Bezoldwegparkplatz - Pflasterung Stellplätze (Teil III und IV)",
+      "reference": "MI-17/2015",
+      "proposal": {
+        "kind": "Dringlichkeitsentscheidung",
+        "department": "Tiefbau-Technik",
+        "background": [
+          "Seitens des Bauamtes wurde im Februar wieder ein Bereich (Teil III) des Bezoldwegparkplatzes zur Befestigung mit Pflaster ausgeschrieben. Der Zuschlag ging mit 17.566,40 € an die Fa. HBG, Feuchtwangen. Es sind jährlich 25.000,-- € eingeplant, wobei das Pflastermaterial vom Bauamt separat bestellt wird.",
+          "Nun wird vorgeschlagen, von der Fa. HBG, Feuchtwangen, auch noch den für Herbst 2015 geplanten Abschnitt (Teil IV) jetzt im Frühjahr mit ausführen zu lassen. Vorteile wären, dass auch der nächste gepflasterte Abschnitt bis Ostern 2015 zur Verfügung stünde und die Baustelleneinrichtungskosten von ca. 900,-- € nur einmal anfallen würden. Außerdem ist der angebotene Preis ein „Winterpreis“ und als sehr günstig anzusehen. Die Firma HBG ist mit der Massenmehrung zu dem angebotenen Preis einverstanden.",
+          "Da mit den Arbeiten bereits am 16.03.2015 begonnen werden soll, hat Herr Oberbürgermeister Hartl am 11.03.2015 eine Dringlichkeitsentscheidung gem. Art. 37 Abs. 3 GO getroffen."
+        ],
+        "costs": [
+          "Entsprechende Mittel für die Pflasterung der Stellplätze (Teil IV) wurden in den Haushalt 2015 eingeplant und müssen im Vorgriff auf die Haushaltgenehmigung freigegeben werden."
+        ],
+        "decision": []
+      }
+    },
+    {
+      "number": "4",
+      "title": "Gewässerentwicklungskonzept",
+      "reference": "VL-136/2015",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Tiefbau-Technik",
+        "background": [
+          "Die Stadt Rothenburg ob der Tauber ist für den Unterhalt der im Stadtgebiet befindlichen Bäche, Gräben und Wasserläufe (Gewässer III. Ordnung) zuständig. Aufgrund der Verpflichtung einer ökologisch orientierten Pflege und nachhaltigen Entwicklung von Gewässern mit ihrem Uferbereich und Überschwemmungsgebieten sowie zum vorbeugenden Hochwasserschutz wurde in Zusammenarbeit mit dem Wasserwirtschaftsamt Ansbach ein Gewässerentwicklungskonzept erstellt. Das Konzept wurde vom beauftragten Büro für Landschafts- + Ortsplanung TEAM 4 in der Stadtratssitzung am 26.02.2015 vorgestellt.",
+          "Grundlage für den Auftragsumfang war eine mit dem Wasserwirtschaftsamt grob abgestimmte zu untersuchende Gewässerlänge. Im Zuge der Arbeiten zeigte sich, dass es zweckmäßig ist, weitere Gewässer bzw. zeitweise wasserführende Gräben, einzubeziehen. Dadurch erhöhte sich die Honorarsumme von 15.294,74 € auf 16.903,27 €.",
+          "Die Maßnahme wird mit 75 % durch den Freistaat Bayern gefördert. Der Bewilligungszeitraum endet zum 30.06.2015."
+        ],
+        "costs": [
+          "Mittel für die Mehrkosten in Höhe von 1.608,53 € stehen bei der Haushaltsstelle 1.6900.9520 - Gewässerentwicklungskonzept – zur Verfügung."
+        ],
+        "decision": [
+          "Die Mehrausgaben in Höhe von 1.608,53 € bei der Haushaltsstelle 1.6900.9520 - Gewässerentwicklungskonzept – werden genehmigt."
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "6",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

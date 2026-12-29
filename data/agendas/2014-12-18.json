@@ -1,0 +1,205 @@
+{
+  "meeting": {
+    "committee": "council",
+    "date": "2014-12-18",
+    "time": "19:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2014-12-11",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 27.11.14",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Antrag des Kulturforums Rothenburg o.d.T. e. V. auf Erlass der noch nicht erstatteten Personalkosten und des städtischen Personal- und Sachaufwandes für das Topplertheater in der Spielsaison 2014",
+      "reference": "VL-393/2014",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Personalamt",
+        "background": [
+          "Für die Spielsaison 2014 des Topplertheaters hat die Stadt für Personal- und Sachausgaben insgesamt 58.810,18 € verauslagt. Vom Kulturforum Rothenburg o.d.T. e. V. wurden bereits 25.000 € erstattet.",
+          "Im Rahmen der Haushaltsberatungen zum Haushalt 2014 hat der Stadtrat der Einplanung eines Zuschusses für das Topplertheater in Höhe von 28.000 € zugestimmt.",
+          "Das Kulturforum Rothenburg o.d.T. e. V. hat nun beantragt, die von der Stadt Rothenburg o.d.T. in der Spielsaison 2014 erbrachten, noch nicht beglichenen städtischen Personal- und Sachkosten, sowie die von der Stadt vorfinanzierten Personalausgaben (v. a. Gehälter an Schauspieler/innen) i. H. v. 28.000 € zu erlassen. Der verbleibende Restbetrag wird vom Kulturforum Rothenburg o.d.T. e. V. noch beglichen werden.",
+          "Im Hinblick auf die hohe kulturelle Bedeutung des Topplertheaters und der damit verbunden positiven Auswirkungen für die Stadt, wird vorgeschlagen dem Antrag zu entsprechen und dem Kulturforum e. V. damit eine unvorbelastete neue Spielsaison zu ermöglichen."
+        ],
+        "costs": [
+          "Haushaltsmittel stehen unter HHst. 0.3310.7090 i. H. v. 28.000 € zur Verfügung."
+        ],
+        "decision": [
+          "Die für das Topplertheater in der Spielsaison 2014 erbrachten städt. Personal- und Sachkosten und die noch nicht erstatteten (von der Stadt vorfinanzierten) Personalkosten werden dem Kulturforum Rothenburg o.d.T. e. V. i. H. v. 28.000,- € erlassen. Der verbleibende Restbetrag ist dem Kulturforum Rothenburg o.d.T. e. V. noch in Rechnung zu stellen."
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "title": "Neufassung der Satzung über die öffentliche Bestattungseinrichtung der Stadt Rothenburg ob der Tauber (Friedhofssatzung)",
+      "reference": "VL-380/2014",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Die derzeitige Friedhofssatzung ist zum 01.09.1995 in Kraft getreten und wurde zum 01.09.2007 geändert. Seit 2008 haben sich sowohl rechtliche (Stichwort Europäische Dienstleistungsrichtlinie) als auch tatsächliche (z.B. Eröffnung eines muslimischen Grabfeldes) bzw. redaktionelle Änderungen ergeben, die noch satzungsrechtlich erfasst werden müssen. Die neue Satzung soll zum 01.01.2015 in Kraft treten.",
+          "Die Änderungen sind im beiliegenden Satzungsentwurf kursiv und fettgedruckt hervorgehoben.",
+          "Nachfolgend sind die Änderungen kurz erläutert:",
+          "§ 3 Abs. 4: Neu eingefügt in Anlehnung an das Satzungsmuster des Bayer. Gemeindetags: Sie ist Rechtsgrundlage für die Entscheidung der Stadt, dass Personen, die im Gemeindegebiet verstorben sind und keine Einwohner waren, beigesetzt werden können, wenn keine ordnungsgemäße Bestattung anderweitig sichergestellt ist.",
+          "§ 6 Abs. 1",
+          "Satz 1: Bestimmte Berufsgruppen, die auf einem Friedhof tätig werden, können, da ihre Tätigkeit ein gewisses Gefahrenpotenzial aufweist, einem Zulassungsverfahren unterworfen werden. Bisher galt dies auf dem städt. Friedhof nur für Steinmetze und Bildhauer. Dies wird nunmehr ergänzt um die Berufsgruppe Kunstschmied.",
+          "§ 6 Abs. 1a: Neu eingefügt um der Europäischen Dienstleistungsrichtlinie Rechnung zu tragen.",
+          "§ 7 Abs. 3",
+          "Sätze 2 und 3:Dient der Klarstellung in welchem Zeitraum Bestattungen stattfinden können.",
+          "§ 11 Abs. 1: Neufassung, welche unterschiedlichen Grabstätten auf dem städt. Friedhof vorhanden sind bzw. angeboten werden.",
+          "§ 12 Abs. 1",
+          "Satz 1: Anpassung der Nutzungszeit für Kindergräber an die Ruhefrist.",
+          "§ 12 Abs. 1",
+          "Satz 2: Dient der Klarstellung, dass eine Verlängerung des Nutzungsrechts auf höchstens 10 Jahre mehrfach möglich ist.",
+          "§ 12 Abs. 4: Dient der Klarstellung, dass während der laufenden Ruhezeit einer Erdbestattung eine oder mehrere Urnenbeisetzungen möglich sind.",
+          "§ 13: Neue Fassung. Es werden keine Reihengräber mehr vorgehalten, daher kann der bisherige § 13 abgeändert werden.",
+          "Im Mai 2011 wurde das neu angelegte muslimische Grabfeld im Bereich des Neuen Friedhofs eingeweiht.",
+          "§ 14: Redaktionelle Anpassung.",
+          "§ 15 Abs. 6: Neu eingefügter Hinweis wegen Neufassung des § 16.",
+          "§ 16: Neu gefasst. Seit einigen Jahren wird auch die Möglichkeit angeboten, Urnen an dafür geeigneten Bäumen beizusetzen.",
+          "§ 18: Das Wort „Totgeburt“ wurde gestrichen, da die anonyme Gedenkstätte nur für Fehlgeburten (unter 500 Gramm) angelegt wurde. Eine Bepflanzung an der Gedenkstätte ist nicht zulässig.",
+          "§ 20 Abs. 4",
+          "Sätze 3 und 4:Wurde ergänzt in Anlehnung an das Satzungsmuster des Bayer. Gemeindetags.",
+          "§ 21 Satz 5: Wird von der Wahlmöglichkeit der Abteilungen mit allgemeinen und zusätzlichen Gestaltungsvorschriften kein Gebrauch gemacht, erfolgt die Bestattung künftig in einer Abteilung mit allgemeinen Gestaltungsvorschriften.",
+          "§ 24 Abs. 3: Klarstellung, dass die zusätzlichen Gestaltungsvorschriften im Alten Friedhof und der Erweiterung I auch für Urnengräber gelten.",
+          "§ 25 Abs. 2: Bisher wurden die Pläne zu den Anträgen in dreifacher Ausfertigung gefordert. Dies ist aus unserer Sicht nicht mehr notwendig.",
+          "§ 25 Abs. 6: Wurde ergänzt in Anlehnung an das Satzungsmuster des Bayer. Gemeindetags.",
+          "§ 26 Abs. 2: Nach herrschender Rechtsmeinung (z.B. Klingshirn, Bestattungsrecht in Bayern, TZ. 50 zu C 3.1.1) muss sich der Friedhofsträger für eines der anerkannten Regelwerke zur Errichtung und Prüfung der Standsicherheit von Grabmalen entscheiden. Hierzu einschlägig sind die BIV-Richtlinien des Bundesinnungsverbandes Deutscher Steinmetze und die Technische Anleitung Grabmal der Deutschen Natursteinakademie.",
+          "§ 27 Abs. 1: redaktionelle Anpassung.",
+          "§ 27 Abs. 2: Anpassung an das Satzungsmuster des Bayer. Gemeindetages. Verkürzung der bisherigen Zeit von 24 Stunden auf 6 Stunden, da dies aus Sicht der Verwaltung ausreichend ist.",
+          "§ 27 Abs. 3: wie vor.",
+          "§ 27 Abs. 5",
+          "Satz 3: Dient der Klarstellung, dass der Zutritt der Leichenhalle nur Personen gestattet ist, die in einem familiären oder persönlichen Verhältnis zum Verstorbenen standen.",
+          "§ 29 Satz 1: Eingefügt wird der Hinweis auf das Gesetz über Ordnungswidrigkeiten und die Umstellung von bisher DM auf EUR.",
+          "§ 30 Abs. 1 und 2: Anpassung an das Satzungsmuster des Bayer. Gemeindetages."
+        ],
+        "costs": [
+          "Keine."
+        ],
+        "decision": [
+          "Der Stadtrat beschließt die beigefügte Satzung über die öffentliche Bestattungseinrichtung der Stadt Rothenburg ob der Tauber (Friedhofssatzung)."
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Kanal Spitalgasse - Trennung Mischwasser/Regenwasser",
+      "reference": "VL-384/2014",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Tiefbau-Technik",
+        "background": [
+          "Im Jahr 2003 erfolgte der Bau eines neuen Mischwasserkanals von der Erlbacher Straße bis zum Spitaltorparkplatz. Der bestehende Kanal wird als Regenwasserkanal genutzt. In der Spitalgasse, im Einmündungsbereich der Sterngasse, endet dieser Kanal jedoch noch im Mischsystem. Zum Anschluss an den bereits bestehenden Regenwasserkanal von der Spitalgasse bis zur Doppelbrücke sind zwei Schachtbauwerke (Tiefe ca. 5 m) in der Spitalgasse notwendig. Durch den Umschluss von Kanalhausanschlüssen und die Neugestaltung der Oberfläche in der Sterngasse ist zeitweise auch der Durchgang durch die Stadtmauer zum Parkplatz am Spitaltor nicht möglich. Mit Rücksicht auf den Tourismus ist es deshalb sinnvoll, mit den Arbeiten im Frühjahr zu beginnen.",
+          "Die Mittel für die Gesamtmaßnahme sollten deshalb im Vorgriff auf den Haushalt 2015 bereits jetzt bereitgestellt werden."
+        ],
+        "costs": [
+          "Im Haushaltsentwurf sind bei folgenden Haushaltsstellen Mittel vorgesehen: 1.6347.9510 – Sanierung Sterngasse/Spitalgasse bis Durchgang Stadtmauer € 100.000,-- 1.7007.9535 – Kanal Spitalgasse, Trennung Mischwasser/Regenwasser € 200.000,-- 1.7008.9535 – Kanal Sterngasse, Trennung Schmutzwasser/Regenwasser € 40.000,--"
+        ],
+        "decision": [
+          "Folgende Mittel werden im Haushalt 2015 bereitgestellt:",
+          "1.6347.9510 – Sanierung Sterngasse/Spitalgasse bis Durchgang Stadtmauer € 100.000,-- 1.7007.9535 – Kanal Spitalgasse, Trennung Mischwasser/Regenwasser € 200.000,-- 1.7008.9535 – Kanal Sterngasse, Trennung Schmutzwasser/Regenwasser € 40.000,--"
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "title": "Germany Travel Show 9. und 10.02.2015; Hampstead Garden Suburb 11. und 12.02.2015",
+      "reference": "VL-385/2014",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Rothenburg Tourismus Service",
+        "background": [
+          "Die alljährliche Germany Travel Show der Deutschen Zentrale für Tourismus ist die wichtigste Verkaufsveranstaltung im B2B-Bereich für den britischen Markt. Organisiert von der Auslandszentrale der DZT in London richtet sich diese Messe gezielt an britische Reiseveranstalter und Journalisten.",
+          "Für Rothenburg ob der Tauber ist Großbritannien nach den Niederlanden der zweitstärkste Auslandsmarkt in Europa (ca. 10.000 ÜN im Jahr 2013). Auch für die aufstrebenden südostasiatischen Märkte (Indonesien, Malaysia, Singapur) nimmt der britische Reiseveranstaltermarkt eine Schlüsselrolle ein. Daher erklären sich auch die überdurchschnittlichen Zuwachsraten von bis zu 20 % p.a. aus Großbritannien.",
+          "Da nach dem Besuch der Delegation des Hampstead Garden Suburb Trust im Frühsommer 2014 auch seitens Mitglieder des Stadtrates eine Intensivierung der Freundschaft von Rothenburg o.d.T. mit diesem Stadtteil Londons gewünscht wurde, wird Herr Christöphler im Anschluss an den GTS am 11. und am 12. Februar den Vorstand des Hampstead Garden Suburb Trust vor Ort aufsuchen, um sowohl die Wege einer Partnerschaft (in Analogie zu Arlington/Tx.) auszuloten wie auch einen Gegenbesuch einer Rothenburger Delegation für Herbst 2015 oder Frühsommer 2016 zu organisieren."
+        ],
+        "costs": [
+          "Kosten: 2.056 € (Teilnahmegebühr GTS; Flug und Übernachtung)"
+        ],
+        "decision": [
+          "Der Stadtrat beschließt die Teilnahme von Herrn Christöphler am GTS und seinen Besuch des Hampstead Garden Suburb Trust zwecks Vorbereitung einer Exkursion in 2015/2016."
+        ]
+      }
+    },
+    {
+      "number": "6",
+      "title": "Mid-Atlantic Tradeshow vom 05. - 08.02.2015",
+      "reference": "VL-386/2014",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Rothenburg Tourismus Service",
+        "background": [
+          "Ein Vertreter des Rothenburg Tourismus Service, Frau Claudia Weisbrod (Marketing & Sales), soll an der Mid-Atlantic Tradeshow 2015 in Reykjavik, Island vom 05.-08.02.2015 teilnehmen. Die Kosten belaufen sich auf ca. 1.295 € inkl. Workshop Gebühr, Flug und Übernachtung. Zur Mid-Atlantic Tradeshow, organisiert durch die Fluggesellschaft Icelandair, werden wichtige Einkäufer aus den USA und Kanada eingeladen. Der Workshop dient der Intensivierung der Kontakte und der Zusammenarbeit mit der amerikanischen und kanadischen Reisebranche, der Erweiterung des Deutschland-Angebotes der Veranstalter, der Erweiterung der Kenntnisse bei den Reisemittlern sowie dem Ausbau des Gruppengeschäfts aus USA und Kanada.",
+          "Für Rothenburg ob der Tauber ist die USA nach Japan der zweitstärkste Auslandsmarkt (53.478 ÜN im Jahr 2013)."
+        ],
+        "costs": [
+          "Die Kosten belaufen sich auf ca. 1.295 € inkl. Workshop Gebühr, Flug und Übernachtung."
+        ],
+        "decision": [
+          "Der Stadtrat beschließt die Teilnahme des RTS an der Mid-Atlantic Tradeshow"
+        ]
+      }
+    },
+    {
+      "number": "7",
+      "title": "Vergaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "7.1",
+      "title": "Generalsanierung und Erweiterung der Luitpold-Grundschule Rothenburg o. d. T., Topplerschulhaus, Topplerweg 15, Rothenburg ob der Tauber - Fliesenarbeiten",
+      "reference": "VL-373/2014",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Verwaltung",
+        "background": [
+          "Von den vom Stadtbauamt im Rahmen einer beschränkten Ausschreibung zur Angebotsabgabe aufgeforderten Firmen haben sich an der Submission 2 Firmen beteiligt. Nach Wertung und Prüfung der eingereichten Angebote durch das Architekturbüro Christl + Bruchhäuser GmbH, Frankfurt am Main, wird vorgeschlagen, der Fa. Göbel Fliesen GmbH, Würzburg, den Auftrag auf der Grundlage des Angebotes vom 14.11.2014 zu erteilen."
+        ],
+        "costs": [
+          "Mittel stehen im Rahmen der Gesamtbaumaßnahme zur Verfügung. Kostenschätzung EUR 50.933,94; Auftragssumme EUR 46.299,69; Minderkosten EUR 4.634,25;"
+        ],
+        "decision": [
+          "Der Auftrag für die Fliesenarbeiten bei der Generalsanierung und Erweiterung der Luitpold-Grundschule Rothenburg o. d. T., Topplerschulhaus, Topplerweg 15, Rothenburg ob der Tauber wird der Fa. Göbel Fliesen GmbH, Würzburg, erteilt. Auftragsgrundlage ist das Angebot vom 14.11.2014; die Auftragssumme beträgt EUR 46.299,69."
+        ]
+      }
+    },
+    {
+      "number": "7.2",
+      "title": "Neubau einer Kindertagesstätte, Herterichweg 21, Rothenburg ob der Tauber - Fliesenarbeiten",
+      "reference": "VL-398/2014",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Verwaltung",
+        "background": [
+          "Von den vom Stadtbauamt im Rahmen einer beschränkten Ausschreibung zur Angebotsabgabe aufgeforderten Firmen haben sich an der Submission 3 Firmen beteiligt. Nach Prüfung der eingereichten Angebote durch das Architekturbüro BDA Franz Jechnerer, Herrieden, wird vorgeschlagen, der Fa. Göbel, Würzburg, den Auftrag auf der Grundlage des Angebotes vom 09.12.2014 zu erteilen."
+        ],
+        "costs": [
+          "Mittel stehen im Rahmen der Gesamtbaumaßnahme zur Verfügung. Kostenschätzung EUR 34693,26. Auftragssumme EUR 42.884,67. Mehrkosten EUR 8.191,41.",
+          "Die voraussichtliche Abrechnungssumme wird auf ca. EUR 38.000,-- brutto geschätzt. Die Minderung ergibt sich durch die Reduzierung der Massen bei den Wandfliesen um ca. 10 bis 15 % (bei Kücheneinrichtung Rückwandplatten anstelle Fliesenspiegel und Fliesen der Wände nur bis zur Höhe von 1,40 anstelle 1,50 Meter)."
+        ],
+        "decision": [
+          "Der Auftrag für die Fliesenarbeiten beim Neubau der Kindertagesstäte, Herterichweg 21, Rothenburg ob der Tauber wird der Fa. Göbel, Würzburg, erteilt. Auftragsgrundlage ist das Angebot vom 09.12.2014. Die Auftragssumme beträgt EUR 42.884,67."
+        ]
+      }
+    },
+    {
+      "number": "8",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "9",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

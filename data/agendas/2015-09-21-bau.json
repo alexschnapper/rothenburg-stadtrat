@@ -1,0 +1,410 @@
+{
+  "meeting": {
+    "committee": "bau",
+    "date": "2015-09-21",
+    "time": "18:30",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2015-09-15",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 13.07.15",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Bericht der Stadtwerke über die Baumaßnahme Paradeisgasse",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "3",
+      "title": "Bauausschuss mit Umweltbeirat",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "3.1",
+      "title": "Teilfläche aus Fl.Nr. 2945 - Elise-Mahler Weg 2,4 und 6, Antrag auf Vorbescheid",
+      "reference": "VL-250/2015",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Verwaltung",
+        "background": [
+          "Vorhaben:",
+          "Eine Teilfläche aus der Fl.Nr. 2945, welche im Bebauungsplan XXII – Heckenacker Mitte als private Grünfläche ausgewiesen ist, soll durch einen 1,50 m hohen grünen Maschendrahtzaun in drei Einzelflächen parzelliert werden. Hierzu wurden folgende Fragen im Vorbescheidsantrag gestellt:",
+          "– Ist die Einzäunung der drei Bauparzellen entsprechend den Festsetzungen des Bebauungsplans auch im Bereich der im Süden des Grundstückes Fl.Nr. 2945 festgesetzten privaten Grünfläche zulässig ?",
+          "– Stimmt das Bauvorhaben hinsichtlich der geplanten Parzellierung und Einzäunung mit den naturschutzrechtlichen Anforderungen überein?",
+          "Bauplanungsrecht:",
+          "Die Teilfläche aus der Fl.Nr. 2945 ist im Bebauungsplan XXII – Heckenacker Mitte als private Grünfläche ausgewiesen.",
+          "Zusätzlich ist die Teilfläche ein kartiertes Biotop und wie folgt beschrieben: „Streuobstbestand in Rothenburg ob der Tauber“ Biotop Nr. 6627-1069-001 (1516 m² Gesamtfläche), Streuobstbestand auf ebener, größerer Freifläche innerhalb der Bebauung. Relativ enger Bestand aus vorwiegend älteren Apfel-Hochstämmen, mit einzelnen abgängigen Bäumen sowie wenigen totholzreichen Kronen in nährstoffreicher Mähwiese.",
+          "Pflegehinweise: biotopprägende Nutzung / Pflege fortsetzen.",
+          "Erläuterungen: Nachpflanzen von Jungbäumen.",
+          "Mögliche Nutzung: Mahd, Streuobst.“",
+          "Die Flächenbewertung durch den Landschaftsarchitekten Michael Schmidt ergibt folgendes Ergebnis:",
+          "Entsprechend den Festsetzungen des Bebauungsplans und den Vorgaben der Bay. Biotopkartierung erscheinen folgende Nutzungen als möglich:",
+          "Einfriedung: Einfriedungen sind ohne Sockel anzulegen. Zulässig sind nur holzfarbene oder naturbelassenen senkrechte Holzlattenzäune. Der Bodenabstand der Zäune hat mindestens 10 cm zu betragen. Einfriedung durch Hecken nur mit Laubgehölzen bis max. 1,5 m Höhe nur entlang den Biotopgrenzen. Keine Parzellierung in einzelne Abschnitte.",
+          "Nutzung der Flächen: Streuwiesennutzung mit zweimaliger Mahd pro Jahr. 1 Schnitt ab 1. Juli, 2. Schnitt ab September. Keine Düngung, keine Pflanzenschutzmittel. Keine Nutzung als Rasen. Keine gärtnerische Nutzung (Beete mit Stauden, Rosen etc., keine Gemüsegärten).",
+          "Einbauten: Maximal eine Gartenhütte in der gesamten Biotopfläche, keine Spielgeräte etc. Keine Bodenbefestigung (Pflaster, Schotterrasen, wassergebundene Decken etc.)",
+          "Aus Sicht der Verwaltung kann auf Grundlage des Bebauungsplans und der Stellungnahme der Unteren Naturschutzbehörde beim Landratsamt Ansbach (siehe Anlage) nur gefordert werden, dass innerhalb der Streuobstwiese keine Zäune und andere bauliche Anlagen (Gartenhäuser, Spielgeräte und ähnliches) errichtet werden. Der Charakter einer Obstbaumwiese muss auf Grund des Schutzstatus als Biotop erhalten bleiben. Als Kompromissvorschlag kann einer Parzellierung mittels einer Hecke aus einheimischen Gehölzen zugestimmt werden. Als Abgrenzung zur Straße kann ein sockelloser Holzlattenzaun mit 10 cm Bodenabstand wie oben beschrieben errichtet werden."
+        ],
+        "costs": [],
+        "decision": [
+          "Innerhalb der Streuobstwiese dürfen keine baulichen Anlagen, auch keine Zäune errichtet werden. Einer Parzellierung mittels einer Hecke aus einheimischen Gehölzen wird zugestimmt."
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Bauausschuss mit Werbebeirat",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "4.1",
+      "title": "Ansbacher Straße 54, Errichtung einer beleuchteten Werbeanlage für wechselnde Fremdwerbung (Typ City Star Board)",
+      "reference": "VL-281/2015",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Verwaltung",
+        "background": [
+          "Vorhaben:",
+          "Auf dem Privatgrundstück an der Einmündung Uhlandstraße in die Ansbacher Straße ist die Errichtung einer beleuchteten Werbetafel (3,74 x 2,70 m) auf einem 2,45 m hohen Standfuß beantragt. Die Gesamthöhe beträgt somit 5,15 m.",
+          "Bauplanungsrecht:",
+          "Ein Bebauungsplan besteht in diesem Gebiet nicht, im Flächennutzungsplan ist eine gemischte Baufläche dargestellt. Damit ist Anlage für wechselnde Fremdwerbung als nicht störende gewerbliche Anlage allgemein zulässig.",
+          "Bauordnungsrecht:",
+          "Gemäß § 4 Nr. 5 der Werbeanlagensatzung sind „Werbeanlagen, die sich nicht an der Stätte der Leistung befinden…“ unzulässig. Von dieser Regelung hat der Antragssteller eine Abweichung beantragt, die nur im Einzelfall unter Berücksichtigung des Zwecks der Anforderung und unter Würdigung der öffentlich-rechtlichen Belange von der Bauaufsichtsbehörde im Einvernehmen mit der Gemeinde erteilt werden kann. Hier steht bereits der Zweck der Vorschrift (Beschränkung der Außenwerbung auf die Eigenwerbung der ansässigen Betriebe) einer Abweichung entgegen – ein Präzedenzfall sollte nicht genehmigt werden."
+        ],
+        "costs": [],
+        "decision": [
+          "1. Die Abweichung von § 4 Nr. 5 der Werbeanlagensatzung wird versagt, weil dafür die Voraussetzungen nicht gegeben sind.",
+          "2. Das gemeindliche Einvernehmen wird versagt."
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "title": "Bauausschuss mit Baubeirat",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "5.1",
+      "title": "Krebengäßchen 2, Sanierung und Erweiterung des bestehenden Hauses",
+      "reference": "VL-298/2015",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Verwaltung",
+        "background": [
+          "Vorhaben:",
+          "Das bestehende Gebäude soll umfassend saniert und erweitert werden. Insbesondere soll auf der Südseite ein großer, erdgeschossiger Anbau in moderner Gestaltung mit großflächiger Verglasung und Flachdachterrasse für das Obergeschoss errichtet werden. Zudem ist eine Flachdachgarage östlich des Wohnhauses geplant und in die Dachflächen sollen zwei große Satteldachgauben eingebaut werden.",
+          "Bauplanungsrecht:",
+          "Das reine Wohnbauvorhaben ist im Allgemeinen Wohngebiet des Bebauungsplans XII – Äußere Altstadt zweifelsfrei zulässig.",
+          "Bauordnungsrecht:",
+          "Für die Ausbildung des Anbaus und der Garage mit Flachdach ist eine Abweichung von § 3 Abs. 1 Baugestaltungssatzung erforderlich. Diese kann erteilt werden, weil die Baukörper auf Grund der umlaufenden Mauer nicht einsehbar sind. Der Erhalt der Mauer (und deren Ergänzung im südlichen Bereich) wird als Auflage im Bescheid festgesetzt. Für die Gauben ist eine Abweichung von § 5 Abs. 1 b) erforderlich, weil die Höhe mehr als 1,20 m beträgt. Für die großflächige Verglasung des Anbaus muss eine vollständige Abweichung von § 6 Baugestaltungssatzung erteilt werden, was ebenfalls auf Grund der Nichteinsehbarkeit vertretbar ist.",
+          "Die Stellungnahmen von BLfD und Stadtheimatpfleger werden nach dem Amtstag am 17.09.2015 nachgereicht."
+        ],
+        "costs": [],
+        "decision": [
+          "1. Die erforderlichen Abweichungen von der Baugestaltungssatzung können erteilt werden.",
+          "2. Das gemeindliche Einvernehmen wird antragsgemäß erteilt."
+        ]
+      }
+    },
+    {
+      "number": "5.2",
+      "title": "Johannitergasse 18a, Nutzungsänderung Scheune zu Betsaal",
+      "reference": "VL-191/2015",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Verwaltung",
+        "background": [
+          "Vorhaben:",
+          "Der Komplex aus Betsaal und Gemeinderäume der Türkisch Islamischen Gemeinde soll erweitert werden. Geplant ist die Errichtung einer Toilettenanlage im Hof und Nutzung der ehemaligen Schreinerei im Süden als Betsaal getrennt für Männer im EG und Frauen im OG.",
+          "Bauplanungsrecht:",
+          "Das Gebiet ist unbeplant und entspricht einem Mischgebiet. Hier ist eine Nutzung für religiöse Zwecke zweifelsfrei zulässig.",
+          "Bauordnungsrecht:",
+          "Da die Nutzerzahl unter 200 Personen liegt handelt es sich nicht um einen Sonderbau, sodass das vereinfachte Verfahren anzuwenden ist und Bauordnungsrecht nicht geprüft wird. Unabhängig davon kann festgehalten werden, dass die Abstandsflächen durch das bestehende Gebäude nicht eingehalten werden. Die angrenzenden Nachbarn im Westen sowie im Osten und Süden haben ihre Zustimmung verweigert. Von einem Verstoß gegen das Abstandsflächenrecht kann bei einer Nutzungsänderung aber nur ausgegangen werden, wenn die geschützten Belange (Belichtung, Belüftung, Wohnfriede) negativ beeinflusst werden. Dies ist nicht ersichtlich; insbesondere wird der Wohnfriede durch die immissionsarme Nutzung als Betsaal nicht beeinträchtigt. Diese Ansicht wird auch von der Regierung von Mittelfranken vertreten. Die nach Satzung erforderlichen Stellplätze werden im Hof nachgewiesen."
+        ],
+        "costs": [],
+        "decision": [
+          "Das gemeindliche Einvernehmen wird antragsgemäß erteilt."
+        ]
+      }
+    },
+    {
+      "number": "5.3",
+      "title": "Vorm Würzburger Tor 8, 10, Errichtung eines Zwischenbaus und Sanierung des Bestands",
+      "reference": "VL-277/2015",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Verwaltung",
+        "background": [
+          "Vorhaben: Die Planung wurde im Vergleich zum Antrag aus dem Frühjahr dieses Jahres deutlich reduziert. Das Parkdeck, ein Saal und ein Teil des Bettentraktes im Hofbereich entfallen. Eine Zufahrt von der Staatsstraße in die Riemenschneiderstraße ist nicht geplant. An den Baukörpern und der Fassadenansicht im vorderen Bereich zur Staatsstraße ergeben sich keine Änderungen. Insgesamt sind jetzt in diesem Baukomplex (Vorm Würzburger Tor 8 und10) 129 Betten geplant. Die Anordnung der Stellplätze auf der öffentlichen Fläche an der Straße Staatsstraße muss separat über verkehrsrechtliche Anordnungen geregelt werden. Die entsprechende Stellungnahme des Straßenverkehrsamtes liegt bei.",
+          "Bauplanungsrecht: Das Vorhaben fügt sich gemäß § 34 BauGB hinsichtlich Art und Maß der baulichen Nutzung, der Bauweise und der überbauten Grundstücksfläche in die Eigenart der näheren Umgebung ein. Die bei der ursprünglichen Planung behandelten Probleme hinsichtlich Überbauung, Rücksichtnahme auf die Nachbarn und Verkehrsbelastung werden durch das reduzierte Vorhaben nicht aufgeworfen.",
+          "Bauordnungsrecht: Der Brandschutz wird von einem Prüfsachverständigen geprüft und bescheinigt. Die Zahl der Stellplätze entspricht auch ohne Parkdeck den Vorgaben der Satzung. Dabei kommt zu tragen, dass ursprünglich eine erhebliche Überdeckung vorgesehen war um den Komfort der Hotelgäste zu verbessern und dass durch den Entfall eines Saales und einiger Betten auch weniger Stellplätze erforderlich sind. Dadurch wird eben auch die Problematik der Verkehrsbelastung in der Mannstraße erheblich entschärft. Die Erdarbeiten werden vom Landesamt für Denkmalpflege intensiv begleitet, um die Befunde zu sichern und zu dokumentieren."
+        ],
+        "costs": [],
+        "decision": [
+          "Das gemeindliche Einvernehmen wird antragsgemäß erteilt."
+        ]
+      }
+    },
+    {
+      "number": "6",
+      "title": "Bauausschuss",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "6.1",
+      "title": "Sondernutzungsgebühren bei Außenbewirtschaftungsflächen; Antrag des BHG Rothenburg",
+      "reference": "VL-159/2015",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Einwohnermelde- und Ordnungsamt",
+        "background": [
+          "Für die Außenbestuhlung auf öffentlicher Verkehrsfläche (Sondernutzung) wird eine Gebühr erhoben. Die Sondernutzungsflächen werden in 3 Zonen unterteilt. Im Sondernutzungsgebührenverzeichnis ist eine Jahresgebühr pro m² für die Zone 1a von 100 Euro, für die Zone 1b von 70 Euro und für Zone 1c von 50 Euro festgesetzt. Eine Monatsgebühr war nicht vorgesehen. In der Verwaltungspraxis wurde jedoch auf Antrag eine Monatsgebühr von 8,33 Euro, 5,83 Euro bzw. 4,17 Euro gewährt. Dies führte in der Vergangenheit zu einem sehr hohen Verwaltungsaufwand, da jeder Betrieb einen anderen Zeitraum beantragte, bzw. viele Betriebe kurzfristig eine Verlängerung des eigentlich genehmigten Zeitraums beantragten. Für die Betriebe bedeutet diese Regelung auch eine Einschränkung in der Flexibilität, da immer vor Ausübung der Sondernutzung eine Verlängerung des Zeitraums beantragt werden muss.",
+          "Die Jahresgebühren wurden 2007 eingeführt und seitdem nicht mehr angepasst. Außerdem wurde durch die Umwandlung in eine Monatsgebühr meistens nur Gebühren für ca. 5 – 11 Monate berechnet.",
+          "Der Bayerische Hotel- und Gaststättenverband Rothenburg (BHG) hat nun beantragt, dass die Gebühr für die Außenbestuhlung in den Monaten November – März nur noch eine Monatsgebühr für diesen gesamten Zeitraum betragen soll. Dies bedeutet, dass für diesen Zeitraum in der Zone 1a 8,33 Euro, in der Zone 1b 5,83 Euro und in der Zone 1c 4,17 Euro pro m² entrichtet werden müssen. Dies würde weiterhin einen sehr hohen Verwaltungsaufwand erfordern. Außerdem würde die vorgesehene Jahresgebühr noch weiter reduziert werden.",
+          "Aufgrund der bisherigen seit 8 Jahren stabilen Jahresgebühr, der Verwaltungsvereinfachung und der dann möglichen flexiblen Außenbestuhlung der Betriebe ohne vorherigen Antrag sollte nur noch die Jahresgebühr verrechnet werden. Dies bedeutet zwar für die betroffenen Gastronomiebetriebe de facto eine Gebührensteigerung, die aber durch eine 8 jährige gleichbleibende Sondernutzungsgebühr gerechtfertigt ist.",
+          "Beim Jour Fixe des Hotel- und Gaststättenverbandes mit Herrn Oberbürgermeister Hartl am 07.07.2015 wurde die weitere geplante Vorgehensweise angesprochen."
+        ],
+        "costs": [],
+        "decision": [
+          "Der Ausschuss empfiehlt dem Stadtrat, den Antrag des BHG Rothenburg abzulehnen. Es wird nur noch eine Jahresgebühr verrechnet. Eine Aufteilung der Gebühr auf einzelne Monate erfolgt ab dem Jahr 2016 nicht mehr."
+        ]
+      }
+    },
+    {
+      "number": "6.2",
+      "title": "Untere Schmiedgasse 5, Nutzungsänderung Laden zu Cafe und Ausbau des Dachgeschosses zu Wohnraum",
+      "reference": "VL-283/2015",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Verwaltung",
+        "background": [
+          "Vorhaben:",
+          "Im Anwesen Untere Schmiedgasse 5 soll statt des bestehenden Ladens ein Cafe eingerichtet werden. Geplant ist ein hochwertiges Geschäft zum Verkauf von Schokoladenspezialitäten mit angeschlossenen Verzehrmöglichkeiten. Zudem wird eine weitere Wohnung im Dachgeschoss eingerichtet.",
+          "Bauplanungsrecht:",
+          "Das Vorhaben liegt im Geltungsbereich des Bebauungsplans XII B – Äußere Altstadt, der an diesem Standort ein Mischgebiet festsetzt. Somit ist die Wohnnutzung, der Einzelhandelsbetrieb und die Schank- und Speisewirtschaft allgemein zulässig.",
+          "Bauordnungsrecht:",
+          "Das Vorhaben wird im vereinfachten Verfahren genehmigt. Abweichungen von der Baugestaltungssatzung oder der BayBO sind nicht beantragt."
+        ],
+        "costs": [],
+        "decision": [
+          "Das gemeindliche Einvernehmen wird antragsgemäß erteilt."
+        ]
+      }
+    },
+    {
+      "number": "6.3",
+      "title": "Sondernutzungssatzung; Außenbestuhlung in der Unteren Schmiedgasse 5",
+      "reference": "VL-258/2015",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Einwohnermelde- und Ordnungsamtsamt",
+        "background": [
+          "Am 04.08.2015 wurde für das Anwesen Untere Schmiedgasse 5 durch den zukünftigen Pächter ein Antrag auf Außenbestuhlung gestellt. Die Außenbewirtschaftung soll auf einer Fläche von maximal 1, 50 Meter Breite und 9 Meter Länge erfolgen. Der gehfreundliche Belag direkt an der Hauswand soll dabei frei gehalten werden.",
+          "Die Stellungnahmen von Straßenverkehrsamt, Polizei, Feuerwehr und Rettungsdienst sind befürwortend. Die Feuerwehr verweist darauf, dass die Durchfahrt nicht durch parkende Fahrzeuge beeinträchtigt werden darf. Durch Polizei und Feuerwehr wird darauf hingewiesen, dass bei Gegenverkehr Rücksicht genommen werden muss."
+        ],
+        "costs": [
+          "ca. 650 Euro jährlich"
+        ],
+        "decision": [
+          "Die beantragte Außenbestuhlung wird auf einer Fläche von 1,50 Metern Breite und 9 Meter Länge erlaubt. Der gehfreundliche Belag an der Hauswand ist frei zu halten."
+        ]
+      }
+    },
+    {
+      "number": "6.4",
+      "title": "Feuchtwanger Straße 65, Errichtung eines Wohnhauses Befreiung vom Bebauungsplan VII C, Festsetzung Kinderspielplatz",
+      "reference": "VL-261/2015",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Verwaltung",
+        "background": [
+          "Vorhaben: Der Antragssteller möchte auf der markierten Fläche ein weiteres Wohnhaus mit maximal zwei Wohneinheiten errichten. Es handelt sich um eine unbebaute Grünfläche am Rand der Siedlung zum Bahndamm hin. Derzeit besteht kein Bedarf nach einem Kinderspielplatz in diesem Gebiet. Ob sich das in der Zukunft ändern könnte, ist fraglich. Zudem könnte auch auf der verbleibenden, oberhalb gelegenen Teilfläche ein Spielplatz umgesetzt werden. Alternativ könnte hier auch ein weiterer Bauplatz vorgesehen werden.",
+          "Bauplanungsrecht: Der rechtsgültige Bebauungsplan setzt an dieser Stelle eine Fläche für einen Kinderspielplatz fest. Davon müsste eine Befreiung erteilt werden. Dies ist möglich, wenn die Grundzüge der Planung nicht berührt werden, die Abweichung auch unter Würdigung nachbarlicher Interessen mit den öffentlichen Belangen vereinbar ist und hier insbesondere städtebaulich vertretbar ist. Die Grundzüge der Planung sind hier nicht berührt, weil am Rand eines größeren Wohnbaugebiets ein weiteres Wohnhaus errichtet werden soll. Die Abweichung ist zumindest dann städtebaulich vertretbar, wenn der Antragssteller erklärt, dass er die Festsetzungen des Bebauungsplans für das angrenzende WA auch auf dem zu vermessenden Baugrundstück einhalten wird. Zu diskutieren ist hier die Vereinbarkeit mit den öffentlichen Belangen. Insbesondere stellt sich die Frage, ob in absehbarer Zeit an dieser Stelle ein Kinderspielplatz errichtet werden soll. Auf den verbleibenden Restflächen ist dies auf Grund der Hanglage nicht sinnvoll möglich."
+        ],
+        "costs": [],
+        "decision": [
+          "Die Befreiung von der Festsetzung Kinderspielplatz wird für die markierte Fläche in Aussicht gestellt. Ein Bauantrag und ein Kaufgesuch kann eingereicht werden."
+        ]
+      }
+    },
+    {
+      "number": "6.5",
+      "title": "Siebenbürgerstraße, Errichtung einer weiteren Garage",
+      "reference": "VL-300/2015",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Verwaltung",
+        "background": [
+          "Vorhaben:",
+          "Der Eigentümer möchte auf dem als Garten- und Garagenland genutzten Grundstück eine weitere Doppelgarage errichten. Es sind bereits mehrere Garagen und sonstige Nebengebäude vorhanden. Bei der ursprünglichen Veräußerung sollten die Grundstücke in diesem Bereich den Eigentümern der gegenüberliegenden Häuser als reine Gartengrundstücke zur Verfügung gestellt werden.",
+          "Bauplanungsrecht:",
+          "Im gültigen Bebauungsplan ist das Grundstück als Gartenland ausgewiesen. Hier müsste wie bei den bereits vorhandenen Garagen eine Befreiung erteilt werden. Dies ist nach Ansicht der Verwaltung nicht mehr möglich, weil bereits mehrere Nebengebäude vorhanden sind und spätestens beim Hinzutreten einer weiteren Garage mit fast 50 m² die Grundzüge der Planung berührt sind. Auch aus städtebaulicher Sicht ist eine weitere Bebauung abzulehnen. Bauordnungsrecht:",
+          "Die für Garagen maximal mögliche Grenzbebauung von 15 m pro Grundstück (Art. 6 Abs. 9 BayBO) ist bereits jetzt überschritten. Zwar kann auch von dieser Vorschrift eine Abweichung erteilt werden, jedoch ist auch dies aus Sicht der Verwaltung abzulehnen. Zweck der Norm ist es, Nebengebäude in einem begrenzten, untergeordneten Umfang an oder auf der Grenze zu ermöglichen. Durch das Hinzutreten einer weiteren Grenzbebauung auf 9 m Länge würde die vorliegende Situation erheblich verschlechtert und der Normzweck konterkariert. Dies gilt umso mehr, da es sich nicht um ein ungewöhnlich großes Grundstück, das auch eine umfangreichere Grenzbebauung vertragen würde, handelt."
+        ],
+        "costs": [],
+        "decision": [
+          "Das gemeindliche Einvernehmen wird versagt. Weder die Befreiung vom Bebauungsplan, noch die Abweichung vom Abstandsflächenrecht können erteilt werden."
+        ]
+      }
+    },
+    {
+      "number": "6.6",
+      "title": "Pro BauGmbH, Herrngasse 34, Ausführung der Balkone",
+      "reference": "VL-262/2015",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Verwaltung",
+        "background": [
+          "Dieser Tagesordnungspunkt wird abgesetzt!"
+        ],
+        "costs": [],
+        "decision": []
+      }
+    },
+    {
+      "number": "6.7",
+      "title": "Neugestaltung Röderschütt - Teilbereich ab dem Plönlein",
+      "reference": "VL-252/2015",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Tiefbau-Technik",
+        "background": [
+          "In den Haushalt 2015 wurden Mittel für die Neugestaltung des nördlichen Teilbereiches der Röderschütt eingestellt. Dieser Bereich ist, samt seiner unterirdischen Ver- und Entsorgungsleitungen, stark sanierungsbedürftig. Für die Neugestaltung wird vom Bauamt vorgeschlagen, die Wasserführung, wie bereits im Einmündungsbereich Plönlein, in die Mitte der Fahrbahn zu verlegen und diese mit gebrauchten Granitgroßpflastersteinen auszuführen. Als Fahrbahnbelag wird ein Betonpflasterstein in Muschelkalkoptik, wie bereits in der Färbersweth verbaut, empfohlen."
+        ],
+        "costs": [
+          "Die Kosten für diese Ausführung liegen bei ca. 85,00 €/m².",
+          "Für neues Granitpflaster müssten ca. 170,-- €/m² kalkuliert werden; bei Ausführung in Muschelkalk ca. 220,-- €/m²."
+        ],
+        "decision": [
+          "Der nördliche Teilbereich der Röderschütt wird entsprechend der Planung des Bauamtes ausgeführt. Als Material werden gebrauchte Granitsteine als mittig liegende Wasserführung verwendet. Die Fahrbahnoberfläche wird mit Betonpflaster in Muschelkalkoptik ausgeführt."
+        ]
+      }
+    },
+    {
+      "number": "6.8",
+      "title": "Lichtelweg 7a, Errichtung einer Doppelhaushälfte mit Garage",
+      "reference": "VL-279/2015",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Verwaltung",
+        "background": [
+          "Vorhaben:",
+          "Das Grundstück mit der Fl.Nr. 5182 (vorgesehen als Lichtelweg 7) soll geteilt und mit einem Doppelhaus bebaut werden. Für das Anwesen Lichtelweg 7a kann eine Garage auf dem im Bebauungsplan vorgesehen Garagenstandort errichtet werden.",
+          "Bauplanungsrecht:",
+          "Das Vorhaben entspricht im Wesentlichen dem gültigen Bebauungsplan. Die Hausform ist nicht explizit festgelegt und die Garage bereits außerhalb der Baugrenzen vorgesehen. Zur besseren Belichtung des Obergeschosses soll das Garagendach mit einer Neigung von 30° und nicht wie das Hauptgebäude mit 45° ausgebildet werden. Dafür ist eine Befreiung beantragt, wie sie in dem Baugebiet schon mehrfach erteilt wurde."
+        ],
+        "costs": [],
+        "decision": [
+          "1. Die Befreiung von der Festsetzung, das Garagendach mit der gleichen Neigung wie das Dach des Hauptgebäudes auszuführen, kann erteilt werden. Die Garage kann mit einer Dachneigung von 30° errichtet werden.",
+          "2. Das gemeindliche Einvernehmen wird antragsgemäß erteilt."
+        ]
+      }
+    },
+    {
+      "number": "6.9",
+      "title": "Lichtelweg 7b, Errichtung einer Doppelhaushälfte mit Garage",
+      "reference": "VL-280/2015",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Verwaltung",
+        "background": [
+          "Vorhaben:",
+          "Das Grundstück mit der Fl.Nr. 5182 (vorgesehen als Lichtelweg 7) soll geteilt und mit einem Doppelhaus bebaut werden. Um auch für den Eigentümer des Anwesens Lichtelweg 7b eine Parkmöglichkeit zu schaffen, muss im westlichen Bereich des Grundstücks eine zusätzlich Garage zugelassen werden.",
+          "Bauplanungsrecht:",
+          "Das Vorhaben entspricht im Wesentlichen dem gültigen Bebauungsplan. Die Hausform ist nicht explizit festgelegt und die Garage bereits außerhalb der Baugrenzen vorgesehen. Zur besseren Belichtung des Obergeschosses soll das Garagendach mit einer Neigung von 30° und nicht wie das Hauptgebäude mit 45° ausgebildet werden. Dafür ist eine Befreiung beantragt, wie sie in dem Baugebiet schon mehrfach erteilt wurde. Für die zusätzliche Garage ist eine Befreiung von den festgesetzten Garagenstandorten erforderlich."
+        ],
+        "costs": [],
+        "decision": [
+          "1. Die Befreiung von der Festsetzung, das Garagendach mit der gleichen Neigung wie das Dach des Hauptgebäudes auszuführen, kann erteilt werden. Die Garage kann mit einer Dachneigung von 30° errichtet werden.",
+          "2. Von den festgesetzten Garagenstandorten kann dahingehend befreit werden, dass im westlichen Bereich des Grundstücks eine weitere Garage zulässig ist.",
+          "3. Das gemeindliche Einvernehmen wird antragsgemäß erteilt."
+        ]
+      }
+    },
+    {
+      "number": "6.10",
+      "title": "Bettenfeld 13, Errichtung eines Wohnhauses - Voranfrage",
+      "reference": "VL-297/2015",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Verwaltung",
+        "background": [
+          "Bauvorhaben:",
+          "Die Antragstellerin möchte geklärt haben, ob die Errichtung eines zweigeschossigen, nicht unterkellerten Wohnhauses auf dem rückwärtigen Teil des elterlichen Grundstückes Bettenfeld 13 zulässig ist.",
+          "Bauplanungsrecht:",
+          "Das Vorhaben liegt im Außenbereich nach § 35 BauGB. Auch wenn die Bauwerberin die landwirtschaftliche Prüfung abgelegt hat und im elterlichen landwirtschaftlichen Betrieb mithilft, handelt es sich nicht um ein privilegiertes landwirtschaftliches Vorhaben i. S. d. § 35 Abs. 1 Nr. 1 BauGB.",
+          "Das Vorhaben ist somit als sonstiges Vorhaben im Außenbereich nach § 35 Abs. 2 BauGB zu bewerten, welches im Einzelfall zugelassen werden kann, wenn öffentliche Belange nicht beeinträchtigt werden und die Erschließung gesichert ist. Die beteiligten Träger der öffentlichen Belange, insbesondere Immissionsschutz und Amt für Landwirtschaft, Forsten und Ernährung, meldeten keine Bedenken zu dem Bauvorhaben an. Der Widerspruch zu der Festsetzung des Flächennutzungsplans als Grünland kann dem Vorhaben nicht entgegengehalten werden, da es sich um ein Gebäude im räumlich-funktionalen Zusammenhang mit der Hofstelle des landwirtschaftlichen Betriebes auf dem Grundstück Bettenfeld 13 handelt. Das Vorhaben ist somit als sonstiges Vorhaben im Außenbereich gem. § 35 Abs. 2 BauGB zulässig.",
+          "Bauordnungsrecht:",
+          "Aufgrund der Fragestellung der Bauvoranfrage wird das Bauordnungsrecht nicht zum jetzigen Zeitpunkt, sondern erst beim eigentlichen Baugenehmigungsverfahren geprüft."
+        ],
+        "costs": [],
+        "decision": [
+          "Das gemeindliche Einvernehmen zum geplanten Vorhaben wird in Aussicht gestellt."
+        ]
+      }
+    },
+    {
+      "number": "7",
+      "title": "Vergaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "7.1",
+      "title": "Verwaltungsgebäude Grüner Markt 1, Rothenburg ob der Tauber; Umbau barrierefrei - Aufzugsanlage im Innenhof",
+      "reference": "VL-276/2015",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Technik",
+        "background": [
+          "Vom Stadtbauamt wurden im Rahmen einer beschränkten Ausschreibung 9 Firmen zur Angebotsabgabe aufgefordert. An der Submission beteiligten sich 2 Firmen. Nach Wertung und Prüfung der eingereichten Angebote durch das Stadtbauamt wird vorgeschlagen der Fa. Schmitt + Sohn, Würzburg, den Auftrag zu erteilen."
+        ],
+        "costs": [
+          "Mittel stehen im Rahmen der Gesamtbaumaßnahme zur Verfügung. Kostenschätzung EUR 90.000,--; Auftragssumme EUR 65.540,63; Minderkosten EUR 24.459,37."
+        ],
+        "decision": [
+          "Der Auftrag für die Aufzugsanlage im Innenhof des Verwaltungsgebäudes Grüner Markt 1, Rothenburg ob der Tauber wird der Fa. Schmitt + Sohn, Würzburg, erteilt. Auftragsgrundlage ist das Angebot vom 28.08.2015; die Auftragssumme beträgt EUR 68.271,49 ./. 4 % Nachlass ohne Bedingung."
+        ]
+      }
+    },
+    {
+      "number": "7.2",
+      "title": "Generalsanierung und Erweiterung der Luitpold-Grundschule Rothenburg o.d.T., Topplerschulhaus, Topplerweg 15, Rothenburg ob der Tauber - Landschaftsbauarbeiten",
+      "reference": "VL-292/2015",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Technik",
+        "background": [
+          "Vom Stadtbauamt wurden im Rahmen einer beschränkten Ausschreibung 11 Firmen zur Angebotsabgabe aufgefordert. An der Submission beteiligten sich 5 Firmen. Das Ingenieurbüro für Bauwesen Planungsschmiede Braun, Würzburg, schlägt nach Wertung der eingereichten Angebote vor, der Firma Zäh Gartengestaltung, Wassertrüdingen den Auftrag auf der Grundlage des Angebotes vom 04.09.2015 zu erteilen. Nach Prüfung aller Kriterien schließt sich das Stadtbauamt dem Vergabevorschlag des Ingenieurbüros an."
+        ],
+        "costs": [
+          "Mittel stehen im Rahmen der Gesamtbaumaßnahme zur Verfügung. Kostenschätzung EUR 119.000,--; Auftragssumme EUR 58.816,03; Minderkosten EUR 60.183,97"
+        ],
+        "decision": [
+          "Der Auftrag für die Landschaftsbauarbeiten bei der Generalsanierung und Erweiterung der Luitpold-Grundschule Rothenburg o.d.T., Topplerschulhaus wird der Fa. Zäh Gartengestaltung, Wassertrüdingen, erteilt. Auftragsgrundlage ist das Angebot vom 04.09.2015; die Auftragssumme beträgt EUR 60.635,08 ./. 3 % Nachlass ohne Bedingung."
+        ]
+      }
+    },
+    {
+      "number": "8",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "9",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

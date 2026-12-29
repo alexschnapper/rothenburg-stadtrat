@@ -1,0 +1,107 @@
+{
+  "meeting": {
+    "committee": "kultur",
+    "date": "2015-01-22",
+    "time": "19:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2015-01-15",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 27.09.2014",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Sebastian Pflederer c/o PR Saremba resümiert die für den RTS geleistete Kommunikationsarbeit im Kontext einer sich verändernden Medienlandschaft.",
+      "reference": "MI-2/2015",
+      "proposal": {
+        "kind": "Mitteilungsvorlage",
+        "department": "Rothenburg Tourismus Service",
+        "background": [
+          "Seit Sommer 2012 (KTA vom 10.05.2012) arbeitet der RTS in der nationalen Kommunikation mit der Presseagentur Saremba zusammen. Zunächst war die Zusammenarbeit allein auf die klassische Pressearbeit begrenzt mit den Zielstellungen:",
+          "– Marken-Image „Romantik erleben“ profilieren, fördern und ausbauen",
+          "– Nationalen Bekanntheitsgrad stärken und erweitern",
+          "– Neue Zielgruppen (länger verweilenden Gast) erschließen",
+          "Diese drei Kommunikationsziele sollen perspektivisch dafür sorgen, dass via PR der Anteil deutscher Gäste gegenüber dem Ausland (speziell gegenüber den Überseemärkten) zunimmt. Im nationalen Fokus der Pressearbeit stehen die Gebiete:",
+          "– Ballungsraum Rhein/Ruhr (NRW)",
+          "– Ballungsraum Rhein/Main und Rhein/Neckar (RP, BW)",
+          "– Großraum Stuttgart",
+          "– Perspektivisch Großraum München",
+          "Seit November 2012 wurde die Kommunikation seitens PR Saremba auch auf Facebook und Google Plus erweitert, im November 2013 konnte dank Hilfestellung durch PR Saremba zudem ein Rothenburg Blog installiert werden. Im RTS sind derzeit Frau Böttger für Koordination Pressearbeit/Blog und Frau Schober provisorisch für Onlinemedien zuständig.",
+          "Herr Pflederer resümiert nicht allein die Pressearbeit und Kommunikation für 2014, bettet diese ein in eine sich immer rascher wandelnde Medienlandschaft, sondern gibt auch einen Ausblick auf 2015."
+        ],
+        "costs": [
+          "Die im Rahmen der Beauftragung von PR Saremba anfälligen im Haushalt budgetierten Kosten unter 0.7901.6320"
+        ],
+        "decision": []
+      }
+    },
+    {
+      "number": "3",
+      "title": "Tätigkeitsbericht Fachbereich Kunst und Kultur",
+      "reference": "MI-137/2014",
+      "proposal": {
+        "kind": "Mitteilungsvorlage",
+        "department": "Rothenburg Tourismus Service",
+        "background": [
+          "Mündlicher Sachvortrag:",
+          "Frau Kätzel berichtet über ihre Tätigkeiten des vergangenen Jahres, bespricht insbesondere den Verlauf des Märchenzaubers, der Rothenburger Diskurse und die Aktivitäten im Rahmen der Reformationsdekade und gibt Ausblicke auf 2015."
+        ],
+        "costs": [],
+        "decision": []
+      }
+    },
+    {
+      "number": "4",
+      "title": "Rückblick 2014 und Ausblick auf 2015 aus touristischer Sicht",
+      "reference": "MI-3/2015",
+      "proposal": {
+        "kind": "Mitteilungsvorlage",
+        "department": "Rothenburg Tourismus Service",
+        "background": [
+          "Herr Christöphler gibt einen kurzen Rückblick auf das Jahr 2014 (Statistik des Gesamtjahres liegt noch nicht vor) und gibt einen Ausblick auf 2015.",
+          "Mündlicher Sachvortrag"
+        ],
+        "costs": [
+          "Keine"
+        ],
+        "decision": []
+      }
+    },
+    {
+      "number": "5",
+      "title": "Gestaltung eines neuen touristischen Hinweisschildes an der A 7",
+      "reference": "VL-14/2015",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Rothenburg Tourismus Service",
+        "background": [
+          "Im KTA vom 29.09.2014 hat Herr Christöphler die von zwei Agenturen skizzierten Neugestaltungen der „Touristischen Unterrichtungstafeln“ an der A 7 vorgestellt. Das Motiv Plönlein fand in Hinblick auf Kriterien wie visuelle Prägnanz und Selbstähnlichkeit breite Zustimmung.",
+          "Die von den beiden Agenturen inzwischen rein gezeichneten Gestaltungsvorschläge werden per Power Point Präsentation durch Herrn Christöphler vorgestellt."
+        ],
+        "costs": [
+          "Kosten Material, Demontage und Montage lt. Straßenverkehrsamt ca. 12.500 € Kosten Grafik (je nach Agentur) ca. 700 – 1.000 € (jeweils Bruttobeträge)"
+        ],
+        "decision": [
+          "Der KTA empfiehlt dem Stadtrat die Annahme der Variante A (Ö-Grafik) oder die Annahme der Variante B (Wild Kommunikation)."
+        ]
+      }
+    },
+    {
+      "number": "6",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "7",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}
