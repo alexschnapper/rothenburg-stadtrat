@@ -31,7 +31,7 @@ ESLint knows the top-level names of the other classic scripts in `assets/js/`, s
 
 ## Architecture
 
-- `index.html` is an overview: static cards that `overview.js` fills from the data files, each independently, so missing data only hides its own figures. `sitzplan.html` (`seatmap.js`), `sitzungen.html` (`sessions.js`, `meetings.js`, `agenda.js`), and the budget pages each cover one section. `assets/js/site.js` loads first on every page: data loading, UI texts, and the build info in the footer.
+- `index.html` is an overview: static cards that `overview.js` fills from the data files, each independently, so missing data only hides its own figures. `sitzplan.html` (`seatmap.js`), `sitzungen.html` (`sessions.js`, `meetings.js`, `agenda.js`, `archive.js`), and the budget pages each cover one section. `assets/js/site.js` loads first on every page: data loading, UI texts, and the build info in the footer.
 - The header with navigation and the footer are generated into every page by `scripts/site-layout.mjs`. Edit it (or `site`/`footer` in `ui-texts.json`), then run `npm run generate:pages`; a unit test fails if a page is stale. A new page needs the marker comments, an entry in `PAGES`, and the deploy workflow.
 - `sitzplan.html` contains the static SVG scaffold (tables, central monitor, empty layers `#seatsLayer` and `#officialsLayer`) and the details panel.
 - `assets/js/seatmap.js` is a single classic script. `init()` fetches all data files in parallel, then renders the layers. Selecting something updates two places: the details panel (`showDetailsPanel`) and the central SVG monitor (`show*InMonitor`).
@@ -61,7 +61,9 @@ Data conventions: empty text is `""`, missing references are `null`, lists are a
 
 ### Agenda
 
-`data/agenda.json` is committed and holds one council meeting. Regenerate it with `npm run import:agenda -- <pdf> --source-url <url>` from the "Gesamtes Sitzungspaket" PDF the user downloads; never commit the PDF, and review the output for private data. `assets/js/agenda.js` renders it on `sitzungen.html` and calls it last, today, or next only if the meeting calendar (`previousCouncil` and `meetings` in `meetings.json`) confirms it; otherwise the heading just names the date. Texts are the original wording and proposals, not results.
+`data/agendas/<date>.json` is committed, one file per council meeting, listed in `data/agendas/index.json`. Create one with `npm run import:agenda -- <pdf>` from the "Gesamtes Sitzungspaket" PDF the user downloads (`--source-url` only if `council-meetings.json` lacks the date); never commit the PDF, and review the output for private data. Re-importing overwrites the file, so repeat its `--remove-address` options (2026-11-26 has one). `assets/js/agenda.js` renders it on `sitzungen.html` and calls it last, today, or next only if the meeting calendar (`previousCouncil` and `meetings` in `meetings.json`) confirms it; otherwise the heading just names the date. Texts are the original wording and proposals, not results.
+
+`archive.js` lists all past council meetings and which agendas are missing. The dates come from `data/council-meetings.json` (committed, extended by `npm run update:past-meetings`) merged with `pastCouncil` in `meetings.json`. `sitzungen.html?sitzung=<date>#agenda` shows a specific agenda.
 
 ### Budget
 

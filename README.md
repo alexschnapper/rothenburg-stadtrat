@@ -115,7 +115,8 @@ barrierefreiheit.html       Informationen zur Barrierefreiheit
 assets/
 ├── css/                    seatmap.css (gemeinsam), budget.css (Haushalt)
 └── js/                     site.js (gemeinsam), overview.js (Übersicht), seatmap.js (Plan),
-                            sessions.js, meetings.js, agenda.js (Sitzungen),
+                            sessions.js, meetings.js, agenda.js, archive.js
+                            (Sitzungen),
                             budget-common.js, budget.js, budget-year.js (Haushalt)
 data/
 ├── room.json               Raumgeometrie und Fraktionsbereiche
@@ -123,7 +124,8 @@ data/
 ├── people.json             Personen
 ├── council-members.json    Zuordnung von Personen und Fraktionen
 ├── officials.json          Stadtspitze, Verwaltung und Gäste
-├── agenda.json             Tagesordnung, aus dem Sitzungspaket erzeugt
+├── agendas/                Tagesordnungen je Sitzung, aus den Sitzungspaketen erzeugt
+├── council-meetings.json   Vergangene Stadtratssitzungen aus dem Kalender der Stadt
 ├── budget.json             Haushaltszahlen, aus den Haushaltsplänen erzeugt
 ├── investments.json        Investitionen, aus den Haushaltsplänen erzeugt
 ├── facilities.json         Einrichtungen, aus den Haushaltsplänen erzeugt
@@ -202,11 +204,20 @@ Ratsinformationssystem automatische Abrufe dieser Seiten ablehnt:
    npm run import:agenda -- Sitzungspaket.pdf --source-url "https://ratsinfo.rothenburg.de/tops/?__=…"
    ```
 
-3. `data/agenda.json` durchlesen. Das Skript meldet mögliche Anschriften. Private
+3. Die neue Datei in `data/agendas/` durchlesen. Das Skript meldet mögliche Anschriften. Private
    Angaben lassen sich mit `--remove-address "Straße 1, 12345 Ort"` entfernen.
 
 Übernommen werden nur der öffentliche Teil und die Texte öffentlicher Vorlagen,
 keine Anlagen. Das PDF selbst gehört nicht ins Repository.
+
+**Vergangene Sitzungen nachtragen:** Der Import funktioniert genauso, die Adresse
+kann dabei entfallen. Jede Sitzung bekommt eine eigene Datei. Ein erneuter Import
+derselben Sitzung überschreibt sie, `--remove-address` muss dann wieder angegeben
+werden. `sitzungen.html` zeigt, welche Sitzungen eingepflegt sind und welche fehlen.
+
+`npm run update:past-meetings` übernimmt vergangene Termine aus dem Kalender der
+Stadt nach `data/council-meetings.json`. So bleiben sie erhalten, wenn die Stadt
+sie dort entfernt. Am besten bei jedem Import mit ausführen.
 
 ### Haushalt importieren
 
@@ -271,6 +282,7 @@ npx playwright test tests/e2e/touch.spec.js
 | `tests/e2e/navigation.spec.js` | Navigation, Sprunglink, Fußzeile und Bedienung ohne JavaScript |
 | `tests/e2e/seatmap.spec.js` | Auswahl, Tastatur, Layout in mehreren Breiten, Größe der Tippflächen |
 | `tests/e2e/meetings.spec.js` | nächste Sitzung, Countdown, Zeitumstellung und fehlende Termine |
+| `tests/e2e/archive.spec.js` | Eingepflegte und fehlende Sitzungen, ältere Tagesordnungen |
 | `tests/e2e/agenda.spec.js` | Tagesordnung vor, am und nach dem Sitzungstag |
 | `tests/e2e/budget.spec.js` | Haushaltsübersicht und Jahresseiten, Diagramme und Tabellen |
 | `tests/e2e/touch.spec.js` | Antippen, Scrollen zu den Details und zurück (nur Smartphone-Projekte) |

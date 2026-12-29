@@ -144,6 +144,24 @@
       </a>
     </section>
 
+    <!-- Füllt assets/js/archive.js -->
+    <section
+      id="archive"
+      class="agenda archive"
+      aria-labelledby="archiveTitle"
+      hidden
+    >
+      <h2 id="archiveTitle" data-ui-text="archive.title">
+        Vergangene Sitzungen
+      </h2>
+      <p id="archiveSummary" class="agenda-meeting"></p>
+      <p data-ui-text="archive.notice">
+        Diese Seite zeigt nur Tagesordnungen, die bisher übernommen wurden. Die
+        Termine stammen aus dem Kalender der Stadt.
+      </p>
+      <div id="archiveYears"></div>
+    </section>
+
     <p>
       <a
         class="next-meeting-link"
@@ -198,6 +216,10 @@
   ></script>
   <script
     src="assets/js/agenda.js"
+    defer
+  ></script>
+  <script
+    src="assets/js/archive.js"
     defer
   ></script>
   <script

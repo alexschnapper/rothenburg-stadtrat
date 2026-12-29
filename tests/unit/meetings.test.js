@@ -1,7 +1,8 @@
 import { afterEach, describe, expect, test, vi } from "vitest";
 import {
   createMeetings,
-  loadMeetings
+  loadMeetings,
+  mergeCouncilMeetings
 } from "../../scripts/update-meetings.mjs";
 
 const NOW = new Date("2027-01-10T12:00:00Z");
@@ -37,6 +38,7 @@ describe("Sitzungskalender", () => {
     expect(createMeetings(calendar(council), NOW)).toEqual({
       updatedAt: "2027-01-10T12:00:00.000Z",
       previousCouncil: null,
+      pastCouncil: [],
       meetings: [
         {
           id: "1",
@@ -75,7 +77,7 @@ describe("Sitzungskalender", () => {
     ]);
   });
 
-  test("merkt sich nur die letzte stattgefundene Stadtratssitzung", () => {
+  test("merkt sich vergangene Stadtratssitzungen ohne abgesagte", () => {
     const past = (UID, day, SUMMARY = "Stadtrat") => ({
       ...council,
       UID,
@@ -83,7 +85,7 @@ describe("Sitzungskalender", () => {
       DTSTART: `${day}T180000Z`,
       DTEND: `${day}T210000Z`
     });
-    const { previousCouncil } = createMeetings(
+    const { previousCouncil, pastCouncil } = createMeetings(
       calendar(
         council,
         past("b", "20261217"),
@@ -95,6 +97,32 @@ describe("Sitzungskalender", () => {
     );
 
     expect(previousCouncil).toBe("2026-12-17T18:00:00.000Z");
+    expect(pastCouncil).toEqual(
+      ["2026-11-26", "2026-12-17"].map((date) => ({
+        date,
+        title: "Stadtrat",
+        agendaUrl: "https://ratsinfo.rothenburg.de/tops/?__=abc"
+      }))
+    );
+  });
+
+  test("behält gespeicherte Sitzungen, die im Kalender fehlen", () => {
+    const meeting = (date, title = "Stadtrat") => ({
+      date,
+      title,
+      agendaUrl: null
+    });
+
+    expect(
+      mergeCouncilMeetings(
+        [meeting("2025-01-16"), meeting("2025-02-13", "alt")],
+        [meeting("2025-03-27"), meeting("2025-02-13", "neu")]
+      )
+    ).toEqual([
+      meeting("2025-01-16"),
+      meeting("2025-02-13", "neu"),
+      meeting("2025-03-27")
+    ]);
   });
 
   test("setzt umbrochene Zeilen zusammen", () => {

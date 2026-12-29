@@ -53,6 +53,15 @@
     "sourceNotice": "Nur öffentlicher Teil, ohne Anlagen. Maßgeblich ist das Original.",
     "sourceLink": "Original im Ratsinformationssystem"
   },
+  "archive": {
+    "title": "Vergangene Sitzungen",
+    "summary": "{count} von {total} Stadtratssitzungen seit {since} sind eingepflegt.",
+    "notice": "Diese Seite zeigt nur Tagesordnungen, die bisher übernommen wurden. Die Termine stammen aus dem Kalender der Stadt.",
+    "year": "{year}: {count} von {total} eingepflegt",
+    "available": "Tagesordnung eingepflegt",
+    "missing": "Noch nicht eingepflegt",
+    "original": "Original ansehen"
+  },
   "seatmap": {
     "title": "Großer Sitzungssaal",
     "summary": "24 gewählte Stadtratsmitglieder · schematische 2D-Draufsicht",
