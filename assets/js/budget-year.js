@@ -354,6 +354,56 @@ function renderYearEnd({ yearEnds }, year) {
   document.getElementById("budgetYearEnd").hidden = false;
 }
 
+// Kosten je Einwohner und Bereich, nur mit Einwohnerzahl (ab 2022)
+function renderAreasPerResident(entry, residents) {
+  const list = document.getElementById("budgetPerResident");
+
+  if (!list || !residents) {
+    return;
+  }
+
+  const { areas, total } = netAreas(entry);
+  const perYear = total / residents;
+
+  document.getElementById("budgetPerResidentText").textContent =
+    `Zusammen ${formatEuro(perYear)} je Einwohner im Jahr, ` +
+    `das sind ${formatPerDay(perYear, entry.year)} am Tag.`;
+  list.append(
+    ...areas.map(({ area, cost }) => {
+      const amount = Math.abs(cost) / residents;
+
+      return budgetElement(
+        "li",
+        "area-static",
+        createAreaHead({
+          name: AREAS[area][0],
+          income: amount,
+          expenses: amount,
+          // Ein Überschuss ist keine Ausgabe und bekommt keinen Balken.
+          maximum: cost > 0 ? areas[0].cost / residents : undefined,
+          mainText: `${cost > 0 ? "" : "Überschuss "}${formatEuro(amount)}`,
+          incomeText:
+            cost > 0
+              ? ` · am Tag ${formatPerDay(amount, entry.year)}`
+              : ", mindert die Summe"
+        })
+      );
+    })
+  );
+  list.after(
+    createValueTable(
+      "Laufender Betrieb nach Aufgabenbereichen, in Euro",
+      ["Bereich", "Einnahmen", "Ausgaben", "Ausgaben minus Einnahmen", "je Einwohner"],
+      areas.map(({ area, income, expenses, cost }) => [
+        AREAS[area][0],
+        ...[income, expenses, cost, cost / residents].map((value) =>
+          formatNumber(value)
+        )
+      ])
+    )
+  );
+}
+
 function renderBudgetYear(budget, investments, facilities) {
   const year = Number(document.body.dataset.budgetYear);
   // Von links nach rechts: Entwurf, Plan, Ergebnis
@@ -369,11 +419,13 @@ function renderBudgetYear(budget, investments, facilities) {
   renderTotals(latest);
   renderComparisonTable(entries, investments);
   renderYearAreas(entries, createTimeline(budget));
-  renderYearFacilities(
-    facilities,
-    year,
-    budget.yearEnds.find((entry) => entry.year === year)?.residents
-  );
+
+  const residents = budget.yearEnds.find(
+    (entry) => entry.year === year
+  )?.residents;
+
+  renderAreasPerResident(latest, residents);
+  renderYearFacilities(facilities, year, residents);
   renderYearInvestments(investments, latest);
   renderYearEnd(budget, year);
 

@@ -59,6 +59,33 @@ test.describe("Haushaltsseite", () => {
     await expect(page.locator("#budgetDebt .chart")).toHaveCount(3);
   });
 
+  test("zeigt Kosten je Einwohner und die Gewerbesteuer im Vergleich", async ({
+    page
+  }) => {
+    await open(page);
+
+    await expect(page.locator("#budgetPerResidentText")).toHaveText(
+      "Entwurf 2027: 1.241\u00a0€ je Einwohner im Jahr, " +
+      "das sind 3,40\u00a0€ am Tag."
+    );
+    const residents = page.locator("#budgetPerResident");
+    await expect(residents.locator(".chart-bar")).toHaveCount(6);
+    await residents.getByText("Werte als Tabelle").click();
+    // 2024 war ein Schaltjahr: 1.058 Euro durch 366 Tage
+    await expect(
+      residents.getByRole("row", { name: /2024 \(Ergebnis\)/ })
+    ).toContainText("1.0582,89");
+
+    const tax = page.locator("#budgetTradeTax");
+    await tax.getByText("Werte als Tabelle").click();
+    await expect(tax.getByRole("row", { name: /^2023/ })).toContainText(
+      "\u221234\u00a0%"
+    );
+    await expect(tax.getByRole("row", { name: /^2025/ })).toContainText(
+      "+60\u00a0%"
+    );
+  });
+
   test("nennt den Wert einer angetippten Säule", async ({ page }) => {
     await open(page);
 
@@ -271,6 +298,22 @@ test.describe("Seiten der Haushaltsjahre", () => {
       });
     });
   }
+
+  test("teilen die Kosten je Einwohner nach Bereichen auf", async ({ page }) => {
+    await openYear(page, 2027);
+
+    const areas = page.locator("#budgetPerResident > li");
+    await expect(areas).toHaveCount(9);
+    await expect(areas.first()).toContainText("Allgemeine Verwaltung");
+    await expect(areas.first()).toContainText("417\u00a0€");
+    // Der Überschuss steht am Ende und hat keinen Balken.
+    await expect(areas.last()).toContainText("Überschuss 86\u00a0€");
+    await expect(areas.last().locator(".area-bar")).toHaveCount(0);
+
+    // Für 2021 fehlt die Einwohnerzahl.
+    await openYear(page, 2021);
+    await expect(page.locator("#budgetPerResident")).toHaveCount(0);
+  });
 
   test("nennen die Kosten der Einrichtungen", async ({ page }) => {
     await page.goto("/haushalt/2025.html");
