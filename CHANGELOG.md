@@ -35,6 +35,7 @@ Die Versionsnummern folgen [Semantic Versioning](https://semver.org/lang/de/).
 - Fraktionen stehen überall in derselben Reihenfolge, nach Zahl der Sitze: auch in der Legende des Sitzplans und im Suchfilter „Antrag von“
 - Der Kalender der Stadt wird nur noch montags und freitags abgefragt, nicht mehr täglich und bei jeder Veröffentlichung
 - Übersicht und Fußzeile laden zum Stöbern ein und erklären, wie die Inhalte entstehen: heruntergeladen, eingelesen und aufbereitet, mit möglichen Lücken
+- Texte folgen gemeinsamen Regeln: Aufforderungen duzen, Knöpfe und Überschriften bleiben neutral
 - Farben, Schriftgrößen und Rundungen kommen aus einer gemeinsamen Datei, das Aussehen bleibt gleich
 - fast gleiche Schriftgrößen und helle Hintergründe sind vereinheitlicht
 - Code: eine gemeinsame Funktion zum Erzeugen von Elementen statt drei fast gleicher, ebenso für SVG
