@@ -286,6 +286,23 @@ dem Sitzungspaket und ist versioniert.
 Jeder Listeneintrag ist ein Absatz im Originaltext. `decision` ist der Vorschlag
 der Verwaltung, nicht das Ergebnis. Punkte ohne Vorlage haben `proposal: null`.
 
+## agenda-tags.json
+
+Schlagwörter je Sitzung und Punktnummer. Dieses Projekt vergibt sie von Hand, sie
+sind keine Angabe der Stadt und stehen deshalb getrennt von `agendas/`.
+
+```json
+{
+  "2026-11-26": {
+    "2": ["verwaltung", "finanzen"]
+  }
+}
+```
+
+Erlaubt sind ein bis zwei Kürzel aus `scripts/tags.mjs`, das wichtigste zuerst.
+Punkte mit Vorlagennummer brauchen mindestens eines. Die Anzeigenamen stehen in
+`tags` in `ui-texts.json`.
+
 ## budget.json
 
 Haushaltszahlen der Stadt, erzeugt von `scripts/import-budget.mjs` aus den

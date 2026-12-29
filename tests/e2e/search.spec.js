@@ -36,6 +36,12 @@ const agendas = {
   )
 };
 
+const tags = {
+  "2012-05-24": { 1: ["umwelt", "verkehr"] },
+  "2026-09-28-bau": { 1: ["bildung"], 2: ["verkehr"] },
+  "2026-11-26": { 1: ["finanzen"] }
+};
+
 async function open(page, hash = "", failing = []) {
   const requested = [];
 
@@ -52,6 +58,9 @@ async function open(page, hash = "", failing = []) {
       ? route.fulfill({ status: 500 })
       : route.fulfill({ json: agendas[id] });
   });
+  await page.route("**/data/agenda-tags.json", (route) =>
+    route.fulfill({ json: tags })
+  );
   await page.goto(`/sitzungen.html${hash}`);
   await expect(page.locator("#search")).toBeVisible();
 
@@ -158,6 +167,48 @@ test.describe("Suche in Tagesordnungen", () => {
     expect(await color()).toBe("rgb(108, 104, 97)");
     await field.focus();
     expect(await color()).toBe("rgba(0, 0, 0, 0)");
+  });
+
+  test("zeigt alle Punkte zu einem Schlagwort", async ({ page }) => {
+    await open(page, "?sitzung=2012-05-24");
+    await expect(page.locator("#agendaUpdated")).toContainText(
+      "Die Schlagwörter vergibt dieses Projekt, nicht die Stadt."
+    );
+    await page.locator("#top-1").getByRole("link", { name: "Verkehr" }).click();
+
+    await expect(page).toHaveURL(/#schlagwort=verkehr$/);
+    await expect(page.locator("#searchStatus")).toHaveText(
+      "2 Punkte zum Schlagwort „Verkehr“"
+    );
+    await expect(page.locator("#searchStatus")).toBeInViewport();
+    await expect(page.locator(".search-meta").nth(1)).toContainText(
+      "VL-1/2012 · Umwelt & Energie, Verkehr"
+    );
+    await expect(page.getByLabel("Schlagwort", { exact: true })).toHaveValue(
+      "verkehr"
+    );
+
+    // Mit Suchbegriff grenzt das Schlagwort ein.
+    await search(page, "weg");
+    await expect(page.locator("#searchStatus")).toHaveText(
+      "1 Treffer für „weg“"
+    );
+  });
+
+  test("verlangt Suchbegriff oder Schlagwort", async ({ page }) => {
+    await open(page);
+    const field = page.getByLabel("Suchbegriff");
+    const submit = page.getByRole("button", { name: "Suchen" });
+
+    await submit.click();
+    expect(await field.evaluate((input) => input.validationMessage)).toContain(
+      "ein Schlagwort wählen"
+    );
+    await expect(page).toHaveURL(/sitzungen\.html$/);
+
+    await page.getByLabel("Schlagwort", { exact: true }).selectOption("bildung");
+    await submit.click();
+    await expect(page.locator(".search-result")).toHaveCount(1);
   });
 
   test("zeigt viele Treffer schrittweise", async ({ page }) => {

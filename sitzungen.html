@@ -128,7 +128,8 @@
       </h2>
       <p id="searchHint" data-ui-text="search.hint">
         Findet Punkte, in denen alle Suchwörter vorkommen, auch als Wortteil.
-        Durchsucht werden nur die bisher eingepflegten Sitzungen.
+        Ein Schlagwort allein zeigt alle Punkte dazu. Durchsucht werden nur die
+        bisher eingepflegten Sitzungen.
       </p>
       <form id="searchForm" class="search-form" role="search">
         <div class="search-field search-query">
@@ -145,7 +146,6 @@
             placeholder="z. B. Stadion"
             data-ui-placeholder="search.example"
             aria-describedby="searchHint"
-            required
           >
           <button
             id="searchClear"
@@ -158,6 +158,12 @@
             <span aria-hidden="true">×</span>
           </button>
         </div>
+        <p id="searchTagField" class="search-field">
+          <label for="searchTag" data-ui-text="search.tagLabel">
+            Schlagwort
+          </label>
+          <select id="searchTag" name="schlagwort"></select>
+        </p>
         <p class="search-field">
           <label for="searchCommittee" data-ui-text="archive.filterLabel">
             Gremium

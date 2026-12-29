@@ -2,13 +2,15 @@
  * Suche über alle eingepflegten Tagesordnungen. Sie läuft im Browser und lädt
  * die Dateien erst bei der ersten Suche. Der Suchbegriff steht hinter dem "#",
  * damit er verlinkbar ist, aber nie beim Server ankommt:
- * "sitzungen.html#suche=Stadion&gremium=bau&jahr=2012".
+ * "sitzungen.html#suche=Stadion&gremium=bau&jahr=2012". Ohne Suchbegriff
+ * zeigt "#schlagwort=verkehr" alle Punkte mit diesem Schlagwort.
  */
 const SEARCH_PAGE_SIZE = 20;
 const SEARCH_MIN_LENGTH = 2;
 const SEARCH_EXCERPT_LENGTH = 160;
 
 let searchEntries = null;
+let searchTags = {};
 let searchRun = 0;
 
 // Groß- und Kleinschreibung, Akzente und "ß" spielen keine Rolle.
@@ -128,6 +130,7 @@ function createSearchEntries(id, agenda) {
       committee: agenda.meeting.committee,
       item,
       paragraphs,
+      tags: searchTags[id]?.[item.number] ?? [],
       folded: foldText(
         [item.title, item.reference ?? "", department, ...paragraphs].join("\n")
       )
@@ -160,7 +163,10 @@ async function loadSearchEntries(ids) {
   };
 }
 
-function createSearchResult({ id, date, committee, item, paragraphs }, terms) {
+function createSearchResult(
+  { id, date, committee, item, paragraphs, tags },
+  terms
+) {
   const element = agendaElement("li", "search-result");
   const link = agendaElement("a");
   const meta = agendaElement("p", "search-meta");
@@ -184,6 +190,10 @@ function createSearchResult({ id, date, committee, item, paragraphs }, terms) {
       " · ",
       agendaElement("span", "search-reference", item.reference)
     );
+  }
+
+  if (tags.length > 0) {
+    meta.append(` · ${tags.map(tagLabel).join(", ")}`);
   }
 
   element.append(link, meta);
@@ -214,13 +224,19 @@ function renderSearchResults(results, terms) {
   more.onclick = () => showMore().querySelector("a").focus();
 }
 
-function searchStatusText(count, query, missing) {
-  const text =
-    count === 0
-      ? uiText("search.none", "Keine Treffer für „{query}“.")
-      : count === 1
-        ? uiText("search.one", "1 Treffer für „{query}“")
-        : uiText("search.many", "{count} Treffer für „{query}“");
+function searchStatusText(count, { query, tag }, missing) {
+  const texts = query
+    ? [
+        uiText("search.none", "Keine Treffer für „{query}“."),
+        uiText("search.one", "1 Treffer für „{query}“"),
+        uiText("search.many", "{count} Treffer für „{query}“")
+      ]
+    : [
+        uiText("search.tagNone", "Keine Punkte zum Schlagwort „{query}“."),
+        uiText("search.tagOne", "1 Punkt zum Schlagwort „{query}“"),
+        uiText("search.tagMany", "{count} Punkte zum Schlagwort „{query}“")
+      ];
+  const text = texts[Math.min(count, 2)];
   const missingText =
     missing > 0
       ? ` ${uiText(
@@ -231,20 +247,23 @@ function searchStatusText(count, query, missing) {
 
   // Als Funktion, damit Zeichen wie "$&" in der Eingabe nichts auslösen.
   return (
-    text.replace("{count}", String(count)).replace("{query}", () => query) +
+    text
+      .replace("{count}", String(count))
+      .replace("{query}", () => query || tagLabel(tag)) +
     missingText
   );
 }
 
 function readSearchHash() {
-  if (!location.hash.startsWith("#suche=")) {
+  if (!/^#(suche|schlagwort)=/.test(location.hash)) {
     return null;
   }
 
   const values = new URLSearchParams(location.hash.slice(1));
 
   return {
-    query: values.get("suche").trim(),
+    query: (values.get("suche") ?? "").trim(),
+    tag: values.get("schlagwort") ?? "",
     committee: values.get("gremium") ?? "",
     year: values.get("jahr") ?? ""
   };
@@ -261,7 +280,7 @@ async function runSearch(ids) {
   const search = readSearchHash();
   const run = ++searchRun;
 
-  if (!search || search.query.length < SEARCH_MIN_LENGTH) {
+  if (!search || (search.query.length < SEARCH_MIN_LENGTH && !search.tag)) {
     status.hidden = true;
     renderSearchResults([], []);
 
@@ -272,12 +291,18 @@ async function runSearch(ids) {
 
   fields.suche.value = search.query;
   updateSearchClear();
-  fields.gremium.value = search.committee;
-  fields.jahr.value = search.year;
-  // Unbekannte Werte aus der Adresse gelten wie "alle".
-  fields.gremium.selectedIndex = Math.max(0, fields.gremium.selectedIndex);
-  fields.jahr.selectedIndex = Math.max(0, fields.jahr.selectedIndex);
 
+  for (const [name, value] of [
+    ["schlagwort", search.tag],
+    ["gremium", search.committee],
+    ["jahr", search.year]
+  ]) {
+    fields[name].value = value;
+    // Unbekannte Werte aus der Adresse gelten wie "alle".
+    fields[name].selectedIndex = Math.max(0, fields[name].selectedIndex);
+  }
+
+  const tag = fields.schlagwort.value;
   const committee = fields.gremium.value;
   const year = fields.jahr.value;
 
@@ -295,26 +320,39 @@ async function runSearch(ids) {
   const terms = searchTerms(search.query);
   const results = entries.filter(
     (entry) =>
+      (!tag || entry.tags.includes(tag)) &&
       (!committee || entry.committee === committee) &&
       (!year || entry.date.startsWith(year)) &&
       terms.every((term) => entry.folded.includes(term))
   );
 
-  status.textContent = searchStatusText(results.length, search.query, missing);
+  status.textContent = searchStatusText(results.length, search, missing);
   renderSearchResults(results, terms);
   // Schließt auch die Bildschirmtastatur und liest die Trefferzahl vor.
-  status.focus();
+  status.focus({ preventScroll: true });
+  // Safari scrollt beim Fokussieren nicht zuverlässig.
+  status.scrollIntoView({ block: "nearest" });
 }
 
-function setupSearch(ids) {
+function setupSearch(ids, tags) {
   if (ids.length === 0) {
     return;
   }
 
+  searchTags = tags;
+
   const form = document.getElementById("searchForm");
+  const usedTags = [
+    ...new Set(Object.values(tags).flatMap((items) => Object.values(items).flat()))
+  ].sort((first, second) => tagLabel(first).localeCompare(tagLabel(second), "de"));
   const years = [...new Set(ids.map((id) => id.slice(0, 4)))].sort().reverse();
   const committees = ids.map((id) => ({ committee: id.slice(11) || "council" }));
 
+  form.elements.schlagwort.replaceChildren(
+    new Option(uiText("search.allTags", "Alle Schlagwörter"), ""),
+    ...usedTags.map((tag) => new Option(tagLabel(tag), tag))
+  );
+  document.getElementById("searchTagField").hidden = usedTags.length === 0;
   form.elements.gremium.replaceChildren(...committeeOptions(committees));
   form.elements.jahr.replaceChildren(
     new Option(uiText("search.allYears", "Alle Jahre"), ""),
@@ -322,6 +360,20 @@ function setupSearch(ids) {
   );
   form.addEventListener("submit", (event) => {
     event.preventDefault();
+
+    const field = form.elements.suche;
+
+    if (!field.value.trim() && !form.elements.schlagwort.value) {
+      field.setCustomValidity(
+        uiText(
+          "search.required",
+          "Bitte einen Suchbegriff eingeben oder ein Schlagwort wählen."
+        )
+      );
+      field.reportValidity();
+
+      return;
+    }
 
     const values = new URLSearchParams();
 
@@ -339,6 +391,10 @@ function setupSearch(ids) {
     }
   });
   form.elements.suche.addEventListener("input", updateSearchClear);
+  // Sonst bliebe das Formular nach der Meldung gesperrt.
+  form.addEventListener("input", () =>
+    form.elements.suche.setCustomValidity("")
+  );
   document.getElementById("searchClear").addEventListener("click", () => {
     form.elements.suche.value = "";
     updateSearchClear();

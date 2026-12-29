@@ -16,6 +16,7 @@ Die Versionsnummern folgen [Semantic Versioning](https://semver.org/lang/de/).
 - Sitzungen der Ausschüsse mit eigener Kennzeichnung, Auswahl nach Gremium und eigenem Fortschrittsbalken; zuerst Ferienausschuss vom 25.08.2011 und Bauausschuss vom 28.09.2026
 - elf weitere Tagesordnungen aus 2012: neun vom Stadtrat, je eine von Haupt- und Ferienausschuss
 - Suche über alle eingepflegten Tagesordnungen nach Text, Gremium und Jahr, mit Links direkt zum Punkt; sie läuft nur im Browser
+- Schlagwörter für rund 300 Tagesordnungspunkte, einzeln anklickbar und als Filter in der Suche; dieses Projekt vergibt sie, nicht die Stadt
 - Erkenntnisse zum Auslesen der Sitzungspakete mit Tipps für leichter nutzbare PDFs (`docs/pdf-findings.md`)
 - Tagesordnungen vergangener Sitzungen lassen sich nachtragen und einzeln aufrufen
 - Hinweis auf jeder Seite: Angaben ohne Gewähr und ohne Anspruch auf Vollständigkeit, freiwilliges Projekt

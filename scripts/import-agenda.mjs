@@ -561,6 +561,11 @@ async function importAgenda(args = process.argv.slice(2)) {
     );
   }
 
+  console.log(
+    "Bitte Schlagwörter in data/agenda-tags.json ergänzen oder prüfen. " +
+    "npm run validate:data nennt Punkte ohne Schlagwort."
+  );
+
   const count = agenda.items.filter(({ proposal }) => proposal).length;
   console.log(
     `${agenda.items.length} Punkte, davon ${count} mit Vorlage: ${outputPath}`

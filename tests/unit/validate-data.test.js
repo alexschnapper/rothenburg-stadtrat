@@ -39,6 +39,21 @@ describe("Datenprüfung", () => {
       "passt nicht zum Dateinamen"
     ],
     [
+      "Punkte ohne Schlagwort",
+      (data) => delete data.agendaTags["2026-11-26"]["2"],
+      "2026-11-26: Punkt 2 hat kein Schlagwort"
+    ],
+    [
+      "unbekannte Schlagwörter",
+      (data) => { data.agendaTags["2026-11-26"]["2"] = ["kegeln"]; },
+      "2026-11-26: Punkt 2 hat ungültige Schlagwörter"
+    ],
+    [
+      "Schlagwörter ohne Punkt",
+      (data) => { data.agendaTags["2026-11-26"]["99"] = ["bauen"]; },
+      "2026-11-26: Punkt 99 gibt es nicht"
+    ],
+    [
       "unbekannte Gremien",
       (data) => { data.pastMeetings[0].committee = "kegeln"; },
       "2011-01-27 ist unvollständig"
