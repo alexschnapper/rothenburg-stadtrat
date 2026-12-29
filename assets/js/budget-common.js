@@ -478,22 +478,13 @@ function createProjectTable(caption, projects, documentYear) {
   return createDisclosure("Alle Vorhaben als Tabelle", table);
 }
 
-/*
- * Lädt die Daten und zeigt die Seite an. Der Pfad ist relativ, damit die
- * Seite auch in einem Unterverzeichnis wie bei GitHub Pages funktioniert.
- */
-async function loadBudget(directory, render) {
+// Lädt die Daten mit loadJson() aus site.js und zeigt die Seite an.
+async function loadBudget(render) {
   try {
     const [budget, investments, facilities] = await Promise.all(
-      ["budget.json", "investments.json", "facilities.json"].map(async (file) => {
-        const response = await fetch(`${directory}/${file}`);
-
-        if (!response.ok) {
-          throw new Error(`${file}: ${response.status}`);
-        }
-
-        return response.json();
-      })
+      ["budget", "investments", "facilities"].map((name) =>
+        loadJson(`data/${name}.json`)
+      )
     );
 
     render(budget, investments, facilities);

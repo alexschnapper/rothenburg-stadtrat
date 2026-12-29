@@ -27,10 +27,10 @@ jobs:
 
     steps:
       - name: Repository auschecken
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
 
       - name: Node.js einrichten
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v7
         with:
           node-version: 22
 
@@ -39,6 +39,9 @@ jobs:
           mkdir -p _site
           cp index.html sitzplan.html sitzungen.html haushalt.html barrierefreiheit.html package.json _site/
           cp -R assets data haushalt _site/
+
+      - name: CSS und JavaScript mit Buildnummer versehen
+        run: node scripts/version-assets.mjs _site "${GITHUB_RUN_NUMBER}"
 
       - name: Buildinformationen erzeugen
         run: >-
@@ -61,13 +64,13 @@ jobs:
           --fallback-url "${FALLBACK_URL}"
 
       - name: GitHub Pages einrichten
-        uses: actions/configure-pages@v5
+        uses: actions/configure-pages@v6
 
       - name: Website-Artefakt hochladen
-        uses: actions/upload-pages-artifact@v4
+        uses: actions/upload-pages-artifact@v5
         with:
           path: _site
 
       - name: GitHub Pages veröffentlichen
         id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5

@@ -6,8 +6,12 @@ const SITE_ROOT = new URL("../../", document.currentScript.src);
 
 let uiTexts = null;
 
+// Fragt immer nach, ob es neuere Daten gibt, statt alte aus dem Cache zu nehmen.
+const fetchData = (path) =>
+  fetch(new URL(path, SITE_ROOT), { cache: "no-cache" });
+
 async function loadJson(path) {
-  const response = await fetch(new URL(path, SITE_ROOT));
+  const response = await fetchData(path);
 
   if (!response.ok) {
     throw new Error(`${path} konnte nicht geladen werden.`);
@@ -19,7 +23,7 @@ async function loadJson(path) {
 // Liefert null, wenn die Datei fehlt oder nicht lesbar ist.
 async function loadOptionalJson(path) {
   try {
-    const response = await fetch(new URL(path, SITE_ROOT));
+    const response = await fetchData(path);
 
     if (response.status === 404) {
       return null;

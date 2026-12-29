@@ -15,6 +15,8 @@ Die Versionsnummern folgen [Semantic Versioning](https://semver.org/lang/de/).
 
 ### Fixed
 
+- nach einer Veröffentlichung laden Browser sofort das passende CSS, JavaScript und die aktuellen Daten, statt bis zu zehn Minuten alte Dateien zu mischen
+- Sicherheitshinweise zu `glob` und `minimatch` in den Entwicklungspaketen behoben
 - Meldungen bei Ladefehlern sagen Besuchern, was sie tun können, statt Hinweise für Entwickler zu zeigen
 - die Tagesordnung heißt nur noch „Letzte“ oder „Nächste Sitzung“, wenn das laut Kalender der Stadt stimmt; sonst nennt die Überschrift das Datum
 
