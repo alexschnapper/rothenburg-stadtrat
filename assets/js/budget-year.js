@@ -427,6 +427,7 @@ function renderBudgetYear(budget, investments, facilities) {
   renderAreasPerResident(latest, residents);
   renderYearFacilities(facilities, year, residents);
   renderYearInvestments(investments, latest);
+  renderYearPlanResult(investments, year);
   renderYearEnd(budget, year);
 
   if (year === budget.year) {
