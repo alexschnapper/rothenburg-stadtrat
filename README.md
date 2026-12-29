@@ -138,6 +138,7 @@ haushalt/                   Seiten je Haushaltsjahr, automatisch erzeugt
 vorhabenkarte.html          Karte und Liste der geplanten Investitionen
 barrierefreiheit.html       Informationen zur Barrierefreiheit
 assets/
+├── images/                 Vorschaubild beim Teilen
 ├── css/                    tokens.css (Farben, Größen), seatmap.css (gemeinsam), budget.css (Haushalt)
 └── js/                     site.js (gemeinsam), overview.js (Übersicht), seatmap.js (Plan),
                             sessions.js, meetings.js, agenda.js, archive.js, topics.js
@@ -210,6 +211,11 @@ npm run generate:pages
 
 Die Bereiche zwischen den Kommentaren „Kopf“ und „Fußzeile“ nicht von Hand
 ändern. Ein Unit-Test meldet veraltete Seiten.
+
+Dasselbe Skript erzeugt die Angaben für die Vorschau beim Teilen, zum Beispiel
+in WhatsApp, Signal oder Bluesky. Titel und Beschreibung kommen aus der Seite,
+das Bild entsteht aus `docs/share-card.html`. Wer das Projekt übernimmt, ändert
+in `scripts/site-layout.mjs` die Adresse (`SITE_URL`) und das Bild.
 
 ### Sitzungstermine
 

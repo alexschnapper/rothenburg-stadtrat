@@ -3,7 +3,9 @@ import { expect, test } from "vitest";
 import {
   createHeader,
   insertLayout,
-  PAGES
+  PAGES,
+  SHARE_IMAGE,
+  SITE_URL
 } from "../../scripts/site-layout.mjs";
 
 const read = (path) => readFileSync(path, "utf8");
@@ -34,4 +36,35 @@ test("meldet Seiten ohne vorbereiteten Bereich", () => {
   expect(() => insertLayout("<body></body>", "index.html")).toThrow(
     'Der Bereich "Kopf" fehlt'
   );
+});
+
+const budgetPages = readdirSync("haushalt")
+  .filter((file) => file.endsWith(".html"))
+  .map((file) => `haushalt/${file}`);
+
+test.each([...PAGES, ...budgetPages])("%s hat eine eigene Vorschau", (page) => {
+  const html = read(page);
+  const find = (pattern) => html.match(pattern)?.[1];
+  const share = (name) =>
+    find(new RegExp(`<meta property="og:${name}" content="([^"]*)">`));
+
+  expect(share("title")).toBe(
+    find(/<title[^>]*>\s*([^<]*?)\s*<\/title>/)
+  );
+  expect(share("description")).toBe(
+    find(/name="description"[^>]*?\scontent="([^"]*)"/)
+  );
+  expect(share("url")).toBe(SITE_URL + (page === "index.html" ? "" : page));
+  expect(share("image")).toBe(SITE_URL + SHARE_IMAGE);
+  expect(share("image:alt")).toContain("kein offizielles Angebot");
+});
+
+// WhatsApp zeigt nur Bilder unter 600 KB.
+test("das Vorschaubild hat die angegebene Größe", () => {
+  const image = readFileSync(SHARE_IMAGE);
+
+  expect(image.toString("latin1", 1, 4)).toBe("PNG");
+  expect(image.readUInt32BE(16)).toBe(1200);
+  expect(image.readUInt32BE(20)).toBe(630);
+  expect(image.length).toBeLessThan(600_000);
 });

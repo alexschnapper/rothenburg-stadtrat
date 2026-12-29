@@ -13,6 +13,7 @@ Die Versionsnummern folgen [Semantic Versioning](https://semver.org/lang/de/).
 - Sicherheit: Der Browser lädt nur noch Inhalte dieser Website (Content Security Policy)
 - Haushalt: Kacheln für die früheren Jahre 2011 bis 2020 mit den vorhandenen Eckwerten und Hinweis, was noch fehlt
 - Übersicht: Suchfeld für Tagesordnungen und Beschlüsse, dazu Links zu den Themen im Stadtrat und zur Karte der Vorhaben
+- Beim Teilen eines Links zeigen Messenger und soziale Netzwerke Vorschaubild, Titel und Beschreibung der Seite
 - Haushalt: Inhaltsverzeichnis „Auf dieser Seite“ auf den Jahresseiten
 - Haushalt: Kosten je Einwohner im Jahr und am Tag seit 2022, auf den Jahresseiten nach Aufgabenbereichen
 - Haushalt: geplante und tatsächliche Gewerbesteuer von 2020 bis 2025 mit Abweichung in Euro und Prozent

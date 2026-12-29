@@ -3,8 +3,8 @@ import { readFile, writeFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 
 /*
- * Sicherheitsregel, Kopf mit Navigation und Fußzeile für alle Seiten. Die Texte stehen in
- * data/ui-texts.json, die Version in package.json. In den Seiten stehen die
+ * Sicherheitsregel, Vorschau beim Teilen, Kopf mit Navigation und Fußzeile für
+ * alle Seiten. Die Texte stehen in data/ui-texts.json, die Version in package.json. In den Seiten stehen die
  * Bereiche zwischen Kommentaren und werden nicht von Hand geändert.
  */
 const root = new URL("../", import.meta.url);
@@ -13,6 +13,18 @@ const readRootJson = (path) =>
 const { site, footer } = readRootJson("data/ui-texts.json");
 const { version } = readRootJson("package.json");
 const REPOSITORY_URL = "https://github.com/alexschnapper/rothenburg-stadtrat";
+
+// Dienste brauchen vollständige Adressen. Bei einem Umzug hier ändern.
+export const SITE_URL = "https://alexschnapper.github.io/rothenburg-stadtrat/";
+
+/*
+ * Vorschaubild beim Teilen, Vorlage in docs/share-card.html. Dienste behalten
+ * Bilder lange, deshalb bekommt ein geändertes Bild einen neuen Dateinamen.
+ */
+export const SHARE_IMAGE = "assets/images/share-card-1.png";
+const SHARE_IMAGE_TEXT =
+  "Stadtrat Rothenburg ob der Tauber: Sitzplan, Sitzungen, Haushalt. " +
+  "Freiwilliges Projekt, kein offizielles Angebot der Stadt.";
 
 const SECTIONS = [
   ["index.html", site.overviewLink],
@@ -60,6 +72,50 @@ function insertHeadStart(html) {
   }
 
   return html.replace(pattern, () => HEAD_START);
+}
+
+/*
+ * Angaben für die Vorschau in Messengern und sozialen Netzwerken. Titel und
+ * Beschreibung sind die der Seite, bereits als HTML geschrieben.
+ */
+export function createShareTags({ title, description, path }) {
+  const properties = [
+    ["og:type", "website"],
+    ["og:locale", "de_DE"],
+    ["og:site_name", "Stadtrat Rothenburg ob der Tauber"],
+    ["og:title", title],
+    ["og:description", description],
+    ["og:url", SITE_URL + (path === "index.html" ? "" : path)],
+    ["og:image", SITE_URL + SHARE_IMAGE],
+    ["og:image:type", "image/png"],
+    ["og:image:width", "1200"],
+    ["og:image:height", "630"],
+    ["og:image:alt", SHARE_IMAGE_TEXT]
+  ].map(
+    ([name, content]) => `  <meta property="${name}" content="${content}">`
+  );
+
+  return [
+    ...properties,
+    '  <meta name="twitter:card" content="summary_large_image">'
+  ].join("\n");
+}
+
+function insertShareTags(html, path) {
+  const title = html.match(/<title[^>]*>\s*([^<]*?)\s*<\/title>/)?.[1];
+  const description = html.match(
+    /<meta\s+name="description"[^>]*?\scontent="([^"]*)"/
+  )?.[1];
+
+  if (!title || !description) {
+    throw new Error("Titel oder Beschreibung der Seite fehlt.");
+  }
+
+  return replaceBlock(
+    html,
+    "Vorschau",
+    createShareTags({ title, description, path })
+  );
 }
 
 // Unterseiten im Hauptverzeichnis und der Bereich, zu dem sie gehören
@@ -147,7 +203,7 @@ export function insertLayout(html, page) {
     createFooter({ page })
   );
 
-  return insertHeadStart(framed);
+  return insertHeadStart(insertShareTags(framed, page));
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {

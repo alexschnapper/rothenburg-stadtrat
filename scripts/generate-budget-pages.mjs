@@ -1,7 +1,12 @@
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 import { createCouncilSection } from "./budget-council.mjs";
-import { createFooter, createHeader, HEAD_START } from "./site-layout.mjs";
+import {
+  createFooter,
+  createHeader,
+  createShareTags,
+  HEAD_START
+} from "./site-layout.mjs";
 
 /*
  * Erzeugt aus data/budget.json eine Seite je Haushaltsjahr (haushalt/*.html)
@@ -408,6 +413,11 @@ export function createYearPage(budget, year) {
   // Vor 2022 fehlen Einwohnerzahl, Rücklage und Schulden.
   const hasYearEnd = budget.yearEnds.some((entry) => entry.year === year);
 
+  const title = `Haushalt ${year} – Stadtrat Rothenburg`;
+  const description =
+    `Haushalt ${year} der Stadt Rothenburg ob der Tauber: ` +
+    "Einnahmen, Ausgaben, Investitionen und Einrichtungen";
+
   const page = `<!doctype html>
 <html lang="de">
 <head>
@@ -420,12 +430,14 @@ ${HEAD_START}
 
   <meta
     name="description"
-    content="Haushalt ${year} der Stadt Rothenburg ob der Tauber: Einnahmen, Ausgaben, Investitionen und Einrichtungen"
+    content="${description}"
   >
 
   <title>
-    Haushalt ${year} – Stadtrat Rothenburg
+    ${title}
   </title>
+
+${createShareTags({ title, description, path: `haushalt/${year}.html` })}
 
   <link
     rel="stylesheet"
