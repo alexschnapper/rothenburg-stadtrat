@@ -219,4 +219,4 @@ function renderBudgetYear(budget, investments, facilities) {
   renderYearEnd(budget, year);
 }
 
-loadBudget("../data", renderBudgetYear);
+loadBudget(renderBudgetYear);

@@ -77,7 +77,9 @@ Static markup binds to `ui-texts.json` through `data-ui-text` / `data-ui-aria-la
 
 `data/build-info.json` is gitignored and generated during deployment; without it the footer shows "Lokale Entwicklung". To preview locally: `npm run generate:build-info -- --build-number 42`. Delete it afterwards, since it makes the e2e test for the local footer fail.
 
-The deploy workflow (push to `main`) copies only `index.html`, `sitzplan.html`, `sitzungen.html`, `haushalt.html`, `barrierefreiheit.html`, `package.json`, `assets/`, `data/`, and `haushalt/`. Any new top-level runtime file must be added to `.github/workflows/deploy-pages.yml`.
+`package.json` overrides `glob` inside `htmlhint` to get a patched version; `glob` 15 breaks HTMLHint. Drop the override once HTMLHint ships a fixed dependency.
+
+The deploy workflow (push to `main`) adds `?v=<build>` to CSS and JS URLs (`scripts/version-assets.mjs`), because Pages caches files for ten minutes, and copies only `index.html`, `sitzplan.html`, `sitzungen.html`, `haushalt.html`, `barrierefreiheit.html`, `package.json`, `assets/`, `data/`, and `haushalt/`. Any new top-level runtime file must be added to `.github/workflows/deploy-pages.yml`.
 
 ## Contribution conventions
 

@@ -290,4 +290,4 @@ function renderBudget(budget, investments, facilities) {
   renderDocuments(budget);
 }
 
-loadBudget("data", renderBudget);
+loadBudget(renderBudget);

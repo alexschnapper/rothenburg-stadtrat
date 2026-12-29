@@ -24,6 +24,10 @@ Beispiel:
 }
 ```
 
+Das Deployment hängt dieselbe Buildnummer mit `scripts/version-assets.mjs` an
+alle CSS- und JavaScript-Adressen, zum Beispiel `seatmap.css?v=42`. So laden
+Browser nach einer Veröffentlichung nicht die alten Dateien aus dem Cache.
+
 ## Lokale Entwicklung
 
 Ohne `data/build-info.json` zeigt der Footer neben der Versionsnummer den
