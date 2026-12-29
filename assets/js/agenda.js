@@ -46,34 +46,20 @@ function agendaState(agenda, calendar, now) {
     : "future";
 }
 
-function agendaElement(name, className, text) {
-  const element = document.createElement(name);
-
-  if (className) {
-    element.className = className;
-  }
-
-  if (text) {
-    element.textContent = text;
-  }
-
-  return element;
-}
-
 function createAgendaPart(label, paragraphs, className = "") {
-  const part = agendaElement("div", `agenda-part ${className}`.trim());
+  const part = createElement("div", `agenda-part ${className}`.trim());
 
   part.append(
-    agendaElement("p", "agenda-label", label),
-    ...paragraphs.map((text) => agendaElement("p", "", text))
+    createElement("p", "agenda-label", label),
+    ...paragraphs.map((text) => createElement("p", "", text))
   );
 
   return part;
 }
 
 function createAgendaTitle(item) {
-  const title = agendaElement("span", "agenda-title");
-  const text = agendaElement("span");
+  const title = createElement("span", "agenda-title");
+  const text = createElement("span");
 
   // Lange Wortpaare wie "Westmittelfranken/Nordschwaben" dürfen nach dem
   // Schrägstrich umbrechen.
@@ -82,7 +68,7 @@ function createAgendaTitle(item) {
   });
 
   title.append(
-    agendaElement("span", "agenda-number", `${item.number}.`),
+    createElement("span", "agenda-number", `${item.number}.`),
     " ",
     text
   );
@@ -104,7 +90,7 @@ const motionLabel = (factionId) =>
 // Jedes Schlagwort führt zu allen Punkten mit demselben Schlagwort, jeder
 // Antrag zu allen Punkten mit Anträgen derselben Fraktion.
 function createAgendaTags(tags, motions) {
-  const list = agendaElement("ul", "agenda-tags");
+  const list = createElement("ul", "agenda-tags");
 
   list.setAttribute("role", "list");
   list.setAttribute(
@@ -118,8 +104,8 @@ function createAgendaTags(tags, motions) {
       ...tags.map((tag) => [tagLabel(tag), `#schlagwort=${tag}`]),
       ...motions.map((id) => [motionLabel(id), `#antrag=${id}`])
     ].map(([label, href]) => {
-      const entry = agendaElement("li");
-      const link = agendaElement("a", "", label);
+      const entry = createElement("li");
+      const link = createElement("a", "", label);
 
       link.href = href;
       link.setAttribute(
@@ -170,7 +156,7 @@ function createResolution(votes, decision) {
 
   if (isUnchanged) {
     part.append(
-      agendaElement(
+      createElement(
         "p",
         "",
         uiText(
@@ -181,7 +167,7 @@ function createResolution(votes, decision) {
     );
   } else if (change === "changed") {
     part.append(
-      agendaElement(
+      createElement(
         "p",
         "agenda-change",
         uiText(
@@ -195,9 +181,9 @@ function createResolution(votes, decision) {
   for (const vote of votes) {
     part.append(
       ...(isUnchanged && votes.length === 1 ? [] : vote.text).map((paragraph) =>
-        agendaElement("p", "", paragraph)
+        createElement("p", "", paragraph)
       ),
-      agendaElement(
+      createElement(
         "p",
         "agenda-vote",
         `${uiText("agenda.voteLabel", "Ergebnis:")} ` +
@@ -224,12 +210,12 @@ function voteSummary(votes) {
  */
 function createProjectLinks(budgets, names) {
   return Object.entries(budgets).map(([year, projects]) => {
-    const part = agendaElement("p", "agenda-projects");
+    const part = createElement("p", "agenda-projects");
 
     part.append(
       `${uiText("agenda.projectsLabel", "Im Haushalt {year}:").replace("{year}", year)} `,
       ...projects.flatMap((id, index) => {
-        const link = agendaElement("a", "", names[year]?.[id] ?? id);
+        const link = createElement("a", "", names[year]?.[id] ?? id);
         link.href = `haushalt/${year}.html#vorhaben-${id}`;
 
         return index > 0 ? [", ", link] : [link];
@@ -251,7 +237,7 @@ function createAgendaItem(
     isPast = false
   } = {}
 ) {
-  const element = agendaElement("li", "agenda-item");
+  const element = createElement("li", "agenda-item");
 
   element.id = agendaItemId(item);
 
@@ -278,8 +264,8 @@ function createAgendaItem(
     costs = [],
     decision = []
   } = item.proposal ?? {};
-  const details = agendaElement("details");
-  const summary = agendaElement("summary");
+  const details = createElement("details");
+  const summary = createElement("summary");
   const parts = [
     [uiText("agenda.decisionLabel", "Beschlussvorschlag der Verwaltung"), decision, "agenda-decision"],
     [uiText("agenda.costsLabel", "Finanzielle Auswirkungen"), costs],
@@ -293,7 +279,7 @@ function createAgendaItem(
     details.append(createResolution(votes, decision));
   } else if (isPast && decision.length > 0) {
     details.append(
-      agendaElement(
+      createElement(
         "p",
         "agenda-result-missing",
         uiText(
@@ -313,7 +299,7 @@ function createAgendaItem(
 
   if (item.proposal) {
     details.append(
-      agendaElement(
+      createElement(
         "p",
         "agenda-source",
         [`${kind} ${item.reference}`, department].filter(Boolean).join(" · ")
@@ -326,7 +312,7 @@ function createAgendaItem(
   const result = votes.length > 0 ? voteSummary(votes) : "";
 
   if (result) {
-    const short = agendaElement(
+    const short = createElement(
       "p",
       "agenda-result",
       `${uiText("agenda.voteLabel", "Ergebnis:")} ${result}`

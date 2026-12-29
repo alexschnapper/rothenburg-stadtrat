@@ -1,18 +1,5 @@
 // Sitzplan. Nutzt die gemeinsamen Funktionen aus site.js.
 
-function svgEl(name, attrs = {}) {
-  const element = document.createElementNS(
-    "http://www.w3.org/2000/svg",
-    name
-  );
-
-  Object.entries(attrs).forEach(([key, value]) => {
-    element.setAttribute(key, value);
-  });
-
-  return element;
-}
-
 /*
  * Daten-Lookups
  */
@@ -279,7 +266,7 @@ function setSvgTextLines(
   element.replaceChildren();
 
   lines.forEach((line, index) => {
-    const tspan = svgEl("tspan", {
+    const tspan = createSvgElement("tspan", {
       x: String(startX),
       y: String(startY + index * lineHeight)
     });
@@ -384,17 +371,17 @@ function buildOfficialAriaLabel(official) {
  * unabhängig von Fraktions- und Tischfarbe erkennbar bleibt.
  */
 function createFocusRing(shape, attributes) {
-  const ring = svgEl("g", {
+  const ring = createSvgElement("g", {
     class: "focus-ring",
     "aria-hidden": "true"
   });
 
   ring.append(
-    svgEl(shape, {
+    createSvgElement(shape, {
       ...attributes,
       class: "focus-ring-base"
     }),
-    svgEl(shape, {
+    createSvgElement(shape, {
       ...attributes,
       class: "focus-ring-line"
     })
@@ -428,7 +415,7 @@ function renderOfficials(officials, people) {
         person
       );
 
-    const group = svgEl("g", {
+    const group = createSvgElement("g", {
       class: `official ${displayOfficial.type}`,
       "data-official-id": displayOfficial.id,
       transform:
@@ -442,7 +429,7 @@ function renderOfficials(officials, people) {
     });
 
     // Füllt die Tischbreite aus, ohne Nachbarplätze zu überdecken.
-    const hitArea = svgEl("rect", {
+    const hitArea = createSvgElement("rect", {
       class: "official-hit-area",
       x: "-37",
       y: "-52",
@@ -450,19 +437,19 @@ function renderOfficials(officials, people) {
       height: "108"
     });
 
-    const visibleCircle = svgEl("circle", {
+    const visibleCircle = createSvgElement("circle", {
       class: "official-marker",
       r: String(displayOfficial.radius)
     });
 
-    const text = svgEl("text", {
+    const text = createSvgElement("text", {
       y: "4"
     });
 
     text.textContent =
       displayOfficial.shortLabel;
 
-    const title = svgEl("title");
+    const title = createSvgElement("title");
 
     title.textContent = displayOfficial.name
       ? `${displayOfficial.name} – ${displayOfficial.office}`
@@ -1168,7 +1155,7 @@ function renderFactionAreas(factions, factionAreas) {
         return;
       }
 
-      const group = svgEl("g", {
+      const group = createSvgElement("g", {
         class: "faction-area",
         "data-faction-id": faction.id,
         tabindex: "0",
@@ -1187,7 +1174,7 @@ function renderFactionAreas(factions, factionAreas) {
         const padX = isUpright ? 24 : 8;
         const padY = isUpright ? 8 : 24;
 
-        group.appendChild(svgEl("rect", {
+        group.appendChild(createSvgElement("rect", {
           class: "faction-area-hit",
           x: String(segment.x - padX),
           y: String(segment.y - padY),
@@ -1197,7 +1184,7 @@ function renderFactionAreas(factions, factionAreas) {
       });
 
       area.segments.forEach((segment) => {
-        group.appendChild(svgEl("rect", {
+        group.appendChild(createSvgElement("rect", {
           class: "faction-area-segment",
           x: String(segment.x),
           y: String(segment.y),
@@ -1223,18 +1210,18 @@ function renderFactionAreas(factions, factionAreas) {
       const segment = area.segments[0];
       const centerX = segment.x + segment.width / 2;
       const centerY = segment.y + segment.height / 2;
-      const label = svgEl("text", {
+      const label = createSvgElement("text", {
         class: "faction-area-label",
         x: String(centerX),
         y: String(centerY - 7),
         fill: faction.textColor
       });
-      const shortName = svgEl("tspan", {
+      const shortName = createSvgElement("tspan", {
         x: String(centerX),
         dy: "0"
       });
       shortName.textContent = faction.shortName.toUpperCase();
-      const count = svgEl("tspan", {
+      const count = createSvgElement("tspan", {
         class: "faction-area-count",
         x: String(centerX),
         dy: "22"
@@ -1245,16 +1232,16 @@ function renderFactionAreas(factions, factionAreas) {
 
       const selectionX = segment.x + segment.width - 10;
       const selectionY = segment.y + 15;
-      const selection = svgEl("g", {
+      const selection = createSvgElement("g", {
         class: "faction-area-selection",
         "aria-hidden": "true"
       });
-      const selectionCircle = svgEl("circle", {
+      const selectionCircle = createSvgElement("circle", {
         cx: String(selectionX),
         cy: String(selectionY),
         r: "13"
       });
-      const selectionCheck = svgEl("path", {
+      const selectionCheck = createSvgElement("path", {
         d:
           `M ${selectionX - 6} ${selectionY} ` +
           `L ${selectionX - 1} ${selectionY + 5} ` +
@@ -1262,7 +1249,7 @@ function renderFactionAreas(factions, factionAreas) {
       });
       selection.append(selectionCircle, selectionCheck);
 
-      const title = svgEl("title");
+      const title = createSvgElement("title");
       title.textContent = `${faction.name} – ${faction.seats} Mitglieder`;
       group.append(label, selection, title);
 
