@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "text": [
+        "Die Sitzungsniederschrift des öffentlichen Teils vom 17.03.25 wird genehmigt."
+      ],
+      "result": [
+        "Einstimmig"
+      ]
+    }
+  ],
+  "3.5": [
+    {
+      "text": [
+        "Der Marktplatz wird für das Open-Air Event vom 11.07.-13.07.2025 zur Verfügung gestellt. Das Veranstaltungsende wird jeweils auf 22:30 Uhr festgesetzt."
+      ],
+      "result": [
+        "Einstimmig"
+      ]
+    }
+  ],
+  "3.6": [
+    {
+      "text": [
+        "Der Bauausschuss erteilt die Genehmigung für die Veranstaltung „28. Taubertal-Festival“ vom 07.08.-10.08.2025 auf der Eiswiese."
+      ],
+      "result": [
+        "Einstimmig"
+      ]
+    }
+  ]
+}

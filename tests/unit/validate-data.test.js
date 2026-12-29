@@ -29,6 +29,21 @@ describe("Datenprüfung", () => {
       "Vorlage ist unvollständig"
     ],
     [
+      "Beschlüsse zu unbekannten Punkten",
+      (data) => { data.resolutions["2026-11-26"]["99"] = [{ text: ["x"], result: [] }]; },
+      "resolutions/2026-11-26.json: Punkt 99 gibt es nicht"
+    ],
+    [
+      "leere Beschlüsse",
+      (data) => { data.resolutions["2026-11-26"]["1"] = []; },
+      "Punkt 1 ist unvollständig"
+    ],
+    [
+      "Beschlüsse, die in der Liste fehlen",
+      (data) => data.resolutionIndex.pop(),
+      "resolutions/index.json passt nicht"
+    ],
+    [
       "Tagesordnungen, die in der Liste fehlen",
       (data) => data.agendaIndex.pop(),
       "passt nicht zu den Dateien"

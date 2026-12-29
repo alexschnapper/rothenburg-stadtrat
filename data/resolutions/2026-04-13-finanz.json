@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "text": [
+        "Die Niederschrift der Sitzung des öffentlichen Teils vom 13.10.2025 wird genehmigt."
+      ],
+      "result": [
+        "Einstimmig"
+      ]
+    }
+  ],
+  "3": [
+    {
+      "text": [
+        "Der Ausschuss für Finanz-, Wirtschafts-, Personalangelegenheiten und soziale Angelegenheiten beschließt die Teilnahme des Rothenburg Tourismus Service an der Trade- und Presseveranstaltung USA der Deutschen Zentrale für Tourismus."
+      ],
+      "result": [
+        "Einstimmig"
+      ]
+    }
+  ],
+  "4": [
+    {
+      "text": [
+        "Den zwei Dienstreisen von Frau Kößer im Rahmen der Städtepartnerschaften wird zugestimmt."
+      ],
+      "result": [
+        "Einstimmig"
+      ]
+    }
+  ]
+}

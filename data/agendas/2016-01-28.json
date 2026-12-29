@@ -1,0 +1,206 @@
+{
+  "meeting": {
+    "committee": "council",
+    "date": "2016-01-28",
+    "time": "19:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2016-01-22",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 17.12.2015",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Bauleitplanung der Stadt Rothenburg ob der Tauber; Aufstellung des Bebauungsplans XXIV – Sondergebiet Bodelschwinghstraße und Änderung des Flächennutzungsplans Tektur 11 – Sondergebiet Bodelschwinghstraße Billigungs- und Auslegungsbeschluss zur Öffentlichen Auslegung und zur Beteiligung der Behörden und sonstigen Träger öffentlicher Belange Abschluss des Durchführungsvertrages",
+      "reference": "VL-17/2016",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Die Abwägung der Stellungnahmen aus der frühzeitigen Beteiligung der Öffentlichkeit und der betroffenen Behörden und sonstigen Träger öffentlicher Belange, sowie der Nachbargemeinden, ist bereits in der Sitzung am 26.11.2015 erfolgt. Auf die Vorlage VL-371/2015 wird insoweit verwiesen.",
+          "Die sich daraus ergebenden Änderungen wurden in die neuen Entwürfe vom 07.01.2016 eingearbeitet. Hinsichtlich des Naturschutzes hat sich noch eine entscheidende Änderung ergeben: Dem Vorhabenträger war es nicht möglich, private Grundstücke zur Durchführung von externen Ausgleichs- und Ersatzmaßnahmen zu erwerben. Für private Vorhabenträger besteht in solchen Fällen die Möglichkeit, stattdessen eine Ersatzzahlung an den Bayerischen Naturschutzfonds zu leisten. Deswegen wird die Fa. Edeka nach Rechtskraft des Bebauungsplans eine Ersatzzahlung von ca. 32.000 € leisten.",
+          "Somit kann jetzt die reguläre Beteiligung der Öffentlichkeit nach § 3 Abs. 2 BauGB und die Beteiligung der Behörden und sonstigen Träger öffentlicher Belange, sowie der Nachbargemeinden, nach § 4 Abs. 2 und § 2 Abs.2 BauGB durchgeführt werden. Nach Abschluss dieser Verfahrensschritte haben die Bauleitpläne das Stadium der sogenannten materiellen Planreife erreicht, sodass noch vor Rechtskraft des Bebauungsplans bereits im März die Baugenehmigung nach § 33 BauGB erteilt werden kann.",
+          "Für die Durchführung der Beteiligungsverfahren müssen die beiliegenden Entwürfe zum Vorhabenbezogenen Bebauungsplan und zur Änderung des Flächennutzungsplans gebilligt und zur Auslegung für die Dauer eines Monats beschlossen werden. Dies umfasst den „Bebauungsplan XXIV – Sondergebiet Bodelschwinghstraße“, bestehend aus Planteil, textlichen Festsetzungen, Begründung und Umweltbericht und die „Änderung des Flächennutzungsplans Tektur 11 – Sondergebiet Bodelschwinghstraße“ bestehend aus Planteil und Begründung, jeweils in der Fassung vom 07.01.2016. Zudem müssen auch eine Baugrunderkundung (Bodengutachten), ein Gutachten zum Rückbau der Gleisanlage, eine Spezielle Artenschutzrechtliche Prüfung mit Aussagen zum Artenschutz und zum Vorkommen bedrohter Tier- und Pflanzenarten, ein Bericht zur Fledermauserfassung, ein Gutachten zur Bemessung des Regenrückhalteraums der Oberflächenniederschläge, eine Schalltechnische Verträglichkeitsuntersuchung mit Aussagen zum Schallimmissionsschutz insbesondere an den nächstgelegenen Immissionsorten der umliegenden Wohnbebauung, eine verkehrstechnische Untersuchung mit Aussagen zur Einbindung ins Straßennetz und zur Leistungsfähigkeit der betroffenen Kreuzung, sowie die Detailplanung zur Kreuzungsumgestaltung zum Kreisverkehrsplatz mit ausgelegt werden. Außerdem werden noch folgende umweltbezogenen Stellungnahmen, die während der frühzeitigen Beteiligung abgegeben wurden, mit ausgelegt: Vom Wasserwirtschaftsamt zur Behandlung des Niederschlagswassers, von der Unteren Naturschutzbehörde zu Art und Umfang der Ausgleichs- und Ersatzmaßnahmen und zum Ergebnis der saP und von der Unteren Immissionsschutzbehörde zum Ergebnis der Schallimmissionsschutztechnischen Untersuchung, insbesondere den Immissionsorten und der LKW-Warenanlieferung.",
+          "Im Rahmen des vorhabenbezogenen Bebauungsplanverfahrens ist mit dem Vorhabenträger ein Durchführungsvertrag nach beiliegendem Muster abzuschließen. Folgende Eckpunkte werden vereinbart:",
+          "– Gegenstand des Vorhabens ist die Errichtung von zwei Lebensmitteleinzelhandelsbetrieben als großflächiger Einzelhandel.",
+          "– Der Vorhabenträger verpflichtet sich, das Vorhaben und die notwendige Erschließung sowie die ökologischen Ausgleichsmaßnahmen auf eigene Kosten innerhalb eines Zeitraums von 24 Monaten nach Bestandskraft der Baugenehmigung herzustellen.",
+          "– Der Edeka-Markt Widmannstraße 13 wird innerhalb eines Zeitraums von spätestens vier Wochen nach Ablauf der Eröffnung des E-Centers geschlossen.",
+          "– Der Vorhabenträger ist verpflichtet für die Dauer eines Zeitraums von mindestens acht Jahren einen Lieferservice (dreimal wöchentlich) für das Kernstadtgebiet anzubieten.",
+          "– Der Vorhabenträger ist verpflichtet auf eigene Kosten die Erschließung vorzunehmen. Insbesondere übernimmt der Vorhabenträger den Ausbau der ST 2419 (Anlegung eines Kreisverkehrs) nach Vorgabe der Straßenbaubehörde.",
+          "– Im Rahmen des ökologischen Ausgleichs ist vom Vorhabenträger eine Entschädigungszahlung an den Bayerischen Naturschutzfonds zu leisten.",
+          "– Der Vorhabenträger hat seine Leistungsfähigkeit durch Vorlage einer Patronatserklärung der Muttergesellschaft nachzuweisen.",
+          "– Der Vorhabenträger übernimmt die Kosten für die Vorbereitung und Durchführung des Bebauungsplanverfahrens.",
+          "– Der Vorhabenträger kann von diesem Vertrag zurücktreten, wenn der vorhabenbezogene Bebauungsplan nicht bis 31.12.2016 als Satzung beschlossen wurde."
+        ],
+        "costs": [],
+        "decision": [
+          "1. Die vorliegenden Entwürfe zur Änderung des Flächennutzungsplans Tektur 11 – Sondergebiet Bodelschwinghstraße und zur Aufstellung des Bebauungsplans XXIV – Sondergebiet Bodelschwinghstraße (jeweils Planungsstand 07.01.2016), sowie die genannten Gutachten werden gebilligt. Die Beteiligung der Öffentlichkeit und der Behörden und sonstigen Träger öffentlicher Belange, sowie der Nachbargemeinden, sind auf dieser Grundlage durchzuführen.",
+          "2. Dem vorliegenden Entwurf des Durchführungsvertrages (Stand 08.01.2016) wird zugestimmt. Die Verwaltung wird ermächtigt, den Vertrag abzuschließen und untergeordnete vertragliche Anpassungen, Änderungen und Ergänzungen vorzunehmen."
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "title": "Vollzug der §§ 10 und 14 des Ladenschlussgesetzes (LadSchlG) Erlass von Verordnungen die die Freigabe von zusätzlichen Ladenöffnungszeiten im Jahr 2016 regeln",
+      "reference": "VL-12/2016",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Gewerbeamt",
+        "background": [
+          "Auf Grund der Änderung der Ladenschlussverordnung vom 02.06.2003 wurde die Zuständigkeit zum Erlass der Verordnung nach § 10 LadSchlG auf die Gemeinden übertragen. Nachfolgende Waren können an insgesamt 40 Sonn- und Feiertagen verkauft werden: frische Früchte, alkoholfreie Getränke, Milch und Milcherzeugnisse i. S. d. § 4 Abs. 2 des Milch- und Fettgesetzes, Süßwaren, Tabakwaren, Blumen und Zeitungen, ferner Waren die für Rothenburg ob der Tauber kennzeichnend sind. Eine Offenhaltung ist auf diejenigen Verkaufsstellen beschränkt, in denen die genannten Waren im Verhältnis zum Gesamtumsatz in erheblichem Umfang geführt werden. Diese Waren müssen unter Berücksichtigung des Gesamtumsatzes den Charakter der Verkaufsstelle wesentlich mitbestimmen.",
+          "Mit dem Stadtmarketingverein Rothenburg o.d.T. wurde die Benennung der Tage abgestimmt. Dem Wunsch der örtlichen Evang. und Kath. Kirchen bezüglich späterer Öffnungszeiten an einigen besonderen Feiertagen wurde entsprochen.",
+          "Um allen Rothenburger Geschäften an jährlich 4 Sonn- und Feiertagen die Möglichkeit zu geben, zu öffnen, ist es erforderlich eine Verordnung nach § 14 Abs. 1 LadSchlG zu erlassen. Beansprucht wird diese Regelung an den Sonn- und Feiertagen der Stadtmosphäre, des Volksfestes, an Allerheiligen und am 1. Sonntag der Herbstmesse.",
+          "Nach Punkt 5 der Bekanntmachung des StMAS vom 10. November 2004 zu Rechtsverordnungen nach § 14 LadSchlG (Az. I2/3693/1/04) wurden mit Schreiben vom 12.11.2015 die örtlichen Evang. und Kath. Kirchen, die Industrie- und Handelskammer Nürnberg für Mittelfranken, die Handwerkskammer für Mittelfranken, der Handelsverband Bayern e.V. Bezirk Mittelfranken, die Vereinte Dienstleistungs-Gewerkschaft Bezirk Mittelfranken, der Deutsche Gewerkschaftsbund Region Mittelfranken, die Gewerkschaft Nahrung-Genuss-Gaststätten, das IHK-Gremium Rothenburg o.d.T. sowie das Landratsamt Ansbach angehört.",
+          "Der Deutsche Gewerkschaftsbund Region Mittelfranken hat mit Schreiben vom 20.11.2015 und die Vereinte Dienstleistungs-Gewerkschaft mit Schreiben vom 25.11.2015 Bedenken gegen den Termin am 01.05. (Stadtmosphäre) geäußert. Nach Rücksprache mit dem Stadtmarketing Rothenburg o.d.T. e.V. wurde dem 24.04.2016 anstelle des 01.05.2015 zugestimmt.",
+          "Das IHK-Gremium Rothenburg o.d.T. hat mit E-Mail vom 23.11.2015 anstelle des 06.11.2016 den 30.10.2016 vorgeschlagen. Nach Rücksprache mit dem Stadtmarketing Rothenburg o.d.T. e.V. wurde dem 30.10.2016 anstelle des 06.11.2016 zugestimmt.",
+          "Eine zweite Anhörung aller obengenannten zu beteiligenden Stellen erfolgte mit Schreiben vom 14.12.2015. Die Stellungnahmen liegen bei."
+        ],
+        "costs": [
+          "keine"
+        ],
+        "decision": [
+          "1. Die beiliegende Verordnung in Vollzug des § 10 des Ladenschlussgesetzes wird beschlossen.",
+          "2. Die beiliegende Verordnung in Vollzug des § 14 des Ladenschlussgesetzes wird beschlossen."
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Haushaltsberatung Teil 1",
+      "reference": "BV-1/2016",
+      "proposal": {
+        "kind": "Beratungsvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "1. Mündlicher Bericht",
+          "2. Beratungsfolge Haushaltsplanentwurf:",
+          "a) 1. Fortschreibung zum Haushaltsentwurf der Stadt vom 10.12.2015",
+          "b) Verwaltungshaushalt der Stadt (graue Seiten von S. 68 bis S. 284)",
+          "c) Bauhaushalt der Stadt (nur Verwaltungshaushalt rosa Seiten von S. 35 bis S. 46)"
+        ],
+        "costs": [],
+        "decision": []
+      }
+    },
+    {
+      "number": "5",
+      "title": "Städtebaufördermittel für die Sanierung des Anwesens Wenggasse 1",
+      "reference": "VL-20/2016",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Der Eigentümer des Anwesens Wenggasse 1 möchte das Anwesen umfassend Instandsetzen und umbauen. Das Anwesen ist in die Denkmalliste eingetragen und liegt im Sanierungsgebiet Altstadt.",
+          "Zu den Gesamtkosten in Höhe von 875.000 € beantragt der Eigentümer die Bewilligung eines Kostenerstattungsbetrags aus dem Städtebauförderprogramm in Höhe von 224.000 €.",
+          "Der höchstmögliche Kostenerstattungsbetrag wurde im Einvernehmen mit der Regierung von Mittelfranken auf rd. 213.000 € festgelegt. Es wird vorgeschlagen, hierzu, wie in der Vergangenheit, seitens der Stadt eine Kostenpauschale zu gewähren. Diese sollte auf 60% des höchstmöglichen Kostenerstattungsbetrages festgelegt werden."
+        ],
+        "costs": [
+          "Höchstmöglicher Kostenerstattungsbetrag 213.000 €. Davon 60% Kostenerstattungspauschale = ger. 127.000 €. Davon 60% Förderung = 76.200 € und 40% Anteil Stadt = 50.800 €. Aus dem HJ 2015 stehen noch Haushaltsausgabereste zur Verfügung. Im Haushaltsplanentwurf sind bei HhSt. 1.3650.9880 € 100.000 eingeplant."
+        ],
+        "decision": [
+          "Das Sanierungsvorhaben des Eigentümers des Anwesens Wenggasse 1 wird mit einer Kostenerstattungspauschale in Höhe von 127.000 € nach den Bestimmungen des BauGB/Städtebauförderprogramms gefördert.",
+          "Zur Finanzierung werden Städtebaufördermittel in Höhe von 60% der Kostenerstattungspauschale in Anspruch genommen. Mit dem Eigentümer ist eine Modernisierungsvereinbarung abzuschließen."
+        ]
+      }
+    },
+    {
+      "number": "6",
+      "title": "Beitritt zum Verband „Bürgermeister für den Frieden\"",
+      "reference": "VL-9/2016",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "I/1b Vorzimmer OB und ORR",
+        "background": [
+          "Die Initiative „Mayors for Peace“ setzt sich weltweit für die Abschaffung aller Atomwaffen ein. In Deutschland gibt es bisher 442 Mitglieder, weltweit sind es 6779 (Stand 1. August 2015). Präsident ist der Oberbürgermeister von Hiroshima, Herr Kazumi Matsui. Der Beitritt ist mit keinen finanziellen Verpflichtungen verbunden. Aus der Umgebung sind zum Beispiel die Stadt Ansbach, die Stadt Crailsheim, die Stadt Ellwangen, die Stadt Iphofen, die Stadt Kitzingen, die Stadt Schwäbisch Hall, aber auch die Städte München, Nürnberg und Würzburg Mitglied.",
+          "Weitergehende Informationen unter www.mayorsforpeace.de"
+        ],
+        "costs": [
+          "Keine"
+        ],
+        "decision": [
+          "Der Stadtrat beschließt den Beitritt zu der Initiative „Mayors for Peace“."
+        ]
+      }
+    },
+    {
+      "number": "7",
+      "title": "Teilnahme des RTS an der Germany Travel Show der DZT London",
+      "reference": "VL-407/2015",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Rothenburg Tourismus Service",
+        "background": [
+          "Die alljährliche Germany Travel Show der Deutschen Zentrale für Tourismus ist die wichtigste Verkaufsveranstaltung im B2B-Bereich für den britischen Markt. Organisiert von der Auslandszentrale der DZT in London richtet sich diese Messe gezielt an britische Reiseveranstalter und Journalisten.",
+          "Für Rothenburg ob der Tauber ist Großbritannien nach den Niederlanden der zweitstärkste Auslandsmarkt in Europa (ca. 11.000 ÜN im Jahr 2014, Tendenz steigend). Auch für die aufstrebenden südostasiatischen Märkte (Indonesien, Malaysia, Singapur) nimmt der britische Reiseveranstaltermarkt eine Schlüsselrolle ein. Daher erklären sich auch die überdurchschnittlichen Zuwachsraten seit 2013 von bis zu 20 % p.a. aus Großbritannien."
+        ],
+        "costs": [
+          "Kosten: 2.000 € (Teilnahmegebühr GTS; Flug und Übernachtung)"
+        ],
+        "decision": [
+          "Der Stadtrat beschließt die Teilnahme von Herrn Christöphler an der Germany Travel Show in London vom 10. – 13. Februar 2016."
+        ]
+      }
+    },
+    {
+      "number": "8",
+      "title": "Vergaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "8.1",
+      "title": "Hosp. Gebäude Spitalgasse 48, Rothenburg ob der Tauber; Umbau zum Schülerwohnheim - Zimmererarbeiten Innenbereich",
+      "reference": "VL-10/2016",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Verwaltung",
+        "background": [
+          "Vom Stadtbauamt wurden im Rahmen einer beschränkten Ausschreibung 11 Firmen zur Angebotsabgabe aufgefordert. An der Submission beteiligten sich 5 Firmen. Das Architekturbüro Grellmann Kriebel Teichmann, Würzburg, schlägt nach Wertung der eingereichten Angebote vor, der Fa. Denkmalbau GmbH Ettersburg, Ettersburg, den Auftrag auf der Grundlage des Angebotes vom 04.01.2016 zu erteilen. Nach Prüfung aller Kriterien schließt sich das Stadtbauamt dem Vergabevorschlag des Architekturbüros an."
+        ],
+        "costs": [
+          "Mittel stehen im Rahmen der Gesamtbaumaßnahme zur Verfügung.",
+          "Kostenschätzung: EUR 238.500,00; Auftragssumme: EUR 186.374,29; Minderkosten: EUR 52.125,71."
+        ],
+        "decision": [
+          "Der Auftrag für die Zimmererarbeiten Innenbereich beim Umbau des Hosp. Gebäudes Spitalgasse 48, Rothenburg ob der Tauber, zum Schülerwohnheim wird der Fa. Denkmalbau GmbH Ettersburg, Ettersburg, erteilt. Auftragsgrundlage ist das Angebot vom 04.01.2016; die Auftragssumme beträgt EUR 186.374,29."
+        ]
+      }
+    },
+    {
+      "number": "8.2",
+      "title": "Hosp. Gebäude Spitalgasse 48, Rothenburg ob der Tauber; Umbau zum Schülerwohnheim - Rohbauarbeiten",
+      "reference": "VL-11/2016",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung, Bauordnung",
+        "background": [
+          "Vom Stadtbauamt wurden im Rahmen einer beschränkten Ausschreibung 12 Firmen zur Angebotsabgabe aufgefordert. An der Submission beteiligten sich 7 Firmen. Das Architekturbüro Grellmann Kriebel Teichmann, Würzburg, schlägt nach Wertung der eingereichten Angebote vor, der Fa. Moll GmbH, Rothenburg ob der Tauber, den Auftrag auf der Grundlage des Angebotes vom 12.01.2016 zu erteilen. Nach Prüfung aller Kriterien schließt sich das Stadtbauamt dem Vergabevorschlag des Architekturbüros an."
+        ],
+        "costs": [
+          "Mittel stehen im Rahmen der Gesamtbaumaßnahme zur Verfügung.",
+          "Kostenschätzung: EUR 232.750,00; Auftragssumme: EUR 229.700,33; Minderkosten: EUR 3.049,67."
+        ],
+        "decision": [
+          "Der Auftrag für die Rohbauarbeiten beim Umbau des Hosp. Gebäudes Spitalgasse 48, Rothenburg ob der Tauber, zum Schülerwohnheim wird der Fa. Moll GmbH, Rothenburg ob der Tauber, erteilt. Auftragsgrundlage ist das Angebot vom 12.01.2016; die Auftragssumme beträgt EUR 236.804,47 ./. 3 % Nachlass ohne Bedingung."
+        ]
+      }
+    },
+    {
+      "number": "9",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "10",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

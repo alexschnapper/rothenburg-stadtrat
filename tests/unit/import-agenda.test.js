@@ -371,6 +371,16 @@ describe("Import der Tagesordnung", () => {
     });
   });
 
+  test("trennt Striche ohne Abstand als Listenpunkte", () => {
+    const lines = page("Es gelten:", "-Erwachsene 5 €", "-Kinder 3 €");
+
+    expect(toParagraphs(lines)).toEqual([
+      "Es gelten:",
+      "– Erwachsene 5 €",
+      "– Kinder 3 €"
+    ]);
+  });
+
   test("setzt getrennte Titel ohne Vorlage zusammen", () => {
     expect(parseAgenda([cover], SOURCE).items[1].title).toBe(
       "Neukalkulation der Friedhofsgebühren"
