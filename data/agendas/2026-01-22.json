@@ -1,0 +1,51 @@
+{
+  "meeting": {
+    "committee": "council",
+    "date": "2026-01-22",
+    "time": "19:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2026-01-15",
+  "sourceUrl": "https://ratsinfo.rothenburg.de/tops/?__=UGhVM0hpd2NXNFdFcExjZbDATflFJK_tjbd2kQcZCCY",
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 08.12.2025",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Haushaltsberatung Teil 1",
+      "reference": "BV-1/2026",
+      "proposal": {
+        "kind": "Beratungsvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Die Haushaltsplanentwürfe 2026 (einschließlich der Anlagen) der Stadt und der von der Stadt verwalteten Stiftungen wurden den Stadträtinnen und Stadträten mit Stand Dezember 2025 sowohl in Papierform – soweit dies gewünscht war – als auch digital im SD-Net zur Verfügung gestellt.",
+          "Es folgt heute die 1. Beratung:",
+          "1. Mündlicher Bericht",
+          "2. Beratungsfolge Haushaltsplanentwurf:",
+          "a) 1. Fortschreibung zum Haushaltsentwurf der Stadt.",
+          "b) Verwaltungshaushalt der Stadt (S. 79 bis 338 des AKDB-Entwurfs).",
+          "c) Bauhaushalt der Stadt (nur Verwaltungshaushalt rosa Seiten von S. 34 bis 46).",
+          "Es werden wie in den vergangenen Jahren nicht mehr die Seiten des Haushaltsplanentwurfes einzeln aufgerufen, sondern nur der jeweilige Einzelplan. Dann werden von der Verwaltung die schriftlich gestellten Anfragen der Stadtratsfraktionen beantwortet. Den Mitgliedern des Stadtrates bleibt es unbenommen, weitere mündliche Anfragen in der Sitzung zu stellen."
+        ],
+        "costs": [],
+        "decision": []
+      }
+    },
+    {
+      "number": "3",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "4",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

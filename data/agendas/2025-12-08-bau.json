@@ -1,0 +1,56 @@
+{
+  "meeting": {
+    "committee": "bau",
+    "date": "2025-12-08",
+    "time": "18:30",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2025-12-01",
+  "sourceUrl": "https://ratsinfo.rothenburg.de/tops/?__=UGhVM0hpd2NXNFdFcExjZaaHDhFVS0zFnD4q-di57D0",
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 17.11.2025",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Bauausschuss",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2.1",
+      "title": "Open-Air-Konzerte mit \"Simply Tina - Tina Turner Tribute Show\" vom 24.07.-26.07.2026 auf dem Rothenburger Marktplatz",
+      "reference": "VL-283/2025",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Straßenverkehrsamt / Verkehrs überwachung",
+        "background": [
+          "Der Veranstalter „ArtCon Kulturereignisse und Events“, Herr Herbert Löw, Sommerhausen plant vom 24.07. – 26.07.2026 auf dem Rothenburger Marktplatz ein Open-Air mit einer Operninszenierung „Die Zauberflöte“ am 24.07.2026 und der „Simply Tina – Tina Turner Tribute Show“ am 25.07. und 26.07.2026.",
+          "Die erwartete Teilnehmerzahl wurde mit jeweils 924 und Reihenbestuhlung angegeben. Der Einlass soll am 24.07. und 25.07.2026 ab 19:00 Uhr stattfinden, Veranstaltungsbeginn ist um 20:30 Uhr und das Ende um 22:30 Uhr vorgesehen. Am 26.07.2026 wird der Einlass bereits ab 18:00 Uhr sein, Veranstaltungsbeginn um 19:30 Uhr und das Veranstaltungsende wird auf 22:00 Uhr festgelegt. Ein Sicherheitsdienst ist obligatorisch.",
+          "Der Veranstalter hat in den letzten Jahren bereits Open-Air-Konzerte auf dem Rothenburger Marktplatz organisiert. Die Resonanz der Besucher, der Anwohner und der anliegenden Betriebe war positiv. Beanstandungen seitens der Polizei, des Sanitätsdienstes, der Feuerwehr oder auch des Ordnungsamtes gab es nicht."
+        ],
+        "costs": [
+          "Einnahmen aus Sondernutzungsgebühren"
+        ],
+        "decision": [
+          "Der Marktplatz wird für das Open-Air vom 24.07. – 26.07.2026 zur Verfügung gestellt. Das Veranstaltungsende wird am 24.07. und 25.07.2026 auf 22:30 Uhr und am 26.07.2026 auf 22:00 Uhr festgesetzt."
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "4",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

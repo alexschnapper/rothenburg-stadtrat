@@ -1027,7 +1027,8 @@ dl div[hidden] {
   margin: 16px 0;
 }
 
-.archive-tab {
+.archive-tab,
+.archive-chip {
   min-height: 44px;
   padding: 8px 18px;
   font: inherit;
@@ -1038,11 +1039,13 @@ dl div[hidden] {
   border-radius: 999px;
 }
 
-.archive-tab:hover {
+.archive-tab:hover,
+.archive-chip:hover {
   background: var(--paper);
 }
 
-.archive-tab[aria-selected="true"] {
+.archive-tab[aria-selected="true"],
+.archive-chip[aria-pressed="true"] {
   color: var(--surface);
   background: var(--ink);
   border-color: var(--ink);
@@ -1057,21 +1060,34 @@ dl div[hidden] {
   font-size: 0.875rem;
 }
 
+/* Eckiger als die Jahre darunter: Hier lassen sich mehrere verbinden. */
+.archive-chip {
+  padding: 8px 14px;
+  border-radius: 10px;
+}
+
+/* Der Haken zeigt die Auswahl auch ohne Farbe. */
+.archive-chip[aria-pressed="true"]::before {
+  content: "✓ " / "";
+}
+
 .archive-filter {
   display: flex;
   flex-wrap: wrap;
-  gap: 4px 12px;
-  align-items: center;
-  font-weight: 750;
-}
-
-.archive .archive-filter {
+  gap: 8px;
   margin-top: 16px;
 }
 
+.archive .archive-status {
+  margin: 8px 0 0;
+}
+
+.archive .archive-status:empty {
+  display: none;
+}
+
 .search-field input,
-.search-field select,
-.archive-filter select {
+.search-field select {
   max-width: 100%;
   min-height: 44px;
   padding: 8px 12px;
@@ -1089,7 +1105,7 @@ dl div[hidden] {
 .search-clear:focus-visible,
 .search-status:focus-visible,
 .search-result a:focus-visible,
-.archive-filter select:focus-visible {
+.archive-chip:focus-visible {
   outline: 3px solid var(--focus);
   outline-offset: 2px;
 }
@@ -1806,6 +1822,12 @@ code {
 
   .agenda-part {
     margin-left: 0;
+  }
+
+  /* So passen zwei Gremien nebeneinander. */
+  .archive-chip {
+    padding: 8px 9px;
+    font-size: 0.9375rem;
   }
 
   .agenda .agenda-source {

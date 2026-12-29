@@ -57,7 +57,12 @@ async function open(
       }
     })
   );
-  await page.goto("/sitzungen.html");
+  // Vergangene Tagesordnungen erscheinen nur auf Wunsch.
+  await page.goto(
+    now < "2027-01-28T23"
+      ? "/sitzungen.html"
+      : "/sitzungen.html?sitzung=2027-01-28"
+  );
   await expect(page.locator("#agenda")).toBeVisible();
 }
 
@@ -127,7 +132,7 @@ test.describe("Tagesordnung", () => {
     await page.route("**/data/agendas/*.json", (route) =>
       route.fulfill({ status: 500 })
     );
-    await page.goto("/sitzungen.html");
+    await page.goto("/sitzungen.html?sitzung=2026-11-26");
 
     await expect(page.locator("#agendaEmpty")).toBeVisible();
     await expect(page.locator("#agenda")).toBeHidden();

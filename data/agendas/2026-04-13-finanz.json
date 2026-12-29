@@ -1,0 +1,93 @@
+{
+  "meeting": {
+    "committee": "finanz",
+    "date": "2026-04-13",
+    "time": "18:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2026-04-07",
+  "sourceUrl": "https://ratsinfo.rothenburg.de/tops/?__=UGhVM0hpd2NXNFdFcExjZfxDicvsGFx7s7AJPt34qGQ",
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 13.10.2025",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Zuschussantrag Evang.-Luth. Kirchengemeinde Rothenburg Heilig Geist",
+      "reference": "VL-302/2025",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Im Januar 2025 stellte die Evang.-Luth. Kirchengemeinde Rothenburg Heilig Geist den Antrag die voraussichtlichen Reparaturkosten des Kanales der Kindertagesstätte Rappelkiste in Höhe von 5.959,66 € zu übernehmen. Zum damaligen Zeitpunkt konnte keine Entscheidung getroffen werden, da es sich nur um eine Kostenschätzung handelte.",
+          "Zwischenzeitlich wurde die Maßnahme durchgeführt. Mit E-Mail vom 26.11.2025 wurde die Rechnung mit nunmehr 5.940,06 € eingereicht und um abschließende Bearbeitung gebeten.",
+          "In der Vergangenheit wurden solchen Maßnahmen mit einem Zuschuss i.H.v. 10% bis 25% der Kosten bewilligt. Die Verwaltung schlägt daher vor, auch den vorliegenden Antrag mit 10% der Kosten von 594,01 € zu unterstützen."
+        ],
+        "costs": [
+          "Ausgaben von 594,01 €; Haushaltsmittel stehen im Verwaltungshaushalt unter 0.4641.7064 zur Verfügung"
+        ],
+        "decision": [
+          "Zu den Kosten für die Kanalreparatur des Kindergartens „Rappelkiste“ wird der Evang.-Luth. Kirchengemeinde Heilig Geist ein städtischer Zuschuss in Höhe von 594,01 € gewährt."
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "title": "Trade- und Presseveranstaltung USA",
+      "reference": "VL-83/2026",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Rothenburg Tourismus Service",
+        "background": [
+          "Ein Vertreter des Rothenburg Tourismus Service soll an der Trade- und Presseveranstaltung (Destination Germany 2026, Roadshow & Marketplace) der Deutschen Zentrale für Tourismus in Chicago (Illinois), Atlanta (Georgia) und Dallas (Texas), USA vom 13.-17.09.2026 teilnehmen (Reisezeitraum 12. – 21.09.2026). Am 19. und 20. September erfolgen zudem Termine mit Sheri Capehart und Prof. Bradley Bell in Arlington/Texas, Sister City von Rothenburg ob der Tauber. Der US-Markt war 2025 der stärkste internationale Quellmarkt für Rothenburg ob der Tauber. Mithilfe des Trade- und Presseevents in drei amerikanischen Städten soll die Präsenz Rothenburgs in den US-Medien und die Beziehung zur Reiseindustrie gestärkt werden.",
+          "Für Rothenburg ob der Tauber sind die USA der stärkste Auslandsmarkt (48.740 ÜN im Jahr 2025). Entscheidend ist auch die durchschnittliche Wertschöpfung am einzelnen Gast: US-Amerikaner in Rothenburg geben unseren Erkenntnissen nach mindestens 83 % mehr aus als ein deutscher Gast.",
+          "Gerade für die Bayerische Landesausstellung 2028 werden die USA ein wichtiger Quellmarkt sein."
+        ],
+        "costs": [
+          "Die Kosten belaufen sich auf 6.050 € für die Teilnahme an den Veranstaltungen, zusätzlich ca. 5.000 € für Flüge und Übernachtungen. Gesamtkosten ca. 11.050 €"
+        ],
+        "decision": [
+          "Der Ausschuss für Finanz-, Wirtschafts-, Personalangelegenheiten und soziale Angelegenheiten beschließt die Teilnahme des Rothenburg Tourismus Service an der Trade- und Presseveranstaltung USA der Deutschen Zentrale für Tourismus."
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Genehmigung der Dienstreisen anlässlich der Städtepartnerschaftsjubiläen in Athis-Mons und Uchiko im Mai 2026",
+      "reference": "VL-91/2026",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Rothenburg Tourismus Service",
+        "background": [
+          "In 2026 werden in Rothenburg gleich zwei Jubiläen der Städtepartnerschaften begangen:",
+          "50 Jahre Städtepartnerschaft mit Athis-Mons und 15 Jahre Städtepartnerschaft mit Uchiko. Anlässlich dieser Jubiläen soll die Mitarbeiterin des Rothenburg Tourismus Service, Frau Tatjana Kößer, zuständig für die Städtepartnerschaften, die Reisen begleiten.",
+          "Die erste Dienstreise ist zum Jubiläum nach Athis-Mons geplant, vom 08.05. bis 11.05.2026, zusammen mit dem Städtepartnerschaftsverein und dem Oberbürgermeister.",
+          "Die zweite Dienstreise ist als Betreuung für die Schülerreise nach Uchiko und Tokyo vom 26.05. bis 06.06.2026 geplant, zusammen mit einer weiteren Betreuerin aus dem Reichsstadtgymnasium. Dies ist die erste Schülerreise nach Japan seit 2016."
+        ],
+        "costs": [
+          "Dienstreise Athis-Mons: € 330,-",
+          "Dienstreise Uchiko: € 3660,-",
+          "Für die Dienstreisen sind Mittel im Haushalt hinterlegt."
+        ],
+        "decision": [
+          "Den zwei Dienstreisen von Frau Kößer im Rahmen der Städtepartnerschaften wird zugestimmt."
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "6",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

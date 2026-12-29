@@ -1,0 +1,430 @@
+{
+  "meeting": {
+    "committee": "council",
+    "date": "2025-02-27",
+    "time": "19:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2025-02-20",
+  "sourceUrl": "https://ratsinfo.rothenburg.de/tops/?__=UGhVM0hpd2NXNFdFcExjZY4zTYB1yRp0Rr4-eBERxOQ",
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 13.02.2025",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Haushaltsverabschiedung 2025",
+      "reference": "VL-5/2025",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Die Haushaltsplanentwürfe samt Anlagen der Stadt Rothenburg ob der Tauber, der Hospitalstiftung z.Hl. Geist und der weiteren von der Stadt verwalteten rechtsfähigen Stiftungen für das Jahr 2025 wurden in den Sitzungen am 16. Januar und 13. Februar 2025 vom Stadtrat beraten. Änderungen, die sich im Rahmen der Beratungen ergeben haben bzw. beschlossen wurden, sind in den nunmehr zu beschließenden endgültigen Haushaltsplan nebst Anlagen eingearbeitet.",
+          "Nachfolgend die Haushaltssatzungen der Stadt Rothenburg ob der Tauber, der Hospitalstiftung z.Hl. Geist und der weiteren rechtsfähigen Stiftungen für das Haushaltsjahr 2025:",
+          "Die Festlegung der Hebesätze für die Grundsteuer ist nicht mehr notwendig, da diese auf Grund der Reform in einer eigenen Satzung festgelegt werden mussten (siehe VL-207 2024).",
+          "1. Haushaltssatzung der Stadt Rothenburg ob der Tauber",
+          "Der Stadtrat erlässt folgende Haushaltssatzung der Stadt Rothenburg ob der Tauber für das Haushaltsjahr 2025:",
+          "Haushaltssatzung der Stadt Rothenburg ob der Tauber (Landkreis Ansbach) für das Haushaltsjahr 2025",
+          "Auf Grund der Art. 63 ff. der Gemeindeordnung für den Freistaat Bayern (GO) erlässt die Stadt Rothenburg ob der Tauber folgende Haushaltssatzung:",
+          "§ 1",
+          "Der als Anlage beigefügte Haushaltsplan für das Haushaltsjahr 2025 wird hiermit festgesetzt; er schließt im Verwaltungshaushalt in den Einnahmen und Ausgaben mit 43.930.510 EUR",
+          "und im Vermögenshaushalt in den Einnahmen und Ausgaben mit 14.898.899 EUR",
+          "ab.",
+          "§ 2",
+          "Eine Kreditaufnahme für Investitionen und Investitionsförderungsmaßnahmen wird nicht festgesetzt.",
+          "§ 3",
+          "Verpflichtungsermächtigungen im Vermögenshaushalt werden in Höhe von 8.650.000 € festgesetzt.",
+          "§ 4",
+          "Die Steuersätze (Hebesätze) für nachstehende Gemeindesteuern werden wie folgt festgesetzt:",
+          "Gewerbesteuer 380 v.H.",
+          "§ 5",
+          "Der Höchstbetrag der Kassenkredite zur rechtzeitigen Leistung von Ausgaben nach dem Haushaltsplan wird auf 1.000.000 EUR festgesetzt.",
+          "§ 6",
+          "Diese Haushaltssatzung tritt am 01. Januar 2025 in Kraft.",
+          "Rothenburg ob der Tauber,",
+          "Stadt Rothenburg ob der Tauber",
+          "Dr. Naser",
+          "Oberbürgermeister",
+          "2. Finanzplan der Stadt Rothenburg ob der Tauber (Art. 70 GO, § 24 KommHV)",
+          "Der Finanzplan der Stadt Rothenburg ob der Tauber und der diesem zu Grunde liegende Investitionsplan für die Jahre 2024 bis 2028 werden mit folgenden Abschlusssummen genehmigt:",
+          "2024 15.889.409 EUR",
+          "2025 14.898.899 EUR",
+          "2026 24.969.527 EUR",
+          "2027 16.524.076 EUR",
+          "2028 7.426.718 EUR.",
+          "3. Haushaltssatzung der Hospitalstiftung z.Hl. Geist Rothenburg ob der Tauber und der weiteren von der Stadt verwalteten rechtsfähigen Stiftungen:",
+          "Haushaltssatzung für die von der Stadt Rothenburg ob der Tauber verwalteten rechtsfähigen Stiftungen für das Haushaltsjahr 2025",
+          "Auf Grund des Art. 20 Abs. 3 des Bayer. Stiftungsgesetzes (BayStG) in Verbindung mit Art. 63 ff. der Bayer. Gemeindeordnung (GO) erlässt die Stadt Rothenburg ob der Tauber folgende Haushaltssatzung:",
+          "§ 1",
+          "Die als Anlage beigefügten Haushaltspläne für das Haushaltsjahr 2025 werden hiermit festgesetzt; sie schließen",
+          "in den Einnahmen und Ausgaben",
+          "im Verwaltungshaushalt für die Hospitalstiftung zum Hl. Geist 1.033.177 EUR Allgemeine Unterrichtsstiftung 820 EUR Allgemeine Wohlfahrtsstiftung 1.200 EUR Dorndorff- und von Winterbachstiftung 8.600 EUR",
+          "und im Vermögenshaushalt für die Hospitalstiftung zum Hl. Geist 663.250 EUR Allgemeine Unterrichtsstiftung 240 EUR Allgemeine Wohlfahrtsstiftung 370 EUR Dorndorff- und von Winterbachstiftung 2.480 EUR.",
+          "§ 2",
+          "Kreditaufnahmen für Investitionen und Investitionsförderungsmaßnahmen werden nicht festgesetzt.",
+          "§ 3",
+          "Verpflichtungsermächtigungen im Vermögenshaushalt werden nicht festgesetzt.",
+          "§ 4",
+          "Der Höchstbetrag der Kassenkredite zur rechtzeitigen Leistung von Ausgaben nach dem Haushaltsplan der Hospitalstiftung zum Hl. Geist wird auf 75.000 EUR festgesetzt.",
+          "§ 5",
+          "Für den Vollzug der Haushaltspläne der Stiftungen gelten die Geschäftsordnung des Stadtrates und die Vollzugsvorschriften zum Haushalt der Stadt Rothenburg ob der Tauber sinngemäß.",
+          "§ 6",
+          "Diese Haushaltssatzung tritt am 01. Januar 2025 in Kraft.",
+          "Rothenburg ob der Tauber,",
+          "Stadt Rothenburg ob der Tauber",
+          "Dr. Naser",
+          "Oberbürgermeister",
+          "4. Finanzplan der Hospitalstiftung zum Hl. Geist Rothenburg ob der Tauber (Art. 70 GO, § 24 KommHV)",
+          "Der Finanzplan der Hospitalstiftung und der diesem zu Grunde liegende Investitionsplan für die Jahre 2024 bis 2028 werden mit folgenden Abschlusssummen genehmigt:",
+          "2024 361.646 EUR",
+          "2025 663.250 EUR",
+          "2026 2.000.000 EUR",
+          "2027 465.412 EUR",
+          "2028 414.405 EUR."
+        ],
+        "costs": [
+          "Entfällt."
+        ],
+        "decision": [
+          "Zu 1: Der Stadtrat stimmt der Haushaltssatzung, dem Haushaltsplan und den Haushaltsvollzugsvorschriften der Stadt Rothenburg ob der Tauber für das Haushaltsjahr 2025 zu.",
+          "Zu 2: Der Stadtrat stimmt dem Finanz- und Investitionsplan der Stadt Rothenburg ob der Tauber für die Finanzplanungsjahre 2024 bis 2028 zu.",
+          "Zu 3: Der Stadtrat stimmt der Haushaltssatzung und den Haushaltsplänen für die Hospitalstiftung zum Hl. Geist Rothenburg ob der Tauber und der übrigen von der Stadt Rothenburg ob der Tauber verwalteten rechtsfähigen Stiftungen für das Haushaltsjahr 2025 zu.",
+          "Zu 4: Der Stadtrat stimmt dem Finanz- und Investitionsplan der Hospitalstiftung zum Hl. Geist Rothenburg ob der Tauber für die Finanzplanungsjahre 2024 bis 2028 zu."
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "title": "Bericht über Ausschüttung von Stiftungsmitteln der Dorndorff- und von Winterbachstiftung 2024",
+      "reference": "MI-7/2025",
+      "proposal": {
+        "kind": "Mitteilungsvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "In der Stadtratssitzung vom 22.09.2022 wurden interne Zuschussrichtlinien für die Ausschüttung der Dorndorff- und von Winterbachstiftung beschlossen. Über die Ausschüttungen soll einmal im Jahr im Stadtrat berichtet werden.",
+          "Im Jahr 2024 wurden folgende Ausschüttungen vorgenommen:",
+          "– Reichsstadt-Gymnasium, Zuschuss Schüleraustausch Athis-Mons: 3.735,00 €",
+          "– Mittelschule Rbg., Zuschuss Seminar Bewerbungstraining 8. Klasse: 2.970,00 €",
+          "– Montessori-Förderkreis, Zuschuss Schullandheim 5. + 6. Klasse: 2.200,00 €",
+          "– Montessori-Förderkreis, Zuschuss Schullandheim 7. + 8. Klasse: 2.000,00 €",
+          "– Reichsstadt-Gymnasium, Zuschuss Schüleraustausch Fermo/Italien: 1.375,00 €",
+          "– Evangelisches Jugendwerk, Zuschuss KonfiCamp: 2.080,00 €",
+          "– Mittelschule Rothenburg, Zuschuss Schülerbeförderung besond. Fälle: 3.630,00 €",
+          "Nicht bezuschusst wurden drei Anträge des Montessori-Förderkreises zur Förderung von Studien- bzw. Abschlussfahrten der 7. bis 10. Jahrgangsstufe. Die Anträge mussten abgelehnt werden, da sie nicht den Zuschussrichtlinien bzw. der Stiftungssatzung entsprachen."
+        ],
+        "costs": [
+          "Ausschüttungen in Höhe von 17.990,00 €, entsprechende Mittel waren in der Verwendungsrücklage der Stiftung bzw. durch Erwirtschaftung von Stiftungserträgen vorhanden."
+        ],
+        "decision": []
+      }
+    },
+    {
+      "number": "4",
+      "title": "Erschließung Baugebiet \"Am Himmelweiher\", Rothenburg ob der Tauber – Beauftragung der weiteren Leistungsphasen 5 - 9",
+      "reference": "VL-33/2025",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Tiefbau Technik",
+        "background": [
+          "Das Büro Planungsschmiede Braun, Würzburg, wurde nach Durchführung eines VgV-Verfahrens mit der Objektplanung für die Ingenieurbauwerke und für die Verkehrsanlagen beauftragt. Im Ingenieurvertrag vom 09.04.2020 / 15.04.2020 ist eine stufenweise Beauftragung vorgesehen. D. h., dass zunächst nach HOAI die Leistungsphasen 1 - 4 (Grundlagenermittlung bis einschließlich Genehmigungsplanung) beauftragt sind. Diese Leistungen sind zwischenzeitlich nahezu abgeschlossen.",
+          "Zur Fortführung der Planung, Vorbereitung und Mitwirkung bei der Vergabe und Bauüberwachung sind die weiteren Leistungsphasen 5 - 9 (Ausführungsplanung bis einschließlich Objektbetreuung) gemäß HOAI zu beauftragen. Die Einzelheiten sind im bestehenden Ingenieurvertrag bereits geregelt.",
+          "Nach dem derzeit noch aktuellen Kostenstand vom 10.10.2024 betragen die anrechenbaren Kosten (Nettokosten) bei den Ingenieurbauwerken 2.809.765,00 € und bei den Verkehrsanlagen 5.265.100,00 €. Auf Grundlage dieser Kosten ergibt sich eine Honorarsumme für alle Leistungsphasen einschließlich der örtlichen Bauüberwachung von 495.000,00 € brutto."
+        ],
+        "costs": [
+          "Mittel stehen bei den HHSt.",
+          "1.6340.9590 – Baugebiet Am Himmelweiher Planung",
+          "1.7070.9590 – Baugebiet Am Himmelweiher Hauptkanal Planung und 1.7040.9591 – Hausanschlüsse Planung zur Verfügung bzw. sind in der Finanzplanung nach dem voraussichtlichen Bedarf vorgesehen."
+        ],
+        "decision": [
+          "Der Auftrag für die Leistungsphasen 5 - 9 der Ingenieurleistungen für die Objektplanung der Ingenieurbauwerke und der Verkehrsanlagen des Baugebietes „Am Himmelweiher“ wird dem Ingenieurbüro Planungsschmiede Braun, Würzburg, erteilt. Auftragsgrundlage ist der Ingenieurvertrag vom 09.04.2020 / 15.04.2020; die Honorarsumme beträgt 495.000,00 € brutto."
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "title": "Errichtung eines Mehrgenerationen-Bewegungsparcours",
+      "reference": "VL-2/2025",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Technik",
+        "background": [
+          "Im Jahr 2022 hat der Gemeinschaftsbeirat der Stadt Rothenburg einen generationenübergreifenden Fitness- und Bewegungsparcours im Stadtgebiet Rothenburg angeregt. Aus Mitteln des Gemeinschaftsbeirates wurden bereits zwei Geräte inkl. Fallschutz und Übungstafeln beschafft. In der Sitzung des Bauausschusses am 19.09.2022 (siehe VL-187/2022) wurde als Standort die Grünfläche neben dem Parkplatz P 5 am Bezoldweg genehmigt.",
+          "Zwischenzeitlich wurden verschiedene weitere Standorte im Stadtgebiet auf die technische Umsetzbarkeit inkl. der Erweiterungsmöglichkeiten vom Stadtbauamt überprüft und mehrmals beraten. In der Sitzung des Bauausschusses am 15.07.2024 (siehe VL-180/2024) konnte man sich auch nicht auf einen Standort einigen und der Tagesordnungspunkt wurde einstimmig vertagt.",
+          "Der genehmigte Standort neben dem Parkplatz P5 am Bezoldweg hat weiterhin Bestand. Der Gemeinschaftsbeirat hat inzwischen diesem Standort zugestimmt. Eine Kostenschätzung für die Errichtung eines Fitness- u. Bewegungsparcours wurde dazu erarbeitet.",
+          "Zunächst sollen die zwei vorhandenen Geräte aufgebaut werden. Ergänzend dazu werden zwei Ruhebänke aufgestellt und das ganze Areal mit einer Hecke umfasst.",
+          "In den kommenden Jahren könnte der Fitness- u. Bewegungsparcours um weitere Geräte und/oder einen Trinkbrunnen erweitert werden."
+        ],
+        "costs": [
+          "Die Gesamtkosten für diese Ausstattung werden etwa EUR 30.000,00 betragen.",
+          "Für die Errichtung und Ausgestaltung der Grünfläche werden EUR 16.000,00 benötigt. Aus den Mitteln des Gemeinschaftsbeirates wurden bisher für ca. EUR 14.000,00 zwei Fitnessgeräte inkl. Fallschutz und Übungsschildern beschafft.",
+          "Die Haushaltsmittel für die Errichtung wurden bisher nicht in den Haushalt 2025 eingeplant."
+        ],
+        "decision": [
+          "Der Fitness- und Bewegungsparcours wird auf der Grünfläche neben dem Parkplatz P 5 Bezoldweg mit zwei Fitnessgeräten, zwei Ruhebänken und einer Hecke errichtet."
+        ]
+      }
+    },
+    {
+      "number": "6",
+      "title": "10. und 11. Änderung der Verordnung über den Naturpark Frankenhöhe – Beteiligung der Stadt am Verfahren",
+      "reference": "VL-26/2025",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Anlass 10. Änderung",
+          "Die Gemeinde Steinsfeld beantragt die Herausnahme und zugleich Hereinnahme bestimmter Flächen im Geltungsbereich der Verordnung über den „Naturpark Frankenhöhe“ im Verhältnis 1 : 1, mit dem Ziel der Entwicklung von Gewerbeflächen zwischen der Ortschaft Endsee und der Bundesautobahn 7, im Rahmen einer Bauleitplanung.",
+          "Betroffen ist eine Herausnahmefläche von ca. 13,27 ha aus dem Naturpark Frankenhöhe, zwischen der Ortschaft Endsee und der Bundesautobahn 7. Die Hereinnahmeflächen befinden sich in den Gemeinden Steinsfeld und Adelshofen, in den Gemarkungen Steinsfeld, Endsee, Hartershofen und Neustett.",
+          "Anlass 11. Änderung",
+          "Die Gemeinde Neusitz beantragt die Herausnahme und zugleich Hereinnahme bestimmter Flächen im Geltungsbereich der Verordnung über den „Naturpark Frankenhöhe“ im Verhältnis",
+          "1 : 1, mit dem Ziel der Entwicklung von Wohnbaufläche südöstlich der Ortschaft Neusitz, im Rahmen einer Bauleitplanung.",
+          "Betroffen ist eine Herausnahmefläche von ca. 1,34 ha aus dem Naturpark Frankenhöhe, südöstlich von Neusitz. Die Hereinnahmefläche befindet sich in der Gemarkung Neusitz, südlich der Ortschaft Wachsenberg.",
+          "Der Landkreis Ansbach beabsichtigt daher die Verordnung über den Naturpark Frankenhöhe vom 6. Dezember 1988 entsprechend zu ändern.",
+          "Die Stadt Rothenburg ob der Tauber wird hierzu an den Verfahren beteiligt. Zusätzlich werden die Verordnungsentwürfe für die Dauer eines Monats öffentlich bei der Stadt Rothenburg ob der Tauber im Auftrag des Landkreises Ansbach ausgelegt. Bei der Stadt können dann Bedenken und Anregungen hierzu vorgebracht werden"
+        ],
+        "costs": [],
+        "decision": [
+          "Der Stadtrat nimmt von der 10. und 11. Änderung der Verordnung über den Naturpark Frankenhöhe Kenntnis.",
+          "Seitens der Stadt Rothenburg ob der Tauber werden keine Bedenken bzw. Anregungen hierzu vorgetragen."
+        ]
+      }
+    },
+    {
+      "number": "7",
+      "title": "Aktuelle Situation Asylsuchende in Rothenburg",
+      "reference": "MI-5/2025",
+      "proposal": {
+        "kind": "Mitteilungsvorlage",
+        "department": "Amt für soziale Angelegenheiten",
+        "background": [
+          "In Rothenburg leben aktuell (Stand Januar 2025) 41 Personen im Asylverfahren aus den folgenden Ländern: Afghanistan, Äthiopien, Belarus, Benin, Palästina, Syrien, Tadschikistan und der Türkei, außerdem hat der Landkreis 81 Ukrainerinnen und Ukrainer in angemieteten Unterkünften des Landratsamts untergebracht.",
+          "Weitere 100-120 Personen aus der Ukraine haben private Mietverträge geschlossen und erscheinen in diesen Zahlen nicht. Dabei handelt es sich um eine Schätzung.",
+          "Die Anzahl der Personen mit einem befristeten Aufenthaltstitel der Ausländerbehörde, die in Rothenburg leben, ist nicht bekannt.",
+          "Aktuell werden vom Landkreis direkte Zuweisungen der Regierung von Mittelfranken und Umverteilungen innerhalb des Landkreises in die Kommunen vorgenommen.",
+          "Die in Rothenburg angemieteten Unterkünfte sind in der Oberen Bahnhofstraße, Eichendorffstraße, Ehrenfried- Kumpf- Straße, Mergentheimer Straße, Schumannstraße, Hofbronnengasse, Ansbacher Straße, Herrngasse, Taubertalweg, Spitalgasse, Grüner Markt, Heckenackerstraße, Falckstraße, Würzburger Straße, Judengasse und in Leuzenbronn.",
+          "Von diesen angemieteten Unterkünften des Landkreises sind 10 Wohneinheiten städtisch und mit 35 Personen belegt.",
+          "Ab 01.03.2025 wird als weitere Unterkunft des Landkreises ein Haus in der Wenggasse über eine Betreiberfirma aus Nürnberg angemietet. Der Zeitpunkt der Belegung steht noch nicht fest. Asylbewerber, die Rothenburg zugewiesen oder innerhalb des Landkreises umverteilt werden, werden in Rücksprache mit dem Unterkunftsmanagement des Landratsamts SG51, von der Flüchtlingsbeauftragten der Stadt Rothenburg, in der jeweiligen Unterkunft empfangen und erhalten eine Begrüßungsmappe mit behördlichen und örtlichen Beratungsstellen. Außerdem werden sie nach Möglichkeit muttersprachlich durch ehrenamtliche Übersetzer über die nächsten Schritte nach der Ankunft informiert und können sich bei Fragen beim Amt für Gemeinwesen und Soziales melden. Hier erfolgt dann die Koordination vor Ort unter Einbindung der Flüchtlingsberatung, Migrationsberatung der ehrenamtlichen Flüchtlingshilfe. Erfahrungsgemäß treten besonders bei Behördenpost häufig Unklarheiten und Fragen auf.",
+          "Sollten sich aus diesem Sachverhalt weitere Detailfragen ergeben, werden diese vom Amt für Gemeinwesen und Soziales gerne beantwortet."
+        ],
+        "costs": [],
+        "decision": []
+      }
+    },
+    {
+      "number": "8",
+      "title": "Einfahrschutz bei Veranstaltungen; Konzept und Anschaffung",
+      "reference": "VL-38/2025",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Einwohnermeldeamt",
+        "background": [
+          "Konzept:",
+          "In den vergangenen Jahren wurde die Einfahrt zu den Veranstaltungen Weindorf, Weihnachtsmarkt und Herbstmesse durch Blumentröge abgesichert. Die Absicherung erfolgte zum einen durch Verschwenkungen (Weindorf und Weihnachtsmarkt) und zum anderen durch Vollsperrung (Herbstmesse). Diese Maßnahmen entsprechen nicht mehr der aktuellen Bedrohungslage.",
+          "Für die Veranstaltungen Weindorf und Weihnachtsmarkt wurden Einfahrschutzkonzepte erarbeitet. Diese werden im mündlichen Vortrag näher erläutert. Die Konzepte wurden mit der Polizei, der Feuerwehr und dem BRK Rettungsdienst abgestimmt. Die Polizei befürwortet ausdrücklich die Einfahrsperren. Die Feuerwehr und das BRK stimmen den Maßnahmen ebenfalls zu. Die etwas eingeschränktere Zufahrt zu den Veranstaltungen ist bekannt und wird akzeptiert.",
+          "Für die weiteren Veranstaltungen (Pfingsten, Reichsstadttage, Sommermesse, Silvesterfunkeln usw.) werden in enger Zusammenarbeit mit den oben genannten Blaulichteinheiten weitere Einfahrschutzkonzepte erarbeitet.",
+          "Anschaffung:",
+          "Für die Vergabe wäre grundsätzlich der Bauausschuss zuständig. Die Bedeutung und die Dringlichkeit der Angelegenheit erfordert jedoch eine Entscheidung im Stadtrat (vgl. § 1 Abs. 2 Satz 2 der Geschäftsordnung für den Stadtrat).",
+          "In Abstimmung mit der Vergabestelle wurden Angebote eingeholt. Zur Absicherung der oben genannten Veranstaltungen werden zunächst 7 OktaBlocks und 4 Armis One benötigt. Diese müssen neu angeschafft werden. Des Weiteren werden zusätzlich an den weniger exponierten Stellen zunächst ca. 8 Betonlegoblöcke gestellt. Diese sind bereits im Bauhof vorhanden und können eingesetzt werden.",
+          "Für die 7 OktaBlocks konnten 3 Angebote eingeholt werden. Das günstigste Angebot gab die Fa. Heinen, Unterschwaningen mit 4.758 Euro netto pro OktaBlock ab. Weitere Angebote gingen mit 7.200 Euro netto und 5.350 Euro netto pro OktaBlock ein.",
+          "Für die 4 Armis One konnten 2 Angebote eingeholt werden. Es konnten keine weiteren Anbieter gefunden werden. Ein weiterer Anbieter hat ein anderes Produkt (Mobiler Road Blocker M30) angeboten. Dies entspricht in der Ausführung und im Sicherheitsstandard jedoch nicht dem Produkt Armis One. Die Bedienbarkeit ist schwieriger und die Mechanik anfälliger. Vor allem jedoch beträgt die DIN Eindringtiefe 22 Meter während die Eindringtiefe bei Armis One 8 Meter beträgt. Das günstigste Angebot für 4 Armis One Einfahrsperren mit Seiten-Rampen, Antirutschbeschichtung und Transportschlingen gab die Fa. Consel, Fahrweid, Schweiz mit 72.352,30 Euro brutto ab. Ein weiteres Angebot ging für 83.062,00 Euro brutto ein. Das Angebot für die mobilen Road Blocker M30 ist mit 61.951,40 Euro brutto günstiger. Aus den oben genannten Gründen und auch wegen einer fehlenden Antirutschbeschichtung wird jedoch der Kauf von 4 Armis One empfohlen."
+        ],
+        "costs": [
+          "7 Oktablocks: 33.306,00 Euro netto, 39.634,14 Euro brutto",
+          "4 Armis One: 72.352,30 Euro brutto;",
+          "Haushaltsmittel stehen bei HHSt. 1.6800.9630 in Höhe von 119.000,00 Euro zur Verfügung; eine vorzeitige Mittelfreigabe durch den Stadtrat im Vorgriff auf die Genehmigung des Haushalts 2025 durch die Regierung von Mittelfranken ist erforderlich"
+        ],
+        "decision": [
+          "Der Stadtrat stimmt den Einfahrschutzkonzepten und deren Umsetzung für das Weindorf und den Weihnachtsmarkt zu. Für die weiteren Veranstaltungen wird die Verwaltung beauftragt, weitere Einfahrschutzkonzepte zu entwickeln und umzusetzen.",
+          "Der Stadtrat stimmt der Annahme des Angebots der Fa. Heinen, Unterschwaningen, für 7 OktaBlocks in Höhe von 39.634,14 Euro zu.",
+          "Der Stadtrat stimmt der Annahme des Angebots der Fa. Consel, Fahrweid, Schweiz, für 4 Armis One mit Seiten-Rampen, Antirutschbeschichtung und Transportschlingen in Höhe von 72.352,30 Euro zu.",
+          "Eine vorzeitige Mittelfreigabe im Vorgriff auf die Genehmigung des Haushalts 2025 wird beschlossen."
+        ]
+      }
+    },
+    {
+      "number": "9",
+      "title": "Auswertung der Verkehrszählung in der Rosengasse",
+      "reference": "MI-124/2024",
+      "proposal": {
+        "kind": "Mitteilungsvorlage",
+        "department": "Straßenverkehrsamt / Verkehrsüberwachung",
+        "background": [
+          "Zwischen dem 01. Juni 2024 und dem 30. Juli 2024 wurden in der Rosengasse Verkehrszählungen durchgeführt. Ziel dieser Verkehrszählung war es, die Anzahl und die gefahrene Geschwindigkeit der Fahrzeuge besser einschätzen zu können.",
+          "Im Anhang befindet sich die Auswertung der Verkehrszählung. Jede Fahrtrichtung wurde ca. einen Monat dokumentiert.",
+          "In der Zeit zwischen dem 01. Juni bis 30. Juni 2024 wurden die Fahrzeuge von der Rödergasse kommend gezählt.",
+          "In der Zeit zwischen dem 30. Juni bis 30. Juli 2024 wurden die Fahrzeuge von der Galgengasse kommend gezählt.",
+          "Auf den Diagrammen sind die einzelnen Werte erläutert. Nähere Informationen können auf Anfrage gegeben werden."
+        ],
+        "costs": [
+          "keine"
+        ],
+        "decision": []
+      }
+    },
+    {
+      "number": "10",
+      "title": "Vollzug des § 10 des Ladenschlussgesetzes (LadSchlG) Erlass einer Verordnung für die Freigabe von 40 verkaufsoffenen Sonn- und Feiertagen im Jahr 2025",
+      "reference": "VL-7/2025",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Gewerbeamt",
+        "background": [
+          "Auf Grund der Änderung der Ladenschlussverordnung vom 02.06.2003 wurde die Zuständigkeit zum Erlass der Verordnung nach § 10 LadSchlG auf die Gemeinden übertragen. Nachfolgende Waren können an insgesamt 40 Sonn- und Feiertagen verkauft werden: Badegegenstände, Devotionalien, frische Früchte, alkoholfreie Getränke, Milch und Milcherzeugnisse i. S. d. § 4 Abs. 2 des Milch- und Fettgesetzes, Süßwaren, Tabakwaren, Blumen und Zeitungen, ferner Waren die für Rothenburg ob der Tauber kennzeichnend sind. Eine Offenhaltung ist auf diejenigen Verkaufsstellen beschränkt, in denen die genannten Waren im Verhältnis zum Gesamtumsatz in erheblichem Umfang geführt werden. Diese Waren müssen unter Berücksichtigung des Gesamtumsatzes den Charakter der Verkaufsstelle wesentlich mitbestimmen.",
+          "Gemäß dem Vorschlag von Herrn Dr. Christöphler, RTS (E-Mail vom 27.10.2016) wurden seitdem die verkaufsoffenen Tage vom 4. Advent durchgehend rückgerechnet, es soll eine durchgehende Linie von Juni bis Dezember gezogen werden.",
+          "Dem Wunsch der örtlichen Evang. und Kath. Kirchen bezüglich späterer Öffnungszeiten an einigen besonderen Feiertagen wurde entsprochen."
+        ],
+        "costs": [
+          "keine"
+        ],
+        "decision": [
+          "Die beiliegende Verordnung in Vollzug des § 10 des Ladenschlussgesetzes wird beschlossen."
+        ]
+      }
+    },
+    {
+      "number": "11",
+      "title": "Vollzug § 14 Ladenschlussgesetz (LadSchlG); Erlass einer Verordnung, die die Öffnung von Verkaufsstellen an Sonn- und Feiertagen anlässlich von Märkten, Messen oder ähnlichen Veranstaltungen im Jahr 2025 regelt",
+      "reference": "VL-9/2025",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Gewerbeamt",
+        "background": [
+          "Um allen Rothenburger Geschäften an jährlich 4 Sonn- und Feiertagen die Möglichkeit zu geben, zu öffnen, ist es erforderlich eine Verordnung nach § 14 Abs. 1 LadSchlG zu erlassen. Beansprucht wird diese Regelung an den Sonn- und Feiertagen der Stadtmosphäre, des Handwerkermarktes „HandmadeART“, der Herbstmesse und des Rothenburger Reiterlesmarktes. Nach Punkt 5 der Bekanntmachung des StMAS vom 10. November 2004 zu Rechtsverordnungen nach § 14 LadSchlG (Az. I2/3693/1/04) wurden mit Schreiben vom 11.12.2024 die örtlichen Evang. und Kath. Kirchen, die Industrie- und Handelskammer Nürnberg für Mittelfranken, die Handwerkskammer für Mittelfranken, der Handelsverband Bayern e.V. Bezirk Mittelfranken, die Vereinte Dienstleistungs-Gewerkschaft Bezirk Mittelfranken, der Deutsche Gewerkschaftsbund Region Mittelfranken, die Gewerkschaft Nahrung-Genuss-Gaststätten, das IHK-Gremium Rothenburg o.d.T., das Amt für Messen und Märkte, das RTS sowie das Landratsamt Ansbach angehört.",
+          "Die räumlichen Bereiche sollen auf das unmittelbare Umfeld der Anlässe beschränkt werden. Die Bereiche sollen deshalb wie folgt angepasst werden. An den verkaufsoffenen Sonntagen des Kunst- und Handwerkermarktes „HandmadeART“ und des Rothenburger Reiterlesmarktes dürfen alle Geschäfte innerhalb der Stadtmauer öffnen. An der Stadtmosphäre und an der Herbstmesse dürfen alle Geschäfte innerhalb der Stadtmauer und im Umgriff des Galgentors öffnen, da sich das Stadtmarketing Rothenburg ob der Tauber bereit erklärt hat, an diesen Tagen einen Floh- und Trödelmarkt zu organisieren."
+        ],
+        "costs": [
+          "Keine"
+        ],
+        "decision": [
+          "Die beiliegende Verordnung in Vollzug des § 14 Ladenschlussgesetzes wird beschlossen."
+        ]
+      }
+    },
+    {
+      "number": "12",
+      "title": "Antrag des Toppler Theaters Rothenburg ob der Tauber auf Teilerlass der noch nicht erstatteten Personalkosten und des städtischen Personal- und Sachaufwandes für die Spielsaison 2024",
+      "reference": "VL-44/2025",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Personalamt",
+        "background": [
+          "In der Sitzung des Kultur- und Tourismusausschusses am 02.12.2024 hat die Theaterleitung über den Verlauf der Spielsaison 2024 des Toppler Theaters berichtet.",
+          "Die Stadt hat hierfür Personal- und Sachkosten sowie vorfinanzierte Personalausgaben (v. a. Gehälter an Schauspieler) von insgesamt 66.778,86 € verauslagt. Vom Toppler Theater wurden bisher 10.000 € erstattet.",
+          "Im Rahmen der Haushaltsberatungen zum Haushalt 2024 hat der Stadtrat der Einplanung eines Zuschusses für das Toppler Theater in Höhe von 40.000 € zugestimmt.",
+          "Das Toppler Theater Rothenburg hat für die Spielsaison 2024 einen städtischen Defizitausgleich in Höhe von 40.000 € beantragt, welcher mit den verauslagten o. g. Kosten zu verrechnen ist. Zudem hat das Toppler Theater (wie in den Vorjahren) darum gebeten, den Restbetrag erst im Laufe des Jahres 2025 begleichen zu dürfen.",
+          "Im Hinblick auf die hohe kulturelle Bedeutung des Toppler Theaters und der damit verbundenen positiven Auswirkungen für die Stadt wird die Genehmigung des Antrages vorgeschlagen."
+        ],
+        "costs": [
+          "Haushaltsmittel (aus 2024) stehen unter HHst. 0.3310.7090 in Höhe von 40.000 € zur Verfügung."
+        ],
+        "decision": [
+          "Die für das Toppler Theater in der Spielsaison 2024 erbrachten städt. Personal- und Sachkosten und die noch nicht erstatteten (von der Stadt vorfinanzierten) Personalkosten werden dem Toppler Theater Rothenburg in Höhe von 40.000,- € erlassen. Der verbleibende Restbetrag ist dem Toppler Theater e. V. in Rechnung zu stellen. Diese Summe ist im Laufe des Jahres 2025 zu begleichen."
+        ]
+      }
+    },
+    {
+      "number": "13",
+      "title": "Genehmigung einer Dienstreise von Oberbürgermeister Dr. Naser und von Frau Kößer nach Uchiko im Rahmen der Bürgerreise",
+      "reference": "VL-36/2025",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Rothenburg Tourismus Service",
+        "background": [
+          "In diesem Jahr findet vom 08.-18. Mai 2025 erstmals seit 2017 wieder eine Bürgerreise zu unserer Partnerstadt Uchiko nach Japan statt.",
+          "Die Bürgerreise vom 08.-18. Mai 2025 wird vom Städtepartnerschaftsverein und von der Dienststelle V/1 organisiert, in Kooperation mit einem Reiseveranstalter. Für die Bürgerreise stehen 20 Plätze für Reiseteilnehmer zur Verfügung; die Interessenten zur Reise haben die Anzahl der verfügbaren Plätze bereits weit übertroffen.",
+          "Der Oberbürgermeister nimmt als Stadtoberhaupt und Repräsentant der Stadt Rothenburg an der Reise teil, Frau Kößer als Reiseorganisatorin und Mitarbeiterin für Städtepartnerschaften. Der Oberbürgermeister wird seine eigenen Reisekosten selbst übernehmen.",
+          "Neben der Partnerstadt Uchiko wird auch der Flughafen Tokio-Haneda besucht, der ebenfalls mit der Stadt Rothenburg ob der Tauber seit Jahren eng verbunden ist."
+        ],
+        "costs": [
+          "Reisekosten für Frau Kößer: € 3.540,- für Flug, Übernachtung und Verpflegung"
+        ],
+        "decision": [
+          "Der Stadtrat genehmigt die Dienstreisen von Herrn Oberbürgermeister Dr. Naser und Frau Kößer."
+        ]
+      }
+    },
+    {
+      "number": "14",
+      "title": "Vergaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "14.1",
+      "title": "Lange Steige Detwang – Vergabe von Holzbau- und Zimmererarbeiten zur Errichtung eines Geländers",
+      "reference": "VL-32/2025",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Zentrale Vergabestelle",
+        "background": [
+          "An der Langen Steige (auch als „Franzosensteige“ bekannt) wurde die Natursteinmauer saniert und im September 2021 fertiggestellt. Da sich die Stützmauer vollständig innerhalb des in der Denkmalliste geführten Ensembles „Altstadt Rothenburg ob der Tauber“ befindet, wurden hinsichtlich der Gestaltung des Geländers besondere Anforderungen gestellt. Wegen der Lage innerhalb des denkmalrechtlich geschützten Ensemblebereichs war seitens der Stadt in Abstimmung mit dem Bayerischen Landesamt für Denkmalpflege wieder die Anbringung eines Holzgeländers gewünscht. Siehe Beschluss des Stadtrats vom 25.07.2024 (VL-184/2024).",
+          "1. Verfahren:",
+          "Das Vergabeverfahren erfolgte im Anwendungsbereich der Vergabe- und Vertragsordnung für Bauleistungen (VOB/A) im Wege einer beschränkten Ausschreibung ohne Teilnahmewettbewerb.",
+          "2. Anzahl der Bieter:",
+          "Es wurden insgesamt 10 geeignete Fachfirmen zur Angebotsangabe aufgefordert. Form- und fristgerecht sind 3 Angebote eingegangen. Eine Zusammenstellung liegt bei.",
+          "3. Beteiligte:",
+          "Die Prüfung und Wertung erfolgte durch das beauftragte Büro Planungsschmiede Braun, Würzburg. Dieses schlägt vor, die Geländerarbeiten an der Langen Steige Detwang an die Firma Zimmerei-Sägewerk Hans Krauß, [Anschrift im Original] zu vergeben.",
+          "Das Stadtbauamt und die Zentrale Vergabestelle schließen sich dem Vorschlag an.",
+          "4. Vergabevorschlag:",
+          "Die eingereichten Angebote wurden auf Einhaltung der gestellten Anforderungen, insbesondere in rechnerischer, technischer und wirtschaftlicher Hinsicht geprüft. Die Bieter haben die Eignung zur Auftragsausführung nachgewiesen und alle erforderlichen Nachweise eingebracht. Einziges Zuschlagskriterium ist der Preis. Das Angebot vom 30.01.2025 der Firma Zimmerei-Sägewerk Hans Krauß, [Anschrift im Original] mit brutto 275.604,00 € enthält die niedrigste Angebotssumme. Das Angebot der Firma Zimmerei-Sägewerk Hans Krauß ist schlüssig und die Einheitspreise sind günstig. Das Angebot ist für die Stadt Rothenburg ob der Tauber sehr wirtschaftlich. Die ortsansässige Firma Krauß hat in der Umgebung schon einige Maßnahmen zuverlässig ausgeführt.",
+          "Der Vergabevorschlag sieht vor, den Zuschlag der Firma Zimmerei-Sägewerk Hans Krauß, [Anschrift im Original] zu erteilen."
+        ],
+        "costs": [
+          "Haushaltsmittel stehen bei der HhSt.1.6359.9510 zur Verfügung.",
+          "Kostenberechnung: brutto 496.144,08 € Auftragssumme: brutto 275.604,00 €",
+          "Minderkosten: 220.540,08 €",
+          "Die Kostenteilung zwischen dem Staatlichen Bauamt und der Stadt Rothenburg ob der Tauber ist in der Vereinbarung vom 31.07.1984 geregelt. Diese besagt, dass die Stadt Rothenburg einen Kostenanteil in Höhe von 28 % an den Gesamtkosten übernehmen muss."
+        ],
+        "decision": [
+          "Der Auftrag für die Holzbau- und Zimmererarbeiten zur Errichtung eines Geländers an der Langen Steige wird der Firma Zimmerei-Sägewerk Hans Krauß, [Anschrift im Original] erteilt. Auftragsgrundlage ist das Angebot vom 30.01.2025 Die Auftragssumme beträgt brutto 275.604,00 €."
+        ]
+      }
+    },
+    {
+      "number": "14.2",
+      "title": "Erweiterung Toppler-Grundschule – Vergabe der Rohbauarbeiten, Gewerk 3.13",
+      "reference": "VL-31/2025",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Zentrale Vergabestelle",
+        "background": [
+          "Für den Erweiterungsbau der Toppler-Grundschule steht die Beschlussfassung des umfangreichsten Gewerks der Rohbauarbeiten an. Im Wesentlichen umfasst die Ausschreibung die notwendigen Abbruch-, Erd- und Stahlbetonarbeiten für die Toppler-Grundschule am Topplerweg.",
+          "1. Verfahren:",
+          "Das Vergabeverfahren erfolgte aufgrund der Bestimmungen im Anwendungsbereich der Richtlinie 2014/24/EU und der Vergabe- und Vertragsordnung für Bauleistungen Abschnitt 2 (VOB/A-EU) im Wege eines Offenen Verfahrens.",
+          "2. Anzahl der Bieter:",
+          "Es wurden europaweit eine unbeschränkte Anzahl von Unternehmen zur Angebotsabgabe aufgefordert. Insgesamt äußerten 21 Unternehmen Interesse an der Ausschreibung „Rohbauarbeiten“. Davon haben 12 Unternehmen ein Angebot form- und fristgerecht eingereicht. Ein Unternehmen musste von der Prüfung ausgeschlossen werden, da kein bepreistes Leistungsverzeichnis mit abgegeben wurde.",
+          "3. Vergabevorschlag:",
+          "Das beauftragte Architekturbüro Grellmann, Kriebel, Teichmann aus Würzburg hat nach erster Durchsicht die 3 bestplatzierten Bieter auf Eignung geprüft und deren Hauptangebote der Prüfung und Wertung, insbesondere in rechnerischer, technischer und wirtschaftlicher Hinsicht unterzogen. Einziges Wertungskriterium ist der Preis.",
+          "Der Vergabevorschlag sieht vor, den Zuschlag der Firma Hans Fuchs Bauunternehmen Ellwangen GmbH & Co.KG, [Anschrift im Original] auf das Angebot vom 27.01.2025 zu erteilen. Die Auftragssumme beläuft sich auf 1.758.711,34 €.",
+          "Das Stadtbauamt und die Zentrale Vergabestelle schließen sich dem Vorschlag an."
+        ],
+        "costs": [
+          "Haushaltsmittel stehen bei der HhSt. 1.2110.9400 zur Verfügung.",
+          "Kostenberechnung (Stand Juni 2024): brutto 1.280.642,30 €",
+          "Kostenfortschreibung (Stand Februar 2025, nach Zuordnung von Arbeiten aus anderen Gewerken): brutto 1.455.343,77 €",
+          "Auftragssumme: brutto 1.758.711,34 €",
+          "Mehrkosten: 303.367,57 €",
+          "Das beauftragte und zuständige Büro Grellmann, Kriebel, Teichmann wird die Mehrkosten in der Sitzung erläutern und auch Optimierungsmöglichkeiten aufzeigen."
+        ],
+        "decision": [
+          "Der Auftrag für die Rohbauarbeiten im Rahmen des Erweiterungsbaus der Toppler-Grundschule in Rothenburg ob der Tauber wird der Firma Hans Fuchs, Bauunternehmen GmbH & Co. KG, [Anschrift im Original] nach Ablauf der gesetzlichen Wartefrist gemäß § 134 GWB erteilt. Auftragsgrundlage ist das Angebot vom 27.01.2025. Die Auftragssumme beträgt brutto 1.758.711,34 €."
+        ]
+      }
+    },
+    {
+      "number": "15",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "16",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

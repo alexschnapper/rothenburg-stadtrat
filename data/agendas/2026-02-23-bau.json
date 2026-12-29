@@ -1,0 +1,112 @@
+{
+  "meeting": {
+    "committee": "bau",
+    "date": "2026-02-23",
+    "time": "18:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2026-02-16",
+  "sourceUrl": "https://ratsinfo.rothenburg.de/tops/?__=UGhVM0hpd2NXNFdFcExjZXn3M-vVkDGLTB_jmi5qKw4",
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 19.01.2026",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Bauausschuss",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2.1",
+      "title": "Bürgerfest „Kunst an der Mauer/Lieder in der Bastei“ in der Klingentorbastei am 20.06.2026",
+      "reference": "VL-29/2026",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Straßenverkehrsamt / Verkehrs überwachung",
+        "background": [
+          "Nach den zahlreichen positiven Rückmeldungen zum Bürgerfest am Grünen Markt im Rahmen des Jubiläums „750 Jahre Reichsstadt Rothenburg ob der Tauber“ soll 2026 ein weiteres Bürgerfest „Lieder in der Bastei“ stattfinden. Veranstalter ist der Verein Hist. Festspiel „Der Meistertrunk“ e.V. in Zusammenarbeit mit der Handballabteilung des TSV 2000 Rothenburg ob der Tauber.",
+          "Mit der Idee die Veranstaltung gleichzeitig mit der geplanten Ausstellung „Kunst an der Mauer“ stattfinden zu lassen, besteht von Seiten des Kunstkreises Rothenburg ob der Tauber Einverständnis.",
+          "„Kunst an der Mauer“ soll wie in den Vorjahren in der Klosterweth, zwischen dem Klingentor und dem Strafturm, und am äußeren Weg oberhalb des Wässerle stattfinden. „Lieder in der Bastei“ ist zwischen innerem und äußerem Klingentor geplant. Zudem wird noch eine weitere Privatfläche als Veranstaltungsörtlichkeit zur Verfügung gestellt.",
+          "Die Hauptbühne ist in der Bastei am Durchgang zum Parkplatz P5-Bezoldweg geplant. Eine weitere Bühne auf Privatgrund und eine weitere Bühne am Strafturm bei „Kunst an der Mauer“.",
+          "Die Veranstaltung soll am 20. Juni 2026, von 10:00 Uhr bis 22:30 Uhr stattfinden. Geplant ist zum Auftakt ein Gottesdienst in der Schäferskirche mit anschließenden Weißwurstfrühschoppen. In der Schäferskirche finden tagsüber mehrere Führungen statt. An mehreren Ständen sollen Speisen und Getränke ausgegeben werden. Ganztägig finden auf drei Bühnen verschiedene Musikdarbietungen statt.",
+          "Der Rothenburg Tourismus Service RTS ist Kooperationspartner."
+        ],
+        "costs": [
+          "Einnahmen durch Genehmigung."
+        ],
+        "decision": [
+          "Die Klingentorbastei wird für das Bürgerfest „Kunst an der Mauer/Lieder in der Bastei“ am 20.06.2026 zur Verfügung gestellt. Der Veranstaltungsbeginn wird auf 10:00 Uhr, das Veranstaltungsende mit Ausschankschluss auf 22:30 Uhr festgesetzt."
+        ]
+      }
+    },
+    {
+      "number": "2.2",
+      "title": "Leuzenbronn Flurstück Nr. 24/1, Bauvoranfrage Neubau Wohnhaus mit Garagen",
+      "reference": "MI-9/2026",
+      "proposal": {
+        "kind": "Mitteilungsvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Vorhaben:",
+          "Die Antragsteller beantragen die Prüfung der bauplanungsrechtlichen Zulässigkeit für die Errichtung eines Wohnhauses mit Garagen auf einer Teilfläche des Flurstücks 24/1 in Leuzenbronn im Wege einer Bauvoranfrage.",
+          "Bauplanungsrecht:",
+          "Das Vorhaben liegt im unbeplanten Innenbereich und ist daher nach § 34 BauGB zu beurteilen. Dabei ist zu prüfen, ob es sich hinsichtlich der relevanten Parameter (Art und Maß der baulichen Nutzung, Bauweise und überbaubare Grundstücksfläche) in die Umgebungsbebauung einfügt. Des Weiteren muss die Erschließung gesichert sein.",
+          "Art der baulichen Nutzung:",
+          "Das Gebiet ist fast ausschließlich durch Wohnnutzung geprägt, vereinzelt gibt es landwirtschaftlich genutzte Gebäude. Es handelt sich daher um ein Dorfgebiet. Das Vorhaben dient ausschließlich der Wohnnutzung und ist daher in dieser Hinsicht unzweifelhaft zulässig.",
+          "Maß der baulichen Nutzung:",
+          "Höhe: Die Firsthöhe in dem leicht abfallenden Straßenzug beträgt gemäß den Angaben 11,90 Meter.",
+          "Grundflächenzahl (GRZ): In einem Dorfgebiet beträgt der Orientierungswert der BauNVO für die zulässige Überdeckung der Grundstücksfläche 0,6 (max. 0,8 inkl. Nebenanlagen). Das Vorhaben hat eine Grundflächenzahl von 0,19.",
+          "Geschossflächenzahl:",
+          "Der Orientierungswert für die Geschossflächenzahl beträgt für ein Dorfgebiet 1,2. Das Vorhaben hat eine Geschossflächenzahl von 0,47.",
+          "Vollgeschosse:",
+          "Das Vorhaben ist mit 2 Vollgeschossen und ausgebautem Dach geplant. Die Umgebungsbebauung besteht sowohl aus eingeschossigen als auch zweigeschossigen Gebäuden mit ausgebautem Dachgeschoss. Das Merkmal des „Einfügens“ ist somit auch unter diesem Aspekt gegeben.",
+          "Das Vorhaben fügt sich gemäß § 34 BauGB in die nähere Umgebung ein und ist daher bauplanungsrechtlich zulässig.",
+          "Bauordnungsrecht:",
+          "Bauordnungsrechtliche Fragestellungen werden im Rahmen der Bauvoranfrage nicht geprüft."
+        ],
+        "costs": [],
+        "decision": []
+      }
+    },
+    {
+      "number": "2.3",
+      "title": "Steinbruch Gattenhofen, Erweiterung – Beteiligung der Stadt im immissionsschutzrechtlichen Genehmigungsverfahren",
+      "reference": "VL-30/2026",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Die Firma Breitenbücher GdbR beabsichtigt, den Steinbruch Gattenhofen, angrenzend an die bestehenden Betriebsflächen in nördlicher und östlicher Richtung, für die Abgrabung und die Gewinnung von Muschelkalkgestein um ca. 20 ha zu erweitern.",
+          "Ziel ist die Gewinnung von Kalkgestein, das im bestehenden Schotterwerk zu Kalkschotter in verschiedenen Körnungen aufbereitet wird. Eine Ausweitung der Abbau- oder Produktionskapazitäten ist nicht vorgesehen.",
+          "Weiterhin ist vorgesehen, die ausgebrochenen Steinbruchbereiche wieder mit Material aus der Lagerstätte sowie mit Fremdmaterial zu verfüllen.",
+          "Weitere Veränderungen sind nicht vorgesehen.",
+          "Nach dem Abbau des Gesteins erfolgt die Wiederverfüllung des Steinbruchareals ungefähr auf das ursprüngliche Geländeniveau sowie die Rekultivierung zu landwirtschaftlichen Nutzflächen.",
+          "Ziel ist die Renaturierung sowie die Biotopentwicklung und landschaftliche Vernetzung und Gestaltung.",
+          "Die Verfüllung erfolgt mit dem Einbau einer Sorptionsschicht auf Teilflächen und mit Abraummaterial aus der Lagerstätte sowie Fremdmaterial.",
+          "Das Vorhaben liegt in der Gemeinde Steinsfeld, Gemarkung Gattenhofen. Die Erweiterungsflächen liegen in der Flurlage Lerchenhöhe, südlich von Gattenhofen und südwestlich von Steinsfeld in einem Abstand von ca. 1.500 m nach Gattenhofen auf einer Höhe von 415 m bis ca. 395 m ü. NN.",
+          "Für weitere Angaben wird auf die beiliegende Beschreibung des Vorhabens und die Planunterlagen verwiesen."
+        ],
+        "costs": [],
+        "decision": [
+          "Die Stadt Rothenburg ob der Tauber trägt in dem Genehmigungsverfahren keine Bedenken bzw. Anregungen vor."
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "4",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

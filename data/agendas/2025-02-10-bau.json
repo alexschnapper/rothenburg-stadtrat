@@ -1,0 +1,316 @@
+{
+  "meeting": {
+    "committee": "bau",
+    "date": "2025-02-10",
+    "time": "18:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2025-02-03",
+  "sourceUrl": "https://ratsinfo.rothenburg.de/tops/?__=UGhVM0hpd2NXNFdFcExjZa1a2c_BCMP3oJN1paupLhQ",
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 09.12.24",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Bauausschuss mit Baubeirat",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2.1",
+      "title": "Röderschütt 13, Errichtung einer Eingangsüberdachung",
+      "reference": "VL-12/2025",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Vorhaben:",
+          "Der bestehende Hauseingang soll überdacht werden. Hierzu wird an die nördliche Außenwand ein Schleppdach angebaut.",
+          "Bauplanungsrecht:",
+          "Das Vorhaben liegt im Geltungsbereich des Bebauungsplans Nr. XII B - Äußere Altstadt. Bauplanungsrechtliche Gesichtspunkte sind nicht betroffen.",
+          "Bauordnungsrecht:",
+          "Die Bestimmungen der Baugestaltungssatzung werden beachtet. Zur besseren Belichtung werden zwei kleine Teilflächen mit Glasbiberschwanzziegeln eingedeckt.",
+          "Stellungnahmen von Fachbehörden:",
+          "Die Stellungnahme des Bayer. Landesamtes für Denkmalpflege liegt vor. Der Stadtheimatpfleger hat sich zu dem Antrag mündlich geäußert."
+        ],
+        "costs": [],
+        "decision": [
+          "Das gemeindliche Einvernehmen zur Errichtung einer Eingangsüberdachung wird erteilt."
+        ]
+      }
+    },
+    {
+      "number": "2.2",
+      "title": "Obere Schmiedgasse 19, Nutzungsänderung – Laden zu Schank- und Speisewirtschaft",
+      "reference": "VL-23/2025",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Vorhaben:",
+          "Im Erdgeschoss des Anwesens Obere Schmiedgasse 19 sollen die Räumlichkeiten als Schank- und Speisewirtschaft genutzt werden. Bisher war hier ein Ladengeschäft untergebracht.",
+          "Bauplanungsrecht:",
+          "Das Gebäude Obere Schmiedgasse 19 liegt im Geltungsbereich des Bebauungsplans Nr. XII A",
+          "– Innere Altstadt. Der betroffene Bereich sieht ein Mischgebiet vor. Hier sind im Erdgeschoss neue Schank- und Speisewirtschaften allgemein zulässig.",
+          "Bauordnungsrecht:",
+          "Die notwendigen zusätzlichen Stellplätze werden abgelöst.",
+          "Für das gesamte Gebäude wird ein einheitlicher Brandschutznachweis erstellt.",
+          "Von den Bestimmungen der Baugestaltungssatzung werden keine Abweichungen beantragt."
+        ],
+        "costs": [],
+        "decision": [
+          "Das gemeindliche Einvernehmen zur Nutzungsänderung im Erdgeschoss des Anwesens Obere Schmiedgasse 19 wird erteilt. Die notwendigen zusätzlichen Stellplätze können abgelöst werden."
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "title": "Vergaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "3.1",
+      "title": "Erweiterung Toppler-Grundschule – Aufzugsanlage",
+      "reference": "VL-27/2025",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Zentrale Vergabestelle",
+        "background": [
+          "Für den Erweiterungsbau der Toppler-Grundschule sind die ersten Vergabeverfahren angelaufen. Ausgeschrieben wurde die Arbeiten zum Einbau der Aufzugsanlage.",
+          "1. Verfahren:",
+          "Die Vergabe der Bauleistungen erfolgte aufgrund der Bestimmungen im Anwendungsbereich der Richtlinie 2014/24/EU und der Vergabe- und Vertragsordnung für Bauleistungen Abschnitt 2 (VOB/A-EU) im Wege eines Offenen Verfahrens.",
+          "2. Anzahl der Bieter:",
+          "Es wurden europaweit eine unbeschränkte Anzahl von Unternehmen zur Angebotsabgabe aufgefordert. Bis zum Ablauf der Angebotsfrist gingen 3 Angebote form- und fristgerecht ein.",
+          "3. Vergabevorschlag:",
+          "Die eingereichten Angebote wurden auf Einhaltung der gestellten Anforderungen, insbesondere in rechnerischer, technischer und wirtschaftlicher Hinsicht durch das beauftragte Ingenieurbüro Herzner und Schröder, Gunzenhausen geprüft und gewertet. Ein Angebot musste ausgeschlossen werden, Änderungen an der Wertungsreihe haben sich dadurch nicht ergeben. Der Vergabevorschlag sieht vor, den Zuschlag der Firma Vestner Aufzüge GmbH, Dornach zu erteilen. Die Auftragssumme (Herstellsumme) beläuft sich auf 54.693,59 € brutto. Dazu kommen jährliche Kosten für Inspektion und Wartung in Höhe von 2.150,43 € brutto. Alle erforderlichen Nachweise wurden fristgerecht eingereicht, die angebotenen Preise erscheinen angemessen.",
+          "Das Stadtbauamt und die Zentrale Vergabestelle schließen sich dem Vorschlag an."
+        ],
+        "costs": [
+          "Haushaltsmittel stehen bei der HhSt. 1.2110.9400 zur Verfügung.",
+          "Kostenberechnung: brutto 67.923,00 €; Auftragssumme: brutto 54.693,59 €; zuzüglich Inspektion und Wartung pro Jahr mit 2.140,43 € brutto"
+        ],
+        "decision": [
+          "Der Auftrag zum Einbau der Aufzugsanlage im Rahmen des Erweiterungsbaus der Toppler-Grundschule in Rothenburg ob der Tauber wird der Firma Vestner Aufzüge GmbH, [Anschrift im Original] nach Ablauf der gesetzlichen Wartefrist erteilt. Auftragsgrundlage ist das Angebot vom 13.01.2025. Die Auftragssumme beträgt brutto 54.693,59 € zuzüglich Inspektion und Wartung mit brutto 2.150,43 € pro Jahr."
+        ]
+      }
+    },
+    {
+      "number": "3.2",
+      "title": "Feuerwehrgerätehaus Bettenfeld – Ergebnisse des 1. Ausschreibungspakets",
+      "reference": "VL-16/2025",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Zentrale Vergabestelle",
+        "background": [
+          "In Bettenfeld soll der Neubau eines Feuerwehrgerätehauses mit zwei Stellplätzen entstehen.",
+          "Nun wurde hierfür von den beauftragten Planungsbüros die Zuarbeit geliefert, so dass das erste Ausschreibungspaket mit 11 Gewerken auf den Weg gebracht werden konnte. Die Ergebnisse der Vergaben FWGH 02 Gerüstbauarbeiten, FWGH 04 Metallarbeiten-Sektionaltore, FWGH 05 Schreinerarbeiten – Türen und Fenster, FWGH 44.2 Blitzschutzanlage und FWGH 47 Nutzungsspezifische Anlagen werden in dieser Vorlage dargestellt. Die restlichen Vergaben werden aufgrund der Auftragshöhe (finanzielle Auswirkungen) in separaten Vorlagen behandelt.",
+          "In einem zweiten Vergabepaket sollen dann die restlichen 10 Gewerke vergeben werden.",
+          "1. Verfahren:",
+          "Alle Arbeiten des 1. Ausschreibungspakets wurden auf Grundlage der Vergabe- und Vertragsordnung für Bauleistungen (VOB/A) im Wege einer beschränkten Ausschreibung ohne Teilnahmewettbewerb ausgeschrieben.",
+          "2. Anzahl der Bieter:",
+          "Bei allen Ausschreibungen wurden mindestens fünf verschiedene Fachbetriebe zur Angebotsabgabe aufgefordert. Bis zum Ablauf der Angebotsfrist ging bei allen Vergaben mindestens ein Angebot form- und fristgerecht ein.",
+          "3. Beteiligte:",
+          "Die Prüfung und Wertung erfolgte bei den Vergaben FWGH 02, 04, und 05 durch das beauftragte Architekturbüro Domscheit und Siegordner. Für die Vergaben FWGH 44.2 und 47 war das Ingenieurbüro Herzner und Schröder zuständig. Durch die beauftragten Büros wurden folgende Vergabevorschläge herausgearbeitet. Das Stadtbauamt und die Zentrale Vergabestelle schließen sich den Vorschlägen vollumfänglich an.",
+          "4. Vergabevorschlag",
+          "Die eingereichten Angebote wurden auf Einhaltung der gestellten Anforderungen, insbesondere in rechnerischer, technischer und wirtschaftlicher Hinsicht geprüft. Die Bieter haben die Eignung zur Auftragsausführung nachgewiesen und alle erforderlichen Nachweise eingereicht. Einziges Zuschlagskriterium ist der Preis. Es wird daher vorgeschlagen, die Aufträge entsprechend der folgenden Tabelle zu vergeben:",
+          "LV-Nr. Firma + Adresse Auftragssumme (brutto)Angebotseingang Kostenberechnung (brutto) Mehr- bzw. Minderkosten FWGH 02 Gerüstbau Jakob GmbH & Co.KG, [Anschrift im Original] 12.801,31 € 06.01.2025 13.990,83 € - 1.189,52 € FWGH 04 Bäurle Tore und Elementbau GmbH, [Anschrift im Original] 22.574,30 € 19.12.2024 21.271,25 € 1.303,05 € FWGH 05 Bau- und Möbelschreinerei Zinsmeister, [Anschrift im Original] 25.416,02 € 24.12.2024 14.785,75 € 10.630,27 € FWGH 44.2 Blitzschutzanlagen Bernd Treu, [Anschrift im Original] 6.202,76 € 11.01.2025 5.869,32 € 333,44 € FWGH 47 Egon Schumm Industrievertretung GmbH, [Anschrift im Original] 12.180,77€ 10.12.2024 25.158,03 € - 12.977,26 €",
+          "Gesamtsummen: 79.175,16 € 81.075,18 €- 1.900,02 €",
+          "Im Gesamten liegen die Kosten damit leicht unter der Summe der Kostenberechnung vom 14.06.2024."
+        ],
+        "costs": [
+          "Haushaltsmittel für die bauliche Umsetzung stehen bei der HhSt. 1.1300.9400 zur Verfügung. Kostenberechnung gesamt: brutto 81.075,18 €; Auftragssumme gesamt: brutto 79.175,16 €; Minderkosten gesamt: 1.900,02 €"
+        ],
+        "decision": [
+          "Die Aufträge des 1. Ausschreibungspakets zum Neubau eines Feuerwehrgerätehauses in Bettenfeld werden entsprechend der folgenden Tabelle vergeben:",
+          "LV-Nr. Firma + Adresse Auftragssumme (brutto) Angebotseingang FWGH 02 Gerüstbau Jakob GmbH & Co.KG, [Anschrift im Original] 12.801,31 € 06.01.2025 FWGH 04 Bäurle Tore und Elementbau GmbH, [Anschrift im Original] 22.574,30 € 19.12.2024 FWGH 05 Bau- und Möbelschreinerei Zinsmeister, [Anschrift im Original] 25.416,02 € 24.12.2024 FWGH 44.2 Blitzschutzanlagen Bernd Treu, [Anschrift im Original] 6.202,76 € 11.01.2025 FWGH 47 Egon Schumm Industrievertretung GmbH, [Anschrift im Original] 12.429,36 10.12.2024"
+        ]
+      }
+    },
+    {
+      "number": "3.3",
+      "title": "Feuerwehrgerätehaus Bettenfeld – Vergabe der Baumeisterarbeiten",
+      "reference": "VL-17/2025",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Zentrale Vergabestelle",
+        "background": [
+          "In Bettenfeld soll der Neubau eines Feuerwehrgerätehauses entstehen. Hierfür wurden die Baumeisterarbeiten ausgeschrieben.",
+          "1. Verfahren:",
+          "Die Arbeiten wurden auf Grundlage der Vergabe- und Vertragsordnung für Bauleistungen (VOB/A) im Wege einer beschränkten Ausschreibung ohne Teilnahmewettbewerb ausgeschrieben.",
+          "2. Anzahl der Bieter:",
+          "22 geeignete Fachbetriebe wurden zur Angebotsabgabe aufgefordert. Bis zum Ablauf der Angebotsfrist gingen 12 Angebote form- und fristgerecht ein. Ein Angebot musste ausgeschlossen werden.",
+          "3. Beteiligte:",
+          "Die Prüfung und Wertung erfolgte durch das beauftragte Architekturbüro Domscheit und Siegordner. Diese schlagen vor, die Baumeisterarbeiten an die Firma Georg Gerhäuser GmbH, Bad Windsheim zu vergeben. Das Stadtbauamt und die Zentrale Vergabestelle schließen sich dem Vergabevorschlag an.",
+          "4. Vergabevorschlag:",
+          "Die eingereichten Angebote wurden auf Einhaltung der gestellten Anforderungen, insbesondere in rechnerischer, technischer und wirtschaftlicher Hinsicht geprüft. Die Bieter haben die Eignung zur Auftragsausführung nachgewiesen und alle erforderlichen Nachweise eingereicht. Einziges Zuschlagskriterium ist der Preis. Das Angebot vom 14.01.2025 der Firma Georg Gerhäuser GmbH, [Anschrift im Original] mit brutto 193.377.80 € enthält die niedrigste Angebotssumme. Der Gesamtpreis der Firma Georg Gerhäuser GmbH ist ortsüblich und angemessen. Es wird daher vorgeschlagen, der Firma Georg Gerhäuser GmbH, [Anschrift im Original] den Auftrag zu erteilen.",
+          "Eine Begründung der hohen Differenz zwischen Angebotssumme und Kostenberechnung wird in der Sitzung vom Büro Domscheit und Siegordner dargestellt."
+        ],
+        "costs": [
+          "Haushaltsmittel für die bauliche Umsetzung stehen bei der HhSt. 1.1300.9400 zur Verfügung.",
+          "Kostenberechnung: brutto 128.396,87 €; Auftragssumme: brutto 193.377,80 €; Mehrkosten: brutto 64.980,93 €. Die Angebotssumme wird im Vergleich zu der Kostenberechnung um 50,61 % überschritten."
+        ],
+        "decision": [
+          "Der Auftrag über die Baumeisterarbeiten (Gewerk-Nr. 1) am Feuerwehrgerätehaus Bettenfeld wird der Firma Georg Gerhäuser GmbH, [Anschrift im Original] erteilt. Auftragsgrundlage ist das Angebot vom 14.01.2025. Die Auftragssumme beträgt brutto 193.377,80 €."
+        ]
+      }
+    },
+    {
+      "number": "3.4",
+      "title": "Feuerwehrgerätehaus Bettenfeld – Vergabe der Holzbau- und Zimmererarbeiten",
+      "reference": "VL-18/2025",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Zentrale Vergabestelle",
+        "background": [
+          "In Bettenfeld soll der Neubau eines Feuerwehrgerätehauses entstehen. Hierfür wurden die Holzbau- und Zimmererarbeiten ausgeschrieben.",
+          "1. Verfahren:",
+          "Die Arbeiten wurden auf Grundlage der Vergabe- und Vertragsordnung für Bauleistungen (VOB/A) im Wege einer beschränkten Ausschreibung ohne Teilnahmewettbewerb ausgeschrieben.",
+          "2. Anzahl der Bieter:",
+          "18 geeignete Fachbetriebe wurden zur Angebotsabgabe aufgefordert. Bis zum Ablauf der Angebotsfrist gingen 3 Angebote form- und fristgerecht ein.",
+          "3. Beteiligte:",
+          "Die Prüfung und Wertung erfolgte durch das beauftragte Architekturbüro Domscheit und Siegordner. Diese schlagen vor, die Holzbau- und Zimmererarbeiten an die Firma Zimmerei Vogel GmbH & Co.KG, 91522 Ansbach zu vergeben. Das Stadtbauamt und die Zentrale Vergabestelle schließen sich dem Vergabevorschlag an.",
+          "4. Vergabevorschlag:",
+          "Die eingereichten Angebote wurden auf Einhaltung der gestellten Anforderungen, insbesondere in rechnerischer, technischer und wirtschaftlicher Hinsicht geprüft. Die Bieter haben die Eignung zur Auftragsausführung nachgewiesen und alle erforderlichen Nachweise eingereicht. Einziges Zuschlagskriterium ist der Preis. Das Angebot vom 28.12.2024 der Firma Zimmerei Vogel GmbH & Co.KG, [Anschrift im Original] mit brutto 73.157,57 € enthält die niedrigste Angebotssumme. Der Gesamtpreis der Firma Zimmerei Vogel GmbH & Co.KG ist ortsüblich und angemessen. Es wird daher vorgeschlagen, der Zimmerei Vogel GmbH & Co.KG, [Anschrift im Original] den Auftrag zu erteilen."
+        ],
+        "costs": [
+          "Haushaltsmittel für die bauliche Umsetzung stehen bei der HhSt. 1.1300.9400 zur Verfügung.",
+          "Kostenberechnung: brutto 78.831,55 €; Auftragssumme: brutto 73.157,57 €; Minderkosten: 5.673,98 €. Die Kostenberechnung wird im Vergleich zur Angebotssumme um 7,2 % unterschritten."
+        ],
+        "decision": [
+          "Der Auftrag über die Holzbau- und Zimmererarbeiten (Gewerk-Nr. FWGH 03) am Feuerwehrgerätehaus Bettenfeld wird der Firma Zimmerei Vogel GmbH & Co. KG, [Anschrift im Original] erteilt. Auftragsgrundlage ist das Angebot vom 28.12.2024. Die Auftragssumme beträgt brutto 73.157,57 €."
+        ]
+      }
+    },
+    {
+      "number": "3.5",
+      "title": "Feuerwehrgerätehaus Bettenfeld – Vergabe der Metallbau- und Schlosserarbeiten",
+      "reference": "VL-19/2025",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Zentrale Vergabestelle",
+        "background": [
+          "In Bettenfeld soll der Neubau eines Feuerwehrgerätehauses entstehen. Hierfür wurden die Metallbau- und Schlosserarbeiten ausgeschrieben.",
+          "1. Verfahren:",
+          "Die Arbeiten wurden auf Grundlage der Vergabe- und Vertragsordnung für Bauleistungen (VOB/A) im Wege einer beschränkten Ausschreibung ohne Teilnahmewettbewerb ausgeschrieben.",
+          "2. Anzahl der Bieter:",
+          "11 geeignete Fachbetriebe wurden zur Angebotsabgabe aufgefordert. Bis zum Ablauf der Angebotsfrist gingen 3 Angebote form- und fristgerecht ein. Alle Angebote konnten zugelassen werden.",
+          "3. Beteiligte:",
+          "Die Prüfung und Wertung erfolgte durch das beauftragte Architekturbüro Domscheit und Siegordner. Diese schlagen vor, die Baumeisterarbeiten an die Firma Hochdanner Sanitär- und Heizung GmbH, 91572 Bechhofen zu vergeben. Das Stadtbauamt und die Zentrale Vergabestelle schließen sich dem Vergabevorschlag an.",
+          "4. Vergabevorschlag:",
+          "Die eingereichten Angebote wurden auf Einhaltung der gestellten Anforderungen, insbesondere in rechnerischer, technischer und wirtschaftlicher Hinsicht geprüft. Die Bieter haben die Eignung zur Auftragsausführung nachgewiesen und alle erforderlichen Nachweise eingereicht. Einziges Zuschlagskriterium ist der Preis. Das Angebot vom 08.01.2025 der Firma Hochdanner Sanitär & Heizung GmbH, [Anschrift im Original] mit brutto 162.224,94 € enthält die niedrigste Angebotssumme. Der Gesamtpreis der Firma Hochdanner Sanitär & Heizung GmbH ist ortsüblich und angemessen.",
+          "Es wird daher vorgeschlagen, der Firma Hochdanner Sanitär & Heizung GmbH, [Anschrift im Original] den Auftrag zu erteilen.",
+          "Eine Begründung der Differenz zwischen Angebotssumme und Kostenberechnung wird in der Sitzung vom Büro Domscheit und Siegordner dargestellt."
+        ],
+        "costs": [
+          "Haushaltsmittel für die bauliche Umsetzung stehen bei der HhSt. 1.1300.9400 zur Verfügung.",
+          "Kostenberechnung: brutto 142.579,85 €; Auftragssumme: brutto 162.224,44 €; Mehrkosten: 19.644,59 €. Die Angebotssumme wird im Vergleich zur Kostenberechnung um 13,7% überschritten."
+        ],
+        "decision": [
+          "Der Auftrag über die Metall- und Schlosserarbeiten am Feuerwehrgerätehaus Bettenfeld wird der Firma Hochdanner Sanitär & Heizung GmbH, [Anschrift im Original] erteilt. Auftragsgrundlage ist das Angebot vom 08.01.2025. Die Auftragssumme beträgt brutto 142.579,85 €."
+        ]
+      }
+    },
+    {
+      "number": "3.6",
+      "title": "Feuerwehrgerätehaus Bettenfeld – Vergabe Sanitär- und Lüftungsanlagen",
+      "reference": "VL-20/2025",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Zentrale Vergabestelle",
+        "background": [
+          "In Bettenfeld soll der Neubau eines Feuerwehrgerätehauses entstehen. Hierfür wurden die Sanitär- und Lüftungsanlagen ausgeschrieben.",
+          "1. Verfahren:",
+          "Die Arbeiten wurden auf Grundlage der Vergabe- und Vertragsordnung für Bauleistungen (VOB/A) im Wege einer beschränkten Ausschreibung ohne Teilnahmewettbewerb ausgeschrieben.",
+          "2. Anzahl der Bieter:",
+          "10 geeignete Fachbetriebe wurden zur Angebotsabgabe aufgefordert. Bis zum Ablauf der Angebotsfrist ging 1 Angebot form- und fristgerecht ein.",
+          "3. Beteiligte:",
+          "Die Prüfung und Wertung erfolgte durch das beauftragte Ingenieurbüro Herzner und Schröder. Diese schlagen vor, die Sanitär- und Lüftungsanlagen an die Firma Bad & Heizung Fischer GmbH, 91522 Ansbach zu vergeben. Das Stadtbauamt und die Zentrale Vergabestelle schließen sich dem Vergabevorschlag an.",
+          "4. Vergabevorschlag:",
+          "Die eingereichten Angebote wurden auf Einhaltung der gestellten Anforderungen, insbesondere in rechnerischer, technischer und wirtschaftlicher Hinsicht geprüft. Die Bieter haben die Eignung zur Auftragsausführung nachgewiesen und alle erforderlichen Nachweise eingereicht. Einziges Zuschlagskriterium ist der Preis. Das Angebot vom 07.01.2025 der Firma Bad & Heizung Fischer GmbH, [Anschrift im Original] mit brutto 62.798,99 € enthält die niedrigste Angebotssumme. Der Gesamtpreis der Firma Bad & Heizung Fischer GmbH ist wirtschaftlich und angemessen. Es wird daher vorgeschlagen, der Firma Bad & Heizung Fischer GmbH, [Anschrift im Original] den Auftrag zu erteilen."
+        ],
+        "costs": [
+          "Haushaltsmittel für die bauliche Umsetzung stehen bei der HhSt. 1.1300.9400 zur Verfügung.",
+          "Kostenberechnung: brutto 67.357,78 €; Auftragssumme: brutto 62.798,99 €;",
+          "Minderkosten: 4.558,79 €."
+        ],
+        "decision": [
+          "Der Auftrag über die Sanitär- und Lüftungsanlagen (Gewerk-Nr. 41) am Feuerwehrgerätehaus Bettenfeld wird der Firma Bad & Heizung Fischer GmbH, [Anschrift im Original] erteilt. Auftragsgrundlage ist das Angebot vom 07.01.2025. Die Auftragssumme beträgt brutto 62.798,99 € zuzüglich Inspektion und Wartung mit brutto 1.100,75 € pro Jahr."
+        ]
+      }
+    },
+    {
+      "number": "3.7",
+      "title": "Feuerwehrgerätehaus Bettenfeld – Vergabe Wärmeversorgungsanlagen",
+      "reference": "VL-21/2025",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Zentrale Vergabestelle",
+        "background": [
+          "In Bettenfeld soll der Neubau eines Feuerwehrgerätehauses mit einem Stellplatz entstehen. Hierfür wurden die Wärmeversorgungsanlagen ausgeschrieben.",
+          "1. Verfahren:",
+          "Die Arbeiten wurden auf Grundlage der Vergabe- und Vertragsordnung für Bauleistungen (VOB/A) im Wege einer beschränkten Ausschreibung ohne Teilnahmewettbewerb ausgeschrieben.",
+          "2. Anzahl der Bieter:",
+          "11 geeignete Fachbetriebe wurden zur Angebotsabgabe aufgefordert. Bis zum Ablauf der Angebotsfrist ging 1 Angebot form- und fristgerecht ein.",
+          "3. Beteiligte:",
+          "Die Prüfung und Wertung erfolgte durch das beauftragte Ingenieurbüro Herzner und Schröder. Diese schlagen vor, die Wärmeversorgungsanlagen an die Firma Bad & Heizung Fischer GmbH, 91522 Ansbach zu vergeben. Das Stadtbauamt und die Zentrale Vergabestelle schließen sich dem Vergabevorschlag vollumfänglich an.",
+          "4. Vergabevorschlag:",
+          "Die eingereichten Angebote wurden auf Einhaltung der gestellten Anforderungen, insbesondere in rechnerischer, technischer und wirtschaftlicher Hinsicht geprüft. Die Bieter haben die Eignung zur Auftragsausführung nachgewiesen und alle erforderlichen Nachweise eingereicht. Einziges Zuschlagskriterium ist der Preis. Das Angebot vom 07.01.2025 der Firma Bad & Heizung Fischer GmbH, [Anschrift im Original] mit brutto 57.988,39 € enthält die niedrigste Angebotssumme. Der Gesamtpreis der Firma Bad & Heizung Fischer GmbH ist wirtschaftlich und angemessen.",
+          "Es wird daher vorgeschlagen, der Firma Bad & Heizung Fischer GmbH, [Anschrift im Original] den Auftrag zu erteilen."
+        ],
+        "costs": [
+          "Haushaltsmittel für die bauliche Umsetzung stehen bei der HhSt. 1.1300.9400 zur Verfügung.",
+          "Kostenberechnung: brutto 76.646,59 €; Auftragssumme: brutto 57.988,39 €;",
+          "Minderkosten: 18.658,20 €"
+        ],
+        "decision": [
+          "Der Auftrag über die Wärmeversorgungsanlagen (Gewerk-Nr. FWGH 42) am Feuerwehrgerätehaus Bettenfeld wird der Firma Bad & Heizung Fischer GmbH, [Anschrift im Original] erteilt. Auftragsgrundlage ist das Angebot vom 07.01.2025. Die Auftragssumme beträgt brutto 57.988,39 € zuzüglich Inspektion und Wartung mit brutto 1.291,15 € pro Jahr."
+        ]
+      }
+    },
+    {
+      "number": "3.8",
+      "title": "Feuerwehrgerätehaus Bettenfeld – Vergabe Elektroarbeiten",
+      "reference": "VL-22/2025",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Zentrale Vergabestelle",
+        "background": [
+          "In Bettenfeld soll der Neubau eines Feuerwehrgerätehauses entstehen. Hierfür wurden die Elektroarbeiten ausgeschrieben.",
+          "1. Verfahren:",
+          "Die Arbeiten wurden auf Grundlage der Vergabe- und Vertragsordnung für Bauleistungen (VOB/A) im Wege einer beschränkten Ausschreibung ohne Teilnahmewettbewerb ausgeschrieben.",
+          "2. Anzahl der Bieter:",
+          "9 geeignete Fachbetriebe wurden zur Angebotsabgabe aufgefordert. Bis zum Ablauf der Angebotsfrist gingen 3 Angebote form- und fristgerecht ein.",
+          "3. Beteiligte:",
+          "Die Prüfung und Wertung erfolgte durch das beauftragte Ingenieurbüro Herzner und Schröder. Diese schlagen vor, die Elektroarbeiten an die Firma Elektro-Glenk GmbH, 74572 Blaufelden-Gammesfeld zu vergeben. Das Stadtbauamt und die Zentrale Vergabestelle schließen sich dem Vergabevorschlag vollumfänglich an.",
+          "4. Vergabevorschlag:",
+          "Die eingereichten Angebote wurden auf Einhaltung der gestellten Anforderungen, insbesondere in rechnerischer, technischer und wirtschaftlicher Hinsicht geprüft. Die Bieter haben die Eignung zur Auftragsausführung nachgewiesen und alle erforderlichen Nachweise eingereicht. Einziges Zuschlagskriterium ist der Preis. Das Angebot vom 08.01.2025 der Firma Elektro-Glenk GmbH, [Anschrift im Original] mit brutto 123.708,04 € enthält die niedrigste Angebotssumme. Der Gesamtpreis der Elektro-Glenk GmbH ist wirtschaftlich und angemessen. Es wird daher vorgeschlagen, der Firma Elektro-Glenk GmbH, [Anschrift im Original] den Auftrag zu erteilen."
+        ],
+        "costs": [
+          "Haushaltsmittel für die bauliche Umsetzung stehen bei der HhSt. 1.1300.9400 zur Verfügung.",
+          "Kostenberechnung: brutto 121.411,27 €; Auftragssumme: brutto 123.708,04 €;",
+          "Mehrkosten: 2.296,77 €"
+        ],
+        "decision": [
+          "Der Auftrag über die Elektroarbeiten (Gewerk-Nr. 44) am Feuerwehrgerätehaus Bettenfeld wird der Firma Elektro-Glenk GmbH, [Anschrift im Original] erteilt. Auftragsgrundlage ist das Angebot vom 08.01.2025. Die Auftragssumme beträgt brutto 123.708,04 € zuzüglich Inspektion und Wartung mit brutto 1.889,72 € pro Jahr."
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "5",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

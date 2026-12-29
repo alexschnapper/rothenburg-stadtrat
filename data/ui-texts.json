@@ -74,6 +74,9 @@
     "original": "Original ansehen",
     "filterLabel": "Gremium",
     "filterAll": "Alle Gremien",
+    "filterGroup": "Nach Gremium filtern",
+    "filterOne": "1 Sitzung in dieser Auswahl.",
+    "filterMany": "{count} Sitzungen in dieser Auswahl.",
     "empty": "Für diese Auswahl sind keine Sitzungen bekannt.",
     "summaryCommittees": "{count} von {total} Ausschusssitzungen seit {since} sind eingepflegt."
   },

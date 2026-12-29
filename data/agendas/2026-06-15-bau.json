@@ -1,0 +1,200 @@
+{
+  "meeting": {
+    "committee": "bau",
+    "date": "2026-06-15",
+    "time": "18:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2026-06-09",
+  "sourceUrl": "https://ratsinfo.rothenburg.de/tops/?__=UGhVM0hpd2NXNFdFcExjZa_0S9hHrroeyrTebyCF6dM",
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 20.04.2026",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Bauausschuss",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2.1",
+      "title": "Pfäffleinsgäßchen 13, Errichtung eines Anbaus",
+      "reference": "VL-137/2026",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Vorhaben:",
+          "Im Erdgeschoss des Anwesens Pfäffleinsgäßchen 13 soll ein Anbau errichtet werden.",
+          "Bauplanungsrecht:",
+          "Die vorgesehene Wohnnutzung ist nach den textlichen Festsetzungen des Bebauungsplans Bebauungsplan Nr. XII A – Innere Altstadt allgemein zulässig.",
+          "Bauordnungsrecht:",
+          "In der geschlossenen Bauweise ist der Anbau als profilgleich mit dem Nachbargebäude zulässig. Der Anbau ist nicht von öffentlicher Verkehrsfläche aus einsehbar.",
+          "Stellungnahmen von Fachbehörden:",
+          "Die Zustimmung des Bayer. Landesamtes für Denkmalpflege liegt bereits mündlich vor."
+        ],
+        "costs": [],
+        "decision": [
+          "Das gemeindliche Einvernehmen zur Errichtung eines Anbaus wird erteilt."
+        ]
+      }
+    },
+    {
+      "number": "2.2",
+      "title": "Klosterhof 13, Nutzungsänderung - Hebammenpraxis",
+      "reference": "VL-138/2026",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Vorhaben:",
+          "Ein Teilbereich des Dachgeschosses soll für eine Hebammenpraxis genutzt werden.",
+          "Bauplanungsrecht:",
+          "Das Anwesen liegt im Geltungsbereich des Bebauungsplans Nr. XII A – Innere Altstadt. Der betroffene Bereich ist als Allgemeines Wohngebiet ausgewiesen.",
+          "Bei einer Hebammenpraxis handelt es sich um eine freiberufliche Tätigkeit im Sinne der BauNVO. Nach den textlichen Festsetzungen des Bebauungsplans sind im Erdgeschoss sowie im Obergeschoss Räume für freie Berufe zulässig.",
+          "Bauplanungsrecht:",
+          "Die notwendigen zwei Stellplätze werden im Erdgeschoss der Scheune untergebracht."
+        ],
+        "costs": [],
+        "decision": [
+          "Das gemeindliche Einvernehmen zur Nutzungsänderung im Dachgeschoss des Anwesen Klosterhof 13 wird erteilt."
+        ]
+      }
+    },
+    {
+      "number": "2.3",
+      "title": "Rödergasse 9, Anbringung von zwei Markisen",
+      "reference": "VL-130/2026",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Vorhaben:",
+          "Über den Schaufenstern der Süd- und Westseite des Anwesens Rödergasse 9 sollen zwei Markisen angebracht werden.",
+          "Bauplanungsrecht:",
+          "Bauplanungsrechtliche Gesichtspunkte sind nicht betroffen.",
+          "Bauordnungsrecht:",
+          "Nach § 7 der Baugestaltungssatzung sind Markisen unzulässig. Im Wege der Abweichung können Markisen zugelassen werden, wenn sie die Fassade des Gebäudes sowie das Straßen- bzw. Ortsbild nicht nachteilig beeinflussen und die Anbringung zum Schutz der in den Schaufenstern auszustellenden Waren notwendig ist.",
+          "Wie auf den beigefügten Lichtbildern ersichtlich benötigt die ausgestellte Ware einen Sonnenschutz.",
+          "Aus Sicht der Verwaltung ist daher eine Abweichung mit folgenden Maßgaben denkbar:",
+          "An der Südseite darf nur über dem linken Schaufenster eine Markise angebracht werden.",
+          "Beide Markisen sind mit einer Abdeckung aus Blech zu versehen. Die Überdachung hat sich an dem vorhandenen Bestand auf der Südseite zu orientieren. Notwendige Details sind mit dem Stadtbauamt vor Ausführung abzustimmen. Der Volant darf nur in Stoff und ohne Kunststoffabdeckung ausgeführt werden. Das Gestänge ist im Farbton Anthrazit matt auszuführen."
+        ],
+        "costs": [],
+        "decision": [
+          "Das gemeindliche Einvernehmen wird mit der notwendigen Abweichung von § 7 Abs. 1 der Baugestaltungssatzung erteilt."
+        ]
+      }
+    },
+    {
+      "number": "2.4",
+      "title": "Neubau Einfamilienwohnhaus mit Doppelgarage Philosophenweg 33, 91541 Rothenburg o.d.T. - Antrag auf Befreiungen vom BPlan Philosophenweg XVII",
+      "reference": "VL-104/2026",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Technik",
+        "background": [
+          "Vorhaben:",
+          "Der Bauherr beantragt den Bau eines Einfamilienwohnhauses mit Doppelgarage mit gleichzeitigem Antrag von 3 Befreiungen von den Festsetzungen des Bebauungsplans.",
+          "Bauplanungsrecht:",
+          "Das Einfamilienwohnhaus mit Doppelgarage soll im Philosophenweg 33, FlStNr. 3263/10 im Bebauungsplan XVII „Philosophenweg“ errichtet werden.",
+          "Es sind folgende Abweichungen vom Bebauungsplan vorgesehen:",
+          "Abweichung 1:",
+          "Die Garage und ein kleiner Teil des Hauptgebäudes im Westen soll mit einem Flachdach errichtet werden.",
+          "Der Bebauungsplan sieht hier nach Nr. 2.2.1 ein Satteldach, Zeltdach oder Walmdach vor. Zur Begründung wird angegeben, dass das Flachdach bewusst gewählt wurde, um das Bauvolumen und die äußere Höhenwirkung gegenüber der geneigten Dachform zu reduzieren. Die Abweichung ordnet sich in das Nebenbauwerk unter und beeinträchtigt weder das Ortsbild noch nachbarliche Belange.",
+          "Abweichung 2:",
+          "Weiterhin soll die Traufhöhe statt wie in Nr. 2.2.2 des Bebauungsplans und Nr. 7.2 der Begründung festgelegt von 3,50 m auf 4,80 m festgesetzt und somit um 1,30 m überschritten werden. Diese Überschreitung betrifft ausschließlich die Südseite und wird mit der besonderen topographischen Situation des Grundstücks sowie der hanggerechten Einpassung des Gebäudes begründet. Die Firsthöhe von 8,0 m wird eingehalten.",
+          "Abweichung 3:",
+          "Der Eingangsbereich im Norden soll statt der nach Nr. 10.1/10.2 des Bebauungsplans und der EWS der Stadt Rothenburg vom 23.12.2013 festgelegten 422,40 m 422,72 m üNHN betragen und wird somit um 0,32 m höher ausgeführt als erlaubt, um hier eine funktionale und angemessene Erschließung zu ermöglichen. Die Überschreitung ist mit 0,32 m lediglich geringfügig und betrifft nur Teilbereiche.",
+          "Die beantragte Befreiung nach § 31 Abs. 2 BauGB ist städtebaulich vertretbar, da öffentliche sowie nachbarliche Belange nicht beeinträchtigt werden und die Grundzüge der Planung gewahrt bleiben.",
+          "Bauordnungsrecht:",
+          "Nicht betroffen."
+        ],
+        "costs": [],
+        "decision": [
+          "Das Einvernehmen zu o.g. Befreiungen nach § 31 Abs. 2 BauGB im Bebauungsplan XVII „Philosophenweg“ hinsichtlich der Dachform, der Traufhöhe und der Anhebung des Grundstückes wird erteilt."
+        ]
+      }
+    },
+    {
+      "number": "2.5",
+      "title": "Dr.-Bühler-Straße 16, Neubau einer Arztpraxis",
+      "reference": "MI-41/2026",
+      "proposal": {
+        "kind": "Mitteilungsvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Vorhaben:",
+          "Im südlichen Grundstücksbereich soll eine erdgeschossige Facharztpraxis errichtet werden.",
+          "Bauplanungsrecht:",
+          "Das Vorhaben befindet sich im Geltungsbereich des Bebauungsplans VIII B – Gewerbegebiet Südwest.",
+          "Der betroffene Bereich ist als Gewerbegebiet gem. § 8 BauNVO ausgewiesen.",
+          "In dem Gewerbegebiet sind Anlagen für die Berufsausübung freiberuflich Tätiger allgemein zulässig. Da die Festsetzungen des Bebauungsplans VIII B eingehalten werden konnte der Antrag im Genehmigungsfreistellungsverfahren behandelt werden."
+        ],
+        "costs": [],
+        "decision": []
+      }
+    },
+    {
+      "number": "2.6",
+      "title": "Gut Burgstall, Errichtung einer PV-Anlage auf Nebengebäude",
+      "reference": "VL-126/2026",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Bauvorhaben:",
+          "Der Antragsteller plant die Errichtung einer vollflächigen PV-Anlage auf der südlichen Dachfläche eines Nebengebäudes mit schwarzen (hilfsweise mit roten) Modulen.",
+          "Bauplanungsrecht:",
+          "Das Vorhaben befindet sich im Außenbereich gemäß § 35 BauGB. Das Gut Burgstall liegt südwestlich von Rothenburg ob der Tauber oberhalb des Schandtaubertals.",
+          "Bauordnungsrecht:",
+          "Das Vorhaben der Errichtung der PV-Anlage ist gemäß Art. 57 Abs. 1 Nr. 3. a) BayBO verfahrensfrei. Das Anwesen ist jedoch als Einzeldenkmal in der Anlage zur Baugestaltungssatzung der Stadt Rothenburg ob der Tauber gelistet. Gemäß § 10 der Baugestaltungssatzung sind PV-Anlage unzulässig. Der Antragsteller benötigt daher eine Abweichung gemäß Art. 63 Abs. 1 BayBO iVm § 14 Baugestaltungssatzung. Des Weiteren wird eine denkmalschutzrechtliche Erlaubnis nach Art. 6 BayDSchG benötigt. Die geplante PV-Anlage ist vom öffentlichen Verkehrsraum nahezu nicht einsehbar.",
+          "Aus Sicht des Stadtbauamtes sowie des Landesamtes für Denkmalpflege kann die Abweichung mit roten Modulen erteilt werden."
+        ],
+        "costs": [],
+        "decision": [
+          "1. Das gemeindliche Einvernehmen zur Errichtung einer PV-Anlage mit schwarzen Modulen auf einem Nebengebäude des Gut Burgstall, sowie eine Abweichung der Baugestaltungssatzung gemäß Art. 63 Abs. 1 BayBO iVm § 14 Baugestaltungssatzung wird nicht erteilt.",
+          "2. Das gemeindliche Einvernehmen zur Errichtung einer PV-Anlage mit roten Modulen auf einem Nebengebäude des Gut Burgstall, sowie eine Abweichung der Baugestaltungssatzung gemäß Art. 63 Abs. 1 BayBO iVm § 14 Baugestaltungssatzung wird erteilt."
+        ]
+      }
+    },
+    {
+      "number": "2.7",
+      "title": "Außenbestuhlung Untere Schmiedgasse 14",
+      "reference": "VL-146/2026",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Einwohnermeldeamt",
+        "background": [
+          "Es wurde für das Anwesen Untere Schmiedgasse 14, 91541 Rothenburg ob der Tauber ein Antrag auf Außenbestuhlung auf dem gehfreundlichen Belag gestellt. Die Außenbestuhlung soll auf 1,74m² (3m Länge x 0,58cm Breite) erfolgen.",
+          "Bereits bei Antragstellungen von Außenbestuhlungen im Jahr 2011 (VL 176/2011 und 267/2011) und 2013 (VL 60/2013) am Anwesen Untere Schmiedgasse 14, 91541 Rothenburg ob der Tauber und bei der Antragstellung einer Außenbestuhlung am Anwesen Untere Schmiedgasse 16, 91541 Rothenburg ob der Tauber (vgl. VL-185/2014) wurden zusätzlich Stellungnahmen der Feuerwehr und der Polizei eingeholt. Sowohl die Feuerwehr als auch die Polizei sprachen sich sehr deutlich gegen eine Außenbestuhlung an dieser Örtlichkeit aus. Die Aktualisierten Stellungnahmen der Polizei und der Feuerwehr liegen bei.",
+          "Eine aktuelle Bewertung durch das Straßenverkehrsamt führt zum Ergebnis, dass an dieser Stelle durch die Außenbestuhlung eine Gefahrenquelle geschaffen würde.",
+          "Aus straßenverkehrsrechtlicher Sicht sollte hier keine Außenbestuhlung erlaubt werden.",
+          "Durch eine Außenbestuhlung an dieser Stelle würde auch der gehfreundliche Belag nicht mehr bzw. nur noch eingeschränkt zur Verfügung stehen. Der gehfreundliche Belag sollte zukünftig nicht mehr durch eine Außenbestuhlung so stark eingeschränkt werden, dass z. B. eine Nutzung durch Rollstuhlfahrer oder Rollatoren behindert wird."
+        ],
+        "costs": [
+          "ca. 121,80€"
+        ],
+        "decision": [
+          "Die Außenbestuhlung am Anwesen Untere Schmiedgasse 14, 91541 Rothenburg ob der Tauber wird nicht erlaubt."
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "4",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

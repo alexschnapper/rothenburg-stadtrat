@@ -1,0 +1,48 @@
+{
+  "meeting": {
+    "committee": "council",
+    "date": "2025-12-08",
+    "time": "18:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2025-12-01",
+  "sourceUrl": "https://ratsinfo.rothenburg.de/tops/?__=UGhVM0hpd2NXNFdFcExjZeyEMugQp5KNHCNNrt2m_KY",
+  "items": [
+    {
+      "number": "1",
+      "title": "Bebauungsplan XXX „Am Himmelweiher“ – Grundsatzbeschluss zur Änderung des Bebauungsplans XXX „Am Himmelweiher“ im Bauleitverfahren mit dem Erfordernis einer erneuten 3. Auslegung",
+      "reference": "VL-301/2025",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Die Stadt Rothenburg hatte beschlossen einen Bebauungsplan im Osten der Stadt, nördlich der Schweinsdorfer Straße, zur Schaffung von neuem Wohnraum zu entwickeln. In diesem Plangebiet sollte ein großer Bereich gemeinsam mit einem Projektträger mit einer auf das EOF-Förderprogramm zugeschnittenen Bebauung für sozialen Wohnungsbau und einem 8 - gruppigen Kindergarten realisiert werden. Dies kann in der geplanten Form nicht umgesetzt werden, da die erforderlichen Fördertöpfe derzeit leer sind. Auf die zahlreichen Behandlungen in den verschiedenen Stadtratssitzungen wird verwiesen.",
+          "Allerdings möchte die Stadt Rothenburg nach wie vor zeitnah Wohnraum schaffen, deshalb hat das Stadtbauamt bereits einen Entwurf zur Umplanung des Gebietes erarbeitet.",
+          "Das südliche Plangebiet bleibt hierbei nahezu unverändert. Das Gebiet nördlich des Himmelweihers soll in mehrere Parzellen aufgeteilt werden. Hier sollen Flächen für einen dringend benötigten Kindergarten und auch weiterhin Flächen für sozialgeförderten Wohnungsbau ermöglicht werden. Außerdem sind Mehrfamilienhäuser und eine weitere kleinteilige Bebauung durch Einfamilienhäuser oder Doppelhäuser geplant.",
+          "Die derzeit noch geplante Verbindungsstraße von der Schweinsdorfer Straße bis zum Anschluss zur Würzburger Straße sollte nicht realisiert werden.",
+          "Falls der Stadtrat der Planungsvariante zustimmt, so werden die Planer mit der Ausarbeitung der Unterlagen beauftragt, die für eine Weiterführung des Bebauungsplanverfahrens erforderlich sind.",
+          "Nach einer erneuten Behandlung im Stadtrat muss dann eine neue dritte Auslegung der Unterlagen erfolgen.",
+          "Sollten keine neuen entscheidenden Punkte im Bauleitverfahren auftauchen, so könnte der Bebauungsplan im Frühjahr 2026 als Satzung beschlossen werden."
+        ],
+        "costs": [
+          "Es entstehen weitere Planungskosten für die Umplanungen. Außerdem gibt es durch den Wegfall des Projektträgers keine Kostenbeteiligung oder Einnahmen durch einen frühzeitigen Grundstücksverkauf. Die Stadt muss die Erschließungskosten vorfinanzieren. Durch den Wegfall eines Teils der Verbindungsstraße reduzieren sich die Baukosten. Erst bei Verkauf der einzelnen Baugrundstücke und durch die danach zu erhebenden Erschließungsbeiträge kann eine Deckung der Finanzausgaben erfolgen."
+        ],
+        "decision": [
+          "Der Stadtrat stimmt dem oben erläuterten Vorgehen zu und beauftragt die Verwaltung, die erforderlichen Änderungen beim B-Planverfahren „Am Himmelweiher“ auf Grundlage der heute vorgestellten Planung des Stadtbauamtes in die Wege zu leiten."
+        ]
+      }
+    },
+    {
+      "number": "2",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "3",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

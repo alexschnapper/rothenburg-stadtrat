@@ -198,7 +198,40 @@
       </button>
     </section>
 
-    <!-- Erscheint nur, wenn eine Tagesordnung geladen wurde -->
+    <!-- Füllt assets/js/archive.js -->
+    <section
+      id="archive"
+      class="agenda archive"
+      aria-labelledby="archiveTitle"
+      hidden
+    >
+      <h2 id="archiveTitle" data-ui-text="archive.title">
+        Vergangene Sitzungen
+      </h2>
+      <p data-ui-text="archive.notice">
+        Diese Seite zeigt nur Tagesordnungen, die bisher übernommen wurden. Die
+        Termine seit 2025 stammen aus dem Kalender der Stadt, ältere aus den
+        Sitzungspaketen.
+      </p>
+      <!-- Füllt archive.js mit einem Knopf je Gremium -->
+      <div
+        id="archiveFilter"
+        class="archive-filter"
+        role="group"
+        aria-label="Nach Gremium filtern"
+        data-ui-aria-label="archive.filterGroup"
+      ></div>
+      <p id="archiveStatus" class="archive-status" role="status"></p>
+      <div
+        id="archiveTabs"
+        class="archive-tabs"
+        role="tablist"
+        aria-labelledby="archiveTitle"
+      ></div>
+      <div id="archivePanels"></div>
+    </section>
+
+    <!-- Erscheint für eine gewählte oder eine bevorstehende Sitzung -->
     <section
       id="agenda"
       class="agenda"
@@ -224,36 +257,6 @@
       >
         Original im Ratsinformationssystem
       </a>
-    </section>
-
-    <!-- Füllt assets/js/archive.js -->
-    <section
-      id="archive"
-      class="agenda archive"
-      aria-labelledby="archiveTitle"
-      hidden
-    >
-      <h2 id="archiveTitle" data-ui-text="archive.title">
-        Vergangene Sitzungen
-      </h2>
-      <p data-ui-text="archive.notice">
-        Diese Seite zeigt nur Tagesordnungen, die bisher übernommen wurden. Die
-        Termine seit 2025 stammen aus dem Kalender der Stadt, ältere aus den
-        Sitzungspaketen.
-      </p>
-      <p class="archive-filter">
-        <label for="archiveFilter" data-ui-text="archive.filterLabel">
-          Gremium
-        </label>
-        <select id="archiveFilter"></select>
-      </p>
-      <div
-        id="archiveTabs"
-        class="archive-tabs"
-        role="tablist"
-        aria-labelledby="archiveTitle"
-      ></div>
-      <div id="archivePanels"></div>
     </section>
 
     <p>

@@ -86,7 +86,9 @@ test.describe("Vergangene Sitzungen", () => {
 
   test("öffnet eine ältere Tagesordnung", async ({ page }) => {
     await open(page);
-    await expect(page.locator("#agendaList")).toContainText("Neuer Punkt");
+    // Ohne Auswahl steht hier keine vergangene Sitzung.
+    await expect(page.locator("#agenda")).toBeHidden();
+    await expect(page.locator("#agendaEmpty")).toBeHidden();
 
     await page.getByRole("tab", { name: "2025" }).click();
     await expect(page.getByText("Verabschiedung Haushalt")).toBeVisible();
@@ -170,23 +172,52 @@ test.describe("Vergangene Sitzungen", () => {
       past("2026-11-26", "Ausschuss für Bau", "bau")
     ], ["2026-11-26", id]);
 
-    // Ohne Auswahl erscheint der Stadtrat, auch bei gleichem Datum.
-    await expect(page.locator("#agendaList")).toContainText("Neuer Punkt");
     await expect(page.locator("#archiveSummary li")).toHaveText([
       "1 von 4 Stadtratssitzungen seit Februar 2025 sind eingepflegt.",
       "1 von 2 Ausschusssitzungen seit Mai 2025 sind eingepflegt."
     ]);
 
-    const filter = page.locator("#archive").getByLabel("Gremium");
-    await expect(filter.locator("option")).toHaveText([
+    const filter = page.getByRole("group", { name: "Nach Gremium filtern" });
+    const chip = (name) => filter.getByRole("button", { name, exact: true });
+    const items = page.locator(".archive-item:visible");
+    const status = page.locator("#archiveStatus");
+
+    await expect(filter.getByRole("button")).toHaveText([
       "Alle Gremien", "Stadtrat", "Bauausschuss", "Kulturausschuss"
     ]);
-    await filter.selectOption("kultur");
+    await expect(chip("Alle Gremien")).toHaveAttribute("aria-pressed", "true");
+    await expect(items).toHaveCount(3);
+
+    // 2026 gibt es keinen Kulturausschuss: Das passende Jahr geht auf.
+    await chip("Kulturausschuss").click();
+    await expect(page.getByRole("tab", { name: "2025" })).toHaveAttribute(
+      "aria-selected",
+      "true"
+    );
+    await expect(items).toHaveCount(1);
+    await expect(status).toHaveText("1 Sitzung in dieser Auswahl.");
+    await expect(chip("Alle Gremien")).toHaveAttribute("aria-pressed", "false");
+
+    // Gremien lassen sich verbinden und einzeln wieder herausnehmen.
+    await chip("Bauausschuss").click();
+    await expect(status).toHaveText("2 Sitzungen in dieser Auswahl.");
+    await page.getByRole("tab", { name: "2026" }).click();
+    await expect(items).toHaveCount(1);
+    await chip("Kulturausschuss").click();
+    await expect(status).toHaveText("1 Sitzung in dieser Auswahl.");
+    await page.getByRole("tab", { name: "2025" }).click();
     await expect(page.getByRole("tabpanel")).toContainText(
       "Für diese Auswahl sind keine Sitzungen bekannt."
     );
-    await filter.selectOption("bau");
-    await expect(page.locator(".archive-item:visible")).toHaveCount(1);
+
+    // "Alle Gremien" setzt die Auswahl zurück.
+    await chip("Alle Gremien").click();
+    await expect(status).toHaveText("");
+    await expect(chip("Bauausschuss")).toHaveAttribute("aria-pressed", "false");
+    await expect(items).toHaveCount(3);
+
+    await chip("Bauausschuss").click();
+    await expect(items).toHaveCount(1);
     await page
       .getByRole("link", { name: "26. November 2026, Bauausschuss", exact: true })
       .click();
@@ -200,6 +231,16 @@ test.describe("Vergangene Sitzungen", () => {
     await expect(page.locator("#agenda")).toContainText(
       "Wie der Ausschuss entschieden hat"
     );
+  });
+
+  test("steht zwischen Suche und Tagesordnung", async ({ page }) => {
+    await open(page, "/sitzungen.html?sitzung=2025-03-27");
+
+    expect(
+      await page
+        .locator("#search, #archive, #agenda")
+        .evaluateAll((sections) => sections.map(({ id }) => id))
+    ).toEqual(["search", "archive", "agenda"]);
   });
 
   test("funktioniert ohne Kalender", async ({ page }) => {

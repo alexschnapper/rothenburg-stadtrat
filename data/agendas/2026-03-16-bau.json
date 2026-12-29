@@ -1,0 +1,187 @@
+{
+  "meeting": {
+    "committee": "bau",
+    "date": "2026-03-16",
+    "time": "18:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2026-03-10",
+  "sourceUrl": "https://ratsinfo.rothenburg.de/tops/?__=UGhVM0hpd2NXNFdFcExjZVYXgCn-PMr3zovHxCldXmo",
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 19.01.2026",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 23.02.2026",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "3",
+      "title": "Bauausschuss mit Baubeirat",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "3.1",
+      "title": "Heugasse 9 – Nutzungsänderung Verkaufsfläche in gemeinschaftliches und betreutes Wohnen",
+      "reference": "VL-45/2026",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Vorhaben:",
+          "Das Gebäude Heugasse 9 soll für gemeinschaftliches und betreutes Wohnen genutzt werden.",
+          "Baulich wird hierzu lediglich im I. Obergeschoss eine vorhandene Türe zwischen zwei Zimmer geschlossen.",
+          "Bauplanungsrecht:",
+          "Das Vorhaben liegt im Geltungsbereich des Bebauungsplans Nr. XII A – Innere Altstadt. Als Anlage für soziale Zwecke ist es in dem ausgewiesenen Allgemeinen Wohngebiet nur ausnahmsweise zulässig.",
+          "Zusätzlich ist ab dem II. Obergeschoss nur eine Wohnnutzung zulässig. Es ist daher noch eine Befreiung von dieser Festsetzung des Bebauungsplan erforderlich.",
+          "Der Ausnahme und der Befreiung kann so zugestimmt werden, da es sich um eine Wohnähnliche Nutzung handelt und die Räumlichkeiten ohne Umbaumaßnahmen wieder zu regulären abgeschlossenen Wohneinheiten umgewandelt werden können.",
+          "Bauordnungsrecht:",
+          "Bauordnungsrechtliche Gesichtspunkte werden im vereinfachten Verfahren nicht geprüft. Der Stellplatzbedarf ist durch den Bestand gedeckt. Es sind keine weiteren Stellplätze erforderlich."
+        ],
+        "costs": [],
+        "decision": [
+          "Das gemeindliche Einvernehmen zur Nutzungsänderung wird mit der notwendigen Ausnahme sowie der notwendigen Befreiung von § 2 der textlichen Festsetzungen des Bebauungsplans Bebauungsplan Nr. XII A – Innere Altstadt als Anlage für soziale Zwecke erteilt."
+        ]
+      }
+    },
+    {
+      "number": "3.2",
+      "title": "Heugasse 10, Nutzungsänderung – Wohnen zu Laden sowie Schank- und Speisewirtschaft",
+      "reference": "VL-50/2026",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Vorhaben:",
+          "In dem Gebäude befinden sich zwei Wohneinheiten. Die Wohneinheit im Erdgeschoss soll in einen Verkaufsladen sowie eine Schank- und Speisewirtschaft umgenutzt werden.",
+          "Bauplanungsrecht:",
+          "Das Anwesen liegt im Geltungsbereich des Bebauungsplans Bebauungsplan Nr. XII B – Äußere Altstadt. Der betroffene Bereich ist als Allgemeines Wohngebiet ausgewiesen.",
+          "In dem allgemeinen Wohngebiet sind im Erdgeschoss Läden zulässig, die der Versorgung des Gebiets dienen. Der Verkauf von Bier in Flaschen kann hierunter eingeordnet werden.",
+          "Unzulässig sind neue Schank- und Speisewirtschaften. Somit ist die Nutzung als Gastraum und der Stehausschank nicht möglich.",
+          "Bauordnungsrecht:",
+          "Für den Ladenbereich kann ein Stellplatz als Bestand anerkannt werden. Für die Nutzung als Schank- und Speisewirtschaft wären noch zwei zusätzliche Stellplätze nachzuweisen bzw. abzulösen.",
+          "Zur durchgeführten Nachbarbeteiligung wird auf das Begleitschreiben zum Antragseingang vom 24.02.2026 verwiesen."
+        ],
+        "costs": [],
+        "decision": [
+          "Das gemeindliche Einvernehmen zur Nutzungsänderung des Erdgeschosses in ein Ladengeschäft wird erteilt.",
+          "Das gemeindliche Einvernehmen zur Nutzungsänderung des Erdgeschosses in eine Schank- und Speisewirtschaft wird versagt. Die notwendige Befreiung von den Festsetzungen des Bebauungsplans Bebauungsplan Nr. XII B – Äußere Altstadt wird nicht erteilt."
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Bauausschuss",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "4.1",
+      "title": "Sanierung Großer Lindleinsee, Rothenburg ob der Tauber – Nachtrag 03 und 04",
+      "reference": "VL-48/2026",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Tiefbau Technik",
+        "background": [
+          "Die Firma Johann Stein GmbH, Neusitz, erhielt am 22.05.2025 den Auftrag für die Sanierung des Großen Lindleinsees mit einer Auftragssumme in Höhe von 463.945,30 €.",
+          "Die Nachträge 01 – 02 der Firma Johann Stein GmbH, Neusitz, mit einer gesamten Nachtragssumme von 32.583,74 € wurden bereits genehmigt.",
+          "Durch den Nachtrag 02 sind aus dem ursprünglichen LV die Positionen 3.13, 4.1 und ein Teil von 3.14 entfallen. Dadurch haben sich Minderkosten in Höhe von -12.552,12 € ergeben.",
+          "Ein weiterer Nachtrag (03) wurde von der Firma Johann Stein GmbH, Neusitz, am 30.01.2026 in Höhe von 7.043,59 € vorgelegt.",
+          "Die bestehenden Spundwände weisen aktuell nicht die geforderte Dichtheit auf. Um die erforderliche Abdichtung sicherzustellen, ist daher vorgesehen, Lehm in die Spundwände einzubringen.",
+          "Der Nachtrag 04 vom 13.02.2026 in Höhe von 810,09 € von der Firma Johann Stein GmbH, Neusitz, beinhaltet die Lieferung von zusätzlichen Formstücken aus Gusseisen am Ablaufschieber.",
+          "Es ergibt sich durch alle Nachträge eine gesamte Auftragserhöhung in Höhe von 27.885,30 € und eine Gesamtvergütung in Höhe von 491.830,60 €",
+          "Die Arbeiten wurden vom Ingenieurbüro BFI Zeiser, Ellwangen, fachlich und rechnerisch geprüft, die Preise sind angemessen.",
+          "Seitens der Zentralen Vergabestelle steht einer Beauftragung nichts entgegen."
+        ],
+        "costs": [
+          "Mittel stehen auf der HHSt. 1.6900.9520 – Umsetzung Gewässerentwicklungskonzept Lindleinsee – zur Verfügung."
+        ],
+        "decision": [
+          "Die Beauftragung der Nachträge 03 und 04 der Firma Johann Stein GmbH, Neusitz, in Höhe von 7.853,68 €, auf Grundlage der Angebote vom 30.01.2026 und 13.02.2026, wird genehmigt."
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "title": "Vergaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "5.1",
+      "title": "Erweiterungsbau Toppler-Grundschule — Vergabe der Fliesenarbeiten, Gewerk 3.24",
+      "reference": "VL-17/2026",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Zentrale Vergabestelle",
+        "background": [
+          "Für den Erweiterungsbau der Toppler-Grundschule steht die Beauftragung der Leistungen des Gewerks 3.24 - Fliesenarbeiten an.",
+          "1. Verfahren:",
+          "Das Vergabeverfahren erfolgte aufgrund der Bestimmungen im Anwendungsbereich der Richtlinie 2014/24/EU und der Vergabe- und Vertragsordnung für Bauleistungen Abschnitt 2 (VOB/A-EU) im Wege eines Offenen Verfahrens.",
+          "2. Anzahl der Bieter:",
+          "Bei der Ausschreibung hatten europaweit Unternehmer die Möglichkeit zur Angebotsabgabe. Insgesamt haben 29 Firmen Interesse bekundet und 11 davon haben form- und fristgerecht ein Angebot abgegeben. Die Spanne der Wertungssummen reicht dabei von 95.204,40 € bis 61.624,39 €.",
+          "3. Vergabevorschlag:",
+          "Das beauftragte Büro Grellmann Architekten BDA aus Würzburg hat alle Bieter auf Eignung geprüft und deren Angebote der Prüfung und Wertung, insbesondere in rechnerischer, technischer und wirtschaftlicher Hinsicht unterzogen. Alleiniges Wertungskriterium ist der Preis.",
+          "Im Zuge der Prüfung zur Vergabe waren durch die vier bestplatzierten Firmen Unterlagen nachzureichen. Die bestplatzierte Firma Marmai Fliesen GmbH aus 08134 Langenweißbach kam der fristgerechten Nachforderung relevanter Unterlagen nicht nach und ist demzufolge aus dem Vergabeverfahren auszuschließen. Die zweitplatzierte Firma Rene Weber Fliesenhaus GmbH, [Anschrift im Original] ist präqualifiziert, so dass von einer ordnungsgemäßen Ausführung ausgegangen werden kann. Der Vergabevorschlag sieht daher vor, ihr den Zuschlag auf das Angebot vom 18.02.2026 zu erteilen. Die Auftragssumme beläuft sich auf brutto 63.212,40 €.",
+          "Das Stadtbauamt und die Zentrale Vergabestelle schließen sich dem Vorschlag an."
+        ],
+        "costs": [
+          "Haushaltsmittel stehen bei der HhSt. 1.2110.9400 zur Verfügung.",
+          "Kostenfortschreibung: brutto 72.290,60 €.",
+          "Auftragssumme: brutto 63.212,40 €.",
+          "Minderkosten: 9.077,60 €."
+        ],
+        "decision": [
+          "Der Auftrag für die Fliesenarbeiten (Gewerk 3.24) im Rahmen des Erweiterungsbaus der Toppler-Grundschule in Rothenburg ob der Tauber wird der Firma Rene Weber Fliesenhaus GmbH, [Anschrift im Original] nach Ablauf der gesetzlichen Wartefrist gemäß §134 GWB erteilt. Auftragsgrundlage ist das Angebot vom 18.02.2026. Die Auftragssumme beträgt brutto 63.212,40 €."
+        ]
+      }
+    },
+    {
+      "number": "5.2",
+      "title": "Erweiterungsbau Toppler-Grundschule – Vergabe der Innenputz- und Malerarbeiten, Gewerk 3.23",
+      "reference": "VL-18/2026",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Zentrale Vergabestelle",
+        "background": [
+          "Für den Erweiterungsbau der Toppler-Grundschule steht das Gewerk Innenputz- und Malerarbeiten zur Beauftragung an. Das Leistungspaket umfasst Putzarbeiten, Spachtelarbeiten, Maler- und Tapezierarbeiten.",
+          "1. Verfahren:",
+          "Die Bauleistungen wurden als beschränktes Verfahren nach den Bestimmungen der Vergabe- und Vertragsordnung für Bauleistungen (VOB/A) ausgeschrieben.",
+          "2. Anzahl Bieter:",
+          "Insgesamt wurden 15 Fachfirmen zur Angebotsabgabe aufgefordert. Es sind zwei Angebote form- und fristgerecht eingegangen.",
+          "3. Vergabevorschlag:",
+          "Die eingereichten Angebote wurden auf Einhaltung der gestellten Anforderungen, insbesondere in rechnerischer, technischer und wirtschaftlicher Hinsicht durch das beauftragte Büro Grellmann Architekten BDA aus Würzburg geprüft und gewertet. Im Zuge der Prüfung zur Vergabe der Innenputz- und Malerarbeiten waren durch die bestplatzierte Firma Unterlagen nachzureichen. Die Firma Karl Schmidt GmbH hat alle erforderlichen Nachweise fristgerecht und vollständig nachgereicht. Alleiniges Wertungskriterium ist der Preis.",
+          "Der Vergabevorschlag sieht vor, den Zuschlag für das Gewerk Innenputz- und Malerarbeiten der Firma Karl Schmidt GmbH, [Anschrift im Original] auf das Angebot vom 09.02.2026 zu erteilen. Die Auftragssumme beläuft sich auf brutto 63.159,37 €.",
+          "Das Stadtbauamt und die Zentrale Vergabestelle schließen sich dem Vorschlag an."
+        ],
+        "costs": [
+          "Haushaltsmittel stehen bei der HhSt. 1.2110.9400 zur Verfügung.",
+          "Auftragssumme: brutto 63.159,37 €",
+          "Kostenfortschreibung: brutto 63.930,60 € (Stand Feb. 2026)",
+          "Minderkosten: 771,23€"
+        ],
+        "decision": [
+          "Der Auftrag für die Innenputz- und Malerarbeiten (Gewerk 3.23) im Rahmen des Erweiterungsbaus der Toppler-Grundschule in Rothenburg ob der Tauber wird der Firma Karl Schmidt GmbH, [Anschrift im Original] erteilt. Auftragsgrundlage ist das Angebot vom 09.02.2026. Die Auftragssumme beträgt brutto 63.159,37 €."
+        ]
+      }
+    },
+    {
+      "number": "6",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "7",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

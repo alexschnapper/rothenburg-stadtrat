@@ -1,0 +1,180 @@
+{
+  "meeting": {
+    "committee": "council",
+    "date": "2025-01-16",
+    "time": "19:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2025-01-09",
+  "sourceUrl": "https://ratsinfo.rothenburg.de/tops/?__=UGhVM0hpd2NXNFdFcExjZYk0gmpaIxnP93svRZyrYEk",
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 19.12.2024",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Haushaltsberatung Teil 1",
+      "reference": "BV-1/2025",
+      "proposal": {
+        "kind": "Beratungsvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Die Haushaltsplanentwürfe 2025 (einschließlich der Anlagen) der Stadt und der von der Stadt verwalteten Stiftungen wurden den Stadträtinnen und Stadträten im Dezember 2024 sowohl in Papierform – soweit dies gewünscht war – als auch digital im SD-Net zur Verfügung gestellt.",
+          "Es folgt heute die 1. Beratung:",
+          "1. Mündlicher Bericht",
+          "2. Beratungsfolge Haushaltsplanentwurf:",
+          "a) 1. Fortschreibung zum Haushaltsentwurf der Stadt.",
+          "b) Verwaltungshaushalt der Stadt (S. 79 bis 357 des AKDB-Entwurfs).",
+          "c) Bauhaushalt der Stadt (nur Verwaltungshaushalt rosa Seiten von S. 32 bis 43).",
+          "Es werden wie in den vergangenen Jahren nicht mehr die Seiten des Haushaltsplanentwurfes einzeln aufgerufen, sondern nur der jeweilige Einzelplan. Dann werden von der Verwaltung die schriftlich gestellten Anfragen der Stadtratsfraktionen beantwortet. Den Mitgliedern des Stadtrates bleibt es unbenommen, weitere mündliche Anfragen in der Sitzung zu stellen."
+        ],
+        "costs": [],
+        "decision": []
+      }
+    },
+    {
+      "number": "3",
+      "title": "Stadtentwicklung – Antrag der FRV",
+      "reference": "MI-1/2025",
+      "proposal": {
+        "kind": "Mitteilungsvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Straßen und Plätze:",
+          "Einen mittelfristigen Zeitplan zur Sanierung von Straßen und Plätzen im Rothenburger Gemeindegebiet gibt es von Seiten des Stadtbauamtes nicht.",
+          "Herr Dag Schöyen (damals Stadtbaumeister der Stadt Miltenberg) war am 03.06.2019 in der Bauausschusssitzung und hielt einen Vortrag, bei dem deutlich wurde, dass pro Jahr in Rothenburg ca. 2% der kommunalen Straßen grundlegend saniert werden müssten, um zumindest den Bestand zu erhalten. Bei ca. 100 Kilometer Straßennetz (Tendenz steigend) und einer durchschnittlichen Haltbarkeit von 50 Jahren wären dies 2 Kilometer pro Jahr. Dies würde eine Investition von ca. zwei Millionen Euro jährlich bedeuten. Derzeit gibt es weder die finanziellen Mittel, noch die Personalausstattung bei der Stadtverwaltung, um dieses Programm zu realisieren.",
+          "Es werden jedoch jährlich im Schnitt 400.000,- € für Straßen- und Wegeunterhalt ausgegeben. Zusätzlich erfolgt meist eine komplette Sanierung wie z.B. 2025 der „Feuerkessel“ (2024 die Straße bei Leuzenbronn).",
+          "Ab 2025 muss die personell unterbesetzte Tiefbauabteilung außerdem mit der Erschließung des Baugebietes „Himmelweiher“ beginnen und den Neubau der Fußgängerbrücke an der Bleiche betreuen. Auch die Sanierung des Kapellenplatzes ist dringend erforderlich. Ab 2026 ist die Sanierung der Georgengasse geplant.",
+          "Für weitere größere Sanierungsmaßnahmen bliebe dann keine Kapazität mehr. Die Erarbeitung eines umfangreichen Sanierungskonzeptes würde nur unnötig Personal binden.",
+          "Hochbaumaßnahmen:",
+          "Im Bereich Hochbau laufen ab 2025 die Neubauten des Feuerwehrgerätehauses in Bettenfeld und der Neubau an der Topplerschule an.",
+          "Es werden auch weiterhin in die Sanierung der städtischen Wohnungen Mittel fließen. Hier laufen 2025 und 2026 die Sanierungen in der Falckstraße.",
+          "Ab 2026 beginnen die Baumaßnahmen zur Sanierung der Reichsstadthalle.",
+          "Offen ist derzeit noch der Ablauf zum Bau eines Kindergartens.",
+          "Weitere große Baumaßnahmen und auch große Sanierungsarbeiten können dann für einige Jahre nicht erfolgen.",
+          "Die Erschließung des Baugebietes „Am Himmelweiher“ soll im 4. Quartal 2025 beginnen und wird ca. zwei Jahre dauern.",
+          "Grünflächenpflege:",
+          "Die Frage nach der Pflege der Tauberhänge auch im Hinblick auf die Stadtsilhouette ist jedes Jahr neu zu betrachten, da Pflegemaßnahmen immer nur nach Absprache mit den Eigentümern und der Unteren Naturschutzbehörde erfolgen können. Ziel ist es aber immer, Blickachsen frei zu halten.",
+          "Auch hier sind wir natürlich von den zur Verfügung stehenden finanziellen Mitteln und dem Personal abhängig."
+        ],
+        "costs": [
+          "Jede gewünschte Maßnahme im Tiefbau, Hochbau und bei der Grünflächenpflege bedeutet eine entsprechende Planung im Haushalt und die daraus folgende Ausgabe und Abhängigkeiten vom Personalstand."
+        ],
+        "decision": []
+      }
+    },
+    {
+      "number": "4",
+      "title": "Bebauungsplan Nr. XXX \"Am Himmelweiher\"; 1. Abwägung der eingegangenen Stellungnahmen der Träger öffentlicher Belange, Behörden und der Öffentlichkeit im Rahmen der frühzeitigen Beteiligung nach § 3 Abs. 1, § 4 Abs. 1 BauGB 2. Billigungs- und Auslegungsbeschluss zur öffentlichen Auslegung und zur Beteiligung der Träger öffentlicher Belange, Behörden und Nachbargemeinden nach § 2 Abs. 2 BauGB, § 3 Abs. 2, § 4 Abs. 2 BauGB",
+      "reference": "VL-287/2024",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "In der Zeit vom 02.05.2024 bis zum 04.06.2024 wurde die frühzeitige Beteiligung durch öffentliche Auslegung und Einholung der Stellungnahmen der Behörden und sonstigen Träger öffentlicher Belange sowie der Nachbargemeinden durchgeführt, siehe VL-90/2024.",
+          "Es sind einige Stellungnahmen der Behörden und der Öffentlichkeit eingegangen. Folgende abzuwägende Stellungnahmen haben Änderungen in den Planunterlagen ergeben:",
+          "Die Untere Naturschutzbehörde hat eine Überarbeitung der speziellen artenschutzrechtlichen Prüfung (saP) hinsichtlich der aktuellen Gegebenheiten bzw. dem aktuellen Planungsstand gefordert. Die Regierung von Mittelfranken als Obere Landesplanungsbehörde hat ebenfalls auf diesen Umstand hingewiesen. Daraufhin wurde das Silvaea Biome Institut mit der Aktualisierung der saP beauftragt und hat diese in Absprache mit der Unteren Naturschutzbehörde bei mehreren Geländeerhebungen überarbeitet. Insgesamt fanden somit Erhebungen im Zeitraum von Juli 2018 – Oktober 2019 sowie von Juli bis September 2024 zur Prüfung der artenschutzrechtlichen Belange im Geltungsbereich des Bebauungsplans XXX „Am Himmelweiher“ statt. Als gutachterliches Fazit ist festzuhalten, dass bei Einhaltung und Durchführung der vorgegebenen Maßnahmen keine Verbotstatbestände ausgelöst und der Erhaltungszustand der lokalen Population nicht verschlechtert wird. Eine der Kompensationsmaßnahmen ist eine CEF-Fläche in Form eines Blühstreifens mit einer Größe von 2,5 ha auf externer Fläche, für das Vorkommen von fünf Brutpaaren der Feldlerche. Diese CEF-Maßnahme wird auf der Fl.Nr. 3072 festgesetzt.",
+          "Die Immissionsschutzbehörde hat für das nord-westlich an das Baugebiet angrenzende Sondergebiet Nord ein Immissionsschutzgutachten für das geplante daran angrenzende Allgemeine Wohngebiet gefordert. Nach Rücksprache mit der Immissionsschutzbehörde konnte zum Bewerten der Immissionen das damals für das Gewerbegebiet Nord erstellte Schallschutzgutachten herangezogen werden. Hier wurden bereits Immissionsmesspunkte im Bebauungsplangebiet und der Umgebung gesetzt.",
+          "Ebenfalls die saP und den Artenschutz betreffend, ist eine Stellungnahme aus der Öffentlichkeit eingegangen. Diese listet unter anderem bestimmte Tierarten auf, welche in der speziellen artenschutzrechtlichen Prüfung von 2019 keine Berücksichtigung fänden. Bei den Geländeerhebungen des Bebauungsplangebiets während eines Zeitraums von insgesamt 18 Monaten wurden 28 von dem Eingriff betroffene europäische Vogelarten nach Art. 1 der Vogelschutzrichtlinie festgestellt. Vom Vorhaben betroffen sind die Feldlerche, Feldsperling, Goldammer und Klappergrasmücke in unterschiedlicher Anzahl. Bei den übrigen planungsrelevanten, festgestellten Vogelarten handelt es sich um Nahrungsgäste oder um Individuen, welche bei Überflug oder Zugzeit festgestellt wurden. Außerdem sind potentielle Fledermausarten der Flora-Fauna-Habitat (FFH)-Richtlinie betroffen. Andere Arten der FFH-Richtlinie wurden im Zuge der Aktualisierung der saP geprüft, sind aber nicht betroffen.",
+          "Die vorgegebenen Maßnahmen zum Schutz der artenschutzrechtlichen Belange im Bebauungsplangebiet sind in die Planunterlagen mit eingearbeitet worden.",
+          "Weitere Änderungen haben im Bereich der Eingrünung stattgefunden, so ist das Bebauungsplangebiet nun mit großzügigen Grünanlagen umgeben, um das Landschaftsbild sowie die Fernwirkung zu verbessern.",
+          "Die Trassierung der beiden Rückhaltebecken wurde zwischenzeitlich überarbeitet und es hat sich im Osten ein erweiterter Platzbedarf ergeben. Das überwiegend trockenfallende Regenrückhaltebecken ist nun im Bereich des Bolzplatzes vorgesehen.",
+          "Darüber hinaus wurden redaktionelle Änderungen und Hinweise in die Unterlagen mit aufgenommen. Alle weiteren eingegangenen und abzuwägenden Stellungnahmen können den angefügten Abwägungstabellen vom 08.01.2025 entnommen werden.",
+          "Die geänderten Unterlagen müssen vom Stadtrat gebilligt und zur Auslegung gemäß § 3 Abs. 2, § 4 Abs. 2 BauGB, § 2 Abs. 2 BauGB für die Dauer eines Monats beschlossen werden.",
+          "Es werden folgende Unterlagen öffentlich ausgelegt:",
+          "– Planentwurf mit textlichen Festsetzungen Bebauungsplan XXX „Am Himmelweiher“ (Planfassung 16.01.2025)",
+          "– Begründung (Stand 16.01.2025) und Umweltbericht (Stand 09.01.2025) zum Bebauungsplan XXX „Am Himmelweiher“",
+          "– Pläne und Anlagen zum Umweltbericht (Stand 20.12.2024)",
+          "– Spezielle artenschutzrechtliche Prüfung (saP) vom 24.09.2024",
+          "– Lärmgutachten Gewerbegebiet Nord vom 01.07.2019, Bodengutachten vom 13.01.2020",
+          "– Wohnbaulandbedarfsnachweis Stand 20.12.2023",
+          "– Umweltbezogene Stellungnahmen",
+          "– Abwägungstabelle der Träger öffentlicher Belange gem. § 4 Abs. 1 BauGB",
+          "– Abwägungstabelle der Öffentlichkeit gem. § 3 Abs. 1 BauGB",
+          "– Datenschutzrechtliche Informationspflichten im Bauleitplanverfahren",
+          "Es sind folgende Arten umweltbezogener Informationen verfügbar:",
+          "Art der vorhandenen Urheber Thematischer Bezug Informationen",
+          "Amt für Ernährung, Landwirt- landwirtschaftliche Flächen schaft und Forsten; Ansbach",
+          "Untere Naturschutzbehörde; Vollzug des Bundesnaturschutzgeset-Landratsamt Ansbach zes und Bayer. Naturschutzgesetztes Streuobstbestände, Biotop, Landschaftsbild, Eingriff- und Ausgleichsfläche und CEF-Fläche, Artenschutz, spezielle artenschutzrechtliche Prüfung, Stellungnahmen von Landschaftsbild",
+          "Behörden und sonstigen Trägern öffentli-",
+          "Technischer Umweltcher Belange schutz/Immissionsschutz; Land- Immissionsschutz und Geruch ratsamt Ansbach",
+          "Landesplanerische Bewertung, Eingriffs-Regierung von Mittelfranken; regelung, Artenschutz, spezielle arten-Obere Landesplanungsbehörde schutzrechtliche Prüfung",
+          "Wasser- und Abwasserversorgung, Wasserwirtschaftsamt Ansbach Hochwasserschutz, Starkregenereignisse, Altlasten, Bodenschutz Aktualisierung der speziellen Artenschutz, Kompensationsmaßnahartenschutzrechtlichen Prüfung men- und Bedarf, Geländebegehungen 2024; sbi – silvaea biome institut",
+          "Fachgutachten",
+          "Immissionsschutz; Immissionsschutz-Lärmgutachten Gewerbegebiet rechtliche Beeinträchtigung des angren-Nord vom 01.07.2019 zenden Gewerbegebietes",
+          "Stellungnahmen und Eine Stellungnahme der Öffent- Arten- und Naturschutz, Vogelschutz, Eingaben aus der Öf- lichkeit vom 08.05.2024 mit An- Bebauung fentlichkeit hang",
+          "ausführlich der Bestand und die Auswirkungen der Planung auf die Schutzgüter Fläche, Boden, Wasser, Klima und Luft, Stadt Rothenburg ob der Tauber Arten und Lebensräume, Landschaft, Bebauungsplanentwurf",
+          "Stand 16.01.2025 und Mensch, Kultur- und Sachgüter sowie mit textlichen Festset-",
+          "09.01.2025 den Wechselwirkungen zwischen diesen zungen, Begründung",
+          "Schutzgütern; im Umweltbericht zum und Umweltbericht",
+          "Bebauungsplan detailliert auf die grünordnerischen Maßnahmen, sowie Maßnahmen zur Vermeidung, Verringerung und zum Ausgleich"
+        ],
+        "costs": [],
+        "decision": [
+          "1. Die im Rahmen der frühzeitigen Beteiligung der Öffentlichkeit und der betroffenen Behörden und sonstigen Träger öffentlicher Belange sowie der Nachbargemeinden eingegangenen Stellungnahmen werden im Sinne der Abwägungsvorschläge (siehe beiliegende Abwägungstabellen vom Stand 08.01.2025) gewertet und dementsprechend berücksichtigt oder unberücksichtigt gelassen.",
+          "2. Die vorliegenden Entwürfe zum Bebauungsplan XXX „Am Himmelweiher“ samt Begründung (Planstand 16.01.2025) und Umweltbericht (Stand 09.01.2025) mit Plänen und Anlagen (Stand 20.12.2024) werden gebilligt. Die reguläre Beteiligung der Öffentlichkeit nach § 3 Abs. 2 BauGB und der Behörden und sonstigen Träger öffentlicher Belange sowie der Nachbargemeinden nach § 4 Abs. 2, § 2 Abs. 2 BauGB sind auf dieser Grundlage durchzuführen."
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "title": "Bauleitplanung der Stadt Creglingen; Frühzeitige Beteiligungen der Behörden und sonstigen Träger öffentlicher Belange gemäß § 4 Abs. 1 BauGB und der Nachbargemeinden gemäß § 2 Abs. 2 BauGB – Beteiligung der Stadt Rothenburg ob der Tauber als Nachbargemeinde",
+      "reference": "MI-123/2024",
+      "proposal": {
+        "kind": "Mitteilungsvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Die Stadt Rothenburg ob der Tauber wurde von der Stadt Creglingen im Rahmen frühzeitiger Beteiligungen der Behörden und sonstigen Träger öffentlicher Belange bei folgenden Bauleitplanverfahren beteiligt:",
+          "– Bebauungsplan Sondergebiet „Solarpark Lichtel“, Gemarkung Oberrimbach und Aufstellung von örtlichen Bauvorschriften für den Bebauungsplan Sondergebiet „Solarpark Lichtel“, Gemarkung Oberrimbach",
+          "– Bebauungsplan Sondergebiet „Solarpark Birkhöfe“, Gemarkung Oberrimbach und Aufstellung von örtlichen Bauvorschriften für den Bebauungsplan Sondergebiet „Solarpark Birkhöfe“, Gemarkung Oberrimbach",
+          "– Bebauungsplan Sondergebiet „Solarpark Oberrimbach III“, Gemarkung Oberrimbach und Aufstellung von örtlichen Bauvorschriften für den Bebauungsplan Sondergebiet „Solarpark Oberrimbach III“, Gemarkung Oberrimbach",
+          "– Bebauungsplan Sondergebiet „Solarpark Oberrimbach II“, Gemarkung Oberrimbach und Aufstellung von örtlichen Bauvorschriften für den Bebauungsplan Sondergebiet „Solarpark Oberrimbach II“, Gemarkung Oberrimbach",
+          "– Bebauungsplan Sondergebiet „Solarpark Finsterlohr“, Gemarkung Finsterlohr und Aufstellung von örtlichen Bauvorschriften für den Bebauungsplan Sondergebiet „Solarpark Finsterlohr“, Gemarkung Finsterlohr",
+          "– Bebauungsplan Sondergebiet „Solarpark Creglingen“, Gemarkung Creglingen und Aufstellung von örtlichen Bauvorschriften für den Bebauungsplan Sondergebiet „Solarpark Creglingen“, Gemarkung Creglingen",
+          "Die jeweiligen vorgesehenen Bebauungsplangebiete sind in der Anlage dargestellt.",
+          "Aus Sicht der Verwaltung sind die Belange der Stadt Rothenburg ob der Tauber von diesen Planungen nicht betroffen."
+        ],
+        "costs": [],
+        "decision": []
+      }
+    },
+    {
+      "number": "6",
+      "title": "1. Änderungssatzung der Gebührensatzung für die Entsorgung von Grüngut der Stadt Rothenburg ob der Tauber (Grüngut-Gebührensatzung)",
+      "reference": "VL-189/2024",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Der Stadtrat sowie die Bürger haben den Wunsch an die Stadtverwaltung herangetragen, die Gebühren bei privaten Anlieferungen in Zusammenhang mit der Mindestmenge von Grüngut direkt an der Deponie entrichten zu können.",
+          "Die Verwaltung hat eine Lösung hierfür erarbeitet, die die satzungsrechtlichen, kommunalabgabenrechtlichen sowie haushaltswirtschaftlichen Vorschriften beachtet.",
+          "Zukünftig gelten für private Anlieferungen bei Benutzung der Grüngutdeponie die notwendigen Bescheide als mündlich bekannt gegeben. Es wird die Möglichkeit geschaffen vor Ort unbar zu bezahlen.",
+          "Hierfür ist die in der Anlage notwendige Satzungsänderung erforderlich.",
+          "Die technischen Voraussetzungen wurden bereits geschaffen.",
+          "Ferner wurde eine Freimenge von 20kg aufgenommen. Diese ist nur für Privathaushalte bei einer Anlieferung pro Tag möglich."
+        ],
+        "costs": [
+          "ca. 3.000 € für Softwareupdate und Hardeware an der Deponie einmalig zzgl. Betriebskosten EC-Terminal und Transaktionskosten monatlich ca. 100 € Höhe Einnahmeverzicht bei Gebührenfreiheit bei 20 kg Freimenge ca. 1.000 € jährlich"
+        ],
+        "decision": [
+          "Der Stadtrat stimmt der 1. Änderungssatzung der Gebührensatzung für die Entsorgung von Grüngut der Stadt Rothenburg ob der Tauber (Grüngut-Gebührensatzung) zu."
+        ]
+      }
+    },
+    {
+      "number": "7",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "8",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

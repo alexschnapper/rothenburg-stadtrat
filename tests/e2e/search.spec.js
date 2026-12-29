@@ -84,8 +84,8 @@ test.describe("Suche in Tagesordnungen", () => {
   test("findet Punkte aus allen Sitzungen", async ({ page }) => {
     const requested = await open(page);
 
-    // Erst die Suche lädt die übrigen Tagesordnungen.
-    expect(requested).toEqual(["2026-11-26"]);
+    // Erst die Suche lädt die Tagesordnungen.
+    expect(requested).toEqual([]);
     await search(page, "kanal");
 
     const status = page.locator("#searchStatus");

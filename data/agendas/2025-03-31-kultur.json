@@ -1,0 +1,121 @@
+{
+  "meeting": {
+    "committee": "kultur",
+    "date": "2025-03-31",
+    "time": "18:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2025-03-20",
+  "sourceUrl": "https://ratsinfo.rothenburg.de/tops/?__=UGhVM0hpd2NXNFdFcExjZe8z89VGeoG0dhEA2xOdpzw",
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 02.12.2024",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "„Uffrur“ am 28. Juni 2025 auf dem Marktplatz in Rothenburg ob der Tauber",
+      "reference": "MI-15/2025",
+      "proposal": {
+        "kind": "Mitteilungsvorlage",
+        "department": "Rothenburg Tourismus Service",
+        "background": [
+          "Das Gedenkjahr „500 Jahre Bauernkrieg“ wird im deutschen Südwesten, in Teilen Frankens und Thüringens mit zahlreichen Veranstaltungen und Ausstellungen gewürdigt. Rothenburg ob der Tauber hat bereits im September 2024 ein reichhaltiges und eigenständiges Programm unter dem Titel „500 Jahre Freyheyt“ vorgelegt. Bereits 2023 bewarb sich der Rothenburg Tourismus Service um eine Kooperation mit der Großen Landesausstellung Baden-Württemberg für das sogenannte mobile Format „Uffrur… on the Road!“. Neben Memmingen ist Rothenburg ob der Tauber als einziger bayerischer Ort für das theatrale Spektakel ausgewählt worden, welches am 28. Juni 2025 auf dem Marktplatz von ca. 16:30 Uhr bis 21:30 Uhr stattfinden soll. „Uffrur… on the Road!“ wird neben Theater viel Musik, Mitmachaktionen für die ganze Familie und themengerechte Verköstigung bieten. Die Roadshow gastiert insgesamt an 17 Orten.",
+          "Den letzten Sachstand dieses äußerst innovativen und ambitionierten Projektes stellen Jan-Christian Warnecke, Leiter Projektsteuerung des Landesmuseums Württemberg, sowie Katja Weiß, Regionalmanagerin „Kapuziner Kreativzentrum“ für das Landesmuseum Württemberg im Powerpoint gestützten Vortrag vor."
+        ],
+        "costs": [
+          "10.000 € auf der Haushaltsstelle 0.3000.6312"
+        ],
+        "decision": []
+      }
+    },
+    {
+      "number": "3",
+      "title": "Das Toppler Theater stellt die neue Spielzeit 2025 vor",
+      "reference": "MI-16/2025",
+      "proposal": {
+        "kind": "Mitteilungsvorlage",
+        "department": "Rothenburg Tourismus Service",
+        "background": [
+          "Das Toppler Theater geht 2025 neue Wege. Theatervorstand Jürgen Klatte stellt den neuen Intendanten und Spielleiter Jürgen Eick vor, der als ehemaliger Gründungsintendant des Theaters Ansbach (2007) in der Region kein Unbekannter ist und als Kulturmanager im bundesweiten Netzwerk „flausen+“ seit Jahren auch kulturpolitisch wirkt. Jürgen Eick perspektiviert im mündlichen Sachvortrag nicht allein die sommerlichen Eigenproduktionen des Toppler Theaters „Bezahlt wird nicht“ (25. Juni – 25. Juli) und „Souvenir“ (30. Juli – 31. August), sondern gibt zudem auch einen Ausblick auf weitere Aktivitäten und Programmatiken des Toppler Theaters."
+        ],
+        "costs": [],
+        "decision": []
+      }
+    },
+    {
+      "number": "4",
+      "title": "Bilanz und Ausblick RothenburgMuseum, inklusive Vorschau \"Kultur im Klosterhof\"",
+      "reference": "MI-13/2025",
+      "proposal": {
+        "kind": "Mitteilungsvorlage",
+        "department": "Rothenburg Tourismus Service",
+        "background": [
+          "Die Städtische Beauftragte für Kunst und Kultur, Franziska Krause, berichtet im mündlichen Sachvortrag über ihre Interimstätigkeit im RothenburgMuseum. Sie präsentiert die Gesamtbesucherzahlen des Museumsjahres 2024, sowie des 1. Quartals 2025 und gibt einen Ausblick auf die geplanten Projekte des Hauses im laufenden Kalenderjahr, inklusive einer Vorschau auf die Programmplanungen des Formates \"Kultur im Klosterhof\"."
+        ],
+        "costs": [
+          "Auf der Haushaltsstelle 0.3000.6319 sind für das Haushaltsjahr 2025 für das Format „Kultur im Klosterhof“ 10.000 Euro eingestellt."
+        ],
+        "decision": []
+      }
+    },
+    {
+      "number": "5",
+      "title": "Bilanz \"Rothenburger Meisterkonzert\"",
+      "reference": "MI-14/2025",
+      "proposal": {
+        "kind": "Mitteilungsvorlage",
+        "department": "Rothenburg Tourismus Service",
+        "background": [
+          "Die Städtische Beauftragte für Kunst und Kultur, Franziska Krause, stellt im mündlichen Sachvortrag die Bilanz des \"Rothenburger Meisterkonzertes\" 2024 vor."
+        ],
+        "costs": [
+          "Auf der Haushaltsstelle 0.3320.6316 waren für das Haushaltsjahr 2024 für das „Rothenburger Meisterkonzert“ 20.000 Euro eingestellt."
+        ],
+        "decision": []
+      }
+    },
+    {
+      "number": "6",
+      "title": "PR & Online Marketing",
+      "reference": "MI-18/2025",
+      "proposal": {
+        "kind": "Mitteilungsvorlage",
+        "department": "Rothenburg Tourismus Service",
+        "background": [
+          "Im mündlichen Sachvortrag stellt Robert Nehr, verantwortlicher Mitarbeiter für PR und Online, beide Themenbereiche vor. Er zeigt auf, welche Erfolge im letzten halben Jahr erzielt werden konnten. Die inhaltliche Spannbreite reicht dabei von Mainstream-Urlaubstipps bis hin zu entwicklungsfähigen Nischen- und Spezialthemen. Der aktuelle Stand wird analysiert und es wird ein Blick auf die Herausforderungen für die Zukunft gewagt."
+        ],
+        "costs": [],
+        "decision": []
+      }
+    },
+    {
+      "number": "7",
+      "title": "Bericht aus dem Tourismus",
+      "reference": "MI-17/2025",
+      "proposal": {
+        "kind": "Mitteilungsvorlage",
+        "department": "Rothenburg Tourismus Service",
+        "background": [
+          "Im mündlichen Sachvortrag resümiert Tourismusdirektor Dr. Jörg Christöphler das Tourismusjahr 2024. Zudem legt er die Grundmaßnahmen des Rothenburg Tourismus Service für das laufende Jahr 2025 dar und skizziert im Ausblick die Themen und Zielgruppen für die Jahre 2026 bis 2028."
+        ],
+        "costs": [],
+        "decision": []
+      }
+    },
+    {
+      "number": "8",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "9",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}
