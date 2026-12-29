@@ -34,7 +34,6 @@ Die Versionsnummern folgen [Semantic Versioning](https://semver.org/lang/de/).
 - Der Kalender der Stadt wird nur noch montags und freitags abgefragt, nicht mehr täglich und bei jeder Veröffentlichung
 - Übersicht und Fußzeile laden zum Stöbern ein und erklären, wie die Inhalte entstehen: heruntergeladen, eingelesen und aufbereitet, mit möglichen Lücken
 - Farben, Schriftgrößen und Rundungen kommen aus einer gemeinsamen Datei, das Aussehen bleibt gleich
-- Haushaltsseiten nennen in der Überschrift die Stadt Rothenburg ob der Tauber
 - einheitliche Seitentitel („Haushalt – Stadtrat Rothenburg“) und neue Beschreibungen für Suchmaschinen
 - vergangene Sitzungen stehen auf der Seite „Sitzungen“ direkt unter der Suche
 - alle Seiten sind gleich breit und beginnen links an derselben Kante; die Seiten zum Haushalt und zur Barrierefreiheit waren eingerückt
@@ -42,6 +41,7 @@ Die Versionsnummern folgen [Semantic Versioning](https://semver.org/lang/de/).
 - Startseite zum Haushalt zeigt den aktuellen Stand, Karten für alle Jahre und die Entwicklung seit 2019: Gewerbesteuer, Kreisumlage und Personal als Liniendiagramm, dazu Investitionen, Schlüsselzuweisungen, Schulden und Rücklage
 - Sitzplan: Der öffentliche Bereich heißt „Gästebereich“ statt „Besuchertribüne“ und erscheint schematisch als einzelne Stühle entlang der unteren Wand und links bis ungefähr zur CSU; seine Beschriftung ist auf Smartphones größer
 - Aufgabenbereiche, Einrichtungen, Investitionen und Eckwerte stehen auf den Seiten der einzelnen Haushaltsjahre, jeweils mit Verlauf; dort ist auch der Beschluss des Stadtrats verlinkt
+- Haushaltsseiten nennen in der Überschrift die Stadt Rothenburg ob der Tauber
 - Übersicht nennt die Fraktionen nach Zahl der Sitze, bei Gleichstand nach dem Alphabet
 - Die Liste vergangener Sitzungen nennt je Sitzung die Zahl der Punkte und der Beschlusstexte statt „Tagesordnung eingepflegt“
 
