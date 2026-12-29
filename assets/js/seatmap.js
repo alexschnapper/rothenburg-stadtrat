@@ -161,7 +161,7 @@ function renderLegend(factions) {
 
 /*
  * Knöpfe für die namentlich bekannte Stadtspitze: zuerst der
- * Oberbürgermeister, danach nach Kürzel (2. BM, 3. BM).
+ * Oberbürgermeister, danach nach Kürzel (2. BM, BM).
  */
 function renderLeadershipLegend(officials, people) {
   const isLordMayor = (official) => official.type === "lord-mayor";

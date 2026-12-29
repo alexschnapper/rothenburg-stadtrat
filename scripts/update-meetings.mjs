@@ -169,9 +169,18 @@ async function fetchOk(url) {
 
 /*
  * Mit fallbackUrl werden bei einem Fehler die zuletzt veröffentlichten
- * Termine übernommen. Ohne sie bricht der Lauf ab.
+ * Termine übernommen. Ohne sie bricht der Lauf ab. Mit reuse kommen sie
+ * zuerst dran, damit nicht jede Veröffentlichung die Stadt abfragt.
  */
-export async function loadMeetings({ fallbackUrl = null } = {}) {
+export async function loadMeetings({ fallbackUrl = null, reuse = false } = {}) {
+  if (reuse && fallbackUrl) {
+    const published = await loadPublished(fallbackUrl);
+
+    if (published) {
+      return published;
+    }
+  }
+
   try {
     const response = await fetchOk(CALENDAR_URL);
 
@@ -186,8 +195,12 @@ export async function loadMeetings({ fallbackUrl = null } = {}) {
     );
   }
 
+  return reuse ? null : loadPublished(fallbackUrl);
+}
+
+async function loadPublished(url) {
   try {
-    const published = await (await fetchOk(fallbackUrl)).json();
+    const published = await (await fetchOk(url)).json();
 
     if (!Array.isArray(published.meetings)) {
       throw new Error("Die veröffentlichten Termine sind ungültig.");
@@ -220,7 +233,8 @@ async function updateMeetingsFile(args = process.argv.slice(2)) {
   );
 
   const data = await loadMeetings({
-    fallbackUrl: optionValue(args, "--fallback-url")
+    fallbackUrl: optionValue(args, "--fallback-url"),
+    reuse: args.includes("--reuse")
   });
 
   if (!data) {
