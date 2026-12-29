@@ -1,0 +1,245 @@
+{
+  "meeting": {
+    "committee": "council",
+    "date": "2013-05-16",
+    "time": "19:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2013-05-16",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Generalsanierung und Erweiterung der Luitpold-Grundschule Rothenburg ob der Tauber, Topplerschulhaus, Topplerweg 15, Rothenburg ob der Tauber - Vorstellung der geänderten Planung",
+      "reference": "VL-128/2013",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Technik",
+        "background": [
+          "Nachdem der Auftrag für die Architektenleistungen für o.g. Baumaßnahme an das Büro Christl + Bruchhäuser, Frankfurt vergeben wurde, fanden Gespräche mit dem Stadtbauamt, den Fachingenieuren Heizung-, Lüftung- und Elektrotechnik, Brandschutzplaner, Bauphysiker, SiGeKo, Küchenplaner, usw. statt. Außerdem wurde die neue Schulleitung Frau Schirner eingebunden. Die überarbeitete Planung wurde mit der Regierung von Mittelfranken abgesprochen. Die Umplanungen entsprechen weitgehend den Präsentationen des VOF-Verfahrens durch das Büro Christl + Bruchhäuser, Frankfurt. Die einzelnen Wünsche und Anregungen wurden abgestimmt und in die Planung eingearbeitet.",
+          "Für die technische Gebäudeausrüstung wurde vom Büro ibb Bautz, Ansbach ein Lüftungskonzept mit Einzelraumlüftungen erarbeitet. Vorteil der Einzelraumlüftung ist eine einfachere Handhabung der Wartung sowie die flexiblere Steuerung für die einzelnen Klassenzimmer. Im Altbau sind durch die gewählte Variante (Montage jeweils unter der Decke) geringe Eingriffe in die Bausubstanz notwendig.",
+          "Die genaue Vorstellung des momentanen Planungsstandes und der dazu ermittelten vorläufigen Kosten erfolgt durch das Büro Christl + Bruchhäuser, Frankfurt und dem Büro ibb Bautz, Ansbach, in der Sitzung."
+        ],
+        "costs": [
+          "Mittel sind im Haushalt 2013 bei HhSt. 1.2100.9407 eingeplant."
+        ],
+        "decision": [
+          "Der überarbeiteten Planung und dem aktuellen Kostenrahmen in Höhe von ca. EUR 7,3 Mio. wird zugestimmt."
+        ]
+      }
+    },
+    {
+      "number": "2",
+      "title": "Leitbild Kultur",
+      "reference": "VL-149/2013 1. Ergänzung",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Rothenburg Tourismus Service",
+        "background": [
+          "In einem längeren Prozess wurde unter Einbeziehung von Rothenburger Kulturschaffenden und den Fraktionen ein Leitbild Kultur formuliert. Dieses liegt als Anlage bei."
+        ],
+        "costs": [],
+        "decision": [
+          "Der Stadtrat folgt der Empfehlung des Kultur- und Tourismus Ausschusses und beschließt das Leitbild Kultur."
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "title": "Sondernutzungssatzung; Änderung der Richtlinie zur Aufstellung von Figuren",
+      "reference": "VL-173/2013",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Einwohnermelde- und Ordnungsamt",
+        "background": [
+          "Am 28.07.2011 wurden die Sondernutzungssatzung geändert und die Richtlinie zu § 7a Abs. 2 der Sondernutzung, die die Aufstellung von Figuren regelt, neu gefasst. Zur Vermeidung von ungewollten Häufungen vor den Ladengeschäften sollte in die Richtlinie noch folgende Ergänzung eingefügt werden: „Es darf nicht mehr als eine Figur je Ladengeschäft aufgestellt werden.“ Die Änderung ist rot dargestellt."
+        ],
+        "costs": [
+          "keine"
+        ],
+        "decision": [
+          "Die beiliegende Richtlinie zu § 7a Abs. 2 der Sondernutzung wird beschlossen."
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Aufstellung einer 2. Bekleidungspuppe am Anwesen Untere Schmiedgasse 12",
+      "reference": "VL-146/2013",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Einwohnermelde- und Ordnungsamt",
+        "background": [
+          "Am 04.04.2013 wurde ein Antrag auf Aufstellung einer 2. Bekleidungspuppe vor dem Ladengeschäft Untere Schmiedgasse 12, 91541 Rothenburg ob der Tauber gestellt. Im Ladengeschäft wird die Bekleidung der Puppe zum Verkauf angeboten. Das Grundmaß der Puppe beträgt 0,84m x 0,50m. Die Gesamthöhe beträgt 1,62m. In der Sitzung vom 20.10.2011 wurde bereits 1 Bekleidungspuppe genehmigt. Die Verwaltungsrichtlinie lässt nur 1 Figur je Ladengeschäft zu."
+        ],
+        "costs": [],
+        "decision": [
+          "Die Aufstellung einer 2. Bekleidungspuppe vor dem Anwesen Untere Schmiedgasse 12, 91541 Rothenburg ob der Tauber wird nicht erlaubt."
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "title": "Einführung der \"Ehrenamtskarte\" im Landkreis Ansbach",
+      "reference": "VL-150/2013",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Siehe Anlage.",
+          "Die Verwaltung schlägt vor, dass sich die Stadt mit den Einrichtungen Rathausturm und Reichsstadtmuseum als Akzeptanzpartner zur Verfügung stellt. Die Vergünstigung soll 50% auf den regulären Eintritt betragen."
+        ],
+        "costs": [
+          "Mindereinnahmen in nicht näher quantifizierbarer Höhe."
+        ],
+        "decision": [
+          "Der Stadtrat stimmt der Teilnahme als Akzeptanzpartner der Bayerischen Ehrenamtskarte mit dem Landkreis Ansbach zu. Die Vergünstigung soll 50 v.H. auf den regulären Eintrittspreis beim Rathausturm und dem Reichsstadtmuseum betragen."
+        ]
+      }
+    },
+    {
+      "number": "6",
+      "title": "Satzung für die Erhebung des Fremdenverkehrsbeitrags in der Großen Kreisstadt Rothenburg ob der Tauber",
+      "reference": "VL-89/2013",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Steuerstelle",
+        "background": [
+          "Bei einer Prüfung der Satzung für die Erhebung des Fremdenverkehrsbeitrags wurde festgestellt, dass diese in einigen Punkten inhaltlich (z.B. werden die privatisierten Betriebe Deutsche Telekom AG und die Deutsche Bahn AG zum Fremdenverkehrsbeitrag veranlagt, die Satzung regelt noch die Befreiung von Deutscher Bundespost und Deutsche Bahn). bzw. redaktionell angepasst werden sollte. Die Änderungen sind nachfolgend dargestellt. Es wird vorgeschlagen, die Satzung unter Einbeziehung der Änderungen neu zu erlassen.",
+          "Bisheriger Text § 1 Nr. 1:",
+          "Von allen selbständig tätigen natürlichen und den juristischen Personen, denen durch den Fremdenverkehr im Gebiet der Großen Kreisstadt Rothenburg ob der Tauber Vorteile erwachsen, wird ein Fremdenverkehrsbeitrag erhoben.",
+          "Neufassung (redaktionelle Änderung):",
+          "Von allen selbständig tätigen natürlichen und juristischen Personen, denen durch den Fremdenverkehr im Stadtgebiet Vorteile erwachsen, wird ein Fremdenverkehrsbeitrag erhoben.",
+          "Bisheriger Text § 1 Nr. 2:",
+          "Von dem Beitrag sind der Bund (einschließlich der Deutschen Bundespost und der Deutschen Bundesbahn) und die Länder befreit.",
+          "Neufassung (inhaltliche Anpassung):",
+          "Von dem Beitrag sind die staatlichen Einrichtungen des Bundes und der Länder befreit.",
+          "Bisheriger Text § 3 Nr. 3 Satz 1:",
+          "Der Vorteilssatz bezeichnet den auf dem Fremdenverkehr beruhenden Teil des einkommen- oder körperschaftssteuerpflichtigen Gewinns (Absatz 1) oder des steuerbaren Umsatzes (Absatz 2).",
+          "Neufassung (redaktionelle Anpassung).",
+          "Der Vorteilssatz bezeichnet den auf dem Fremdenverkehr beruhenden Teil des einkommen- oder körperschaftsteuerpflichtigen Gewinns (Absatz 1) oder des steuerbaren Umsatzes (Absatz 2).",
+          "Bisheriger Text § 4 Nr. 1:",
+          "Die Beitragsschuld entsteht mit dem Ablauf des Kalenderjahres, auf das sie sich bezieht.",
+          "Neufassung (redaktionelle Anpassung):",
+          "Die Beitragsschuld entsteht mit Ablauf des Kalenderjahres, auf das sie sich bezieht.",
+          "Bisheriger Text § 7 Nr. 1:",
+          "Auf die Beitragsschuld werden die für den Veranlagungszeitraum entrichteten Vorauszahlungen angerechnet.",
+          "Neufassung (redaktionelle Anpassung): Auf die Beitragsschuld wird die für den Veranlagungszeitraum entrichtete Vorauszahlung angerechnet.",
+          "Bisheriger Text § 7 Nr. 2: Waren die Vorauszahlungen höher als die im Bescheid festgesetzte Beitragsschuld, so wird dem Beitragsschuldner der Unterschiedsbetrag unverzüglich nach Zustellung des Bescheides gutgebracht.",
+          "Neufassung (inhaltliche Anpassung): War die Vorauszahlung höher als der festgesetzte Beitrag, so wird der Unterschiedsbetrag unverzüglich nach Bekanntgabe des Bescheides erstattet.",
+          "Da die inhaltlichen Anpassungen keine Schlechterstellung der Abgabenpflichtigen nach sich zieht, ist ein rückwirkender Erlass der Satzung möglich."
+        ],
+        "costs": [
+          "keine"
+        ],
+        "decision": [
+          "Der Stadtrat beschließt die vorgelegte Neufassung der Satzung über die Erhebung des Fremdenverkehrsbeitrages. Sie tritt ab 01.01.2013 in Kraft. Gleichzeitig tritt die Satzung vom 30.03.2012 außer Kraft."
+        ]
+      }
+    },
+    {
+      "number": "7",
+      "title": "Vergaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "7.1",
+      "title": "Stadion, Schlachthofstr. 34, Rothenburg ob der Tauber; Renovierung und Regeneration des Rasenspielfeldes - Rasenrenovierung und -regeneration 2013 - Rasenregeneration 2014 - 2018",
+      "reference": "VL-154/2013",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Technik",
+        "background": [
+          "Vom Ingenieurbüro Baumann, Sachverständiger für Sportplatzbau (u.a. Planung und Ausschreibung Kunstrasenspielfeld) wurde im Spätsommer 2010 eine fachliche Flächenbeurteilung mit Renovierungs- und Regenerationsempfehlung ausgesprochen.",
+          "Das Spielfeld weist Funktionseinschränkungen mit mangelhafter Flächenstabilität auf. Als Grund der Einschränkung ist die mangelhafte mechanische Regenerationsbearbeitung zu nennen, wobei der Pflegezustand der Rasenfläche als gut zu bezeichnen ist. Die Rasendeckschicht bis ca. 5/6 cm ist normal verdichtet, die Rasentragschicht ab ca. 5/6 cm weist eine deutlich höhere Verdichtung auf. Die Oberschicht des Spielfeldes weist eine intensive Filzschicht von 4,5 bis 5 cm auf, die im unteren Bereich bereits kompostiert ist. Die Ursachen hierfür sind:",
+          "– Verdichtung durch intensive Nutzung",
+          "– unzureichende Tiefenlockerung bei mechanischer Flächenbearbeitung",
+          "– unzureichende mechanische Flächenbearbeitung, insbesondere fehlendes oder sehr mangelhaftes Vertikutieren (dadurch intensive Filzentwicklung).",
+          "Wird beim jetzigen Zustand keine Rasenrenovierung und –regeneration durchgeführt, wird eine Generalsanierung für das Rasenspielfeld fällig. Hierbei würden Kosten von mehr als EUR 110.000,-- anfallen und der Platz wäre für mind. eine Saison nicht nutzbar. Beim Einsatz von Rollrasen, um die Dauer der Ausfallzeit um 12 Wochen zu verkürzen, würden nochmals ca. EUR 65.000,-- dazukommen.",
+          "Für die Rasenrenovierung und –regeneration wurden 5 Angebote eingeholt. Von 4 Firmen wurde ein entsprechendes Angebot abgegeben. Die nachgerechneten Angebotsendsummen lauten: Angebot 1: Rasenrenovierung und –regeneration 2013 1. Firma a) EUR 16.568,37 2. Firma b) EUR 23.178,34 3. Firma c) Objekt und Landschaft, Hausheim EUR 24.008,85 4. Firma d) EUR 24.825,15 Angebot 2: Rasenregeneration für 5 Jahre",
+          "1. Firma a) EUR 31.613,55 = 6.322,71 EUR/Jahr 2. Firma c) Objekt und Landschaft, Hausheim EUR 40.399,31 = 8.079,86 EUR/Jahr 3. Firma d) EUR 43.968,42 = 8.793,68 EUR/Jahr 4. Firma b) EUR 65.513,49 = 13.102,70 EUR/Jahr",
+          "Da die Firma a) bei beiden Angeboten jeweils weit unter den Mitbietern lag, wurden Erkundigungen über die Firma bzw. die Arbeits- und Ausführungsweise eingeholt. Die Auskünfte ergaben, dass oft über Nachträge und Stundenleistungen Nachforderungen gestellt werden. Des Weiteren werden die Leistungen nicht in der Art wie ausgeschrieben ausgeführt.",
+          "Angebot 1 und 2 zusammengefasst:",
+          "1. Firma a) EUR 48.181,91 2. Firma c) Objekt und Landschaft, Hausheim EUR 64.408,16 3. Firma d) EUR 68.793,57 4. Firma b) EUR 88.691,83",
+          "Die Rasenrenovierung und –regeneration 2013 sowie die Rasenregeneration für die Jahre 2014 – 2018 sollen an einen Auftragnehmer vergeben werden, da die Ausführungsart mit Pflege und Düngung aufeinander abgestimmt sind und die Kosten für die Rasenregeneration für die Jahre 2014 – 2018 festgeschrieben werden soll.",
+          "Die Firma Objekt und Landschaft, Hausheim liegt mit ihren Angeboten 1 und 2 an zweiter Stelle. Die Preise entsprechen dem aktuellen Preisgefüge und entsprechen der Kostenschätzung. Des Weiteren hat die Firma Objekt und Landschaft, Hausheim bereits mehrere Aufträge für den Schulverband Rothenburg ob der Tauber Hauptschule zur vollsten Zufriedenheit ausgeführt.",
+          "Es wird vorgeschlagen, der Firma Objekt und Landschaft, Hausheim, den Auftrag auf der Grundlage der Angebote vom 07.03.2013 zu erteilen."
+        ],
+        "costs": [
+          "Mittel für die Rasenrenovierung und –regeneration 2013 sind im Haushalt 2013 eingeplant. Die Mittel für die Rasenregeneration für die Jahre 2014 – 2018 sind jährlich in Höhe von EUR 8.500,-- einzuplanen."
+        ],
+        "decision": [
+          "Der Auftrag für die Ausführung der Rasenrenovierung und –regeneration 2013 sowie für die Rasenregeneration für 5 Jahre (2014 – 2018) soll an die Firma Objekt und Landschaft, Hausheim, vergeben werden. Auftragsgrundlage sind die Angebote vom 07.03.2013; die Auftragssumme beträgt für Angebot 1 EUR 24.008,85; für Angebot 2 insgesamt EUR 40.399,31 (jährlich EUR 8.079,86). Die Mittel für die Jahre 2014 – 2018 sind bereitzustellen."
+        ]
+      }
+    },
+    {
+      "number": "7.2",
+      "title": "Mäharbeiten im Stadtgebiet und in den Ortsteilen",
+      "reference": "VL-151/2013",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Tiefbau-Technik",
+        "background": [
+          "In letzter Zeit wurden vom Stadtbauamt die Mäharbeiten im Stadtgebiet und in den Ortsteilen jährlich ausgeschrieben. Immer mit dem gleichen Ergebnis, dass die Diakonie Neuendettelsau bei weitem das günstigste Angebot hierfür abgab. Vom Stadtbauamt und der Diakonie wurde nun angedacht, um hier gegenseitige Synergieeffekte zu nutzen, eine längerfristige Vereinbarung (3 Jahre) über die Mäharbeiten abzuschließen. Für die Stadt sind die günstigen Preise für diese Zeit gesichert, die jährliche Ausschreibung kann eingespart werden und das soziale Engagement im Bereich der Behinderten ist gewahrt. Für die Diakonie ist somit eine langfristige Fortführung des Beschäftigungsprogrammes für behinderte Personen in Rothenburg o.d.Tbr. gesichert. Die jährlichen Kosten für die Mäharbeiten liegen bei 15.190,39 €. Für die gesamte Laufzeit von 3 Jahren fallen Kosten von 45.571,17 € an."
+        ],
+        "costs": [
+          "Mittel sind im Haushalt 2013 eingeplant."
+        ],
+        "decision": [
+          "Mit dem Ev.-Luth. Diakoniewerk Neuendettelsau wird eine 3-Jahres-Vereinbarung über die Mäharbeiten im Stadtgebiet Rothenburg o.d.Tbr. und in den Ortsteilen Bettenfeld und Leuzenbronn abgeschlossen. Für die gesamte Laufzeit von 3 Jahren fallen Kosten in Höhe von 45.571,17 € an."
+        ]
+      }
+    },
+    {
+      "number": "7.3",
+      "title": "Neubau einer Kindertagesstätte, Herterichweg, Rothenburg ob der Tauber; Vorläufige Wirtschaftlichkeitsuntersuchung, Begleitung des Ausschreibungsverfahrens",
+      "reference": "VL-179/2013",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Technik",
+        "background": [
+          "Im Hinblick auf die zunehmende Nachfrage nach Kindergarten- und Krippenplätzen in Rothenburg ob der Tauber hat der Stadtrat am 31.01.2013 die Errichtung einer viergruppigen, altersgeöffneten Kindertageseinrichtung mit zwei Krippengruppen und zwei Regelgruppen im neuen Baugebiet Heckenacker Mitte beschlossen. Der Bebauungsplan XXII Heckenacker Mitte ist mittlerweile rechtskräftig. Gemäß v.g. Stadtratsbeschluss soll die Planung, Bauausführung, Finanzierung und Trägerschaft an einen Betreiber übertragen werden. Die Leistungen sind auszuschreiben. Von der Beratungsgesellschaft für Behörden mbH, Büro München, wurde ein Angebot für eine Wirtschaftlichkeitsuntersuchung und für die Begleitung des Ausschreibungsverfahrens für den Neubau der Kindertagesstätte eingeholt. Danach beträgt die Vergütung für Leistungsmodul 1 vorläufige Wirtschaftlichkeitsuntersuchung EUR 10.710,-- Leistungsmodul 2 Begleitung des Ausschreibungsverfahrens EUR 53.788,- abschließende Wirtschaftlichkeitsuntersuchg. EUR 4.998,- EUR 58.786,--. Gesamtsumme EUR 69.496,-- Die Leistungsmodule können getrennt voreinander beauftragt werden. Derzeit soll lediglich Leistungsmodul 1 beauftragt werden. Ob das Modul 2 erforderlich wird, ist von dem Ergebnis der vorläufigen Wirtschaftlichkeitsuntersuchung abhängig."
+        ],
+        "costs": [
+          "Mittel stehen nicht zur Verfügung. Die Kosten sind außerplanmäßige Ausgaben des Vermögenshaushaltes. Als Deckung kann HhSt. 1.6311.9513 – Südosttangente Ansbacher Straße – Erlbacher Straße (eingeplant EUR 200.000,--) herangezogen werden, da ein Großteil der Ausgaben voraussichtlich erst 2014 kassenwirksam werden."
+        ],
+        "decision": [
+          "Der Auftrag für die vorläufige Wirtschaftlichkeitsuntersuchung sowie für die Begleitung des Ausschreibungsverfahrens wird der Beratungsgesellschaft für Behörden mbH, München, erteilt.",
+          "Auftragsgrundlage ist das Angebot vom 14.05.2013; die Auftragssumme für alle Leistungen beträgt EUR 69.496,--. Die außerplanmäßige Ausgabe wird genehmigt. Mit der vorgeschlagenen Deckung durch HhSt. 1.6311.9513 besteht Einverständnis."
+        ]
+      }
+    },
+    {
+      "number": "7.4",
+      "title": "Ratstrinkstube, Marktplatz 2, Rothenburg ob der Tauber; Sanierung Fassade und Dach - Schreinerarbeiten - Holzfenster",
+      "reference": "VL-178/2013",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Technik",
+        "background": [
+          "Von dem vom Stadtbauamt im Rahmen einer beschränkten Ausschreibung zur Angebotsabgabe aufgeforderten Firmen hat sich an der Submission 1 Firma beteiligt. Nach Wertung des eingereichten Angebotes durch das Architekturbüro Jechnerer, Herrieden, wird vorgeschlagen, der Fa. Weinhardt, Gebsattel, den Autrag auf der Grundlage des Angebotes vom 26.04.2013 zu erteilen."
+        ],
+        "costs": [
+          "Kostenschätzung: EUR 48.444,90; Auftragssumme: EUR 52.192,21; Mehrkosten: EUR 3.747,31. Die Mehrkosten entstanden hauptsächlich durch allgemeine Kostensteigerungen. Mittel sind im Haushalt 2013 eingeplant."
+        ],
+        "decision": [
+          "Der Auftrag für die Schreinerarbeiten – Holzfenster bei der Sanierung der Ratstrinkstube, Marktplatz 2, Rothenburg ob der Tauber wird der Fa. Weinhardt, Gebsattel erteilt. Auftragsgrundlage ist das Angebot vom 26.04.2013; die Auftragssumme beträgt EUR 52.192,21."
+        ]
+      }
+    },
+    {
+      "number": "8",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "9",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

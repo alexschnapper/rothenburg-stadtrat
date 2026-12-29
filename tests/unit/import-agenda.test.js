@@ -167,6 +167,45 @@ describe("Import der Tagesordnung", () => {
     });
   });
 
+  test("findet Vorlagen auch in umnummerierten Tagesordnungen", () => {
+    const line = (text, x = 71) => ({ text, x, y: 0, isBroken: false });
+    const proposal = (reference, number, text) =>
+      page(
+        `Beschlussvorlage ${reference} zum TOP ${number}. (exportiert: 13.12.2013)`,
+        `Drucksache: ${reference} - öffentlich -`,
+        "Beratungsfolge Termin Bemerkungen",
+        "Satzung",
+        "Sachverhalt:",
+        text
+      );
+    const agenda = parseAgenda(
+      [
+        [
+          line("Gremium: Sondersitzung des Stadtrates"),
+          line("Sitzungsdatum: Donnerstag, 19.12.2013"),
+          line("Sitzungsbeginn: 20.30 Uhr"),
+          line("Öffentliche Sitzung"),
+          line("1. Satzung für ein Fahrzeug (VL 294/2012) VL-340/2013"),
+          line("Standplatz 1. Ergänzung", 99),
+          line("2. Satzung zum Abfall VL-391/2013")
+        ],
+        proposal("VL-391/2013", "1.2", "Abfall."),
+        proposal("VL-340/2013 1. Ergänzung", "1", "Fahrzeug.")
+      ],
+      SOURCE
+    );
+
+    expect(agenda.meeting).toMatchObject({ committee: "council", time: "20:30" });
+    expect(agenda.items.map(({ reference }) => reference)).toEqual([
+      "VL-340/2013 1. Ergänzung",
+      "VL-391/2013"
+    ]);
+    expect(agenda.items.map(({ proposal }) => proposal?.background)).toEqual([
+      ["Fahrzeug."],
+      ["Abfall."]
+    ]);
+  });
+
   test("nimmt die Adresse aus den gespeicherten Sitzungen", () => {
     const meetings = [
       { date: "2026-11-26", committee: "council", agendaUrl: SOURCE }

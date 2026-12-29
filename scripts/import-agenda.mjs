@@ -177,6 +177,14 @@ function parseItems(lines) {
         text = text.replace(/ ?Ergänzung$/, "");
       }
 
+      // Bei langen Titeln steht der ganze Zusatz erst in einer Folgezeile.
+      const supplement = text.match(/(?:^| )(\d+\. Ergänzung)$/);
+
+      if (supplement && /\/\d{4}$/.test(item.reference ?? "")) {
+        item.reference += ` ${supplement[1]}`;
+        text = text.slice(0, supplement.index);
+      }
+
       if (text) {
         item.title = joinLines(item.title, text, item.isBroken);
       }
@@ -310,7 +318,9 @@ export function parseAgenda(pages, sourceUrl, pastMeetings = []) {
 
   const committee = committeeOf(fieldValue(cover, "Gremium:") ?? "");
   const date = germanDate(fieldValue(cover, "Sitzungsdatum:"));
-  const time = fieldValue(cover, "Sitzungsbeginn:")?.match(/\d{2}:\d{2}/)?.[0];
+  const time = fieldValue(cover, "Sitzungsbeginn:")
+    ?.match(/\d{2}[:.]\d{2}/)?.[0]
+    .replace(".", ":");
 
   if (!committee || !date || !time) {
     throw new Error(
@@ -334,10 +344,14 @@ export function parseAgenda(pages, sourceUrl, pastMeetings = []) {
     .map((lines) => parseProposal(lines, agendaItems))
     .filter(Boolean);
   const items = agendaItems.map((item) => {
-    const match = proposals.find(
-      ({ number, reference }) =>
-        number === item.number && reference === item.reference
+    const candidates = proposals.filter(
+      ({ reference }) => reference === item.reference
     );
+    // Manche Tagesordnung wurde nach dem Export der Vorlagen umnummeriert.
+    // Dann zählt die Vorlagennummer, sofern sie nur einmal vorkommt.
+    const match =
+      candidates.find(({ number }) => number === item.number) ??
+      (candidates.length === 1 ? candidates[0] : undefined);
 
     return {
       ...item,

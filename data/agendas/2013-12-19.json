@@ -1,0 +1,471 @@
+{
+  "meeting": {
+    "committee": "council",
+    "date": "2013-12-19",
+    "time": "18:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2013-12-19",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Abwasserentsorgung",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "1.1",
+      "title": "Abwasserentsorgung; Neukalkulation der Entwässerungsgebühren",
+      "reference": "VL-362/2013",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Der vierjährige Kalkulationszeitraum lief Ende 2012 aus. Mit der Neukalkulation wurde im September 2012 die Fa. Hurzlmeier, Straubing, beauftragt, die bereits bei der Einführung der gesplitteten Abwassergebühr für die Stadt tätig war. Das Ergebnis der Neukalkulation wurde uns nunmehr vorgelegt. Um die Satzung zum 01.01.2014 in Kraft treten lassen zu können, ist eine Beschlussfassung des Stadtrates noch im Dezember erforderlich.",
+          "Die Ergebnisse der Nachkalkulation des Zeitraumes 2008 bis 2012 sowie der Vorauskalkulation 2013 bis 2016 ergeben eine Anhebung der Schmutzwassergebühr von bisher 1,97 €/m³ auf 2,22 €/m³ sowie eine Senkung der Niederschlagswassergebühr von bisher 0,16 €/m² auf 0,12 €/m² überbaute Grundstücksfläche.",
+          "Die gesamte Berechnung umfasst einschließlich der Anlagen 55 Seiten und wird daher nur auszugsweise beigelegt. Eine Zusammenfassung mit Begründung des o.g. Ergebnisses ist auf Seite 18 zu finden.",
+          "Frau Westermann von der Fa. Hurzlmeier wird die Kalkulation in der Sitzung kurz erläutern."
+        ],
+        "costs": [
+          "Mehreinnahmen von ca. 200.000 € jährlich."
+        ],
+        "decision": [
+          "Der Stadtrat nimmt das Ergebnis der Neukalkulation der Entwässerungsgebühren zur Kenntnis."
+        ]
+      }
+    },
+    {
+      "number": "1.2",
+      "title": "Abwasserentsorgung; Änderung der Beitrags- und Gebührensatzung zur Entwässerungseinrichtung (BGS/EWS)",
+      "reference": "VL-367/2013",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Derzeit gilt noch die Beitrags- und Gebührensatzung zur Entwässerungssatzung vom 30.05.2008 in der Fassung der 1. Änderungssatzung vom 27.11.2009. Wegen der Neukalkulation der Schmutzwasser- und Niederschlagswassergebühr sowie der Anpassung der Gebietsabflussbeiwertkarte ist eine Änderung notwendig. Zudem wurden redaktionelle Änderungen vorgenommen und der Text an die derzeitige Mustersatzung angepasst. Die Änderungen sind fett gedruckt. Es wird vorgeschlagen, die BGS/EWS insgesamt neu zu erlassen."
+        ],
+        "costs": [
+          "Mehreinnahmen von ca. 200.000 EUR jährlich bei UA Abwasserbeseitigung."
+        ],
+        "decision": [
+          "Der Stadtrat beschließt die beigefügte Beitrags- und Gebührensatzung zur Entwässerungssatzung der Stadt Rothenburg ob der Tauber (BGS/EWS)."
+        ]
+      }
+    },
+    {
+      "number": "2",
+      "title": "Zuschüsse zu den Nutzungskosten an Sportvereine für die Dreifachturnhalle des Schulverbandes Valentin-Ickelsamer-Mittelschule",
+      "reference": "VL-373/2013",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Amt für Schul- und Sportangelegenheiten",
+        "background": [
+          "Der TSV 2000 Rothenburg o.d.T. sowie die Franken Knights Rothenburg o.d.T. erhalten aufgrund früherer Stadtratsbeschlüsse aus dem Stadthaushalt einen Zuschuss von jährlich insgesamt 9.000,00 € zu den Kosten, die den Vereinen durch die Benützung der Dreifachturnhalle des Schulverbandes Valentin-Ickelsamer-Mittelschule in Rechnung gestellt werden. Für den TSV 2000 wurde der Höchstzuschuss auf 8.750,00 € und für die Franken Knights auf 250,00 € festgelegt.",
+          "Für das Haushaltsjahr 2013 werden",
+          "dem TSV 2000 Rothenburg o.d.T. 13.963,65 € den Franken Knights Rothenburg o.d.T. 1.514,55 €",
+          "für die Benutzung der Dreifachturnhalle des Schulverbandes Valentin-Ickelsamer-Mittelschule in Rechnung gestellt."
+        ],
+        "costs": [
+          "Im Haushalt 2013 sind bei der Haushaltsstelle 0.5500.7093 für die Zuschüsse an Sportvereine insgesamt 44.150,00 € eingeplant. Davon sind 9.000,00 € als Höchstzuschuss für die Sporthallenbenutzung der Mittelschule für den TSV 2000 und die Franken Knights vorgesehen."
+        ],
+        "decision": [
+          "Als Zuschuss zu den Nutzungskosten der Dreifachturnhalle des Schulverbandes Valentin-Ickelsamer-Mittelschule werden für das Jahr 2013",
+          "dem TSV 2000 Rothenburg o.d.T. 8.750,00 € den Franken Knights Rothenburg o.d.T. 250,00 €",
+          "gewährt."
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "title": "Sondernutzungserlaubnis für ein Elektrofahrzeug; (VL 294/2012) Standplatz in der Nähe des Marktplatzes",
+      "reference": "VL-340/2013 1. Ergänzung",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Einwohnermelde- und Ordnungsamt",
+        "background": [
+          "Mit Schreiben vom 10.10.2013 stellt eine Fuhrhalterei aus Schrozberg den Antrag auf Genehmigung einer Sondernutzungserlaubnis für ein Elektrokutschenmobil. Der Standplatz wird in der Nähe des Marktplatzes beantragt.",
+          "Im Oktober 2012 wurde vom Stadtrat bereits beschlossen, dass in der inneren Altstadt nur noch für elektrobetriebene Kutschen Standplätze eingerichtet werden dürfen. Hierauf wurde für einen Betreiber eine befristete Sondernutzungserlaubnis in der Herrngasse bis zum 31.05.2014 erteilt. Im inneren Altstadtbereich sollten keine Standplätze mehr genehmigt werden. Als möglicher Standplatz wäre der Schrannenplatz geeignet."
+        ],
+        "costs": [
+          "ohne"
+        ],
+        "decision": [
+          "Es werden keine Standplätze für Elektrokutschen /-fahrzeuge in der inneren Altstadt zugelassen. Bisherige Sondernutzungserlaubnisse werden nicht mehr verlängert. Als möglicher Standplatz soll der Schrannenplatz dienen."
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Haushaltsvorlage 2014 der Stadt Rothenburg ob der Tauber und der von ihr verwalteten rechtsfähigen Stiftungen",
+      "reference": "BV-12/2013",
+      "proposal": {
+        "kind": "Beratungsvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Hinweise:",
+          "Der Ordner enthält die von der AKDB ausgedruckten Haushaltspläne für die Stadt und die Hospitalstiftung z.Hl. Geist sowie die von der Kämmerei manuell gefertigten Haushaltspläne der weiteren rechtsfähigen Stiftungen.",
+          "In der Anlage zu den Haushaltsplanentwürfen befinden sich unter anderem die Erläuterungen zum Investitionsprogramm, eine Schuldenübersicht und der Bauhaushalt. Auf die Vorlage des Stellenplanes 2014 wurde wegen der im Januar anstehenden Sondersitzung, in der das Ergebnis der diesjährigen Organisationsuntersuchung vorgestellt wird, verzichtet. Der Stellenplan wird während der Beratungen aufgelegt. Zur besseren Übersicht wurden die Anlagen teilweise wieder auf farbiges Papier gedruckt (siehe im Einzelnen das Inhaltsverzeichnis zum Anlagenband).",
+          "Weitere Erläuterungen erfolgen mündlich in den Haushaltsberatungen am 23.01. und 06.02.2014."
+        ],
+        "costs": [],
+        "decision": []
+      }
+    },
+    {
+      "number": "5",
+      "title": "Abfallentsorgung",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "5.1",
+      "title": "Abfallentsorgung; Neukalkulation der Abfallentsorgungsgebühren",
+      "reference": "VL-368/2013",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Die Stadt Rothenburg betreibt eine eigene Abfallentsorgung und erhebt hierfür Gebühren. Die Höhe der derzeit erhobenen Gebühren richtet sich weitgehend linear nach der Größe des Restmüllbehältnisses. In dieser Gebühr inbegriffen sind die Kosten für die Entsorgung der meisten übrigen Abfallfraktionen wie z.B. Bioabfall, Papier und Problemabfall. Die letzte Gebührenkalkulation wurde 2001 durchgeführt. Für die Anlieferung von Bauschutt und Erdaushub sowie für die Selbstanlieferung von Abfällen zur Containerstation werden gesonderte Gebühren erhoben. Diese wurden letztmals 2009 angepasst.",
+          "Sowohl seitens der städt. Rechnungsprüfung wie auch der überörtlichen Prüfung wurde darauf hingewiesen, dass eine Neukalkulation unter Beachtung des Art. 8 Abs. 2 KAG vorzunehmen ist. Danach soll das Gebührenaufkommen die nach betriebswirtschaftlichen Grundsätzen ansatzfähigen Kosten decken. Die herrschende Meinung vertritt die Auffassung, dass Grundlageder Ermittlung der betriebswirtschaftlich ansatzfähigen Kosten eine Kosten- und Leistungsrechnung voraussetzt.",
+          "Frau Verwaltungsamtfrau [Name im Original] hat im Rahmen ihres privaten Masterstudiums in Public Management an der Technischen Hochschule Deggendorf in Kooperation mit der Fachhochschule für Allgemeine Innere Verwaltung und Rechtspflege in Hof hierzu eine Studienarbeit über die Darstellung des Aufbaues einer Kosten- und Leistungsrechnung für den Bereich der Abfallentsorgung der Stadt Rothenburg erstellt und anschließend am Beispiel der Stadt Rothenburg auch eine Gebühren-kalkulation durchgeführt. Grundlage war eine Nachkalkulation der Jahre 2009 bis 2012 anhand der Rechnungsergebnisse des Sachbuches. Auf diesem Ergebnis aufbauend wurde die Nachkalkulation der Jahre 2013 bis 2016 anhand einer zu erwartenden Kostensteigerung von 3,5 % ermittelt. Da die beiden Arbeiten zusammen rd. 130 Seiten umfassen, sind nur die wichtigsten Eckpunkte auszugsweise beigefügt.",
+          "Die Nachkalkulation der Jahre 2009 bis 2012 ergab eine rechnerische Überdeckung von rd. 561 Tsd. EUR. Der tatsächliche Rücklagenbestand der Sonderrücklage Abfallbeseitigung nach kameralen Ergebnissen beläuft sich zum 31.12.2012 auf rd. 415 Tsd. EUR. Die Differenz dürfte wohl auf die Abgrenzung der Zahlungen (Kameral werden alle Einnahmen und Ausgaben nach dem tatsächlichen Zahlungseingang dem jeweiligen Haushaltsjahr zugeordnet, betriebswirtschaftlich wird unterschieden nach neutralem Aufwand, außerordentlichen Aufwand und periodenfremden Aufwand) zurück zu führen sein. Diese Überdeckung muss wiederum im anschließenden Kalkulationszeitraum 2013 bis 2016 ausgeglichen werden.",
+          "Im Endergebnis ergibt sich daher eine Reduzierung der monatlichen Gebühren wie folgt:",
+          "Größe Restmülltonne Gebühr bisher Gebühr kalkuliert Gebühr neu In Liter In EUR In EUR In EUR",
+          "[Tabelle im Original]",
+          "Für die Kostenstellen Bauschutt wurde eine Gebühr von 12,58 € je m³ (bisher 10,00 €) und für die Anlieferung von Abraum, Kies und Erde 8,81 € je m³ (bisher 7,00 €) errechnet. Hier wird eine neue Gebühr von 12,50 € bzw. 9,00 € vorgeschlagen.",
+          "Bei der Gebühr für die Selbstanlieferung zur Containerstation wird eine Gebühr von 113,24 €/m³ errechnet. Es wird vorgeschlagen, eine Gebühr von 115 €/m³ zu erheben."
+        ],
+        "costs": [
+          "Jährliche Mindereinnahmen von ca. 90.000 EUR, die durch die Sonderrücklage zu decken sind."
+        ],
+        "decision": [
+          "Der Stadtrat nimmt das Ergebnis der Kalkulation der Benutzungsgebühren für die Abfallbeseitigungseinrichtung der Stadt zur Kenntnis.",
+          "' n ' ' c ' J a I c 3 n z g ' g ' z : ' e 0 o ' 9 2l L l e z u u o y 'reneg€ t 'uv tpu ''c 'rerc:l/'r'elq98/'l1l zr nz oc zz ?0 iN ' ' c ' l a l c f n z r g z 0 o9 zl q e z u u e ) t t \" e ' n 'lLlselueqeoqv pun -ssnlLlcsuvule uue/v\\slapuoseq red .uennzs6unzlnueg uauleuraollytut .ue# Jopuelso) uouapuelslueelp qclnp Luf voqounolosluallelqv 'uessnlu 6un1ste1elo rop req pJ!/v\\eunulrltoyJop .unlqcrrurJuepuauL,rco,uelsor ueuosseueoue eunuuoy rap uo^ rep JnzsrulrgqJe^ ueqols6un1sre1uelLrcerq,o 'se uolLlnqeottelqv ueueqoL.ueerp ssep 16eseq ueure ur uorLlnqe6s6unzlnuog rep 4espunJC trlop sne 6un6gtdsnv e!p lne Onzeg ul e,'llelOltJPtuslullpLpe1 secl L{creJoguIr rs! dtzurtdzuepenlnby eJopuoseq eura slr{ce,uaqe6qy sep dgzuudzuolBltnbyV'Z'V't,",
+          ". u o } t , | c e e q n z u a l d t z u t l d e J e p u o s e q l q c o l u e q e 6 q V u | p u | S olp ecl ,uollelsrep rp; gu6ul=lueLlcllllo'loL{uouloueqeoqvueqcl[uoJJ' re6l18 uep",
+          "oqclBtlcalaulauobllv z' v't' slrlsoJueqebqysop azlgspunJc",
+          "'lqcnqe6qclnp Lu!l1ZL'0 lleqsneH 'uepje^ teqnel euleJaqn ue6et1e6 LuluellelsslleqsneqeuLleuulf iltuqcsqelolun 'lelel alp uo^ olp teotnqueqloulep ueuuolllnLulseu le qo ornqueqloulpels Jep",
+          "l n } u e l s o ) a ! p p u n , , u o u o s j e d e b t u l n p a q e O e p d p u n J o p u | l u ! e | ) J n t e l s p s | | n u } S e u 'l6tlqctslcnleq elp uepJa6 punlc ueselp snv uesoluelso),1\"o!p Jnl uaJqnqac eJopueleqn sle uellelsslleqsneH u! ueuqeuulouaJr4nqoc lozL'Oulur..lcsqeJelun 'uetuLleunzsne uepla^ rapo uererzossne ueounorlsunoren uapunrc uaqcsrlr;od lep ue6unzlny Jep sne ounlqcrtutesoun6tosluellelqv 6un6elueJo^uerqnqec uelqnqec elp se ec'puls ueqeqlenz olpuPlsllo^ orlstlqceslel'lstolssplnzlLlclu nz ua6unz1e5 ,sa!p ounorosluellelqvlep Llclele8ul .,'uoLlalzllo^ ssep lelnopeq",
+          "u e u e s s e u a a l p . u e p u n q e O u e l e p L { c n e ( n e L . s q v S L L . u V p u n c c L . S q V e 0unputqslqcelpunlc .uv uoulouleolleuep ue aJepuoseqsul) sep zlesslteqqclelc e!p sep qcJnp ue6unlerueA pun dlzultdsleelss]|{ceu ueJeqlalltuun Jep sle uelle Jo^ lqoelueqe6qy loqle^lnllllM puls r.lcllpuglsJo^lsqlesr,'6un1napa8 'sqv 'uv .sqv .uv pun cc g sep zlBsslloqqclal9 roo gn L u, leL{Ag L",
+          "slqcetueqe6qvsep uazlpspunrC lqceuoO nzep pun Jelun uapje^A uep z z ; t ,'z' ,'t, uaLlctllqceJueuleue6lle laq",
+          "@ t e p u e o e l p u n r c Anlage 1 zum TOP 5.1. (exportiert: 13.12.2013) I ' ' e ' n ' ' c ' l e l c a 0 0 ' t 9 l L , l e z u u e )n z , ' l , / r ' ' c ' J e I c 3 e o ' 8 9l L l e z u u a yn z I L . ' e ' n e r ' u v ' p u ' ' c ' J a l c f / ' I ' o l q g B / ' y !' J e n e 8 o c z z n z L t ' J N s r 'uv 'JN'pu ''c 'JaIca/'I 'el1498/'y\\l'rane8 oc zz nz Lt ,r",
+          "uelepue^JeA CV) rut sep bun6e;sny ueuloluols6unsselen Jep euuls LUI gstue6unuteruJqelueqcrlgeLlcsut^sqetJleqJopeuqeuleqn eqcslllJluneulf lt.lclu -lqel Jep pJlMpun JeAuoilpteuqeusnvut lnu Jnlelellltlcelpun ul L{3ne /r'lepuo^ ue6rqplzlesueue4PSpunJCueqcll}eL{csll/v\\sqellloq UetruJoulqclu ls! ,,uelsoy 'sqv 'UV qceu\" Jep gu$eg elopue/v\\JenCVX L zles Z I Lul le6",
+          "lf eqrotun pun qolJlogJnl uolsoy ollollltuJotlclHeqcsultnsqoulo8 l,'z't,",
+          "'uepJe^ llellLuJouelso) uepueqe6geu",
+          "0unlqct.rutesOunOrosluellelqvalp rnJ alp uellelu) uoL{cla^ L.l3eu'Ue}nPIro 'Ue!zlJ!poLU pl!/v\\ualltur.lcsqvuepuoOlolqceuuep ul aqcllluese^ lqcelllelqv er e;;etzedssep L.lcrnpreqe6zleseC eqcsr.reÄeqJep leLl ualLlnqeOsOunzlnueg 'UV el6 Jep OunuqcaJegelp lnl e4espunlC uepollnuJoJ CV) 8 ull",
+          "u o J t l n q e b s b u n z l n u o g r n t u e b u n l e b e g o q c l B t { c o r o r o p u o s a g Z ' t ,",
+          "' 6unzleslseluerqnqeClep ltelOtlqcuun eural uellt^ aq ua6unlsepJeqnualso)",
+          "e1;;onne6une6r61;6uueC nz pue6ulanzloqJens6unllelqcsJeqnuelso) aL'uelqceeq 'lllelseq -ssnlL.lcsuv sep lst Ouennzs6unzlnuegpun uteJeqnel lep qo Otnqueqlog 'ueqceJdslue erp rnl eC ue6unpuemlnv ]pels lep Ounlqcuules6unbrosluellelqv 'uellelslel{cls uelqce1qleaputeuaC lep uon uep leurxeu ueqeOqyelp ssep",
+          "ue$tlqct;duerqpqeClep zlnLlcsunz azuel6.teqosle se llos llezLlclelCrr.'uouelp",
+          "uezueuueputeueclep zlnqcs uep lil.uospun uelcep uelsoy ueuepuelslue",
+          "elp (e6911legpun) uolqnqeC e!p uellos ueOunlqcuutfuepueuqceJuelsol 'azuer6relul sle LlcneOrllezqcre;6 log loqe6s6un)cepuelso)sle pun azual6 -leqo sle loqlans6unllerqosloqnuolso)r.urp,llyv\\dtzuttdsOunlcepuelso)seg",
+          "dlzul.tdsbunlcapuolsoYZ'Z'V't",
+          "'ueqeL,l e61o1tnz 6unzlesuerL{nqeClep }lelOtlqctNe!puuel pun 'uepuemnzue $rssegnzunls! uebunlcepJaqnuon OungeqcsptnJl e1;elze6elg 'eplnM sep loqrengerulaqn sle dtzuudzuale^rnbV lsl leupJoJeA6unzleg",
+          "[Tabelle im Original]",
+          "'ueIJlA Snesue6gulle^e6eluv",
+          "sep bunsulz:en pun ue6unqlelr4csqvelp lne pulapulLu slleJueqe 'ueJp^ esetp qols uepln^ uaplo^ pqpnneOOunlqcrrules6un6tosluelleJqvJnz",
+          "ueuollrlsenulnz ue6unpue^AnZslel'ueJetznpelnz eOgrlregun lqctu6unsulzlen p u n u e $ u n q t e l q c s q vJ e p 6 u n ; p t u r 3J n z u e l s o l s u o l l l l s e n u le ! p p u l s ' l q e L l J e",
+          "$unlqcuures6un6rosluellelqvelp rnl eOgrlregeutel reqnel lep qo Otnqueqloy 'lOtlqctslcnreq re1 rutpun lpels elp eC ileqsneqsbunlen lleptule tereruLuP),llpels lep uon seste^qceuuebeluvsep Ounrqnllep uauL.leuul aplnrvrs;eyde1e6eluy",
+          "sep $unsutzJe1oqcstJolelnllelerp pun ue6unqtarLlosqvuoreeullelp Jnl uelso) 'lrlcnqre^ olg O0gg',OZL'OellelssleqsneHrep Jnepun llelll,uloue6unqtelLlcsqv 'lepuulels elp leqn pl!/v\\lqezJe^aueM Jec JLlezJo^eueMu!e leqlelllLuun pu!s ueuotltlse^ullnJ ueqeOsny 14clulelq ep'uelso) eutel eLlcrlzlespunrO",
+          "'leu proe6nzuetqelsuotlelnlle) pun uepuel4cetdslue uep Ounuqcelueyeuelso) Jep ul ueqe6ul3 'pl!/v\\ -snv ueuellele6ueetp uep:nn g6rlqcrslonleqlqc!u 6untqllqcng ueleJeue1 'ueupJonznz Jep ur se!peO \\4cele6uepouedputsuolsoy ueueOozeqsqetlloqelg",
+          "'ueluuol",
+          "uap1a^llaptruJa6un6epunelp reqn lsre pun ualeJloqqctalequeqeOlnyueselp 'uoprn^ 'uelsoluleueC Jep llel uep lne e!p lqcnqe6 ,OZL'OlltuqcsqeJelun '1;qgrvre6 'yettedes ute ep epJnmoste^sueqeOrolesetg Ounuqoeluellelsuelso) 'ueuluroue6sneleq Jep ueuqe5 ut lsJe ulepuos esseuuelso) Jep 'ueüel[ule sne uteleqeuJo^uo^ lqctu ueprn^ uelso) olc uol]elnlleluolL4nqec 'lallequleq elp ut ltlc!u uelsoy osatp ue;lnp (unetueüells ueqclllueJlg",
+          "tut eqrg)llelqv lep slleLlulsep 6unOtosluf)6unOtutelueüellsrep eqcleleg",
+          "LlcneelleqsneHrep Oun6llreseqllelqvrop ueqeu Ounlqcuutes6unb.rosluellelqv 'U 'e ' elp uepLlceN pun g , ue6e;uy eqels) ue6unuLlceluapeuelso) 'oruqeusnv '16;ope uep ut leuto lltu ualso) ueprueJlsqouleqJep Ounzuel6qv",
+          "o!C'utes uepuelsluel6ulpeqsqerrlequossnu CVy1 sep euuls Lul uelso)",
+          "'ueqolseq uepuleuec I |, 'Mzq 'sgu6aquolso) rop $unqebzleseCJep ua]telqcrlOgrus6untenelgeutal ep",
+          "6unqeq:euelqnqeCtep ueOelpunrC I I ' n ' ' l e l c a g 0 ' 8 9l L l e z u u e )n z l . t , : ' e c o z ' ' e ' n ' ' c ' l e l c a : g 0 ' 8 9l L l e z u u a )n z z ' t , 6 r I",
+          "'sesto^Aqseueoeluv sep 6unrqn#ol lep ueuqeu ujl loroultuPllpels 6unuqceteg e!c] elp L.lclnp Llclur{g[ 161ope euunssounqreJqcsqv lep i I 'lLfcnqlo^ 'ISHH sop 6unqtetqcsqvalq j 0089',OZL'g lne epln^^sue$grura^a$eluv",
+          "'uo6ozoqulo llLu",
+          "reJeururp)Jep uo^ sossrur,|crezo^aoeluv ue6unuqceJuolso)elp ul pun llellnule",
+          "S e p u e u q e u u | u e p J n ^ ^ u e } s o ) u a L . | 3 s | l o } e | n l | e l e l c o z . u e } S o ) lep ul eulel uosulzsueLleUeC ueOlqpls6unOlltlclslcnJequollelnlle)ueJLlnqeC 'sueogruleneoe;uy sap 6unsulzlen ue1;qeze6LlclltlcPslelelp puls ueoeoeg tlctlueqcsul^sqell}oquop nz eL{csrro}elnlle}euraqcneugL{eoue}so) ue}leiltuJo 6unsulzJoApun uebunqlaJqcsqvJnl uolso) t'Z't'",
+          "'ue0ozequ!e",
+          "ut uepjn^A pun lLlcnqJeAv\\zL llluL{csqelelun llru 6un;puueuelso) olp 'uessoltlcseoqe uap uellelsuo rut uapleM uelsoleorosqcep elc ls! uellerep OunJal^lllnlo5elq punJeqnel rep qo Otnqueqlo5u! ueluodepllnLusneH",
+          ".ueqetzoqnzuto pun-llnLlcsneselplnl uollelnllelueJLlnqec uelLlnqe6qnqsnepJf e!p ul o!p ut uelso) sle uuep pu!s eoPlleS uapuetjeluuleue6un1;els)lcnu .uepra^ uo^ ounp;rgarp ounuelds1leq orc ue6oza66un6p^Jf ur ueOunllelsrcnu ' ueulo -sneH Jap uauqeu ul eillos uellalslep uelsoleluodeq Jop llal 6r ualsoleorosqcel pun -sounlel^lilnlou uepueqelslua6tgul1nz olp uepqceN '1ep;rqeb uatuodepilnqcsneEelp lnl ualsole6losqcep lLl3lu llozJep ueple^ 'ueqellleq L.lcnlqulels uelelneqe$sne ueula e!p lnl ue6un;;elslcnu pJlMJeqnel lep qo $tnqueqloulpels ur etuodopilnqcsnegeule r.l3ll6!pelUezep '6rqg;uerqnqe6 ueruode6uon e6rosL.lceNerp pun Jep LlcreJogrul Llcrlzlpspun.r6 e , ' r N I ' s q v p u l ss n e u l L l 6 u n t e l n l l l n l e ua l pl r u u e l s o ye ! pC l q V ^ e E L ' U V ' u r e 6",
+          "c V ) Z . S q V S . u V l e q n . u a p J o M u e u e M l a g l q v Ä e 8 S e p L | c l n p 6 u n 6 l o s l u e | | e } q v Jep 6ue1u61 re6 lop qctelog Lul lsl uelso) ua6rqp;s$unOllqclslcnleq uebunlo!^glnIaU ualsoY Z'Z't,",
+          "[Tabelle im Original]",
+          "ue6ueOe6sne 'sqv 'UV g g qceu unerlrezs6unsseruague6ttqgleln ueuto uon CV) uep pr!/v\\sJelerürup)tpelssep uolresuo1't6ale6lselunerlrezs6unsseueg uelletzlllo",
+          "ueutel lne reqnel rep qo brnqueqloglpels elp qols leq Jellstg'lepuqtOeq qcrereqllelqv ut epera6 ue6unlue^qcsuelsoy uep llut pr!/v\\ euuedsqaz 'zzueltalqcsreqn osotq lrlo!uerL,lefZ uerqnqe6lge;qvJU unerltezsOunsserueglop",
+          "elllosspueqrens6un;prdueleunuuo) uer4osrteÄegsap 6unlqe;du3JeuteqceN",
+          "sunerlrezsbun6elqcsuero1sop6unuunssgr'l'V",
+          "'lleur rureuorlelnllBlUerqnqec",
+          "e!p rnl eOelpunrg sle uelso) ueuepuelslue 6unlqcrrures6un6rosluelIelqv",
+          "rep loq elp uoprem 6un;grtureuerqnqeCrep eseqds6unpue/vynvrep uI",
+          "eseqdsOunpue/nJnv ,'V",
+          "'uelnPue uoseL{dueuepelLlcsJeA",
+          "uep ggue6 uerqnqeOllelqyrep uorlelnlle) elp pryv\\lelrdey uepue6loJqceuul 'v uorqnqo6llBJqvrop uollelnlley",
+          "qotlzlpspunJ6tunetltezsuollelnlIe)ue1;qpnne6 Lz'uepunqeO ';.tep uesselun eJL1elret^ sualsqcgq teuute uep ue lsl reqe6s6unzlesreg 'ueuutlsoq ']uneJo6ule qcopellep nz unel]rezsuor]elnlleyue6uqplqeu ueure p r l m ' u e q e l 1 1 r e 1 q c r 1 6 g y 1 1e l p C V ) g ' s q v 8 ' U V u e p r . l o l n pt e q e 6 s 6 u n z l e gL U e p uner;eldg uessrnne6ueureuorleln),lleluerLlnqeCJep leq ueunuuo) elp llulecl",
+          "trjnBrl!azsuollelnllBy ?'z't",
+          "0 t 6unqeqreuerr.lnqoCrepue6elpunrC ' n ' ' l e l o 3 o o ' 9 9l q e z u u a )n z , . ' e c e z",
+          "'tlc!lpptlcsun ueJLlef eutol luese$sut uneJltezsuotleln),lle)ut se uue^",
+          "ueulezuteur ueOunlcepleqnuelso)pu!s'ue6ue6eOsneunelltezsuotlelnlle) '6unzlesueJqnqeC e!p Jne ue6rrqptJLleLUueute uoA pJlM Jop llel6lt;PtulLlceu 'ueuuQl uapre^ lepupOeq Ounllmsnv eutel 6un>1cepreQ0e1;;onne6unoute leL{ qcne eqgH Jep ur pun uepln^ llollu.ureJeqLlelzllonqceunr1>1e[qoez]esuelqnqeC 'ueuuQI qclel6s6un)cep uelqnqeC ualzloso6lsel elp e6ue;og ules lqc!u uaLlcllqcPslele!p uaueuuoueOure e!p pun 6unOroslualleJqVlop uelsoy 'ollces 'ueL.;nleq Jap ssep JeplnleN lep ut so l6ell ileque6ue6tellep sne eUoM e!p rüepqceN e$e;punlClep lne ue6un4pr.lcsJnereruLutueuotlelnlleluelqnqeC ue6un>;copJolunpun -Joql 6un;puel'{og t'r'V",
+          "'uepJon ue6oze6ueteqlqnqeg epuezlosnzlsel elp ueuugl nau e!p JnJ e$elpunrOsuotleln),lle)sle epa/v\\sllluL.lcst{cJnC",
+          "rqep ord % g slq g'Z uol uebunle6telsuelso)uelepe/v\\leJap bunOllqclslcnleg 'uaple^ ueqez slltur..lcsr.lornCule uuel oJqel uelzlel lap llU\\f lepglqe6Ue^ 'uorlelnllelLlceN eue6ue6len rop punrblny rep ueuerppun eseqds0unLletzuereH pun elp ueJJerloqZLOZ slq 6002 elqef olp rnJ ue6unuLlceruellolsuolso) 'ue6unuqcetle6PJluelso) -uepeuolsoyuelllolsoO;neg slq ;. ue6e;uvuep u! elq",
+          "pun -uallelsuelso)'-ueUeuolso) uep sne uoqelseq ueOunuqcersOunlslal 'Ua^ pun -uelso) elq suelqeldueuorlelnllelueJqnqeC)nz bunuqcers6unlslal",
+          "pun -uelso) ueqctlueqcsilt^sqauloq reule uellelstnv sep ls! punrc ruaselp 'uouuol snv'6lrprnnslqcel6unzlesuoJL.lnqeCelp tsl ueple^ 16l1g1saqlL]c!u 'Olpuemlou uorlelnlle)alp LlcJnpezlpsuerqnqeCue6tteqstqlep eL4gHatp sllel p1e[sue]salpdslueuu9l uepJe^ uotlelnllelueJqnqeCebtpuplslloneureuuep1sl azlesuelLlnqeCuoElese6lsel elp 0unzlesJepueulesnV 16tUellutcereOnt1>1etOo q c o p e l u o t l c t l l q c u e 6 J e u t e u e u q e 5 u t u e s s n u t z ' u e q e t l q c s e O t o n 'uellos pueOutrvrzlllc!u qctllqoel uotlelnlle) oure ls! uelcep ueOunlLlclJuls",
+          "ueqctllueJlg Jep uelso) uellollil.ure uezlgspunlc ueLlcllueqcsul^ASqellleq 'sqv 'UV 'ure$ qceu elp CV) Z B ueuuolJneueJLlnqeCsep lqo/v\\qo",
+          "6unuqcarsbunlsta\"lpun -uolsoy Joulauollolslnv Z'l'V",
+          "[Tabelle im Original]",
+          "uelopleule6ue ueuetztlsou6old o!p puls 6unlqcuurosOun6rosluellelqv 'uelleile^ rep uelrequresqelsfley\\l elc nz uelloqulesqelsfleyN",
+          "uepueqcerdsluee!p lne ualsoy uelope/v\\ree!p puls eseqds6un;tepellep ul",
+          "6unuqco.uoberluolsoy ;Z'V",
+          "' nz 6unpennre4ueqolplolspun Or-lnpteulenlletqv Lzue$eqcs 'ls! )nz ozteluV lauOree6 nzep qcrlzlpspuntO 6un1;else6uetqpqoC 'pueLlcrersne 'uelqceeq 'sqv 'uv elp uueM se ls! leqec nz cv>| v 8 qceu '6unuueJllletqv e6ue;egeqctllue#ge6rlsuossle ueL,lorlJ+olspun 6unpleule^llelqv 'Ueqcsyl/qletqv rep plz sep aJopuoseqsut rep erc4zuepetlnruroJClqv^eg",
+          "L ' s q v L ' U V u t o l p r e l L lp u l s u r q r e l r e M ' u o p J o ^l l l n l e s d r z u u d z u e ; e n t n b y 'uoltepen sep ueqeOron ueLlcrllt,;ceJe!p ssep nz ue6llqctgduetqlqeC",
+          "elp Jne os uelso) ualloilnure elp pu!s eseqds6unltope1 rep uI",
+          "eseqds6unl!oUaA Z'V",
+          "luteqcsJeun elltazsuotlelnI le) e7'lqceJe6qces 'Mzq -Jeqn uepueOlolqceu uop lne ue6unlcepJelun ueuepuelslua 'uaLlcrel6nzsne lep 6un;lepe4 eOrgpurqcrel6eu!l sunerlrezsOunssorueg 'sqv 'UV 'ueb ualsLlcpusop qleqrouut CV) g I puls 3 8/'808'Lgg",
+          "uon eqgH ut urelsÄs;o11rur llnurlseu rnJ ue6un>lcepreqnueuepuelslue 'llenLule luese6sut letq elq sruqebresqerJlegsep pun llreleO;neuellelsuelso) uouepetqcslenelp Jne uelso) ueuepuelslueqctlqcpslelelp ueplnm (g pun 'lllelse6tep 'e g'V'7 ue6eluVeL.lers)ue6gqs6unuqcerqesqet4oguep ul / pun g ', ue6e;uyuep ut pulsZIOZslq 6002 arqel elp rnl ue6unuqceruepeualso)etg",
+          "e61o3lnz 6unzlesuerqnqeCrep lrel6llr.,lcttrtetp uuel uebunlcepleqn sz'ueqeq 'uapram rep qclel6sny uop lne lqcrzra1 ulf ueqcrl6e6sneueOunlceplalun 'Me 'ueqotelOnzsne euelerleb;ne Llcne uollos uorlelnlle) reserp ul g r 0 z t l j z u o ^ o s l e ' s L u n e r l r a z s u o r l e l n ) l e )u o l s q c e u s e p q l e q r e u u l 'sqv 'UV 'ueleJlo6lne pua6urnnzCV) g g r-ue6aserp puls ue6unlcepreqn",
+          "puls luese6sut unelltezsuotlelnlle) Lur vz'qe6 ue6unlcepJeqnuelso)",
+          "Z ' uorlelnllelUeJLlnqec .Lrozi?g|zg; Lzo'L:0voz:>t8'e06'080't.:oooz)? Lv'v60'966ueoerleqerqef",
+          "ror^uel4el rep ruelsÄslog-llnulsouellolsuelsolpu=lJepuelsolsilruqcsqcrnOer6",
+          "' pJ!/v\\ue6oze6uereqqelsüey\\lre6rura;;e 'lleilrruJe sle euuolllnulsou Jep ueunlo1 sep Jep leq Ounuqcereberluolsoy 'ssnu eule LlcrnpuepJe^ ueJqnqecalo uepJe^lelqculueeuuoll-}zL eurernJ 'lL{nqeC 'lülaLl sle eqoL.los lleddopneue6eureeuuolllnu}seu-l-OVZouroJn}ssep 'plese6 sep ueunlonueuuol uap nz srullpqre1ur uerLlnqa6lelqVorp uopJom 'sqelsüeuslrelqcrlureqcsrLleM uelL,lnqeCueJeeurluon 6unuqceJeg)nZ sep",
+          "6unpue/v\\uvalp rU uelre)qolOgtusOunsoleueperqcsre^se lq!6 qcllztgspunrC",
+          "'lueudrnb3 sepueqcerdsluereqn",
+          "lL1clut6ryen raqnel rep qo Ornqueqloulpels rep Ounlqcrrures6unO.rosluelleJqv '6unpue/v\\uv e!p qcnv unel ueJqnqo6ltelqVJnl qelsgeuslrelL.lcrl),UlM 'ssnu rep qleLlseplepuU srxeJd Jep ul uopJaA llellruJe 6unlqcrrureeOerl4",
+          "slepr.ue6ueu;lelqve16ros1uee!p pun ueqesrendtq3 ueure lru ueuuolllnulseu 'brpuenryne '6unsg1 alp ep JLlesuelsÄs;o;1r.ursrepuoseq eserplsr qcsrur..loef 'ls! uerqnqe6ltelqVrep eqeH elp rnJe6elpunrCllelqy elOroslueqcrlL4cpslelrap 'lelnopoq ssep uarqnqe6;1e;qyrep Ounuqceregelp rnl seqelsüeruslre)L,lcll),lrlM 'uepJen sep 6unpue^uV eu!3 uesseueqqelsgeuslrelqclllrlMrueureqceurepo '6unlqcrJull qelsüeuslralLlcrlureLlcsJqeMrueuroqceu uuel eserq ueqcrlluaJJg",
+          "Jep euqeuL{cnJdsueulJop qceurLlnqeCrop oqgH olp r,lcls}o}qcuqcllzlpspunrC",
+          "6unllelsebuerqnqagoreou!l ;Z'Z'V",
+          "'uolqceoq nz 'ezlesues6unsgl drzurrds6unlcepuelso)pun -zualenrnbysep Jeururlsr roqlerH",
+          "oueperqcsre^se lq!6 uorqnqe6llelqVrep 6unlelse6uerqpqeCe!p rnl",
+          "6unllelsabuerqnqog Z'Z'V",
+          "'leq puelsog'ue6un>lueMLlcSuereurolluonueqoso6qe'ueggleDllnLUlseU 'uepre^ uon lLlezuvellellnureZ;OZ rnl olp ssep ue6ue6e6sneuo^ep qleL{sep 'ueser^ uuel sf ebsne elerqa0neqnaNuereggr6eure) qcr[t4ussnelonJeqnef 'egp.je6111tu1seu rep qo Ornqueqloulpels rep ur uepramuerqel uelsqcpuuep ul",
+          "g L uorlelnl leluerLlnqec 'Arsueluluelso) -leuosled pun ue lltuos JLlasLlcls 'ueuugl 6uefirons$unleelJep lst uepJo^ yeele6 pun ueuuoue6 Oneztqelllny\\;",
+          "sep qcJnpqcstleuolnetqclu uauuol elp raqnel rep qo 6lnqueqloglpels Jep 'uelleJue $unlqctrules6un6rosluellelqvJop leq uepqceN aggr6ueuuolJep uo^ 'ueqe]s 6t6upqqeun$ue6lons6unleoluep JnJuolso) elp qcopel egp;e61lnu]seu",
+          "rep ueunlo4 tuop nz stullpqla1 uellollp tul slletqv sop 6un$toslu3 elp 'ueL.lesJoqn rnl uelso) elp rewzssep qcopelOunllelse6uelLlnqeCleselp loq pllm '$unuqcareg sf aLlceJuteotp L.lctpoqors1stOun1;else6uelqnqeClaselp lleyo1 ulf",
+          "6 u n l g e l s a 6 u a l q n q a Ce r e e u t l:L ' q e 1 -zles ),lces-l nz 3 0 / ' 8 Inulseu",
+          "3 9 r'-692 cul , , ,",
+          "3 t 9 ' 9 9 | 0rz",
+          "> LZ'82 | 0 2 ,",
+          "[Tabelle im Original]",
+          "t v l ' v , t 0 9",
+          "? 8 L ' l L r 0 9",
+          "> zv'6 l 0 v",
+          "7 9Z'8 r 9 0 rqnqeceL{gH euuoillnulseueüglc",
+          ":ueqe6te",
+          "epueblol ualqef ret1uon unerllezsbunsseueguelsqcpuuep lU ueJL4pqe6llelqy 'lst 'uotlelnlleluleJJlzzuale^fnbv r.lclsuepln^ qceuec lllelseOrep6 e6e;uv ul elp el6 reute sloilLu 161ope rqlqe6;leJqv ueJeeull Jep Ounuqcelog",
+          "'ssnu uopla^ ue6ue6e6sne",
+          "punJ uo^ aqgH ut uelso) ueqctpqgluo^ OunsseutequelLlnqeC 3 00'009'gV6 'ue6unlcepleqn '(a rep leq ssepos uo]lerzle)op v/, uepla^Aue0oze6qeuonec ' . j ' . V r \\ z : t V L ' L \\ t ' V O |L : 9' O Z : ? L L 'L 9 6 '0 0 0 't L 0 ' LV O ' t V L ' L: 9' O Z 0 0 ' LV O ' L g o ' ' .tlod lepe/v\\Jatqep otd 3 00'Lgt,9g0L uo^ oqgH ul uelso) eqcllDluqcsLlcJnp ' l 6 l l q c t s l c n J a q o / o u a p l e ^ l q e l o l d 9 ' t ' e c u o n e l q e l u e l s q c p u J a p '(> '.Zr0Z ue6unte6telssret6ueleyemrealp uapreM VZ'rt7'LV6 13 Z0'08L'8Zo",
+          "[Tabelle im Original]",
+          "uollelnllelsuolsl^lcueqceJureJeuroL,lceuuuel ujels^souugrul llnulsou uo^ Ounralarluvelp rnJuolso) ueuelleJe6ueJaleu)rqn)o.rd.repOunuqceregelc",
+          "(qnqsneprfAlnqcsneg uollelnllelure#tzzue;enlnby- v e6e1uy eqels) l6rlqctslcnreq qnL.lsnepr:l pun unL.lcsnegueLlsst^z : sep ounuqceJaquorLlnqacJep L o L stullpqJa^ 'uepJe^ leq apJn^ Jeqslg uor,lr.uoue6ronuorleln)leluleJJlzzuelentnbylap qceu slleluoqeuue) qnL,lsnepr3pun ilnqcsneg uon Ounle6elqyolp rn; uelso) al6",
+          "'(ue1sÄs1o11",
+          "-llnulseu uotlelnlleluJoJJlzzuole^lnbv- g a6eluy eqars)uepra/v\\ ueOoze6ueroq rallpqeqllnLulsaurep uaunlo1 sep uue\\ )ellzzue;enrnbvrep OunlpruuA)nZ'ue OunreeluauuolJeuteualso) .repOunuLlcaJagJnz uolleln)lelu)oJltzzuelenlnby 'lepteqcsJalun elp ralq Llcls lelelq e6uetulleJqv rop uaunlo1 sep qctlOtpagqctspun 1srqcle16(euuo1reure6unreel) pun ul llaquegeL{cseg UV Jep 'llopueq ueLlctlluaso^LU!olp 6un1sre1ouroun uolsÄloHul bun6rosluellnulseu 'lqeL.lpueqeO Jep laq L,lctssa eO qcrlparLlcsrolunI uallatsualsolpuj uaulezuto uap ut pJl^ uerLlnqa6llelqvJop uoqelnlle) rnz 6unuqcelleop.rluelsoyalo",
+          "' uaJqnJnzL.lcJnp 6unuqcall cnlsJo6plluelsoy 'pJ euro ls! Ur louqcereq allp.JqV ueyalatla6ue Jap ebuayl 'Mzq rap rallpqeqllnulsegrep lL,lezuvpun eügrC rap Lloeu6unOlosluelle1qv elp JnJuarqnqeCalp eC }qcesrnJo^rLlezlans6un}stensuatqpun -Ja}nC ez'leL{ 'uopuelslen uap Jep 1nd1n6e6rgpurua6uetrJop pJlMltaL,lutas6unlsrelJalun 'leuqcale6lelunloL.l ltequresbunlsrelaulazuteerp Jne uelso) uauepuelsluoolp 'ounuqceruelsoy uapJo^relH rap ejnls allup olp lsl ounuqcallaoplluelsoyalc 6unuqcerlebellualsoy V't",
+          "'uebuaurlleJqv uope;etle6uelep stullpr.Ue1wep qceu",
+          "101opeulelsÄsOutrg-llnulseupun urelsÄs;oH-llnuilsauuellalsualsolpuj alp 'uelcep lne Ounllegnvetg nz 6un6rosluallnulseualp rnJuerqnqeCelp raqn pulsuauolllerlllelqvueorlqcrgduelqlqeo lep 6unluues alprnJuolso)etc lqcru",
+          "EL 6unuqcars6unlsralpun-uelso) 'llne perbsOunlcepuelso)lep slteanaluuep uuel pun uepJe^ yprdreql 'uellelsnzlne 6unlqcrrur3epueuqceruelso)elp lU Uly rolH Oun6tosluellelqv ueleutxeululep LlceusuelsolPds eurelsr uerL4elrer1uon unerlrezsuorleln4e)",
+          "'llzel Isllqsnv v",
+          "'uelleqeqjo^ Lullloqleuelpnlsuelelle^ ulanels punlueueoeueuzueull Inpoy\\ Jep uelle),lqcll6gyurep ounllelsjecpun ounlnld Jeutelqlelq ounlegelsuolL.lnqec",
+          "e q c | | } t { 3 e l e | c ] . J e p c } q v ^ e g 9 ' l N 9 . S q V L . u V . u e 6 O u n 1 e g e } s u e J q n q o c 'urepro.l eulf nz ounpreurre^llelqv enrsseroo.rdeure lllels nzep 1re1qcr16gy1 . 8 . 2 e | / v \\ . u e L | c s u ! / v \\ | | e l q v J e p e F / | Z e l p l e l q c l p d r e n p u e H e q c | | } u e J J g e l p 'ue$lpe;lqcer selp e$ue;eg ueLlcslleÄeguep qceN lsl zlese$sueqcsul/v\\lleJqv 'uepJe^A oule lnl eleulley\\l Oun;egelsuelqnqec eqcrllue#guuo^A lbrlqcrslcnJoq 'UV 'ue6;ope qceN eqcrlzlpsnzLlcneLlcopelueuug)1CV) Z z+esqle+V'sqv 8 sqelJleqLlceuuep LlceuqcllzlPspunr6 uelso) uellalllLuleu;e6auueqclluerlcsul^ Jep qclolo8 Lul ounoellselueJqnqecelp llos ueounlqcllulf uopuoutlceJuelsol",
+          "'uessnu suneJllezsuollelnlle)ualsqcPusep qleLueuul uepJeMueqcrl6e6sne 'lile 'uelLlceoq -reg0 Jepo ssep srüneJltezsuollelnllel1o1sep ue$unlcepJelun 'ueqetzeqnzula ul erqelslleqsneHreln ualzlel Jep olp nz lsl leqecl Uly 'uellolsJo eleJlpue^ule nz uollelnllelueJqnqeC ue$ungstalpun uelsoyalp puls 'pu!s qcllueL.lcsul/v\\sqeuleq tqelsleqsneH qclllr..lceroute un ue11e;e6ue zroz '1;;else6lep olp L{clnq eplnm Uly ult ue$unlslel eL.lcle^Jnl uelso) eqclem uorqnqe6llelqyropuollelnIley 9't",
+          "e u / 3V Z ' t l l = e u 0 9 / ' > 8 Z ' l ' L Z ' 9 8",
+          ":llnulseureleuwny '1;le1e6 leleullqn) ueqeote lluos llnulseu ord uelsoy epueolol L{cls urelsÄs$uu8 Llclnp uolso) ueuepuelslua ueilelet;e$ueJop lLlezuv elp 'uepJe^ uauuoueolon -llnulseu allelsualso)lep lne elp uepro^Anzeo",
+          "-uelso) 6unuqcets6unlslelPun v , 'pJ!/v\\",
+          "'pJUv\\ pun -s$elllegalp ssep ueqe$le1ueuJll eu1elxeue uollelnllelueJLlnqoC 'Jequuelle eqcllqeqJeqcoppulsre!H 6rlguunuuepso ep elerluolods6unredsulf 'reqneqcsleqn alp lnl ounPJllozsuollelnlle)lep lnelqv LUep ueuollelnllelneN 'pl!/v\\ elp uueM laq pue/vrtnvJaplqlelq Uqnle$Uoluolleulolul JnzLlclpL{P[Ul) .urelqcreue ropo/pun-soerlre8ue6tpue^A}ou qcrrluesenueuorlern1;eruerL.;nqec uepuauqcorue]sol slra1a[ elp ]1uos pun uepro^A]opuene6ue ue$unlqcrJurf lelq olq ue$r.rql e!p lnl 6o;eue uuel 6unuqceluelso) ellelse6tep",
+          ".ujelqcteua o!papln^ selc qctllueseMul) loule 6un11e1s1nv .uapre^ ue6rüptu-ACfrerLllleq slreJeqeoprle8 leupJooonzneue6 ounsseff uop pueqcotdslueueluollelun elp lLuos pun uapJe^ lepllqeo uellelsuelso) 'so 'uauuol uepJa^ uegrt6te olp ue6unqcnguap teq ssep luroqcslellonuuts pun peulsl6et llauqcs ueuolllellllelqv ueuqeugeruue6eg qcl;6gtu lte^os 'llne 'uessel nz uelnelllLll ueulezute leq ueounleolelsuelso) l!LUep",
+          "qclpL4g[Ul) elp'llo1uuls qcopef se SJP^AuepunlC ueLlcllgeLlcspl/v\\sqelr]eq uap ue ueOunsseduy snV'uepJa^A uegorle$ uelLlnqeCuopuezlesnzlsol",
+          "'uzeJ lcrlqsnv 9 L :--: I",
+          "N I qp q, qu q, q, qu qu qp o ) l r - ( U l f ) N @ x t l ( ) f - $ l f ) I - C C I : J O r y n ^ \\ - ^ O - o . l t o _ - - I - o > @ O ) S O @ ( O O ) I N I r ) r r ) N II o 9 I o-I I q, qp qp u, qu qP q, qp q!, I t O l t N O t f ) O T O I @_ cO- S_ tr)- \\ O_ .-^ (O^ \\ I I c o s r o ( o @ c o ( o o ) @ I N I l ääE Y o . q, qlJ qt qt qp ql, qu qr (u, qp c ( o o ) s s o ) o f - s @ O ce-o- to-ro_ -_ o^ O^ 8 g n- \\ E o : ( U c e ( o ( o r o c o t o o c q N O o -Y {= t O t O N O - ( 9 O ) O ) O +, q a ? n q n n o q q rO r o c c ) @ ( O O O ) N C q N |ri -9, r O S s . ( O O ) S $ o S CY) O) o E v - O O O O O O O O O O qp + e .rl. J c) N @ O O @ S O O a l @ O(o O r c o @ S c f ) S ( O N ( O O d - t O- r @ |r) O f t . N ( O r | f ) @ l - @ E t r O c( I ) . = - r t f ) - @ O O ) O ) O ) t ( ) l @ o) O +, S O a . o o ( l ) C r ) (o O -c o \\- Cq @ ro o € e 6 : J o c q ([ I.ri -o ü, J lÜ t . ' 6 o ? E O)",
+          "– @ . g I (5 a -o s9 o +, -o T O O O O O O O O O -c N q ) c a $ ' ( ) ( o @ N $ o @ rlJ N I .y * o E E - (s o (E o = F 9 a .Y . g ? O . a",
+          "– :{ a o) L o r O ( O N O O o) - e F c N N tF ll- o t o ( o s r r ) $ c D t O s O + c ' ä ( o $ c a N @ @ -c N S o) P = C) N o t s c E A A c) o e c ) o) (E : < t g c .Y 0) c = o ' = o g o t r (u a CF : g i F o o :{ j 3 ( l ) cO -9, .Y o q) t c f f c Y F . Y E I CD E (U 9 ; s . = O O A : J E a x c 3 , o) o = o ; 5 e - - R ? = x a o ct) v ' g c f ) S t o ( O @ N r a o o) (E C' (U ?- c",
+          "– {",
+          "co cf)",
+          "qu qu @ r r t-.q K ) @ -c c r :J tlt v, L N @ -o o ä E ü O v Y t - qp qp qu q p g .cl c s @ N N 5 d) r- \\ N q ) = n r y - J o F",
+          "[Tabelle im Original]"
+        ]
+      }
+    },
+    {
+      "number": "5.2",
+      "title": "Abfallentsorgung; Änderung der Gebührensatzung zur Abfallwirtschaftssatzung (GS/AWS)",
+      "reference": "VL-366/2013",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Auf die Vorlage VL-368/2013 wird Bezug genommen. Durch die Neukalkulation ist eine Änderung der Gebührensatzung veranlasst. Nachdem dies die fünfte Änderung wäre, wird vorgeschlagen, die Gebührensatzung zur Abfallwirtschaftssatzung neu zu erlassen. Soweit notwendig wurden noch redaktionelle Änderungen an die derzeitige Mustersatzung angepasst. Die Änderungen sind kursiv gedruckt."
+        ],
+        "costs": [
+          "Mindereinnahmen von jährlich ca. 90 Tsd. EUR, die im Kalkulationszeitraum bis 2016 aus der Sonderrücklage Abfall gedeckt werden."
+        ],
+        "decision": [
+          "Der Stadtrat beschließt die beigefügte Gebührensatzung zur Abfallwirtschaftssatzung der Stadt Rothenburg ob der Tauber."
+        ]
+      }
+    },
+    {
+      "number": "6",
+      "title": "Abrechnung der Personal-und Sachausgaben 2013 für das Topplertheater des Kulturforums e.V.",
+      "reference": "VL-379/2013",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Die Stadt hat für die Spielsaison 2013 für das Topplertheater an Personal- und Sachausgaben insgesamt 64.741,31 € verauslagt. Diese Kosten sind vom Topplertheater noch zu begleichen.",
+          "Im Rahmen der Haushaltsberatungen zum Haushalt 2013 hat der Stadtrat der Einplanung eines Zuschusses in Höhe von 28.000 € bei der HhSt. 0.3310.7090 zugestimmt. Es wird vorgeschlagen, diesen Zuschuss mit der Forderung aus den verauslagten Personal- und Sachkosten zu verrechnen und dem Kulturforum somit verauslagte Kosten in Höhe von 36.741,31 € in Rechnung zu stellen."
+        ],
+        "costs": [],
+        "decision": [
+          "Der Stadtrat stimmt der Verrechnung des städtischen Zuschusses in Höhe von 28.000 EUR mit den von Stadt verauslagten und vom Kulturforum noch nicht beglichenen Forderungen für Personal- und Sachkosten zu. Der verbleibende Unterschiedsbetrag in Höhe von 36.741,31 € ist dem Kulturforum in Rechnung zu stellen."
+        ]
+      }
+    },
+    {
+      "number": "7",
+      "title": "Ratstrinkstube, Marktplatz 2, Rothenburg ob der Tauber; Sanierung Fassade und Dach - Holzrestauratorische Arbeiten - Auftragserweiterung",
+      "reference": "MI-95/2013",
+      "proposal": {
+        "kind": "Dringlichkeitsentscheidung",
+        "department": "Hochbau-Technik",
+        "background": [
+          "Mit Zuschlagsschreiben vom 11.07.2013 erhielt die Firma Johannes Göttfert, Rothenburg ob der Tauber, den Auftrag für o.g. Arbeiten mit einer Auftragssumme von EUR 87.436,44. Wie aus der beigefügten Stellungnahme vom 26.11.2013 des beauftragten Architekturbüros Jechnerer, Herrieden ersichtlich, ist eine Auftragserweiterung für zusätzliche Leistungen (Massen- und Stundenmehrung) erforderlich. Diese konnten erst nach Gerüststellung, nach Putzentfernung und nach Abnahme der Holzbauteile festgestellt werden. Laut Schätzung des Büro Jechnerer ist mit einer Schlussrechnungssumme von ca. EUR 143.000,-- zu rechnen. Die zu erwartende Auftragsüberschreitung beträgt somit ca. EUR 55.500,--.",
+          "Um die vierte, vom Architekturbüro bereits geprüfte Abschlagsrechnung der Fa. Göttfert vom 13.11.2013 über EUR 48.355,-- sofort anweisen zu können hat Herr Oberbürgermeister Hartl deshalb am 29.11.2013 eine Dringlichkeitsentscheidung gem. Art. 37 Abs. 3 GO getroffen."
+        ],
+        "costs": [
+          "Mittel (einschließlich bereits genehmigter Haushaltsüberschreitung – siehe Stadtratsvorlage MI 51/2013) stehen im Rahmen der Gesamtbaumaßnahme zur Verfügung."
+        ],
+        "decision": []
+      }
+    },
+    {
+      "number": "8",
+      "title": "Bauleitplanung; Änderung des Bebauungsplans III A - Tektur 2 - Sondergebiet Mehrzweckhalle; Abwägung über die bisher eingegangenen Stellungnahmen; Billigung der geänderten Entwürfe und erneute Auslegung gemäß § 4 a Abs. 3 BauGB",
+      "reference": "VL-354/2013",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Verwaltung",
+        "background": [
+          "Die Beteiligung der betroffenen Behörden und sonstigen Träger öffentlicher Belange, sowie die öffentliche Auslegung der Entwürfe zur genannten Änderung des Bebauungsplans III A (Fassung vom 25.07.2013) wurde in der Zeit vom Dienstag, 06. August 2013 bis Mittwoch, 11. September 2013 durchgeführt. Dabei wurden ein ökologisches Gutachten (Gutachten zur Eingriffsregelung mit Aussage zu den Auswirkungen der Planung auf die Umwelt, insbesondere die Flora und Fauna, einer Bestandsbewertung und der Ermittlung des Kompensationsbedarfs) und eine schalltechnische Abschätzung (immissionsschutzrechtliche Stellungnahme zu dem von der Mehrzweckhalle ausgehenden Lärm auf Grund des Sport- und Veranstaltungsbetriebs, des Parkplatzes, der Lüftungsanlage und der Anlieferungszone) jeweils als Teil der Begründung mit ausgelegt. Sowohl von öffentlicher als auch von privater Seite wurden Bedenken und Einwendungen vorgetragen, die sich größtenteils auf den Standort der Halle und einen befürchteten, damit verbundenen Eingriff in den „Grüngürtel“ und das denkmalgeschützte Ensemble der Altstadt und die Stadtmauer beziehen. Dem wird durch das Eingraben der Halle und die geringe Höhenentwicklung des Baukörpers Rechnung getragen. Außerdem mussten die naturschutzfachlichen Ausgleichsmaßnahmen konkretisiert und das Gutachten zum Immissionsschutz geändert werden. Die detaillierten Ergebnisse der Öffentlichkeits- und Behördenbeteiligung können zusammen mit den Vorschlägen des Stadtbauamtes, wie diese im Rahmen der Abwägung behandelt werden können, der beiliegenden Aufstellung „Abwägung Stellungnahmen TöB und Öffentlichkeit“ vom 11.12.2013 entnommen werden. Auf Grund der dargestellten Ergebnisse wurden die Entwürfe für den Planteil und die Begründung überarbeitet. Insbesondere wurden die Kapitel zur Standortwahl, zum Immissionsschutz und zum naturschutzfachlichen Ausgleich noch detaillierter ausgearbeitet. Auf Grund dieser Änderungen wird empfohlen, die geänderten Entwürfe erneut öffentlich auszulegen und die Stellungnahmen der betroffenen Behörden und sonstigen Träger öffentlicher Belange einzuholen (§ 4 a Abs. 3 i.V.m. § 3 Abs. 2 und § 4 Abs. 2 BauGB). Nach § 4a Abs. 3 Satz 2 und 3 BauGB besteht die Möglichkeit, die Dauer der öffentlichen Auslegung (regulär ein Monat) zu verkürzen. Außerdem kann bestimmt werden, dass Stellungnahmen nur zu den geänderten Teilen der Planung abgegeben werden können. Von diesen Möglichkeiten sollte nach Ansicht des Stadtbauamtes kein Gebrauch gemacht werden, vielmehr wird empfohlen, erneut ein reguläres, vollumfängliches Beteiligungsverfahren nach § 3 Abs. 2 und § 4 Abs. 2 BauGB durchzuführen. Dadurch wird die Bereitschaft der Stadt, ein transparentes Verfahren unter Einbeziehung der Bevölkerung und Würdigung sämtlicher öffentlicher und privater Belange durchzuführen, nochmals besonders unterstrichen."
+        ],
+        "costs": [],
+        "decision": [
+          "1. Die im Rahmen der öffentlichen Auslegung und der Beteiligung der betroffenen Behörden und sonstigen Träger öffentlicher Belange eingegangenen Einwendungen, Bedenken, Anregungen und sonstigen Stellungnahmen werden im Sinne der Abwägungsvorschläge des Stadtbauamtes (s. beiliegende Aufstellung „Abwägung Stellungnahmen TöB und Öffentlichkeit“ vom 11.12.2013) gewertet und dementsprechend berücksichtigt oder unberücksichtigt gelassen. 2. Die sich hieraus ergebenden Änderungen sind in die Entwürfe des Planes, der textlichen Festsetzungen und der Begründung zu übernehmen. Die daraus resultierenden neuen Entwürfe in der Fassung vom 11.12.2013 werden vom Stadtrat gebilligt. 3. Die geänderten Entwürfe in der Fassung vom 11.12.2013 sind erneut für die Dauer eines Monats öffentlich auszulegen. Die Stellungnahmen der Behörden und sonstigen Träger öffentlicher Belange sind einzuholen. Dabei werden die regulären Verfahren durchgeführt."
+        ]
+      }
+    },
+    {
+      "number": "9",
+      "title": "Bauleitplanung Wohnbauflächen Bettenfeld, Billigungs- und Auslegungsbeschluss für 1. Änderung des Flächennutzungsplans Tektur 8 - Wohnbauflächen Bettenfeld 2. Aufstellung des Bebauungsplans XXIII - Bettenfeld Nord",
+      "reference": "VL-392/2013",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Verwaltung",
+        "background": [
+          "Seitens der Grundstückseigentümer besteht jetzt doch der Wunsch, die Ausweisung des kleinen Wohngebietes im Ortsteil Bettenfeld voranzutreiben. Die Aufstellungsbeschlüsse zur Änderung des Flächennutzungsplans und zur Aufstellung eines Bebauungsplans wurde vom Stadtrat in der Sitzung am 24.11.2011 (VL-370/2011 2. Ergänzung) gefasst. Für die Aufstellung des Bebauungsplans ist das reguläre Verfahren durchzuführen, d.h. die Beteiligung der Öffentlichkeit sowie der Träger öffentlicher Belange muss zweistufig erfolgen. Die Änderung des Flächennutzungsplans wird auf Grund der Geringfügigkeit im vereinfachten Verfahren durchgeführt, somit erfolgt hier nur die zweite Stufe der Beteiligungen. Für den Bebauungsplan wurden jetzt die notwendigen Entwürfe (Planteil mit textlichen Festsetzungen, Begründung und Umweltbericht, Planungsstand jeweils 11.12.2013) erarbeitet. Dabei wurden die Wünsche der Grundstückseigentümer soweit möglich berücksichtigt. Lediglich ein Anwohner musste von seiner Vorstellung, einen weiteren Bauplatz an der Hangkante auszuweisen, abrücken. Auf Grundlage dieser Entwürfe kann jetzt hinsichtlich der Aufstellung des „Bebauungsplans XXIII – Bettenfeld Nord“ die vorgezogene Beteiligung der Öffentlichkeit gemäß § 3 Abs. 1 BauGB sowie die frühzeitige Beteiligung der Behörden und sonstigen Träger öffentlicher Belange gemäß § 4 Abs. 1 BauGB durchgeführt werden."
+        ],
+        "costs": [],
+        "decision": [
+          "Die Entwürfe des aufzustellenden Bebauungsplans (Planteil mit textlichen Festsetzungen, sowie Begründung und Umweltbericht, Planungsstand jeweils 11.12.2013) sind für die Dauer eines Monats öffentlich auszulegen. Die Stellungnahmen der Behörden und sonstigen Träger öffentlicher Belange sind einzuholen."
+        ]
+      }
+    },
+    {
+      "number": "10",
+      "title": "Satzung für die öffentliche Entwässerungseinrichtung der Stadt Rothenburg ob der Tauber (Entwässerungssatzung - EWS)",
+      "reference": "VL-390/2013",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Tiefbau-Technik",
+        "background": [
+          "Auf Grund der umfangreichen Änderungen des Wasserhaushaltsgesetzes (WHG) hat das Bayer. Staatsministerium des Innern mit Bekanntmachung vom 06.03.2012 eine neue Mustersatzung für eine gemeindliche Entwässerungssatzung erlassen. Die Stadt Rothenburg ob der Tauber beabsichtigt die Bestimmungen der Entwässerungssatzung vom 20. Mai 2008 dieser Mustersatzung anzupassen. Da die Änderungen sehr umfangreich sind, wird ein Neuerlass vorgeschlagen. Die Änderungen sind im Entwurf der Entwässerungssatzung fett gedruckt. Ein Neuerlass der Satzung ist notwendig."
+        ],
+        "costs": [
+          "Entfällt"
+        ],
+        "decision": [
+          "Der Stadtrat beschließt den Neuerlass der als Anlage beigefügten Satzung für die öffentliche Entwässerungseinrichtung der Stadt Rothenburg ob der Tauber (Entwässerungssatzung – EWS) zum 01.01.2014."
+        ]
+      }
+    },
+    {
+      "number": "11",
+      "title": "Neuerlass der Satzung über die Vermeidung, Wiederverwertung, Verwertung und das Einsammeln und Befördern von Abfällen in der Stadt Rothenburg ob der Tauber (Abfallwirtschaftssatzung - AWS)",
+      "reference": "VL-391/2013",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Tiefbau-Technik",
+        "background": [
+          "Mit Rechtsverordnung des Landkreises Ansbach vom 26.06.2000 wurde der Stadt Rothenburg ob der Tauber das Einsammeln, die Beförderung und die Verwertung von Abfällen im Sinne von § 3 Abs. 1 Satz 2 i.V.m. § 15 Abs. 1 des Kreislaufwirtschafts- und Abfallgesetzes (KrW-/AbfG) übertragen. Die Stadt Rothenburg ob der Tauber erfüllt diese Aufgaben in eigener Zuständigkeit und hat hierzu die entsprechende Abfallwirtschaftssatzung und Abfallgebührensatzung erlassen. Die bisherige Abfallwirtschaftssatzung (AWS) der Stadt stammt im Ursprung aus dem Jahr 1991 und wurde zwischenzeitlich 4 mal geändert. Die letzte Änderungssatzung wurde vom Stadtrat am 14.01.2010 (VL-413/2010) geschlossen und betraf die Einführung neuer Behältervolumina. Nach § 1 Abs. 3 der Rechtsverordnung des Landkreises Ansbach hat die Stadt ihre Satzungen mit denen des Landkreises Ansbach abzustimmen. Mit dem nun vorgelegten Satzungsentwurf soll dem Rechnung getragen werden. Da die Änderungen sehr umfangreich sind, wird ein Neuerlass vorgeschlagen. Die Änderungen sind im Entwurf der Abfallwirtschaftssatzung fett gedruckt."
+        ],
+        "costs": [
+          "Entfällt"
+        ],
+        "decision": [
+          "Der Stadtrat beschließt den Neuerlass der als Anlage beigefügten Satzung über die Vermeidung, Wiederverwertung, Verwertung und das Einsammeln und Befördern von Abfällen in der Stadt Rothenburg ob der Tauber (Abfallwirtschaftssatzung – AWS) zum 01. Januar 2014."
+        ]
+      }
+    },
+    {
+      "number": "12",
+      "title": "Genehmigung einer Auslandsdienstreise nach Susdal",
+      "reference": "VL-384/2013",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Rothenburg Tourismus Service",
+        "background": [
+          "Im Rahmen unserer Städtepartnerschaft mit der Stadt Susdal, ist eine Reise vom 29.01. bis 05.02.2014 geplant. Von Seiten des Amtes für Städtepartnerschaften, soll Frau Doris Gröner, nachdem in Susdal die neue Oberbürgermeisterwahl, sowie organisatorische Veränderungen im dortigen Referat für Städtepartnerschaften in diesem Jahr stattgefunden haben, an der Reise teilnehmen."
+        ],
+        "costs": [
+          "Reisekosten inkl. Flug- und private Unterbringung ca. 250,00 Euro"
+        ],
+        "decision": [
+          "Die Auslandsdienstreise von Frau Doris Gröner wird genehmigt"
+        ]
+      }
+    },
+    {
+      "number": "13",
+      "title": "Bedarfsanerkennung neuer Kindergartenplätze",
+      "reference": "VL-395/2013",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Der Förderantrag wurde am Mittwoch, 18.12.13, bei der Regierung von Mittelfranken abgegeben. Laut Aussage der Regierung von Mittelfranken langt der Beschluss des Stadtrates vom 14.10.2013 zur Anerkennung von 3 Gruppen, davon 2 Krippengruppen und 1 Gruppe für Kinder über 3 Jahren in dieser Form nicht aus. Es muss explizit die Anzahl der neuen Plätze als bedarfsnotwendig beschlossen werden.",
+          "Damit der Antrag vollständig ist und weiterbearbeitet werden kann, ist deshalb noch ein Beschluss des Stadtrates zu fassen."
+        ],
+        "costs": [
+          "Entfällt."
+        ],
+        "decision": [
+          "Die 24 Krippenplätze für Kinder unter 3 Jahren und 25 Plätzen für Kinder über 3 Jahren in der neu zu errichtenden Kindertagesstätte am Herterichweg werden als bedarfsnotwendig anerkannt."
+        ]
+      }
+    },
+    {
+      "number": "14",
+      "title": "Vergaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "14.1",
+      "title": "Fertigstellung Fußwege Heckenacker Nord BA 1",
+      "reference": "MI-98/2013",
+      "proposal": {
+        "kind": "Dringlichkeitsentscheidung",
+        "department": "Tiefbau-Technik",
+        "background": [
+          "Vom Stadtbauamt wurde die Fertigstellung der Fußwege im Heckenacker Nord in Teilbereichen ausgeschrieben. Nach Wertung der eingereichten Angebote wird vorgeschlagen, der Fa. Hauf & Hauf, Colmberg, den Auftrag zu erteilen Auftragsgrundlage ist das Angebot vom 19.11.2013 mit einer Summe von 66.625,32 € ./. 2 % Nachlass ohne Bedingung. Die Fa. Hauf + Hauf hätte die Möglichkeit, in der nächsten Woche mit den Bauarbeiten zu beginnen. Dies wäre auch im Interesse des Stadtbauamtes. Herr Oberbürgermeister Hartl hat deshalb am 05.12.2013 eine Dringlichkeitsentscheidung gem. Art. 37 Abs. 3 GO getroffen."
+        ],
+        "costs": [
+          "Mittel hierfür stehen bei der HhSt. 1.6313.9510 zur Verfügung."
+        ],
+        "decision": []
+      }
+    },
+    {
+      "number": "15",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "16",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}
