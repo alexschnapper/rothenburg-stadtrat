@@ -99,12 +99,41 @@ function createArchiveItem({ date, title, agendaUrl }, isAvailable, isShown) {
   return item;
 }
 
-function createArchiveYear(year, meetings, dates, shownDate, isOpen) {
-  const details = agendaElement("details", "archive-year");
-  const list = agendaElement("ul", "archive-list");
-  const count = meetings.filter(({ date }) => dates.includes(date)).length;
+function countAvailable(meetings, dates) {
+  return meetings.filter(({ date }) => dates.includes(date)).length;
+}
 
-  details.open = isOpen;
+const fillCounts = (text, count, total) =>
+  text.replace("{count}", String(count)).replace("{total}", String(total));
+
+// Ein Reiter mit Jahr und Stand und der zugehörige Bereich mit der Liste.
+function createArchiveYear(year, meetings, dates, shownDate) {
+  const tab = agendaElement("button", "archive-tab");
+  const panel = agendaElement("div", "archive-panel");
+  const list = agendaElement("ul", "archive-list");
+
+  tab.type = "button";
+  tab.id = `archiveTab${year}`;
+  tab.setAttribute("role", "tab");
+  tab.setAttribute("aria-controls", `archivePanel${year}`);
+  tab.append(
+    agendaElement("span", "archive-tab-year", year),
+    " ",
+    agendaElement(
+      "span",
+      "archive-tab-count",
+      fillCounts(
+        uiText("archive.year", "{count} von {total}"),
+        countAvailable(meetings, dates),
+        meetings.length
+      )
+    )
+  );
+
+  panel.id = `archivePanel${year}`;
+  panel.setAttribute("role", "tabpanel");
+  panel.setAttribute("aria-labelledby", tab.id);
+  panel.tabIndex = 0;
   list.setAttribute("role", "list");
   list.append(
     ...meetings.map((meeting) =>
@@ -115,19 +144,65 @@ function createArchiveYear(year, meetings, dates, shownDate, isOpen) {
       )
     )
   );
-  details.append(
-    agendaElement(
-      "summary",
-      "",
-      uiText("archive.year", "{year}: {count} von {total} eingepflegt")
-        .replace("{year}", year)
-        .replace("{count}", String(count))
-        .replace("{total}", String(meetings.length))
-    ),
-    list
-  );
+  panel.append(list);
 
-  return details;
+  return { tab, panel };
+}
+
+// Nur der gewählte Reiter liegt in der Tab-Reihenfolge, Pfeiltasten wechseln.
+function setupArchiveTabs(years, selectedIndex) {
+  const select = (index) =>
+    years.forEach(({ tab, panel }, other) => {
+      tab.setAttribute("aria-selected", String(other === index));
+      tab.tabIndex = other === index ? 0 : -1;
+      panel.hidden = other !== index;
+    });
+
+  years.forEach(({ tab }, index) => {
+    tab.addEventListener("click", () => select(index));
+    tab.addEventListener("keydown", (event) => {
+      const target = {
+        ArrowLeft: (index - 1 + years.length) % years.length,
+        ArrowRight: (index + 1) % years.length,
+        Home: 0,
+        End: years.length - 1
+      }[event.key];
+
+      if (target !== undefined) {
+        event.preventDefault();
+        select(target);
+        years[target].tab.focus();
+      }
+    });
+  });
+
+  select(selectedIndex);
+}
+
+// Der Balken ist nur Bild, der Satz darüber nennt dieselben Zahlen.
+function renderArchiveProgress(meetings, dates) {
+  const count = countAvailable(meetings, dates);
+
+  setMeetingText(
+    "archiveSummary",
+    fillCounts(
+      uiText(
+        "archive.summary",
+        "{count} von {total} Stadtratssitzungen seit {since} sind eingepflegt."
+      ),
+      count,
+      meetings.length
+    ).replace(
+      "{since}",
+      formatMeetingDate(archiveDate(meetings.at(-1).date), {
+        month: "long",
+        year: "numeric"
+      })
+    )
+  );
+  document.getElementById("archiveBar").style.width =
+    `${(count / meetings.length) * 100}%`;
+  document.getElementById("archiveProgress").hidden = false;
 }
 
 function setupArchive(history, calendar, dates, shownDate) {
@@ -137,36 +212,26 @@ function setupArchive(history, calendar, dates, shownDate) {
     return;
   }
 
-  const years = [...new Set(meetings.map(({ date }) => date.slice(0, 4)))];
-  const openYear = shownDate?.slice(0, 4);
-  const count = meetings.filter(({ date }) => dates.includes(date)).length;
+  const names = [...new Set(meetings.map(({ date }) => date.slice(0, 4)))];
+  const years = names.map((year) =>
+    createArchiveYear(
+      year,
+      meetings.filter(({ date }) => date.startsWith(year)),
+      dates,
+      shownDate
+    )
+  );
 
-  setMeetingText(
-    "archiveSummary",
-    uiText(
-      "archive.summary",
-      "{count} von {total} Stadtratssitzungen seit {since} sind eingepflegt."
-    )
-      .replace("{count}", String(count))
-      .replace("{total}", String(meetings.length))
-      .replace(
-        "{since}",
-        formatMeetingDate(archiveDate(meetings.at(-1).date), {
-          month: "long",
-          year: "numeric"
-        })
-      )
+  document
+    .getElementById("archiveTabs")
+    .replaceChildren(...years.map(({ tab }) => tab));
+  document
+    .getElementById("archivePanels")
+    .replaceChildren(...years.map(({ panel }) => panel));
+  setupArchiveTabs(
+    years,
+    Math.max(0, names.indexOf(shownDate?.slice(0, 4)))
   );
-  document.getElementById("archiveYears").replaceChildren(
-    ...years.map((year, index) =>
-      createArchiveYear(
-        year,
-        meetings.filter(({ date }) => date.startsWith(year)),
-        dates,
-        shownDate,
-        index === 0 || year === openYear
-      )
-    )
-  );
+  renderArchiveProgress(meetings, dates);
   document.getElementById("archive").hidden = false;
 }

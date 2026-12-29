@@ -74,6 +74,8 @@ test.describe("Navigation", () => {
 
     const footer = page.getByRole("contentinfo");
     await expect(footer).toContainText("kein Angebot der Stadt");
+    await expect(footer).toContainText("ohne Gewähr");
+    await expect(footer).toContainText("ohne Anspruch auf Vollständigkeit");
     await expect(footer).toContainText("Build 42 · Stand 04.08.2026");
   });
 

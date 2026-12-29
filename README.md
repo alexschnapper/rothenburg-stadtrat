@@ -12,6 +12,9 @@ Sitzplan, Sitzungen und Haushalt verständlich dargestellt.
 > Dies ist ein unabhängiges Testprojekt in aktiver Entwicklung und kein Angebot
 > der Stadt. Maßgeblich sind immer die Originale im
 > [Ratsinformationssystem](https://ratsinfo.rothenburg.de/).
+>
+> Alle Angaben sind ohne Gewähr und ohne Anspruch auf Vollständigkeit. Grundlage
+> sind nur öffentlich zugängliche Unterlagen.
 
 ## Was die Seite zeigt
 

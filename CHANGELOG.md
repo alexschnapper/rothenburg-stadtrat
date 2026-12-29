@@ -11,8 +11,9 @@ Die Versionsnummern folgen [Semantic Versioning](https://semver.org/lang/de/).
 
 - Übersicht als neue Startseite mit Fraktionen, nächster Sitzung und Haushaltssumme
 - eigene Seite für Sitzungen mit nächstem Termin und Tagesordnung
-- Liste aller Stadtratssitzungen seit Januar 2025: Sie zeigt, welche Tagesordnungen eingepflegt sind und welche noch fehlen
+- Liste aller Stadtratssitzungen seit Januar 2025 mit Reitern je Jahr: Sie zeigt, welche Tagesordnungen eingepflegt sind und welche noch fehlen; ein Balken am Seitenende zeigt den Gesamtstand
 - Tagesordnungen vergangener Sitzungen lassen sich nachtragen und einzeln aufrufen
+- Hinweis auf jeder Seite: Angaben ohne Gewähr und ohne Anspruch auf Vollständigkeit, freiwilliges Projekt
 - gleiche Navigation und Fußzeile auf allen Seiten, dazu ein Sprunglink zum Inhalt
 
 ### Fixed

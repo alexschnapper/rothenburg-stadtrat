@@ -6,7 +6,8 @@
     "seatmapLink": "Sitzplan",
     "sessionsLink": "Sitzungen",
     "budgetLink": "Haushalt",
-    "independence": "Unabhängiges Projekt, kein Angebot der Stadt"
+    "independence": "Freiwilliges, unabhängiges Projekt, kein Angebot der Stadt Rothenburg ob der Tauber.",
+    "disclaimer": "Alle Angaben ohne Gewähr und ohne Anspruch auf Vollständigkeit. Grundlage sind nur öffentlich zugängliche Unterlagen, zum Beispiel PDF-Dateien zu Sitzungen und Haushalt. Maßgeblich sind die Originale der Stadt."
   },
   "page": {
     "documentTitle": "Sitzplan – Stadtrat Rothenburg verständlich",
@@ -57,7 +58,8 @@
     "title": "Vergangene Sitzungen",
     "summary": "{count} von {total} Stadtratssitzungen seit {since} sind eingepflegt.",
     "notice": "Diese Seite zeigt nur Tagesordnungen, die bisher übernommen wurden. Die Termine stammen aus dem Kalender der Stadt.",
-    "year": "{year}: {count} von {total} eingepflegt",
+    "progressTitle": "Stand der Tagesordnungen",
+    "year": "{count} von {total}",
     "available": "Tagesordnung eingepflegt",
     "missing": "Noch nicht eingepflegt",
     "original": "Original ansehen"

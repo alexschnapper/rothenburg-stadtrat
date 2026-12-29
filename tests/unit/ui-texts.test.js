@@ -96,6 +96,7 @@ describe("UI-Texte", () => {
       "archive.summary",
       "archive.notice",
       "archive.year",
+      "archive.progressTitle",
       "archive.available",
       "archive.missing",
       "archive.original",
