@@ -136,6 +136,37 @@ describe("Aufbereitung", () => {
 describe("Import der Tagesordnung", () => {
   const agenda = parseAgenda(pages, SOURCE);
 
+  test("erkennt Dringlichkeitsentscheidungen als eigene Vorlage", () => {
+    const agenda = parseAgenda(
+      [
+        page(
+          "Gremium: Sitzung des Ferienausschusses",
+          "Sitzungsdatum: Donnerstag, 23.08.2012",
+          "Sitzungsbeginn: 19:00 Uhr",
+          "Sitzungsort: Rathaus",
+          "Tagesordnung",
+          "Öffentliche Sitzung",
+          "1. Innenputz MI-83/2012"
+        ),
+        page(
+          "Dringlichkeitsentscheidung MI-83/2012 zum TOP 1. (exportiert: 15.08.2012)",
+          "Drucksache: MI-83/2012 - öffentlich -",
+          "Beratungsfolge Termin Bemerkungen",
+          "Innenputz",
+          "Sachverhalt:",
+          "Die Arbeiten eilen."
+        )
+      ],
+      SOURCE
+    );
+
+    expect(agenda.meeting.committee).toBe("ferien");
+    expect(agenda.items[0].proposal).toMatchObject({
+      kind: "Dringlichkeitsentscheidung",
+      background: ["Die Arbeiten eilen."]
+    });
+  });
+
   test("nimmt die Adresse aus den gespeicherten Sitzungen", () => {
     const meetings = [
       { date: "2026-11-26", committee: "council", agendaUrl: SOURCE }

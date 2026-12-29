@@ -1,0 +1,311 @@
+{
+  "meeting": {
+    "committee": "council",
+    "date": "2012-03-29",
+    "time": "19:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2012-03-22",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Haushaltsberatung Teil 3",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "1.1",
+      "title": "Stellenplan 2012 - Änderungen",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "1.1.1",
+      "title": "Anhebung einer Planstelle im UA 7000 Beschäftigte von EG 6 nach EG 7 TVöD",
+      "reference": "VL-80/2012",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Personalamt",
+        "background": [
+          "Der in der Kläranlage als vollbeschäftigter Facharbeiter (Ver- und Entsorger) eingesetzte Stelleninhaber ist derzeit in EG 6 TVöD (früher Lohngruppe 5 mit Aufstieg nach 6 und 6a BTV Nr. 2 zum BMT-G II) eingruppiert.",
+          "Nach Auswertung der aktuellen Stellenbeschreibung ist der Stelleninhaber inzwischen überwiegend mit besonders hochwertigen Arbeiten im Sinne der Eingruppierungsregelungen betraut. Damit liegen die Voraussetzungen zur Anhebung der Planstelle nach EG 7 TVöD (früher Lohngruppe 6 Fallgruppe 1 mit Aufstieg nach 7 und 7a BTV Nr. 2 zum BMT-G II, d. h. Arbeiter mit erfolgreich abgeschlossener Ausbildung … die besonders hochwertige Arbeiten verrichten) vor.",
+          "Da die tarifrechtlichen Voraussetzungen gegeben sind, wird die Anhebung einer Planstelle im UA 7000 von EG 6 nach EG 7 TVöD vorgeschlagen."
+        ],
+        "costs": [
+          "Differenz EG 6 zu EG 7 TVöD brutto monatlich ca. 80 €, AG-Mehraufwand ca. 105 €"
+        ],
+        "decision": [
+          "Eine Vollzeitplanstelle im UA 7000 Beschäftigte wird von EG 6 nach EG 7 TVöD angehoben."
+        ]
+      }
+    },
+    {
+      "number": "1.1.2",
+      "title": "Schaffung einer zusätzlichen Vollzeitplanstelle EG 5 TVöD im UA 7901 Beschäftigte",
+      "reference": "VL-55/2012",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Personalamt",
+        "background": [
+          "Wie vom Leiter des Rothenburg Tourismus Service in der Sitzung des Hauptausschusses am 27.02.2012 bereits erläutert, gibt es einen dringenden Handlungsbedarf im Bereich der zusätzlichen Vertriebsunterstützung ausländischer Märkte, der touristischen Vermarktung kultureller Angebote und der Pflege unseres englischsprachigen Internetangebotes. Diese Arbeitsgebiete sind mit dem bisherigen Personalstamm zusätzlich nicht durchführbar.",
+          "Es wird deshalb vorgeschlagen im UA 7901 Beschäftigte eine zusätzliche Vollzeitplanstelle in EG 5 TVöD (früher Vergütungsgruppe VII BAT) zu schaffen."
+        ],
+        "costs": [
+          "Brutto monatlich ca. 2.200 €, AG-Aufwand ca. 2.850 €"
+        ],
+        "decision": [
+          "Im UA 7901 Beschäftigte wird eine zusätzliche Vollzeitplanstelle EG 5 TVöD geschaffen."
+        ]
+      }
+    },
+    {
+      "number": "1.1.3",
+      "title": "Erhöhung der Arbeitszeit einer Planstelle EG 11 TVöD im UA 7911 Beschäftigte von 19,5 auf 25 Wochenstunden",
+      "reference": "VL-54/2012",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Personalamt",
+        "background": [
+          "Die Ende 2009 neu geschaffene Stabsstelle \"Wirtschaftsförderung\" ist derzeit mit einer Teilzeitkraft (19,5 Wochenstunden) besetzt. Aufgrund des vielfältigen und sehr umfangreichen Arbeitsanfalles ist die Arbeitszeit nicht mehr ausreichend, um das Aufgabengebiet bewältigen zu können.",
+          "Es wird deshalb vorgeschlagen im UA 7911 Beschäftigte die Arbeitszeit der Planstelle EG 11 TVöD (früher Vergütungsgruppe III BAT) von 19,5 (50 % eines Vollbeschäftigten) auf 25 Wochenstunden zu erhöhen."
+        ],
+        "costs": [
+          "Differenz 19,5 zu 25 Wochenstunden brutto monatlich ca. 450 €, AG-Mehraufwand 580 €"
+        ],
+        "decision": [
+          "Die Arbeitszeit einer Planstelle EG 11 TVöD Beschäftigte im UA 7911 wird von 19,5 auf 25 Wochenstunden erhöht."
+        ]
+      }
+    },
+    {
+      "number": "1.2",
+      "title": "Erlass einer neuen Fremdenverkehrsbeitragssatzung",
+      "reference": "VL-403/2011",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Mit Schreiben vom 11.03.2010 hat die Stadtratsfraktion der SPD die Verwaltung gebeten, die Rechtmäßigkeit einer Abgabe zum Erhalt des historischen Stadtbildes (auch als Kulturförderabgabe oder Bettensteuer bezeichnet) zu prüfen. Herr RR Sommerkorn hat hierzu mit Vorlage an den Stadtrat vom 24.06.2010, MI-37/2010, die rechtliche Situation zu einer solchen Erhebung im Bayern am Beispiel der Stadt Bamberg dargestellt.",
+          "Bundesweit hat es zur \"Bettensteuer\" 2011 verschiedene Urteile gegeben.",
+          "Das VG Köln hat mit Urteil vom 06.07.2011 die Rechtmäßigkeit der von der Stadt Köln erhobenen Abgabe bestätigt. Allerdings hat das Verwaltungsgericht, wegen der grundsätzlichen Bedeutung, die Berufung zum OVG Münster zugelassen.",
+          "Das OVG Rheinland-Pfalz hat mit Urteil vom 17.05.2011 die Satzung über die Erhebung einer Kulturförderabgabe der Stadt Bingen am Rhein inzwischen als rechtlich zulässig erachtet und insbesondere klargestellt, dass eine solche Aufwandssteuer für entgeltliche Übernachtungen mit der bundesgesetzlichen geregelten Umsatzsteuer nicht gleichartig ist. Zumindest die Ausführungen der Regierung von Oberfranken, die eine Gleichartigkeit unterstellt hat, sind somit in Frage gestellt.",
+          "Allerdings ist die Erhebung einer solchen Abgabe in Bayern immer noch nicht abschließend geklärt. Das VG München hat mit Urteil vom 20.07.2011 die Erhebung in der Landeshauptstadt abgelehnt. Auch hier läuft derzeit das Berufungsverfahren beim BayVGH.",
+          "Mit der Kulturförderabgabe oder Bettensteuer wird eine Abgabe auf Übernachtungen erhoben. Betroffen davon sind also lediglich Übernachtungsbetriebe. Die Kulturförderabgabe würde von diesen Betrieben in Rothenburg neben dem weiterhin erhobenen Fremdenverkehrsbeitrag zu leisten sein. Damit würde sich die Stadt seitens der betroffenen Betriebe dem Vorwurf aussetzen, diese einseitig zu belasten.",
+          "Für die Verwaltung würde die Erhebung überdies einen zusätzlichen personellen Aufwand erfordern, nachdem die Steuerstelle in den letzten Jahren personell von 2,5 auf 1,5 Stellen abgebaut wurde.",
+          "Aus diesem Grund schlägt die Verwaltung vor, den seit 1974 unverändert bestehenden Beitragssatz auf den Fremdenverkehrsbeitrag von 4%, ab 2012 auf 5% zu erhöhen. Damit würde sich die zusätzliche Belastung auf alle verteilen, die einen unmittelbaren oder mittelbaren Vorteil aus dem Tourismus haben. Zudem würde kein zusätzlicher personeller Aufwand notwendig werden. Im Übrigen würde eine Kulturförderabgabe oder Bettensteuer dem Gesamthaushalt zu Gute kommen, während der Fremdenverkehrsbeitrag zweckgebunden für die Aufwendungen aus der Tourismusförderung einzusetzen ist. An Mehreinnahmen sind rd. 100.000 € zu erwarten. Da die Beitragsforderung erst mit Ablauf des Jahres entsteht, ist eine rückwirkende Änderung zum 01.01.2012 möglich.",
+          "Nachdem die Fremdenverkehrsbeitragssatzung seit 1993 bereits viermal geändert wurde, wird vorgeschlagen, die Satzung im Ganzen neu zu erlassen. Ein Entwurf ist als Anlage beigefügt. Der Entwurf entspricht der Mustersatzung. Änderungen ggü. der alten Satzung sind kursiv dargestellt."
+        ],
+        "costs": [
+          "Jährliche Mehreinnahmen von ca. 100.000 EUR."
+        ],
+        "decision": [
+          "Der Stadtrat beschließt den Neuerlass der Satzung für die Erhebung des Fremdenverkehrsbeitrages in der Stadt Rothenburg ob der Tauber gemäß dem beiliegenden Satzungsentwurf."
+        ]
+      }
+    },
+    {
+      "number": "1.3",
+      "title": "Anträge der CSU-Fraktion zum Haushalt 2012",
+      "reference": "VL-79/2012",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Siehe Anlage.",
+          "Zu 1a und b): Der Gewerbesteueransatz im Haushaltsplanentwurf vom 19.01.2012 in Höhe von 6 Mio. EUR ist auf der Grundlage eines Hebesatzes von 380 v.H. geplant. In der heute zu beschließenden Haushaltssatzung ist ein Hebesatz von 380 v.H. vorgesehen.",
+          "Ebenso ist der Ansatz beim Fremdenverkehrsbeitrag in Höhe von 540 Tsd. EUR auf der Grundlage einer Anhebung des Beitragssatzes von 4% auf 5% eingeplant. Dafür ist eine Änderung der Fremdenverkehrsbeitragssatzung notwendig, die dem Stadtrat heute vorgelegt wird.",
+          "zu 1c): Bezüglich der Anhebung des Hebesatzes für die Grundsteuer B empfiehlt die Verwaltung erst die Gespräche mit der Rechtsaufsicht über die Genehmigungsfähigkeit des Haushaltes abzuwarten. Eine Anhebung ist bis zum 30.06.2012 durch Nachtragshaushaltssatzung möglich.",
+          "zu 1d): Von einer weiteren Kürzung des Ausgaben beim Gebäude- und Grundstücksunterhalt rät die Verwaltung ab. Bereits im Vorfeld wurden die Mittelanforderungen des Stadtbauamtes gekürzt. Eine weitere Kürzung ginge zu Lasten der Bausubstanz.",
+          "zu 2a): Bei der HhSt. 1.7910.3400 (Einnahmen aus Verkäufen von Gewerbegrundstücken) und 1.7910.3510 (Einnahmen aus Erschließungsbeiträgen für Gewerbegrundstücke) sind bereits Mittel von zusammen 315 Tsd. EUR eingeplant. Da sich die Kaufabsichten nun konkretisiert haben, kann der Ansatz aus Sicht der Verwaltung um 300 Tsd. EUR erhöht werden.",
+          "zu 2b). Die Rückzahlung der von der Stadt an die Stadtwerke ausgereichten Darlehen ist eine mögliche Option zur Finanzierung der künftigen Ausgaben des Vermögenshaushaltes. Aus Sicht der Verwaltung sollte diese Option jedoch erst im Rahmen der Prüfung von alternativen Finanzierungskonzepten für den Bau der Mehrzweckhalle mit in Erwägung gezogen werden.",
+          "zu 2c): Für diese Fläche besteht noch ein Vorvertrag mit der Projektgruppe KPB, der bis Ende 2013 läuft. Die Frage eines konkreten Verkaufes wird sich daher frühestens zum Haushalt 2013 stellen."
+        ],
+        "costs": [
+          "Mit der Anhebung der Ansätze bei den HhSt.1.7910.3400 von 250.000 € auf 500.000 € und 1.7910.3400 von 65.000 € auf 115.000 € verringert sich die Kreditaufnahme im Haushaltsjahr 2012 von 3.543.644 € auf 3.243.644 €."
+        ],
+        "decision": [
+          "Abstimmung über die Anträge der CSU-Fraktion."
+        ]
+      }
+    },
+    {
+      "number": "2",
+      "title": "Haushaltsverabschiedung 2012",
+      "reference": "VL-59/2012",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Die Haushaltsplanentwürfe der Stadt Rothenburg ob der Tauber, der Hospitalstiftung z.Hl. Geist und der weiteren von der Stadt verwalteten rechtsfähigen Stiftungen für das Jahr 2012 wurden in den Sitzungen am 16.02., 08.03 sowie in der heutigen Sitzung vom Stadtrat beraten. Die Fortschreibungen und Änderungen, die sich in den Beratungen ergeben haben bzw. beschlossen wurden, wurden in den Haushaltsentwurf eingearbeitet.",
+          "Nachfolgend die Haushaltssatzungen der Stadt Rothenburg ob der Tauber, der Hospitalstiftung z.Hl. Geist und der weiteren rechtsfähigen Stiftungen für das Haushaltsjahr 2012:",
+          "1. Haushaltssatzung der Stadt Rothenburg ob der Tauber",
+          "Der Stadtrat erlässt folgende Haushaltssatzung der Stadt Rothenburg ob der Tauber unter Zustimmung zu den Haushaltsvollzugsvorschriften 2012:",
+          "H a u s h a l t s s a t z u n g",
+          "der Stadt Rothenburg ob der Tauber (Landkreis Ansbach)",
+          "für das Haushaltsjahr 2012",
+          "Auf Grund des Art. 63 ff. der Gemeindeordnung für den Freistaat Bayern (GO) erlässt die Stadt Rothenburg ob der Tauber folgende Haushaltssatzung:",
+          "§ 1",
+          "Der als Anlage beigefügte Haushaltsplan für das Haushaltsjahr 2012 wird hiermit festgesetzt; er schließt im Verwaltungshaushalt in den Einnahmen und Ausgaben mit 27.505.686 EUR und im Vermögenshaushalt in den Einnahmen und Ausgaben mit 7.970.883 EUR ab.",
+          "§ 2",
+          "Der Gesamtbetrag der Kreditaufnahmen für Investitionen und Investitionsförderungsmaßnahmen wird auf 3.193.644 EUR festgesetzt.",
+          "§ 3",
+          "Verpflichtungsermächtigungen im Vermögenshaushalt werden nicht festgesetzt.",
+          "§ 4",
+          "Die Steuersätze (Hebesätze) für nachstehende Gemeindesteuern werden wie folgt festgesetzt: 1. Grundsteuer a) für die land- und forstwirtschaftlichen Betriebe (A) 340 v.H. b) für die übrigen Grundstücke (B) 350 v.H.",
+          "2. Gewerbesteuer 380 v.H.",
+          "§ 5",
+          "Der Höchstbetrag der Kassenkredite zur rechtzeitigen Leistung von Ausgaben nach dem Haushaltsplan wird auf 750.000 EUR festgesetzt.",
+          "§ 6",
+          "Diese Haushaltssatzung tritt mit dem 01. Januar 2012 in Kraft.",
+          "Rothenburg ob der Tauber, Stadt Rothenburg ob der Tauber",
+          "Hartl Oberbürgermeister 2. Finanzplan der Stadt Rothenburg ob der Tauber (Art. 70 GO, § 24 KommHV) Der Finanzplan der Stadt Rothenburg ob der Tauber und der diesem zu Grunde liegende Investitionsplan für die Jahre 2011 bis 2015 wird mit folgenden Abschlusssummen genehmigt:",
+          "2011 7.965.002 EUR 2012 7.970.883 EUR 2013 9.276.122 EUR 2014 10.068.192 EUR 2015 5.255.476 EUR.",
+          "3. Haushaltssatzung der Hospitalstiftung zum Hl. Geist Rothenburg ob der Tauber und der weiteren von der Stadt verwalteten rechtsfähigen Stiftungen",
+          "Der Stadtrat erlässt folgende Haushaltssatzung der Hospitalstiftung zum Hl. Geist und der übrigen von der Stadt verwalteten rechtsfähigen Stiftungen:",
+          "H a u s h a l t s s a t z u n g",
+          "für die von der Stadt Rothenburg ob der Tauber verwalteten rechtsfähigen Stiftungen für das Haushaltsjahr 2012",
+          "Auf Grund des Art. 20 Abs. 3 des Bayer. Stiftungsgesetzes (BayStG) in Verbindung mit Art. 63 ff. der Gemeindeordnung (GO) erlässt die Stadt Rothenburg ob der Tauber folgende Haushaltssatzung:",
+          "§ 1",
+          "Die als Anlage beigefügten Haushaltspläne für das Haushaltsjahr 2012 werden hiermit festgesetzt; sie schließen",
+          "in den Einnahmen und Ausgaben mit EUR im Verwaltungshaushalt für die Hospitalstiftung zum Hl. Geist 560.066 Allgemeine Unterrichtsstiftung 1.200 Allgemeine Wohlfahrtsstiftung 1.650 Dorndorff- und von Winterbach-Stiftung 5.750",
+          "und im Vermögenshaushalt für die Hospitalstiftung zum Hl. Geist 133.441 Allgemeine Unterrichtsstiftung 200 Allgemeine Wohlfahrtsstiftung 165 Dorndorff- und von Winterbach-Stiftung 3.175 ab.",
+          "§ 2",
+          "Kreditaufnahmen für Investitionen und Investitionsförderungsmaßnahmen sind nicht vorgesehen.",
+          "§ 3",
+          "Verpflichtungsermächtigungen im Vermögenshaushalt der Stiftungen werden nicht festgesetzt.",
+          "§ 4",
+          "Der Höchstbetrag der Kassenkredite zur rechtzeitigen Leistung von Ausgaben nach dem Haushaltsplan der Hospitalstiftung zum Hl. Geist wird auf 75.000 EUR festgesetzt.",
+          "§ 5",
+          "Für den Vollzug der Haushaltspläne der Stiftungen gelten die Geschäftsordnung und die Vollzugsvorschriften zum Haushalt der Stadt Rothenburg ob der Tauber sinngemäß.",
+          "§ 6",
+          "Diese Haushaltssatzung tritt mit dem 01.Januar 2012 in Kraft.",
+          "Rothenburg ob der Tauber,",
+          "Stadt Rothenburg ob der Tauber",
+          "Hartl Oberbürgermeister",
+          "4. Finanzplan der Hospitalstiftung zum Hl. Geist Rothenburg ob der Tauber (Art. 70 GO, § 24 KommHV)",
+          "Der Finanzplan der Hospitalstiftung und der diesem zu Grunde liegende Investitionsplan für die Jahre 2011 bis 2015 wird mit folgenden Abschlusssummen genehmigt:",
+          "2011 331.754 EUR 2012 133.441 EUR 2013 70.000 EUR 2014 363.000 EUR 2015 176.664 EUR."
+        ],
+        "costs": [
+          "Entfällt."
+        ],
+        "decision": [
+          "Zu 1: Der Stadtrat stimmt der Haushaltssatzung, dem Haushaltsplan und den Haushaltsvollzugsvorschriften der Stadt Rothenburg ob der Tauber für das Haushaltsjahr 2012 zu.",
+          "Zu 2: Der Stadtrat stimmt dem Finanz- und Investitionsplan der Stadt Rothenburg ob der Tauber für die Haushaltsjahre 2011 bis 2015 zu.",
+          "Zu 3: Der Stadtrat stimmt der Haushaltssatzung und den Haushaltsplänen für die Hospitalstiftung zum Hl. Geist und der übrigen von der Stadt Rothenburg ob der Tauber verwalteten rechtsfähigen Stiftungen für das Haushaltsjahr 2012 zu.",
+          "Zu 4: Der Stadtrat stimmt dem Finanz- und Investitionsplan der Hospitalstiftung zum Hl. Geist für die Haushaltsjahre 2011 bis 2015 zu."
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "title": "Untere Schmiedgasse / An der Eich und Pfäffleinsgäßchen - Kanal- und Straßenbauarbeiten",
+      "reference": "MI-23/2012",
+      "proposal": {
+        "kind": "Mitteilungsvorlage",
+        "department": "Tiefbau-Technik",
+        "background": [
+          "Die Submission für die Baumaßnahme wird am 28.03.2012 erfolgen. Mit den Arbeiten sollte schnellstmöglichst begonnen werden. Da die nächste Stadtratsitzung erst am 26.04.2012 stattfinden wird, wird Herr Oberbürgermeister Hartl nach Wertung der Angebote den Auftrag im Rahmen einer Dringlichkeitsentscheidung vergeben."
+        ],
+        "costs": [
+          "Mit Beschluss des Stadtrates vom 24.11.2011 wurden die erforderlichen Mittel im Haushalt 2012 bereitgestellt."
+        ],
+        "decision": []
+      }
+    },
+    {
+      "number": "4",
+      "title": "Baumaßnahmen 2012 - Vorzeitige Bereitstellung von Haushaltsmitteln",
+      "reference": "VL-76/2012",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Technik",
+        "background": [
+          "Im Vermögenshaushalt 2012 sind u.a. Mittel für größere / dringend auszuführende Maßnahmen eingeplant. Da mit der Genehmigung des Haushalts durch das Landratsamt nicht vor Mitte Juni gerechnet wird, können normalerweise bis dahin keine Ausschreibungen durchgeführt, keine Aufträge vergeben und mit den Arbeiten nicht begonnen werden. Vom Stadtbauamt wird deshalb vorgeschlagen, für folgende Maßnahmen die Mittel vorzeitig bereitzustellen um die jeweilige Baumaßnahme schnellstmöglich in die Wege zu leiten:",
+          "– Sanierung Rathausaltane, Marktplatz 1",
+          "– Fassadensanierung und Fenstererneuerung Ratstrinkstube, Marktplatz 2",
+          "Für die beiden o.a. Maßnahmen besteht die akute Gefahr des Substanzverlustes der maroden Bausubstanz. Auch liegen hier mittlerweile Sicherheitsmängel vor, da zu befürchten ist, dass Bauteile auf den Marktplatzbereich herunterstürzen können und Passanten verletzen könnten. Um dies zu vermeiden müsste ein prominenter Bereich des Marktplatzes dauerhaft abgesperrt werden. Aus städtebaulichen Gründen ist dies nicht empfehlenswert.",
+          "– Bauleitplanung LP 1 und 2, BP XXII Heckenacker Mitte",
+          "– Planung Fertigstellung BA II Herterichweg",
+          "Die Erschließungsmaßnahme Herterichweg soll spätestens 2013 abgerechnet werden. Hierzu ist der Bau des Restbereiches zum Kreisverkehr erforderlich. Um die Abrechnung möglichst gerecht durchführen zu können, soll das Gebiet „Heckenacker Mitte“ überplant werden. Hierfür sind die beiden o.a. Maßnahmen im Frühjahr zu beauftragen."
+        ],
+        "costs": [
+          "Mittel sind im Haushalt 2012 eingeplant."
+        ],
+        "decision": [
+          "Die im Vermögenshaushalt 2012 eingeplanten Haushaltsmittel für o.g. Baumaßnahmen werden vorzeitig bereitgestellt."
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "title": "Sales Calls USA",
+      "reference": "VL-78/2012",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Rothenburg Tourismus Service",
+        "background": [
+          "Die USA stellt für Rothenburg den zweitgrößten Auslandsmarkt nach Japan dar. Im Rahmen der Bavarian Connection in Zusammenarbeit mit der Deutschen Zentrale für Tourismus werden in diesem Jahr vom 11.-15. Juni die Möglichkeit für Sales Calls in den Staaten Texas und Florida angeboten. Auf diesen Sales Calls hat der Rothenburg Tourismus Service die Chance, wichtige Kontakte mit Reiseveranstaltern und Reiseagenten zu knüpfen. Aufgrund der wirtschaftlichen Prosperität, aber auch aufgrund des „deutschen Erbes“ speziell in Texas sind diese beiden Bundesstaaten von Interesse. Die Marktbearbeitung USA ist in den letzten Jahren vernachlässigt worden."
+        ],
+        "costs": [
+          "Ca. 2.500 EUR"
+        ],
+        "decision": [
+          "Der Stadtrat stimmt der Teilnahme des Rothenburg Tourismus Service an den Sales Calls im Rahmen der Bavarian Connection zu."
+        ]
+      }
+    },
+    {
+      "number": "6",
+      "title": "Zuschuss der Stadt an das Verbundklinikum Rothenburg zur Anschaffung sog. \"Puckhilfen\" für Neugeborene",
+      "reference": "VL-77/2012",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Siehe Anlage.",
+          "Die Verwaltung schlägt vor, zur Erstanschaffung sog. Puckhilfen in der Verbundklinik Rothenburg o.d.T. einen Zuschuss von 2.000 € zu gewähren."
+        ],
+        "costs": [
+          "Haushaltsmittel sind hierfür im Haushaltsentwurf 2012 nicht eingeplant."
+        ],
+        "decision": [
+          "Der Stadtrat beschließt, der Verbundklinik Rothenburg ob der Tauber zur Anschaffung sogenannter Puckhilfen für Neugeborene einen Zuschuss von 2.000 EUR zu gewähren."
+        ]
+      }
+    },
+    {
+      "number": "7",
+      "title": "Bewerbung für das Forschungs-Praxis-Projekt der Schader Stiftung \"Integrations- und Entwicklungspotenziale in strukturschwachen ländlichen Regionen\"",
+      "reference": "VL-83/2012",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "I/1b Vorzimmer OB und RR",
+        "background": [
+          "Die Schader Stiftung ist Projektträger eines über drei Jahre laufenden Forschungs-Praxis-Projektes „Integrations- und Entwicklungspotenziale in strukturschwachen ländlichen Regionen“. Die Details können der Anlage entnommen werden. Die Bewerbungsfrist endet am 30.03.2012.",
+          "Das Forschungs-Projekt richtet sich an Kommunen zwischen 10.000 und 50.000 Einwohner. Es sollen vier Städte mit ihren Landkreisen aus westdeutschen Regionen einbezogen werden. Voraussetzung für die Teilnahme ist eine negative Bevölkerungsentwicklung, ein bereits erkennbarer oder prognostizierter Fachkräftemangel und Nachwuchsprobleme.",
+          "Da die Ausschreibung erst seit kurzem bekannt ist, konnte noch keine Abstimmung mit dem Landkreis erfolgen. Dessen Teilnahme ist aber nach Rückfrage bei der Schader Stiftung nicht zwingend erforderlich. Aus Sicht der Verwaltung würde dieses Forschungs-Projekt für Rothenburg ob der Tauber als „Ort der Vielfalt“ interessante Erkenntnisse liefern können. Finanzielle Mittel sind nicht erforderlich. Von Seiten der Stadt müssen im Wesentlichen Strukturdaten zur Verfügung und das Projekt personell unterstützt werden."
+        ],
+        "costs": [
+          "keine"
+        ],
+        "decision": [
+          "Die Stadt Rothenburg ob der Tauber bewirbt sich bei der Schader Stiftung um die Teilnahme am Forschungs-Praxis-Projekt „Integrations- und Entwicklungspotenziale in strukturschwachen ländlichen Regionen“."
+        ]
+      }
+    },
+    {
+      "number": "8",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "9",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

@@ -11,10 +11,11 @@ import { mergePastMeetings } from "./update-meetings.mjs";
  */
 const SOURCE_PREFIX = "https://ratsinfo.rothenburg.de/";
 // Ältere Pakete schreiben "aktualisiert" statt "exportiert".
+// Auch Seltenes wie "Dringlichkeitsentscheidung", nur Anlagen nicht.
 const PROPOSAL_START =
-  /^(\S+vorlage) (\S+(?: \d+\. Ergänzung)?) zum TOP ([\d.]+?)\.? \((?:exportiert|aktualisiert)/;
+  /^(?!Anlage )(\S+) (\S+(?: \d+\. Ergänzung)?) zum TOP ([\d.]+?)\.? \((?:exportiert|aktualisiert)/;
 const ATTACHMENT_START = /^Anlage \d+ zum TOP /;
-const PAGE_FOOTER = /^\S+vorlage \S+(?: \d+\. Ergänzung)? vom [\d.]+ Seite \d+$/;
+const PAGE_FOOTER = /^\S+ [A-Z]{2}-\d+\/\d{4}(?: \d+\. Ergänzung)? vom [\d.]+ Seite \d+$/;
 const REFERENCE = /\s+([A-Z]{2}-\d+\/\d{4}(?: \d+\.)?)$/;
 const PARAGRAPH_GAP = 20;
 const REMOVED_ADDRESS = "[Anschrift im Original]";

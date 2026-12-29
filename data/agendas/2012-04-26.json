@@ -1,0 +1,116 @@
+{
+  "meeting": {
+    "committee": "council",
+    "date": "2012-04-26",
+    "time": "19:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2012-04-18",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Generalsanierung und Erweiterung der Volksschule Rothenburg ob der Tauber - Luitpoldschule (Grundschule), Topplerschulhaus, Topplerweg 15, Rothenburg ob der Tauber",
+      "reference": "VL-101/2012",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Technik",
+        "background": [
+          "Dem Büro Knoll & Konopatzki Architekten und Beratende Ingenieure GmbH, Rothenburg ob der Tauber wurde nach Beschluss des Stadtrates vom 08.03.2012 der Auftrag für die Leistungsphasen 1 – 3 zur Grundlagenermittlung und FAG-Antragstellung für die Generalsanierung und Erweiterung der Volksschule Rothenburg ob der Tauber – Luitpoldschule (Grundschule), Topplerschulhaus, Topplerweg 15, Rothenburg ob der Tauber, erteilt.",
+          "Das Büro Knoll & Konopatzki, Rothenburg ob der Tauber hat hierzu einen Entwurf ausgearbeitet. Dieser Entwurf samt Kostenschätzung ist zum einen Grundlage für den FAG-Antrag bei der Regierung von Mittelfranken, zum andern sind die ausgearbeiteten Planungsunterlagen Ausgangsbasis für die Vorbereitung der Ausschreibung von Architektenleistungen nach der Vergabeordnung für freiberufliche Leistungen (VOF) im EU-weiten Verfahren.",
+          "Herrn Konopatzki stellt den Entwurf anhand von Plänen vor."
+        ],
+        "costs": [
+          "Keine."
+        ],
+        "decision": [
+          "Dem Entwurf für die Generalsanierung und Erweiterung der Volksschule Rothenburg ob der Tauber – Luitpoldschule (Grundschule), Topplerschulhaus, Topplerweg 15, Rothenburg ob der Tauber durch das Büro Knoll & Konopatzki Architekten und Beratende Ingenieure GmbH, Rothenburg ob der Tauber wird zugestimmt. Die vorgelegte Planung gilt als Grundlage für den FAG-Antrag und ist Ausgangsbasis für das VOF-Verfahren."
+        ]
+      }
+    },
+    {
+      "number": "2",
+      "title": "Nutzung des Kunstrasenspielfeldes durch die Oskar-von-Miller-Realschule Rothenburg ob der Tauber",
+      "reference": "VL-120/2012",
+      "proposal": null
+    },
+    {
+      "number": "3",
+      "title": "Außenbewirtschaftung Kapellenplatz (siehe auch VL 203 / 2011)",
+      "reference": "VL-114/2012",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Einwohnermelde- und Ordnungsamt",
+        "background": [
+          "Am 19.03.2012 wurde für das Anwesen Georgengasse 2 (Rückgebäude Kapellenplatz) erneut ein Antrag für Außenbestuhlung gestellt. Die Außenbestuhlung soll auf 18m² auf einer Tiefe von 4m mit 16 Stühlen und 4 Tischen auf dem Kapellenplatz stattfinden. Der Durchgang zur Georgengasse wird auf einer Mindestbreite von 1,50m freigehalten. Der neugestellte Antrag wurde überarbeitet und die Fläche reduziert, so dass sie kein Hindernis für den laufenden Verkehr darstellt.",
+          "Optisch würde sich die beantragte Bestuhlung der bereits bestehenden Außenbewirtschaftung eines Nachbarbetriebes anpassen."
+        ],
+        "costs": [
+          "ca. 375 € pro Jahr"
+        ],
+        "decision": [
+          "Die Außenbestuhlung mit Tischen und Stühlen am Anwesen Georgengasse 2 (Rückgebäude) wird wie beantragt erlaubt."
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Städtebaufördermittel für die Sanierung des Anwesens Erbsengäßchen 4",
+      "reference": "VL-88/2012",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Die Eigentümer des Anwesens Erbsengäßchen 4 in Rothenburg o.d.T. möchten das Anwesen umfassend sanieren und erweitern, damit es nach heutigen Anforderungen für eine junge Familie auf Dauer bewohnbar ist.",
+          "Das Anwesen Erbsengäßchen 4 liegt im Sanierungsgebiet Altstadt. Es ist zwar nicht in die Denkmalliste eingetragen, kann jedoch als wesentlicher Bestandteil des Ensembles der Altstadt gewertet werden.",
+          "Zu den Gesamtkosten von rd. 337.000 EUR beantragen die Eigentümer die Bewilligung einer Kostenerstattungspauschale aus dem Städtebauförderungsprogramm in Höhe von 27.500 EUR.",
+          "Die Kostenberechnung wurde vom Stadtbauamt geprüft. Die angegebenen Pauschalsummen entsprechen dem derzeitigen Preisgefüge. Von der Kostenerstattungspauschale trägt die Regierung von Mittelfranken 60%, der Anteil der Stadt beträgt 40% (= 11.000 €).",
+          "Über die Durchführung der Sanierungsmaßnahme ist eine Modernisierungsvereinbarung abzuschließen."
+        ],
+        "costs": [
+          "Haushaltsausgabereste stehen bei der HhSt. 1.3650.9880 zur Verfügung."
+        ],
+        "decision": [
+          "Das Sanierungsvorhaben der Eigentümer des Anwesens Erbsengäßchen 4 wird mit einer Kostenerstattungspauschale in Höhe von 27.500 EUR nach den Bestimmungen des BauGB/Städtebauförderungsprogramm gefördert.",
+          "Zur Finanzierung werden Fördermittel in Höhe von 60 v.H. der Kostenerstattungspauschale in Anspruch genommen. Mit den Eigentümern ist eine Modernisierungsvereinbarung abzuschließen."
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "title": "Vergaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "5.1",
+      "title": "Verschiedene städt. und hosp. Mietgebäude, Rothenburg ob der Tauber - Malerarbeiten",
+      "reference": "VL-97/2012",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Technik",
+        "background": [
+          "Von den vom Stadtbauamt im Rahmen einer beschränkten Ausschreibung zur Angebotsabgabe aufgeforderten Firmen haben sich an der Submission 10 Firmen beteiligt. Nach Wertung der eingereichten Angebote wird vorgeschlagen, der Fa. Jürgen Gebhart, Neusitz, den Auftrag zu erteilen. Auftragsgrundlage ist das Angebot vom 17.03.2012; die Auftragssumme beträgt EUR 81.013,12."
+        ],
+        "costs": [
+          "Mittel sind bei HhSt. 0.8801.5000 (bebauter Grundbesitz/Unterhalt) sowohl im städt. als auch im hosp. Haushalt eingeplant."
+        ],
+        "decision": [
+          "Der Auftrag für die Malerarbeiten bei verschiedenen städt. und hosp. Mietgebäuden wir der Fa. Jürgen Gebhart, Neusitz erteilt. Auftragsgrundlage ist das Angebot vom 17.03.2012; die Auftragssumme beträgt EUR 81.013,12."
+        ]
+      }
+    },
+    {
+      "number": "6",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "7",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}
