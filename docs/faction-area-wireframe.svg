@@ -53,5 +53,5 @@
     <text x="788" y="368" font-size="13" fill="#6c6861">weitere Details anzuzeigen.</text>
   </g>
   <path d="M245 850 Q410 820 575 850" fill="none" stroke="#746b60" stroke-width="3"/>
-  <text x="410" y="882" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="800" fill="#746b60" letter-spacing="1.5">BESUCHERTRIBÜNE</text>
+  <text x="410" y="882" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="800" fill="#746b60" letter-spacing="1.5">GÄSTEBEREICH</text>
 </svg>

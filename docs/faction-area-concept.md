@@ -7,8 +7,8 @@ Status: umgesetzt; einzelne Mitglieder sind nicht separat auswählbar. Konzept a
 
 Die öffentliche Standardansicht soll die ungefähren Bereiche der Fraktionen
 zeigen, ohne dauerhaft feste Sitzplätze einzelner Personen zu behaupten. Die
-Darstellung bleibt eine schematische Draufsicht aus Sicht der
-Besuchertribüne.
+Darstellung bleibt eine schematische Draufsicht aus Sicht des
+Gästebereichs.
 
 ![Wireframe der vorgeschlagenen Fraktionsbereiche](faction-area-wireframe.svg)
 
