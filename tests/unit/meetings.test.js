@@ -197,6 +197,20 @@ describe("Abruf", () => {
     ).resolves.toEqual(published);
   });
 
+  test("fragt die Stadt nach einem Push nicht ab", async () => {
+    const published = { updatedAt: "2027-01-09T03:00:00Z", meetings: [] };
+    const fetch = vi
+      .fn()
+      .mockResolvedValue({ ok: true, json: async () => published });
+    vi.stubGlobal("fetch", fetch);
+    const fallbackUrl = "https://example.com/meetings.json";
+
+    await expect(loadMeetings({ fallbackUrl, reuse: true })).resolves.toEqual(
+      published
+    );
+    expect(fetch.mock.calls.map(([url]) => url)).toEqual([fallbackUrl]);
+  });
+
   test("kommt auch ganz ohne Termine aus", async () => {
     vi.spyOn(console, "warn").mockImplementation(() => {});
     vi.stubGlobal("fetch", vi.fn().mockResolvedValue(failed));

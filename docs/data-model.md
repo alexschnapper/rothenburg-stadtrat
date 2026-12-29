@@ -134,7 +134,9 @@ nach `room.json` verschoben werden.
 
 ## factions.json
 
-Beschreibt ausschließlich Fraktionen, keine Personen:
+Beschreibt ausschließlich Fraktionen, keine Personen. Alle Seiten übernehmen die
+Reihenfolge der Datei: größte Fraktion zuerst, bei gleich vielen Sitzen nach dem
+Alphabet. `npm run validate:data` prüft das.
 
 - Name und Kurzname
 - Hintergrund- und Textfarbe
@@ -193,7 +195,7 @@ Beschreibt die Plätze der Stadtspitze, der Verwaltung und der Gäste.
 | `seat` | String | Eindeutige Platzkennung |
 | `personId` | String oder null | Verweis auf `people.json` |
 | `shortLabel` | String | Kürzel im Sitzplan |
-| `office` | String | Amt oder Funktion |
+| `office` | String | Amt oder Funktion, wie in den Beschlüssen des Stadtrats |
 | `type` | String | `administration`, `mayor`, `lord-mayor` oder `guest` |
 | `roles` | Array | Weitere Rollen |
 | `x`, `y` | Number | SVG-Position |
@@ -235,6 +237,12 @@ erkennt die Seite, ob die Tagesordnung zur letzten Sitzung gehört.
 `pastMeetings` enthält alle vergangenen Sitzungen von Stadtrat und Ausschüssen im
 Kalender, im selben Format wie `past-meetings.json`. Bürgerversammlungen und der
 Schulverband gehören nicht dazu.
+
+## meeting-counts.json
+
+Zahl der Tagesordnungspunkte (`items`) und der Punkte mit Beschlusstext
+(`resolutions`) je Sitzung. `npm run generate:pages` erzeugt die Datei aus den
+Tagesordnungen und Beschlüssen. Reine Überschriften zählen nicht mit.
 
 ## past-meetings.json
 

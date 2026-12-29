@@ -27,18 +27,22 @@ Die Versionsnummern folgen [Semantic Versioning](https://semver.org/lang/de/).
 
 ### Changed
 
+- Fraktionen stehen überall in derselben Reihenfolge, nach Zahl der Sitze: auch in der Legende des Sitzplans und im Suchfilter „Antrag von“
+- Der Kalender der Stadt wird nur noch montags und freitags abgefragt, nicht mehr täglich und bei jeder Veröffentlichung
 - vergangene Sitzungen stehen auf der Seite „Sitzungen“ direkt unter der Suche
 - alle Seiten sind gleich breit und beginnen links an derselben Kante; die Seiten zum Haushalt und zur Barrierefreiheit waren eingerückt
 - die Tagesordnung einer vergangenen Sitzung erscheint nur noch, wenn sie ausgewählt wurde, nicht mehr von selbst
 - Startseite zum Haushalt zeigt den aktuellen Stand, Karten für alle Jahre und die Entwicklung seit 2019: Gewerbesteuer, Kreisumlage und Personal als Liniendiagramm, dazu Investitionen, Schlüsselzuweisungen, Schulden und Rücklage
 - Aufgabenbereiche, Einrichtungen, Investitionen und Eckwerte stehen auf den Seiten der einzelnen Haushaltsjahre, jeweils mit Verlauf; dort ist auch der Beschluss des Stadtrats verlinkt
 - Übersicht nennt die Fraktionen nach Zahl der Sitze, bei Gleichstand nach dem Alphabet
+- Die Liste vergangener Sitzungen nennt je Sitzung die Zahl der Punkte und der Beschlusstexte statt „Tagesordnung eingepflegt“
 
 ### Fixed
 
 - Haushalt: Links zu einem Abschnitt, zum Beispiel zu den Begriffen, springen auch beim ersten Laden an die richtige Stelle
 - Haushalt: Ergebnisse heißen nicht mehr „ausgegeben“, weil sie auch Geld enthalten können, das für später zurückgelegt ist
-- Dritter Bürgermeister Peter Wack zählt zur CSU-Fraktion, wie im Beschluss vom 12.05.2026; sie hat damit sieben Sitze
+- Peter Wack heißt im Sitzplan „Bürgermeister“ statt „Dritter Bürgermeister“, wie in den Beschlüssen vom 12.05. und 25.06.2026
+- Bürgermeister Peter Wack zählt zur CSU-Fraktion, wie im Beschluss vom 12.05.2026; sie hat damit sieben Sitze
 - Listenpunkte in Sachverhalt, Kosten und Beschluss stehen in allen Tagesordnungen einzeln untereinander statt in einem Absatz
 - Eintrittspreise für den Rathausturm (29.10.2026) stehen einzeln untereinander
 - eingescannte Anlagen ohne Kopfzeile landen nicht mehr im Text; Punkt 5.1 vom 19.12.2013 sowie zwei Punkte vom 26.01.2012 und 25.04.2013 sind bereinigt

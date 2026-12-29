@@ -59,7 +59,31 @@ const createCommitteeTag = (committee) =>
     committeeLabel(committee)
   );
 
-function createArchiveItem(meeting, isAvailable, isShown) {
+// "12 Punkte · 10 mit Beschlusstext"
+function describeCounts({ items, resolutions } = {}) {
+  if (!items) {
+    return uiText("archive.available", "Tagesordnung eingepflegt");
+  }
+
+  const text =
+    items === 1
+      ? uiText("archive.oneItem", "1 Punkt")
+      : uiText("archive.items", "{count} Punkte");
+  const parts = [text.replace("{count}", String(items))];
+
+  if (resolutions > 0) {
+    parts.push(
+      uiText("archive.withResolution", "{count} mit Beschlusstext").replace(
+        "{count}",
+        String(resolutions)
+      )
+    );
+  }
+
+  return parts.join(" · ");
+}
+
+function createArchiveItem(meeting, isAvailable, isShown, counts) {
   const { date, committee, title, agendaUrl } = meeting;
   const item = agendaElement("li", "archive-item");
   const longDate = formatMeetingDate(archiveDate(date), {
@@ -76,7 +100,7 @@ function createArchiveItem(meeting, isAvailable, isShown) {
     "p",
     isAvailable ? "archive-available" : "archive-missing",
     isAvailable
-      ? uiText("archive.available", "Tagesordnung eingepflegt")
+      ? describeCounts(counts[meetingId(meeting)])
       : uiText("archive.missing", "Noch nicht eingepflegt")
   );
 
@@ -137,7 +161,7 @@ const fillCounts = (text, count, total) =>
   text.replace("{count}", String(count)).replace("{total}", String(total));
 
 // Ein Reiter mit Jahr und Stand und der zugehörige Bereich mit der Liste.
-function createArchiveYear(year, isComplete, ids, shownId) {
+function createArchiveYear(year, isComplete, ids, shownId, counts) {
   const tab = agendaElement("button", "archive-tab");
   const count = agendaElement("span", "archive-tab-count");
   const panel = agendaElement("div", "archive-panel");
@@ -181,7 +205,8 @@ function createArchiveYear(year, isComplete, ids, shownId) {
         createArchiveItem(
           meeting,
           ids.includes(meetingId(meeting)),
-          meetingId(meeting) === shownId
+          meetingId(meeting) === shownId,
+          counts
         )
       )
     );
@@ -350,7 +375,7 @@ function renderArchiveProgress(meetings, ids) {
   document.getElementById("archiveProgress").hidden = groups.length === 0;
 }
 
-function setupArchive(history, calendar, ids, shownId) {
+function setupArchive(history, calendar, ids, shownId, counts) {
   const meetings = archiveMeetings(history, calendar);
 
   if (meetings.length === 0) {
@@ -363,7 +388,8 @@ function setupArchive(history, calendar, ids, shownId) {
       year,
       meetings.filter(({ date }) => date.startsWith(year)).every(isListed),
       ids,
-      shownId
+      shownId,
+      counts
     )
   );
   const show = (committees) => {
