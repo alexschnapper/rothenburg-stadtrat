@@ -77,7 +77,7 @@ fehlt er noch; die Seite weist dann darauf hin.
 
 - Startseite mit aktuellem Stand, allen Jahren und der Entwicklung seit 2019: Steuern, Umlage, Personal, Investitionen, Schulden und Rücklage
 - Kosten je Einwohner im Jahr und am Tag, geplante und tatsächliche Gewerbesteuer
-- geplante und tatsächliche Investitionen, für 2021 bis 2025 auch je Vorhaben
+- Investitionen nach Plan und Ergebnis, für 2021 bis 2025 auch je Vorhaben
 - eigene Seiten für die Jahre 2021 bis 2027 mit Entwurf, Plan und Ergebnis, soweit vorhanden
 - dort Aufgabenbereiche, Einrichtungen und größte Investitionen, jeweils mit Verlauf
 - beim Haushalt 2027 Zuschüsse bis 2030 nach Geldgeber und Vorhaben

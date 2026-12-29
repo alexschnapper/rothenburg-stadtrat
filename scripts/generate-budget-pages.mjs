@@ -206,6 +206,10 @@ const planResultSection = (year) => `
       </section>
 `;
 
+const RESULT_NOTE = ` Das Ergebnis kann Geld enthalten, das
+          erst später ausgegeben wird
+          (<a href="../haushalt.html#termsTitle">Haushaltsreste</a>).`;
+
 const outlookSection = (year) => `
       <section class="budget-card" aria-labelledby="outlookTitle">
         <h2 id="outlookTitle">Ausblick: die größten Investitionen bis ${year + 3}</h2>
@@ -482,7 +486,7 @@ ${
         <p>
           Zehn Vorhaben mit den höchsten Ausgaben im Jahr ${year}. Zuschüsse
           können in einem anderen Jahr eingehen. Zu den Beträgen je
-          Jahr ein Vorhaben öffnen.
+          Jahr ein Vorhaben öffnen.${kind === "result" ? RESULT_NOTE : ""}
         </p>
 
         <ul class="budget-legend" role="list">

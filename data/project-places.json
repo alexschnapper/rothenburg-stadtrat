@@ -54,6 +54,17 @@
       ]
     },
     {
+      "id": "gewerbegebiet-nord",
+      "name": "Gewerbegebiet Nord",
+      "lat": 49.389,
+      "lon": 10.1918,
+      "note": "Lage nach der Begründung zum Bebauungsplan Nr. XXXI, zwischen Würzburger Straße und den Märkten im Süden",
+      "osm": [
+        "way/1276092758",
+        "way/1468976628"
+      ]
+    },
+    {
       "id": "gewerbegebiet-suedwest",
       "name": "Gewerbegebiet Südwest",
       "lat": 49.36861,
@@ -501,6 +512,9 @@
       "4642": [
         "kinderhort"
       ],
+      "4646": [
+        "gewerbegebiet-nord"
+      ],
       "4647": [
         "himmelweiher"
       ],
@@ -567,6 +581,9 @@
       ],
       "7009": [
         "feuerkessel"
+      ],
+      "7039": [
+        "gewerbegebiet-nord"
       ],
       "7040": [
         "himmelweiher"
