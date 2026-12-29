@@ -1019,6 +1019,37 @@ dl div[hidden] {
   content: "";
 }
 
+.overview-data {
+  margin-top: 16px;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+}
+
+.overview-data[hidden] {
+  display: none;
+}
+
+.overview-card .overview-main {
+  font-size: 1.75rem;
+  font-weight: 800;
+  line-height: 1.25;
+}
+
+.overview-factions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 10px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.overview-factions li {
+  padding: 2px 10px;
+  font-weight: 750;
+  border-radius: 999px;
+}
+
 .overview-card:hover {
   border-color: var(--wood);
 }
