@@ -13,7 +13,7 @@ const historyValue = (value) =>
   value === null || value === undefined ? "fehlt noch" : formatNumber(value);
 
 function createHistoryLink({ meeting, item }, text) {
-  const link = budgetElement("a", "", text);
+  const link = createElement("a", "", text);
 
   link.href = `sitzungen.html?sitzung=${meeting}#top-${item}`;
 
@@ -57,18 +57,18 @@ function createHistoryChart(years, part, title) {
 
 function createHistoryEntry({ year, adopted, changes, result }) {
   if (!adopted) {
-    return budgetElement(
+    return createElement(
       "li",
       "",
-      budgetElement("strong", "", `Haushalt ${year}`),
+      createElement("strong", "", `Haushalt ${year}`),
       `: ${HISTORY_MISSING}.`
     );
   }
 
-  const entry = budgetElement(
+  const entry = createElement(
     "li",
     "",
-    budgetElement("strong", "", `Haushalt ${year}`),
+    createElement("strong", "", `Haushalt ${year}`),
     ": ",
     createHistoryLink(
       adopted,

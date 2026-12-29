@@ -106,7 +106,7 @@ function createPlanResultItem({ name, planName, plan, result }, maximum) {
   ]
     .filter(([, value]) => value > 0)
     .map(([kind, value]) => {
-      const bar = budgetElement("span", `plan-result-bar bar-${kind}`);
+      const bar = createElement("span", `plan-result-bar bar-${kind}`);
 
       bar.style.width = `${(value / maximum) * 100}%`;
       bar.setAttribute("aria-hidden", "true");
@@ -114,14 +114,14 @@ function createPlanResultItem({ name, planName, plan, result }, maximum) {
       return bar;
     });
 
-  return budgetElement(
+  return createElement(
     "li",
     "area area-static",
-    budgetElement("span", "area-name", name),
+    createElement("span", "area-name", name),
     ...(planName
-      ? [budgetElement("span", "area-examples", ` (im Plan: ${planName})`)]
+      ? [createElement("span", "area-examples", ` (im Plan: ${planName})`)]
       : []),
-    budgetElement(
+    createElement(
       "span",
       "plan-result-values",
       `Plan ${planResultAmount(plan, formatEuro)} · ` +

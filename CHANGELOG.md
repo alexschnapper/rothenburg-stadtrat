@@ -36,6 +36,7 @@ Die Versionsnummern folgen [Semantic Versioning](https://semver.org/lang/de/).
 - Übersicht und Fußzeile laden zum Stöbern ein und erklären, wie die Inhalte entstehen: heruntergeladen, eingelesen und aufbereitet, mit möglichen Lücken
 - Farben, Schriftgrößen und Rundungen kommen aus einer gemeinsamen Datei, das Aussehen bleibt gleich
 - fast gleiche Schriftgrößen und helle Hintergründe sind vereinheitlicht
+- Code: eine gemeinsame Funktion zum Erzeugen von Elementen statt drei fast gleicher, ebenso für SVG
 - einheitliche Seitentitel („Haushalt – Stadtrat Rothenburg“) und neue Beschreibungen für Suchmaschinen
 - vergangene Sitzungen stehen auf der Seite „Sitzungen“ direkt unter der Suche
 - alle Seiten sind gleich breit und beginnen links an derselben Kante; die Seiten zum Haushalt und zur Barrierefreiheit waren eingerückt

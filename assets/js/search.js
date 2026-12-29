@@ -104,13 +104,13 @@ function findMatches(text, terms) {
 }
 
 function createMarkedText(className, text, terms) {
-  const element = agendaElement("span", className);
+  const element = createElement("span", className);
   let position = 0;
 
   for (const [start, end] of findMatches(text, terms)) {
     element.append(
       text.slice(position, start),
-      agendaElement("mark", "", text.slice(start, end))
+      createElement("mark", "", text.slice(start, end))
     );
     position = end;
   }
@@ -245,9 +245,9 @@ function createSearchResult(
   { id, date, committee, item, paragraphs, votes, isChanged, tags, motions },
   terms
 ) {
-  const element = agendaElement("li", "search-result");
-  const link = agendaElement("a");
-  const meta = agendaElement("p", "search-meta");
+  const element = createElement("li", "search-result");
+  const link = createElement("a");
+  const meta = createElement("p", "search-meta");
   const excerpt = searchExcerpt(paragraphs, terms);
 
   link.href = `?sitzung=${id}#${agendaItemId(item)}`;
@@ -266,7 +266,7 @@ function createSearchResult(
   if (item.reference) {
     meta.append(
       " · ",
-      agendaElement("span", "search-reference", item.reference)
+      createElement("span", "search-reference", item.reference)
     );
   }
 
