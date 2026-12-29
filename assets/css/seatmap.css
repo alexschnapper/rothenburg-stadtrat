@@ -1240,6 +1240,7 @@ dl div[hidden] {
 }
 
 .search-result a {
+  overflow-wrap: anywhere;
   font-weight: 750;
   color: #004a9f;
   text-underline-offset: 3px;
@@ -1251,6 +1252,12 @@ dl div[hidden] {
 
 .search-reference {
   white-space: nowrap;
+}
+
+.search-outcome {
+  display: block;
+  margin-top: 4px;
+  font-weight: 700;
 }
 
 .search-excerpt {

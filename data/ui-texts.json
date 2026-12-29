@@ -50,6 +50,7 @@
     "nextNotice": "Die Beschlussvorschläge stammen von der Verwaltung. Der Stadtrat kann anders entscheiden.",
     "decisionLabel": "Beschlussvorschlag der Verwaltung",
     "resolutionLabel": "Beschluss und Abstimmung",
+    "resolutionChanged": "Der Wortlaut weicht vom Vorschlag der Verwaltung ab.",
     "resolutionUnchanged": "Abgestimmt wurde über den unveränderten Vorschlag der Verwaltung.",
     "resolutionMissing": "Das Ergebnis der Abstimmung ist hier noch nicht eingepflegt.",
     "resolutionNotice": "Die Beschlussvorschläge stammen von der Verwaltung. Beschluss und Ergebnis stehen dabei, soweit der Beschlusstext der Stadt eingepflegt ist.",
@@ -164,8 +165,8 @@
     "pruefung": "Rechnungsprüfungsausschuss"
   },
   "search": {
-    "title": "Tagesordnungen durchsuchen",
-    "hint": "Findet Punkte, in denen alle Suchwörter vorkommen, auch als Wortteil. Ein Schlagwort oder die Anträge einer Fraktion lassen sich auch allein anzeigen. Anträge sind nur erfasst, wenn das Original sie ausdrücklich nennt. Durchsucht werden nur die bisher eingepflegten Sitzungen.",
+    "title": "Tagesordnungen und Beschlüsse durchsuchen",
+    "hint": "Findet Punkte, in denen alle Suchwörter vorkommen, auch als Wortteil. Schlagwort, Antrag und Ergebnis lassen sich auch allein anzeigen. Anträge sind nur erfasst, wenn das Original sie ausdrücklich nennt. Beschlüsse liegen bisher nur zu einem Teil der Punkte vor. „Anders als vorgeschlagen“ vergleicht nur den Wortlaut, auch eine kleine Änderung zählt.",
     "queryLabel": "Suchbegriff",
     "yearLabel": "Jahr",
     "allYears": "Alle Jahre",
@@ -184,12 +185,20 @@
     "tagNone": "Keine Punkte zum Schlagwort „{query}“.",
     "tagOne": "1 Punkt zum Schlagwort „{query}“",
     "tagMany": "{count} Punkte zum Schlagwort „{query}“",
-    "required": "Bitte einen Suchbegriff, ein Schlagwort oder eine Fraktion angeben.",
+    "required": "Bitte einen Suchbegriff, ein Schlagwort, eine Fraktion oder ein Ergebnis angeben.",
     "motionLabel": "Antrag von",
     "allMotions": "Alle Punkte",
     "motionNone": "Keine Punkte zu „{query}“.",
     "motionOne": "1 Punkt zu „{query}“",
-    "motionMany": "{count} Punkte zu „{query}“"
+    "motionMany": "{count} Punkte zu „{query}“",
+    "outcomeLabel": "Ergebnis",
+    "allOutcomes": "Alle Punkte",
+    "outcomeAny": "Beschluss eingepflegt",
+    "outcomeOpposed": "Mit Gegenstimmen",
+    "outcomeChanged": "Anders als vorgeschlagen",
+    "votesAllOpposed": ", alle mit Gegenstimmen",
+    "votesOpposed": ", davon {count} mit Gegenstimmen",
+    "changed": "anders als vorgeschlagen"
   },
   "tags": {
     "bauen": "Bauen & Wohnen",

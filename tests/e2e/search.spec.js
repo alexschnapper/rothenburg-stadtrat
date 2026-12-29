@@ -14,7 +14,10 @@ const agenda = (date, committee, items) => ({
           department: "Kämmerei",
           background: [background],
           costs: [],
-          decision: []
+          decision:
+            title === "Spielplatz"
+              ? ["Der Spielplatz kostet 5 Euro."]
+              : title === "Weg" ? ["Dem Weg wird zugestimmt"] : []
         }
       : null
   }))
@@ -47,8 +50,33 @@ const motions = {
   "2026-09-28-bau": { 2: ["csu"] }
 };
 
+const resolutions = {
+  "2012-05-24": {
+    1: [
+      { text: ["Die Brücke wird gebaut."], result: ["Einstimmig"] },
+      { text: ["Die Mauer bleibt."], result: ["18 Ja-Stimmen, 3 Gegenstimmen"] }
+    ]
+  },
+  "2026-09-28-bau": {
+    1: [{ text: ["Der Spielplatz kostet 6 Euro."], result: ["keine Gegenstimme."] }],
+    2: [{ text: ["Dem Weg wird zugestimmt."], result: ["8 Ja-Stimmen, 1 Gegenstimme"] }]
+  }
+};
+
 async function open(page, hash = "", failing = []) {
   const requested = [];
+
+  await page.route("**/data/resolutions/*.json", (route) => {
+    const id = route.request().url().match(/([^/]+)\.json/)[1];
+
+    if (id === "index") {
+      return route.fulfill({ json: Object.keys(resolutions) });
+    }
+
+    return failing.includes(`resolutions/${id}`)
+      ? route.fulfill({ status: 500 })
+      : route.fulfill({ json: resolutions[id] });
+  });
 
   await page.route("**/data/agendas/*.json", (route) => {
     const id = route.request().url().match(/([^/]+)\.json/)[1];
@@ -228,6 +256,53 @@ test.describe("Suche in Tagesordnungen", () => {
     );
   });
 
+  test("durchsucht Beschlüsse und nennt das Ergebnis", async ({ page }) => {
+    await open(page);
+    await search(page, "mauer bleibt");
+
+    const result = page.locator(".search-result");
+    await expect(result).toHaveCount(1);
+    await expect(result.locator(".search-excerpt")).toHaveText("Die Mauer bleibt.");
+    await expect(result.locator(".search-outcome")).toHaveText(
+      "Ergebnis: 2 Abstimmungen, davon 1 mit Gegenstimmen"
+    );
+  });
+
+  test("filtert nach Gegenstimmen und geändertem Wortlaut", async ({ page }) => {
+    await open(page);
+    const field = page.getByLabel("Ergebnis", { exact: true });
+    const submit = page.getByRole("button", { name: "Suchen" });
+    const results = page.locator(".search-result");
+
+    await field.selectOption({ label: "Mit Gegenstimmen" });
+    await submit.click();
+    await expect(page).toHaveURL(/#ergebnis=gegenstimmen$/);
+    await expect(page.locator("#searchStatus")).toHaveText(
+      "2 Punkte zu „Mit Gegenstimmen“"
+    );
+    // "keine Gegenstimme" zählt nicht.
+    await expect(results.locator("a")).toHaveText(["Weg", "Kanalarbeiten"]);
+
+    // Ein fehlender Punkt am Satzende ist keine Änderung.
+    await field.selectOption({ label: "Anders als vorgeschlagen" });
+    await submit.click();
+    await expect(results.locator("a")).toHaveText(["Spielplatz"]);
+    await expect(results.locator(".search-outcome")).toContainText(
+      "anders als vorgeschlagen"
+    );
+    await results.locator("a").click();
+    await expect(page.locator(".agenda-change")).toHaveText(
+      "Der Wortlaut weicht vom Vorschlag der Verwaltung ab."
+    );
+  });
+
+  test("durchsucht Tagesordnungen auch ohne Beschlüsse", async ({ page }) => {
+    await open(page, "#suche=kanal", ["resolutions/2012-05-24"]);
+    await expect(page.locator("#searchStatus")).toContainText(
+      "2 Treffer für „kanal“ Nicht alle"
+    );
+  });
+
   test("übergeht unbekannte Fraktionen in der Adresse", async ({ page }) => {
     await open(page, "#antrag=kegeln");
     await expect(page.locator("#searchStatus")).toBeHidden();
@@ -257,7 +332,7 @@ test.describe("Suche in Tagesordnungen", () => {
 
     await submit.click();
     expect(await field.evaluate((input) => input.validationMessage)).toContain(
-      "einen Suchbegriff, ein Schlagwort oder eine Fraktion"
+      "einen Suchbegriff, ein Schlagwort, eine Fraktion oder ein Ergebnis"
     );
     await expect(page).toHaveURL(/sitzungen\.html$/);
 
