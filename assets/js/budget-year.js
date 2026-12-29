@@ -110,8 +110,20 @@ function projectRows({ items, spending, grants }) {
   ]);
 }
 
+// Führt zum Abschnitt "Vorhaben im Stadtrat", wenn es dort Punkte gibt.
+function createCouncilLink(id) {
+  if (!document.getElementById(`vorhaben-${id}`)) {
+    return [];
+  }
+
+  const link = budgetElement("a", "", "Dieses Vorhaben im Stadtrat");
+  link.href = `#vorhaben-${id}`;
+
+  return [budgetElement("p", "project-council", link)];
+}
+
 function createProject(project, columns, year, maximum) {
-  const { name, expenses, income, page } = project;
+  const { id, name, expenses, income, page } = project;
 
   return budgetElement(
     "li",
@@ -142,7 +154,8 @@ function createProject(project, columns, year, maximum) {
           `${name}: Beträge in Euro, PDF-Seite ${page}`,
           ["Posten", ...columns.map(({ year: columnYear, kind }) => `${columnYear} (${KIND_LABELS[kind]})`)],
           projectRows(project)
-        )
+        ),
+        ...createCouncilLink(id)
       )
     )
   );
@@ -427,11 +440,14 @@ function renderBudgetYear(budget, investments, facilities) {
   renderAreasPerResident(latest, residents);
   renderYearFacilities(facilities, year, residents);
   renderYearInvestments(investments, latest);
+  renderYearPlanResult(investments, year);
   renderYearEnd(budget, year);
 
   if (year === budget.year) {
     renderKeyFigures(budget);
     renderOutlook(investments, year);
+    renderGrants(investments, year);
+    renderProjectChanges(investments, year);
   }
 }
 

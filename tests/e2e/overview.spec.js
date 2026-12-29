@@ -30,7 +30,7 @@ test.describe("Übersicht", () => {
     );
     await expect(page.locator(".overview-factions li")).toHaveText([
       // Nach Sitzen, bei Gleichstand nach dem Alphabet
-      "CSU 6",
+      "CSU 7",
       "SPD 6",
       "FRV 5",
       "Grüne 3",

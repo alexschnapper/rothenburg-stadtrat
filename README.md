@@ -78,12 +78,18 @@ fehlt er noch; die Seite weist dann darauf hin.
 
 - Startseite mit aktuellem Stand, allen Jahren und der Entwicklung seit 2019: Steuern, Umlage, Personal, Investitionen, Schulden und Rücklage
 - Kosten je Einwohner im Jahr und am Tag, geplante und tatsächliche Gewerbesteuer
+- Investitionen nach Plan und Ergebnis, für 2021 bis 2025 auch je Vorhaben
 - eigene Seiten für die Jahre 2021 bis 2027 mit Entwurf, Plan und Ergebnis, soweit vorhanden
 - dort Aufgabenbereiche, Einrichtungen und größte Investitionen, jeweils mit Verlauf
+- beim Haushalt 2027 Zuschüsse bis 2030 nach Geldgeber und Vorhaben
+- Investitionen 2027 im Vergleich mit der früheren Planung
 
 ![Startseite zum Haushalt mit Karten für jedes Jahr und einem Liniendiagramm zur Entwicklung](docs/images/budget-overview.png)
 
 - jedes Diagramm auch als Tabelle
+- Karte der Vorhaben: wo die Stadt von 2027 bis 2030 investieren will, auch als Liste
+
+![Zwei Karten mit nummerierten Orten, daneben die Vorhaben eines Orts](docs/images/project-map.png)
 
 ### Überall
 
@@ -101,6 +107,7 @@ fehlt er noch; die Seite weist dann darauf hin.
 | Tagesordnung | Sitzungspaket (PDF) | von Hand, siehe [Tagesordnung](#tagesordnung) |
 | Beschlüsse und Ergebnisse | Beschlusstexte (PDF) | von Hand, siehe [Beschlüsse](#beschlüsse) |
 | Haushalt | Haushaltspläne der Stadt (PDF) | von Hand, siehe [Haushalt importieren](#haushalt-importieren) |
+| Karte und Orte der Vorhaben | [OpenStreetMap](https://www.openstreetmap.org/copyright), ODbL 1.0 | von Hand, siehe [Karte der Vorhaben](#karte-der-vorhaben) |
 | Fraktionen und Personen | öffentliche Angaben | von Hand in `data/` |
 
 ## Projektstatus
@@ -124,13 +131,15 @@ sitzplan.html               Sitzplan mit SVG-Grundgerüst
 sitzungen.html              nächster Termin und Tagesordnung
 haushalt.html               Haushalt der Stadt in Zahlen und Diagrammen
 haushalt/                   Seiten je Haushaltsjahr, automatisch erzeugt
+vorhabenkarte.html          Karte und Liste der geplanten Investitionen
 barrierefreiheit.html       Informationen zur Barrierefreiheit
 assets/
 ├── css/                    seatmap.css (gemeinsam), budget.css (Haushalt)
 └── js/                     site.js (gemeinsam), overview.js (Übersicht), seatmap.js (Plan),
                             sessions.js, meetings.js, agenda.js, archive.js, topics.js
                             (Sitzungen),
-                            budget-common.js, budget.js, budget-year.js (Haushalt)
+                            budget-*.js (Haushalt),
+                            project-map.js (Karte der Vorhaben)
 data/
 ├── room.json               Raumgeometrie und Fraktionsbereiche
 ├── factions.json           Fraktionen
@@ -141,9 +150,12 @@ data/
 ├── resolutions/            Beschlüsse und Abstimmungsergebnisse je Sitzung
 ├── agenda-tags.json        Schlagwörter der Tagesordnungspunkte, von Hand vergeben
 ├── faction-motions.json    Punkte mit Anträgen der Fraktionen, von Hand erfasst
+├── project-links.json      Tagesordnungspunkte zu Vorhaben im Haushalt, von Hand geprüft
 ├── past-meetings.json      Vergangene Sitzungen von Stadtrat und Ausschüssen aus dem Kalender der Stadt
 ├── budget.json             Haushaltszahlen, aus den Haushaltsplänen erzeugt
 ├── investments.json        Investitionen, aus den Haushaltsplänen erzeugt
+├── project-places.json     Orte der Vorhaben, von Hand zugeordnet
+├── project-map.json        Grundkarte aus OpenStreetMap, erzeugt
 ├── facilities.json         Einrichtungen, aus den Haushaltsplänen erzeugt
 └── ui-texts.json           Texte der Oberfläche
 docs/                       Konzepte und Datenmodell
@@ -256,6 +268,13 @@ einer Fraktion, um den es in dem Punkt geht, kommt die Fraktion in
 `data/faction-motions.json`. Bitten, Personalvorschläge und Anträge einzelner
 Ratsmitglieder zählen nicht dazu.
 
+**Vorhaben im Haushalt:** Nennt ein Punkt eine Haushaltsstelle wie `1.2110.9400`,
+kommt das Vorhaben (`2110`) mit dem Haushaltsjahr in `data/project-links.json`.
+Prüfen, ob der Text ein anderes Jahr meint, zum Beispiel den Entwurf für das
+nächste. Ein leerer Eintrag `{}` heißt: geprüft, gehört zu keinem Vorhaben.
+`npm run validate:data` nennt fehlende Punkte. Danach `npm run generate:pages`
+ausführen, auch nach neuen Beschlüssen.
+
 **Vergangene Sitzungen nachtragen:** Der Import funktioniert genauso, die Adresse
 kann dabei entfallen. Jede Sitzung bekommt eine eigene Datei. Ein erneuter Import
 derselben Sitzung überschreibt sie, `--remove-address` und `--remove-name` müssen
@@ -286,6 +305,20 @@ Diese Seiten nicht von Hand ändern, sondern die Vorlage in
 Haushaltsjahr oder der beschlossene Haushalt braucht zusätzlich angepasste Texte:
 Stand und Termin oben in `haushalt.html`, dazu `COUNCIL_NOTES` und `YEAR_NOTES` in
 `scripts/generate-budget-pages.mjs`.
+
+### Karte der Vorhaben
+
+`data/project-places.json` nennt die Orte mit Koordinaten und Quelle (`osm`) und
+ordnet ihnen je Haushalt die Nummern der Vorhaben zu. Nur belegte Orte eintragen:
+ohne Beleg bleibt das Vorhaben weg und steht auf der Seite unter „Ohne Ort auf der
+Karte“. `note` erklärt, wenn ein Punkt nur ungefähr stimmt. Bei einem neuen Haushalt
+alle Zuordnungen prüfen, weil Nummern wiederverwendet werden.
+
+Die Grundkarte `data/project-map.json` erzeugt `scripts/generate-project-map.mjs`,
+die Aufrufe stehen dort am Anfang. Beide Dateien enthalten Daten von
+OpenStreetMap und stehen unter der
+[ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/), nicht unter der
+MIT-Lizenz.
 
 ## Tests
 
@@ -335,6 +368,7 @@ npx playwright test tests/e2e/touch.spec.js
 | `tests/e2e/archive.spec.js` | Eingepflegte und fehlende Sitzungen, ältere Tagesordnungen |
 | `tests/e2e/topics.spec.js` | Themen im Stadtrat: Zahlen, Links in die Suche, Tabelle |
 | `tests/e2e/agenda.spec.js` | Tagesordnung vor, am und nach dem Sitzungstag, Beschlüsse |
+| `tests/e2e/project-map.spec.js` | Karte der Vorhaben, Liste und Bedienung per Tastatur |
 | `tests/e2e/budget.spec.js` | Haushaltsübersicht und Jahresseiten, Diagramme und Tabellen |
 | `tests/e2e/touch.spec.js` | Antippen, Scrollen zu den Details und zurück (nur Smartphone-Projekte) |
 | `tests/e2e/accessibility.spec.js` | automatische Prüfung mit [axe](https://github.com/dequelabs/axe-core) nach WCAG 2.2 A/AA |

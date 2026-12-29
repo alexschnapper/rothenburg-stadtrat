@@ -12,6 +12,7 @@ const PAGES = [
   "/sitzungen.html",
   "/haushalt.html",
   "/haushalt/2025.html",
+  "/vorhabenkarte.html",
   "/barrierefreiheit.html"
 ];
 

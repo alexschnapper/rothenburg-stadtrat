@@ -12,7 +12,8 @@ async function initSessions() {
     history,
     tags,
     motions,
-    factions
+    factions,
+    projectLinks
   ] = await Promise.all(
     [
       "data/ui-texts.json",
@@ -22,7 +23,8 @@ async function initSessions() {
       "data/past-meetings.json",
       "data/agenda-tags.json",
       "data/faction-motions.json",
-      "data/factions.json"
+      "data/factions.json",
+      "data/project-links.json"
     ].map(loadOptionalJson)
   );
   const ids = Array.isArray(agendaIndex)
@@ -47,7 +49,9 @@ async function initSessions() {
     tags: tags?.[agendaId],
     motions: motions?.[agendaId],
     factions: factions ?? [],
-    resolutions: resolutions ?? {}
+    resolutions: resolutions ?? {},
+    budgets: projectLinks?.items?.[agendaId],
+    projectNames: projectLinks?.projects
   });
   setupArchive(history, meetings, ids, agenda ? agendaId : null);
   setupTopics(ids, tags ?? {}, history, meetings);

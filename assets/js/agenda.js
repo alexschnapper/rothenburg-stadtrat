@@ -218,9 +218,38 @@ function voteSummary(votes) {
     : votes[0].result[0] ?? "";
 }
 
+/*
+ * Vorhaben, deren Haushaltsstelle der Punkt nennt, zum Beispiel
+ * "Im Haushalt 2026: Grundschule".
+ */
+function createProjectLinks(budgets, names) {
+  return Object.entries(budgets).map(([year, projects]) => {
+    const part = agendaElement("p", "agenda-projects");
+
+    part.append(
+      `${uiText("agenda.projectsLabel", "Im Haushalt {year}:").replace("{year}", year)} `,
+      ...projects.flatMap((id, index) => {
+        const link = agendaElement("a", "", names[year]?.[id] ?? id);
+        link.href = `haushalt/${year}.html#vorhaben-${id}`;
+
+        return index > 0 ? [", ", link] : [link];
+      })
+    );
+
+    return part;
+  });
+}
+
 function createAgendaItem(
   item,
-  { tags = [], motions = [], votes = [], isPast = false } = {}
+  {
+    tags = [],
+    motions = [],
+    votes = [],
+    budgets = {},
+    projectNames = {},
+    isPast = false
+  } = {}
 ) {
   const element = agendaElement("li", "agenda-item");
 
@@ -278,7 +307,8 @@ function createAgendaItem(
   details.append(
     ...parts
       .filter(([, paragraphs]) => paragraphs.length > 0)
-      .map((part) => createAgendaPart(...part))
+      .map((part) => createAgendaPart(...part)),
+    ...createProjectLinks(budgets, projectNames)
   );
 
   if (item.proposal) {
@@ -411,7 +441,14 @@ function showAgendaTarget() {
 function setupAgenda(
   agenda,
   calendar,
-  { tags = {}, motions = {}, factions = [], resolutions = {} } = {}
+  {
+    tags = {},
+    motions = {},
+    factions = [],
+    resolutions = {},
+    budgets = {},
+    projectNames = {}
+  } = {}
 ) {
   factionNames = Object.fromEntries(
     factions.map(({ id, shortName }) => [id, shortName])
@@ -443,6 +480,8 @@ function setupAgenda(
           tags: tags[item.number],
           motions: motions[item.number],
           votes: resolutions[item.number],
+          budgets: budgets[item.number],
+          projectNames,
           isPast
         })
       )

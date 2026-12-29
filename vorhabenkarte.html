@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1"
+  >
+
+  <meta
+    name="description"
+    content="Karte und Liste: Wo die Stadt Rothenburg ob der Tauber von 2027 bis 2030 investieren will"
+  >
+
+  <title>
+    Karte der Vorhaben – Stadtrat Rothenburg verständlich
+  </title>
+
+  <link
+    rel="stylesheet"
+    href="assets/css/seatmap.css"
+  >
+  <link
+    rel="stylesheet"
+    href="assets/css/budget.css"
+  >
+  <link
+    rel="stylesheet"
+    href="assets/css/project-map.css"
+  >
+</head>
+
+<!--
+  Füllt assets/js/project-map.js. Die Texte beziehen sich auf den Entwurf 2027
+  und müssen mit einem neuen Haushalt geprüft werden.
+-->
+<body>
+  <!-- Kopf: erzeugt von scripts/site-layout.mjs -->
+  <a class="skip-link" href="#inhalt">Zum Inhalt springen</a>
+
+  <header class="site-header">
+    <nav aria-label="Hauptnavigation">
+      <ul role="list">
+        <li><a href="index.html">Übersicht</a></li>
+        <li><a href="sitzplan.html">Sitzplan</a></li>
+        <li><a href="sitzungen.html">Sitzungen</a></li>
+        <li><a href="haushalt.html" aria-current="true">Haushalt</a></li>
+      </ul>
+    </nav>
+  </header>
+  <!-- Ende Kopf -->
+
+  <main id="inhalt" class="page-shell budget-page" tabindex="-1">
+    <header class="intro">
+      <p><a href="haushalt.html">Zurück zur Haushaltsübersicht</a></p>
+      <p class="eyebrow">Haushalt 2027, Entwurf</p>
+      <h1>Karte der Vorhaben</h1>
+      <p class="lead">
+        Wo die Stadt von 2027 bis 2030 investieren will.
+      </p>
+    </header>
+
+    <noscript>
+      <p class="budget-notice">
+        Für die Karte wird JavaScript benötigt.
+      </p>
+    </noscript>
+
+    <p id="budgetError" class="budget-notice" role="alert" hidden>
+      <strong>Die Karte ist gerade nicht verfügbar.</strong>
+      Bitte die Seite neu laden oder es später noch einmal versuchen.
+    </p>
+
+    <div id="budgetContent" hidden>
+      <section class="budget-card" aria-labelledby="mapTitle">
+        <h2 id="mapTitle">Karte</h2>
+        <p id="mapSummary"></p>
+        <p>
+          Die Nummern sind nach Höhe der Ausgaben vergeben. Alle Orte stehen
+          auch <a href="#listTitle">in der Liste</a>.
+        </p>
+        <div id="projectMaps" class="project-maps"></div>
+        <div id="placeDetails" class="place-details" aria-live="polite"></div>
+        <p>
+          Kartendaten:
+          <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">© OpenStreetMap-Mitwirkende, ODbL</a>
+        </p>
+      </section>
+
+      <section class="budget-card" aria-labelledby="listTitle">
+        <h2 id="listTitle">Alle Orte</h2>
+        <ol id="placeList" class="place-list"></ol>
+      </section>
+
+      <section class="budget-card" aria-labelledby="unlocatedTitle">
+        <h2 id="unlocatedTitle">Ohne Ort auf der Karte</h2>
+        <p id="unlocatedSummary"></p>
+        <div id="unlocatedList"></div>
+      </section>
+
+      <section class="budget-card" aria-labelledby="notesTitle">
+        <h2 id="notesTitle">Hinweise</h2>
+        <ul class="budget-notes">
+          <li>
+            Die Beträge stammen aus dem Entwurf 2027. Der Stadtrat kann ihn
+            noch ändern, die Jahre ab 2028 sind eine Vorausschau.
+          </li>
+          <li>
+            Der Haushaltsplan nennt keine genauen Orte. Dieses Projekt hat sie
+            anhand der Namen und der Tagesordnungen zugeordnet, nicht die Stadt.
+          </li>
+          <li>
+            Ein Punkt zeigt die ungefähre Lage, keine Baugrenze. Bei
+            Einrichtungen geht es oft nur um Ausstattung, nicht um einen Bau.
+          </li>
+          <li>
+            Zuschüsse können in einem anderen Jahr eingehen als die Ausgaben.
+          </li>
+          <li>
+            Mehr zu den Beträgen steht beim
+            <a href="haushalt/2027.html">Haushalt 2027</a>.
+          </li>
+        </ul>
+      </section>
+    </div>
+  </main>
+
+  <!-- Fußzeile: erzeugt von scripts/site-layout.mjs -->
+  <footer class="site-footer">
+    <div class="footer-notice">
+      <p>Freiwilliges, unabhängiges Projekt, kein Angebot der Stadt Rothenburg ob der Tauber.</p>
+      <p>Alle Angaben ohne Gewähr und ohne Anspruch auf Vollständigkeit. Grundlage sind nur öffentlich zugängliche Unterlagen, zum Beispiel PDF-Dateien zu Sitzungen und Haushalt. Maßgeblich sind die Originale der Stadt.</p>
+      <p class="build-information">
+        <span>Version</span>
+        <span id="appVersion">v0.6.0</span>
+
+        <span id="buildDetails" hidden>
+          <span aria-hidden="true">·</span>
+          <span>Build</span>
+          <span id="appBuildNumber"></span>
+          <span aria-hidden="true">·</span>
+          <span>Stand</span>
+          <span id="appBuildDate"></span>
+        </span>
+
+        <span id="localBuildHint">
+          <span aria-hidden="true">·</span>
+          <span>Lokale Entwicklung</span>
+        </span>
+      </p>
+    </div>
+
+    <div class="footer-links">
+      <a href="barrierefreiheit.html">Barrierefreiheit</a>
+      <a href="https://github.com/alexschnapper/rothenburg-stadtrat" target="_blank" rel="noopener noreferrer">Projekt auf GitHub</a>
+    </div>
+  </footer>
+  <!-- Ende Fußzeile -->
+
+  <script
+    src="assets/js/site.js"
+    defer
+  ></script>
+  <script
+    src="assets/js/budget-common.js"
+    defer
+  ></script>
+  <script
+    src="assets/js/project-map.js"
+    defer
+  ></script>
+</body>
+</html>

@@ -24,8 +24,12 @@ const SECTIONS = [
 // Seiten mit Kopf und Fußzeile, ohne die erzeugten Jahresseiten
 export const PAGES = [
   ...SECTIONS.map(([page]) => page),
-  "barrierefreiheit.html"
+  "barrierefreiheit.html",
+  "vorhabenkarte.html"
 ];
+
+// Unterseiten im Hauptverzeichnis und der Bereich, zu dem sie gehören
+const PARENT_SECTIONS = { "vorhabenkarte.html": "haushalt.html" };
 
 /*
  * "page" ist die Seite selbst, "section" der Bereich, zu dem eine Unterseite
@@ -103,7 +107,7 @@ function replaceBlock(html, name, content) {
 
 export function insertLayout(html, page) {
   return replaceBlock(
-    replaceBlock(html, "Kopf", createHeader({ page })),
+    replaceBlock(html, "Kopf", createHeader({ page, section: PARENT_SECTIONS[page] })),
     "Fußzeile",
     createFooter({ page })
   );

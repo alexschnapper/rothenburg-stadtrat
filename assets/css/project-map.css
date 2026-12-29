@@ -1,0 +1,190 @@
+/* Karte der Vorhaben, ergänzt budget.css */
+
+.project-maps {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  align-items: start;
+}
+
+.project-maps figure {
+  margin: 0;
+}
+
+.project-maps figcaption {
+  margin-bottom: 6px;
+  font-weight: 750;
+}
+
+.project-map {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #f8f5ef;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+
+.project-map path {
+  fill: none;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.map-river {
+  stroke: #8fb8d6;
+  stroke-width: 10;
+}
+
+.map-rail {
+  stroke: #77716a;
+  stroke-width: 4;
+  stroke-dasharray: 14 8;
+}
+
+.map-minor {
+  stroke: #ddd4c6;
+  stroke-width: 5;
+}
+
+.map-major {
+  stroke: #c7b9a4;
+  stroke-width: 9;
+}
+
+.map-wall {
+  stroke: #77716a;
+  stroke-width: 6;
+}
+
+.map-inset {
+  fill: rgb(255 255 255 / 70%);
+  stroke: var(--ink);
+  stroke-width: 4;
+  stroke-dasharray: 16 10;
+}
+
+.project-map text {
+  font-size: 48px;
+  font-weight: 750;
+  text-anchor: middle;
+}
+
+.map-label {
+  fill: var(--ink);
+}
+
+.map-marker {
+  cursor: pointer;
+  outline: none;
+}
+
+.map-pointer line {
+  stroke: var(--ink);
+  stroke-width: 4;
+}
+
+.map-pointer circle {
+  fill: var(--ink);
+}
+
+.map-disc {
+  fill: var(--surface);
+  stroke: var(--ink);
+  stroke-width: 6;
+}
+
+.map-marker:hover .map-disc {
+  fill: #f0e2d3;
+}
+
+/* Auswahl: gefüllt und mit weißer Zahl */
+.map-marker[aria-pressed="true"] .map-disc {
+  fill: var(--ink);
+}
+
+.map-marker[aria-pressed="true"] text {
+  fill: #ffffff;
+}
+
+.map-marker:focus-visible .map-disc {
+  stroke: var(--focus);
+  stroke-width: 16;
+}
+
+.place-details {
+  min-height: 9em;
+  margin: 16px 0;
+  padding: 14px 18px;
+  background: #f8f5ef;
+  border-radius: 12px;
+}
+
+.place-details > p,
+.place-details h3 {
+  margin: 0;
+}
+
+/* Namen wie "Georgengasse/Markt/Kirchplatz" brechen auf Smartphones um. */
+.place-details,
+.place-list,
+.place-projects {
+  overflow-wrap: anywhere;
+}
+
+.place-projects {
+  margin: 4px 0 0;
+  padding-left: 20px;
+}
+
+.place-projects small,
+.place-list small {
+  display: block;
+  font-size: 0.9375rem;
+  font-weight: 400;
+  color: #5f5b55;
+}
+
+.place-list {
+  margin: 0;
+  padding: 0 0 0 40px;
+}
+
+.place-list > li {
+  padding: 12px 0;
+  border-top: 1px solid var(--line);
+}
+
+.place-list > li::marker {
+  font-weight: 800;
+}
+
+.budget-page .place-list h3 {
+  margin: 0;
+  font-size: 1rem;
+}
+
+@media (max-width: 600px) {
+  .project-maps {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (forced-colors: active) {
+  .map-marker .map-disc {
+    fill: Canvas;
+    stroke: CanvasText;
+  }
+
+  .map-marker text {
+    fill: CanvasText;
+  }
+
+  .map-marker[aria-pressed="true"] .map-disc {
+    fill: Highlight;
+  }
+
+  .map-marker[aria-pressed="true"] text {
+    fill: HighlightText;
+  }
+}

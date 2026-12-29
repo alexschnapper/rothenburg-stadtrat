@@ -84,6 +84,21 @@ describe("Datenprüfung", () => {
       "2026-02-26: Punkt 99 gibt es nicht"
     ],
     [
+      "fehlende Zuordnung zum Haushalt",
+      (data) => delete data.projectLinks.items["2026-01-29"]["9.1"],
+      "2026-01-29: Punkt 9.1 nennt die Haushaltsstelle"
+    ],
+    [
+      "unbekannte Vorhaben",
+      (data) => { data.projectLinks.items["2026-01-29"]["9.1"] = { 2026: ["9999"] }; },
+      "2026-01-29: Punkt 9.1 hat unbekannte Vorhaben"
+    ],
+    [
+      "andere Namen von Vorhaben",
+      (data) => { data.projectLinks.projects["2026"]["2110"] = "Kegelbahn"; },
+      "Vorhaben 2110 heißt im Haushalt 2026 anders"
+    ],
+    [
       "unbekannte Gremien",
       (data) => { data.pastMeetings[0].committee = "kegeln"; },
       "2011-01-27 ist unvollständig"
@@ -178,6 +193,26 @@ describe("Datenprüfung", () => {
       "Fraktionen ohne sichtbaren Bereich",
       (data) => { data.room.factionAreas.pop(); },
       "Bereich für Fraktion spd fehlt"
+    ],
+    [
+      "Orte außerhalb der Stadt",
+      (data) => { data.projectPlaces.places[0].lat = 48; },
+      "Koordinaten liegen nicht in Rothenburg"
+    ],
+    [
+      "Orte ohne Quelle",
+      (data) => { data.projectPlaces.places[0].osm = []; },
+      "Quelle in OpenStreetMap fehlt"
+    ],
+    [
+      "unbekannte Vorhaben und Orte",
+      (data) => { data.projectPlaces.projects["2027"]["9999"] = ["nirgendwo"]; },
+      "Vorhaben 9999 gibt es nicht"
+    ],
+    [
+      "Orte ohne Vorhaben",
+      (data) => { delete data.projectPlaces.projects["2027"]["7621"]; },
+      "reichsstadthalle gehört zu keinem Vorhaben"
     ]
   ])("meldet %s", (_description, change, message) => {
     expect(errorsAfter(change).join("\n")).toContain(message);
