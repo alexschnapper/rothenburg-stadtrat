@@ -58,13 +58,10 @@ test.describe("Automatische Prüfung auf Barrieren", () => {
     await expectNoViolations(page);
   });
 
-  test("Haushaltsseite mit geöffnetem Bereich", async ({ page }) => {
+  test("Haushaltsseite mit geöffneter Tabelle", async ({ page }) => {
     await page.goto("/haushalt.html");
-    await page.locator(".area > summary").first().click();
-    await page.locator(".area .budget-values > summary").first().click();
-    await page.locator("#budgetFacilities summary").first().click();
-    await page.locator("#budgetInvestments summary").first().click();
-    await expect(page.locator(".area .budget-table").first()).toBeVisible();
+    await page.locator(".budget-values > summary").first().click();
+    await expect(page.locator(".budget-table").first()).toBeVisible();
     await expectNoViolations(page);
   });
 
@@ -72,6 +69,8 @@ test.describe("Automatische Prüfung auf Barrieren", () => {
     test(`Haushalt ${year} mit geöffnetem Bereich`, async ({ page }) => {
       await page.goto(`/haushalt/${year}.html`);
       await page.locator(".area > summary").first().click();
+      await page.locator("#budgetFacilities summary").first().click();
+      await page.locator("#budgetInvestments summary").first().click();
       await expect(page.locator(".area .budget-table").first()).toBeVisible();
       await expectNoViolations(page);
     });

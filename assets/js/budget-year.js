@@ -3,9 +3,58 @@
  * die Seiten erzeugt scripts/generate-budget-pages.mjs.
  */
 
+// Nur zum aktuellen Haushalt: Vergleich mit dem Plan des Vorjahrs
+function renderKeyFigures({ year, keyFigures }) {
+  document.getElementById("budgetKeyFigures").append(
+    ...keyFigures.map(({ id, page, previous, current }) => {
+      const [label, note] = KEY_FIGURES[id];
+
+      return createStackedRow(label, `${note}, PDF-Seite ${page}`, [
+        [`Plan ${year - 1}`, formatEuro(previous)],
+        [`Entwurf ${year}`, formatEuro(current)],
+        ["Änderung", formatChange(Math.round(current) - Math.round(previous))]
+      ]);
+    })
+  );
+}
+
 const YEAR_FIGURES = ["tradeTax", "stateGrants", "districtLevy", "personnel"];
 
+// Verlauf einer Einrichtung über alle Jahre, das Jahr der Seite hervorgehoben
+function createFacilityHistory({ id, name }, timeline, year, hasSurplus) {
+  const entries = timeline.filter(({ values }) => values[id]);
+  const balance = ([income, expenses]) =>
+    hasSurplus ? income - expenses : expenses - income;
+  const label = hasSurplus
+    ? "Einnahmen minus Ausgaben"
+    : "Ausgaben minus Einnahmen";
+
+  return [
+    createKindLegend(entries.map(({ kind }) => kind)),
+    createColumnChart(
+      `Verlauf: ${label}`,
+      entries.map(({ year: entryYear, kind, values }) => ({
+        year: entryYear,
+        columns: [{ kind, value: balance(values[id]) }]
+      })),
+      year,
+      { unit: "in Tausend Euro", divisor: 1000, format: formatEuro }
+    ),
+    createValueTable(
+      `${name}: Verlauf in Euro`,
+      ["Jahr", "Einnahmen", "Ausgaben", label],
+      entries.map(({ year: entryYear, kind, values }) => [
+        `${entryYear} (${KIND_LABELS[kind]})`,
+        ...[...values[id], balance(values[id])].map((value) =>
+          formatNumber(value)
+        )
+      ])
+    )
+  ];
+}
+
 function renderYearFacilities(facilities, year, residents) {
+  const timeline = createTimeline(facilities);
   const entries = entriesOfYear(facilities, year).filter(
     ({ kind }) => kind !== "forecast"
   );
@@ -14,7 +63,8 @@ function renderYearFacilities(facilities, year, residents) {
     facilities,
     entries.at(-1),
     residents,
-    ({ id, name }, hasSurplus) => {
+    (facility, hasSurplus) => {
+      const { id, name } = facility;
       const rows = [
         ["Einnahmen", ([income]) => income],
         ["Ausgaben", ([, expenses]) => expenses],
@@ -34,53 +84,114 @@ function renderYearFacilities(facilities, year, residents) {
               values[id] ? formatNumber(value(values[id])) : "keine Angabe"
             )
           ])
-        )
+        ),
+        ...createFacilityHistory(facility, timeline, year, hasSurplus)
       ];
     }
   );
 }
 
-const DOCUMENT_OFFSETS = { draft: 0, plan: 1, result: 2 };
+// Einzelne Posten sind nur zum neuesten Haushalt gespeichert, sonst Summen.
+function projectRows({ items, spending, grants }) {
+  const rows = items
+    ? ["spending", "grant"].flatMap((type) =>
+        items
+          .filter((item) => item.type === type)
+          .map(({ label, amounts }) => [
+            `${type === "grant" ? "Zuschuss" : "Ausgabe"}: ${label}`,
+            amounts
+          ])
+      )
+    : [["Ausgaben", spending], ["Zuschüsse", grants]];
 
-/*
- * Vorhaben eines Jahres. Entwurf, Plan und Ergebnis stehen in drei
- * aufeinanderfolgenden Haushalten jeweils in einer anderen Spalte.
- */
-function yearProjects({ documents }, year, kind) {
-  const offset = DOCUMENT_OFFSETS[kind];
-  const { projects } = documents.find(
-    (document) => document.year === year + offset
-  );
-
-  return rankProjects(projects, [2 - offset]);
+  return rows.map(([label, amounts]) => [
+    label,
+    ...amounts.map((amount) => formatNumber(amount))
+  ]);
 }
 
-function renderYearInvestments(projects, documentYear) {
-  const largest = projects.slice(0, INVESTMENT_COUNT);
-  const remaining = document.getElementById("budgetInvestmentsRest");
+function createProject(project, columns, year, maximum) {
+  const { name, expenses, income, page } = project;
 
-  document.getElementById("budgetInvestments").append(
-    ...largest.map(({ name, income, expenses }) =>
+  return budgetElement(
+    "li",
+    "",
+    budgetElement(
+      "details",
+      "area",
+      createAreaSummary({
+        name,
+        income,
+        expenses,
+        maximum,
+        incomeText: describeGrants(income)
+      }),
       budgetElement(
-        "li",
-        "area project",
-        createAreaHead({
-          name,
-          income,
-          expenses,
-          maximum: largest[0].expenses,
-          incomeText: describeGrants(income)
-        })
+        "div",
+        "area-content",
+        createKindLegend(columns.map(({ kind }) => kind)),
+        createColumnChart(
+          "Ausgaben je Jahr",
+          columns.map(({ year: columnYear, kind }, column) => ({
+            year: columnYear,
+            columns: [{ kind, value: project.spending[column] }]
+          })),
+          year
+        ),
+        createTable(
+          `${name}: Beträge in Euro, PDF-Seite ${page}`,
+          ["Posten", ...columns.map(({ year: columnYear, kind }) => `${columnYear} (${KIND_LABELS[kind]})`)],
+          projectRows(project)
+        )
       )
     )
   );
-  remaining.textContent = describeRemaining(projects);
-  remaining.after(
-    createProjectTable(
-      "Alle Vorhaben: Beträge in Euro",
-      projects,
-      documentYear
+}
+
+// Spalten eines Haushaltsplans, vom vorletzten Jahr bis zur Finanzplanung
+const PROJECT_KINDS = ["result", "plan", "draft", "forecast", "forecast", "forecast"];
+
+function renderProjects(listId, restId, projects, { year, documentYear, caption }) {
+  const columns = PROJECT_KINDS.map((kind, index) => ({
+    kind,
+    year: documentYear - 2 + index
+  }));
+  const largest = projects.slice(0, INVESTMENT_COUNT);
+  const remaining = document.getElementById(restId);
+
+  document.getElementById(listId).append(
+    ...largest.map((project) =>
+      createProject(project, columns, year, largest[0].expenses)
     )
+  );
+  remaining.textContent = describeRemaining(projects);
+  remaining.after(createProjectTable(caption, projects, documentYear));
+}
+
+function renderYearInvestments(investments, { year, kind }) {
+  renderProjects(
+    "budgetInvestments",
+    "budgetInvestmentsRest",
+    projectsOfEntry(investments, { year, kind }),
+    {
+      year,
+      documentYear: year + DOCUMENT_OFFSETS[kind],
+      caption: `Alle Vorhaben ${year}: Beträge in Euro`
+    }
+  );
+}
+
+// Nur zum aktuellen Haushalt: Summe bis zum Ende der Finanzplanung
+function renderOutlook({ documents }, year) {
+  renderProjects(
+    "budgetOutlook",
+    "budgetOutlookRest",
+    rankProjects(documents.at(-1).projects, [2, 3, 4, 5]),
+    {
+      year,
+      documentYear: year,
+      caption: `Alle Vorhaben ${year} bis ${year + 3}: Beträge in Euro`
+    }
   );
 }
 
@@ -95,7 +206,7 @@ function renderComparisonTable(entries, investments) {
     [
       "Investitionen",
       "bauen, kaufen und Zuschüsse dafür",
-      ({ year, kind }) => sumExpenses(yearProjects(investments, year, kind))
+      (entry) => sumExpenses(projectsOfEntry(investments, entry))
     ],
     ...YEAR_FIGURES.map((id) => [...KEY_FIGURES[id], ({ figures }) => figures[id]])
   ];
@@ -118,7 +229,55 @@ function renderComparisonTable(entries, investments) {
   );
 }
 
-function createYearArea(area, entries, maximum) {
+// Verlauf eines Bereichs über alle Jahre, das Jahr der Seite hervorgehoben
+function createAreaHistory(area, timeline, year) {
+  const [name] = AREAS[area];
+  const amount = (entry, part, side) => entry[part][side].areas[area];
+  const chart = (title, part) =>
+    createColumnChart(
+      title,
+      timeline.map((entry) => ({
+        year: entry.year,
+        columns: [{ kind: entry.kind, value: amount(entry, part, "expenses") }]
+      })),
+      year
+    );
+
+  return [
+    createKindLegend(["result", "plan", "draft", "forecast"]),
+    budgetElement(
+      "div",
+      "budget-charts",
+      chart("Verlauf: laufender Betrieb", "operating"),
+      chart(
+        area === FINANCE_AREA
+          ? "Verlauf: Vermögenshaushalt"
+          : "Verlauf: Vermögenshaushalt, vor allem Investitionen",
+        "capital"
+      )
+    ),
+    createValueTable(
+      `${name}: Verlauf in Euro`,
+      [
+        "Jahr",
+        "Betrieb: Einnahmen",
+        "Betrieb: Ausgaben",
+        "Vermögen: Einnahmen",
+        "Vermögen: Ausgaben"
+      ],
+      timeline.map((entry) => [
+        `${entry.year} (${KIND_LABELS[entry.kind]})`,
+        ...["operating", "capital"].flatMap((part) =>
+          ["income", "expenses"].map((side) =>
+            formatNumber(amount(entry, part, side))
+          )
+        )
+      ])
+    )
+  ];
+}
+
+function createYearArea(area, entries, timeline, maximum) {
   const [name, examples] = AREAS[area];
   const { operating } = entries.at(-1);
   const income = operating.income.areas[area];
@@ -146,24 +305,27 @@ function createYearArea(area, entries, maximum) {
             label,
             ...entries.map((entry) => formatNumber(entry[part][side].areas[area]))
           ])
-        )
+        ),
+        ...createAreaHistory(area, timeline, entries.at(-1).year)
       )
     )
   );
 }
 
-function renderYearAreas(entries) {
+function renderYearAreas(entries, timeline) {
   const { areas } = entries.at(-1).operating.expenses;
   const sorted = sortedAreas(areas);
 
   document
     .getElementById("budgetAreas")
     .append(
-      ...sorted.map((area) => createYearArea(area, entries, areas[sorted[0]]))
+      ...sorted.map((area) =>
+        createYearArea(area, entries, timeline, areas[sorted[0]])
+      )
     );
   document
     .getElementById("budgetFinance")
-    .append(createYearArea(FINANCE_AREA, entries));
+    .append(createYearArea(FINANCE_AREA, entries, timeline));
 }
 
 function renderYearEnd({ yearEnds }, year) {
@@ -206,17 +368,19 @@ function renderBudgetYear(budget, investments, facilities) {
 
   renderTotals(latest);
   renderComparisonTable(entries, investments);
-  renderYearAreas(entries);
+  renderYearAreas(entries, createTimeline(budget));
   renderYearFacilities(
     facilities,
     year,
     budget.yearEnds.find((entry) => entry.year === year)?.residents
   );
-  renderYearInvestments(
-    yearProjects(investments, year, latest.kind),
-    year + DOCUMENT_OFFSETS[latest.kind]
-  );
+  renderYearInvestments(investments, latest);
   renderYearEnd(budget, year);
+
+  if (year === budget.year) {
+    renderKeyFigures(budget);
+    renderOutlook(investments, year);
+  }
 }
 
 loadBudget(renderBudgetYear);

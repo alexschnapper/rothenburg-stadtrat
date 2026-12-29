@@ -76,6 +76,13 @@ function entriesOfYear({ entries }, year) {
   );
 }
 
+// Je Jahr ein Wert: Ergebnis, sonst Plan, Entwurf oder Finanzplanung.
+function createTimeline(data) {
+  const years = [...new Set(data.entries.map(({ year }) => year))].sort();
+
+  return years.map((year) => entriesOfYear(data, year).at(-1));
+}
+
 /* Diagramme und Tabellen */
 
 // Kleinste gut lesbare Obergrenze für die Achse.
@@ -94,28 +101,22 @@ const MILLIONS = {
 };
 
 /*
- * Säulen je Jahr. "groups" enthält pro Jahr eine oder mehrere Säulen.
- * Zeigen oder Antippen nennt den Wert in der Zeile über dem Diagramm.
+ * Rahmen für Diagramme mit Jahren: Achse, Beschriftung und Wertezeile. Zeigen
+ * oder Antippen nennt die Werte eines Jahres über dem Diagramm. "draw" füllt
+ * die Zeichenfläche und bekommt eine Funktion, die Werte in Prozent umrechnet.
  */
-function createColumnChart(title, groups, initialYear, scale = MILLIONS) {
-  const values = groups.flatMap(({ columns }) =>
-    columns.map(({ value }) => value)
-  );
+function createYearChart(title, groups, initialYear, { values, scale, describe, draw }) {
   const maximum = niceMaximum(Math.max(...values, 1));
   const minimum = Math.min(0, ...values);
   const range = maximum - minimum;
-  const percent = (value) => `${(value / range) * 100}%`;
+  const position = (value) => ((value - minimum) / range) * 100;
   const readout = budgetElement("p", "chart-readout");
   const plot = budgetElement("div", "chart-plot");
 
   const select = (group, element) => {
     plot.querySelector(".is-active")?.classList.remove("is-active");
     element.classList.add("is-active");
-    readout.textContent =
-      `${group.year}: ` +
-      group.columns
-        .map(({ kind, value }) => `${KIND_LABELS[kind]} ${scale.format(value)}`)
-        .join(" · ");
+    readout.textContent = describe(group);
   };
 
   const step = maximum / 2;
@@ -126,32 +127,26 @@ function createColumnChart(title, groups, initialYear, scale = MILLIONS) {
     lines.push(value);
   }
 
+  // Alle Stufen gleich genau, zum Beispiel 7,5 statt gerundet 8
+  const digits =
+    maximum < 10 * scale.divisor
+      ? 2
+      : Number.isInteger(step / scale.divisor) ? 0 : 1;
+
   for (const value of lines) {
     const line = budgetElement(
       "span",
       "chart-line",
-      budgetElement("span", "", formatNumber(value / scale.divisor, value && maximum < 10 * scale.divisor ? 2 : 0))
+      budgetElement("span", "", formatNumber(value / scale.divisor, value ? digits : 0))
     );
-    line.style.bottom = percent(value - minimum);
+    line.style.bottom = `${position(value)}%`;
     plot.append(line);
   }
 
-  const bars = budgetElement("div", "chart-groups");
-
-  for (const group of groups) {
+  const elements = groups.map((group) => {
     const element = budgetElement("div", "chart-group");
-
-    for (const { kind, value } of group.columns) {
-      const slot = budgetElement("span", "chart-slot");
-      const bar = budgetElement("span", `chart-bar bar-${kind}`);
-
-      bar.style.height = percent(Math.abs(value));
-      bar.style.bottom = percent(Math.min(value, 0) - minimum);
-      slot.append(bar);
-      element.append(slot);
-    }
-
     const year = String(group.year);
+
     element.append(
       budgetElement(
         "span",
@@ -162,14 +157,16 @@ function createColumnChart(title, groups, initialYear, scale = MILLIONS) {
     );
     element.addEventListener("pointerenter", () => select(group, element));
     element.addEventListener("click", () => select(group, element));
-    bars.append(element);
 
     if (group.year === initialYear) {
       select(group, element);
     }
-  }
 
-  plot.append(bars);
+    return element;
+  });
+
+  plot.append(budgetElement("div", "chart-groups", ...elements));
+  draw({ plot, elements, position });
 
   // Die Tabelle darunter enthält dieselben Werte für Screenreader.
   const chart = budgetElement("div", "chart", readout, plot);
@@ -182,6 +179,109 @@ function createColumnChart(title, groups, initialYear, scale = MILLIONS) {
     budgetElement("p", "chart-unit", scale.unit),
     chart
   );
+}
+
+// Säulen je Jahr. "groups" enthält pro Jahr eine oder mehrere Säulen.
+function createColumnChart(title, groups, initialYear, scale = MILLIONS) {
+  return createYearChart(title, groups, initialYear, {
+    values: groups.flatMap(({ columns }) => columns.map(({ value }) => value)),
+    scale,
+    describe: ({ year, columns }) =>
+      `${year}: ` +
+      columns
+        .map(({ kind, value }) => `${KIND_LABELS[kind]} ${scale.format(value)}`)
+        .join(" · "),
+    draw: ({ elements, position }) => {
+      groups.forEach(({ columns }, index) => {
+        elements[index].prepend(
+          ...columns.map(({ kind, value }) => {
+            const bar = budgetElement("span", `chart-bar bar-${kind}`);
+
+            bar.style.height = `${Math.abs(position(value) - position(0))}%`;
+            bar.style.bottom = `${position(Math.min(value, 0))}%`;
+
+            return budgetElement("span", "chart-slot", bar);
+          })
+        );
+      });
+    }
+  });
+}
+
+const SVG_NAMESPACE = "http://www.w3.org/2000/svg";
+
+/*
+ * Linien mehrerer Größen über die Jahre. Jede hat eine eigene Farbe und Form.
+ * Was noch kein Ergebnis ist, erscheint gestrichelt und mit hohlem Zeichen.
+ */
+function createLineChart(title, points, series, initialYear, scale = MILLIONS) {
+  return createYearChart(title, points, initialYear, {
+    values: points.flatMap(({ values }) => values),
+    scale,
+    describe: ({ year, kind, values }) =>
+      `${year} (${KIND_LABELS[kind]}): ` +
+      series
+        .map((label, index) => `${label} ${scale.format(values[index])}`)
+        .join(" · "),
+    draw: ({ plot, position }) => {
+      const x = (index) => ((index + 0.5) / points.length) * 100;
+      const svg = document.createElementNS(SVG_NAMESPACE, "svg");
+      const markers = [];
+
+      svg.setAttribute("class", "chart-lines");
+      svg.setAttribute("viewBox", "0 0 100 100");
+      svg.setAttribute("preserveAspectRatio", "none");
+
+      series.forEach((_, line) => {
+        points.forEach(({ kind, values }, index) => {
+          const y = position(values[line]);
+          const isPlanned = kind !== "result";
+          const marker = budgetElement(
+            "span",
+            `chart-marker line-${line}${isPlanned ? " is-planned" : ""}`
+          );
+
+          marker.style.left = `${x(index)}%`;
+          marker.style.bottom = `${y}%`;
+          markers.push(marker);
+
+          if (index > 0) {
+            const segment = document.createElementNS(SVG_NAMESPACE, "line");
+
+            for (const [name, value] of Object.entries({
+              x1: x(index - 1),
+              y1: 100 - position(points[index - 1].values[line]),
+              x2: x(index),
+              y2: 100 - y,
+              class: `line-${line}${isPlanned ? " is-planned" : ""}`
+            })) {
+              segment.setAttribute(name, value);
+            }
+
+            svg.append(segment);
+          }
+        });
+      });
+      plot.append(svg, ...markers);
+    }
+  });
+}
+
+function createLineLegend(series) {
+  const legend = budgetElement(
+    "ul",
+    "budget-legend",
+    ...series.map((label, line) => {
+      const marker = budgetElement("span", `line-marker line-${line}`);
+      marker.setAttribute("aria-hidden", "true");
+
+      return budgetElement("li", "", marker, label);
+    }),
+    budgetElement("li", "", "gestrichelt: noch kein Ergebnis")
+  );
+  legend.setAttribute("role", "list");
+
+  return legend;
 }
 
 function createKindLegend(kinds) {
@@ -439,6 +539,24 @@ function rankProjects(projects, columns) {
     }))
     .filter(({ expenses }) => Math.round(expenses) !== 0)
     .sort((first, second) => second.expenses - first.expenses);
+}
+
+const DOCUMENT_OFFSETS = { draft: 0, plan: 1, result: 2 };
+
+/*
+ * Vorhaben eines Jahres. Entwurf, Plan und Ergebnis stehen in drei
+ * aufeinanderfolgenden Haushalten jeweils in einer anderen Spalte, die
+ * Finanzplanung im neuesten.
+ */
+function projectsOfEntry({ documents }, { year, kind }) {
+  const { year: documentYear, projects } =
+    kind === "forecast"
+      ? documents.at(-1)
+      : documents.find(
+          (document) => document.year === year + DOCUMENT_OFFSETS[kind]
+        );
+
+  return rankProjects(projects, [year - documentYear + 2]);
 }
 
 const sumExpenses = (projects) =>

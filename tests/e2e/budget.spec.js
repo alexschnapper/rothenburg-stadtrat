@@ -5,28 +5,130 @@ async function open(page) {
   await expect(page.locator("#budgetContent")).toBeVisible();
 }
 
+async function openYear(page, year) {
+  await page.goto(`/haushalt/${year}.html`);
+  await expect(page.locator("#budgetContent")).toBeVisible();
+}
+
 test.describe("Haushaltsseite", () => {
   test("ist von der Übersicht aus erreichbar", async ({ page }) => {
     await page.goto("/");
     await page.getByRole("main").getByRole("link", { name: "Haushalt" }).click();
 
-    await expect(page.locator("h1")).toHaveText("Haushalt 2027");
+    await expect(page.locator("h1")).toHaveText("Haushalt der Stadt");
     await expect(page.locator("#budgetContent")).toBeVisible();
   });
 
-  test("kennzeichnet den Entwurf und nennt die Eckwerte", async ({ page }) => {
+  test("zeigt den aktuellen Stand und alle Jahre", async ({ page }) => {
     await open(page);
 
-    await expect(page.getByText("Das ist ein Entwurf.")).toBeVisible();
-    await expect(page.locator("#budgetTotals")).toContainText("64,2\u00a0Mio.");
-    await expect(
-      page.getByRole("row", { name: /Kreisumlage/ })
-    ).toContainText("+3.333.000\u00a0€");
+    const current = page.getByRole("region", { name: "Haushalt 2027" });
+    await expect(current).toContainText("Entwurf");
+    await expect(current).toContainText("64,2\u00a0Mio.");
+
+    const cards = page.locator(".year-card");
+    await expect(cards).toHaveCount(7);
+    await expect(cards.first()).toContainText("Haushalt 2027");
+    await expect(cards.filter({ hasText: "Haushalt 2025" })).toContainText(
+      "66,3\u00a0Mio.\u00a0€ Ergebnis"
+    );
+    // Einzelheiten stehen nur auf den Jahresseiten.
+    await expect(page.locator("#budgetAreas, #budgetFacilities")).toHaveCount(0);
     await expect(page.locator("#budgetDocuments li")).toHaveCount(7);
   });
 
-  test("sortiert die Bereiche nach Ausgaben", async ({ page }) => {
+  test("zeigt die Entwicklung als Linien und Tabelle", async ({ page }) => {
     await open(page);
+
+    const figures = page.locator("#budgetFigures");
+    await expect(figures.locator(".chart-marker")).toHaveCount(27);
+    // Nur 2026 und 2027 sind noch kein Ergebnis.
+    await expect(figures.locator(".chart-marker.is-planned")).toHaveCount(6);
+    await figures.locator(".chart-group").nth(6).click();
+    await expect(figures.locator(".chart-readout")).toHaveText(
+      "2025 (Ergebnis): Gewerbesteuer 17,39\u00a0Mio.\u00a0€ · " +
+      "Kreisumlage 6,85\u00a0Mio.\u00a0€ · Personal 11,46\u00a0Mio.\u00a0€"
+    );
+
+    await figures.getByText("Werte als Tabelle").click();
+    await expect(
+      figures.getByRole("row", { name: /2027 \(Entwurf\)/ })
+    ).toContainText("11.850.000");
+
+    await expect(page.locator("#budgetTrends .chart")).toHaveCount(4);
+    await expect(page.locator("#budgetDebt .chart")).toHaveCount(3);
+  });
+
+  test("nennt den Wert einer angetippten Säule", async ({ page }) => {
+    await open(page);
+
+    const chart = page.locator("#budgetComparison .chart").nth(1);
+    await chart.locator(".chart-group").nth(4).click();
+    await expect(chart.locator(".chart-readout")).toHaveText(
+      "2024: Plan 15,89\u00a0Mio.\u00a0€ · Ergebnis 9,11\u00a0Mio.\u00a0€"
+    );
+  });
+
+  test("meldet fehlende Daten", async ({ page }) => {
+    await page.route("**/data/budget.json", (route) =>
+      route.fulfill({ status: 500 })
+    );
+    await page.goto("/haushalt.html");
+
+    await expect(page.getByRole("alert")).toContainText(
+      "Haushaltszahlen sind gerade nicht verfügbar"
+    );
+    await expect(page.locator("#budgetContent")).toBeHidden();
+  });
+
+  for (const width of [320, 375, 768, 844]) {
+    test(`passt auf ${width} Pixel Breite`, async ({ page }) => {
+      await page.setViewportSize({ width, height: 700 });
+      await open(page);
+      await page.locator(".budget-values > summary").first().click();
+
+      const { overflow, heights } = await page.evaluate(() => ({
+        overflow:
+          document.documentElement.scrollWidth -
+          document.documentElement.clientWidth,
+        heights: [...document.querySelectorAll(".budget-page summary")]
+          .map((element) => element.getBoundingClientRect().height)
+          .filter((height) => height > 0)
+      }));
+
+      expect(overflow).toBeLessThanOrEqual(0);
+      expect(Math.min(...heights)).toBeGreaterThanOrEqual(44);
+    });
+  }
+});
+
+test.describe("Seiten der Haushaltsjahre", () => {
+  test("kennzeichnet den Entwurf und nennt die Eckwerte", async ({ page }) => {
+    await openYear(page, 2027);
+
+    const notice = page.locator(".budget-notice").first();
+    await expect(notice).toContainText("Das ist ein Entwurf.");
+    await expect(notice).toContainText("18.02.2027");
+    await expect(
+      page.locator("#budgetKeyFigures").getByRole("row", { name: /Kreisumlage/ })
+    ).toContainText("+3.333.000\u00a0€");
+  });
+
+  test("verlinken den Beschluss des Stadtrats", async ({ page }) => {
+    await openYear(page, 2026);
+    await page.getByRole("link", { name: "26.02.2026" }).click();
+    await expect(page.locator('[id="top-3"] summary')).toContainText(
+      "Haushaltsverabschiedung 2026"
+    );
+    await expect(page.locator('[id="top-3"] details')).toHaveAttribute("open");
+
+    // Eckwerte zum Vorjahr und Ausblick gibt es nur im neuesten Haushalt.
+    await openYear(page, 2025);
+    await expect(page.locator("#budgetKeyFigures, #budgetOutlook")).toHaveCount(0);
+  });
+
+  test("sortiert die Bereiche nach Ausgaben", async ({ page }) => {
+    await openYear(page, 2027);
 
     const names = page.locator("#budgetAreas .area-name");
     await expect(names).toHaveCount(9);
@@ -36,7 +138,7 @@ test.describe("Haushaltsseite", () => {
   });
 
   test("zeigt Verlauf und Tabelle per Tastatur", async ({ page }) => {
-    await open(page);
+    await openYear(page, 2027);
 
     const area = page.locator(".area").filter({ hasText: "Soziale Sicherung" });
     await area.locator("> summary").focus();
@@ -53,18 +155,8 @@ test.describe("Haushaltsseite", () => {
     ).toContainText("5.374.971");
   });
 
-  test("nennt den Wert einer angetippten Säule", async ({ page }) => {
-    await open(page);
-
-    const chart = page.locator("#budgetComparison .chart").nth(1);
-    await chart.locator(".chart-group").nth(4).click();
-    await expect(chart.locator(".chart-readout")).toHaveText(
-      "2024: Plan 15,89\u00a0Mio.\u00a0€ · Ergebnis 9,11\u00a0Mio.\u00a0€"
-    );
-  });
-
   test("zeichnet negative Ergebnisse unter der Nulllinie", async ({ page }) => {
-    await open(page);
+    await openYear(page, 2027);
 
     const area = page.locator(".area").filter({ hasText: "Wissenschaft" });
     await area.locator("> summary").click();
@@ -82,7 +174,7 @@ test.describe("Haushaltsseite", () => {
   });
 
   test("zeigt Kosten und Überschüsse der Einrichtungen", async ({ page }) => {
-    await open(page);
+    await openYear(page, 2027);
 
     const costs = page.locator("#budgetFacilities .area");
     await expect(costs.first()).toContainText("Kindertagesstätten");
@@ -104,14 +196,14 @@ test.describe("Haushaltsseite", () => {
     ).toBeVisible();
   });
 
-  test("zeigt die größten Investitionen mit Einzelposten", async ({ page }) => {
-    await open(page);
+  test("zeigt im Ausblick die größten Investitionen mit Einzelposten", async ({ page }) => {
+    await openYear(page, 2027);
 
-    const projects = page.locator("#budgetInvestments .area");
+    const projects = page.locator("#budgetOutlook .area");
     await expect(projects).toHaveCount(10);
 
     // Eine interne Buchung von 6,3 Mio. Euro darf nicht oben stehen.
-    await expect(page.locator("#budgetInvestments")).not.toContainText(
+    await expect(page.locator("#budgetOutlook")).not.toContainText(
       "Wohnungsbauförderung"
     );
 
@@ -125,41 +217,6 @@ test.describe("Haushaltsseite", () => {
     await expect(hall.locator(".budget-legend li")).toHaveCount(3);
   });
 
-  test("meldet fehlende Daten", async ({ page }) => {
-    await page.route("**/data/budget.json", (route) =>
-      route.fulfill({ status: 500 })
-    );
-    await page.goto("/haushalt.html");
-
-    await expect(page.getByRole("alert")).toContainText(
-      "Haushaltszahlen sind gerade nicht verfügbar"
-    );
-    await expect(page.locator("#budgetContent")).toBeHidden();
-  });
-
-  for (const width of [320, 375, 768, 844]) {
-    test(`passt auf ${width} Pixel Breite`, async ({ page }) => {
-      await page.setViewportSize({ width, height: 700 });
-      await open(page);
-      await page.locator(".area > summary").first().click();
-      await page.locator(".area .budget-values > summary").first().click();
-
-      const { overflow, heights } = await page.evaluate(() => ({
-        overflow:
-          document.documentElement.scrollWidth -
-          document.documentElement.clientWidth,
-        heights: [...document.querySelectorAll(".budget-page summary")]
-          .map((element) => element.getBoundingClientRect().height)
-          .filter((height) => height > 0)
-      }));
-
-      expect(overflow).toBeLessThanOrEqual(0);
-      expect(Math.min(...heights)).toBeGreaterThanOrEqual(44);
-    });
-  }
-});
-
-test.describe("Seiten der Haushaltsjahre", () => {
   test("sind über die Übersicht und untereinander erreichbar", async ({
     page
   }) => {
@@ -169,7 +226,7 @@ test.describe("Seiten der Haushaltsjahre", () => {
       name: "Einzelne Haushaltsjahre"
     });
     await expect(years.getByRole("link")).toHaveCount(7);
-    await years.getByRole("link", { name: "2024" }).click();
+    await years.getByRole("link", { name: "Haushalt 2024" }).click();
     await expect(page.locator("h1")).toHaveText("Haushalt 2024");
     await expect(page.locator("[aria-current=page]")).toHaveText("2024");
 
@@ -177,7 +234,7 @@ test.describe("Seiten der Haushaltsjahre", () => {
     await expect(page.locator("h1")).toHaveText("Haushalt 2025");
 
     await page.getByRole("link", { name: "Zurück zur Haushaltsübersicht" }).click();
-    await expect(page.locator("h1")).toHaveText("Haushalt 2027");
+    await expect(page.locator("h1")).toHaveText("Haushalt der Stadt");
   });
 
   test("vergleichen Entwurf, Plan und Ergebnis", async ({ page }) => {
@@ -223,7 +280,7 @@ test.describe("Seiten der Haushaltsjahre", () => {
       .filter({ hasText: "Stadtbücherei" });
     await expect(library).toContainText("Die Stadt trägt 248.507\u00a0€");
     await library.locator("> summary").click();
-    await expect(library.getByRole("columnheader")).toHaveText([
+    await expect(library.locator("table").first().getByRole("columnheader")).toHaveText([
       "Angabe", "Entwurf", "Plan", "Ergebnis"
     ]);
 
@@ -235,9 +292,11 @@ test.describe("Seiten der Haushaltsjahre", () => {
   test("nennen die Investitionen des Jahres", async ({ page }) => {
     await page.goto("/haushalt/2025.html");
 
-    const projects = page.locator("#budgetInvestments .project");
+    const projects = page.locator("#budgetInvestments .area");
     await expect(projects).toHaveCount(10);
     await expect(projects.first()).toContainText("Grundschule");
+    await projects.first().locator("summary").click();
+    await expect(projects.first().locator(".chart-bar")).toHaveCount(6);
     await expect(
       page.getByRole("row", { name: /^Investitionen/ }).getByRole("cell")
     ).toHaveCount(3);

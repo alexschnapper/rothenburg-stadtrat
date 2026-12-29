@@ -68,6 +68,9 @@
       <strong>Das ist ein Entwurf.</strong>
       Er hat den Stand 17.12.2026. Der Stadtrat kann noch
       Änderungen beschließen.
+      Eingebracht wurde er am <a href="../sitzungen.html?sitzung=2026-12-17#top-2">17.12.2026</a>.
+      Beschließen will der Stadtrat am 18.02.2027 (Kalender der Stadt, Stand
+      29.12.2026).
     </p>
 
     <noscript>
@@ -102,6 +105,24 @@
           </thead>
           <tbody id="budgetYearRows" role="rowgroup"></tbody>
         </table>
+
+        <h3 id="changesTitle">Was sich gegenüber 2026 ändert</h3>
+
+        <table
+          class="budget-table budget-changes"
+          role="table"
+          aria-labelledby="changesTitle"
+        >
+          <thead role="rowgroup">
+            <tr role="row">
+              <th scope="col" role="columnheader">Eckwert</th>
+              <th scope="col" role="columnheader">Plan 2026</th>
+              <th scope="col" role="columnheader">Entwurf 2027</th>
+              <th scope="col" role="columnheader">Änderung</th>
+            </tr>
+          </thead>
+          <tbody id="budgetKeyFigures" role="rowgroup"></tbody>
+        </table>
       </section>
 
       <section
@@ -121,7 +142,7 @@
         <h2 id="areasTitle">Laufender Betrieb nach Aufgaben: <span data-budget-kind></span></h2>
         <p>
           Neun Aufgabenbereiche, sortiert nach Ausgaben. Für alle Beträge
-          einen Bereich öffnen.
+          und den Verlauf seit 2019 einen Bereich öffnen.
         </p>
 
         <ul class="budget-legend" role="list">
@@ -139,6 +160,13 @@
         <ul id="budgetAreas" class="budget-areas" role="list"></ul>
 
         <h3>Steuern, Umlagen und interne Buchungen</h3>
+        <p>
+          Die Allgemeine Finanzwirtschaft steht getrennt, weil sie keine
+          Aufgabe wie Schulen oder Straßen beschreibt. Hier landen die
+          Steuern, und von hier gehen die Umlagen an Landkreis und Staat ab.
+          Auch Beträge, die nur zwischen den beiden Teilen des Haushalts
+          verschoben werden, stehen hier. Deshalb schwankt sie stark.
+        </p>
         <ul id="budgetFinance" class="budget-areas" role="list"></ul>
       </section>
 
@@ -146,7 +174,9 @@
         <h2 id="facilitiesTitle">Was städtische Einrichtungen kosten: <span data-budget-kind></span></h2>
         <p>
           Die Balken zeigen, was im laufenden Betrieb nach Abzug der Einnahmen
-          übrig bleibt. Investitionen sind nicht enthalten.
+          übrig bleibt. Zum Verlauf eine Einrichtung öffnen. Investitionen
+          sind nicht enthalten. Ob eine Einrichtung ihr Geld wert ist, sagen
+          diese Zahlen nicht.
         </p>
 
         <div>
@@ -163,7 +193,8 @@
         <h2 id="investmentsTitle">Die größten Investitionen: <span data-budget-kind></span></h2>
         <p>
           Zehn Vorhaben mit den höchsten Ausgaben im Jahr 2027. Zuschüsse
-          können in einem anderen Jahr eingehen.
+          können in einem anderen Jahr eingehen. Zu den Beträgen je
+          Jahr ein Vorhaben öffnen.
         </p>
 
         <ul class="budget-legend" role="list">
@@ -181,11 +212,43 @@
         <p id="budgetInvestmentsRest"></p>
       </section>
 
+      <section class="budget-card" aria-labelledby="outlookTitle">
+        <h2 id="outlookTitle">Ausblick: die größten Investitionen bis 2030</h2>
+        <p>
+          Zehn Vorhaben mit den höchsten geplanten Ausgaben von 2027 bis
+          2030 zusammen. Die Jahre ab 2028 sind eine Vorausschau.
+        </p>
+        <ul id="budgetOutlook" class="budget-areas" role="list"></ul>
+        <p id="budgetOutlookRest"></p>
+      </section>
+
       <section class="budget-card" aria-labelledby="methodTitle">
         <h2 id="methodTitle">Quellen</h2>
         <ul class="budget-notes">
           <li>Entwurf: Haushalt 2027, Stand 17.12.2026,
             PDF-Seiten 37, 81, 360; <a href="https://ratsinfo.rothenburg.de/sdnetrim/UGhVM0hpd2NXNFdFcExjZarB1sNAtwJYAnZh7juZPaxo8hUJ0xhQyFCYgiP081ee/Haushaltsentwurf_2027.pdf" target="_blank" rel="noopener">Original als PDF</a></li>
+          <li>
+            Erschließungsbeiträge sind bei den Investitionen nicht mitgezählt.
+            Die Stadt zahlt sie für eigene Grundstücke an sich selbst, und der
+            Straßen- und Kanalbau ist schon enthalten. 2030 geht es dabei um
+            6,3 Mio. Euro für das Baugebiet Am Himmelweiher.
+          </li>
+          <li>
+            Die Ausgaben der Einrichtungen enthalten auch interne
+            Verrechnungen und zum Teil Abschreibungen und Zinsen. Sprünge
+            können an einmaligen Zuschüssen liegen: Die Straßenreinigung
+            erhält 2027 zum Beispiel 274.000 Euro vom Bund.
+          </li>
+          <li>
+            Bei den Parkplätzen nennt der Vorbericht für 2027 einen Überschuss
+            von 1.412.026 Euro, die Haushaltstabellen 1.321.449 Euro. Hier
+            steht der Wert aus den Tabellen.
+          </li>
+          <li>
+            Abkürzungen in den Posten: StBauF ist die Städtebauförderung, EFRE
+            ein Förderfonds der EU, BEG die Bundesförderung für effiziente
+            Gebäude.
+          </li>
         </ul>
         <p>
           Dies ist kein offizielles Angebot der Stadt. Begriffe und Hinweise
