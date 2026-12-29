@@ -4,7 +4,8 @@
  * damit er verlinkbar ist, aber nie beim Server ankommt:
  * "sitzungen.html#suche=Stadion&gremium=bau&jahr=2012". Ohne Suchbegriff
  * zeigt "#schlagwort=verkehr" alle Punkte mit diesem Schlagwort und
- * "#antrag=csu" alle Punkte mit einem Antrag dieser Fraktion.
+ * "#antrag=csu" alle Punkte mit einem Antrag dieser Fraktion,
+ * "#ergebnis=gegenstimmen" alle Punkte mit Gegenstimmen.
  */
 const SEARCH_PAGE_SIZE = 20;
 const SEARCH_MIN_LENGTH = 2;
@@ -13,6 +14,7 @@ const SEARCH_EXCERPT_LENGTH = 160;
 let searchEntries = null;
 let searchTags = {};
 let searchMotions = {};
+let searchResolutionIds = [];
 let searchRun = 0;
 
 // Groß- und Kleinschreibung, Akzente und "ß" spielen keine Rolle.
@@ -22,6 +24,31 @@ const foldText = (text) =>
     .replaceAll("ß", "ss")
     .normalize("NFD")
     .replace(/\p{M}/gu, "");
+
+/*
+ * Nennt eine Zeile des Ergebnisses Gegenstimmen? Ob ein Punkt angenommen oder
+ * abgelehnt wurde, leitet die Seite daraus nicht ab.
+ */
+const isOpposed = (line) =>
+  /\b[1-9]\d*\s+Gegenstimme|sprechen sich gegen/i.test(line);
+
+const hasOpposition = ({ result }) => result.some(isOpposed);
+
+// Auswahl "Ergebnis": Wert in der Adresse, Beschriftung und Bedingung
+const SEARCH_OUTCOMES = {
+  beschluss: {
+    label: () => uiText("search.outcomeAny", "Beschluss eingepflegt"),
+    matches: ({ votes }) => votes.length > 0
+  },
+  gegenstimmen: {
+    label: () => uiText("search.outcomeOpposed", "Mit Gegenstimmen"),
+    matches: ({ votes }) => votes.some(hasOpposition)
+  },
+  geaendert: {
+    label: () => uiText("search.outcomeChanged", "Anders als vorgeschlagen"),
+    matches: ({ isChanged }) => isChanged
+  }
+};
 
 const searchTerms = (query) => foldText(query).split(/\s+/).filter(Boolean);
 
@@ -120,11 +147,19 @@ function searchExcerpt(paragraphs, terms) {
   return "";
 }
 
-function createSearchEntries(id, agenda) {
+function createSearchEntries(id, agenda, resolutions) {
   return agenda.items.map((item) => {
     const { background = [], costs = [], decision = [], department = "" } =
       item.proposal ?? {};
-    const paragraphs = [...decision, ...background, ...costs];
+    const votes = resolutions[item.number] ?? [];
+    const change = resolutionChange(votes, decision);
+    const paragraphs = [
+      // Gleicher Wortlaut wie im Vorschlag: einmal genügt.
+      ...(change === "unchanged" ? [] : votes.flatMap(({ text }) => text)),
+      ...decision,
+      ...background,
+      ...costs
+    ];
 
     return {
       id,
@@ -132,10 +167,18 @@ function createSearchEntries(id, agenda) {
       committee: agenda.meeting.committee,
       item,
       paragraphs,
+      votes,
+      isChanged: change === "changed",
       tags: searchTags[id]?.[item.number] ?? [],
       motions: searchMotions[id]?.[item.number] ?? [],
       folded: foldText(
-        [item.title, item.reference ?? "", department, ...paragraphs].join("\n")
+        [
+          item.title,
+          item.reference ?? "",
+          department,
+          ...paragraphs,
+          ...votes.flatMap(({ result }) => result)
+        ].join("\n")
       )
     };
   });
@@ -147,12 +190,21 @@ async function loadSearchEntries(ids) {
 
   await Promise.all(
     ids
-      .filter((id) => !searchEntries.has(id))
+      .filter((id) => !searchEntries.get(id)?.isComplete)
       .map(async (id) => {
-        const agenda = await loadOptionalJson(`data/agendas/${id}.json`);
+        const [agenda, resolutions] = await Promise.all([
+          loadOptionalJson(`data/agendas/${id}.json`),
+          searchResolutionIds.includes(id)
+            ? loadOptionalJson(`data/resolutions/${id}.json`)
+            : {}
+        ]);
 
         if (agenda?.items) {
-          searchEntries.set(id, createSearchEntries(id, agenda));
+          // Ohne Beschlüsse bleibt wenigstens die Tagesordnung durchsuchbar.
+          searchEntries.set(id, {
+            entries: createSearchEntries(id, agenda, resolutions ?? {}),
+            isComplete: Boolean(resolutions)
+          });
         }
       })
   );
@@ -161,13 +213,36 @@ async function loadSearchEntries(ids) {
     entries: [...ids]
       .sort()
       .reverse()
-      .flatMap((id) => searchEntries.get(id) ?? []),
-    missing: ids.filter((id) => !searchEntries.has(id)).length
+      .flatMap((id) => searchEntries.get(id)?.entries ?? []),
+    missing: ids.filter((id) => !searchEntries.get(id)?.isComplete).length
   };
 }
 
+// Ergebnis im Wortlaut, bei mehreren Abstimmungen nur die Anzahl
+function searchOutcome({ votes, isChanged }) {
+  const opposed = votes.filter(hasOpposition).length;
+  const result =
+    votes.length > 1
+      ? voteSummary(votes) +
+        (opposed === votes.length
+          ? uiText("search.votesAllOpposed", ", alle mit Gegenstimmen")
+          : opposed > 0
+          ? uiText("search.votesOpposed", ", davon {count} mit Gegenstimmen")
+              .replace("{count}", String(opposed))
+          : "")
+      : votes[0].result.join(" · ") ||
+        uiText("agenda.voteMissing", "im Original nicht angegeben");
+
+  return (
+    `${uiText("agenda.voteLabel", "Ergebnis:")} ${result}` +
+    (isChanged
+      ? ` · ${uiText("search.changed", "anders als vorgeschlagen")}`
+      : "")
+  );
+}
+
 function createSearchResult(
-  { id, date, committee, item, paragraphs, tags, motions },
+  { id, date, committee, item, paragraphs, votes, isChanged, tags, motions },
   terms
 ) {
   const element = agendaElement("li", "search-result");
@@ -203,6 +278,16 @@ function createSearchResult(
 
   element.append(link, meta);
 
+  if (votes.length > 0) {
+    element.append(
+      createMarkedText(
+        "search-outcome",
+        searchOutcome({ votes, isChanged }),
+        terms
+      )
+    );
+  }
+
   if (excerpt) {
     element.append(createMarkedText("search-excerpt", excerpt, terms));
   }
@@ -229,7 +314,7 @@ function renderSearchResults(results, terms) {
   more.onclick = () => showMore().querySelector("a").focus();
 }
 
-function searchStatusText(count, { query, tag, motion }, missing) {
+function searchStatusText(count, { query, tag, motion, outcome }, missing) {
   const texts = query
     ? [
         uiText("search.none", "Keine Treffer für „{query}“."),
@@ -261,14 +346,17 @@ function searchStatusText(count, { query, tag, motion }, missing) {
     text
       .replace("{count}", String(count))
       .replace("{query}", () =>
-        query || (tag ? tagLabel(tag) : motionLabel(motion))
+        query ||
+        (tag
+          ? tagLabel(tag)
+          : motion ? motionLabel(motion) : SEARCH_OUTCOMES[outcome].label())
       ) +
     missingText
   );
 }
 
 function readSearchHash() {
-  if (!/^#(suche|schlagwort|antrag)=/.test(location.hash)) {
+  if (!/^#(suche|schlagwort|antrag|ergebnis)=/.test(location.hash)) {
     return null;
   }
 
@@ -278,6 +366,7 @@ function readSearchHash() {
     query: (values.get("suche") ?? "").trim(),
     tag: values.get("schlagwort") ?? "",
     motion: values.get("antrag") ?? "",
+    outcome: values.get("ergebnis") ?? "",
     committee: values.get("gremium") ?? "",
     year: values.get("jahr") ?? ""
   };
@@ -296,7 +385,10 @@ async function runSearch(ids) {
 
   if (
     !search ||
-    (search.query.length < SEARCH_MIN_LENGTH && !search.tag && !search.motion)
+    (search.query.length < SEARCH_MIN_LENGTH &&
+      !search.tag &&
+      !search.motion &&
+      !search.outcome)
   ) {
     status.hidden = true;
     renderSearchResults([], []);
@@ -312,6 +404,7 @@ async function runSearch(ids) {
   for (const [name, value] of [
     ["schlagwort", search.tag],
     ["antrag", search.motion],
+    ["ergebnis", search.outcome],
     ["gremium", search.committee],
     ["jahr", search.year]
   ]) {
@@ -322,12 +415,18 @@ async function runSearch(ids) {
 
   const tag = fields.schlagwort.value;
   const motion = fields.antrag.value;
+  const outcome = fields.ergebnis.value;
   const committee = fields.gremium.value;
   const year = fields.jahr.value;
 
-  // Die Adresse nennt nur ein unbekanntes Schlagwort oder eine unbekannte
-  // Fraktion: Das wäre sonst eine Liste aller Punkte.
-  if (search.query.length < SEARCH_MIN_LENGTH && !tag && !motion) {
+  // Die Adresse nennt nur unbekannte Werte: Das wäre sonst eine Liste aller
+  // Punkte.
+  if (
+    search.query.length < SEARCH_MIN_LENGTH &&
+    !tag &&
+    !motion &&
+    !outcome
+  ) {
     status.hidden = true;
     renderSearchResults([], []);
 
@@ -350,6 +449,7 @@ async function runSearch(ids) {
     (entry) =>
       (!tag || entry.tags.includes(tag)) &&
       (!motion || entry.motions.includes(motion)) &&
+      (!outcome || SEARCH_OUTCOMES[outcome].matches(entry)) &&
       (!committee || entry.committee === committee) &&
       (!year || entry.date.startsWith(year)) &&
       terms.every((term) => entry.folded.includes(term))
@@ -357,7 +457,7 @@ async function runSearch(ids) {
 
   status.textContent = searchStatusText(
     results.length,
-    { query: search.query, tag, motion },
+    { query: search.query, tag, motion, outcome },
     missing
   );
   renderSearchResults(results, terms);
@@ -367,13 +467,17 @@ async function runSearch(ids) {
   status.scrollIntoView({ block: "nearest" });
 }
 
-function setupSearch(ids, { tags = {}, motions = {}, factions = [] }) {
+function setupSearch(
+  ids,
+  { tags = {}, motions = {}, factions = [], resolutionIds = [] }
+) {
   if (ids.length === 0) {
     return;
   }
 
   searchTags = tags;
   searchMotions = motions;
+  searchResolutionIds = resolutionIds;
 
   const form = document.getElementById("searchForm");
   const usedTags = [
@@ -400,6 +504,14 @@ function setupSearch(ids, { tags = {}, motions = {}, factions = [] }) {
   );
   document.getElementById("searchMotionField").hidden =
     form.elements.antrag.length < 2;
+  form.elements.ergebnis.replaceChildren(
+    new Option(uiText("search.allOutcomes", "Alle Punkte"), ""),
+    ...Object.entries(SEARCH_OUTCOMES).map(
+      ([value, { label }]) => new Option(label(), value)
+    )
+  );
+  document.getElementById("searchOutcomeField").hidden =
+    resolutionIds.length === 0;
   form.elements.gremium.replaceChildren(...committeeOptions(committees));
   form.elements.jahr.replaceChildren(
     new Option(uiText("search.allYears", "Alle Jahre"), ""),
@@ -413,12 +525,13 @@ function setupSearch(ids, { tags = {}, motions = {}, factions = [] }) {
     if (
       !field.value.trim() &&
       !form.elements.schlagwort.value &&
-      !form.elements.antrag.value
+      !form.elements.antrag.value &&
+      !form.elements.ergebnis.value
     ) {
       field.setCustomValidity(
         uiText(
           "search.required",
-          "Bitte einen Suchbegriff, ein Schlagwort oder eine Fraktion angeben."
+          "Bitte einen Suchbegriff, ein Schlagwort, eine Fraktion oder ein Ergebnis angeben."
         )
       );
       field.reportValidity();

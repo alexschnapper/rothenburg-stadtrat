@@ -53,7 +53,8 @@ async function initSessions() {
   setupSearch(ids, {
     tags: tags ?? {},
     motions: motions ?? {},
-    factions: factions ?? []
+    factions: factions ?? [],
+    resolutionIds: Array.isArray(resolutionIndex) ? resolutionIndex : []
   });
 
   document.getElementById("meetingsEmpty").hidden =

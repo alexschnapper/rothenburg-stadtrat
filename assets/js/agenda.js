@@ -140,6 +140,22 @@ const comparableText = (paragraphs) =>
   paragraphs.join("").toLowerCase().replace(/[^\p{L}\d]/gu, "");
 
 /*
+ * Vergleicht nur den Wortlaut, ohne Satzzeichen und Leerraum. Fehlt der
+ * Vorschlag oder der Beschlusstext, ist das Ergebnis leer.
+ */
+function resolutionChange(votes, decision) {
+  const text = votes.flatMap((vote) => vote.text);
+
+  if (text.length === 0 || decision.length === 0) {
+    return "";
+  }
+
+  return comparableText(text) === comparableText(decision)
+    ? "unchanged"
+    : "changed";
+}
+
+/*
  * Gefasster Beschluss mit Ergebnis, im Wortlaut des Originals. Steht darin
  * dasselbe wie im Vorschlag, genügt ein Hinweis statt des doppelten Textes.
  */
@@ -149,9 +165,8 @@ function createResolution(votes, decision) {
     [],
     "agenda-resolution"
   );
-  const text = votes.flatMap((vote) => vote.text);
-  const isUnchanged =
-    text.length > 0 && comparableText(text) === comparableText(decision);
+  const change = resolutionChange(votes, decision);
+  const isUnchanged = change === "unchanged";
 
   if (isUnchanged) {
     part.append(
@@ -161,6 +176,17 @@ function createResolution(votes, decision) {
         uiText(
           "agenda.resolutionUnchanged",
           "Abgestimmt wurde über den unveränderten Vorschlag der Verwaltung."
+        )
+      )
+    );
+  } else if (change === "changed") {
+    part.append(
+      agendaElement(
+        "p",
+        "agenda-change",
+        uiText(
+          "agenda.resolutionChanged",
+          "Der Wortlaut weicht vom Vorschlag der Verwaltung ab."
         )
       )
     );
