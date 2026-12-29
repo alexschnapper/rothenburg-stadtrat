@@ -94,22 +94,38 @@ const agendaItemId = ({ number }) => `top-${number}`;
 
 const tagLabel = (tag) => uiText(`tags.${tag}`, tag);
 
-// Jedes Schlagwort führt zu allen Punkten mit demselben Schlagwort.
-function createAgendaTags(tags) {
+// Kurznamen der Fraktionen, gesetzt von setupAgenda().
+let factionNames = {};
+
+const motionLabel = (factionId) =>
+  uiText("agenda.motionLabel", "Antrag: {faction}")
+    .replace("{faction}", factionNames[factionId] ?? factionId);
+
+// Jedes Schlagwort führt zu allen Punkten mit demselben Schlagwort, jeder
+// Antrag zu allen Punkten mit Anträgen derselben Fraktion.
+function createAgendaTags(tags, motions) {
   const list = agendaElement("ul", "agenda-tags");
 
   list.setAttribute("role", "list");
-  list.setAttribute("aria-label", uiText("agenda.tagsLabel", "Schlagwörter"));
+  list.setAttribute(
+    "aria-label",
+    motions.length > 0
+      ? uiText("agenda.tagsAndMotionsLabel", "Schlagwörter und Anträge")
+      : uiText("agenda.tagsLabel", "Schlagwörter")
+  );
   list.append(
-    ...tags.map((tag) => {
+    ...[
+      ...tags.map((tag) => [tagLabel(tag), `#schlagwort=${tag}`]),
+      ...motions.map((id) => [motionLabel(id), `#antrag=${id}`])
+    ].map(([label, href]) => {
       const entry = agendaElement("li");
-      const link = agendaElement("a", "", tagLabel(tag));
+      const link = agendaElement("a", "", label);
 
-      link.href = `#schlagwort=${tag}`;
+      link.href = href;
       link.setAttribute(
         "aria-label",
         uiText("agenda.tagLink", "{tag}: alle Punkte anzeigen")
-          .replace("{tag}", tagLabel(tag))
+          .replace("{tag}", label)
       );
       entry.append(link);
 
@@ -120,7 +136,7 @@ function createAgendaTags(tags) {
   return list;
 }
 
-function createAgendaItem(item, tags = []) {
+function createAgendaItem(item, tags = [], motions = []) {
   const element = agendaElement("li", "agenda-item");
 
   element.id = agendaItemId(item);
@@ -129,11 +145,13 @@ function createAgendaItem(item, tags = []) {
     element.classList.add("agenda-subitem");
   }
 
+  const hasTags = tags.length + motions.length > 0;
+
   if (!item.proposal) {
     element.append(createAgendaTitle(item));
 
-    if (tags.length > 0) {
-      element.append(createAgendaTags(tags));
+    if (hasTags) {
+      element.append(createAgendaTags(tags, motions));
     }
 
     return element;
@@ -162,8 +180,8 @@ function createAgendaItem(item, tags = []) {
   );
   element.append(details);
 
-  if (tags.length > 0) {
-    element.append(createAgendaTags(tags));
+  if (hasTags) {
+    element.append(createAgendaTags(tags, motions));
   }
 
   return element;
@@ -249,7 +267,15 @@ function showAgendaTarget() {
   item.scrollIntoView();
 }
 
-function setupAgenda(agenda, calendar, tags = {}) {
+function setupAgenda(
+  agenda,
+  calendar,
+  { tags = {}, motions = {}, factions = [] } = {}
+) {
+  factionNames = Object.fromEntries(
+    factions.map(({ id, shortName }) => [id, shortName])
+  );
+
   if (!agenda?.items?.length || !agenda.meeting?.date) {
     return;
   }
@@ -270,7 +296,9 @@ function setupAgenda(agenda, calendar, tags = {}) {
   document
     .getElementById("agendaList")
     .replaceChildren(
-      ...agenda.items.map((item) => createAgendaItem(item, tags[item.number]))
+      ...agenda.items.map((item) =>
+        createAgendaItem(item, tags[item.number], motions[item.number])
+      )
     );
   setMeetingText(
     "agendaUpdated",

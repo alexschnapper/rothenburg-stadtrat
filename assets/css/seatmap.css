@@ -756,8 +756,17 @@ dl div[hidden] {
   text-decoration: none;
 }
 
-.primary-button[hidden] {
+.primary-button[hidden],
+.motions-link[hidden] {
   display: none;
+}
+
+.motions-link {
+  display: inline-block;
+  margin-bottom: 10px;
+  color: inherit;
+  text-align: center;
+  text-decoration: none;
 }
 
 /* Nur nötig, wenn die Details unter Plan und Knöpfen stehen. */
@@ -1699,6 +1708,11 @@ code {
 
   .secondary-button {
     width: 100%;
+  }
+
+  .info-panel .primary-button {
+    width: 100%;
+    text-align: center;
   }
 
   .map-wrap {

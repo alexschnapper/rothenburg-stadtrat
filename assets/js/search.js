@@ -3,7 +3,8 @@
  * die Dateien erst bei der ersten Suche. Der Suchbegriff steht hinter dem "#",
  * damit er verlinkbar ist, aber nie beim Server ankommt:
  * "sitzungen.html#suche=Stadion&gremium=bau&jahr=2012". Ohne Suchbegriff
- * zeigt "#schlagwort=verkehr" alle Punkte mit diesem Schlagwort.
+ * zeigt "#schlagwort=verkehr" alle Punkte mit diesem Schlagwort und
+ * "#antrag=csu" alle Punkte mit einem Antrag dieser Fraktion.
  */
 const SEARCH_PAGE_SIZE = 20;
 const SEARCH_MIN_LENGTH = 2;
@@ -11,6 +12,7 @@ const SEARCH_EXCERPT_LENGTH = 160;
 
 let searchEntries = null;
 let searchTags = {};
+let searchMotions = {};
 let searchRun = 0;
 
 // Groß- und Kleinschreibung, Akzente und "ß" spielen keine Rolle.
@@ -131,6 +133,7 @@ function createSearchEntries(id, agenda) {
       item,
       paragraphs,
       tags: searchTags[id]?.[item.number] ?? [],
+      motions: searchMotions[id]?.[item.number] ?? [],
       folded: foldText(
         [item.title, item.reference ?? "", department, ...paragraphs].join("\n")
       )
@@ -164,7 +167,7 @@ async function loadSearchEntries(ids) {
 }
 
 function createSearchResult(
-  { id, date, committee, item, paragraphs, tags },
+  { id, date, committee, item, paragraphs, tags, motions },
   terms
 ) {
   const element = agendaElement("li", "search-result");
@@ -192,8 +195,10 @@ function createSearchResult(
     );
   }
 
-  if (tags.length > 0) {
-    meta.append(` · ${tags.map(tagLabel).join(", ")}`);
+  for (const labels of [tags.map(tagLabel), motions.map(motionLabel)]) {
+    if (labels.length > 0) {
+      meta.append(` · ${labels.join(", ")}`);
+    }
   }
 
   element.append(link, meta);
@@ -224,12 +229,18 @@ function renderSearchResults(results, terms) {
   more.onclick = () => showMore().querySelector("a").focus();
 }
 
-function searchStatusText(count, { query, tag }, missing) {
+function searchStatusText(count, { query, tag, motion }, missing) {
   const texts = query
     ? [
         uiText("search.none", "Keine Treffer für „{query}“."),
         uiText("search.one", "1 Treffer für „{query}“"),
         uiText("search.many", "{count} Treffer für „{query}“")
+      ]
+    : !tag
+    ? [
+        uiText("search.motionNone", "Keine Punkte zu „{query}“."),
+        uiText("search.motionOne", "1 Punkt zu „{query}“"),
+        uiText("search.motionMany", "{count} Punkte zu „{query}“")
       ]
     : [
         uiText("search.tagNone", "Keine Punkte zum Schlagwort „{query}“."),
@@ -249,13 +260,15 @@ function searchStatusText(count, { query, tag }, missing) {
   return (
     text
       .replace("{count}", String(count))
-      .replace("{query}", () => query || tagLabel(tag)) +
+      .replace("{query}", () =>
+        query || (tag ? tagLabel(tag) : motionLabel(motion))
+      ) +
     missingText
   );
 }
 
 function readSearchHash() {
-  if (!/^#(suche|schlagwort)=/.test(location.hash)) {
+  if (!/^#(suche|schlagwort|antrag)=/.test(location.hash)) {
     return null;
   }
 
@@ -264,6 +277,7 @@ function readSearchHash() {
   return {
     query: (values.get("suche") ?? "").trim(),
     tag: values.get("schlagwort") ?? "",
+    motion: values.get("antrag") ?? "",
     committee: values.get("gremium") ?? "",
     year: values.get("jahr") ?? ""
   };
@@ -280,7 +294,10 @@ async function runSearch(ids) {
   const search = readSearchHash();
   const run = ++searchRun;
 
-  if (!search || (search.query.length < SEARCH_MIN_LENGTH && !search.tag)) {
+  if (
+    !search ||
+    (search.query.length < SEARCH_MIN_LENGTH && !search.tag && !search.motion)
+  ) {
     status.hidden = true;
     renderSearchResults([], []);
 
@@ -294,6 +311,7 @@ async function runSearch(ids) {
 
   for (const [name, value] of [
     ["schlagwort", search.tag],
+    ["antrag", search.motion],
     ["gremium", search.committee],
     ["jahr", search.year]
   ]) {
@@ -303,8 +321,18 @@ async function runSearch(ids) {
   }
 
   const tag = fields.schlagwort.value;
+  const motion = fields.antrag.value;
   const committee = fields.gremium.value;
   const year = fields.jahr.value;
+
+  // Die Adresse nennt nur ein unbekanntes Schlagwort oder eine unbekannte
+  // Fraktion: Das wäre sonst eine Liste aller Punkte.
+  if (search.query.length < SEARCH_MIN_LENGTH && !tag && !motion) {
+    status.hidden = true;
+    renderSearchResults([], []);
+
+    return;
+  }
 
   status.textContent = uiText("search.loading", "Suche läuft …");
   status.hidden = false;
@@ -321,12 +349,17 @@ async function runSearch(ids) {
   const results = entries.filter(
     (entry) =>
       (!tag || entry.tags.includes(tag)) &&
+      (!motion || entry.motions.includes(motion)) &&
       (!committee || entry.committee === committee) &&
       (!year || entry.date.startsWith(year)) &&
       terms.every((term) => entry.folded.includes(term))
   );
 
-  status.textContent = searchStatusText(results.length, search, missing);
+  status.textContent = searchStatusText(
+    results.length,
+    { query: search.query, tag, motion },
+    missing
+  );
   renderSearchResults(results, terms);
   // Schließt auch die Bildschirmtastatur und liest die Trefferzahl vor.
   status.focus({ preventScroll: true });
@@ -334,12 +367,13 @@ async function runSearch(ids) {
   status.scrollIntoView({ block: "nearest" });
 }
 
-function setupSearch(ids, tags) {
+function setupSearch(ids, { tags = {}, motions = {}, factions = [] }) {
   if (ids.length === 0) {
     return;
   }
 
   searchTags = tags;
+  searchMotions = motions;
 
   const form = document.getElementById("searchForm");
   const usedTags = [
@@ -353,6 +387,19 @@ function setupSearch(ids, tags) {
     ...usedTags.map((tag) => new Option(tagLabel(tag), tag))
   );
   document.getElementById("searchTagField").hidden = usedTags.length === 0;
+
+  const withMotions = new Set(
+    Object.values(motions).flatMap((items) => Object.values(items).flat())
+  );
+
+  form.elements.antrag.replaceChildren(
+    new Option(uiText("search.allMotions", "Alle Punkte"), ""),
+    ...factions
+      .filter(({ id }) => withMotions.has(id))
+      .map(({ id, shortName }) => new Option(shortName, id))
+  );
+  document.getElementById("searchMotionField").hidden =
+    form.elements.antrag.length < 2;
   form.elements.gremium.replaceChildren(...committeeOptions(committees));
   form.elements.jahr.replaceChildren(
     new Option(uiText("search.allYears", "Alle Jahre"), ""),
@@ -363,11 +410,15 @@ function setupSearch(ids, tags) {
 
     const field = form.elements.suche;
 
-    if (!field.value.trim() && !form.elements.schlagwort.value) {
+    if (
+      !field.value.trim() &&
+      !form.elements.schlagwort.value &&
+      !form.elements.antrag.value
+    ) {
       field.setCustomValidity(
         uiText(
           "search.required",
-          "Bitte einen Suchbegriff eingeben oder ein Schlagwort wählen."
+          "Bitte einen Suchbegriff, ein Schlagwort oder eine Fraktion angeben."
         )
       );
       field.reportValidity();

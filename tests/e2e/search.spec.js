@@ -42,6 +42,11 @@ const tags = {
   "2026-11-26": { 1: ["finanzen"] }
 };
 
+const motions = {
+  "2012-05-24": { 1: ["csu", "gruene"] },
+  "2026-09-28-bau": { 2: ["csu"] }
+};
+
 async function open(page, hash = "", failing = []) {
   const requested = [];
 
@@ -60,6 +65,9 @@ async function open(page, hash = "", failing = []) {
   });
   await page.route("**/data/agenda-tags.json", (route) =>
     route.fulfill({ json: tags })
+  );
+  await page.route("**/data/faction-motions.json", (route) =>
+    route.fulfill({ json: motions })
   );
   await page.goto(`/sitzungen.html${hash}`);
   await expect(page.locator("#search")).toBeVisible();
@@ -182,7 +190,7 @@ test.describe("Suche in Tagesordnungen", () => {
     );
     await expect(page.locator("#searchStatus")).toBeInViewport();
     await expect(page.locator(".search-meta").nth(1)).toContainText(
-      "VL-1/2012 · Umwelt & Energie, Verkehr"
+      "VL-1/2012 · Umwelt & Energie, Verkehr · Antrag: CSU, Antrag: Grüne"
     );
     await expect(page.getByLabel("Schlagwort", { exact: true })).toHaveValue(
       "verkehr"
@@ -195,6 +203,53 @@ test.describe("Suche in Tagesordnungen", () => {
     );
   });
 
+  test("zeigt alle Anträge einer Fraktion", async ({ page }) => {
+    await open(page, "?sitzung=2012-05-24");
+    await page.locator("#top-1").getByRole("link", { name: "Antrag: CSU" }).click();
+
+    await expect(page).toHaveURL(/#antrag=csu$/);
+    await expect(page.locator("#searchStatus")).toHaveText(
+      "2 Punkte zu „Antrag: CSU“"
+    );
+
+    const field = page.getByLabel("Antrag von");
+    await expect(field).toHaveValue("csu");
+    // Nur Fraktionen mit eingetragenen Anträgen stehen zur Wahl.
+    await expect(field.locator("option")).toHaveText([
+      "Alle Punkte",
+      "CSU",
+      "Grüne"
+    ]);
+
+    await field.selectOption("gruene");
+    await page.getByRole("button", { name: "Suchen" }).click();
+    await expect(page.locator("#searchStatus")).toHaveText(
+      "1 Punkt zu „Antrag: Grüne“"
+    );
+  });
+
+  test("übergeht unbekannte Fraktionen in der Adresse", async ({ page }) => {
+    await open(page, "#antrag=kegeln");
+    await expect(page.locator("#searchStatus")).toBeHidden();
+    await expect(page.locator(".search-result")).toHaveCount(0);
+  });
+
+  test("führt vom Sitzplan zu den Anträgen", async ({ page }) => {
+    await page.route("**/data/faction-motions.json", (route) =>
+      route.fulfill({ json: motions })
+    );
+    await page.goto("/sitzplan.html");
+
+    const legend = page.locator("#legend");
+    const link = page.getByRole("link", { name: "Anträge dieser Fraktion" });
+
+    await legend.getByRole("button", { name: /^SPD/ }).click();
+    await expect(page.locator("#personDetails")).toBeVisible();
+    await expect(link).toBeHidden();
+    await legend.getByRole("button", { name: /^CSU/ }).click();
+    await expect(link).toHaveAttribute("href", "sitzungen.html#antrag=csu");
+  });
+
   test("verlangt Suchbegriff oder Schlagwort", async ({ page }) => {
     await open(page);
     const field = page.getByLabel("Suchbegriff");
@@ -202,7 +257,7 @@ test.describe("Suche in Tagesordnungen", () => {
 
     await submit.click();
     expect(await field.evaluate((input) => input.validationMessage)).toContain(
-      "ein Schlagwort wählen"
+      "einen Suchbegriff, ein Schlagwort oder eine Fraktion"
     );
     await expect(page).toHaveURL(/sitzungen\.html$/);
 

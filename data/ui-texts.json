@@ -55,6 +55,8 @@
     "sourceLink": "Original im Ratsinformationssystem",
     "committeeNotice": "Die Beschlussvorschläge stammen von der Verwaltung. Wie der Ausschuss entschieden hat oder entscheidet, steht hier nicht.",
     "tagsLabel": "Schlagwörter",
+    "tagsAndMotionsLabel": "Schlagwörter und Anträge",
+    "motionLabel": "Antrag: {faction}",
     "tagLink": "{tag}: alle Punkte anzeigen",
     "tagsNotice": "Die Schlagwörter vergibt dieses Projekt, nicht die Stadt."
   },
@@ -107,6 +109,7 @@
     "factionAreaText": "Fraktionsbereich im Sitzungssaal",
     "committeesLabel": "Ausschüsse",
     "backToSelection": "Zurück zur Auswahl",
+    "motionsLink": "Anträge dieser Fraktion",
     "profileLink": "Zum Ratsinformationssystem"
   },
   "categories": {
@@ -152,7 +155,7 @@
   },
   "search": {
     "title": "Tagesordnungen durchsuchen",
-    "hint": "Findet Punkte, in denen alle Suchwörter vorkommen, auch als Wortteil. Ein Schlagwort allein zeigt alle Punkte dazu. Durchsucht werden nur die bisher eingepflegten Sitzungen.",
+    "hint": "Findet Punkte, in denen alle Suchwörter vorkommen, auch als Wortteil. Ein Schlagwort oder die Anträge einer Fraktion lassen sich auch allein anzeigen. Anträge sind nur erfasst, wenn das Original sie ausdrücklich nennt. Durchsucht werden nur die bisher eingepflegten Sitzungen.",
     "queryLabel": "Suchbegriff",
     "yearLabel": "Jahr",
     "allYears": "Alle Jahre",
@@ -171,7 +174,12 @@
     "tagNone": "Keine Punkte zum Schlagwort „{query}“.",
     "tagOne": "1 Punkt zum Schlagwort „{query}“",
     "tagMany": "{count} Punkte zum Schlagwort „{query}“",
-    "required": "Bitte einen Suchbegriff eingeben oder ein Schlagwort wählen."
+    "required": "Bitte einen Suchbegriff, ein Schlagwort oder eine Fraktion angeben.",
+    "motionLabel": "Antrag von",
+    "allMotions": "Alle Punkte",
+    "motionNone": "Keine Punkte zu „{query}“.",
+    "motionOne": "1 Punkt zu „{query}“",
+    "motionMany": "{count} Punkte zu „{query}“"
   },
   "tags": {
     "bauen": "Bauen & Wohnen",

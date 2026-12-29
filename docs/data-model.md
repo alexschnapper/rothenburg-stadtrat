@@ -303,6 +303,23 @@ Erlaubt sind ein bis zwei Kürzel aus `scripts/tags.mjs`, das wichtigste zuerst.
 Punkte mit Vorlagennummer brauchen mindestens eines. Die Anzeigenamen stehen in
 `tags` in `ui-texts.json`.
 
+## faction-motions.json
+
+Tagesordnungspunkte, bei denen das Original ausdrücklich einen Antrag einer
+Fraktion nennt, je Sitzung und Punktnummer. Von Hand erfasst.
+
+```json
+{
+  "2026-02-26": {
+    "6": ["ur"]
+  }
+}
+```
+
+Die Kürzel stammen aus `factions.json`. Nennt ein Titel einen Antrag einer
+Fraktion, meldet `npm run validate:data` einen fehlenden Eintrag. Die Liste sagt
+nichts darüber, wie über den Antrag entschieden wurde.
+
 ## budget.json
 
 Haushaltszahlen der Stadt, erzeugt von `scripts/import-budget.mjs` aus den

@@ -18,6 +18,7 @@ Die Versionsnummern folgen [Semantic Versioning](https://semver.org/lang/de/).
 - 17 Tagesordnungen aus 2013: 16 vom Stadtrat, eine vom Ferienausschuss
 - Suche über alle eingepflegten Tagesordnungen nach Text, Gremium und Jahr, mit Links direkt zum Punkt; sie läuft nur im Browser
 - Schlagwörter für mehr als 400 Tagesordnungspunkte, einzeln anklickbar und als Filter in der Suche; dieses Projekt vergibt sie, nicht die Stadt
+- Anträge der Fraktionen: Tagesordnungspunkte nennen die Fraktion, wenn das Original einen Antrag von ihr erwähnt; als Filter in der Suche und per Link aus dem Sitzplan
 - Erkenntnisse zum Auslesen der Sitzungspakete mit Tipps für leichter nutzbare PDFs (`docs/pdf-findings.md`)
 - Tagesordnungen vergangener Sitzungen lassen sich nachtragen und einzeln aufrufen
 - Hinweis auf jeder Seite: Angaben ohne Gewähr und ohne Anspruch auf Vollständigkeit, freiwilliges Projekt

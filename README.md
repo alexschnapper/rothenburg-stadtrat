@@ -65,7 +65,7 @@ Mitgliederliste sagt nichts über den genauen Sitzplatz aus.
 
 - nächste Stadtratssitzung mit Countdown, täglich aus dem Kalender der Stadt
 - Tagesordnung mit Beschlussvorschlägen, Kosten und Sachverhalt zum Aufklappen
-- Suche über alle eingepflegten Tagesordnungen, einzugrenzen nach Schlagwort, Gremium und Jahr
+- Suche über alle eingepflegten Tagesordnungen, einzugrenzen nach Schlagwort, Fraktionsantrag, Gremium und Jahr
 
 Die Beschlussvorschläge stammen von der Verwaltung. Abstimmungsergebnisse zeigt
 die Seite noch nicht.
@@ -130,6 +130,7 @@ data/
 ├── officials.json          Stadtspitze, Verwaltung und Gäste
 ├── agendas/                Tagesordnungen je Sitzung, aus den Sitzungspaketen erzeugt
 ├── agenda-tags.json        Schlagwörter der Tagesordnungspunkte, von Hand vergeben
+├── faction-motions.json    Punkte mit Anträgen der Fraktionen, von Hand erfasst
 ├── past-meetings.json      Vergangene Sitzungen von Stadtrat und Ausschüssen aus dem Kalender der Stadt
 ├── budget.json             Haushaltszahlen, aus den Haushaltsplänen erzeugt
 ├── investments.json        Investitionen, aus den Haushaltsplänen erzeugt
@@ -225,6 +226,11 @@ dort besonders auf private Angaben achten.
 in `data/agenda-tags.json`. Die Liste steht in `scripts/tags.mjs`.
 `npm run validate:data` nennt Punkte ohne Schlagwort. Nach einem erneuten Import
 prüfen, ob die Nummern noch passen.
+
+**Fraktionsanträge:** Nennt der Titel oder die Vorlage ausdrücklich einen Antrag
+einer Fraktion, um den es in dem Punkt geht, kommt die Fraktion in
+`data/faction-motions.json`. Bitten, Personalvorschläge und Anträge einzelner
+Ratsmitglieder zählen nicht dazu.
 
 **Vergangene Sitzungen nachtragen:** Der Import funktioniert genauso, die Adresse
 kann dabei entfallen. Jede Sitzung bekommt eine eigene Datei. Ein erneuter Import
