@@ -17,11 +17,11 @@ Sitzplan, Sitzungen und Haushalt verständlich dargestellt.
 
 | Bereich | Inhalt |
 |---------|--------|
-| [Sitzplan](https://alexschnapper.github.io/rothenburg-stadtrat/) | Fraktionen mit Mitgliedern, Stadtspitze und Verwaltung im Sitzungssaal |
-| [Sitzungen](https://alexschnapper.github.io/rothenburg-stadtrat/#agenda) | nächste Stadtratssitzung mit Countdown, dazu eine lesbare Tagesordnung |
+| [Sitzplan](https://alexschnapper.github.io/rothenburg-stadtrat/sitzplan.html) | Fraktionen mit Mitgliedern, Stadtspitze und Verwaltung im Sitzungssaal |
+| [Sitzungen](https://alexschnapper.github.io/rothenburg-stadtrat/sitzungen.html) | nächste Stadtratssitzung mit Countdown, dazu eine lesbare Tagesordnung |
 | [Haushalt](https://alexschnapper.github.io/rothenburg-stadtrat/haushalt.html) | Entwurf 2027, Entwicklung von 2019 bis 2030, Investitionen und Einrichtungen |
 
-Die Demo auf GitHub Pages zeigt den aktuellen Stand von `main`.
+Einstieg ist die [Übersicht](https://alexschnapper.github.io/rothenburg-stadtrat/). Die Demo auf GitHub Pages zeigt den aktuellen Stand von `main`.
 
 ## Dokumentation
 
@@ -79,6 +79,7 @@ die Seite noch nicht.
 - Bedienung per Maus, Touch und Tastatur
 - Semantik für Screenreader, siehe
   [Barrierefreiheit](https://alexschnapper.github.io/rothenburg-stadtrat/barrierefreiheit.html)
+- gleiche Navigation auf allen Seiten, auch ohne JavaScript
 - automatisierte Tests für Desktop, Android und iPhone, siehe [Tests](#tests)
 
 ## Datenquellen
@@ -93,7 +94,7 @@ die Seite noch nicht.
 ## Projektstatus
 
 - **v0.5.0:** Sitzungstermine, Tagesordnung und Haushalt, aktuelle Version
-- **Als Nächstes:** gemeinsame Navigation und Übersichtsseite
+- **Als Nächstes:** Übersicht mit nächster Sitzung und Haushaltszahlen
   ([Issue 112](https://github.com/alexschnapper/rothenburg-stadtrat/issues/112)),
   feste Regeln für Gestaltung, Texte und Code
   ([Issue 110](https://github.com/alexschnapper/rothenburg-stadtrat/issues/110))
@@ -107,13 +108,16 @@ Weitere Ausbaustufen stehen in der [Roadmap](ROADMAP.md), alle Änderungen im
 ## Projektstruktur
 
 ```text
-index.html                  Startseite mit Terminen, Sitzplan und Tagesordnung
+index.html                  Übersicht
+sitzplan.html               Sitzplan mit SVG-Grundgerüst
+sitzungen.html              nächster Termin und Tagesordnung
 haushalt.html               Haushalt der Stadt in Zahlen und Diagrammen
 haushalt/                   Seiten je Haushaltsjahr, automatisch erzeugt
 barrierefreiheit.html       Informationen zur Barrierefreiheit
 assets/
 ├── css/                    seatmap.css (gemeinsam), budget.css (Haushalt)
-└── js/                     seatmap.js (Plan), meetings.js (Termine), agenda.js (Tagesordnung),
+└── js/                     site.js (gemeinsam), seatmap.js (Plan),
+                            sessions.js, meetings.js, agenda.js (Sitzungen),
                             budget-common.js, budget.js, budget-year.js (Haushalt)
 data/
 ├── room.json               Raumgeometrie und Fraktionsbereiche
@@ -159,6 +163,19 @@ Die Seite ist danach unter <http://localhost:8080> erreichbar. Ein lokaler
 Server ist nötig, weil die Daten per `fetch` geladen werden.
 
 Mehr dazu in [CONTRIBUTING.md](CONTRIBUTING.md).
+
+### Navigation und Fußzeile
+
+Kopf und Fußzeile aller Seiten erzeugt `scripts/site-layout.mjs`. Die Texte
+stehen in `data/ui-texts.json`, die Version in `package.json`. Nach Änderungen
+daran:
+
+```bash
+npm run generate:pages
+```
+
+Die Bereiche zwischen den Kommentaren „Kopf“ und „Fußzeile“ nicht von Hand
+ändern. Ein Unit-Test meldet veraltete Seiten.
 
 ### Sitzungstermine
 
@@ -207,7 +224,7 @@ Das Skript bricht ab, wenn eine Summe nicht zu den Einzelplänen passt. Es erzeu
 auch die Jahresseiten in `haushalt/` und die Jahresauswahl in `haushalt.html`.
 Diese Seiten nicht von Hand ändern, sondern die Vorlage in
 `scripts/generate-budget-pages.mjs` anpassen und danach
-`npm run generate:budget-pages` ausführen. Ein neues
+`npm run generate:pages` ausführen. Ein neues
 Haushaltsjahr oder der beschlossene Haushalt braucht zusätzlich angepasste Texte
 in `haushalt.html` und `assets/js/budget.js`.
 
@@ -252,6 +269,7 @@ npx playwright test tests/e2e/touch.spec.js
 | `eslint.config.mjs`, `.stylelintrc.json`, `.htmlhintrc` | Regeln für JavaScript, CSS und HTML |
 | `scripts/validate-data.mjs` | Pflichtfelder, eindeutige IDs und Verweise in den Daten |
 | `tests/unit/` | Daten, UI-Texte, Importe, erzeugte Seiten, lokaler Server und Buildinformationen |
+| `tests/e2e/navigation.spec.js` | Navigation, Sprunglink, Fußzeile und Bedienung ohne JavaScript |
 | `tests/e2e/seatmap.spec.js` | Auswahl, Tastatur, Layout in mehreren Breiten, Größe der Tippflächen |
 | `tests/e2e/meetings.spec.js` | nächste Sitzung, Countdown, Zeitumstellung und fehlende Termine |
 | `tests/e2e/agenda.spec.js` | Tagesordnung vor, am und nach dem Sitzungstag |
@@ -271,11 +289,11 @@ npx playwright test tests/e2e/touch.spec.js
 
 ## Einbindung per iFrame
 
-Eingebettet wird die ganze Startseite, also auch Termine und Tagesordnung.
+Eingebettet wird die Seite mit dem Sitzplan samt Navigation und Fußzeile.
 
 ```html
 <iframe
-  src="https://alexschnapper.github.io/rothenburg-stadtrat/"
+  src="https://alexschnapper.github.io/rothenburg-stadtrat/sitzplan.html"
   width="100%"
   height="900"
   loading="lazy"

@@ -31,8 +31,10 @@ ESLint knows the top-level names of the other classic scripts in `assets/js/`, s
 
 ## Architecture
 
-- `index.html` contains the static SVG scaffold (tables, central monitor, empty layers `#seatsLayer` and `#officialsLayer`) and the details panel.
-- `assets/js/seatmap.js` is a single classic script. `init()` fetches all data files plus `package.json` in parallel, then renders the layers. Selecting something updates two places: the details panel (`showDetailsPanel`) and the central SVG monitor (`show*InMonitor`).
+- `index.html` is a static overview. `sitzplan.html` (`seatmap.js`), `sitzungen.html` (`sessions.js`, `meetings.js`, `agenda.js`), and the budget pages each cover one section. `assets/js/site.js` loads first on every page: data loading, UI texts, and the build info in the footer.
+- The header with navigation and the footer are generated into every page by `scripts/site-layout.mjs`. Edit it (or `site`/`footer` in `ui-texts.json`), then run `npm run generate:pages`; a unit test fails if a page is stale. A new page needs the marker comments, an entry in `PAGES`, and the deploy workflow.
+- `sitzplan.html` contains the static SVG scaffold (tables, central monitor, empty layers `#seatsLayer` and `#officialsLayer`) and the details panel.
+- `assets/js/seatmap.js` is a single classic script. `init()` fetches all data files in parallel, then renders the layers. Selecting something updates two places: the details panel (`showDetailsPanel`) and the central SVG monitor (`show*InMonitor`).
 - At `max-width: 600px` the central monitor is hidden: the details panel holds all information, `#mobileSummary` shows a short text in the middle of the plan, and `setupResponsiveViewBox()` crops the empty margin. This breakpoint is duplicated in the JS `matchMedia` calls and in `assets/css/seatmap.css`; keep them in sync. The same applies to `max-width: 900px`, below which the panel sits under the plan and `revealDetails()` scrolls to it after pointer selections.
 - Interactive SVG groups are `role="button"` with `tabindex`, `aria-pressed`, `aria-controls`, and Enter/Space handling; Escape resets the selection. New interactive elements must follow this pattern, and their class must be added to `clearSelectedElements()`.
 
@@ -55,27 +57,27 @@ Data conventions: empty text is `""`, missing references are `null`, lists are a
 
 ### Meetings
 
-`scripts/update-meetings.mjs` turns the city's public iCal feed into the gitignored `data/meetings.json` (daily schedule and every deployment). `assets/js/meetings.js` renders the next meeting and is called from `init()`; without the file the section stays hidden. A failed scheduled fetch aborts the deployment so the published site stays; other runs reuse the published file. Do not scrape other ratsinfo pages: they reject automated requests. Preview locally with `npm run update:meetings`.
+`scripts/update-meetings.mjs` turns the city's public iCal feed into the gitignored `data/meetings.json` (daily schedule and every deployment). `assets/js/meetings.js` renders the next meeting on `sitzungen.html`; without the file a notice appears instead. A failed scheduled fetch aborts the deployment so the published site stays; other runs reuse the published file. Do not scrape other ratsinfo pages: they reject automated requests. Preview locally with `npm run update:meetings`.
 
 ### Agenda
 
-`data/agenda.json` is committed and holds one council meeting. Regenerate it with `npm run import:agenda -- <pdf> --source-url <url>` from the "Gesamtes Sitzungspaket" PDF the user downloads; never commit the PDF, and review the output for private data. `assets/js/agenda.js` renders it below the plan and calls it last, today, or next only if the meeting calendar (`previousCouncil` and `meetings` in `meetings.json`) confirms it; otherwise the heading just names the date. Texts are the original wording and proposals, not results.
+`data/agenda.json` is committed and holds one council meeting. Regenerate it with `npm run import:agenda -- <pdf> --source-url <url>` from the "Gesamtes Sitzungspaket" PDF the user downloads; never commit the PDF, and review the output for private data. `assets/js/agenda.js` renders it on `sitzungen.html` and calls it last, today, or next only if the meeting calendar (`previousCouncil` and `meetings` in `meetings.json`) confirms it; otherwise the heading just names the date. Texts are the original wording and proposals, not results.
 
 ### Budget
 
-`haushalt.html` (`assets/js/budget.js`) and `haushalt/<year>.html` (`assets/js/budget-year.js`) share `budget-common.js` and `assets/css/budget.css` and render `data/budget.json`, which `npm run import:budget -- <pdf>… --source-url <url>` generates from the PDFs the user downloads (pass every year without gaps; never commit the PDFs). Every total is checked against its ten areas. The year pages and the year list in `haushalt.html` are generated: edit the template in `scripts/generate-budget-pages.mjs`, then run `npm run generate:budget-pages`; a unit test fails if they are stale. The page's own texts live in the HTML and JS, not in `ui-texts.json`, and refer to the 2027 draft: review them when the year or status changes. The same import writes `data/investments.json` (parser: `scripts/budget-investments.mjs`). Project IDs are reused for different projects, so never join them across budgets; group 9328 is excluded because the city pays it to itself. It also writes `data/facilities.json` (parser: `scripts/budget-facilities.mjs`), whose selection follows the facility list in the 2027 preliminary report. Each chart is `aria-hidden` and needs a table with the same values.
+`haushalt.html` (`assets/js/budget.js`) and `haushalt/<year>.html` (`assets/js/budget-year.js`) share `budget-common.js` and `assets/css/budget.css` and render `data/budget.json`, which `npm run import:budget -- <pdf>… --source-url <url>` generates from the PDFs the user downloads (pass every year without gaps; never commit the PDFs). Every total is checked against its ten areas. The year pages and the year list in `haushalt.html` are generated: edit the template in `scripts/generate-budget-pages.mjs`, then run `npm run generate:pages`; a unit test fails if they are stale. The page's own texts live in the HTML and JS, not in `ui-texts.json`, and refer to the 2027 draft: review them when the year or status changes. The same import writes `data/investments.json` (parser: `scripts/budget-investments.mjs`). Project IDs are reused for different projects, so never join them across budgets; group 9328 is excluded because the city pays it to itself. It also writes `data/facilities.json` (parser: `scripts/budget-facilities.mjs`), whose selection follows the facility list in the 2027 preliminary report. Each chart is `aria-hidden` and needs a table with the same values.
 
 ### UI texts
 
-Static markup binds to `ui-texts.json` through `data-ui-text` / `data-ui-aria-label` attributes holding a dot path; JS uses `uiText("path", "fallback")`. The text in `index.html` is a fallback, so change both. Required keys are listed in `tests/unit/ui-texts.test.js`.
+Static markup binds to `ui-texts.json` through `data-ui-text` / `data-ui-aria-label` attributes holding a dot path; JS uses `uiText("path", "fallback")`. The text in the HTML is a fallback, so change both. `index.html` and the budget pages keep their own texts in the HTML. Required keys are listed in `tests/unit/ui-texts.test.js`.
 
 ### Version and build info
 
-`package.json` is the source of the release version. The footer fallback in `index.html` and the assertions in `tests/e2e/seatmap.spec.js` hardcode it too, so update them on a version bump.
+`package.json` is the source of the release version. On a version bump run `npm run generate:pages` for the footers and update the assertions in `tests/e2e/seatmap.spec.js` and `tests/e2e/navigation.spec.js`.
 
 `data/build-info.json` is gitignored and generated during deployment; without it the footer shows "Lokale Entwicklung". To preview locally: `npm run generate:build-info -- --build-number 42`. Delete it afterwards, since it makes the e2e test for the local footer fail.
 
-The deploy workflow (push to `main`) copies only `index.html`, `haushalt.html`, `barrierefreiheit.html`, `package.json`, `assets/`, `data/`, and `haushalt/`. Any new top-level runtime file must be added to `.github/workflows/deploy-pages.yml`.
+The deploy workflow (push to `main`) copies only `index.html`, `sitzplan.html`, `sitzungen.html`, `haushalt.html`, `barrierefreiheit.html`, `package.json`, `assets/`, `data/`, and `haushalt/`. Any new top-level runtime file must be added to `.github/workflows/deploy-pages.yml`.
 
 ## Contribution conventions
 

@@ -1,6 +1,6 @@
 /*
- * Nächste Sitzung mit Countdown. Nutzt uiText() aus seatmap.js und wird
- * dort nach dem Laden der Daten aufgerufen.
+ * Nächste Sitzung mit Countdown. Nutzt uiText() aus site.js und wird in
+ * sessions.js nach dem Laden der Daten aufgerufen.
  */
 const MEETING_TIME_ZONE = "Europe/Berlin";
 const MEETING_REFRESH_MS = 60 * 1000;
@@ -99,6 +99,7 @@ function renderMeetings({ updatedAt, meetings }, now = new Date()) {
   const { main, earlier } = selectMeetings(meetings, now);
 
   section.hidden = !main;
+  document.getElementById("meetingsEmpty").hidden = Boolean(main);
 
   if (!main) {
     return;

@@ -1,141 +1,4 @@
-let uiTexts = null;
-async function loadJson(path) {
-  const response = await fetch(path);
-
-  if (!response.ok) {
-    throw new Error(`${path} konnte nicht geladen werden.`);
-  }
-
-  return response.json();
-}
-
-async function loadOptionalJson(path) {
-  const response = await fetch(path);
-
-  if (response.status === 404) {
-    return null;
-  }
-
-  if (!response.ok) {
-    throw new Error(`${path} konnte nicht geladen werden.`);
-  }
-
-  return response.json();
-}
-
-function valueAtPath(source, path) {
-  return path
-    .split(".")
-    .reduce(
-      (current, segment) => current?.[segment],
-      source
-    );
-}
-
-function uiText(path, fallback = "") {
-  const value = valueAtPath(uiTexts, path);
-
-  return typeof value === "string" && value.trim()
-    ? value
-    : fallback;
-}
-
-function applyUiTexts(texts) {
-  document.title = uiText(
-    "page.documentTitle",
-    document.title
-  );
-
-  const description =
-    document.getElementById("pageDescription");
-
-  if (description) {
-    description.content = uiText(
-      "page.description",
-      description.content
-    );
-  }
-
-  document
-    .querySelectorAll("[data-ui-text]")
-    .forEach((element) => {
-      const path =
-        element.dataset.uiText;
-
-      const value =
-        valueAtPath(texts, path);
-
-      if (
-        typeof value === "string" &&
-        value.trim()
-      ) {
-        element.textContent = value;
-      }
-    });
-
-  document
-    .querySelectorAll("[data-ui-aria-label]")
-    .forEach((element) => {
-      const path =
-        element.dataset.uiAriaLabel;
-
-      const value =
-        valueAtPath(texts, path);
-
-      if (
-        typeof value === "string" &&
-        value.trim()
-      ) {
-        element.setAttribute(
-          "aria-label",
-          value
-        );
-      }
-    });
-}
-
-function applyProjectMetadata(metadata, buildInfo) {
-  const version = document.getElementById("appVersion");
-
-  const projectVersion =
-    typeof metadata.version === "string"
-      ? metadata.version.trim()
-      : "";
-
-  if (
-    version &&
-    projectVersion
-  ) {
-    version.textContent = `v${projectVersion}`;
-  }
-
-  const hasValidBuildInfo = Boolean(
-    buildInfo &&
-    buildInfo.version === projectVersion &&
-    /^\d+$/.test(buildInfo.buildNumber) &&
-    /^\d{2}\.\d{2}\.\d{4}$/.test(buildInfo.buildDate)
-  );
-
-  if (!hasValidBuildInfo) {
-    return;
-  }
-
-  document.getElementById(
-    "appBuildNumber"
-  ).textContent = buildInfo.buildNumber;
-
-  document.getElementById(
-    "appBuildDate"
-  ).textContent = buildInfo.buildDate;
-
-  document.getElementById(
-    "buildDetails"
-  ).hidden = false;
-
-  document.getElementById(
-    "localBuildHint"
-  ).hidden = true;
-}
+// Sitzplan. Nutzt die gemeinsamen Funktionen aus site.js.
 
 function svgEl(name, attrs = {}) {
   const element = document.createElementNS(
@@ -1415,34 +1278,17 @@ async function init() {
       councilMembers,
       officials,
       room,
-      loadedUiTexts,
-      projectMetadata,
-      buildInfo,
-      meetings,
-      agenda
+      loadedUiTexts
     ] = await Promise.all([
       loadJson("data/factions.json"),
       loadJson("data/people.json"),
       loadJson("data/council-members.json"),
       loadJson("data/officials.json"),
       loadJson("data/room.json"),
-      loadJson("data/ui-texts.json"),
-      loadJson("package.json"),
-      loadOptionalJson("data/build-info.json"),
-      // Fehlende Termine oder Tagesordnungen dürfen den Plan nicht verhindern.
-      ...["data/meetings.json", "data/agenda.json"].map((path) =>
-        loadOptionalJson(path).catch((error) => {
-          console.warn(error);
-          return null;
-        })
-      )
+      loadJson("data/ui-texts.json")
     ]);
 
-    uiTexts = loadedUiTexts;
-    applyUiTexts(uiTexts);
-    applyProjectMetadata(projectMetadata, buildInfo);
-    setupMeetings(meetings);
-    setupAgenda(agenda, meetings);
+    applyUiTexts(loadedUiTexts);
 
     const factions = withMembers(
       factionData,

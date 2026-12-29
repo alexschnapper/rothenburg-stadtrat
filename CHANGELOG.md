@@ -7,6 +7,12 @@ Die Versionsnummern folgen [Semantic Versioning](https://semver.org/lang/de/).
 
 ## [Unreleased]
 
+### Added
+
+- Übersicht als neue Startseite mit Einstieg in Sitzplan, Sitzungen und Haushalt
+- eigene Seite für Sitzungen mit nächstem Termin und Tagesordnung
+- gleiche Navigation und Fußzeile auf allen Seiten, dazu ein Sprunglink zum Inhalt
+
 ### Fixed
 
 - Meldungen bei Ladefehlern sagen Besuchern, was sie tun können, statt Hinweise für Entwickler zu zeigen
@@ -14,6 +20,7 @@ Die Versionsnummern folgen [Semantic Versioning](https://semver.org/lang/de/).
 
 ### Changed
 
+- der Sitzplan liegt jetzt unter `sitzplan.html`; Einbettungen per iFrame brauchen die neue Adresse
 - JavaScript und CSS werden bei jedem Pull Request automatisch geprüft (ESLint, Stylelint)
 - Projekt heißt jetzt `rothenburg-stadtrat`; die Website liegt unter `https://alexschnapper.github.io/rothenburg-stadtrat/`, die bisherige Adresse entfällt
 

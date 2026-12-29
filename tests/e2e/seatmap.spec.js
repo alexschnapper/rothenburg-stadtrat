@@ -1,7 +1,7 @@
 import { expect, test } from "@playwright/test";
 
 test("lädt die Sitzplanseite", async ({ page }) => {
-  await page.goto("/");
+  await page.goto("/sitzplan.html");
 
   await expect(
     page.getByRole("heading", {
@@ -13,7 +13,7 @@ test("lädt die Sitzplanseite", async ({ page }) => {
 test("enthält auch ohne Auswahl keine leeren Überschriften", async ({
   page
 }) => {
-  await page.goto("/");
+  await page.goto("/sitzplan.html");
   await expect(page.locator(".faction-area").first()).toBeVisible();
 
   const emptyHeadings = await page
@@ -30,7 +30,7 @@ test("enthält auch ohne Auswahl keine leeren Überschriften", async ({
 test("zeigt lokal Version und Entwicklungshinweis im Footer", async ({
   page
 }) => {
-  await page.goto("/");
+  await page.goto("/sitzplan.html");
 
   const footer = page.getByRole("contentinfo");
 
@@ -65,7 +65,7 @@ test("zeigt automatisch erzeugte Buildinformationen", async ({
     });
   });
 
-  await page.goto("/");
+  await page.goto("/sitzplan.html");
 
   const footer = page.getByRole("contentinfo");
 
@@ -85,7 +85,7 @@ test("zeigt automatisch erzeugte Buildinformationen", async ({
 });
 
 test("zeigt fünf Fraktionsbereiche", async ({ page }) => {
-  await page.goto("/");
+  await page.goto("/sitzplan.html");
 
   await expect(page.locator(".faction-area")).toHaveCount(5);
 });
@@ -93,7 +93,7 @@ test("zeigt fünf Fraktionsbereiche", async ({ page }) => {
 test("öffnet Fraktionsdetails nach Auswahl eines Bereichs", async ({
   page
 }) => {
-  await page.goto("/");
+  await page.goto("/sitzplan.html");
 
   const firstArea = page.locator(".faction-area").first();
 
@@ -110,7 +110,7 @@ test("öffnet Fraktionsdetails nach Auswahl eines Bereichs", async ({
 test("entfernt die sichtbare Fraktionsauswahl beim Reset", async ({
   page
 }) => {
-  await page.goto("/");
+  await page.goto("/sitzplan.html");
 
   const firstArea = page.locator(".faction-area").first();
   const selection = firstArea.locator(".faction-area-selection");
@@ -130,7 +130,7 @@ test("entfernt die sichtbare Fraktionsauswahl beim Reset", async ({
 test("verlinkt Fraktionsdetails mit dem Ratsinformationssystem", async ({
   page
 }) => {
-  await page.goto("/");
+  await page.goto("/sitzplan.html");
 
   await page.locator(".faction-area").first().click();
 
@@ -150,7 +150,7 @@ test("verlinkt Fraktionsdetails mit dem Ratsinformationssystem", async ({
 test("Fraktionsbereiche können mit der Tastatur ausgewählt werden", async ({
   page
 }) => {
-  await page.goto("/");
+  await page.goto("/sitzplan.html");
 
   const firstArea = page.locator(".faction-area").first();
 
@@ -163,7 +163,7 @@ test("Fraktionsbereiche können mit der Tastatur ausgewählt werden", async ({
 test("stellt Fraktionsbereiche als zugängliche Schaltflächen bereit", async ({
   page
 }) => {
-  await page.goto("/");
+  await page.goto("/sitzplan.html");
 
   await expect(page.locator("#seatmap")).toHaveAttribute(
     "role",
@@ -197,7 +197,7 @@ test("stellt Fraktionsbereiche als zugängliche Schaltflächen bereit", async ({
 test("durchläuft Fraktionsbereiche in konfigurierter Reihenfolge", async ({
   page
 }) => {
-  await page.goto("/");
+  await page.goto("/sitzplan.html");
 
   const areas = page.locator(".faction-area");
   await areas.first().focus();
@@ -212,7 +212,7 @@ test("durchläuft Fraktionsbereiche in konfigurierter Reihenfolge", async ({
 });
 
 test("wählt eine Fraktion mit der Leertaste aus", async ({ page }) => {
-  await page.goto("/");
+  await page.goto("/sitzplan.html");
 
   const area = page.locator(".faction-area").nth(1);
   await area.focus();
@@ -224,7 +224,7 @@ test("wählt eine Fraktion mit der Leertaste aus", async ({ page }) => {
 });
 
 test("setzt die Fraktionsauswahl mit Escape zurück", async ({ page }) => {
-  await page.goto("/");
+  await page.goto("/sitzplan.html");
 
   const area = page.locator(".faction-area").first();
   await area.focus();
@@ -240,7 +240,7 @@ test("setzt die Fraktionsauswahl mit Escape zurück", async ({ page }) => {
 test("kündigt Fraktionsdetails als zusammenhängende Aktualisierung an", async ({
   page
 }) => {
-  await page.goto("/");
+  await page.goto("/sitzplan.html");
 
   const panel = page.locator(".info-panel");
   await expect(panel).toHaveAttribute("aria-live", "polite");
@@ -269,7 +269,7 @@ test("behält mobil den Fokus außerhalb versteckter Monitorinhalte", async ({
     "Dieser Test ist nur für mobile Ansichten relevant."
   );
 
-  await page.goto("/");
+  await page.goto("/sitzplan.html");
 
   const area = page.locator(".faction-area").first();
   await area.focus();
@@ -282,7 +282,7 @@ test("behält mobil den Fokus außerhalb versteckter Monitorinhalte", async ({
 });
 
 test("verursacht keine horizontale Überbreite", async ({ page }) => {
-  await page.goto("/");
+  await page.goto("/sitzplan.html");
 
   const dimensions = await page.evaluate(() => ({
     viewportWidth: document.documentElement.clientWidth,
@@ -296,7 +296,7 @@ test("verursacht keine horizontale Überbreite", async ({ page }) => {
 
 test.describe("Monitor-Personendetails", () => {
   test("zeigt initial die Monitoransicht", async ({ page }) => {
-    await page.goto("/");
+    await page.goto("/sitzplan.html");
 
     const monitorDefault = page.locator("#monitorDefault");
     const monitorDetails = page.locator("#monitorPersonDetails");
@@ -316,7 +316,7 @@ test.describe("Monitor-Personendetails", () => {
       "Zentrale Personendetails werden mobil nicht verwendet."
     );
 
-    await page.goto("/");
+    await page.goto("/sitzplan.html");
 
     await expect(page.locator(".faction-area")).toHaveCount(5);
     await page.locator(".faction-area").first().click();
@@ -340,7 +340,7 @@ test.describe("Monitor-Personendetails", () => {
       "Zentrale Personendetails werden mobil nicht verwendet."
     );
 
-    await page.goto("/");
+    await page.goto("/sitzplan.html");
     await page.locator(".faction-area").first().click();
 
     await page
@@ -365,7 +365,7 @@ test.describe("Monitor-Personendetails", () => {
       "Dieser Test ist nur für mobile Ansichten relevant."
     );
 
-    await page.goto("/");
+    await page.goto("/sitzplan.html");
     await page.locator(".faction-area").first().click();
 
     await expect(page.locator("#personDetails")).toBeVisible();
@@ -378,7 +378,7 @@ test.describe("Monitor-Personendetails", () => {
 
 test.describe("Stadtspitze und Verwaltung", () => {
   test("zeigt neun konfigurierbare Plätze", async ({ page }) => {
-    await page.goto("/");
+    await page.goto("/sitzplan.html");
 
     await expect(
       page.locator("#officialsLayer .official")
@@ -386,7 +386,7 @@ test.describe("Stadtspitze und Verwaltung", () => {
   });
 
   test("zeigt die erwarteten Platztypen", async ({ page }) => {
-    await page.goto("/");
+    await page.goto("/sitzplan.html");
 
     await expect(
       page.locator("#officialsLayer .administration")
@@ -408,7 +408,7 @@ test.describe("Stadtspitze und Verwaltung", () => {
   test("öffnet Details nach Auswahl eines offiziellen Platzes", async ({
     page
   }) => {
-    await page.goto("/");
+    await page.goto("/sitzplan.html");
 
     const official = page.locator(
       "#officialsLayer .official"
@@ -437,7 +437,7 @@ test.describe("Stadtspitze und Verwaltung", () => {
   test("kann einen offiziellen Platz per Tastatur auswählen", async ({
     page
   }) => {
-    await page.goto("/");
+    await page.goto("/sitzplan.html");
 
     const official = page.locator(
       "#officialsLayer .official"
@@ -459,7 +459,7 @@ test.describe("Stadtspitze und Verwaltung", () => {
 test("zeigt einen zentralen Informationsbildschirm", async ({
   page
 }) => {
-  await page.goto("/");
+  await page.goto("/sitzplan.html");
 
   await expect(
     page.locator("#centralDisplayFrame")
@@ -483,7 +483,7 @@ test("behält den Displayrahmen nach Fraktionsauswahl", async ({
     "Die zentrale Detailanzeige wird mobil nicht verwendet."
   );
 
-  await page.goto("/");
+  await page.goto("/sitzplan.html");
 
   await page.locator(".faction-area").first().click();
 
@@ -508,7 +508,7 @@ test("zeigt den längsten Fraktionsnamen vollständig im Monitor", async ({
     "Die zentrale Detailanzeige wird mobil nicht verwendet."
   );
 
-  await page.goto("/");
+  await page.goto("/sitzplan.html");
 
   await page
     .getByRole("button", {
@@ -556,7 +556,7 @@ test("blendet den zentralen Monitor mobil vollständig aus", async ({
     "Dieser Test ist nur für mobile Ansichten relevant."
   );
 
-  await page.goto("/");
+  await page.goto("/sitzplan.html");
 
   await expect(page.locator("#centralDisplayFrame")).toBeHidden();
   await expect(page.locator("#monitorDefault")).toBeHidden();
@@ -577,7 +577,7 @@ test("setzt mobil den unteren Detailbereich zurück", async ({
     "Dieser Test ist nur für mobile Ansichten relevant."
   );
 
-  await page.goto("/");
+  await page.goto("/sitzplan.html");
 
   await page.locator(".faction-area").first().click();
 
@@ -600,7 +600,7 @@ test.describe("Informationshierarchie der Fraktionsdetails", () => {
 
   async function selectLongestFaction(page, viewport) {
     await page.setViewportSize(viewport);
-    await page.goto("/");
+    await page.goto("/sitzplan.html");
     await page
       .getByRole("button", { name: new RegExp(longestFaction.name) })
       .click();
@@ -718,7 +718,7 @@ test.describe("Informationshierarchie der Fraktionsdetails", () => {
 
 test.describe("Seite zur Barrierefreiheit", () => {
   test("ist per Tastatur über den Footer erreichbar", async ({ page }) => {
-    await page.goto("/");
+    await page.goto("/sitzplan.html");
 
     const link = page
       .getByRole("contentinfo")
@@ -733,8 +733,8 @@ test.describe("Seite zur Barrierefreiheit", () => {
     ).toBeVisible();
 
     await page
-      .getByRole("main")
-      .getByRole("link", { name: "Zurück zum Sitzplan" })
+      .getByRole("navigation")
+      .getByRole("link", { name: "Sitzplan" })
       .click();
     await expect(page.locator("#seatmap")).toBeVisible();
   });
@@ -761,7 +761,7 @@ test.describe("Seite zur Barrierefreiheit", () => {
     }) => {
       await page.setViewportSize({ width, height: 800 });
 
-      for (const path of ["/", "/barrierefreiheit.html"]) {
+      for (const path of ["/sitzplan.html", "/barrierefreiheit.html"]) {
         await page.goto(path);
 
         const overflow = await page.evaluate(
@@ -779,7 +779,7 @@ for (const selector of [".faction-area", ".official"]) {
   test(`zeigt den Fokusrahmen auch bei Auswahl: ${selector}`, async ({
     page
   }) => {
-    await page.goto("/");
+    await page.goto("/sitzplan.html");
 
     const element = page.locator(selector).first();
     const ring = element.locator(".focus-ring").first();
@@ -808,7 +808,7 @@ for (const { width, visible, hidden } of [
     page
   }) => {
     await page.setViewportSize({ width, height: 900 });
-    await page.goto("/");
+    await page.goto("/sitzplan.html");
     await page.locator(".faction-area").first().click();
 
     await expect(
@@ -839,7 +839,7 @@ test.describe("Mitgliederliste", () => {
   test("zeigt Mitglieder mit dem Fraktionsvorsitz zuerst", async ({
     page
   }) => {
-    await page.goto("/");
+    await page.goto("/sitzplan.html");
     await page
       .getByRole("button", { name: /Bündnis 90\/Die Grünen/ })
       .click();
@@ -854,7 +854,7 @@ test.describe("Mitgliederliste", () => {
   });
 
   test("passt für jede Fraktion zur Zahl im Plan", async ({ page }) => {
-    await page.goto("/");
+    await page.goto("/sitzplan.html");
 
     const areas = page.locator(".faction-area");
     await expect(areas).toHaveCount(5);
@@ -874,7 +874,7 @@ test.describe("Mitgliederliste", () => {
   test("ist bei Stadtspitze und Verwaltung ausgeblendet", async ({
     page
   }) => {
-    await page.goto("/");
+    await page.goto("/sitzplan.html");
     await page.locator(".faction-area").first().click();
     await expect(page.locator("#detailMembers")).toBeVisible();
 
@@ -886,7 +886,7 @@ test.describe("Mitgliederliste", () => {
 test("zeigt die Namen der Stadtspitze", async ({
   page
 }) => {
-  await page.goto("/");
+  await page.goto("/sitzplan.html");
 
   for (const { name, office } of [
     { name: "Christoph Rösch", office: "Oberbürgermeister" },
@@ -915,7 +915,7 @@ test.describe("Fraktionsknöpfe", () => {
   test("wählen dieselbe Fraktion wie der Bereich im Plan", async ({
     page
   }) => {
-    await page.goto("/");
+    await page.goto("/sitzplan.html");
 
     const button = factionButton(page, /^SPD/);
     const area = page.locator('.faction-area[data-faction-id="spd"]');
@@ -944,7 +944,7 @@ test.describe("Fraktionsknöpfe", () => {
   test("lassen sich mit der Tastatur bedienen und zurücksetzen", async ({
     page
   }) => {
-    await page.goto("/");
+    await page.goto("/sitzplan.html");
 
     const button = factionButton(page, /^UR/);
 
@@ -960,7 +960,7 @@ test.describe("Fraktionsknöpfe", () => {
   for (const width of [320, 390, 768, 1280]) {
     test(`sind bei ${width}px groß genug`, async ({ page }) => {
       await page.setViewportSize({ width, height: 800 });
-      await page.goto("/");
+      await page.goto("/sitzplan.html");
 
       const buttons = page.locator(".legend-button");
       await expect(buttons).toHaveCount(8);
@@ -990,7 +990,7 @@ test.describe("Fraktionsknöpfe", () => {
 test("Knöpfe der Stadtspitze wählen denselben Platz wie der Plan", async ({
   page
 }) => {
-  await page.goto("/");
+  await page.goto("/sitzplan.html");
 
   const buttons = page
     .getByRole("group", { name: "Stadtspitze auswählen" })
@@ -1023,7 +1023,7 @@ test.describe("Scrollen zu den Details", () => {
   const scrollY = (page) => page.evaluate(() => window.scrollY);
 
   test("zeigt den Namen nach Antippen eines Knopfs", async ({ page }) => {
-    await page.goto("/");
+    await page.goto("/sitzplan.html");
 
     await page.locator('.legend-button[data-faction-id="csu"]').click();
 
@@ -1032,7 +1032,7 @@ test.describe("Scrollen zu den Details", () => {
 
   test("zeigt auch die Mitgliederliste vollständig", async ({ page }) => {
     await page.setViewportSize({ width: 390, height: 844 });
-    await page.goto("/");
+    await page.goto("/sitzplan.html");
 
     await page.locator('.legend-button[data-faction-id="gruene"]').click();
 
@@ -1042,7 +1042,7 @@ test.describe("Scrollen zu den Details", () => {
   });
 
   test("zeigt den Namen nach Auswahl im Plan", async ({ page }) => {
-    await page.goto("/");
+    await page.goto("/sitzplan.html");
 
     await page.locator('.faction-area[data-faction-id="csu"]').click();
 
@@ -1052,7 +1052,7 @@ test.describe("Scrollen zu den Details", () => {
   test("lässt bei Tastaturbedienung den Fokus im Bild", async ({
     page
   }) => {
-    await page.goto("/");
+    await page.goto("/sitzplan.html");
 
     const button = page.locator('.legend-button[data-faction-id="csu"]');
 
@@ -1073,7 +1073,7 @@ test.describe("Scrollen zu den Details", () => {
     page
   }) => {
     await page.setViewportSize({ width: 600, height: 2400 });
-    await page.goto("/");
+    await page.goto("/sitzplan.html");
 
     await page.locator('.legend-button[data-faction-id="spd"]').click();
     await page.waitForTimeout(500);
@@ -1085,7 +1085,7 @@ test.describe("Scrollen zu den Details", () => {
     page
   }) => {
     await page.setViewportSize({ width: 1024, height: 768 });
-    await page.goto("/");
+    await page.goto("/sitzplan.html");
 
     const button = page.locator('.legend-button[data-faction-id="csu"]');
     await button.scrollIntoViewIfNeeded();
@@ -1107,7 +1107,7 @@ test.describe("Plan auf Smartphones", () => {
       page
     }) => {
       await page.setViewportSize({ width, height: 700 });
-      await page.goto("/");
+      await page.goto("/sitzplan.html");
 
       const officials = page.locator(".official-hit-area");
       const factions = page.locator(".faction-area-hit");
@@ -1147,7 +1147,7 @@ test.describe("Plan auf Smartphones", () => {
 
   test("zeigt die Auswahl groß in der Planmitte", async ({ page }) => {
     await page.setViewportSize({ width: 320, height: 568 });
-    await page.goto("/");
+    await page.goto("/sitzplan.html");
 
     const summary = page.locator("#mobileSummary");
     await expect(summary).toBeVisible();
@@ -1178,7 +1178,7 @@ test.describe("Plan auf Smartphones", () => {
 
   test("behält auf Desktop den vollständigen Plan", async ({ page }) => {
     await page.setViewportSize({ width: 1280, height: 800 });
-    await page.goto("/");
+    await page.goto("/sitzplan.html");
     await expect(page.locator(".faction-area")).toHaveCount(5);
 
     await expect(page.locator("#mobileSummary")).toBeHidden();
@@ -1199,7 +1199,7 @@ test.describe("Plan auf Smartphones", () => {
 test.describe("Zurück zur Auswahl", () => {
   test("führt zum ausgewählten Knopf", async ({ page }) => {
     await page.setViewportSize({ width: 320, height: 568 });
-    await page.goto("/");
+    await page.goto("/sitzplan.html");
 
     const button = page.locator('.legend-button[data-faction-id="csu"]');
     await button.click();
@@ -1214,7 +1214,7 @@ test.describe("Zurück zur Auswahl", () => {
 
   test("führt ohne passenden Knopf zum Platz im Plan", async ({ page }) => {
     await page.setViewportSize({ width: 320, height: 568 });
-    await page.goto("/");
+    await page.goto("/sitzplan.html");
 
     const seat = page.locator(".official.guest").first();
     await seat.click();
@@ -1226,7 +1226,7 @@ test.describe("Zurück zur Auswahl", () => {
 
   test("ist auf Desktop ausgeblendet", async ({ page }) => {
     await page.setViewportSize({ width: 1280, height: 800 });
-    await page.goto("/");
+    await page.goto("/sitzplan.html");
     await page.locator(".legend-button").first().click();
 
     await expect(page.locator("#personDetails")).toBeVisible();
@@ -1237,7 +1237,7 @@ test.describe("Zurück zur Auswahl", () => {
 test.describe("Kompakte Knöpfe der Stadtspitze", () => {
   test("stehen auf Smartphones in einer Reihe", async ({ page }) => {
     await page.setViewportSize({ width: 320, height: 568 });
-    await page.goto("/");
+    await page.goto("/sitzplan.html");
 
     const buttons = page.locator("#leadershipLegend .legend-button");
     await expect(buttons).toHaveCount(3);
@@ -1265,7 +1265,7 @@ test.describe("Kompakte Knöpfe der Stadtspitze", () => {
 
   test("zeigen auf Desktop Namen und Amt vollständig", async ({ page }) => {
     await page.setViewportSize({ width: 1280, height: 800 });
-    await page.goto("/");
+    await page.goto("/sitzplan.html");
 
     const button = page.locator("#leadershipLegend .legend-button").first();
 
@@ -1278,7 +1278,7 @@ test.describe("Kompakte Knöpfe der Stadtspitze", () => {
 });
 
 test("Beschriftungen passen in die Fraktionsflächen", async ({ page }) => {
-  await page.goto("/");
+  await page.goto("/sitzplan.html");
 
   const areas = page.locator(".faction-area");
   await expect(areas).toHaveCount(5);
@@ -1302,7 +1302,7 @@ for (const file of ["people.json", "ui-texts.json"]) {
     await page.route(`**/data/${file}`, (route) =>
       route.fulfill({ status: 500 })
     );
-    await page.goto("/");
+    await page.goto("/sitzplan.html");
 
     const alert = page.getByRole("alert");
     await expect(alert).toHaveText(

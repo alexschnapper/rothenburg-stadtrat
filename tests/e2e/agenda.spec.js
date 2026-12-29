@@ -50,7 +50,7 @@ async function open(
       }
     })
   );
-  await page.goto("/");
+  await page.goto("/sitzungen.html");
   await expect(page.locator("#agenda")).toBeVisible();
 }
 
@@ -116,13 +116,13 @@ test.describe("Tagesordnung", () => {
     await expect(page.locator("#agendaTitle")).toBeInViewport();
   });
 
-  test("fehlt ohne Daten, ohne den Plan zu stören", async ({ page }) => {
+  test("weist auf eine fehlende Tagesordnung hin", async ({ page }) => {
     await page.route("**/data/agenda.json", (route) =>
       route.fulfill({ status: 500 })
     );
-    await page.goto("/");
+    await page.goto("/sitzungen.html");
 
-    await expect(page.locator(".faction-area")).toHaveCount(5);
+    await expect(page.locator("#agendaEmpty")).toBeVisible();
     await expect(page.locator("#agenda")).toBeHidden();
     await expect(page.locator("#agendaLink")).toBeHidden();
   });

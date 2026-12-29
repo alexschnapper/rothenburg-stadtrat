@@ -10,11 +10,11 @@
 
   <meta
     name="description"
-    content="Informationen zur Barrierefreiheit des interaktiven Sitzplans"
+    content="Informationen zur Barrierefreiheit dieser Website"
   >
 
   <title>
-    Barrierefreiheit – Sitzplan Stadtrat Rothenburg ob der Tauber
+    Barrierefreiheit – Stadtrat Rothenburg verständlich
   </title>
 
   <link
@@ -28,21 +28,32 @@
   und das Datum am Ende mitaktualisieren.
 -->
 <body>
-  <main class="page-shell text-page">
-    <p>
-      <a href="index.html">Zurück zum Sitzplan</a>
-    </p>
+  <!-- Kopf: erzeugt von scripts/site-layout.mjs -->
+  <a class="skip-link" href="#inhalt">Zum Inhalt springen</a>
 
+  <header class="site-header">
+    <nav aria-label="Hauptnavigation">
+      <ul role="list">
+        <li><a href="index.html">Übersicht</a></li>
+        <li><a href="sitzplan.html">Sitzplan</a></li>
+        <li><a href="sitzungen.html">Sitzungen</a></li>
+        <li><a href="haushalt.html">Haushalt</a></li>
+      </ul>
+    </nav>
+  </header>
+  <!-- Ende Kopf -->
+
+  <main id="inhalt" class="page-shell text-page" tabindex="-1">
     <h1>Barrierefreiheit</h1>
 
     <p class="lead">
-      Der Sitzplan soll für möglichst viele Menschen nutzbar sein. Diese
-      Seite erklärt, wie du ihn bedienst, was schon funktioniert und wo es
+      Die Website soll für möglichst viele Menschen nutzbar sein. Diese
+      Seite erklärt, wie du sie bedienst, was schon funktioniert und wo es
       noch Barrieren gibt.
     </p>
 
     <p>
-      Der Sitzplan ist ein Testprojekt. Er wurde bisher nicht vollständig
+      Die Website ist ein Testprojekt. Sie wurde bisher nicht vollständig
       auf Barrierefreiheit geprüft, auch nicht rechtlich.
     </p>
 
@@ -51,10 +62,16 @@
     <ul>
       <li>
         <kbd>Tab</kbd> springt zum nächsten Element,
-        <kbd>Umschalt</kbd> + <kbd>Tab</kbd> zum vorherigen. Zuerst
-        kommt, wenn ein Termin angezeigt wird, der Link zur Tagesordnung. Auf
-        die Schaltfläche „Auswahl zurücksetzen“ folgen Stadtspitze, Verwaltung und
-        Gäste, dann die Fraktionen im Plan und die Knöpfe darunter.
+        <kbd>Umschalt</kbd> + <kbd>Tab</kbd> zum vorherigen.
+      </li>
+      <li>
+        Der erste Link auf jeder Seite heißt „Zum Inhalt springen“ und
+        überspringt die Navigation. Er wird sichtbar, sobald er den Fokus hat.
+      </li>
+      <li>
+        Im Sitzplan folgen auf die Schaltfläche „Auswahl zurücksetzen“
+        Stadtspitze, Verwaltung und Gäste, dann die Fraktionen im Plan und die
+        Knöpfe darunter.
       </li>
       <li>
         <kbd>Enter</kbd> oder die <kbd>Leertaste</kbd> wählt einen Platz oder
@@ -70,7 +87,12 @@
 
     <ul>
       <li>
-        Die Tagesordnung unter dem Plan ist echter Text und kein PDF. Punkte
+        Die Navigation ist auf allen Seiten gleich und nennt die aktuelle
+        Seite.
+      </li>
+      <li>
+        Die Tagesordnung auf der Seite
+        <a href="sitzungen.html">Sitzungen</a> ist echter Text und kein PDF. Punkte
         mit Vorlage lassen sich mit Enter oder Leertaste aufklappen.
       </li>
       <li>
@@ -186,16 +208,44 @@
     </p>
 
     <p>
-      Stand: <time datetime="2026-12-28">28. Dezember 2026</time>
+      Stand: <time datetime="2026-12-29">29. Dezember 2026</time>
     </p>
   </main>
 
+  <!-- Fußzeile: erzeugt von scripts/site-layout.mjs -->
   <footer class="site-footer">
-    <a href="index.html">Zurück zum Sitzplan</a>
+    <div>
+      <p>Unabhängiges Projekt, kein Angebot der Stadt</p>
+      <p class="build-information">
+        <span>Version</span>
+        <span id="appVersion">v0.5.0</span>
 
-    <a href="https://github.com/alexschnapper/rothenburg-stadtrat">
-      Projekt auf GitHub
-    </a>
+        <span id="buildDetails" hidden>
+          <span aria-hidden="true">·</span>
+          <span>Build</span>
+          <span id="appBuildNumber"></span>
+          <span aria-hidden="true">·</span>
+          <span>Stand</span>
+          <span id="appBuildDate"></span>
+        </span>
+
+        <span id="localBuildHint">
+          <span aria-hidden="true">·</span>
+          <span>Lokale Entwicklung</span>
+        </span>
+      </p>
+    </div>
+
+    <div class="footer-links">
+      <a href="barrierefreiheit.html" aria-current="page">Barrierefreiheit</a>
+      <a href="https://github.com/alexschnapper/rothenburg-stadtrat" target="_blank" rel="noopener noreferrer">Projekt auf GitHub</a>
+    </div>
   </footer>
+  <!-- Ende Fußzeile -->
+
+  <script
+    src="assets/js/site.js"
+    defer
+  ></script>
 </body>
 </html>
