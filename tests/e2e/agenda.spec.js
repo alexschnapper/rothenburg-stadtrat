@@ -24,7 +24,11 @@ const agenda = {
   ]
 };
 
-async function open(page, now = "2027-01-25T12:00:00Z") {
+async function open(
+  page,
+  now = "2027-01-25T12:00:00Z",
+  { councilDates = ["2027-01-28", "2027-02-18"], previousCouncil = null } = {}
+) {
   await page.clock.install({ time: new Date(now) });
   await page.route("**/data/agenda.json", (route) =>
     route.fulfill({ json: agenda })
@@ -33,7 +37,8 @@ async function open(page, now = "2027-01-25T12:00:00Z") {
     route.fulfill({
       json: {
         updatedAt: "2027-01-25T03:17:00Z",
-        meetings: ["2027-01-28", "2027-02-18"].map((date) => ({
+        previousCouncil,
+        meetings: councilDates.map((date) => ({
           id: date,
           type: "council",
           title: "Stadtrat",
@@ -66,6 +71,21 @@ test.describe("Tagesordnung", () => {
       await expect(page.locator(".agenda-today")).toHaveCount(
         isToday ? 1 : 0
       );
+    });
+  }
+
+  for (const [name, now, calendar, title] of [
+    ["einer älteren Sitzung", "2027-02-19T12:00:00Z", { councilDates: ["2027-02-25"], previousCouncil: "2027-02-18T18:00:00Z" }, "Tagesordnung vom 28.01.2027"],
+    ["der letzten Sitzung", "2027-01-30T12:00:00Z", { councilDates: ["2027-02-18"], previousCouncil: "2027-01-28T18:00:00Z" }, "Letzte Sitzung: Tagesordnung"],
+    ["der übernächsten Sitzung", "2027-01-10T12:00:00Z", { councilDates: ["2027-01-14", "2027-01-28"] }, "Tagesordnung vom 28.01.2027"],
+    ["einer abgesagten Sitzung", "2027-01-28T12:00:00Z", { councilDates: ["2027-02-18"] }, "Tagesordnung vom 28.01.2027"],
+    ["ohne Angaben im Kalender", "2027-01-30T12:00:00Z", { councilDates: [] }, "Tagesordnung vom 28.01.2027"]
+  ]) {
+    test(`überschreibt die Tagesordnung ${name} passend`, async ({ page }) => {
+      await open(page, now, calendar);
+
+      await expect(page.locator("#agendaTitle")).toHaveText(title);
+      await expect(page.locator(".agenda-today")).toHaveCount(0);
     });
   }
 

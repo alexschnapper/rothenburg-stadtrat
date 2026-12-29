@@ -92,7 +92,7 @@ export function createMeetings(calendar, now = new Date()) {
     ...unfolded.matchAll(/BEGIN:VEVENT\r?\n([\s\S]*?)END:VEVENT/g)
   ].map(([, block]) => parseEvent(block));
 
-  const meetings = events
+  const allMeetings = events
     .filter(
       (event) =>
         event.STATUS !== "CANCELLED" &&
@@ -110,14 +110,24 @@ export function createMeetings(calendar, now = new Date()) {
 
       return meeting;
     })
-    .filter((meeting) => meeting && new Date(meeting.end) > now)
+    .filter(Boolean)
     .sort((first, second) => first.start.localeCompare(second.start));
+  const isOver = ({ end }) => new Date(end) <= now;
+  const meetings = allMeetings.filter((meeting) => !isOver(meeting));
 
   if (meetings.length === 0) {
     throw new Error("Der Kalender enthält keine künftigen Sitzungen.");
   }
 
-  return { updatedAt: now.toISOString(), meetings };
+  return {
+    updatedAt: now.toISOString(),
+    // Damit die Seite weiß, welche Tagesordnung zur letzten Sitzung gehört.
+    previousCouncil:
+      allMeetings
+        .filter((meeting) => meeting.type === "council" && isOver(meeting))
+        .at(-1)?.start ?? null,
+    meetings
+  };
 }
 
 async function fetchOk(url) {

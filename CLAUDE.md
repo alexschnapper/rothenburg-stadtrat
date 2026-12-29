@@ -57,7 +57,7 @@ Data conventions: empty text is `""`, missing references are `null`, lists are a
 
 ### Agenda
 
-`data/agenda.json` is committed and holds one council meeting. Regenerate it with `npm run import:agenda -- <pdf> --source-url <url>` from the "Gesamtes Sitzungspaket" PDF the user downloads; never commit the PDF, and review the output for private data. `assets/js/agenda.js` renders it below the plan and labels it as past, today, or next by calendar day. Texts are the original wording and proposals, not results.
+`data/agenda.json` is committed and holds one council meeting. Regenerate it with `npm run import:agenda -- <pdf> --source-url <url>` from the "Gesamtes Sitzungspaket" PDF the user downloads; never commit the PDF, and review the output for private data. `assets/js/agenda.js` renders it below the plan and calls it last, today, or next only if the meeting calendar (`previousCouncil` and `meetings` in `meetings.json`) confirms it; otherwise the heading just names the date. Texts are the original wording and proposals, not results.
 
 ### Budget
 

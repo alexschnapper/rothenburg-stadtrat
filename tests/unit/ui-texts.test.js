@@ -62,6 +62,8 @@ describe("UI-Texte", () => {
       "agenda.pastTitle",
       "agenda.todayTitle",
       "agenda.nextTitle",
+      "agenda.datedTitle",
+      "agenda.datedLink",
       "agenda.pastLink",
       "agenda.nextLink",
       "agenda.pastNotice",
