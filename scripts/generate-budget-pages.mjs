@@ -364,11 +364,11 @@ export function createYearPage(budget, year) {
 
   <meta
     name="description"
-    content="Der Haushalt ${year} der Stadt Rothenburg ob der Tauber verständlich dargestellt"
+    content="Haushalt ${year} der Stadt Rothenburg ob der Tauber: Einnahmen, Ausgaben, Investitionen und Einrichtungen"
   >
 
   <title>
-    Haushalt ${year} – Stadtrat Rothenburg verständlich
+    Haushalt ${year} – Stadtrat Rothenburg
   </title>
 
   <link
