@@ -125,6 +125,13 @@
   margin: 0;
 }
 
+/* Namen wie "Georgengasse/Markt/Kirchplatz" brechen auf Smartphones um. */
+.place-details,
+.place-list,
+.place-projects {
+  overflow-wrap: anywhere;
+}
+
 .place-projects {
   margin: 4px 0 0;
   padding-left: 20px;
