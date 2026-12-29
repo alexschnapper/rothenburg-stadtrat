@@ -1431,10 +1431,6 @@ dl div[hidden] {
   font-weight: 750;
 }
 
-.archive-available {
-  font-weight: 750;
-}
-
 .archive-subject,
 .archive-missing {
   color: var(--muted);
@@ -1976,6 +1972,10 @@ code {
 
   .agenda-part {
     margin-left: 0;
+  }
+
+  .archive-item {
+    flex-direction: column;
   }
 
   /* So passen zwei Gremien nebeneinander. */
