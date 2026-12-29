@@ -124,7 +124,7 @@ function selectSite(site) {
 
   if (!site) {
     details.replaceChildren(
-      createElement("p", "", "Eine Nummer auswählen, um die Vorhaben zu sehen.")
+      createElement("p", "", "Wähle eine Nummer, um die Vorhaben zu sehen.")
     );
 
     return;
