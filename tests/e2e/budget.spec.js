@@ -492,6 +492,21 @@ test.describe("Seiten der Haushaltsjahre", () => {
     ).toBeVisible();
   });
 
+  test("führen über das Inhaltsverzeichnis zu den Abschnitten", async ({
+    page
+  }) => {
+    await openYear(page, 2027);
+
+    const contents = page.getByRole("navigation", { name: "Auf dieser Seite" });
+    await expect(contents.getByRole("link")).toHaveCount(11);
+    await contents.getByRole("link", { name: /^Wer zahlt mit/ }).click();
+    await expect(page.locator("#grantsTitle")).toBeInViewport();
+
+    // Auch ein direkter Link trifft, obwohl die Zahlen erst nachgeladen werden.
+    await page.goto("/haushalt.html#termsTitle");
+    await expect(page.locator("#termsTitle")).toBeInViewport();
+  });
+
   test("passen auf schmale Bildschirme", async ({ page }) => {
     await page.setViewportSize({ width: 320, height: 700 });
     await page.goto("/haushalt/2025.html");
@@ -501,9 +516,9 @@ test.describe("Seiten der Haushaltsjahre", () => {
       overflow:
         document.documentElement.scrollWidth -
         document.documentElement.clientWidth,
-      heights: [...document.querySelectorAll(".budget-years a")].map(
-        (element) => element.getBoundingClientRect().height
-      )
+      heights: [...document.querySelectorAll(
+        ".budget-years a, .budget-contents a"
+      )].map((element) => element.getBoundingClientRect().height)
     }));
 
     expect(overflow).toBeLessThanOrEqual(0);

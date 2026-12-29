@@ -45,6 +45,33 @@
   margin: 0 0 14px;
 }
 
+/* Inhaltsverzeichnis der Jahresseiten */
+
+.budget-contents {
+  padding-bottom: 14px;
+}
+
+.budget-contents h2 {
+  font-size: 1.125rem;
+}
+
+.budget-contents ul {
+  columns: 2 300px;
+  column-gap: 32px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.budget-contents li {
+  break-inside: avoid;
+}
+
+.budget-contents a {
+  display: block;
+  padding: 10px 0;
+}
+
 /* Hebt die Regeln für den Detailbereich des Sitzplans auf. */
 
 .budget-page dl > div {

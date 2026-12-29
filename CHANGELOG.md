@@ -9,6 +9,7 @@ Die Versionsnummern folgen [Semantic Versioning](https://semver.org/lang/de/).
 
 ### Added
 
+- Haushalt: Inhaltsverzeichnis „Auf dieser Seite“ auf den Jahresseiten
 - Haushalt: Kosten je Einwohner im Jahr und am Tag seit 2022, auf den Jahresseiten nach Aufgabenbereichen
 - Haushalt: geplante und tatsächliche Gewerbesteuer von 2020 bis 2025 mit Abweichung in Euro und Prozent
 - Haushalt 2027: Zuschüsse bis 2030 nach Geldgeber und je Vorhaben, neben den Ausgaben desselben Jahres
@@ -33,6 +34,7 @@ Die Versionsnummern folgen [Semantic Versioning](https://semver.org/lang/de/).
 
 ### Fixed
 
+- Haushalt: Links zu einem Abschnitt, zum Beispiel zu den Begriffen, springen auch beim ersten Laden an die richtige Stelle
 - Haushalt: Ergebnisse heißen nicht mehr „ausgegeben“, weil sie auch Geld enthalten können, das für später zurückgelegt ist
 - Dritter Bürgermeister Peter Wack zählt zur CSU-Fraktion, wie im Beschluss vom 12.05.2026; sie hat damit sieben Sitze
 - Listenpunkte in Sachverhalt, Kosten und Beschluss stehen in allen Tagesordnungen einzeln untereinander statt in einem Absatz

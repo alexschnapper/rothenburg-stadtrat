@@ -312,6 +312,29 @@ const projectChangesSection = (year) => `
       </section>
 `;
 
+// Inhaltsverzeichnis aus den Überschriften der Seite. „Überblick: Entwurf“
+// heißt dort nur „Überblick“.
+function insertContents(page, hiddenIds) {
+  const items = [...page.matchAll(/<h2 id="([^"]+)">(.+?)<\/h2>/g)]
+    .filter(([, id]) => !hiddenIds.includes(id))
+    .map(([, id, title]) => {
+      const label = title.replace(/: <span data-budget-kind><\/span>$/, "");
+      return `          <li><a href="#${id}">${label}</a></li>`;
+    });
+
+  return page.replace(
+    '<div id="budgetContent" hidden>\n',
+    (start) => `${start}      <nav class="budget-card budget-contents" aria-labelledby="contentsTitle">
+        <h2 id="contentsTitle">Auf dieser Seite</h2>
+        <ul role="list">
+${items.join("\n")}
+        </ul>
+      </nav>
+
+`
+  );
+}
+
 export function createYearPage(budget, year) {
   const years = budget.documents.map((document) => document.year);
   const document = budget.documents.find((entry) => entry.year === year);
@@ -326,7 +349,10 @@ export function createYearPage(budget, year) {
     .map(([value, label]) => `      <a href="${value}.html">${label}</a>`)
     .join("\n");
 
-  return `<!doctype html>
+  // Vor 2022 fehlen Einwohnerzahl, Rücklage und Schulden.
+  const hasYearEnd = budget.yearEnds.some((entry) => entry.year === year);
+
+  const page = `<!doctype html>
 <html lang="de">
 <head>
   <meta charset="utf-8">
@@ -458,10 +484,7 @@ ${yearList(years, year)}
         <ul id="budgetFinance" class="budget-areas" role="list"></ul>
       </section>
 
-${
-  // Vor 2022 fehlt die Einwohnerzahl.
-  budget.yearEnds.some((entry) => entry.year === year) ? perResidentSection : ""
-}
+${hasYearEnd ? perResidentSection : ""}
       <section class="budget-card" aria-labelledby="facilitiesTitle">
         <h2 id="facilitiesTitle">Was städtische Einrichtungen kosten: <span data-budget-kind></span></h2>
         <p>
@@ -547,6 +570,8 @@ ${isNewest ? changesScript : ""}${isNewest ? `  <script
 </body>
 </html>
 `;
+
+  return insertContents(page, hasYearEnd ? [] : ["yearEndTitle"]);
 }
 
 export function insertYearList(html, budget) {
