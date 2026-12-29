@@ -432,6 +432,7 @@ function renderBudgetYear(budget, investments, facilities) {
   if (year === budget.year) {
     renderKeyFigures(budget);
     renderOutlook(investments, year);
+    renderProjectChanges(investments, year);
   }
 }
 

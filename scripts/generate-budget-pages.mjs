@@ -192,6 +192,67 @@ const outlookSection = (year) => `
       </section>
 `;
 
+const changesScript = `  <script
+    src="../assets/js/budget-changes.js"
+    defer
+  ></script>
+`;
+
+// Füllt assets/js/budget-changes.js
+const projectChangesSection = (year) => `
+      <section class="budget-card" aria-labelledby="projectChangesTitle">
+        <h2 id="projectChangesTitle">Investitionen ${year}: bisher und jetzt geplant</h2>
+        <p>
+          Schon der Entwurf ${year - 1} enthielt eine Vorausschau für ${year}. Hier
+          steht sie neben dem Entwurf ${year}. Verglichen werden nur Vorhaben mit
+          gleicher Nummer und gleichem Namen. Gründe für Änderungen nennt diese
+          Übersicht nicht.
+        </p>
+
+        <table
+          class="budget-table budget-changes"
+          role="table"
+          aria-labelledby="projectChangesTitle"
+        >
+          <thead role="rowgroup">
+            <tr role="row">
+              <th scope="col" role="columnheader">Ausgaben für ${year}</th>
+              <th scope="col" role="columnheader">Entwurf ${year - 1}</th>
+              <th scope="col" role="columnheader">Entwurf ${year}</th>
+              <th scope="col" role="columnheader">Unterschied</th>
+            </tr>
+          </thead>
+          <tbody id="budgetChangeGroups" role="rowgroup"></tbody>
+        </table>
+
+        <h3>Die zehn größten Änderungen</h3>
+        <p>
+          Ein niedrigerer Betrag heißt nicht, dass ein Vorhaben günstiger wird:
+          Das Geld kann auch für andere Jahre geplant sein. Zu den Beträgen bis
+          ${year + 2} ein Vorhaben öffnen.
+        </p>
+        <ul class="budget-legend" role="list">
+          <li>
+            <span class="budget-swatch bar-forecast" aria-hidden="true"></span>
+            bisher: Entwurf ${year - 1}
+          </li>
+          <li>
+            <span class="budget-swatch bar-draft" aria-hidden="true"></span>
+            jetzt: Entwurf ${year}
+          </li>
+        </ul>
+        <ul id="budgetChanges" class="budget-areas" role="list"></ul>
+
+        <h3>Nicht vergleichbar</h3>
+        <p>
+          Diese Vorhaben stehen nur in einem der beiden Entwürfe oder tragen
+          unter derselben Nummer einen anderen Namen. Ob ein Vorhaben entfällt
+          oder an anderer Stelle weitergeführt wird, geht daraus nicht hervor.
+        </p>
+        <div id="budgetChangesUnmatched"></div>
+      </section>
+`;
+
 export function createYearPage(budget, year) {
   const years = budget.documents.map((document) => document.year);
   const document = budget.documents.find((entry) => entry.year === year);
@@ -383,7 +444,7 @@ ${
         <ul id="budgetInvestments" class="budget-areas" role="list"></ul>
         <p id="budgetInvestmentsRest"></p>
       </section>
-${isNewest ? outlookSection(year) : ""}
+${isNewest ? outlookSection(year) + projectChangesSection(year) : ""}
       <section class="budget-card" aria-labelledby="methodTitle">
         <h2 id="methodTitle">Quellen</h2>
         <ul class="budget-notes">
@@ -412,7 +473,7 @@ ${createFooter({ prefix: "../" })}
     src="../assets/js/budget-common.js"
     defer
   ></script>
-  <script
+${isNewest ? changesScript : ""}  <script
     src="../assets/js/budget-year.js"
     defer
   ></script>

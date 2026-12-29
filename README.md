@@ -79,6 +79,7 @@ fehlt er noch; die Seite weist dann darauf hin.
 - Kosten je Einwohner im Jahr und am Tag, geplante und tatsächliche Gewerbesteuer
 - eigene Seiten für die Jahre 2021 bis 2027 mit Entwurf, Plan und Ergebnis, soweit vorhanden
 - dort Aufgabenbereiche, Einrichtungen und größte Investitionen, jeweils mit Verlauf
+- Investitionen 2027 im Vergleich mit der früheren Planung
 
 ![Startseite zum Haushalt mit Karten für jedes Jahr und einem Liniendiagramm zur Entwicklung](docs/images/budget-overview.png)
 
@@ -129,7 +130,7 @@ assets/
 └── js/                     site.js (gemeinsam), overview.js (Übersicht), seatmap.js (Plan),
                             sessions.js, meetings.js, agenda.js, archive.js
                             (Sitzungen),
-                            budget-common.js, budget.js, budget-year.js (Haushalt)
+                            budget-common.js, budget.js, budget-year.js, budget-changes.js (Haushalt)
 data/
 ├── room.json               Raumgeometrie und Fraktionsbereiche
 ├── factions.json           Fraktionen
