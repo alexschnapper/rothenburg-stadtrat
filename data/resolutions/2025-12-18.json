@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "text": [
+        "Die Niederschrift der Sitzung des öffentlichen Teils vom 27.11.2025 wird genehmigt."
+      ],
+      "result": [
+        "Einstimmig"
+      ]
+    }
+  ],
+  "3": [
+    {
+      "text": [
+        "Der Stadtrat stimmt dem Ergebnis der Neukalkulation der Entwässerungsgebühren und der Kanalherstellungsbeiträge zu."
+      ],
+      "result": [
+        "Einstimmig"
+      ]
+    }
+  ],
+  "4": [
+    {
+      "text": [
+        "Der Stadtrat beschließt die beigefügte vierte Satzung zur Änderung der Beitrags- und Gebührensatzung vom 23.12.2013."
+      ],
+      "result": [
+        "Einstimmig"
+      ]
+    }
+  ]
+}

@@ -121,6 +121,71 @@ test.describe("Tagesordnung", () => {
     await expect(page.getByText("Finanzielle Auswirkungen")).toHaveCount(0);
   });
 
+  test.describe("mit Beschlusstexten", () => {
+    const openPast = async (page, votes) => {
+      await page.route("**/data/resolutions/index.json", (route) =>
+        route.fulfill({ json: ["2027-01-28"] })
+      );
+      await page.route("**/data/resolutions/2027-01-28.json", (route) =>
+        route.fulfill({ json: votes })
+      );
+      await open(page, "2027-02-01T12:00:00Z");
+    };
+
+    test("zeigt Wortlaut und Ergebnis", async ({ page }) => {
+      await openPast(page, {
+        1: [{ text: ["Die Niederschrift wird genehmigt."], result: ["Einstimmig"] }],
+        2: [{
+          text: ["Der Stadtrat stimmt mit Auflagen zu."],
+          result: ["20 Ja-Stimmen, 3 Gegenstimmen", "Abstimmung ohne Stadtrat Muster"]
+        }]
+      });
+
+      await expect(page.locator("#agendaNotice")).toContainText("Beschluss und Ergebnis");
+      const item = page.locator('[id="top-2"]');
+      const short = item.locator(".agenda-result");
+
+      await expect(short).toHaveText("Ergebnis: 20 Ja-Stimmen, 3 Gegenstimmen");
+      await item.locator("summary").click();
+      await expect(short).toBeHidden();
+      await expect(item.locator(".agenda-resolution")).toContainText("mit Auflagen");
+      await expect(item.locator(".agenda-vote")).toHaveText(
+        "Ergebnis: 20 Ja-Stimmen, 3 Gegenstimmen · Abstimmung ohne Stadtrat Muster"
+      );
+      // Der Vorschlag bleibt zum Vergleich stehen.
+      await expect(item.locator(".agenda-decision")).toContainText("Der Stadtrat stimmt zu.");
+
+      // Auch Punkte ohne Vorlage lassen sich aufklappen.
+      await page.locator('[id="top-1"] summary').click();
+      await expect(page.getByText("Die Niederschrift wird genehmigt.")).toBeVisible();
+
+      const { violations } = await new AxeBuilder({ page })
+        .include("#agenda")
+        .analyze();
+      expect(violations.map(({ id }) => id)).toEqual([]);
+    });
+
+    test("wiederholt einen unveränderten Vorschlag nicht", async ({ page }) => {
+      await openPast(page, {
+        2: [{ text: ["Der Stadtrat stimmt zu."], result: ["Einstimmig"] }]
+      });
+      await page.locator('[id="top-2"] summary').click();
+
+      await expect(page.getByText("unveränderten Vorschlag")).toBeVisible();
+      await expect(page.getByText("Der Stadtrat stimmt zu.")).toHaveCount(1);
+    });
+  });
+
+  test("nennt fehlende Ergebnisse nur nach der Sitzung", async ({ page }) => {
+    await open(page);
+    await expect(page.locator(".agenda-result-missing")).toHaveCount(0);
+
+    await page.clock.setFixedTime(new Date("2027-02-01T12:00:00Z"));
+    await page.goto("/sitzungen.html?sitzung=2027-01-28");
+    await page.locator("#agenda summary").click();
+    await expect(page.locator(".agenda-result-missing")).toBeVisible();
+  });
+
   test("ist aus dem Terminbereich erreichbar", async ({ page }) => {
     await open(page);
 

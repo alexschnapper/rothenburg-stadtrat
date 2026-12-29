@@ -1,0 +1,58 @@
+{
+  "meeting": {
+    "committee": "finanz",
+    "date": "2016-12-08",
+    "time": "19:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2016-12-01",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 20.10.2016",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Entwicklung der www.rothenburg.de anhand von statistischer Daten innerhalb eines Vier-Monats-Zeitraumes",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "3",
+      "title": "Gewährung von Zuschüssen an Sportvereine für den Kinder- und Jugendsport in landkreiseigenen Sportstätten im Jahr 2016",
+      "reference": "VL-372/2016",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Schul- und Sportverwaltung",
+        "background": [
+          "Für die Nutzung der Sporthallen des Landreises Ansbach verlangt dieser von den jeweiligen Vereinen eine entsprechende Nutzungsgebühr. Für den abgehaltenen Kinder- und Jugendsport in landkreiseigenen Sportstätten wurde bisher den örtlichen Vereinen von der Stadt Rothenburg o.d.T. ein Zuschuss gewährt. An Kosten sind angefallen:",
+          "Verein Gesamtkosten davon für Kinder- und Jugendsport",
+          "TSV 2000 Rothenburg e.V. 38.456,25 € 20.986,00 € Franken Knights e.V. 840,00 € 840,00 €",
+          "Es wird vorgeschlagen, die bisherige Regelung wieder anzuwenden und den o. g. Vereinen den Kostenanteil für den Kinder- und Jugendsport als Zuschuss zu gewähren."
+        ],
+        "costs": [
+          "Im Haushalt 2016 sind bei der Haushaltsstelle 0.5500.7093 Zuschüsse an Sportvereine i. H. v. insgesamt 44.184,00 € eingeplant. Die hierin vorgesehenen Mittel für den Kinder- und Jugendsport in den Sporthallen des Landkreises Ansbach sind ausreichend."
+        ],
+        "decision": [
+          "Für den Kinder- und Jugendsport in landkreiseigenen Sportstätten werden von der Stadt Rothenburg o.d.T. im Jahr 2016 als Zuschuss gewährt:",
+          "TSV 2000 Rothenburg o.d.T. e.V. 20.986,00 € Franken Knights e.V. 840,00 €"
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "5",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

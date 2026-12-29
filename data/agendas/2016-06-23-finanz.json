@@ -1,0 +1,84 @@
+{
+  "meeting": {
+    "committee": "finanz",
+    "date": "2016-06-23",
+    "time": "19:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2016-06-15",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 04.02.2016",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Bericht Jugendzentrum",
+      "reference": "MI-28/2016",
+      "proposal": {
+        "kind": "Mitteilungsvorlage",
+        "department": "Einwohnermeldeamt",
+        "background": [
+          "Mündlicher Vortrag von Herrn Michael Feidel"
+        ],
+        "costs": [],
+        "decision": []
+      }
+    },
+    {
+      "number": "3",
+      "title": "Vollzug der Sondernutzungssatzung; Gebühren für private Leitungen",
+      "reference": "BV-7/2016",
+      "proposal": {
+        "kind": "Beratungsvorlage",
+        "department": "Einwohnermeldeamt",
+        "background": [
+          "Die Verlegung von privaten Leitungen (Einspeiseleitungen u. ä.) in Grundstücken der Stadt Rothenburg ob der Tauber wurde in der letzten Stadtratssitzung (VL-171/2016) behandelt. Es wurde der Beschluss gefasst, dass für die generelle Pflicht der Beseitigung der Leitungen nach Wegfall des Benutzungsrechts eine Bankbürgschaft entfallen kann. Im Gegenzug wurde eine Erhöhung des Benutzungsentgeltes von bisher 5 Euro/lfd. m auf 7 Euro/lfd. m beschlossen.",
+          "Die Verlegung von privaten Leitungen (Einspeiseleitungen u. ä.) im öffentlichen Grund (Straßen und Wege) und die zu erhebenden Gebühren hierzu sind in der Sondernutzungssatzung und dem dazugehörigen Gebührenverzeichnis geregelt. In der Tarifstelle 13 ist die Gebühr auf 5 Euro/lfdm. festgesetzt. Um eine Gleichbehandlung zu erreichen, sollte ein Gebührenrahmen von 5 – 8 Euro/lfd. m erhoben werden. Beim höheren Gebührensatz kann dann die Bankbürgschaft bzw. die Sicherheitsleistung in Form eines Sparbuches mit Sperrvermerk zu Gunsten der Stadt Rothenburg ob der Tauber für die generelle Pflicht zur Beseitigung der Leitungen entfallen."
+        ],
+        "costs": [],
+        "decision": []
+      }
+    },
+    {
+      "number": "4",
+      "title": "Haushaltsüberschreitungen 2015",
+      "reference": "VL-106/2016",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Die vorläufigen Jahresrechnungen der Stadt und der Hospitalstiftung z.Hl. Geist weisen bei folgenden Ausgabehaushaltsstellen überplanmäßige Ausgaben aus, deren Genehmigungen in den Zuständigkeitsbereich des Hauptausschusses fallen:",
+          "Stadt:",
+          "Sammelnachweis 65 (Geschäftsausgaben) 24.286,89 €",
+          "0.2120.7130 Verwaltungsumlage an den Schulverband 23.426,25 €",
+          "Summe 47.713,14 €",
+          "Hosp.Stiftung:",
+          "0.8801.5420 Heizungskosten 24.409,72 €",
+          "Zur Begründung der einzelnen Überschreitungen wird auf die beiliegenden Anträge der Wirtschafter verwiesen."
+        ],
+        "costs": [
+          "Sämtliche Überschreitungen konnten durch Mehreinnahmen an anderer Stelle gedeckt werden."
+        ],
+        "decision": [
+          "Der Hauptausschuss genehmigt die überplanmäßigen Ausgaben des Haushaltsjahres 2015 bei den HhSt. Sammelnachweis 65 und 0.2120.7130 der Stadt und HhSt. 0.8801.5420 der Hospitalstiftung z.Hl. Geist nach Maßgabe der Vorschläge der Stadtkämmerei."
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "6",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

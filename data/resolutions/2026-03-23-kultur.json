@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "text": [
+        "Die Sitzungsniederschrift des öffentlichen Teils vom 01.12.25 wird genehmigt."
+      ],
+      "result": [
+        "Einstimmig"
+      ]
+    }
+  ],
+  "5": [
+    {
+      "text": [
+        "Der Kultur- und Tourismusausschuss stimmt der Vergaberichtlinie mit den dargestellten Zulassungskriterien für die gastronomische Versorgung der Veranstaltung „Kinder im Mittelalter“ zu."
+      ],
+      "result": [
+        "Einstimmig"
+      ]
+    }
+  ],
+  "6": [
+    {
+      "text": [
+        "Der Kultur- und Tourismusausschuss beschließt die Einrichtung einer Findungskommission mit den benannten Mitgliedern zuzüglich denjenigen aktuellen Nachtwächtern, die sich nicht selbst bewerben möchten und das vom RTS vorgeschlagene Verfahren."
+      ],
+      "result": [
+        "Einstimmig"
+      ]
+    }
+  ]
+}

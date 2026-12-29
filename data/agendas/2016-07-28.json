@@ -1,0 +1,520 @@
+{
+  "meeting": {
+    "committee": "council",
+    "date": "2016-07-28",
+    "time": "19:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2016-07-21",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 02.06.2016",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 30.06.2016",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "3",
+      "title": "Veranstaltung des Konzertes zum Neuen Jahr durch die Stadt",
+      "reference": "VL-123/2016 1. Ergänzung",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Rothenburg Tourismus Service",
+        "background": [
+          "Basierend auf der einstimmig beschlossenen Empfehlung durch den Kultur- und Tourismusausschuss vom 02.05.2016 wird die Übernahme der Finanzierung und Veranstaltung des Konzertes zum Neuen Jahr ab 2017 durch die Stadt und die entsprechende Erhöhung des Kulturbudgets beschlossen."
+        ],
+        "costs": [
+          "Jährlicher Ansatz von 7.500 € für das Konzert zum Neuen Jahr beim Kulturbudget unter Haushaltsstelle 0.3000.6320. Zugleich zukünftig Einbehalt des Zuschusses an das Kulturforum in Höhe von 3.000 €."
+        ],
+        "decision": [
+          "Der Stadtrat beschließt die Übernahme der Finanzierung und Veranstaltung des Konzertes zum Neuen Jahr ab 2017 durch die Stadt und die entsprechende Erhöhung des Kulturbudgets."
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Vollzug der Sondernutzungssatzung; Gebühren für private Leitungen im öffentlichen Grund",
+      "reference": "VL-217/2016",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Einwohnermeldeamt",
+        "background": [
+          "Die Verlegung von privaten Leitungen (Einspeiseleitungen u. ä.) in Grundstücken der Stadt Rothenburg ob der Tauber wurde in der Stadtratssitzung am 02.06.2016 (VL-171/2016) behandelt. Es wurde der Beschluss gefasst, dass für die generelle Pflicht der Beseitigung der Leitungen nach Wegfall des Benutzungsrechts eine Bankbürgschaft entfallen kann. Im Gegenzug wurde eine Erhöhung des Benutzungsentgeltes von bisher 5 Euro/lfd. m auf 7 Euro/lfd. m beschlossen.",
+          "Die Verlegung von privaten Leitungen (Einspeiseleitungen u. ä.) im öffentlichen Grund (Straßen und Wege) und die zu erhebenden Gebühren hierzu sind in der Sondernutzungssatzung und dem dazugehörigen Gebührenverzeichnis geregelt. In der Tarifstelle 13 ist die Gebühr auf 5 Euro/lfdm. festgesetzt. Um eine Gleichbehandlung zu erreichen, sollte ein Gebührenrahmen von 5 – 8 Euro/lfd. m erhoben werden. Beim höheren Gebührensatz kann dann die Bankbürgschaft bzw. die Sicherheitsleistung in Form eines Sparbuches mit Sperrvermerk zu Gunsten der Stadt Rothenburg ob der Tauber für die generelle Pflicht zur Beseitigung der Leitungen entfallen."
+        ],
+        "costs": [
+          "Geringe Mehreinnahmen"
+        ],
+        "decision": [
+          "Das beiliegende Sondernutzungsgebührenverzeichnis wird beschlossen."
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "title": "Halbjahresbericht 2016",
+      "reference": "MI-42/2016",
+      "proposal": {
+        "kind": "Mitteilungsvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Die Haushaltssatzung mit Haushaltsplan 2016 ist am 29.04.2016 in Kraft getreten. Neben den darin enthaltenen Planansätzen wurden außerdem Haushaltsreste aus dem Jahr 2015 und zum Teil aus den Vorjahren auf das Jahr 2016 übertragen, so dass sich das Gesamtvolumen an Ausgaben und Einnahmen erhöht.",
+          "A) Die Gesamtausgabeermächtigung setzt sich demnach wie folgt zusammen:",
+          "Ausgabenseite:",
+          "Verw.haushalt Verw.haushalt Verm.haushalt Verm.haushalt Planausgaben in € Reste in € Planausgaben in Reste in € €",
+          "[Tabelle im Original]",
+          "Einnahmenseite:",
+          "Verw.haushalt Verw.haushalt Verm.haushalt Verm.haushalt Planeinnahmen in € Reste in € Planeinnahmen in Reste in € €",
+          "[Tabelle im Original]",
+          "Der Einnahmeüberschuss des Verwaltungshaushaltes im ersten Halbjahr 2016 beträgt rd. 1.230.000 €. Im Vergleich mit dem ersten Halbjahr 2015 hat sich der Einnahmeüberschuss nochmals vermindert. Hier wirkt sich u.a. aus, dass das Gewerbesteueraufkommen abermals zurückgegangen ist (siehe unten B). Auf Grund der Erfahrungen der letzten Jahre besteht derzeit noch kein Anlass zur Sorge, dass der Haushaltsausgleich gefährdet sein könnte. Allerdings schlägt sich diese Entwicklung auch auf die Kassenliquidität nieder. (siehe unten G).",
+          "B) Entwicklung des Anordnungssoll bei den wichtigsten Einnahmequellen im Verwaltungshaushalt:",
+          "[Tabelle im Original]",
+          "C) Halbjahresergebnis der kostenrechnenden Einrichtungen (Ist-Zahlen):",
+          "[Tabelle im Original]",
+          "Anm: Sowohl beim Abwasser (ca. 870 Tsd. €) als auch beim Abfall (ca. 73 Tsd. €) fehlen auf der Ausgabenseite die Buchung der Kalk. Kosten. Der hier gezeigte Deckungsgrad zeigt daher ein schiefes Bild.",
+          "Auch die Halbjahresergebnisse der kostenrechnenden Einrichtungen bewegen sich in Etwa auf Vorjahresniveau.",
+          "D) Entwicklung der Ausgaben des Verwaltungsaushalts",
+          "[Tabelle im Original]",
+          "E) Stand der Investitionsmaßnahmen über 120.000 €:",
+          "Hochbaumaßnahme Grüner Markt 1/Rosmaringäßchen 2 (HhSt. 1.0689.9406)",
+          "Fertigstellung ist für Dezember 2016 vorgesehen. Die Maßnahme wurde in das Kommunale Investitionsprogramm aufgenommen. Gefördert wird die energetische Sanierung (Dach, Fassade, Fenster, Heizung usw.). Geschätzte Gesamtkosten 755.000 €; voraussichtlich Förderung 250.400 €. Zudem wird versucht, die Maßnahme in das Fassadenprogramm der Städtebauförderung zu bringen. Hierzu gab es erste positive Gespräche mit der Regierung.",
+          "FFW Anschaffung eines LF 20 (1.1300.9357)",
+          "Die Auslieferung des Fahrzeugs soll im Oktober erfolgen. Im ersten Halbjahr 2016 fielen Ausgaben für die Anschaffung einer Wärmbildkamera und eines Analogfunkgerätes in Höhe von 8.779,58 € an sowie für das Fahrgestell in Höhe von 82.502,70 €",
+          "Generalsanierung Grundschule (HhSt. 1.2100.9407)",
+          "Die Fertigstellung der Sanierung des Topplerschulgebäudes (Innenbereich) ist für Anfang September vorgesehen. Die restlichen Aussenarbeiten sollen bis Frühjahr 2017 erfolgen. Kostenstand heute 7.596.806 €.",
+          "Die Gesamtzuwendung aus FAG-Mitteln beträgt 3.055.000 €. Abgerufen wurden in 2015 € 1.448.000 € und in 2016 bisher 235.000 €.",
+          "Hochschulcampus im Luitpoldschulgebäude (HHSt. 1.3122.9400)",
+          "Die Planungen laufen; mit der Fertigstellung wird Ende 2017 gerechnet. In der Übergangszeit werden Räume des Reichsstadtgymnasiums durch die Hochschule genutzt. Geschätzte Kosten ca. 2.800.000 €.",
+          "Neugestaltung Spielplatz am Hornburgweg (1.4601.9554)",
+          "Der Spielplatz wurde im 1. Halbjahr gebaut und Anfang Juli offiziell eingeweiht. Kosten rd. 150.000 €. Aus Mitteln der StBauF wurden 87.000 € in Aussicht gestellt.",
+          "Neubau Kindertageseinrichtung (HhSt. 1.4641.9400) am Herterichweg",
+          "Der Kindergarten ist seit 2015 in Betrieb. Kosten Stand heute 2.554.527 €.",
+          "Innerörtliche Entlastungsstraße Planung (UA 6311)",
+          "Im Haushalt 2016 sind als Beteiligung der Gemeinde Neusitz 132.500 € geplant. Diese Einnahmen werden auf Grund der Entscheidung der Gemeinde Neusitz sich von dem gemeinsamen Projekt zu verabschieden nicht mehr eingehen (siehe VL 246/2016).",
+          "Heckenacker Mitte (HhSt. 1.6314.9510 u. 1.7015.9535/9536)",
+          "Die Baumaßnahme ist abgeschlossen und abgerechnet. Lediglich die Bepflanzung steht noch aus. Hier werden die noch zur Verfügung stehenden Mittel nicht vollständig ausgeschöpft werden.",
+          "Endausbau Dr.-Bühler-Straße / Wilhelm-Staudacher-Straße (HhSt. 1.6318.9510)",
+          "Die Maßnahme ist ebenfalls abgeschlossen und abgerechnet.",
+          "Umgestaltung Paradeisgasse (HhSt. 1.6329.9510 u. 1.7012.9535/.9536)",
+          "Die Maßnahme ist abgeschlossen. Die vorliegende Schlussrechnung muss noch geprüft werden. Hier stehen noch Ausgabemittel in Höhe von ca. 68.000 € zur Verfügung.",
+          "Neugestaltung Burggasse BA II und Heringsbronnengäßchen (HhSt. 1.6331.9511 u. 1.7037.9535/.9536)",
+          "Die Arbeiten werden derzeit durchgeführt. Evtl. entstehen Mehrkosten für die archäologische Baubegleitung, deren Höhe derzeit aber noch nicht absehbar ist. Die Fertigstellung ist für Ende 2017 geplant. Für die Maßnahme wurden Städtebaufördermittel in Höhe von voraussichtlich 258.000 € bewilligt bei Gesamtkosten von voraussichtlich 969.000 € (nur Straßenbau).",
+          "Haltestellenverlegung Topplerweg/Bensenstraße auf P 1 (HhSt. 1.6335.9511)",
+          "Mit der Maßnahme wurde noch nicht begonnen. Ein erstes Abstimmungsgespräch mit der Regierung von Mittelfranken wegen einer möglichen Förderung ist erfolgt. Die Planung und Ausschreibung soll bis etwa Ende 2016 erfolgen.",
+          "Sanierung Brücke Hohbach (HhSt. 1.6348.9510)",
+          "Die Maßnahme ist bis auf Restarbeiten abgeschlossen. Es stehen noch Restmittel in Höhe von rd. 41.000 € zur Verfügung.",
+          "Anschaffung einer Kompaktkehrmaschine (HhSt. 1.6751.9357)",
+          "Die Kompaktkehrmaschine wurde noch nicht angeschafft. Der Ansatz 2015 wurde übertragen. Derzeit wird die Ausschreibung vorbereitet.",
+          "Errichtung einer Photovoltaikanlage (HhSt. 1.7000.9636)",
+          "Mit der Maßnahme wurde noch nicht begonnen. Planung und Ausführung soll aber noch in 2016 erfolgen.",
+          "Neues Müllfahrzeug HhSt. 1.7201.9357)",
+          "Die Beschaffung ist noch nicht erfolgt, aber noch für 2016 vorgesehen. Derzeit wird die Ausschreibung vorbereitet.",
+          "Umbau ehem. Steinbruch zur Bauschuttdeponie (HhSt. 1.7201.9664)",
+          "Der Umbau Bossendorfer Steige wird noch ausgeschrieben. Die Fertigstellung der neuen Bauschuttdeponie im ehem. Steinbruch Soldner ist in ca. 8 Wochen geplant.",
+          "Breitbandausbau (HhSt. 1.7610.9680)",
+          "Der Förderbescheid wurde im März erlassen. Zu den Gesamtkosten von 828.532 € erhält die Stadt vom Freistaat Bayern 745.679 € (Fördersatz 90%).",
+          "Neubau Mehrzweckhalle (HhSt. 1.7620.9400 u.a.)",
+          "Die Fertigstellung der Halle selbst ist für Ende November geplant; die Fertigstellung der Außenanlagen für Ende 2016. Kosten Stand heute 7.180.754 € inkl. Aussenanlagen ohne Herstellungsbeiträge.",
+          "Wohnungsmodernisierungen (HhSt. 1.8801.9400)",
+          "Die Förderanträge zum Kommunalen Wohnungsbauförderprogramm wurden gestellt. Mit den Maßnahmen soll sofort nach Zustimmung zum vorzeitigen Maßnahmenbeginn begonnen werden.",
+          "F) Sonstiges:",
+          "Im ersten Halbjahr wurde eine Kreditrestschuld i.H.v. 545.000 € umgeschuldet und außerordentlich getilgt. Die außerplanmäßige Ausgabe hierfür wurde vom Stadtrat genehmigt.",
+          "Der Verkauf von Wohngrundstücken in den ausgewiesenen Baugebieten Heckenacker Nord, Heckenacker Mitte und Philosophenweg läuft nach wie vor zufriedenstellend. Bisher konnten im ersten Halbjahr 543.000 € erlöst werden (Ansatz 800.000 €). Die Rückzahlung des Darlehens von den StW in Höhe von 1.534.000 € wurde auf das zweite Halbjahr verschoben. Bei der Erhebung von Straßenausbaubeiträgen gab es im ersten Halbjahr Verzögerung, weil z.T. die Schlussrechnungen noch nicht vorlagen oder geprüft werden konnten. Die Abrechnungen sollen im zweiten Halbjahr erfolgen. Für den Verkauf von bebautem Grundbesitz sind im Haushalt 1.000.000 € eingeplant. Leider konnte keiner der vorgesehenen Verkäufe im ersten Halbjahr realisiert werden.",
+          "G) Kassenbestand",
+          "Im abgelaufenen Haushaltsjahr wurden rd. 4 Mio. € neue Kredite aufgenommen, die zusammen mit den laufenden Einnahmen im ersten Halbjahr die Kassenliquidität sicherstellten. Erstmals im Juli mussten Kassenkredite zur rechtzeitigen Leistung von Ausgaben in Anspruch genommen werden. Im Ferienausschuss wird über eine Kreditaufnahme i.H.v. 2 Mio. € für die Hospitalstiftung zu entscheiden sein. Weitere Kreditaufnahmen für die Stadt im zweiten Halbjahr werden folgen müssen."
+        ],
+        "costs": [
+          "Entfällt."
+        ],
+        "decision": []
+      }
+    },
+    {
+      "number": "6",
+      "title": "Jahresrechnungen 2015 der Hospitalstiftung z.Hl. Geist",
+      "reference": "VL-141/2016",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Jahresrechnung 2015 der Hospitalstiftung z.Hl. Geist",
+          "Vorbemerkungen:",
+          "Der Stadtrat hat die Haushaltspläne und die Haushaltssatzung der Hospitalstiftung z.Hl. Geist, der Allgemeinen Wohlfahrtsstiftung, der Allgemeinen Unterrichtsstiftung sowie der Dorndorff- und von Winterbachstiftung für das Jahr 2015 in der Sitzung am 26.02.2015 verabschiedet. Die rechtsaufsichtliche Stellungnahme erfolgte mit Schreiben des LRA Ansbach vom 18.03.2015. Die Haushaltssatzung wurde am 16.04.2015 ausgefertigt und im Mitteilungsblatt der Stadt Rothenburg Nr. 15 am 22.04.2015 bekannt gemacht.",
+          "Die Jahresrechnung 2015 der Hospitalstiftung z.Hl. Geist schließt wie folgt ab:",
+          "Haushaltsplan 2015 Rechnungsergebnis 2015 Verwaltungshaushalt 606.345 € 560.195,93 € Vermögenshaushalt 3.010.000 € 3.019.197,59 € Gesamthaushalt 3.616.345 € 3.579.393,52 €",
+          "Neben den Planansätzen standen im Verwaltungshaushalt noch Haushaltsausgabereste in Höhe von 58.383,79 € sowie im Vermögenshaushalt von 415.588,91 € zur Verfügung. Somit betrug die Gesamtausgabeermächtigung des Jahres 2015 im Verwaltungshaushalt 664.728,79 € und im Vermögenshaushalt 3.051.558,91 €.",
+          "A) Verwaltungshaushalt:",
+          "Während im Jahr 2014 der Verwaltungshaushalt noch durch eine Zuführung aus dem Vermögenshaushalt ausgeglichen werden musste, konnte im Jahr 2015 wiederum ein Überschuss in Höhe von 89.800,59 € erwirtschaftet werden. Besonders positiv hervorzuheben ist, dass die planmäßig veranschlagte Zuführung aus dem Vermögenshaushalt zum Ausgleich des Verwaltungshaushaltes (56.708 €) nicht in Anspruch genommen werden musste. Somit hat sich das rechnerische Ergebnis im Jahr 2015 ggü. dem planerischen Ergebnis deutlich verbessert.",
+          "Das Ergebnis des Verwaltungshaushalts setzt sich wie folgt zusammen:",
+          "Mindereinnahmen von effektiv EUR - 22.557,49 Ausgabeneinsparungen von EUR +178.065,87 effektiv ./. neue HAR EUR -59.000,00 + Abgänge auf HAR aus Vorjah- EUR +16.883,79 ren ./. Abgänge bei KER aus Vorjah- EUR -23.591,58 ren",
+          "Summe EUR 89.800,59",
+          "Erläuterungen:",
+          "Mehreinnahmen sind zu verzeichnen bei",
+          "0.8551.1710 Zuweisungen v. Land +23.463,48 €",
+          "0.8801.1411 Mieten aus Wohnungen + 2.514,18 €",
+          "0.8801.1554 Ersätze von Versicherungen + 7.395,65 €",
+          "0.8891.1451 Pachten Gut Schandhof +11.295,58 €",
+          "Sonstige HhSt. (unter 2.500 €) + 4.915,63 € + 49.584,52 € €",
+          "Einahmeausfälle sind zu verzeichnen bei",
+          "0.8551.1311 Holzverkauf - 9.735,56 €",
+          "0.9161.2800 Zuführung v. Verm.haushalt -56.708,00 €",
+          "Sonstige HhSt. (unter 2.500 €) - 5.698,45 € - 72.142,01 €",
+          "mithin Mindereinnahmen von effektiv - 22.557,49 €",
+          "Mehrausgaben sind zu verzeichnen bei",
+          "0.8551.4…. Personalausgaben Forst + 4.123,42 €",
+          "0.8801.5420 Heizkosten Spitalgasse 48 +24.409,72 €",
+          "0.8891.5000 Schandhof Gebäudeunterhalt + 3.907,09 €",
+          "Sonstige HhSt. (unter 2.500 €) + 1.781,61 € +34.221,84 €",
+          "Ausgabeneinsparungen sind zu verzeichnen bei",
+          "0.8551.5131 Unterhalt Forstwege - 6.475,31 €",
+          "0.8551.5170 Forstkulturen - 2.976,31 €",
+          "0.8551.6320 Holzrückungskosten -13.350,46 €",
+          "0.8801.5000 Bauunterhalt Wohnungen -38.861,99 €",
+          "0.8801.5010 Bauunterhalt hosp.Gebäude -69.312,20 €",
+          "0.8801.5200 Wohnungen Ausstattung - 5.217,35 €",
+          "0.8801.5440 Strom Gas - 7.330,18 €",
+          "0.9121.8050 Zinsen f. Darlehen -50.000,00 €",
+          "Sonstige HhSt. (unter 2.500 €) -18.763,91 € -212.287,71 €",
+          "mithin Minderausgaben von effektiv -178.065,87 €",
+          "Das Ergebnis des Verwaltungshaushaltes wurde -wie man sieht- maßgeblich von Ausgabeneinsparungen insbesondere im Bereich des Bauunterhaltes beeinflusst sowie den Einsparungen bei den Darlehenszinsen, da die Kreditaufnahme nochmals hinausgeschoben werden konnte.",
+          "B) Vermögenshaushalt:",
+          "Planansätze waren vorgesehen für Anschaffungen im Forst (6.195 €), Umbau Spitalgasse 48 (2.728.000 €) und Tilgungsleistungen (100.000 €). An Einnahmen waren eingeplant Zuschüsse für die Sanierung Spitalgasse 48 von zusammen 900.000 €, Grundstückserlösen 110.000 €, Darlehensaufnahme 2.000.000 €.",
+          "Ebenfalls geplant war eine Zuführung an den Verwaltungshaushalt in Höhe von 56.708 € sowie eine Zuführung an die allg. Rücklage in Höhe von 119.097 €. Diese fiel dank des Ergebnisses des Verwaltungshaushalts mit 304.464,15 € deutlich höher aus als geplant.",
+          "Das Ergebnis des Vermögenshaushaltes setzt sich wie folgt zusammen:",
+          "Mindereinnahmen EUR -2.980.603,00 Minderausgaben EUR +2.747.237,85 ./. neue HAR EUR -2.479.255,70 + neue HER EUR +2.900.000,00 + Abgänge auf HAR EUR +27.284,41 ./. Abgänge auf HER EUR 0,00",
+          "Summe EUR 214.663,56",
+          "Erläuterungen:",
+          "Mehreinnahmen sind zu verzeichnen bei",
+          "1.8807.3620 Inv.zuw.der Stadt + 29.397,00 € + 29.397,00 €",
+          "Einnahmeausfälle sind zu verzeichnen bei",
+          "1.8807.36 Inv.Zuschüsse Spitalgasse 48 -900.000,00 €",
+          "1.8811.3401 Grundstückserlöse - 70.000,00 €",
+          "1.8811.3510 Erlöse aus Beitragsrückerst. - 40.000,00 €",
+          "1.9121.3756 Kreditaufnahme -2.000.000,00 € -3.010.000,00 €",
+          "mithin Mindereinnahmen von effektiv -2.980.603,00 €",
+          "Mehrausgaben sind zu verzeichnen bei",
+          "1.8801.9401 Mod.v. Wohnungen + 10 483,75 € + 10.483,75 €",
+          "Ausgabeneinsparungen sind zu verzeichnen bei 1.8551.9350 Forst; Erw.v.bewegl. Sachen - 5.180,70 €",
+          "1.8551.9357 Forst; Beschaffung v. Fzg. - 211,00 €",
+          "1.8807.9400 Umbau Spitalgasse 48 -2.446.075,00 €",
+          "1.8807.9630 Spitalgasse 48 Betriebsanlagen - 28.000,00 €",
+          "1.8811.9328 Erschließungsbeiträge - 2.449,90 €",
+          "1.9121.9756 Tilgungsleistungen - 100.000,00 €",
+          "1.9101.9100 Zuf.an. Rücklage - 119.097,00 €",
+          "1.9161.9000 Zuf. an Verw.haushalt - 56.708,00 € -2.757.721,60 €",
+          "mithin Minderausgaben von effektiv -2.747.237,85 €",
+          "Die den Umbau Spitalgasse 48 betreffenden Mindereinnahmen bzw. Minderausgaben wurden vollständig als Haushaltsreste übertragen. Ebenso die im Haushaltsjahr 2015 nicht aufgenommene Kreditermächtigung. Somit resultiert das positive Ergebnis des Vermögenshaushaltes insbesondere auf der Zuführung vom Verwaltungshaushalt und der damit verbunden nicht notwendigen Zuführung an den Verwaltungshaushalt sowie den nicht kassenwirksam gewordenen Tilgungsleistungen.",
+          "C) Haushaltseinnahmereste",
+          "Vermögenshaushalt",
+          "HER übertragen aus Haushaltsjahr 2014 0,00 € ./. Anordnungen auf HER aus Vorjahren 0,00 € ./. Abgänge auf HER aus Vorjahren 0,00 € + neue HER zum Übertrag nach 2016 +2.900.000,00 €",
+          "D) Haushaltsausgabereste",
+          "1. Abwicklung der Haushaltsausgabereste aus Vorjahren:",
+          "a) im Verwaltungshaushalt",
+          "HAR übertragen aus Haushaltsjahr 2014 + 58.383,79 € ./. Anordnungen auf HAR aus 2014 - 41.500,00 € ./. Abgänge auf HAR aus 2014 - 16.883,79€ = Übertrag nach Haushaltsjahr 2016 0,00 €",
+          "b) im Vermögenshaushalt",
+          "HAR übertragen aus Haushaltsjahr 2014 + 43.000,00 € + HAR aus Vorjahren + 372.588,91 € ./. Anordnungen auf HAR - 356.407,61 € ./. Abgänge auf HAR - 27.284,41 €",
+          "= HAR aus Vorjahren, die 2016 noch zur Verfügung stehen + 31.896,89 €",
+          "2. Haushaltsausgabereste aus 2015 (Rechnungsjahr) zum Übertrag nach 2016 wurden",
+          "a) im Verwaltungshaushalt in Höhe von 59.000,00 € und",
+          "b) im Vermögenshaushalt in Höhe von 2.479.255,70 € gebildet.",
+          "E) Gesamthaushalt",
+          "Unter Berücksichtigung des Überschusses des Verwaltungshaushaltes und des Ergebnisses im Vermögenshaushalt weist das Ergebnis des Gesamthaushaltes ein Plus von 304.464,15 € aus, das der allgemeinen Rücklage zugeführt werden kann.",
+          "F) Haushaltsüberschreitungen",
+          "Alle über- oder außerplanmäßig angefallenen Ausgaben konnten durch entsprechende Ausgabeeinsparungen oder Mehreinnahmen gedeckt werden und sind genehmigt.",
+          "G) Kassen- und Haushaltsreste",
+          "Die Höhe der Kassen bzw. Haushaltsreste, die in das Jahr 2016 übertragen werden, sind der beiliegenden Auswertung der AKDB zu entnehmen.",
+          "H) Unerledigte Verwahr- und Vorschussgelder",
+          "Unerledigte Vorschussgelder liegen in Höhe 3,83 € aus Vorvorjahren noch vor. Die Abwicklung soll 2016 erfolgen. Der Stand der unerledigten Verwahrgelder beträgt 785.918,61 €. Darin enthalten die allg. Rücklage zum Stand 31.12.2015 mit 758.963,46 €.",
+          "I) Schulden",
+          "Die Hospitalstiftung z.Hl. Geist ist zum Stand 31.12.2015 schuldenfrei. Die im Haushalt 2015 veranschlagte Kreditaufnahme für den Umbau Spitalgasse 48 wurde nicht aufgenommen, jedoch als Haushaltseinnahmerest zur Aufnahme im Jahr 2016 übertragen.",
+          "J) Allgemeine Rücklage",
+          "Der Bestand der allgemeinen Rücklage zum 01.01.2015 betrug 454.499,31 €. Planmäßig war eine Zuführung in Höhe von 119.097 € vorgesehen. Zugeführt werden konnten tatsächlich 304.464,15 €. Der Bestand der allgemeinen Rücklage zum 31.12.2015 beträgt somit 758.963,46 €.",
+          "K) Kassenlage",
+          "Die Kassenlage der Hospitalstiftung war ganzjährig gesichert. Nicht benötigte Gelder wurden - soweit möglich- zinsgünstig angelegt. Kassenkredite mussten nicht in Anspruch genommen werden.",
+          "L) Sonstige rechtsfähige Stiftungen",
+          "Allgemeine Unterrichtsstiftung: siehe gesonderte Vorlage",
+          "Dorndorff- und von Winterbachstiftung: siehe gesonderte Vorlage",
+          "Allgemeine Wohlfahrtsstiftung: siehe gesonderte Vorlage",
+          "Hinweis:",
+          "In den überörtlichen Prüfungsberichten des Bayer. Kommunalen Prüfungsverbandes für die Jahre 2004 bis 2008 und 2009 bis 2012 wurde –wie bei allen anderen von der Stadt verwalteten Stiftungen- festgestellt, dass der Erhalt des Grundstockvermögens wegen einer fehlenden Differenzierung bei der allg. Rücklage (Grundstockvermögen, freie Rücklage, Verwendungsrücklage, ggf. Instandhaltungsrücklage) nicht möglich ist. Bei der Hospitalstiftung kommt erschwerend hinzu, dass sie einen umfangreichen Gebäude-, Grundstücks- und Waldbestand besitzt. Dieser ist erst zu bewerten, bevor Abschreibungen über einen Anlagennachweis ermittelt werden können. Bislang erfolgte eine (externe) Bewertung nur für den Waldbesitz."
+        ],
+        "costs": [
+          "Entfällt."
+        ],
+        "decision": [
+          "Das Ergebnis der Jahresrechnung 2015 der Hospitalstiftung z.Hl. Geist Rothenburg o.d.T. wird zur Kenntnis genommen. Die Jahresrechnung 2015 wird dem Rechnungsprüfungsamt der Stadt zur örtlichen Prüfung zugeleitet (Art. 103 Abs. 1 GO)."
+        ]
+      }
+    },
+    {
+      "number": "7",
+      "title": "Förderung der Denkmalpflege; Änderung der Förderrichtlinie der Stadt",
+      "reference": "VL-200/2016",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Die Richtlinie für die Förderung der Denkmalpflege durch die Stadt Rothenburg wurde letztmals mit Beschluss des Ferienausschusses vom 23.08.2005 geändert. Der Landkreis Ansbach hat seine Richtlinie für die Gewährung von Kreiszuschüssen zur Förderung der Denkmalpflege zum 01.01.2015 und nochmals zum 01.03.2016 geändert bzw. ergänzt.",
+          "Es wird vorgeschlagen, die städt. Richtlinien entsprechend anzupassen. Die Änderungen sind im beiliegenden Entwurf rot hervorgehoben.",
+          "Eine Förderung des Landkreises Ansbach erfolgt erst ab einem denkmalpflegerischen Mehraufwand in Höhe von 15.000 €. Für die städt. Richtlinie schlägt die Verwaltung vor, den bisherigen Betrag von 10.000 € zu belassen."
+        ],
+        "costs": [
+          "Entfällt."
+        ],
+        "decision": [
+          "Der beigefügten Richtlinie zur Förderung der Denkmalpflege durch die Stadt Rothenburg ob der Tauber wird zugestimmt."
+        ]
+      }
+    },
+    {
+      "number": "8",
+      "title": "BayKiBiG; Freiwillige Förderung von unter 3 jährigen Kindergartenkindern in den Kindergartenjahren 2016/2017 und 2017/2018",
+      "reference": "VL-231/2016",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Nach dem Förderrecht erhalten Kinder unter 3 Jahren, die nicht in einer Krippe untergebracht sind, den Förderfaktor 2,0 bis zu Erreichen des dritten Lebensjahres. Danach werden sie förderrechtlich zu sog. Regelkindern (Förderfaktor 1,0).",
+          "Wie in den vergangenen Jahren beantragen die Evang.-Luth. Kirchengemeinde St. Jakob, der Kindergarten Rappelkiste sowie die AWO Bezirksverband Ober- und Mittelfranken für diese Kinder den Förderfaktor 2,0 analog der Krippenförderung bis zum Ende des Kindergartenjahres beibehalten zu können. Dies stellt eine freiwillige Leistung der Stadt Rothenburg dar und ist vom zuständigen Gremium zu beschließen.",
+          "In der Vergangenheit hat der Hauptausschuss bzw. Stadtrat den Anträge jeweils zugestimmt."
+        ],
+        "costs": [
+          "Der auf die Stadt entfallende Mehraufwand beträgt für die Förderjahre 2016/2017 bis 2017/2018 rd. 112.000 EUR."
+        ],
+        "decision": [
+          "Der Stadtrat stimmt der Verlängerung der Förderung von Kindern unter 3 Jahren, die nicht in einer Krippe untergebracht sind, über die Vollendung des dritten Lebensjahres hinaus bis zum Ende des jeweiligen Kindergartenjahres mit dem Gewichtungsfaktor 2,0 um weitere zwei Jahre, bis zum Ende des Kindergartenjahres 2017/2018 zu."
+        ]
+      }
+    },
+    {
+      "number": "9",
+      "title": "Bauleitplanung - Aufstellung des Bebauungsplans XXVII - Südosttangente; 1. Behandlung der Ergebnisse der Beteiligung der Öffentlichkeit, sowie der Behörden und sonstigen Träger öffentlicher Belange und der Nachbargemeinden 2. Satzungsbeschluss",
+      "reference": "VL-243/2016",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Für das Bebauungsplanverfahren wurde im Zeitraum vom 14.06.2016 bis zum 20.07.2016 die Beteiligung der betroffenen Behörden und sonstigen Träger öffentlicher Belange, sowie die öffentliche Auslegung durchgeführt. Es wurden keine wesentlichen neuen Einwendungen, Anregungen oder Hinweise vorgebracht. Lediglich einige redaktionelle Änderungen wurden in die Entwürfe eingearbeitet. Die detaillierten Ergebnisse der Beteiligungen können zusammen mit den Vorschlägen des Stadtbauamtes, wie diese im Rahmen der Abwägung gewertet werden können, der beiliegenden Verwaltungsvorlage „Abwägung Stellungnahmen TöB und Öffentlichkeit“ vom 20.07.2016 entnommen werden.",
+          "Hinsichtlich der in der Sitzung am 02.06.2016 (VL 186/2016) getroffenen Abwägungsentscheidungen haben sich keine wesentlichen Gesichtspunkte geändert. Deswegen wird inhaltlich an den Ergebnissen festgehalten. Die damalige Abwägungstabelle (Verwaltungsvorlage vom 25.05.2016) ist auch Bestandteil dieser Abwägung. Die sich daraus ergebenden Änderungen wurden bereits in die Planentwürfe vom 01.06.2016 eingearbeitet. Die sich jetzt noch ergebenden Änderungen werden in die Planunterlagen eingearbeitet und dem Stadtrat bis zur Sitzung (voraussichtlicher Planungsstand 25.07.2016) vorgelegt.",
+          "Somit kann jetzt der Bebauungsplan XXVII – Südosttangente mit Begründung auf Grundlage der Entwürfe vom 25.07.2016 als Satzung beschlossen und durch öffentliche Bekanntmachung dieses Beschlusses in Kraft gesetzt werden."
+        ],
+        "costs": [],
+        "decision": [
+          "1. Die im Rahmen der öffentlichen Auslegung und der Beteiligung der betroffenen Behörden und sonstigen Träger öffentlicher Belange eingegangene Einwendungen, Bedenken, Anregungen und sonstigen Stellungnahmen werden im Sinne der Abwägungsvorschläge des Stadtbauamtes (siehe beiliegende Aufstellungen „Abwägung Stellungnahmen TöB und Öffentlichkeit vom 20.07.2016, sowie inhaltlich auch vom 25.05.2016) gewertet und dementsprechend berücksichtigt oder unberücksichtigt gelassen. Der Stadtrat kommt unter Berücksichtigung aller planungsrelevanten Umstände somit zu dem Ergebnis, dass die bei den öffentlichen Auslegungen und den Beteiligungen der Behörden und sonstigen Träger öffentlicher Belange eingegangenen Einwendungen, Bedenken, Anregungen und sonstigen Stellungnahmen hinreichend gewürdigt, sowie gegenseitig und untereinander gerecht abgewogen sind. Die schutzwürdigen Interessen der Betroffenen wurden in einen gerechten Ausgleich und in ein ausgewogenes Verhältnis zu den Allgemeininteressen gebracht.",
+          "2. Der „Bebauungsplan XXVII – Südosttangente“ wird mit Begründung unter Berücksichtigung des Abwägungsergebnisses (siehe Punkt 1) in der Planfassung vom 25.07.2016 gemäß § 10 Abs. 1 BauGB als Satzung beschlossen. Er ist durch den Oberbürgermeister auszufertigen und in Kraft zu setzen."
+        ]
+      }
+    },
+    {
+      "number": "10",
+      "title": "Bauleitplanung der Gemeinde Neusitz, Bebauungsplan Nr. 11 - Gewerbegebiet West; Erneute Stellungnahme der Stadt Rothenburg ob der Tauber im Aufstellungsverfahren",
+      "reference": "VL-244/2016",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Die Gemeinde Neusitz führt derzeit die Beteiligungsverfahren zur Aufstellung des Bebauungsplans durch. Zur frühzeitigen Beteiligung siehe VL-314/2015.",
+          "Die Anregung, die Höhe von Werbeanlagen auf 15 m zu begrenzen, hat die Gemeinde Neusitz dankenswerter Weise aufgegriffen. Allerdings wird der Begriff „maximale Masthöhe“ verwendet, was Interpretationsspielraum lässt. Hier sollte zur Klarstellung auf die Gesamthöhe abgestellt werden. Im Übrigen sind insbesondere die Festsetzungen zur zulässigen Art der baulichen Nutzung unverändert geblieben. Unabhängig vom Aufstellungsverfahren hat der Gemeinderat Neusitz beschlossen, sich nicht an den Kosten zum Bau der Südosttangente zu beteiligen.",
+          "Daraus ergibt sich nach Ansicht der Verwaltung folgende Stellungnahme:",
+          "„Wegen des Abstimmungsgebots und zur Sicherung der Angebotsqualität in den benachbarten Gewerbegebieten ist die Stadt Rothenburg ob der Tauber nach wie vor der Meinung, dass die zulässige Art der baulichen Nutzung weiter beschränkt werden sollte. Auf unsere Stellungnahme vom 30.10.2015 wird insoweit verwiesen.",
+          "Der Wunsch nach einer Begrenzung der zulässigen Höhe von Werbeanlagen wurde von der Gemeinde Neusitz dankenswerter Weise aufgenommen. Hier sollte jedoch zur Klarstellung auf die Gesamthöhe statt auf die Masthöhe abgestellt werden, weil dieser Begriff Auslegungsspielraum lässt.",
+          "Zudem weisen wir darauf hin, dass ein Anschluss des Gewerbegebiets der Gemeinde Neusitz über eine Erschließungsstraße an die geplante Südosttangente der Stadt nur bei einer angemessenen Beteiligung an den Baukosten dieser Straßen inklusive Umgriff möglich ist.“"
+        ],
+        "costs": [],
+        "decision": [
+          "Die Stadt Rothenburg gibt die o.a. Stellungnahme als Einwendungen im Rahmen der Beteiligung der betroffenen Behörden und der Nachbargemeinden nach § 4 Abs. 2 BauGB ab."
+        ]
+      }
+    },
+    {
+      "number": "11",
+      "title": "Verteilung von Zuschüssen an Sportvereine für die Jugendarbeit 2016",
+      "reference": "VL-103/2016",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Schul- und Sportverwaltung",
+        "background": [
+          "Aufgrund der Meldungen der Sportvereine wird die Verteilung der Zuschüsse für jugendliche Mitglieder wie folgt vorgeschlagen:",
+          "[Tabelle im Original]",
+          "Die Restsumme von 1.793,00 EUR wird nach der Anzahl der jeweiligen Mitglieder auf die anderen Vereine verteilt (4,87 EUR/Jugendlicher)."
+        ],
+        "costs": [
+          "Im Haushalt 2016 sind bei der Haushaltsstelle 0.5500.7093 für die Zuschüsse an Sportvereine insgesamt 44.184,00 EUR eingeplant. Davon sind 5.500,00 EUR als Zuschüsse für die Jugendarbeit vorgesehen."
+        ],
+        "decision": [
+          "Der Verteilung der Zuschüsse an Sportvereine für die Jugendarbeit mit einem Gesamtbetrag von 5.500,00 EUR wird zugestimmt. Die Verteilung erfolgt nach der Verwaltungsvorlage."
+        ]
+      }
+    },
+    {
+      "number": "12",
+      "title": "Kündigung der Mitgliedschaft im BVMW (Bundesverband mittelständische Wirtschaft e.V.)",
+      "reference": "VL-245/2016",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "WiFö Wirtschaftsförderung",
+        "background": [
+          "Die Stadt Rothenburg ist dem Bundesverband Mittelständische Wirtschaft e.V. (BVMW) im Januar 2010 beigetreten, um v.a. Vorteile bei Beratungs-, und Informationsleistungen zu erhalten. Da durch diese Mitgliedschaft kein Zusatznutzen erzielt wurde, soll die Mitgliedschaft mit dreimonatiger Kündigungsfrist zum Jahresende beendet werden."
+        ],
+        "costs": [
+          "Mitgliedsbeitrag i.H. von 50.- Euro/ Monat zzgl. MwSt., jährlich 714.- Euro."
+        ],
+        "decision": [
+          "Die Stadt Rothenburg beendet die Vereinsmitgliedschaft beim BVMW zum Jahresende."
+        ]
+      }
+    },
+    {
+      "number": "13",
+      "title": "Vergaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "13.1",
+      "title": "Verschiedene städt. und hosp. Mietgebäude, Rothenburg ob der Tauber - Lieferung und Montage von Funk- Rauchwarnmeldern, 2.BA",
+      "reference": "VL-238/2016",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Die ca. 330 städt. Mietwohnungen müssen spätestens bis Dezember 2017 mit Rauchwarnmeldern ausgestattet sein. In ca. 200 städt. bzw. hosp. Wohnungen sind diese bereits installiert ( 1. Bauabschnitt (BA) 2015 140 Wohnungen + Bestand 60 Wohnungen).",
+          "Im zweiten BA sind noch ca. 130 Wohnungen mit Rauchwarnmeldern auszustatten.",
+          "Von den vom Stadtbauamt im Rahmen einer beschränkten Ausschreibung für den zweiten Bauabschnitt zur Angebotsabgabe aufgeforderten Firmen beteiligten sich an der Submission 5 Firmen. Nach Wertung und Prüfung der eingereichten Angebote durch das Stadtbauamt wird vorgeschlagen der Fa. Helmut Sudler, Rothenburg ob der Tauber, den Auftrag auf der Grundlage des Angebotes vom 18.07.2016 zu erteilen."
+        ],
+        "costs": [
+          "Für den zweiten Bauabschnitt mit ca. 475 Rauchwarnmeldern sind im laufenden Haushalt Mittel vorhanden.",
+          "Kostenschätzung zweiter Bauabschnitt: EUR 56.376,25; Auftragssumme: EUR 50.072,52; Minderkosten: EUR 6.303,73."
+        ],
+        "decision": [
+          "Der Auftrag für die Lieferung und Montage von Funk- Rauchwarnmeldern, 2. BA für die städt. und hosp. Mietgebäude, wird der Fa. Helmut Sudler, Rothenburg ob der Tauber, erteilt. Auftragsgrundlage ist das Angebot vom 18.07.2016; die Auftragssumme beträgt EUR 50.072,52."
+        ]
+      }
+    },
+    {
+      "number": "13.2",
+      "title": "Umbau ehem. Steinbruch Soldner zur Bauschuttdeponie – Errichtung einer DK 0 Deponie",
+      "reference": "MI-44/2016",
+      "proposal": {
+        "kind": "Dringlichkeitsentscheidung",
+        "department": "Hochbau Technik",
+        "background": [
+          "Die Fa. Semmer, Insingen, erhielt am 01.02.2016 den Auftrag für o.g. Maßnahme mit einer Auftragssumme von EUR 407.543,68.",
+          "Am 15.07.2016 wurden von dieser Firma zwei Nachtragsangebote (Nr. 2 - Bodenstabilisierung, Nr. 3 – Entwässerung) über zusammen EUR 35.462,33 vorgelegt.",
+          "Das beauftragte Büro für Altlastensanierung und Umweltberatung, Dipl.-Geol. Joachim Rossmann, Nürnberg, schlägt nach Prüfung der Nachträge vor, der Fa. Semmer, Insingen, den Auftrag zu erteilen.",
+          "Begründung für die erforderlichen Nachtragsleistungen (u.a. Stabilisierung der Oberfläche mit Bindemittel wegen der unzureichenden Tragfähigkeit der auf der Baustelle einzuplanierenden Materialien und wegen der im Boden angetroffenen hohen Wassergehalte) siehe Anlage.",
+          "Aus folgenden Gründen war eine Dringlichkeitsentscheidung gem. Art. 37 Abs.3 GO notwendig:",
+          "– Die Fa. Semmer muss sofort ohne Unterbrechung weiterarbeiten können, da sie ansonsten die Maschinen für andere Baustellen abzieht, die Baufirmen sind alle ausgebucht. Die Fa. Semmer könnte bei Unterbrechung bis Ende Juli (Stadtratssitzung) die Deponiebaustelle erst im September wieder einplanen.",
+          "– Die bestehende Deponie ist bis an die Grenzen befüllt, deshalb muss die neue schnellstmöglich fertiggestellt werden.",
+          "Herr Oberbürgermeister Hartl hat am 18.07.2016 den Auftrag für die Nachträge 2 und 3 bei o.g. Baumaßnahme im Wege der Dringlichkeitsentscheidung erteilt."
+        ],
+        "costs": [
+          "Mittel stehen im Rahmen der Gesamtbaumaßnahme zur Verfügung."
+        ],
+        "decision": []
+      }
+    },
+    {
+      "number": "13.3",
+      "title": "Generalsanierung und Erweiterung der Luitpold-Grundschule Rothenburg o.d.T., Topplerschulhaus, Topplerweg 15, Rothenburg ob der Tauber - Innenputzarbeiten - Nachtrag 2 und 3",
+      "reference": "MI-45/2016",
+      "proposal": {
+        "kind": "Dringlichkeitsentscheidung",
+        "department": "Hochbau Technik",
+        "background": [
+          "Die Fa. Pevak, Nordenberg, erhielt am 20.01.2016 den Auftrag für die Innenputzarbeiten bei o.g. Baumaßnahme mit einer Auftragssumme von EUR 42.409,93. Am 15.05.2016 und 14.07.2016 wurden von dieser Firma Nachtragsangebote",
+          "Nr. 2 – Spachteln von Innenwandflächen und Innendämmung von Gauben EUR 17.623,90 und Nr. 3 Aufbringen von Innenputz anstelle Einleisten der neuen Fenster EUR 5.533,50 vorgelegt.",
+          "Die Nachtragsleistungen sind erforderlich, weil erst nach dem Entfernen der vorhandenen Glasfasertapeten in den Fluren und im Treppenhaus festgestellt wurde, dass die darunter liegenden Putz- und Farbschichten uneben und abgeblättert sind. Es musste eine neue Oberputzschicht aufgebracht werden. Außerdem wurden entgegen der ursprünglichen Planung die Gefache der Gaubenwände nicht zur Dämmung herausgenommen, mit Dämmung gefüllt und wieder verputzt, sondern zur Schonung der historischen Gesimse von innen gedämmt.",
+          "Das Verputzen der inneren Fensterlaibungen anstelle Einsetzen von Holzleisten ist erforderlich, da bedingt durch die Altbausituation die Laibungen und Stürze verschieden schräg und teilweise links/rechts ziemlich ungleich waren. Verschieden breite Leisten hätten ein ungleichmäßiges Ansichtsbild zur Folge gehabt.",
+          "Das beauftragte Architekturbüro schlägt nach Prüfung des Nachtrages vor, der Fa. Pevak, Nordenberg den Auftrag zu erteilen.",
+          "Das Stadtbauamt schließt sich nach Prüfung aller Kriterien dem Vorschlag des Architekturbüros an.",
+          "Da die Nachtragsaufträge sofort vergeben werden mussten, damit das Schulgebäude möglichst zu Beginn des neuen Schuljahres genutzt werden kann, hat Herr Oberbürgermeister Hartl am 13.07.2016 und am 21.07.2016 die Aufträge im Wege von Dringlichkeitsentscheidungen gem. Art. 37 Abs. 3 GO erteilt."
+        ],
+        "costs": [
+          "Mittel stehen im Rahmen der Gesamtbaumaßnahme zur Verfügung."
+        ],
+        "decision": []
+      }
+    },
+    {
+      "number": "13.4",
+      "title": "Generalsanierung und Erweiterung der Luitpold-Grundschule Rothenburg o.d.T., Topplerschulhaus, Topplerweg 15, Rothenburg ob der Tauber; Rohbauarbeiten - Abbrucharbeiten, Nachtrag 10",
+      "reference": "VL-235/2016",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Technik",
+        "background": [
+          "Die Fa. Stein GmbH, Neusitz, erhielt am 05.08.2015 den Auftrag über o.g. Bauleistung mit einer Auftragssumme von EUR 371.737,32. Die Nachtragsangebote Nr. 1 bis 9 EUR 33.579,98 wurden bereits genehmigt.",
+          "Das vorliegende Nachtragsangebot Nr. 10 enthält die Erneuerung der Decke über der Hausmeisterwerkstatt. Diese Arbeiten waren im Leistungsverzeichnis nicht enthalten, sie ergaben sich erst nach dem Abnehmen der vorhandenen abgehängten Decke. Die Stahlträger sind sehr stark angerostet, da über dieser Decke der Eingang vom Topplerweg her liegt. Dieser wurde im Winter regelmäßig mit Salz gestreut. Die salzbelastete Feuchtigkeit drang jahrelang in die Konstruktion ein und brachte die Stahlträger zum Rosten.",
+          "Das Nachtragsangebot für die Erneuerung der Decke vom 24.05.2016 der Fa. Johann Stein GmbH, Neusitz, beläuft sich auf EUR 3.265,96. Es wurde vom beauftragten Architekturbüro fachlich und rechnerisch geprüft, die Preise sind angemessen.",
+          "Das Stadtbauamt schließt sich nach Prüfung aller Kriterien dem Vorschlag des Architekturbüros über die Vergabe des Nachtrages an."
+        ],
+        "costs": [
+          "Mittel stehen im Rahmen der Gesamtbaumaßnahme zur Verfügung."
+        ],
+        "decision": [
+          "Der Nachtragsauftrag für die Erneuerung der Betondecke über der Hausmeisterwerkstatt des Topplerschulhauses, Topplerweg 15, im Rahmen der Generalsanierung und Erneuerung der Luitpold-Grundschule Rothenburg o.d.T. an die Fa. Johann Stein GmbH, Neusitz, wird genehmigt. Auftragsgrundlage ist das Nachtragsangebot vom 24.05.2016; die Auftragssumme beträgt EUR 3.265,96."
+        ]
+      }
+    },
+    {
+      "number": "13.5",
+      "title": "Neubau einer Mehrzweckhalle, Friedrich-Hörner-Weg 11, Rothenburg ob der Tauber – Trockenbauarbeiten –Nachtrag 2",
+      "reference": "VL-247/2016",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Technik",
+        "background": [
+          "Die Fa. Jaeger Ausbau GmbH & Co. KG Würzburg, Dettelbach, erhielt am 26.02.2016 den Auftrag für die Trockenbauarbeiten bei o.g. Baumaßnahme mit einer Auftragssumme von EUR 215.351,86. Ein erster Nachtrag in Höhe von EUR 8.204,46 für die Ausführung einer nicht sichtbaren Unterkonstruktion und einem großformatigen Raster der Decke im Foyer wurde bereits genehmigt.",
+          "Von der Fa. Jaeger-Ausbau wurde am 04.07.2016 ein weiteres Nachtrags-Angebot in Höhe von EUR 12.874,02 vorgelegt. Es beinhaltet u.a. eine Verstärkung aller Gipskartonwände hinter den Sanitäreinbauten der öffentlichen WC-Anlagen, Änderung des Deckensystems im Bereich des Catering-Lagers, ballwurfsichere Revisionsklappen und nachträgliches Schließen des Randfrieses der Lochdecke in der Halle.",
+          "Das Stadtbauamt schließt sich nach Prüfung aller Kriterien dem Vorschlag des Architekturbüros über die Vergabe des Nachtrages an die Fa. Jaeger Ausbau GmbH & Co. KG Würzburg, Dettelbach, an. Auftragsgrundlage ist das v.g. Angebot."
+        ],
+        "costs": [
+          "Mittel stehen im Rahmen der Gesamtbaumaßnahme zur Verfügung."
+        ],
+        "decision": [
+          "Der Nachtragsauftrag Nr. 2 bei den Trockenbauarbeiten für den Neubau einer Mehrzweckhalle, Friedrich-Hörner-Weg 11, Rothenburg ob der Tauber, wird der Fa. Jaeger-Ausbau GmbH & Co. KG Würzburg, Dettelbach, erteilt. Auftragsgrundlage ist das Nachtragsangebot vom 04.07.2016; die Auftragssumme beträgt EUR 12.874,02."
+        ]
+      }
+    },
+    {
+      "number": "13.6",
+      "title": "Neubau einer Mehrzweckhalle, Friedrich-Hörner-Weg 11, Rothenburg ob der Tauber - Elektroinstallation - Nachtrag 5",
+      "reference": "VL-248/2016",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Technik",
+        "background": [
+          "Die Fa. Lochner, Ohrenbach, erhielt am 27.10.2015 den Auftrag für die Elektroinstallation bei o.g. Baumaßnahme mit einer Auftragssumme von EUR 496.060,43 ./. 2 % Nachlass ohne Bedingung =EUR 486.139,22 Nachträge (Nr. 1 bis 4) sind bereits genehmigt in Höhe von EUR 60.599,98 u.a. für LED-Beleuchtung und Leuchten mit veränderten Rastermaßen.",
+          "Das Nachtragsangebot (Nr. 5) der Fa. Lochner vom 08.07.2016 über EUR 8.384,74 beinhaltet Massenmehrungen, die auf Grund der Änderung der Steuerung der Gebäudeleittechnik notwendig werden.",
+          "Der Nachtrag wurde vom beauftragten Architekturbüro Baurconsult, Haßfurt, fachlich und rechnerisch geprüft. Das Stadtbauamt schließt sich nach Prüfung aller Kriterien dem Vorschlag des Architekturbüros über die Vergabe des Nachtrages an die Fa. Lochner, Ohrenbach, an. Auftragsgrundlage ist das v.g. Angebot."
+        ],
+        "costs": [
+          "Mittel stehen im Rahmen der Gesamtbaumaßnahme zur Verfügung."
+        ],
+        "decision": [
+          "Der Nachtragsauftrag Nr. 5 für die Elektroinstallation beim Neubau einer Mehrzweckhalle, Friedrich-Hörner-Weg 11, wird der Fa. Lochner, Ohrenbach, erteilt. Auftragsgrundlage ist das Angebot vom 08.07.2016; die Auftragssumme beträgt EUR 8.384,74 ./. 2 % Nachlass ohne Bedingung."
+        ]
+      }
+    },
+    {
+      "number": "14",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "15",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

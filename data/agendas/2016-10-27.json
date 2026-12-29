@@ -1,0 +1,97 @@
+{
+  "meeting": {
+    "committee": "council",
+    "date": "2016-10-27",
+    "time": "19:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2016-10-20",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 29.09.2016",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Umbau der Luitpoldschule zum Studienzentrum Rothenburg ob der Tauber, Hornburgweg 26 - Genehmigung der Kostenberechnung und Beauftragung der weiteren Planungsschritte",
+      "reference": "VL-330/2016",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Technik",
+        "background": [
+          "Für die Entwurfsplanung und die Kostenberechnung wurden mehrere Abstimmungstermine mit den Vertretern der Hochschule Ansbach durchgeführt. Im Gebäude und an der Fassade wurden Probeöffnungen und Musterflächen angelegt. Zwei Abstimmungstermine mit dem Bayerischen Landesamt für Denkmalpflege sind bereits erfolgt.",
+          "Unter Berücksichtigung dieser Ergebnisse wurde die Kostenberechnung erstellt.",
+          "Stand 13. Oktober 2016: EUR ca. 3.650.000,00 brutto, einschl. aller Nebenkosten.",
+          "In der Kostenberechnung sind auch alle bisherigen Kosten der Vorarbeiten und der Aufwendungen für die Machbarkeitsstudie enthalten.",
+          "Auch ohne die Umbaumaßnahmen zum „Campus“ wären kurz- bis mittelfristig erhebliche Bauunterhaltsmaßnahmen am Gebäude erforderlich. Folgende Bauunterhaltsmaßnahmen stehen an: Dachumdeckung, Reparatur der Fachwerkfassaden, Instandsetzungsmaßnahmen an den Fenstern, Bauunterhalt an Boden- und Wandflächen und auch Unterhaltsmaßnahmen an Installationen und Beleuchtung.",
+          "Für eine Weiternutzung „ohne große Umbaumaßnahmen“ würden kurzfristig anstehende Bauunterhaltsmaßnahmen geschätzt von ca. 1,1 Millionen Euro anfallen."
+        ],
+        "costs": [
+          "Die erforderlichen Gesamtmittel sind in den Haushalt 2017/2018 einzuplanen (im Haushalt 2016 waren EUR 200.000,- eingeplant und für 2017 EUR 800.000)."
+        ],
+        "decision": [
+          "Auf Grundlage der vorliegenden Kostenberechnung werden die weiteren Planungsschritte für die Maßnahme beauftragt.",
+          "Mögliche Fördermaßnahmen bzw. Zuschüsse sind noch abzustimmen."
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "title": "Vergaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "3.1",
+      "title": "Begrünung Lärmschutzwall Ansbacher Straße",
+      "reference": "VL-319/2016",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Tiefbau Technik",
+        "background": [
+          "Die Arbeiten zur Begrünung des Lärmschutzwalls an der Ansbacher Straße wurden beschränkt ausgeschrieben. An der Submission haben sich 4 Firmen beteiligt. Die Landschaftsarchitektin Kerstin Gruber, Neustadt a.d. Aisch, schlägt nach Wertung der eingereichten Angebote vor, der Fa. Schneider, Rothenburg ob der Tauber, den Auftrag auf der Grundlage des Angebots vom 06.10.2016 mit einer Summe von 43.426,67 € zu erteilen. Nach Prüfung aller Kriterien schließt sich das Stadtbauamt dem Vergabevorschlag der Landschaftsarchitektin an."
+        ],
+        "costs": [
+          "Mittel stehen bei der HhSt. 1.7910.9510 - Gewerbegebiet Ansbacher Straße - zur Verfügung. Kostenschätzung 55.000,-- €."
+        ],
+        "decision": [
+          "Der Auftrag für die Begrünung des Lärmschutzwalls an der Ansbacher Straße wird an die Fa. Schneider, Rothenburg ob der Tauber, erteilt. Auftragsgrundlage ist das Angebot vom 06.10.2016; die Auftragssumme beträgt 43.426,67 €."
+        ]
+      }
+    },
+    {
+      "number": "3.2",
+      "title": "Energetische Sanierung der Lampenköpfe im Baugebiet Bleiche",
+      "reference": "VL-320/2016",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Tiefbau Technik",
+        "background": [
+          "Zwecks der energetischen Sanierung der Straßenbeleuchtung in der „Bleiche“ wurde die Lieferung und Montage von neuen Lampenköpfen beschränkt ausgeschrieben. Von 3 Firmen wurden Angebote abgegeben. Nach Wertung durch das Stadtbauamt hat die Stadtwerke Rothenburg ob der Tauber GmbH das wirtschaftlichste eingereicht. Es wird vorgeschlagen, dieser den Auftrag auf der Grundlage des Angebots vom 06.10.2016 mit einer Summe von 67.485,10 € zu erteilen.",
+          "Nach Fertigstellung der Maßnahme erhält die Stadt einen staatlichen Zuschuss in Höhe von 13.763,-- €. Die Umrüstung erzielt eine Einsparung von 83 % der Energiekosten."
+        ],
+        "costs": [
+          "Mittel stehen bei der HhSt. 0.6709.5133 – Umrüstung der Straßenbeleuchtung in der Bleiche auf LED - zur Verfügung. Kostenschätzung 55.000,-- €"
+        ],
+        "decision": [
+          "Der Auftrag für die Sanierung der Straßenbeleuchtung in der „Bleiche“ wird an die Stadtwerke Rothenburg ob der Tauber GmbH erteilt. Auftragsgrundlage ist das Angebot vom 06.10.2016; die Auftragssumme beträgt 67.485,10 €."
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "5",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

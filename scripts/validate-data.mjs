@@ -60,6 +60,7 @@ const fileNames = {
   room: "room.json",
   agendaIndex: "agendas/index.json",
   agendaTags: "agenda-tags.json",
+  resolutionIndex: "resolutions/index.json",
   factionMotions: "faction-motions.json",
   pastMeetings: "past-meetings.json",
   budget: "budget.json",
@@ -189,6 +190,39 @@ function validateFactionMotions(motions, agendas, factions) {
           `faction-motions.json: ${id}: Punkt ${number} nennt einen Antrag, ` +
           "aber keine Fraktion ist eingetragen"
         );
+      }
+    }
+  }
+
+  return errors;
+}
+
+function validateResolutions(resolutions, index, agendas) {
+  const errors = [];
+
+  if (JSON.stringify(Object.keys(resolutions).sort()) !== JSON.stringify(index)) {
+    errors.push("resolutions/index.json passt nicht zu den Dateien im Ordner");
+  }
+
+  for (const [id, items] of Object.entries(resolutions)) {
+    const numbers = (agendas[id]?.items ?? []).map((item) => item.number);
+
+    for (const [number, votes] of Object.entries(items)) {
+      if (!numbers.includes(number)) {
+        errors.push(`resolutions/${id}.json: Punkt ${number} gibt es nicht`);
+      }
+
+      if (
+        !Array.isArray(votes) ||
+        votes.length === 0 ||
+        !votes.every(
+          (vote) =>
+            isStringList(vote?.text) &&
+            isStringList(vote.result) &&
+            vote.text.length + vote.result.length > 0
+        )
+      ) {
+        errors.push(`resolutions/${id}.json: Punkt ${number} ist unvollständig`);
       }
     }
   }
@@ -472,6 +506,7 @@ export function validateData(data) {
   const errors = [
     ...validateAgendas(data.agendas, data.agendaIndex),
     ...validateAgendaTags(data.agendaTags, data.agendas),
+    ...validateResolutions(data.resolutions, data.resolutionIndex, data.agendas),
     ...validateFactionMotions(data.factionMotions, data.agendas, data.factions),
     ...validatePastMeetings(data.pastMeetings),
     ...validateBudget(data.budget),
@@ -605,20 +640,20 @@ export function validateData(data) {
 export function loadData() {
   const read = (file) =>
     JSON.parse(readFileSync(new URL(`../data/${file}`, import.meta.url), "utf8"));
-  const agendaFiles = readdirSync(
-    new URL("../data/agendas", import.meta.url)
-  ).filter((file) => file.endsWith(".json") && file !== "index.json");
+  // Alle Dateien eines Ordners, nach Sitzung.
+  const readFolder = (folder) =>
+    Object.fromEntries(
+      readdirSync(new URL(`../data/${folder}`, import.meta.url))
+        .filter((file) => file.endsWith(".json") && file !== "index.json")
+        .map((file) => [file.replace(".json", ""), read(`${folder}/${file}`)])
+    );
 
   return {
     ...Object.fromEntries(
       Object.entries(fileNames).map(([key, file]) => [key, read(file)])
     ),
-    agendas: Object.fromEntries(
-      agendaFiles.map((file) => [
-        file.replace(".json", ""),
-        read(`agendas/${file}`)
-      ])
-    )
+    agendas: readFolder("agendas"),
+    resolutions: readFolder("resolutions")
   };
 }
 

@@ -8,6 +8,7 @@ async function initSessions() {
     texts,
     meetings,
     agendaIndex,
+    resolutionIndex,
     history,
     tags,
     motions,
@@ -17,6 +18,7 @@ async function initSessions() {
       "data/ui-texts.json",
       "data/meetings.json",
       "data/agendas/index.json",
+      "data/resolutions/index.json",
       "data/past-meetings.json",
       "data/agenda-tags.json",
       "data/faction-motions.json",
@@ -28,9 +30,13 @@ async function initSessions() {
     : [];
   const requested = new URLSearchParams(location.search).get("sitzung");
   const agendaId = selectAgendaId(ids, requested);
-  const agenda = agendaId
-    ? await loadOptionalJson(`data/agendas/${agendaId}.json`)
-    : null;
+  const [agenda, resolutions] = await Promise.all([
+    agendaId ? loadOptionalJson(`data/agendas/${agendaId}.json`) : null,
+    // Beschlusstexte gibt es nicht zu jeder Sitzung.
+    agendaId && resolutionIndex?.includes(agendaId)
+      ? loadOptionalJson(`data/resolutions/${agendaId}.json`)
+      : null
+  ]);
 
   if (texts) {
     applyUiTexts(texts);
@@ -40,7 +46,8 @@ async function initSessions() {
   setupAgenda(agenda, meetings, {
     tags: tags?.[agendaId],
     motions: motions?.[agendaId],
-    factions: factions ?? []
+    factions: factions ?? [],
+    resolutions: resolutions ?? {}
   });
   setupArchive(history, meetings, ids, agenda ? agendaId : null);
   setupSearch(ids, {

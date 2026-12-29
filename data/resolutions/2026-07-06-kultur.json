@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "text": [
+        "Die Sitzungsniederschrift des öffentlichen Teils vom 23.03.26 wird genehmigt."
+      ],
+      "result": [
+        "Einstimmig"
+      ]
+    }
+  ],
+  "3": [
+    {
+      "text": [
+        "Der Kultur- und Tourismusausschuss beschließt das im Anhang dargelegte Auswahlverfahren samt Kriterienkatalog."
+      ],
+      "result": [
+        "Einstimmig"
+      ]
+    }
+  ],
+  "4": [
+    {
+      "text": [
+        "Der Kultur- und Tourismusausschuss beschließt, dass der Rothenburg Tourismus Service die Tagung, wie skizziert (Stand 20. Juni 2026), für 2027 weiterverfolgt, projektiert und budgetiert."
+      ],
+      "result": [
+        "Einstimmig"
+      ]
+    }
+  ]
+}

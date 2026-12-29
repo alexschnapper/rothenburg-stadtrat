@@ -1,0 +1,383 @@
+{
+  "meeting": {
+    "committee": "council",
+    "date": "2016-06-02",
+    "time": "19:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2016-05-25",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 28.04.2016",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Bewohnerparkausweise – Geltungsbereich und Kriterien für die Ausstellung",
+      "reference": "VL-162/2016",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Straßenverkehrsamt / Verkehrsüberwachung",
+        "background": [
+          "In der Stadtratssitzung am 22.10.2015 (VL-269/2015) wurde die Umsetzung der Nachuntersuchung des Parkraumkonzeptes beschlossen. Die Entscheidung über den Antrag der Fraktionen Bündnis 90/Die Grünen und FRV unter Punkt Nr. 11.1 wurde vertagt, da von Seiten der Verwaltung nochmals eine rechtliche Prüfung durchgeführt werden sollte. Beantragt wurde, dass die Bereich A und B zusammengeführt werden und der Geltungsbereich auf außerhalb der Altstadt ausgedehnt wird.",
+          "Die Rechtsgrundlage für die Anordnung von Bewohnerparkbereichen findet sich in § 45 Abs. 1b Nr. 2a StVO. Die Anordnung ist nur dort zulässig, wo mangels privater Stellflächen und auf Grund eines erheblichen allgemeinen Parkdrucks die Bewohner keine ausreichende Möglichkeit zum Parken haben. Bei den Bewohnerparkbereichen muss es sich um Nahbereiche handeln. Diese müssen in enger räumlicher Beziehung zwischen Wohnung und PKW-Abstellort stehen. Das BVerwG hat definiert, dass Nahbereiche in der Regel bei einer räumlichen Beziehung von 2 bis 3 Straßen gegeben sind. Eine Zusammenlegung der Zonen A und B sowie die Ausdehnung der Bewohnerparkbereiche auf die Großparkplätze außerhalb der Altstadt wären aus Sicht der Verwaltung rechtswidrig und können deshalb nicht angeordnet werden.",
+          "Die Umsetzung der Nachuntersuchung zum Parkraumkonzept ist mittlerweile größtenteils erfolgt. Die bisher freien Parkplätze in den Randbereichen der Altstadt wurden als reine Bewohnerparkplätze ausgewiesen. Innerhalb der Altstadt sind mittlerweile alle Parkplätze bewirtschaftet. Es konnte festgestellt werden, dass im Randbereich der Altstadt kaum noch Parksuchverkehr stattfindet und für die Bewohner jederzeit freier Parkraum zur Verfügung steht. Anspruch auf einen Bewohnerparkausweis hat jeder Bewohner mit Haupt- oder Nebenwohnsitz in der Altstadt. Nach den Vorgaben der Straßenverkehrsordnung ist es dabei unerheblich, ob der Bewohner über einen privaten Stellplatz verfügt. Mit Einführung der Bewohnerparkregelung im Jahr 1992 hat der Stadtrat jedoch beschlossen, dass nur Bewohner ohne privaten Stellplatz einen Bewohnerparkausweis erhalten. Mit Umsetzung des Parkraumkonzeptes hat sich nun in der Praxis herausgestellt, dass diese Regelung für viele Bewohner eine wesentliche Verschlechterung der Situation darstellt. Gerade die Garagen innerhalb der Altstadt sind teilweise sehr schwer zugänglich und durch falsch parkende Fahrzeuge oftmals nicht nutzbar. Für diese Bewohner besteht nun keinerlei Möglichkeit mehr, ihr Fahrzeug kurzzeitig auf einen freien Parkplatz abzustellen. Ein täglich mehrmaliges Ein- und Ausfahren in schwer zugängliche Garagen ist in der Praxis schwer möglich und oftmals unverhältnismäßig. Von Seiten der Verwaltung wird deshalb vorgeschlagen, dass auch Bewohnern mit privatem Stellplatz die Möglichkeit gegeben wird, einen Bewohnerparkausweis zu erhalten."
+        ],
+        "costs": [
+          "keine"
+        ],
+        "decision": [
+          "Entsprechend der aktuellen gesetzlichen Vorgaben erhalten Bewohner mit privatem Stellplatz bzw. Garage ab sofort für die jeweilige Zone einen Bewohnerparkausweis."
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "title": "Änderung der Autowaschanlagenverordnung",
+      "reference": "VL-170/2016",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Einwohnermeldeamt",
+        "background": [
+          "Die bisherige Autowaschanlagenverordnung muss im § 2 redaktionell angepasst werden. Die Grundlage für Zuwiderhandlungen ist Art. 7 Nr. 1 und nicht Nr. 4 des Feiertagsgesetzes. Zuwiderhandlungen wurden bisher auch geahndet, wenn Verstöße nach 20.00 Uhr festgestellt wurden. Die Ergänzung „und nach 20.00 Uhr“ dient der Klarheit."
+        ],
+        "costs": [
+          "ohne"
+        ],
+        "decision": [
+          "Die beiliegende Verordnung der Großen Kreisstadt Rothenburg ob der Tauber zum Betrieb von Autowaschanlagen an Sonn- und Feiertagen vom 02.06.2016 wird beschlossen."
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Stadt, Änderung des Bebauungsplans Heckenacker Nord - Tektur 5, Satzungsbeschluss",
+      "reference": "VL-169/2016",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Der Entwurf zur Änderung des Bebauungsplans XIII – Heckenacker Nord – Tektur 5 wurde mit Begründung erneut in der Zeit vom 10.05.2016 bis 24.05.2016 öffentlich ausgelegt.",
+          "Im Rahmen dieser Auslegung wurden keinerlei Einwände bzw. Anregungen vorgetragen. Der Entwurf des Bebauungsplans kann daher in der Fassung vom 02.06.2016 als Satzung beschlossen werden.",
+          "Im Zusammenhang mit der Änderung des Bebauungsplans steht auch die Ausstattung des Grundstücks Fl.Nr. 5126 mit einer Sitzgruppe und einem Balancierbalken. Das Grundstück ist sehr weitläufig, war aber bereits bisher als Grünfläche mit Zweckbestimmung Spielplatz ausgewiesen. Dieses Zeichen wurde zur Klarstellung an anderer Stelle auf der Fl.Nr. wiederholt, was zu Irritationen in der Öffentlichkeit und zu Protesten gegen einen geplanten „Spielplatz“ geführt hat – es handelt sich aber nicht um eine Änderung des Bebauungsplans, sodass sie nicht als Einwendungen zu werten sind. Ebenfalls haben sich Anlieger gegen die Erweiterung des Spielplatzes auf dem Grundstück Fl.Nr. 5165 mit einem Klettermikado ausgesprochen.",
+          "Deswegen hält die Verwaltung es für zweckmäßig, hier einen förmlichen Stadtratsbeschluss herbeizuführen, ob die beiden Grünflächen gegen die Widerstände der Anlieger mit einer Möblierung ausgestattet werden sollen, oder als reine Wiese zu erhalten sind."
+        ],
+        "costs": [],
+        "decision": [
+          "1. Der Bebauungsplan XIII – Heckenacker Nord Tektur 5 wird mit Begründung in der Planfassung vom 02.06.2016 gemäß § 10 Abs. 1 BauGB als Satzung beschlossen. Er ist durch den Oberbürgermeister auszufertigen und anschließend ortsüblich bekannt zu machen. Der Flächennutzungsplan wird im Wege der Berichtigung angepasst.",
+          "2. Die Grundstücke mit den Fl.Nr. 5126 und 5165 werden wie geplant gestaltet und mit Möblierungen und Spielgeräten ausgestattet."
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "title": "Bauleitplanung - Aufstellung des Bebauungsplans XIX - Gewerbegebiet Ansbacher Straße und Änderung des Flächennutzungsplans Tektur 9 - Gewerbegebiet Ansbacher Straße; 1. Behandlung der Ergebnisse der frühzeitigen Beteiligung der Öffentlichkeit, sowie der Behörden und sonstigen Träger öffentlicher Belange und der Nachbargemeinden 2. Billigungs- und Auslegungsbeschluss zur Öffentlichen Auslegung und zur Beteiligung der Behörden und sonstigen Träger öffentlicher Belange, sowie der Nachbargemeinden",
+      "reference": "VL-185/2016",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Die frühzeitige Beteiligung der betroffenen Behörden und sonstigen Träger öffentlicher Belange und der Nachbargemeinden, sowie die frühzeitige Beteiligung der Öffentlichkeit wurden durch öffentliche Auslegung der Planunterlagen einschließlich der umweltbezogenen Stellungnahmen im Zeitraum vom 10.08.2015 bis zum 28.09.2015 durchgeführt. Dies hat zur Aufnahme von zahlreichen weiteren Festsetzungen und Hinweisen in den Bebauungsplan und die Begründung geführt, die auf Grund fachgesetzlicher Regelungen notwendig sind. Wesentlich ist insbesondere die Stellungnahme der Regierung von Mittelfranken als Höhere Landesplanungsbehörde, die geltend macht, dass der Bedarf nicht nachgewiesen ist und der Standort nicht dem Anbindegebot entspricht. Dem ist man durch zwei ausführliche Kapitel in der Begründung nachgekommen. Außerdem wurden in den Umweltbericht die konkret vorgesehenen Kompensations- und Ausgleichsmaßnahmen aufgenommen. Hier ist es erforderlich, nicht nur den Ausgleichsbedarf zu berechnen, sondern konkret festzusetzen, welche Maßnahme auf welcher Fläche zum Ausgleich des Eingriffs in den Naturhaushalt durchgeführt wird. Die Maßnahmen sind parallel zur Erschließung des Gewerbegebiets und der späteren Bebauung umzusetzen.",
+          "Die detaillierten Ergebnisse der Öffentlichkeits- und Behördenbeteiligung können zusammen mit den Abwägungsvorschlägen des Stadtbauamtes der beiliegenden Aufstellung „Abwägung Stellungnahmen TöB und Öffentlichkeit“ vom 25.05.2016 entnommen werden.",
+          "Auf dieser Grundlage wurden auch die Planunterlagen überarbeitet, die dem Stadtrat bis zur Sitzung vorgelegt werden (voraussichtlicher Planungsstand 01.06.2016). Auf dieser Planungsgrundlage kann dann die reguläre Beteiligung der Öffentlichkeit nach § 3 Abs. 2 BauGB und die Beteiligung der Behörden und sonstigen Träger öffentlicher Belange, sowie der Nachbargemeinden, nach § 4 Abs. 2 und § 2 Abs.2 BauGB durchgeführt werden.",
+          "Dazu müssen die vorgelegten Entwürfe zur Aufstellung des Bebauungsplans und zur Änderung des Flächennutzungsplans vom Stadtrat gebilligt und zur Auslegung für die Dauer eines Monats beschlossen werden. Dies umfasst den „Bebauungsplan XIX – Gewerbegebiet Ansbacher Straße“, bestehend aus Planteil, textlichen Festsetzungen, Begründung, Umweltbericht und spezieller artenschutzrechtlicher Prüfung, sowie die „Änderung des Flächennutzungsplans Tektur 9 – Gewerbegebiet Ansbacher Straße“, bestehend aus Planteil und Begründung, jeweils in der vorgelegten Fassung vom 01.06.2016. Zudem müssen die Schalltechnische Untersuchung des Büros Härtfelder vom 11.05.2015 mit Aussagen zum Schallimmissionsschutz insbesondere an den nächstgelegenen Immissionsorten, sowie die Stellungnahmen des Wasserwirtschaftsamtes zur Behandlung des Niederschlagswassers, des Bayerischen Bauernverbandes zur Auswahl der Ausgleichsmaßnahmen, der Unteren Naturschutzbehörde zum Eingriff in den Naturhaushalt, dem speziellen Artenschutz und dem erforderlichen Ausgleich mit ausgelegt werden."
+        ],
+        "costs": [],
+        "decision": [
+          "1. Die im Rahmen der Beteiligung der Öffentlichkeit und der betroffenen Behörden und sonstigen Träger öffentlicher Belange, sowie der Nachbargemeinden, eingegangenen Stellungnahmen werden im Sinne der Abwägungsvorschläge des Stadtbauamtes (s. beiliegende Aufstellung „Abwägung Stellungnahmen TöB und Öffentlichkeit“ vom 25.05.2016) gewertet und dementsprechend berücksichtigt oder unberücksichtigt gelassen.",
+          "2. Die vorliegenden Entwürfe zur Aufstellung des Bebauungsplans XIX – Gewerbegebiet Ansbacher Straße und zur Änderung des Flächennutzungsplans Tektur 9 – Gewerbegebiet Ansbacher Straße (jeweils Planungsstand 01.06.2016) werden gebilligt. Die Beteiligung der Öffentlichkeit und der Behörden und sonstigen Träger öffentlicher Belange, sowie der Nachbargemeinden, sind auf dieser Grundlage durchzuführen."
+        ]
+      }
+    },
+    {
+      "number": "6",
+      "title": "Bauleitplanung - Aufstellung des Bebauungsplans XXVII - Südosttangente; 1. Behandlung der Ergebnisse der frühzeitigen Beteiligung der Öffentlichkeit, sowie der Behörden und sonstigen Träger öffentlicher Belange und der Nachbargemeinden 2. Billigungs- und Auslegungsbeschluss zur Öffentlichen Auslegung und zur Beteiligung der Behörden und sonstigen Träger öffentlicher Belange, sowie der Nachbargemeinden",
+      "reference": "VL-186/2016",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Die frühzeitige Beteiligung der betroffenen Behörden und sonstigen Träger öffentlicher Belange und der Nachbargemeinden, sowie die frühzeitige Beteiligung der Öffentlichkeit wurden durch öffentliche Auslegung der Planunterlagen einschließlich der umweltbezogenen Stellungnahmen im Zeitraum vom 10.08.2015 bis zum 28.09.2015 durchgeführt. Dies hat zur Aufnahme von zahlreichen weiteren Festsetzungen und Hinweisen in den Bebauungsplan und die Begründung geführt, die auf Grund fachgesetzlicher Regelungen notwendig sind. Dadurch hat sich auch eine geringfügige Änderung des Geltungsbereichs ergeben: Er wurde im Norden um die Flächen der gesetzlich vorgeschriebenen Baubeschränkungs- und Bauverbotszonen an Staatsstraßen erweitert. Die Einbeziehung weiterer Grundstücke ist nicht erforderlich, es ändern sich lediglich die betroffenen Teilflächen. Außerdem wurden in den Umweltbericht die konkret vorgesehenen Kompensations- und Ausgleichsmaßnahmen aufgenommen. Hier ist es erforderlich, nicht nur den Ausgleichsbedarf zu berechnen, sondern konkret festzusetzen, welche Maßnahme auf welcher Fläche zum Ausgleich des Eingriffs in den Naturhaushalt durchgeführt wird. Die Maßnahmen sind parallel zur Erschließung des Gewerbegebiets und der späteren Bebauung umzusetzen.",
+          "Die detaillierten Ergebnisse der Öffentlichkeits- und Behördenbeteiligung können zusammen mit den Abwägungsvorschlägen des Stadtbauamtes der beiliegenden Aufstellung „Abwägung Stellungnahmen TöB und Öffentlichkeit“ vom 25.05.2016 entnommen werden.",
+          "Auf dieser Grundlage wurden auch die Planunterlagen überarbeitet, die dem Stadtrat bis zur Sitzung vorgelegt werden (voraussichtlicher Planungsstand 01.06.2016). Auf dieser Planungsgrundlage kann dann die reguläre Beteiligung der Öffentlichkeit nach § 3 Abs. 2 BauGB und die Beteiligung der Behörden und sonstigen Träger öffentlicher Belange, sowie der Nachbargemeinden, nach § 4 Abs. 2 und § 2 Abs.2 BauGB durchgeführt werden.",
+          "Dazu müssen die vorgelegten Entwürfe zur Aufstellung des Bebauungsplans vom Stadtrat gebilligt und zur Auslegung für die Dauer eines Monats beschlossen werden. Dies betrifft den „Bebauungsplan XXVII – Südosttangente“, bestehend aus Planteil, textlichen Festsetzungen, Begründung, Umweltbericht und spezieller artenschutzrechtlicher Prüfung in der vorgelegten Fassung vom 01.06.2016. Zudem müssen das Verkehrslärmgutachten des Büros Härtfelder vom 21.03.2016 zur Entwicklung des Verkehrslärms von der Südosttangente und der bestehenden Staatsstraße St 2250 insbesondere an den nächstgelegenen Immissionsorten, sowie die Stellungnahmen des Wasserwirtschaftsamtes zur Behandlung des Niederschlagswassers, des Bayerischen Bauernverbandes zur Auswahl der Ausgleichsmaßnahmen, der Unteren Naturschutzbehörde zum Eingriff in den Naturhaushalt, dem speziellen Artenschutz und dem erforderlichen Ausgleich mit ausgelegt werden."
+        ],
+        "costs": [],
+        "decision": [
+          "1. Die im Rahmen der Beteiligung der Öffentlichkeit und der betroffenen Behörden und sonstigen Träger öffentlicher Belange, sowie der Nachbargemeinden, eingegangenen Stellungnahmen werden im Sinne der Abwägungsvorschläge des Stadtbauamtes (s. beiliegende Aufstellung „Abwägung Stellungnahmen TöB und Öffentlichkeit“ vom 25.05.2016) gewertet und dementsprechend berücksichtigt oder unberücksichtigt gelassen.",
+          "2. Die vorliegenden Entwürfe zur Aufstellung des Bebauungsplans XXVII – Südosttangente (Planungsstand 01.06.2016) werden gebilligt. Die Beteiligung der Öffentlichkeit und der Behörden und sonstigen Träger öffentlicher Belange, sowie der Nachbargemeinden, sind auf dieser Grundlage durchzuführen."
+        ]
+      }
+    },
+    {
+      "number": "7",
+      "title": "Jahresrechnung 2015 der Allgemeinen Unterrichtsstiftung",
+      "reference": "VL-142/2016",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "1. Jahresabschluss 2015:",
+          "Die Jahresrechnung 2015 der Allg. Unterrichtsstiftung schließt wie folgt ab:",
+          "Haushaltsplant 2015 Rechnungsergebnis 2015 Verwaltungshaushalt E/A 1.200,00 € 1.257,64 € Vermögenshaushalt E/A 450,00 € 507,64 €",
+          "An Zinseinnahmen konnten 57,64 € mehr vereinnahmt werden als eingeplant (Ansatz 1.200 €). An Ausschüttungen waren wie in den Vorjahren 750 € eingeplant, die satzungsgemäß an die Abschlussbesten der Förderschule, Realschule und des Gymnasiums ausgeschüttet wurden.",
+          "Der Überschuss des Verwaltungshaushaltes fiel mit einem Betrag von 507,64 € um 57,64 € höher aus als geplant. Diese Mittel wurden der Rücklage zugeführt. Das Gesamtvermögen (Kapitalvermögen) der Allg. Unterrichtstiftung beträgt zum 31.12.2015 EUR 40.954,16 (siehe Anlage 2). Das Vermögen ist festverzinslich angelegt.",
+          "2. Nachweis der Mittelverwendung:",
+          "Aus dem Gebot, das Grundstockvermögen in seinem (realen) Wert zu erhalten, ergibt sich bei Kapitalvermögen die Forderung, die allgemeine Inflation auszugleichen. Unter Beachtung der steuerrechtlichen Vorgaben ist dies nur im Rahmen der Bildung einer sog. freien Rücklage möglich. Dieser darf jährlich höchstens ein Drittel des Überschusses zugeführt werden (§ 62 Abs. 1 Nr. 3 AO). Der Kommunale Prüfungsverband empfiehlt, diese Vorgabe -soweit möglich- in voller Höhe auszuschöpfen. Dies dient als Nachweis zum Erhalt des Grundstockvermögens.",
+          "Im Rechnungsjahr 2015 wird diese Vorgabe erreicht (siehe Anlage 1). Die Zuführung in die freie Rücklage beträgt 419,21 €. Im Rechnungsjahr 2014 wurde die Vorgabe, ein Drittel der freien Rücklage zuzuführen um einen Betrag von 44,02 € nicht erreicht. Diese Zuführung kann jetzt im Rechnungsjahr 2015 nachgeholt werden. Darüber hinaus können der Verwendungsrücklage 44,41 € zur weiteren künftigen Verwendung zugeführt werden."
+        ],
+        "costs": [
+          "Siehe Anlagen."
+        ],
+        "decision": [
+          "1. Die Vermögensübersicht der Allgemeinen Unterrichtsstiftung zum Stand 31.12.2015 wird zur Kenntnis genommen.",
+          "2. Der in der Vermögensübersicht der Allgemeinen Unterrichtsstiftung zum Stand 31.12.2015 aufgeführten Rücklagenbildung wird zugestimmt.",
+          "3. Das Ergebnis der Jahresrechnung 2015 der Allgemeinen Unterrichtstiftung wird zur Kenntnis genommen. Die Jahresrechnung 2015 wird dem Rechnungsprüfungsamt der Stadt zur örtlichen Prüfung zugeleitet (Art.103 Abs. GO)."
+        ]
+      }
+    },
+    {
+      "number": "8",
+      "title": "Jahresrechnung 2015 der Allgemeinen Wohlfahrtsstiftung",
+      "reference": "VL-144/2016",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "1. Jahresabschluss 2015:",
+          "Die Jahresrechnung 2015 der Allg. Wohlfahrtsstiftung schließt wie folgt ab:",
+          "Haushaltsplan 2015 Rechnungsergebnis 2015 Verwaltungshaushalt E/A 1.650,00 € 1.737,38 € Vermögenshaushalt E/A 550,00 € 1.287,38 €",
+          "An Zinsen konnten 1.737,38 € vereinnahmt werden (Ansatz 1.650 €). An Ausschüttungen waren 1.100 € eingeplant. Hiervon wurden satzungsgemäß 450 € ausgeschüttet. Der Überschuss des Verwaltungshaushaltes fiel mit einem Betrag von 1.287,38 € um 737,38 € höher aus als geplant. Diese Mittel wurden der Rücklage zugeführt. Das Gesamtvermögen (Kapitalvermögen) der Allg. Wohlfahrtsstiftung beträgt zum 31.12.2015 EUR 57.234,30 (siehe Anlage 2). Das Vermögen ist festverzinslich angelegt.",
+          "2. Nachweis der Mittelverwendung:",
+          "Aus dem Gebot, das Grundstockvermögen in seinem (realen) Wert zu erhalten, ergibt sich bei Kapitalvermögen die Forderung, die allgemeine Inflation auszugleichen. Unter Beachtung der steuerrechtlichen Vorgaben ist dies nur im Rahmen der Bildung einer sog. freien Rücklage möglich. Dieser darf jährlich höchstens ein Drittel des Überschusses zugeführt werden (§ 62 Abs. 1 Nr. 3 AO). Der Bayer. Kommunale Prüfungsverband empfiehlt, diese Vorgabe -soweit möglichin voller Höhe auszuschöpfen. Dies dient als Nachweis zum Erhalt des Grundstockvermögens.",
+          "Im Rechnungsjahr 2015 wird diese Vorgabe erfüllt (siehe Anlage 1). Die Zuführung in die freie Rücklage beträgt 579,13 €. Darüber hinaus können 708,25 € der Verwendungsrücklage zugeführt werden. Diese Mittel stehen für weitere Ausschüttungen zur Verfügung."
+        ],
+        "costs": [
+          "Siehe Anlagen."
+        ],
+        "decision": [
+          "1. Die Vermögensübersicht der Allgemeinen Wohlfahrtsstiftung zum Stand 31.12.2015 wird zur Kenntnis genommen.",
+          "2. Der in der Vermögensübersicht der Allgemeinen Wohlfahrtsstiftung zum Stand 31.12.2015 aufgeführten Rücklagenbildung wird zugestimmt.",
+          "4. Das Ergebnis der Jahresrechnung 2015 der Allgemeinen Wohlfahrtsstiftung wird zur Kenntnis genommen. Die Jahresrechnung 2015 wird dem Rechnungsprüfungsamt der Stadt zur örtlichen Prüfung zugeleitet (Art.103 Abs. GO)."
+        ]
+      }
+    },
+    {
+      "number": "9",
+      "title": "Jahresrechnung 2015 der Dorndorff- und von Winterbachstiftung",
+      "reference": "VL-143/2016",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "1. Jahresabschluss 2015:",
+          "Die Jahresrechnung 2015 der Dorndorff- und von Winterbachstiftung schließt wie folgt ab:",
+          "Haushaltsplan 2015 Rechnungsergebnis 2015 Verwaltungshaushalt E/A 6.000,00 6.526,09 Vermögenshaushalt E/A 112.750,00 121.628,47",
+          "Die Zinseinnahmen lagen mit 3.902,09 € über dem Ansatz von 3.600 €. An Pachteinnahmen fielen 2.624 € (Ansatz 2.400 €) an, an Haus- und Grundstückslasten sowie sonstige Betriebskosten 133,70 €. Die Verwaltungskostenerstattung an die Stadt betrug 663,58 € (Ansatz 600 €). An Ausschüttungen waren 2.250 € eingeplant. Hiervon wurde satzungsgemäß 280 € ausgeschüttet.",
+          "Anfallende Mehrausgaben bei der HhSt. 0.8811.6721 in Höhe von 63,58 € konnten durch Minderausgaben bei HhSt. 0.8811.5410 gedeckt werden.",
+          "Der Überschuss des Verwaltungshaushaltes betrug 5.448,81€ (Ansatz 2.750 €) und wurde über den Vermögenshaushalt der Rücklage zugeführt.",
+          "2015 konnte ein der Stiftung gehörendes Baugrundstück im Baugebiet Heckenacker verkauft werden. Hierfür waren Einnahmen von insgesamt 110.000 € eingeplant. Der tatsächliche Erlös betrug 116.179,66 €. Dieser wird vollständig dem Grundstockvermögen zugeschlagen. Eine Übersicht über den Grundstücksbestand zum 31.12.2015 ist als Anlage 3 beigefügt.",
+          "Das Kapitalvermögen der Allg. Unterrichtstiftung beträgt zum 31.12.2015 EUR somit 258.954,89 €. Das Vermögen ist festverzinslich angelegt.",
+          "2. Nachweis der Mittelverwendung:",
+          "Aus dem Gebot, das Grundstockvermögen in seinem (realen) Wert zu erhalten, ergibt sich bei Kapitalvermögen die Forderung, die allgemeine Inflation auszugleichen. Unter Beachtung der steuerrechtlichen Vorgaben ist dies nur im Rahmen der Bildung einer sog. freien Rücklage möglich. Dieser darf jährlich höchstens ein Drittel des Überschusses zugeführt werden (§ 62 Abs. 1 Nr. 3 AO). Der BKPV empfiehlt, diese Vorgabe -soweit möglich- in voller Höhe auszuschöpfen. Dies dient als Nachweis zum Erhalt des Grundstockvermögens.",
+          "Im Rechnungsjahr 2015 wird diese Vorgabe erreicht (siehe Anlage 2). Die Zuführung in die freie Rücklage beträgt 1.909,60 €. Darüber hinaus können 3.539,21 € der Verwendungsrücklage zugeführt werden. Diese Mittel stehen für weitere Ausschüttungen zur Verfügung."
+        ],
+        "costs": [
+          "Siehe Anlagen."
+        ],
+        "decision": [
+          "1. Die Rücklagenübersicht und die Übersicht Grundstücksbestand der Dorndorff- und von Winterbachstiftung zum Stand 31.12.2015 wird zur Kenntnis genommen.",
+          "2. Der in der Rücklagenübersicht der Dorndoff- und von Winterbachstiftung zum Stand 31.12.2015 aufgeführten Rücklagenbildung wird zugestimmt.",
+          "3. Das Ergebnis der Jahresrechnung 2015 der Dorndorff- und von Winterbachstiftung wird zur Kenntnis genommen. Die Jahresrechnung 2015 wird dem Rechnungsprüfungsamt der Stadt zur örtlichen Prüfung zugeleitet (Art.103 Abs. GO)."
+        ]
+      }
+    },
+    {
+      "number": "10",
+      "title": "Haushaltsüberschreitungen 2015",
+      "reference": "VL-163/2016",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Die vorläufige Jahresrechnung der Stadt weist bei folgenden Ausgabehaushaltsstellen über/außerplanmäßige Ausgaben aus, deren Genehmigungen in den Zuständigkeitsbereich des Stadtrates fallen:",
+          "Stadt:",
+          "0.7620.6412 Umsatzsteuer Mehrzweckhalle 62.563,83 € 0.7901.6412 Umsatzsteuer RTS 38.027,88 €",
+          "Summe 100.591,71 €",
+          "Zur Begründung der einzelnen Überschreitungen wird auf die beiliegenden Anträge der Wirtschafter verwiesen."
+        ],
+        "costs": [
+          "Sämtliche Überschreitungen konnten durch Mehreinnahmen bzw. Ausgabeneinsparungen an anderer Stelle gedeckt werden."
+        ],
+        "decision": [
+          "Der Stadtrat genehmigt die überplan-/außerplanmäßigen Ausgaben des Haushaltsjahres 2015 bei den HhSt. 0.7620.6412 und 0.7901.6412 der Stadt nach Maßgabe der Vorschläge der Stadtkämmerei."
+        ]
+      }
+    },
+    {
+      "number": "11",
+      "title": "Denkmalpflegezuschuss und Städtebaufördermittel der Stadt zur Sanierung und Umbau des Anwesens Spitalgasse 48 der Hospitalstiftung z.Hl. Geist",
+      "reference": "VL-161/2016",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "1. Mit Beschluss vom 23.07.2015 (VL-207/2015) hat der Stadtrat der Hosp.Stiftung z.Hl. Geist zu den denkmalpflegerischen Mehraufwand beim Umbau des Anwesens Spitalgasse 48 einen Denkmalpflegezuschuss von 29.397 € gewährt. Der Landkreis Ansbach hat mit Schreiben vom 27.07.2015 eine Zuwendung in gleicher Höhe in Aussicht gestellt.",
+          "Im Zuge der Leistungsphase 3 der Planung haben sich bei den Kostengruppen 300 und 400 Mehrkosten ergeben. Dies führte dazu, dass sich auch der denkmalpflegerische Mehraufwand auf 2.150.000 € erhöht hat. Die Hospitalstiftung hat einen entsprechenden Erhöhungsantrag beim Landkreis Ansbach gestellt, über den aber noch nicht entschieden ist.",
+          "Nach seinen Richtlinien gewährt der Landkreis Ansbach einen Denkmalpflegezuschuss nur, wenn sich die Sitzkommune mit einem gleich hohen Zuschuss beteiligt. Der Zuschuss des Landkreises wird voraussichtlich 43.000 € betragen.",
+          "Die Verwaltung schlägt daher vor, dass der Zuschuss der Stadt zum denkmalpflegerischen Mehraufwand ebenfalls auf 43.000 € erhöht wird.",
+          "2. Zur selben Maßnahme hat die Hospitalstiftung auch einen Antrag auf Städtebaufördermittel bei der Regierung von Mittelfranken gestellt. Mit Schreiben vom 24.02.2016 hat die Regierung der Maßnahme zugestimmt und eine Förderpauschale für Fassaden- und Dachsanierung in Höhe von 160.000 € errechnet. Hierzu wird ein Zuschuss von 96.000 € in Aussicht gestellt. Der Anteil der Stadt würde somit 64.000 € betragen."
+        ],
+        "costs": [
+          "zu 1: Am 27.07.2015 wurde der bereits beschlossene Zuschuss i.H.v. 29.397 € an die Hospitalstiftung ausgezahlt. Im Jahr 2016 würden daher nur noch 13.603 € kassenwirksam. Bei der HhSt. 1.3650.9881 stehen Haushaltsmittel i.H.v. 24.000 € zur Verfügung.",
+          "zu 2: Bei der HhSt. 1.3650.9880 Städtebaufördermittel für Privatsanierungen stehen im HJ 2016 insgesamt 193.512,50 € (einschl. Haushaltsausgabereste) zur Verfügung."
+        ],
+        "decision": [
+          "1. Die Stadt Rothenburg ob der Tauber gewährt der Hospitalstiftung z.Hl. Geist zum denkmalpflegerischen Mehraufwand bei Umbau des Gebäudes Spitalgasse 48 in Abänderung des Beschlusses vom 23.07.2015 (VL-207/2015) einen Denkmalpflegezuschuss in Höhe von 43.000 €.",
+          "2. Die Stadt Rothenburg ob der Tauber gewährt der Hospitalstiftung z.Hl. Geist zur Fassaden- und Dachsanierung des Anwesens Spitalgasse 48 eine Förderpauschale aus Städtebaufördermitteln in Höhe von 160.000 €. Hierzu wird ein Zuschuss aus Städtebaufördermittel in Höhe von 96.000 € in Anspruch genommen. Die Gewährung erfolgt vorbehaltlich der Bewilligung durch die Regierung von Mittelfranken."
+        ]
+      }
+    },
+    {
+      "number": "12",
+      "title": "Gewährung eines Zuschusses der Dorndorff- und von Winterbachstiftung an das Evang. Jugendwerk für die Durchführung des Konfi-Camps 2016",
+      "reference": "VL-168/2016",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Das Evang. Jugendwerk Rothenburg hat mit Schreiben vom 11.05.2016 einen Antrag auf nachträgliche Unterstützung des Konficamps 2016 aus Mitteln der Dorndorff- und von Winterbachstiftung gestellt.",
+          "In den vergangenen Jahren hat die Stadt für jede teilnehmende Schülerin/Schüler aus Rothenburg einen Zuschuss von 5 € pro Person gewährt. Am Konficamp 2016 nehmen voraussichtlich 36 Schülerinnen und Schüler aus Rothenburg daran teil. Außerdem sollen 1 Auszubildender sowie 10 Schülerinnen und Schüler als MitarbeiterInnen angelernt werden. Beantragt wird ein Zuschuss somit für insgesamt ca. 46 Personen.",
+          "Da in der Vergangenheit die der Stiftung zur Verfügung stehenden Mittel nicht ausgeschöpft wurden, schlägt die Verwaltung vor, den Zuschuss pro Person auf 10 € zu erhöhen."
+        ],
+        "costs": [
+          "Zuschuss insgesamt ca. 460 €; Haushaltsmittel in Höhe von 2.200 € stehen bei der HhSt. 0.8811.7180 zur Verfügung."
+        ],
+        "decision": [
+          "Für das Konficamp 2016 wird dem Evang. Jugendwerk Rothenburg aus Mitteln der Dorndorff- und von Winterbachstiftung ein Zuschuss in Höhe von 460 € gewährt."
+        ]
+      }
+    },
+    {
+      "number": "13",
+      "title": "Zuschussantrag des Reichsstadtgymnasiums zum Schüleraustausch mit den USA",
+      "reference": "VL-180/2016",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Mit Schreiben vom 11.05.2016 beantragt das Reichsstadtgymnasium Rothenburg (RSG), den in diesem Jahr stattfindenden Schüleraustausch mit der Adolpho Camarillo High School in Camarillo, Californien, zu bezuschussen.",
+          "2 Lehrkräfte und 30 Schülerinnen/Schüler werden 3 Wochen bei Gastfamilien untergebracht und neben dem regelmäßigen Schulbesuch gemeinsame Unterrichtsprojekte durchführen. Die Kosten werden pro Teilnehmer ca. 1.400 € betragen. Das RSG bittet um einen Zuschuss, um z.B. das Rahmenprogramm mit Stadtführungen, Ausflügen etc. finanzieren zu können.",
+          "Die Stadt hat bisher derartige Schüleraustausche nur bezuschusst, wenn Partnerstädte (Sudal, Athis-Monts, Uchiko) oder befreundete Städte (z.B. Montagnana) Ziel des Austausches waren. Im vorliegenden Fall handelt es sich um eine reine Schulfreundschaft. Nach Ansicht der Verwaltung sollte sich die Stadt deshalb hier nicht mit einem Zuschuss beteiligen."
+        ],
+        "costs": [
+          "Entfällt."
+        ],
+        "decision": [
+          "Der Antrag des Reichsstadtgymnasiums auf Förderung des USA-Schüleraustausches wird abgelehnt."
+        ]
+      }
+    },
+    {
+      "number": "14",
+      "title": "Einführung der offenen Ganztagsbetreuung in der Grundschule im Schuljahr 2016/17",
+      "reference": "VL-173/2016",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Schul- und Sportverwaltung",
+        "background": [
+          "Nachdem die offene Ganztagsbetreuung unter staatlicher Trägerschaft in Schulen ab der 5. Jahrgangsstufe bereits seit vielen Jahren erfolgreich durchgeführt wird (u. a. in der Valentin-Ickelsamer-Mittelschule Rothenburg o. d. T.), hat der Freistaat Bayern dies nun auch auf den Bereich der Grundschulen ausgedehnt.",
+          "Das Bay. Kultusministerium hat im Frühjahr ein entsprechendes Interessenbekundungsverfahren an Grundschulen durchgeführt, an dem auch wir uns beteiligt haben. Nach nun erfolgter Mitteilung des Bay. Kultusministeriums erfüllt die Luitpold-Grundschule Rothenburg o. d. T. alle geforderten Voraussetzungen (u. a. Mensa) für eine offene Ganztagsbetreuung. Der verbindliche Antrag auf Einrichtung der offenen Ganztagsbetreuung muss nun bis 10.06.2016 der Regierung von Mittelfranken vorliegen. Die bisherige Mittagsbetreuung durch den Förderverein würde hierbei durch die offene Ganztagsbetreuung abgelöst.",
+          "Vorgesehen ist eine Betreuung im Anschluss an den Vormittagsunterricht von Montag bis einschließlich Freitag jeweils bis 14 Uhr (Kurzgruppe) und/oder in Regelgruppen bis 15.30/16 Uhr. Nach Mitteilung der Schulleitung ist aufgrund der derzeitigen Anmeldezahlen von voraussichtlich 2 bis 3 Gruppen auszugehen.",
+          "Obwohl der Freistaat Bayern die Trägerschaft der offenen Ganztagsschule übernimmt, ist der Sachaufwandsträger gesetzlich zu einer Mitfinanzierung i. H. v. 5.500 € je Gruppe/Schuljahr (2.500 € bzw. 5.000 € je Kurzgruppe) verpflichtet. Die Abdeckung der Mittagsverpflegung, Betreuung von Hausaufgaben und Freizeitaktivitäten kann dabei durch Beschäftigte des Freistaates Bayern oder durch Fachpersonal von Kooperationspartnern (wie Kommunen und freien gemeinnützigen Trägern) erfolgen. Die Entscheidung wie bzw. wer eingesetzt wird trifft der/die Schulleiter/in als Vertreter/in des Freistaates Bayern im Rahmen des vom Freistaat für den Personalaufwand genehmigten Budgets.",
+          "Da die hohe Anzahl von Anmeldungen zeigt, dass ein Bedarf für eine offene Ganztagsbetreuung vorhanden ist, wird die Zustimmung zur Einführung der offenen Ganztagsbetreuung vorgeschlagen. Hiermit würde die Vereinbarkeit von Familie und Beruf für die Eltern gefördert und zukunftsorientiert die Familienfreundlichkeit erhöht.",
+          "Voraussichtlich wird im neuen Schuljahr zudem auch der gebundene Ganztagszug (beginnend mit der 3. Jahrgangsstufe) vom Bay. Kultusministerium genehmigt. Gemeinsam mit der offenen Ganztagsbetreuung stehen künftig dann mehrere Ganztagsbetreuungsmöglichkeiten zur Auswahl, die je nach Bedarf in Anspruch genommen werden können."
+        ],
+        "costs": [
+          "Gesetzlich festgelegte Mitfinanzierung der Stadt je Gruppe 5.500 €/Schuljahr (2.500 € bzw. 5.000 € je Kurzgruppe). Somit insgesamt voraussichtlich 16.000 € im Schuljahr 2016/17 (im Haushaltsjahr 2016 anteilig 8.000 €) bei 1 Kurzgruppe und 2 Regelgruppen. Sollten weitere Gruppen gebildet und genehmigt werden, erhöht sich die Mitfinanzierung entsprechend. Im Haushalt 2016 stehen hierfür 11.000 € bei Hhst. 0.2100.5750 zur Verfügung."
+        ],
+        "decision": [
+          "Die Stadt Rothenburg ob der Tauber stimmt der Einführung der offenen Ganztagsbetreuung in der Grundschule im Schuljahr 2016/17 zu und trägt die gesetzlich festgelegte Mitfinanzierung."
+        ]
+      }
+    },
+    {
+      "number": "15",
+      "title": "Vergaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "15.1",
+      "title": "Neubau einer Mehrzweckhalle, Friedrich-Hörner-Weg 11, Rothenburg ob der Tauber - Fliesen- und Plattenarbeiten",
+      "reference": "VL-164/2016",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Von den Firmen die im Rahmen einer öffentlichen Ausschreibung Angebotsunterlagen angefordert hatten, beteiligten sich an der Submission 5 Firmen. Das Architekturbüro Baurconsult, Haßfurt, schlägt nach Wertung der eingereichten Angebote vor, der Fa. Kachelofen & Fliesen, Frank Simon, Schkeudiz, den Auftrag auf der Grundlage des Angebotes vom 06.05.2016 zu erteilen. Nach Prüfung aller Kriterien schließt sich das Stadtbauamt dem Vergabevorschlag des Architekturbüros an."
+        ],
+        "costs": [
+          "Mittel stehen im Rahmen der Gesamtbaumaßnahme zur Verfügung. Kostenschätzung EUR 93.354,69; Auftragssumme EUR 88.946,07; Minderkosten EUR 4.408,62."
+        ],
+        "decision": [
+          "Der Auftrag für die Fliesen- und Plattenarbeiten beim Neubau einer Mehrzweckhalle, Friedrich-Hörner-Weg 11, wird der Fa. Kachelofen & Fliesen, Frank Simon, Schkeudiz, erteilt. Auftragsgrundlage ist das Angebot vom 06.05.2016; die Auftragssumme beträgt EUR 90.761,30 ./. 2,0 % Nachlass ohne Bedingung."
+        ]
+      }
+    },
+    {
+      "number": "15.2",
+      "title": "Neubau einer Mehrzweckhalle, Friedrich-Hörner-Weg 11, Rothenburg ob der Tauber - Zugangskontrolle",
+      "reference": "VL-165/2016",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Von den vom Stadtbauamt im Rahmen einer beschränkten Ausschreibung zur Angebotsabgabe aufgeforderten Firmen beteiligten sich an der Submission 4 Firmen. Das Architekturbüro Baurconsult, Haßfurt, schlägt nach Wertung der eingereichten Angebote vor, der Fa. Kaba GmbH, Dreieich, den Auftrag auf der Grundlage des Angebotes vom 02.05.2016 zu erteilen. Nach Prüfung aller Kriterien schließt sich das Stadtbauamt dem Vergabevorschlag des Architekturbüros an."
+        ],
+        "costs": [
+          "Mittel stehen im Rahmen der Gesamtbaumaßnahme zur Verfügung.",
+          "Kostenschätzung EUR 39.210,50; Auftragssumme EUR 40.440,54; Mehrkosten EUR 1.230,04."
+        ],
+        "decision": [
+          "Der Auftrag für die Zugangskontrolle beim Neubau einer Mehrzweckhalle, Friedrich-Hörner-Weg 11, wird der Fa. Kaba GmbH, Dreieich, erteilt. Auftragsgrundlage ist das Angebot vom 02.05.2016; die Auftragssumme beträgt EUR 40.440,54."
+        ]
+      }
+    },
+    {
+      "number": "15.3",
+      "title": "Neubau einer Mehrzweckhalle, Friedrich-Hörner-Weg 11, Rothenburg ob der Tauber - Malerarbeiten",
+      "reference": "VL-166/2016",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Von den Firmen die im Rahmen einer öffentlichen Ausschreibung Angebotsunterlagen angefordert hatten, beteiligten sich an der Submission 7 Firmen. Das Architekturbüro Baurconsult, Haßfurt, schlägt nach Wertung der eingereichten Angebote vor, der Fa. Heinrich Schmid GmbH & Co. KG, Schweinfurt, den Auftrag auf der Grundlage des Angebotes vom 09.05.2016 zu erteilen. Nach Prüfung aller Kriterien schließt sich das Stadtbauamt dem Vergabevorschlag des Architekturbüros an."
+        ],
+        "costs": [
+          "Mittel stehen im Rahmen der Gesamtbaumaßnahme zur Verfügung. Kostenschätzung EUR 33.977,06; Auftragssumme EUR 61.423,64; Mehrkosten EUR 27.446,58.",
+          "Die Mehrkosten entstehen durch das Lasieren des Sichtbetons (ca. EUR 7.000,--). Das Lasieren ist erforderlich, weil die Flächen entgegen der ursprünglichen Planung nicht verputzt werden. Außerdem wurde die Beschichtung der Böden u.a. im Foyer vom Estrichleger in das Leistungsverzeichnis für die Malerarbeiten (ca. EUR 25.631,19) verschoben.",
+          "Die Mehrkosten sind somit durch Wegfall der Putzarbeiten und Leistungsverschiebung aus den Estricharbeiten gedeckt."
+        ],
+        "decision": [
+          "Der Auftrag für die Malerarbeiten beim Neubau einer Mehrzweckhalle, Friedrich-Hörner-Weg 11, wird der Fa. Heinrich Schmid GmbH & Co. KG, Schweinsfurt, erteilt. Auftragsgrundlage ist das Angebot vom 09.05.2016; die Auftragssumme beträgt EUR 61.423,64."
+        ]
+      }
+    },
+    {
+      "number": "16",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "17",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

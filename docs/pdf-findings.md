@@ -53,6 +53,15 @@ Abstimmungsergebnis, zum Beispiel „Einstimmig“ oder „8 Ja-Stimme(n),
 gesetzt, seit 2012 mit Sprachangabe Deutsch. Keines enthält Strukturangaben
 („Tags“) für Überschriften, Absätze und Tabellen.
 
+## Beschlusstexte
+
+- Der Titel ist eingerückt, manchmal auch der Beschluss danach. Wo der Titel
+  endet, verrät erst die Tagesordnung.
+- Ein Punkt kann mehrere Abstimmungen enthalten, jede mit eigenem Ergebnis.
+- Am Ende steht mitunter ein leerer Vordruck „Abstimmungsergebnis:“.
+- Der gefasste Beschluss weicht öfter vom Vorschlag ab, zum Beispiel bei Preisen
+  oder Fristen. Deshalb zeigt die Seite beide.
+
 ## Tipps für die Erstellung
 
 Vieles davon hilft vor allem Menschen, die mit Vorleseprogrammen, auf dem

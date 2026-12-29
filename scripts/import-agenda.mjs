@@ -109,7 +109,7 @@ export function toParagraphs(rawLines) {
   const lines = rawLines.map((line) => ({
     ...line,
     text: line.text
-      .replace(/^([•·\uE000-\uF8FF] ?|o (?=\p{L}))/u, "- ")
+      .replace(/^([•·\uE000-\uF8FF] ?|o (?=\p{L})|-(?=\p{Lu}\p{Ll}))/u, "- ")
       .replace(/ ?[\uE000-\uF8FF]/gu, "")
   }));
   const right = Math.max(...lines.map(({ end = 0 }) => end));

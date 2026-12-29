@@ -1,0 +1,23 @@
+{
+  "1": [
+    {
+      "text": [
+        "Die Niederschrift der Sitzung des öffentlichen Teils vom 02.06.2016 wird genehmigt."
+      ],
+      "result": [
+        "Einstimmig"
+      ]
+    }
+  ],
+  "2": [
+    {
+      "text": [
+        "Die Niederschrift der Sitzung des öffentlichen Teils vom 30.06.2016 wird genehmigt."
+      ],
+      "result": [
+        "Einstimmig",
+        "Abstimmung ohne Stadtrat Schönborn."
+      ]
+    }
+  ]
+}

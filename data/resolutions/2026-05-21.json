@@ -1,0 +1,33 @@
+{
+  "1": [
+    {
+      "text": [
+        "Die Niederschrift der Sitzung des öffentlichen Teils vom 26.03.2026 wird genehmigt."
+      ],
+      "result": [
+        "Einstimmig",
+        "keine Gegenstimme."
+      ]
+    }
+  ],
+  "3": [
+    {
+      "text": [
+        "Die Beauftragung der Nachträge 01 – 03 der Firma Antritt-Bau GmbH + Co. KG, Arberg, in Höhe von 70.264,59 € (brutto), auf Grundlage der Angebote vom 04.06.2025, 18.02.2026 und 14.04.2026, wird genehmigt."
+      ],
+      "result": [
+        "Einstimmig"
+      ]
+    }
+  ],
+  "5": [
+    {
+      "text": [
+        "Die Stadt Rothenburg o.d.T. als Sachaufwandsträger der Grundschule stimmt der Fortsetzung der offenen Ganztagsbetreuung im Schuljahr 2026/27 zu und trägt die gesetzlich festgelegte Mitfinanzierung."
+      ],
+      "result": [
+        "Einstimmig"
+      ]
+    }
+  ]
+}
