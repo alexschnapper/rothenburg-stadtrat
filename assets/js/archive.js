@@ -1,6 +1,6 @@
 /*
  * Vergangene Sitzungen von Stadtrat und Ausschüssen und ob ihre Tagesordnung eingepflegt ist.
- * Nutzt site.js, meetings.js und agendaElement() aus agenda.js.
+ * Nutzt site.js, meetings.js und agenda.js.
  */
 // Stadtrat: "2026-11-26", Ausschüsse mit Kürzel: "2026-09-28-bau".
 const AGENDA_ID_PATTERN = /^\d{4}-\d{2}-\d{2}(-[a-z]+)?$/;
@@ -53,7 +53,7 @@ const committeeLabel = (committee) =>
   uiText(`committees.${committee}`, "Ausschuss");
 
 const createCommitteeTag = (committee) =>
-  agendaElement(
+  createElement(
     "span",
     `committee-tag${committee === "council" ? " committee-council" : ""}`,
     committeeLabel(committee)
@@ -85,7 +85,7 @@ function describeCounts({ items, resolutions } = {}) {
 
 function createArchiveItem(meeting, isAvailable, isShown, counts) {
   const { date, committee, title, agendaUrl } = meeting;
-  const item = agendaElement("li", "archive-item");
+  const item = createElement("li", "archive-item");
   const longDate = formatMeetingDate(archiveDate(date), {
     day: "numeric",
     month: "long",
@@ -95,8 +95,8 @@ function createArchiveItem(meeting, isAvailable, isShown, counts) {
   // Beim Stadtrat nennt der Kalender den Anlass, etwa "2. Lesung Haushalt".
   const subject =
     committee === "council" ? title.replace(/^Stadtrat\s*–?\s*/, "") : "";
-  const name = agendaElement("p", "archive-date");
-  const status = agendaElement(
+  const name = createElement("p", "archive-date");
+  const status = createElement(
     "p",
     isAvailable ? "archive-available" : "archive-missing",
     isAvailable
@@ -105,7 +105,7 @@ function createArchiveItem(meeting, isAvailable, isShown, counts) {
   );
 
   if (isAvailable) {
-    const link = agendaElement("a", "", longDate);
+    const link = createElement("a", "", longDate);
 
     link.href = `?sitzung=${meetingId(meeting)}#agenda`;
     link.setAttribute("aria-label", `${longDate}, ${label}`);
@@ -122,11 +122,11 @@ function createArchiveItem(meeting, isAvailable, isShown, counts) {
   name.append(" ", createCommitteeTag(committee));
 
   if (subject) {
-    name.append(agendaElement("span", "archive-subject", ` ${subject}`));
+    name.append(createElement("span", "archive-subject", ` ${subject}`));
   }
 
   if (!isAvailable && agendaUrl) {
-    const original = agendaElement(
+    const original = createElement(
       "a",
       "",
       uiText("archive.original", "Original ansehen")
@@ -162,22 +162,22 @@ const fillCounts = (text, count, total) =>
 
 // Ein Reiter mit Jahr und Stand und der zugehörige Bereich mit der Liste.
 function createArchiveYear(year, isComplete, ids, shownId, counts) {
-  const tab = agendaElement("button", "archive-tab");
-  const count = agendaElement("span", "archive-tab-count");
-  const panel = agendaElement("div", "archive-panel");
-  const notice = agendaElement("p", "archive-incomplete");
-  const empty = agendaElement(
+  const tab = createElement("button", "archive-tab");
+  const count = createElement("span", "archive-tab-count");
+  const panel = createElement("div", "archive-panel");
+  const notice = createElement("p", "archive-incomplete");
+  const empty = createElement(
     "p",
     "archive-incomplete",
     uiText("archive.empty", "Für diese Auswahl sind keine Sitzungen bekannt.")
   );
-  const list = agendaElement("ul", "archive-list");
+  const list = createElement("ul", "archive-list");
 
   tab.type = "button";
   tab.id = `archiveTab${year}`;
   tab.setAttribute("role", "tab");
   tab.setAttribute("aria-controls", `archivePanel${year}`);
-  tab.append(agendaElement("span", "archive-tab-year", year), " ", count);
+  tab.append(createElement("span", "archive-tab-year", year), " ", count);
 
   panel.id = `archivePanel${year}`;
   panel.setAttribute("role", "tabpanel");
@@ -277,7 +277,7 @@ function setupArchiveFilter(meetings, onChange) {
     ["", uiText("archive.filterAll", "Alle Gremien")],
     ...usedCommittees(meetings)
   ].map(([committee, label]) => {
-    const chip = agendaElement("button", "archive-chip", label);
+    const chip = createElement("button", "archive-chip", label);
 
     chip.type = "button";
     chip.addEventListener("click", () => {
@@ -310,15 +310,15 @@ function setupArchiveFilter(meetings, onChange) {
 // Der Balken ist nur Bild, der Satz darüber nennt dieselben Zahlen.
 function createProgress(text, meetings, ids) {
   const count = countAvailable(meetings, ids);
-  const item = agendaElement("li", "archive-progress-item");
-  const track = agendaElement("div", "archive-track");
-  const bar = agendaElement("div", "archive-bar");
+  const item = createElement("li", "archive-progress-item");
+  const track = createElement("div", "archive-track");
+  const bar = createElement("div", "archive-bar");
 
   bar.style.width = `${(count / meetings.length) * 100}%`;
   track.setAttribute("aria-hidden", "true");
   track.append(bar);
   item.append(
-    agendaElement(
+    createElement(
       "p",
       "",
       fillCounts(text, count, meetings.length).replace(

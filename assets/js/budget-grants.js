@@ -45,17 +45,17 @@ function sumGrantSources(projects) {
 }
 
 function createGrantLegend() {
-  const legend = budgetElement(
+  const legend = createElement(
     "ul",
     "budget-legend",
     ...[
       ["swatch-open", "Ausgaben"],
       ["swatch-covered", "Zuschüsse"]
     ].map(([className, label]) => {
-      const swatch = budgetElement("span", `budget-swatch ${className}`);
+      const swatch = createElement("span", `budget-swatch ${className}`);
       swatch.setAttribute("aria-hidden", "true");
 
-      return budgetElement("li", "", swatch, label);
+      return createElement("li", "", swatch, label);
     })
   );
   legend.setAttribute("role", "list");
@@ -78,14 +78,14 @@ function createGrantChart(title, points, initialYear) {
             ["swatch-open", spending],
             ["swatch-covered", grants]
           ].map(([className, value]) => {
-            const bar = budgetElement("span", `chart-bar ${className}`);
+            const bar = createElement("span", `chart-bar ${className}`);
 
             bar.style.height = `${Math.abs(position(value) - position(0))}%`;
             bar.style.bottom = `${position(Math.min(value, 0))}%`;
             // Ohne Betrag bliebe sonst der Rand sichtbar.
             bar.hidden = value === 0;
 
-            return budgetElement("span", "chart-slot", bar);
+            return createElement("span", "chart-slot", bar);
           })
         );
       });
@@ -98,7 +98,7 @@ function createGrantHead({ name, grants, spending }, maximum) {
     ["swatch-open", spending],
     ["swatch-covered", grants]
   ].map(([className, value]) => {
-    const bar = budgetElement("span", `grant-bar ${className}`);
+    const bar = createElement("span", `grant-bar ${className}`);
 
     bar.style.width = `${(Math.max(value, 0) / maximum) * 100}%`;
     bar.setAttribute("aria-hidden", "true");
@@ -107,24 +107,24 @@ function createGrantHead({ name, grants, spending }, maximum) {
     return bar;
   });
 
-  return budgetElement(
+  return createElement(
     "summary",
     "",
-    budgetElement(
+    createElement(
       "span",
       "area-head",
-      budgetElement("span", "area-name", name),
+      createElement("span", "area-name", name),
       " ",
-      budgetElement(
+      createElement(
         "span",
         "",
-        budgetElement("strong", "", `Zuschüsse ${formatMillions(grants)}`),
+        createElement("strong", "", `Zuschüsse ${formatMillions(grants)}`),
         ` · Ausgaben ${formatMillions(spending)}`
       ),
       ...(grants > spending
         ? [
             " ",
-            budgetElement(
+            createElement(
               "span",
               "area-examples",
               "in diesen Jahren mehr Zuschüsse als Ausgaben"
@@ -139,14 +139,14 @@ function createGrantHead({ name, grants, spending }, maximum) {
 function createGrantProject(row, columns, year, maximum) {
   const { name, project } = row;
 
-  return budgetElement(
+  return createElement(
     "li",
     "",
-    budgetElement(
+    createElement(
       "details",
       "area",
       createGrantHead(row, maximum),
-      budgetElement(
+      createElement(
         "div",
         "area-content",
         createGrantLegend(),
@@ -224,7 +224,7 @@ function renderGrants({ documents }, year) {
     .append(createGrantLegend(), overview);
   document.getElementById("budgetGrantSources").append(
     ...sources.map(([name, amount]) =>
-      budgetElement(
+      createElement(
         "li",
         "area-static",
         createAreaHead({

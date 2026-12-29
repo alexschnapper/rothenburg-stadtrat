@@ -274,7 +274,7 @@ function renderComparison(pairs) {
 function renderDocuments({ documents }) {
   document.getElementById("budgetDocuments").append(
     ...documents.map(({ year, createdAt, page }) =>
-      budgetElement(
+      createElement(
         "li",
         "",
         `Haushalt ${year}, Stand ${formatBudgetDate(createdAt)}, ` +

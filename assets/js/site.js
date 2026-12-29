@@ -1,6 +1,6 @@
 /*
- * Gemeinsame Funktionen aller Seiten: Daten laden, Texte einsetzen und
- * Buildinformationen in der Fußzeile. Wird vor den anderen Skripten geladen.
+ * Gemeinsame Funktionen aller Seiten: Elemente erzeugen, Daten laden, Texte
+ * einsetzen und Buildinformationen in der Fußzeile. Wird vor den anderen Skripten geladen.
  */
 const SITE_ROOT = new URL("../../", document.currentScript.src);
 
@@ -9,6 +9,36 @@ let uiTexts = null;
 // Fragt immer nach, ob es neuere Daten gibt, statt alte aus dem Cache zu nehmen.
 const fetchData = (path) =>
   fetch(new URL(path, SITE_ROOT), { cache: "no-cache" });
+
+/*
+ * Erzeugt ein Element mit Klasse und Inhalt. Inhalte sind Texte oder Elemente;
+ * fehlende (undefined, null, "") entfallen.
+ */
+function createElement(name, className, ...children) {
+  const element = document.createElement(name);
+
+  if (className) {
+    element.className = className;
+  }
+
+  element.append(
+    ...children.filter((child) => child !== null && child !== undefined && child !== "")
+  );
+
+  return element;
+}
+
+function createSvgElement(name, attributes = {}, ...children) {
+  const element = document.createElementNS("http://www.w3.org/2000/svg", name);
+
+  for (const [attribute, value] of Object.entries(attributes)) {
+    element.setAttribute(attribute, value);
+  }
+
+  element.append(...children);
+
+  return element;
+}
 
 async function loadJson(path) {
   const response = await fetchData(path);

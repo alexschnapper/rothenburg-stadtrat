@@ -35,18 +35,6 @@ const KEY_FIGURES = {
 
 /* Hilfen */
 
-function budgetElement(name, className, ...children) {
-  const element = document.createElement(name);
-
-  if (className) {
-    element.className = className;
-  }
-
-  element.append(...children);
-
-  return element;
-}
-
 // Verhindert "-0" und nutzt das typografische Minuszeichen.
 function formatNumber(value, digits = 0) {
   const factor = 10 ** digits;
@@ -110,8 +98,8 @@ function createYearChart(title, groups, initialYear, { values, scale, describe, 
   const minimum = Math.min(0, ...values);
   const range = maximum - minimum;
   const position = (value) => ((value - minimum) / range) * 100;
-  const readout = budgetElement("p", "chart-readout");
-  const plot = budgetElement("div", "chart-plot");
+  const readout = createElement("p", "chart-readout");
+  const plot = createElement("div", "chart-plot");
 
   const select = (group, element) => {
     plot.querySelector(".is-active")?.classList.remove("is-active");
@@ -134,24 +122,24 @@ function createYearChart(title, groups, initialYear, { values, scale, describe, 
       : Number.isInteger(step / scale.divisor) ? 0 : 1;
 
   for (const value of lines) {
-    const line = budgetElement(
+    const line = createElement(
       "span",
       "chart-line",
-      budgetElement("span", "", formatNumber(value / scale.divisor, value ? digits : 0))
+      createElement("span", "", formatNumber(value / scale.divisor, value ? digits : 0))
     );
     line.style.bottom = `${position(value)}%`;
     plot.append(line);
   }
 
   const elements = groups.map((group) => {
-    const element = budgetElement("div", "chart-group");
+    const element = createElement("div", "chart-group");
     const year = String(group.year);
 
     element.append(
-      budgetElement(
+      createElement(
         "span",
         "chart-year",
-        budgetElement("span", "", year.slice(0, 2)),
+        createElement("span", "", year.slice(0, 2)),
         year.slice(2)
       )
     );
@@ -165,18 +153,18 @@ function createYearChart(title, groups, initialYear, { values, scale, describe, 
     return element;
   });
 
-  plot.append(budgetElement("div", "chart-groups", ...elements));
+  plot.append(createElement("div", "chart-groups", ...elements));
   draw({ plot, elements, position });
 
   // Die Tabelle darunter enthält dieselben Werte für Screenreader.
-  const chart = budgetElement("div", "chart", readout, plot);
+  const chart = createElement("div", "chart", readout, plot);
   chart.setAttribute("aria-hidden", "true");
 
-  return budgetElement(
+  return createElement(
     "div",
     "chart-block",
-    budgetElement("h3", "", title),
-    budgetElement("p", "chart-unit", scale.unit),
+    createElement("h3", "", title),
+    createElement("p", "chart-unit", scale.unit),
     chart
   );
 }
@@ -202,27 +190,25 @@ function createColumnChart(title, groups, initialYear, scale = MILLIONS) {
       groups.forEach(({ columns }, index) => {
         elements[index].prepend(
           ...columns.map(({ kind, value }) => {
-            const bar = budgetElement(
+            const bar = createElement(
               "span",
               `chart-bar bar-${value === null ? "missing" : kind}`
             );
 
             if (value === null) {
-              return budgetElement("span", "chart-slot", bar);
+              return createElement("span", "chart-slot", bar);
             }
 
             bar.style.height = `${Math.abs(position(value) - position(0))}%`;
             bar.style.bottom = `${position(Math.min(value, 0))}%`;
 
-            return budgetElement("span", "chart-slot", bar);
+            return createElement("span", "chart-slot", bar);
           })
         );
       });
     }
   });
 }
-
-const SVG_NAMESPACE = "http://www.w3.org/2000/svg";
 
 /*
  * Linien mehrerer Größen über die Jahre. Jede hat eine eigene Farbe und Form.
@@ -239,18 +225,18 @@ function createLineChart(title, points, series, initialYear, scale = MILLIONS) {
         .join(" · "),
     draw: ({ plot, position }) => {
       const x = (index) => ((index + 0.5) / points.length) * 100;
-      const svg = document.createElementNS(SVG_NAMESPACE, "svg");
+      const svg = createSvgElement("svg", {
+        class: "chart-lines",
+        viewBox: "0 0 100 100",
+        preserveAspectRatio: "none"
+      });
       const markers = [];
-
-      svg.setAttribute("class", "chart-lines");
-      svg.setAttribute("viewBox", "0 0 100 100");
-      svg.setAttribute("preserveAspectRatio", "none");
 
       series.forEach((_, line) => {
         points.forEach(({ kind, values }, index) => {
           const y = position(values[line]);
           const isPlanned = kind !== "result";
-          const marker = budgetElement(
+          const marker = createElement(
             "span",
             `chart-marker line-${line}${isPlanned ? " is-planned" : ""}`
           );
@@ -260,19 +246,15 @@ function createLineChart(title, points, series, initialYear, scale = MILLIONS) {
           markers.push(marker);
 
           if (index > 0) {
-            const segment = document.createElementNS(SVG_NAMESPACE, "line");
-
-            for (const [name, value] of Object.entries({
-              x1: x(index - 1),
-              y1: 100 - position(points[index - 1].values[line]),
-              x2: x(index),
-              y2: 100 - y,
-              class: `line-${line}${isPlanned ? " is-planned" : ""}`
-            })) {
-              segment.setAttribute(name, value);
-            }
-
-            svg.append(segment);
+            svg.append(
+              createSvgElement("line", {
+                x1: x(index - 1),
+                y1: 100 - position(points[index - 1].values[line]),
+                x2: x(index),
+                y2: 100 - y,
+                class: `line-${line}${isPlanned ? " is-planned" : ""}`
+              })
+            );
           }
         });
       });
@@ -282,16 +264,16 @@ function createLineChart(title, points, series, initialYear, scale = MILLIONS) {
 }
 
 function createLineLegend(series) {
-  const legend = budgetElement(
+  const legend = createElement(
     "ul",
     "budget-legend",
     ...series.map((label, line) => {
-      const marker = budgetElement("span", `line-marker line-${line}`);
+      const marker = createElement("span", `line-marker line-${line}`);
       marker.setAttribute("aria-hidden", "true");
 
-      return budgetElement("li", "", marker, label);
+      return createElement("li", "", marker, label);
     }),
-    budgetElement("li", "", "gestrichelt: noch kein Ergebnis")
+    createElement("li", "", "gestrichelt: noch kein Ergebnis")
   );
   legend.setAttribute("role", "list");
 
@@ -304,16 +286,16 @@ function createKindLegend(kinds) {
     missing: "Noch nicht eingepflegt",
     plan: kinds.includes("draft") ? "Plan und Entwurf" : "Plan"
   };
-  const legend = budgetElement(
+  const legend = createElement(
     "ul",
     "budget-legend",
     ...[...new Set(kinds)]
       .filter((kind) => kind !== "draft")
       .map((kind) => {
-        const swatch = budgetElement("span", `budget-swatch bar-${kind}`);
+        const swatch = createElement("span", `budget-swatch bar-${kind}`);
         swatch.setAttribute("aria-hidden", "true");
 
-        return budgetElement("li", "", swatch, labels[kind]);
+        return createElement("li", "", swatch, labels[kind]);
       })
   );
   legend.setAttribute("role", "list");
@@ -322,36 +304,36 @@ function createKindLegend(kinds) {
 }
 
 function createTable(caption, headings, rows) {
-  const header = budgetElement("tr");
-  const body = budgetElement("tbody");
+  const header = createElement("tr");
+  const body = createElement("tbody");
 
   for (const heading of headings) {
-    const cell = budgetElement("th", "", heading);
+    const cell = createElement("th", "", heading);
     cell.scope = "col";
     header.append(cell);
   }
 
   for (const [first, ...cells] of rows) {
-    const heading = budgetElement("th", "", first);
+    const heading = createElement("th", "", first);
     heading.scope = "row";
     body.append(
-      budgetElement(
+      createElement(
         "tr",
         "",
         heading,
-        ...cells.map((cell) => budgetElement("td", "", cell))
+        ...cells.map((cell) => createElement("td", "", cell))
       )
     );
   }
 
-  const table = budgetElement(
+  const table = createElement(
     "table",
     "budget-table",
-    budgetElement("caption", "", caption),
-    budgetElement("thead", "", header),
+    createElement("caption", "", caption),
+    createElement("thead", "", header),
     body
   );
-  const wrap = budgetElement("div", "budget-table-wrap", table);
+  const wrap = createElement("div", "budget-table-wrap", table);
   wrap.setAttribute("role", "region");
   wrap.setAttribute("aria-label", caption);
   wrap.tabIndex = 0;
@@ -360,10 +342,10 @@ function createTable(caption, headings, rows) {
 }
 
 const createDisclosure = (label, content) =>
-  budgetElement(
+  createElement(
     "details",
     "budget-values",
-    budgetElement("summary", "", label),
+    createElement("summary", "", label),
     content
   );
 
@@ -373,11 +355,11 @@ const createValueTable = (...content) =>
 // Zeile einer Tabelle, die auf Smartphones untereinander steht. Die Rollen
 // bleiben so erhalten, "columns" enthält Spaltenname und Wert.
 function createStackedRow(label, note, columns) {
-  const heading = budgetElement("th", "", label);
-  const row = budgetElement("tr", "", heading);
+  const heading = createElement("th", "", label);
+  const row = createElement("tr", "", heading);
 
   if (note) {
-    heading.append(budgetElement("small", "", note));
+    heading.append(createElement("small", "", note));
   }
 
   heading.scope = "row";
@@ -385,7 +367,7 @@ function createStackedRow(label, note, columns) {
   row.setAttribute("role", "row");
 
   for (const [columnLabel, value] of columns) {
-    const cell = budgetElement("td", "", value);
+    const cell = createElement("td", "", value);
     cell.setAttribute("role", "cell");
     // Auf Smartphones steht die Spalte vor dem Wert.
     cell.dataset.label = columnLabel;
@@ -405,19 +387,19 @@ function renderTotals(entry) {
 
   document.getElementById("budgetTotals").append(
     ...totals.map(([label, value, note]) =>
-      budgetElement(
+      createElement(
         "div",
         "",
-        budgetElement("dt", "", label),
-        budgetElement("dd", "budget-total", formatMillions(value, 1)),
-        budgetElement("dd", "", note)
+        createElement("dt", "", label),
+        createElement("dd", "budget-total", formatMillions(value, 1)),
+        createElement("dd", "", note)
       )
     )
   );
 }
 
 function createAreaBar(income, expenses, maximum) {
-  const bar = budgetElement("span", "area-bar");
+  const bar = createElement("span", "area-bar");
   const covered = Math.min(Math.max(income, 0), expenses);
 
   bar.setAttribute("aria-hidden", "true");
@@ -428,7 +410,7 @@ function createAreaBar(income, expenses, maximum) {
     ["swatch-open", expenses - covered]
   ]) {
     if (value > 0) {
-      const part = budgetElement("span", className);
+      const part = createElement("span", className);
       part.style.flexGrow = value / expenses;
       bar.append(part);
     }
@@ -447,16 +429,16 @@ function createAreaHead({
   mainText = `Ausgaben ${formatMillions(expenses)}`,
   incomeText = ` · Einnahmen ${formatMillions(income)}`
 }) {
-  return budgetElement(
+  return createElement(
     "span",
     "area-head",
-    budgetElement("span", "area-name", name),
+    createElement("span", "area-name", name),
     " ",
-    ...(examples ? [budgetElement("span", "area-examples", examples), " "] : []),
-    budgetElement(
+    ...(examples ? [createElement("span", "area-examples", examples), " "] : []),
+    createElement(
       "span",
       "area-amounts",
-      budgetElement("strong", "", mainText),
+      createElement("strong", "", mainText),
       incomeText
     ),
     ...(maximum ? [createAreaBar(income, expenses, maximum)] : [])
@@ -464,7 +446,7 @@ function createAreaHead({
 }
 
 const createAreaSummary = (content) =>
-  budgetElement("summary", "", createAreaHead(content));
+  createElement("summary", "", createAreaHead(content));
 
 // Nummern der Aufgabenbereiche nach Ausgaben, ohne die Finanzwirtschaft.
 function sortedAreas(areas) {
@@ -534,10 +516,10 @@ function renderFacilityLists({ facilities }, entry, residents, createContent) {
           ? ` · ${formatNumber(amount / residents, 2)}\u00a0€ je Einwohner`
           : "";
 
-        return budgetElement(
+        return createElement(
           "li",
           "",
-          budgetElement(
+          createElement(
             "details",
             "area",
             createAreaSummary({
@@ -550,7 +532,7 @@ function renderFacilityLists({ facilities }, entry, residents, createContent) {
               mainText: `${hasSurplus ? "Überschuss" : "Die Stadt trägt"} ${formatEuro(amount)}`,
               incomeText: perResident
             }),
-            budgetElement("div", "area-content", ...createContent(row, hasSurplus))
+            createElement("div", "area-content", ...createContent(row, hasSurplus))
           )
         );
       })

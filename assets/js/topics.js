@@ -3,7 +3,7 @@
  * sind. Ausschüsse zählen nicht mit, weil dort viele Tagesordnungen fehlen.
  * Ein Vergleich mit den Ausgaben fehlt bewusst: Schlagwörter und
  * Aufgabenbereiche des Haushalts lassen sich nicht eindeutig zuordnen.
- * Nutzt agendaElement() und tagLabel() aus agenda.js, die Jahre und Sitzungen
+ * Nutzt site.js und tagLabel() aus agenda.js, die Jahre und Sitzungen
  * aus archive.js.
  */
 function countTopics(ids, tags) {
@@ -35,17 +35,17 @@ function topicSearchHash(tag, year) {
 }
 
 function createTopicItem(tag, count, maximum, year) {
-  const item = agendaElement("li", "topic");
-  const link = agendaElement("a", "", tagLabel(tag));
-  const track = agendaElement("div", "topic-track");
-  const bar = agendaElement("div", "topic-bar");
+  const item = createElement("li", "topic");
+  const link = createElement("a", "", tagLabel(tag));
+  const track = createElement("div", "topic-track");
+  const bar = createElement("div", "topic-bar");
 
   link.href = topicSearchHash(tag, year);
   // Der Balken wiederholt nur die Zahl daneben.
   bar.style.width = `${(count / maximum) * 100}%`;
   track.setAttribute("aria-hidden", "true");
   track.append(bar);
-  item.append(link, agendaElement("span", "topic-count", String(count)), track);
+  item.append(link, createElement("span", "topic-count", String(count)), track);
 
   return item;
 }
@@ -72,18 +72,18 @@ function topicBasis({ year, ids, items, meetings }) {
 }
 
 function createTopicTable(tagIds, periods) {
-  const table = agendaElement("table", "topic-table");
-  const head = agendaElement("thead");
-  const body = agendaElement("tbody");
+  const table = createElement("table", "topic-table");
+  const head = createElement("thead");
+  const body = createElement("tbody");
   const createRow = (label, values, cellName, className) => {
-    const row = agendaElement("tr", className);
-    const heading = agendaElement("th", "", label);
+    const row = createElement("tr", className);
+    const heading = createElement("th", "", label);
 
     heading.scope = cellName === "th" ? "col" : "row";
     row.append(
       heading,
       ...values.map((value) => {
-        const cell = agendaElement(cellName, "", String(value));
+        const cell = createElement(cellName, "", String(value));
 
         if (cellName === "th") {
           cell.scope = "col";
@@ -124,7 +124,7 @@ function createTopicTable(tagIds, periods) {
     )
   );
   table.append(
-    agendaElement(
+    createElement(
       "caption",
       "",
       uiText("topics.tableCaption", "Punkte je Thema und Jahr")

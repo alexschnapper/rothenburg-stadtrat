@@ -116,19 +116,19 @@ function createCouncilLink(id) {
     return [];
   }
 
-  const link = budgetElement("a", "", "Dieses Vorhaben im Stadtrat");
+  const link = createElement("a", "", "Dieses Vorhaben im Stadtrat");
   link.href = `#vorhaben-${id}`;
 
-  return [budgetElement("p", "project-council", link)];
+  return [createElement("p", "project-council", link)];
 }
 
 function createProject(project, columns, year, maximum) {
   const { id, name, expenses, income, page } = project;
 
-  return budgetElement(
+  return createElement(
     "li",
     "",
-    budgetElement(
+    createElement(
       "details",
       "area",
       createAreaSummary({
@@ -138,7 +138,7 @@ function createProject(project, columns, year, maximum) {
         maximum,
         incomeText: describeGrants(income)
       }),
-      budgetElement(
+      createElement(
         "div",
         "area-content",
         createKindLegend(columns.map(({ kind }) => kind)),
@@ -225,7 +225,7 @@ function renderComparisonTable(entries, investments) {
   ];
 
   for (const { kind } of entries) {
-    const cell = budgetElement("th", "", KIND_LABELS[kind]);
+    const cell = createElement("th", "", KIND_LABELS[kind]);
     cell.scope = "col";
     cell.setAttribute("role", "columnheader");
     header.append(cell);
@@ -258,7 +258,7 @@ function createAreaHistory(area, timeline, year) {
 
   return [
     createKindLegend(["result", "plan", "draft", "forecast"]),
-    budgetElement(
+    createElement(
       "div",
       "budget-charts",
       chart("Verlauf: laufender Betrieb", "operating"),
@@ -296,14 +296,14 @@ function createYearArea(area, entries, timeline, maximum) {
   const income = operating.income.areas[area];
   const expenses = operating.expenses.areas[area];
 
-  return budgetElement(
+  return createElement(
     "li",
     "",
-    budgetElement(
+    createElement(
       "details",
       "area",
       createAreaSummary({ name, examples, income, expenses, maximum }),
-      budgetElement(
+      createElement(
         "div",
         "area-content",
         createTable(
@@ -356,11 +356,11 @@ function renderYearEnd({ yearEnds }, year) {
 
   document.getElementById("budgetYearEndValues").append(
     ...values.map(([label, value]) =>
-      budgetElement(
+      createElement(
         "div",
         "",
-        budgetElement("dt", "", label),
-        budgetElement("dd", "budget-total", value)
+        createElement("dt", "", label),
+        createElement("dd", "budget-total", value)
       )
     )
   );
@@ -385,7 +385,7 @@ function renderAreasPerResident(entry, residents) {
     ...areas.map(({ area, cost }) => {
       const amount = Math.abs(cost) / residents;
 
-      return budgetElement(
+      return createElement(
         "li",
         "area-static",
         createAreaHead({

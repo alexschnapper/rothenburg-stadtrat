@@ -1,7 +1,7 @@
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 import { createCouncilSection } from "./budget-council.mjs";
-import { createFooter, createHeader } from "./site-layout.mjs";
+import { createFooter, createHeader, HEAD_START } from "./site-layout.mjs";
 
 /*
  * Erzeugt aus data/budget.json eine Seite je Haushaltsjahr (haushalt/*.html)
@@ -411,7 +411,7 @@ export function createYearPage(budget, year) {
   const page = `<!doctype html>
 <html lang="de">
 <head>
-  <meta charset="utf-8">
+${HEAD_START}
 
   <meta
     name="viewport"

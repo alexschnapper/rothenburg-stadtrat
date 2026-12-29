@@ -108,7 +108,7 @@ function renderChangeGroups({ matched, renamed, added, removed }, year) {
 
 // Ohne Betrag bleibt der Balken weg.
 function createChangeBar(kind, value, maximum) {
-  const bar = budgetElement("span", `change-bar bar-${kind}`);
+  const bar = createElement("span", `change-bar bar-${kind}`);
 
   bar.style.width = `${(Math.max(value, 0) / maximum) * 100}%`;
   bar.classList.toggle("is-empty", value <= 0);
@@ -121,30 +121,30 @@ function createChange({ name, pages, before, after, change }, year, maximum) {
   const total = sumAmounts(before);
   const newTotal = sumAmounts(after);
 
-  return budgetElement(
+  return createElement(
     "li",
     "",
-    budgetElement(
+    createElement(
       "details",
       "area",
-      budgetElement(
+      createElement(
         "summary",
         "",
-        budgetElement(
+        createElement(
           "span",
           "area-head",
-          budgetElement("span", "area-name", name),
-          budgetElement(
+          createElement("span", "area-name", name),
+          createElement(
             "span",
             "",
-            budgetElement("strong", "", formatChange(change)),
+            createElement("strong", "", formatChange(change)),
             ` · bisher ${formatEuro(before[0])}, jetzt ${formatEuro(after[0])}`
           ),
           createChangeBar("forecast", before[0], maximum),
           createChangeBar("draft", after[0], maximum)
         )
       ),
-      budgetElement(
+      createElement(
         "div",
         "area-content",
         createTable(
