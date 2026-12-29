@@ -181,6 +181,31 @@ const perResidentSection = `
       </section>
 `;
 
+const planResultSection = (year) => `
+      <section class="budget-card" aria-labelledby="planResultTitle">
+        <h2 id="planResultTitle">Investitionen: Plan und Ergebnis</h2>
+        <p id="budgetPlanResultText"></p>
+        <p>
+          Zehn Vorhaben mit den höchsten Beträgen in Plan oder Ergebnis.
+          Ein niedrigeres Ergebnis heißt nicht automatisch gespart: Ein
+          Vorhaben kann sich verschieben, günstiger werden oder entfallen. Die
+          Gründe stehen nicht in den Zahlen.
+        </p>
+        <p>
+          <span id="budgetPlanResultEqual"></span>
+          Das spricht für Haushaltsreste: Geld, das für später reserviert
+          bleibt und trotzdem schon im Ergebnis steht. Ausgegeben ist es dann
+          noch nicht.
+        </p>
+        <ul id="budgetPlanResult" class="budget-areas" role="list"></ul>
+        <p>
+          Der Plan steht im Haushalt ${year + 1}, das Ergebnis im Haushalt
+          ${year + 2}. „Nicht aufgeführt“ heißt, dass das Vorhaben dort fehlt.
+          Negative Beträge stehen so im Original.
+        </p>
+      </section>
+`;
+
 const outlookSection = (year) => `
       <section class="budget-card" aria-labelledby="outlookTitle">
         <h2 id="outlookTitle">Ausblick: die größten Investitionen bis ${year + 3}</h2>
@@ -413,7 +438,7 @@ ${
         <ul id="budgetInvestments" class="budget-areas" role="list"></ul>
         <p id="budgetInvestmentsRest"></p>
       </section>
-${createCouncilSection(year)}${isNewest ? outlookSection(year) + grantsSection(year) : ""}
+${kind === "result" ? planResultSection(year) : ""}${createCouncilSection(year)}${isNewest ? outlookSection(year) + grantsSection(year) : ""}
       <section class="budget-card" aria-labelledby="methodTitle">
         <h2 id="methodTitle">Quellen</h2>
         <ul class="budget-notes">
@@ -447,6 +472,10 @@ ${isNewest ? `  <script
     defer
   ></script>
 ` : ""}  <script
+    src="../assets/js/budget-plan-result.js"
+    defer
+  ></script>
+  <script
     src="../assets/js/budget-year.js"
     defer
   ></script>

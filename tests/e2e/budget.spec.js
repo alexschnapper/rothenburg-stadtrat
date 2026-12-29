@@ -373,6 +373,37 @@ test.describe("Seiten der Haushaltsjahre", () => {
     });
   }
 
+  test("vergleichen geplante und tatsächliche Investitionen", async ({ page }) => {
+    await open(page);
+    await expect(page.locator("#budgetPlanResultText")).toContainText(
+      "zwischen 58 und 80\u00a0%"
+    );
+    const block = page.locator("#budgetPlanResult");
+    await expect(block.locator(".chart-bar")).toHaveCount(12);
+    await block.getByText("Werte als Tabelle").click();
+    await expect(
+      block.getByRole("row", { name: /^2023/ }).getByRole("cell")
+    ).toHaveText(["8.199.825", "4.791.465", "−3.408.360", "58\u00a0%"]);
+
+    await openYear(page, 2023);
+    const projects = page.locator("#budgetPlanResult > li");
+    await expect(projects).toHaveCount(10);
+    await expect(projects.filter({ hasText: "Wertstoffhof" })).toContainText(
+      "(im Plan: Wertstoffhöfe)Plan 825.000\u00a0€ · Ergebnis 654.495\u00a0€"
+    );
+    await expect(page.locator("#budgetPlanResultEqual")).toHaveText(
+      /^Bei \d+ von \d+ geplanten Vorhaben/
+    );
+    await page.getByText(/^Alle \d+ Vorhaben mit Plan und Ergebnis/).click();
+    await expect(
+      page.getByRole("row", { name: /ohne Namen \(7054\)/ })
+    ).toContainText("nicht aufgeführt");
+
+    // Ohne Ergebnis gibt es nichts zu vergleichen.
+    await openYear(page, 2026);
+    await expect(page.locator("#budgetPlanResult")).toHaveCount(0);
+  });
+
   test("teilen die Kosten je Einwohner nach Bereichen auf", async ({ page }) => {
     await openYear(page, 2027);
 

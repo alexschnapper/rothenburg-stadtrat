@@ -432,6 +432,18 @@
   padding: 14px 0;
 }
 
+.plan-result-values {
+  display: block;
+}
+
+.plan-result-bar {
+  display: block;
+  min-width: 3px;
+  height: 12px;
+  margin-top: 4px;
+  border-radius: 0 4px 4px 0;
+}
+
 .area-content > .budget-table-wrap + .budget-legend {
   margin-top: 20px;
 }
@@ -742,6 +754,7 @@
   .line-marker,
   .year-card-bar,
   .grant-bar,
+  .plan-result-bar,
   .area-bar > span {
     forced-color-adjust: none;
   }

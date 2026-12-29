@@ -301,6 +301,10 @@ function renderBudget(budget, investments) {
 
   const pairs = planResultPairs(budget.entries);
   renderTradeTax(pairs);
+  renderInvestmentComparison(
+    investments,
+    pairs.map(({ plan }) => plan.year)
+  );
   renderComparison(pairs);
   renderDocuments(budget);
 }
