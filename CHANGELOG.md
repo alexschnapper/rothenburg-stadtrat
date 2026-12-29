@@ -13,6 +13,7 @@ Die Versionsnummern folgen [Semantic Versioning](https://semver.org/lang/de/).
 - eigene Seite für Sitzungen mit nächstem Termin und Tagesordnung
 - Liste aller Stadtratssitzungen seit Januar 2025 mit Reitern je Jahr: Sie zeigt, welche Tagesordnungen eingepflegt sind und welche noch fehlen; ein Balken am Seitenende zeigt den Gesamtstand
 - 16 weitere Tagesordnungen: zwölf aus 2011, je eine aus 2012 und 2025, zwei aus 2026
+- Sitzungen der Ausschüsse mit eigener Kennzeichnung, Auswahl nach Gremium und eigenem Fortschrittsbalken; zuerst Ferienausschuss vom 25.08.2011 und Bauausschuss vom 28.09.2026
 - Erkenntnisse zum Auslesen der Sitzungspakete mit Tipps für leichter nutzbare PDFs (`docs/pdf-findings.md`)
 - Tagesordnungen vergangener Sitzungen lassen sich nachtragen und einzeln aufrufen
 - Hinweis auf jeder Seite: Angaben ohne Gewähr und ohne Anspruch auf Vollständigkeit, freiwilliges Projekt

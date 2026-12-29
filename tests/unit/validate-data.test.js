@@ -39,8 +39,13 @@ describe("Datenprüfung", () => {
       "passt nicht zum Dateinamen"
     ],
     [
+      "unbekannte Gremien",
+      (data) => { data.pastMeetings[0].committee = "kegeln"; },
+      "2011-01-27 ist unvollständig"
+    ],
+    [
       "doppelte vergangene Sitzungen",
-      (data) => data.councilMeetings.push(data.councilMeetings[0]),
+      (data) => data.pastMeetings.push(data.pastMeetings[0]),
       "2011-01-27 ist mehrfach vorhanden"
     ],
     [

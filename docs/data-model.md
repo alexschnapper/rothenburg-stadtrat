@@ -209,8 +209,8 @@ versioniert. Fehlt sie, steht auf der Seite ein Hinweis.
 {
   "updatedAt": "2026-12-28T03:17:00.000Z",
   "previousCouncil": "2026-12-17T18:00:00.000Z",
-  "pastCouncil": [
-    { "date": "2026-12-17", "title": "Stadtrat", "agendaUrl": "https://ratsinfo.rothenburg.de/tops/?__=…" }
+  "pastMeetings": [
+    { "date": "2026-12-17", "committee": "council", "title": "Stadtrat", "agendaUrl": "https://ratsinfo.rothenburg.de/tops/?__=…" }
   ],
   "meetings": [
     {
@@ -232,15 +232,20 @@ die Anzeige rechnet sie in `Europe/Berlin` um. `agendaUrl` kann `null` sein.
 `previousCouncil` ist der Beginn der letzten Stadtratssitzung oder `null`. Damit
 erkennt die Seite, ob die Tagesordnung zur letzten Sitzung gehört.
 
-`pastCouncil` enthält alle vergangenen Stadtratssitzungen im Kalender, im selben
-Format wie `council-meetings.json`.
+`pastMeetings` enthält alle vergangenen Sitzungen von Stadtrat und Ausschüssen im
+Kalender, im selben Format wie `past-meetings.json`. Bürgerversammlungen und der
+Schulverband gehören nicht dazu.
 
-## council-meetings.json
+## past-meetings.json
 
-Vergangene Stadtratssitzungen mit `date`, `title` und `agendaUrl` (oder `null`).
+Vergangene Sitzungen mit `date`, `committee`, `title` und `agendaUrl` (oder `null`).
+`committee` ist ein Kürzel aus `scripts/committees.mjs`: `council` für den
+Stadtrat, sonst zum Beispiel `bau` oder `ferien`. Die Namen der Ausschüsse wechseln
+über die Jahre, das Kürzel bleibt gleich.
 Die Datei ist versioniert, damit Termine erhalten bleiben, die im Kalender der
 Stadt später fehlen. `npm run update:past-meetings` ergänzt sie. Die Seite
-verbindet sie mit `pastCouncil`; bei gleichem Datum gilt der Kalender.
+verbindet sie mit `pastMeetings`; bei gleichem Datum und Gremium
+gilt der Kalender.
 
 `manual: true` steht bei Sitzungen vor Januar 2025, die nur durch einen Import
 bekannt sind. Für ihre Jahre fehlt eine vollständige Terminliste, deshalb nennt
@@ -248,17 +253,17 @@ die Seite dort keine Gesamtzahl.
 
 ## agendas/
 
-`index.json` listet die Daten aller vorhandenen Tagesordnungen. Der Import
+`index.json` listet die Namen aller vorhandenen Tagesordnungen. Der Import
 erzeugt sie, `validate:data` vergleicht sie mit den Dateien im Ordner. Jede
-Sitzung steht in einer eigenen Datei wie `2026-11-26.json`.
-
+Sitzung steht in einer eigenen Datei: beim Stadtrat `2026-11-26.json`, bei
+Ausschüssen mit Kürzel wie `2026-09-28-bau.json`.
 
 Eine Tagesordnung wird erzeugt von `scripts/import-agenda.mjs` aus
 dem Sitzungspaket und ist versioniert.
 
 ```json
 {
-  "meeting": { "date": "2026-11-26", "time": "19:00", "location": "Rathaus, Sitzungssaal" },
+  "meeting": { "committee": "council", "date": "2026-11-26", "time": "19:00", "location": "Rathaus, Sitzungssaal" },
   "exportedAt": "2026-11-20",
   "sourceUrl": "https://ratsinfo.rothenburg.de/tops/?__=…",
   "items": [

@@ -3,7 +3,7 @@ import { expect, test } from "@playwright/test";
 
 // Feste Beispieldaten, damit neue Tagesordnungen die Tests nicht brechen.
 const agenda = {
-  meeting: { date: "2027-01-28", time: "19:00", location: "Rathaus" },
+  meeting: { committee: "council", date: "2027-01-28", time: "19:00", location: "Rathaus" },
   exportedAt: "2027-01-22",
   sourceUrl: "https://ratsinfo.rothenburg.de/tops/?__=abc",
   items: [

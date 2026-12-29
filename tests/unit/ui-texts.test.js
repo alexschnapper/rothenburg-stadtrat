@@ -1,3 +1,4 @@
+import { COMMITTEE_IDS } from "../../scripts/committees.mjs";
 import { describe, expect, test } from "vitest";
 import { readFileSync } from "node:fs";
 import { resolve } from "node:path";
@@ -20,6 +21,12 @@ function valueAtPath(source, path) {
 }
 
 describe("UI-Texte", () => {
+  test("nennt jedes Gremium", () => {
+    expect(Object.keys(uiTexts.committees).sort()).toEqual(
+      [...COMMITTEE_IDS].sort()
+    );
+  });
+
   test("enthält die erwarteten Hauptbereiche", () => {
     expect(Object.keys(uiTexts).sort()).toEqual(
       [
@@ -27,6 +34,7 @@ describe("UI-Texte", () => {
         "archive",
         "audience",
         "categories",
+        "committees",
         "details",
         "display",
         "errors",
@@ -92,6 +100,11 @@ describe("UI-Texte", () => {
       "agenda.backgroundLabel",
       "agenda.sourceNotice",
       "agenda.sourceLink",
+      "agenda.committeeNotice",
+      "archive.filterLabel",
+      "archive.filterAll",
+      "archive.empty",
+      "archive.summaryCommittees",
       "archive.title",
       "archive.summary",
       "archive.notice",

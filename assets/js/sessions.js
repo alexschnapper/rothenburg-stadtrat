@@ -1,7 +1,7 @@
 /*
  * Seite "Sitzungen": nächster Termin, Tagesordnung und vergangene Sitzungen.
  * Fehlt etwas, erscheint das andere trotzdem. "?sitzung=2026-11-26" zeigt
- * eine bestimmte Tagesordnung.
+ * eine bestimmte Tagesordnung, bei Ausschüssen mit Kürzel wie "-bau".
  */
 async function initSessions() {
   const [texts, meetings, agendaIndex, history] = await Promise.all(
@@ -9,16 +9,16 @@ async function initSessions() {
       "data/ui-texts.json",
       "data/meetings.json",
       "data/agendas/index.json",
-      "data/council-meetings.json"
+      "data/past-meetings.json"
     ].map(loadOptionalJson)
   );
-  const dates = Array.isArray(agendaIndex)
-    ? agendaIndex.filter((date) => DATE_PATTERN.test(date))
+  const ids = Array.isArray(agendaIndex)
+    ? agendaIndex.filter((id) => AGENDA_ID_PATTERN.test(id))
     : [];
   const requested = new URLSearchParams(location.search).get("sitzung");
-  const agendaDate = selectAgendaDate(dates, requested);
-  const agenda = agendaDate
-    ? await loadOptionalJson(`data/agendas/${agendaDate}.json`)
+  const agendaId = selectAgendaId(ids, requested);
+  const agenda = agendaId
+    ? await loadOptionalJson(`data/agendas/${agendaId}.json`)
     : null;
 
   if (texts) {
@@ -27,7 +27,7 @@ async function initSessions() {
 
   setupMeetings(meetings);
   setupAgenda(agenda, meetings);
-  setupArchive(history, meetings, dates, agenda ? agendaDate : null);
+  setupArchive(history, meetings, ids, agenda ? agendaId : null);
 
   for (const [contentId, emptyId] of [
     ["nextMeeting", "meetingsEmpty"],

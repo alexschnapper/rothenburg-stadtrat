@@ -2,7 +2,7 @@ import { afterEach, describe, expect, test, vi } from "vitest";
 import {
   createMeetings,
   loadMeetings,
-  mergeCouncilMeetings
+  mergePastMeetings
 } from "../../scripts/update-meetings.mjs";
 
 const NOW = new Date("2027-01-10T12:00:00Z");
@@ -38,7 +38,7 @@ describe("Sitzungskalender", () => {
     expect(createMeetings(calendar(council), NOW)).toEqual({
       updatedAt: "2027-01-10T12:00:00.000Z",
       previousCouncil: null,
-      pastCouncil: [],
+      pastMeetings: [],
       meetings: [
         {
           id: "1",
@@ -77,7 +77,7 @@ describe("Sitzungskalender", () => {
     ]);
   });
 
-  test("merkt sich vergangene Stadtratssitzungen ohne abgesagte", () => {
+  test("merkt sich vergangene Sitzungen des Stadtrats und der Ausschüsse", () => {
     const past = (UID, day, SUMMARY = "Stadtrat") => ({
       ...council,
       UID,
@@ -85,42 +85,50 @@ describe("Sitzungskalender", () => {
       DTSTART: `${day}T180000Z`,
       DTEND: `${day}T210000Z`
     });
-    const { previousCouncil, pastCouncil } = createMeetings(
+    const { previousCouncil, pastMeetings } = createMeetings(
       calendar(
         council,
         past("b", "20261217"),
         past("a", "20261126"),
         past("c", "20270107", "Stadtrat - abgesagt"),
-        past("d", "20270108", "Ausschuss für Kultur")
+        past("d", "20270108", "Ausschuss für Kultur"),
+        past("e", "20270109", "Bürgerversammlung")
       ),
       NOW
     );
 
     expect(previousCouncil).toBe("2026-12-17T18:00:00.000Z");
-    expect(pastCouncil).toEqual(
-      ["2026-11-26", "2026-12-17"].map((date) => ({
+    expect(pastMeetings).toEqual(
+      [
+        ["2026-11-26", "council", "Stadtrat"],
+        ["2026-12-17", "council", "Stadtrat"],
+        ["2027-01-08", "kultur", "Ausschuss für Kultur"]
+      ].map(([date, committee, title]) => ({
         date,
-        title: "Stadtrat",
+        committee,
+        title,
         agendaUrl: "https://ratsinfo.rothenburg.de/tops/?__=abc"
       }))
     );
   });
 
   test("behält gespeicherte Sitzungen, die im Kalender fehlen", () => {
-    const meeting = (date, title = "Stadtrat") => ({
+    const meeting = (date, title = "Stadtrat", committee = "council") => ({
       date,
+      committee,
       title,
       agendaUrl: null
     });
 
     expect(
-      mergeCouncilMeetings(
-        [meeting("2025-01-16"), meeting("2025-02-13", "alt")],
+      mergePastMeetings(
+        [meeting("2025-01-16"), meeting("2025-02-13", "alt"), meeting("2025-02-13", "Bau", "bau")],
         [meeting("2025-03-27"), meeting("2025-02-13", "neu")]
       )
     ).toEqual([
       meeting("2025-01-16"),
       meeting("2025-02-13", "neu"),
+      meeting("2025-02-13", "Bau", "bau"),
       meeting("2025-03-27")
     ]);
   });

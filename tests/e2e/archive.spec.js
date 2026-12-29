@@ -1,13 +1,14 @@
 import { expect, test } from "@playwright/test";
 
-const agenda = (date, title) => ({
-  meeting: { date, time: "19:00", location: "Rathaus" },
+const agenda = (date, title, committee = "council") => ({
+  meeting: { committee, date, time: "19:00", location: "Rathaus" },
   exportedAt: date,
   sourceUrl: "https://ratsinfo.rothenburg.de/tops/?__=abc",
   items: [{ number: "1", title, reference: null, proposal: null }]
 });
-const past = (date, title = "Stadtrat") => ({
+const past = (date, title = "Stadtrat", committee = "council") => ({
   date,
+  committee,
   title,
   agendaUrl: `https://ratsinfo.rothenburg.de/tops/?__=${date}`
 });
@@ -16,17 +17,18 @@ async function open(
   page,
   path = "/sitzungen.html",
   calendar = null,
-  older = []
+  older = [],
+  ids = null
 ) {
   const files = {
-    "agendas/index.json": [
+    "agendas/index.json": ids ?? [
       ...older.map(({ date }) => date),
       "2025-03-27",
       "2026-11-26"
     ],
     "agendas/2025-03-27.json": agenda("2025-03-27", "Alter Punkt"),
     "agendas/2026-11-26.json": agenda("2026-11-26", "Neuer Punkt"),
-    "council-meetings.json": [
+    "past-meetings.json": [
       ...older,
       past("2025-02-27", "Stadtrat – Verabschiedung Haushalt"),
       past("2025-03-27"),
@@ -35,7 +37,7 @@ async function open(
     "meetings.json": calendar ?? {
       updatedAt: "2027-01-10T03:17:00Z",
       previousCouncil: "2026-12-17T18:00:00Z",
-      pastCouncil: [past("2026-11-26"), past("2026-12-17")],
+      pastMeetings: [past("2026-11-26"), past("2026-12-17")],
       meetings: []
     }
   };
@@ -60,7 +62,7 @@ test.describe("Vergangene Sitzungen", () => {
     );
     expect(
       await page
-        .locator("#archiveBar")
+        .locator(".archive-bar")
         .evaluate(
           (bar) => bar.offsetWidth / bar.parentElement.clientWidth
         )
@@ -76,7 +78,7 @@ test.describe("Vergangene Sitzungen", () => {
     await expect(items.nth(0)).toContainText("Noch nicht eingepflegt");
     await expect(
       items.nth(0).getByRole("link", {
-        name: "Original ansehen: 17. Dezember 2026"
+        name: "Original ansehen: 17. Dezember 2026, Stadtrat"
       })
     ).toHaveAttribute("href", /2026-12-17$/);
     await expect(items.nth(1)).toContainText("Tagesordnung eingepflegt");
@@ -88,7 +90,7 @@ test.describe("Vergangene Sitzungen", () => {
 
     await page.getByRole("tab", { name: "2025" }).click();
     await expect(page.getByText("Verabschiedung Haushalt")).toBeVisible();
-    await page.getByRole("link", { name: "27. März 2025", exact: true }).click();
+    await page.getByRole("link", { name: "27. März 2025, Stadtrat", exact: true }).click();
 
     await expect(page).toHaveURL(/\?sitzung=2025-03-27#agenda$/);
     await expect(page.locator("#agendaTitle")).toHaveText(
@@ -139,7 +141,7 @@ test.describe("Vergangene Sitzungen", () => {
       })
     );
     await open(page, "/sitzungen.html?sitzung=2011-01-27", null, [
-      { date: "2011-01-27", title: "Stadtrat", agendaUrl: null, manual: true }
+      { ...past("2011-01-27"), agendaUrl: null, manual: true }
     ]);
 
     await expect(page.getByRole("tab", { name: "2011" })).toHaveText(
@@ -154,6 +156,49 @@ test.describe("Vergangene Sitzungen", () => {
     await expect(page.locator("#archiveSummary")).toContainText("2 von 4");
     await expect(page.locator("#archiveOlder")).toContainText(
       "eingepflegt: 1."
+    );
+  });
+
+  test("kennzeichnet und filtert Ausschüsse", async ({ page }) => {
+    const id = "2026-11-26-bau";
+
+    await page.route(`**/data/agendas/${id}.json`, (route) =>
+      route.fulfill({ json: agenda("2026-11-26", "Bauantrag", "bau") })
+    );
+    await open(page, "/sitzungen.html", null, [
+      past("2025-05-12", "Ausschuss für Kultur und Tourismus", "kultur"),
+      past("2026-11-26", "Ausschuss für Bau", "bau")
+    ], ["2026-11-26", id]);
+
+    // Ohne Auswahl erscheint der Stadtrat, auch bei gleichem Datum.
+    await expect(page.locator("#agendaList")).toContainText("Neuer Punkt");
+    await expect(page.locator("#archiveSummary li")).toHaveText([
+      "1 von 4 Stadtratssitzungen seit Februar 2025 sind eingepflegt.",
+      "1 von 2 Ausschusssitzungen seit Mai 2025 sind eingepflegt."
+    ]);
+
+    const filter = page.getByLabel("Gremium");
+    await expect(filter.locator("option")).toHaveText([
+      "Alle Gremien", "Stadtrat", "Bauausschuss", "Kulturausschuss"
+    ]);
+    await filter.selectOption("kultur");
+    await expect(page.getByRole("tabpanel")).toContainText(
+      "Für diese Auswahl sind keine Sitzungen bekannt."
+    );
+    await filter.selectOption("bau");
+    await expect(page.locator(".archive-item:visible")).toHaveCount(1);
+    await page
+      .getByRole("link", { name: "26. November 2026, Bauausschuss", exact: true })
+      .click();
+
+    await expect(page).toHaveURL(/\?sitzung=2026-11-26-bau#agenda$/);
+    await expect(page.locator("#agendaMeeting")).toContainText("Bauausschuss");
+    await expect(page.locator("#agendaList")).toContainText("Bauantrag");
+    await expect(page.locator("#agendaTitle")).toHaveText(
+      "Tagesordnung vom 26.11.2026"
+    );
+    await expect(page.locator("#agenda")).toContainText(
+      "Wie der Ausschuss entschieden hat"
     );
   });
 

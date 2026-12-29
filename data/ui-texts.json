@@ -52,12 +52,13 @@
     "costsLabel": "Finanzielle Auswirkungen",
     "backgroundLabel": "Worum geht es?",
     "sourceNotice": "Nur öffentlicher Teil, ohne Anlagen. Maßgeblich ist das Original.",
-    "sourceLink": "Original im Ratsinformationssystem"
+    "sourceLink": "Original im Ratsinformationssystem",
+    "committeeNotice": "Die Beschlussvorschläge stammen von der Verwaltung. Wie der Ausschuss entschieden hat oder entscheidet, steht hier nicht."
   },
   "archive": {
     "title": "Vergangene Sitzungen",
     "summary": "{count} von {total} Stadtratssitzungen seit {since} sind eingepflegt.",
-    "notice": "Diese Seite zeigt nur Tagesordnungen, die bisher übernommen wurden. Die Termine stammen aus dem Kalender der Stadt.",
+    "notice": "Diese Seite zeigt nur Tagesordnungen, die bisher übernommen wurden. Die Termine seit 2025 stammen aus dem Kalender der Stadt, ältere aus den Sitzungspaketen.",
     "progressTitle": "Stand der Tagesordnungen",
     "year": "{count} von {total}",
     "yearIncomplete": "{count} eingepflegt",
@@ -65,7 +66,11 @@
     "older": "Dazu kommen ältere Sitzungen ohne vollständige Terminliste, eingepflegt: {count}.",
     "available": "Tagesordnung eingepflegt",
     "missing": "Noch nicht eingepflegt",
-    "original": "Original ansehen"
+    "original": "Original ansehen",
+    "filterLabel": "Gremium",
+    "filterAll": "Alle Gremien",
+    "empty": "Für diese Auswahl sind keine Sitzungen bekannt.",
+    "summaryCommittees": "{count} von {total} Ausschusssitzungen seit {since} sind eingepflegt."
   },
   "seatmap": {
     "title": "Großer Sitzungssaal",
@@ -132,5 +137,14 @@
     "dataLoadText": "Bitte die Seite neu laden oder es später noch einmal versuchen.",
     "missingOfficialsLayer": "Das SVG-Element #officialsLayer wurde nicht gefunden.",
     "missingSeatsLayer": "Das SVG-Element #seatsLayer wurde nicht gefunden."
+  },
+  "committees": {
+    "council": "Stadtrat",
+    "ferien": "Ferienausschuss",
+    "haupt": "Hauptausschuss",
+    "bau": "Bauausschuss",
+    "finanz": "Finanzausschuss",
+    "kultur": "Kulturausschuss",
+    "pruefung": "Rechnungsprüfungsausschuss"
   }
 }
