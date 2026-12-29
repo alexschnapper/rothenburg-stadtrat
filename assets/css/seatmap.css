@@ -112,7 +112,7 @@ main:focus {
   margin: 0 0 8px;
   text-transform: uppercase;
   letter-spacing: 0.13em;
-  font-size: 0.78rem;
+  font-size: var(--text-xs);
   font-weight: 800;
   color: var(--eyebrow);
 }
@@ -126,7 +126,7 @@ h1 {
 
 .lead {
   max-width: 780px;
-  font-size: 1.12rem;
+  font-size: var(--text-lg);
   line-height: 1.65;
   color: var(--muted);
 }
@@ -174,7 +174,7 @@ h1 {
 }
 
 .next-meeting-date {
-  font-size: 1.12rem;
+  font-size: var(--text-lg);
   font-weight: 750;
 }
 
@@ -247,7 +247,7 @@ h1 {
   min-width: 0;
   overflow: hidden;
   padding: 20px;
-  background: linear-gradient(var(--surface-soft), #eee7dc);
+  background: linear-gradient(var(--surface-soft), var(--surface-hover));
 }
 
 .load-error {
@@ -653,7 +653,7 @@ h1 {
 
 .info-panel h3 {
   margin: 12px 0 6px;
-  font-size: 1.6rem;
+  font-size: var(--text-2xl);
   line-height: 1.25;
   overflow-wrap: break-word;
 }
@@ -669,15 +669,15 @@ h1 {
   width: 50px;
   height: 50px;
   border-radius: 50%;
-  background: #f1ece4;
-  font-size: 1.4rem;
+  background: var(--surface-hover);
+  font-size: var(--text-2xl);
 }
 
 .faction-badge {
   display: inline-flex;
   padding: 0.38rem 0.64rem;
   border-radius: var(--radius-pill);
-  font-size: 0.8rem;
+  font-size: var(--text-xs);
   font-weight: 850;
 }
 
@@ -721,7 +721,7 @@ dl div[hidden] {
 
 #detailMembers h4 {
   margin: 0 0 8px;
-  font-size: 1.05rem;
+  font-size: var(--text-base);
 }
 
 #detailMembersList {
@@ -744,7 +744,7 @@ dl div[hidden] {
 .member-office {
   display: block;
   color: var(--muted);
-  font-size: 0.9rem;
+  font-size: var(--text-sm);
 }
 
 .primary-button {
@@ -831,7 +831,7 @@ dl div[hidden] {
   width: 24px;
   height: 24px;
   border-radius: 50%;
-  font-size: 0.95rem;
+  font-size: var(--text-md);
   font-weight: 850;
   line-height: 1;
 }
@@ -1591,7 +1591,7 @@ dl div[hidden] {
   padding: 18px 0 36px;
   border-top: 1px solid var(--line);
   color: var(--muted);
-  font-size: 0.9rem;
+  font-size: var(--text-sm);
 }
 
 .site-footer p {
@@ -1665,7 +1665,7 @@ kbd {
 
 code {
   padding: 0.1em 0.35em;
-  background: #f0ece5;
+  background: var(--surface-hover);
   border-radius: 5px;
 }
 
@@ -1722,18 +1722,18 @@ code {
 
   .info-panel h3 {
     margin-top: 10px;
-    font-size: 1.4rem;
+    font-size: var(--text-xl);
   }
 
   .info-panel p {
     margin-top: 6px;
-    font-size: 0.95rem;
+    font-size: var(--text-md);
   }
 
   .info-icon {
     width: 44px;
     height: 44px;
-    font-size: 1.2rem;
+    font-size: var(--text-xl);
   }
 
   /*
@@ -1932,7 +1932,7 @@ code {
   }
 
   .info-panel h3 {
-    font-size: 1.35rem;
+    font-size: var(--text-xl);
   }
 
   .legend-area {
