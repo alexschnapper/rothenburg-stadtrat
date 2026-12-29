@@ -30,9 +30,9 @@ Die Versionsnummern folgen [Semantic Versioning](https://semver.org/lang/de/).
 - Fraktionen stehen überall in derselben Reihenfolge, nach Zahl der Sitze: auch in der Legende des Sitzplans und im Suchfilter „Antrag von“
 - Der Kalender der Stadt wird nur noch montags und freitags abgefragt, nicht mehr täglich und bei jeder Veröffentlichung
 - vergangene Sitzungen stehen auf der Seite „Sitzungen“ direkt unter der Suche
-- Sitzplan: Der öffentliche Bereich heißt „Gästebereich“ statt „Besuchertribüne“ und erscheint als Sitzreihe entlang der unteren und eines Teils der linken Wand; seine Beschriftung ist auf Smartphones größer
 - die Tagesordnung einer vergangenen Sitzung erscheint nur noch, wenn sie ausgewählt wurde, nicht mehr von selbst
 - Startseite zum Haushalt zeigt den aktuellen Stand, Karten für alle Jahre und die Entwicklung seit 2019: Gewerbesteuer, Kreisumlage und Personal als Liniendiagramm, dazu Investitionen, Schlüsselzuweisungen, Schulden und Rücklage
+- Sitzplan: Der öffentliche Bereich heißt „Gästebereich“ statt „Besuchertribüne“ und erscheint als Sitzreihe entlang der unteren und eines Teils der linken Wand; seine Beschriftung ist auf Smartphones größer
 - Aufgabenbereiche, Einrichtungen, Investitionen und Eckwerte stehen auf den Seiten der einzelnen Haushaltsjahre, jeweils mit Verlauf; dort ist auch der Beschluss des Stadtrats verlinkt
 - Übersicht nennt die Fraktionen nach Zahl der Sitze, bei Gleichstand nach dem Alphabet
 - Die Liste vergangener Sitzungen nennt je Sitzung die Zahl der Punkte und der Beschlusstexte statt „Tagesordnung eingepflegt“
