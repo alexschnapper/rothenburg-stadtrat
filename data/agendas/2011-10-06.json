@@ -1,0 +1,37 @@
+{
+  "meeting": {
+    "date": "2011-10-06",
+    "time": "19:00",
+    "location": "Musiksaal, Kirchplatz 12"
+  },
+  "exportedAt": "2011-09-28",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Parkraumbewirtschaftungskonzept – Vorstellung des Entwurfs durch die Fa. GIVT",
+      "reference": "MI-47/2011",
+      "proposal": {
+        "kind": "Mitteilungsvorlage",
+        "department": "I/1b Vorzimmer OB und RR",
+        "background": [
+          "Mündlicher Vortrag"
+        ],
+        "costs": [],
+        "decision": []
+      }
+    },
+    {
+      "number": "2",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "3",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

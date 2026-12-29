@@ -9,12 +9,16 @@ import { mergeCouncilMeetings } from "./update-meetings.mjs";
  * Tagesordnung und der Text öffentlicher Vorlagen, keine Anlagen.
  */
 const SOURCE_PREFIX = "https://ratsinfo.rothenburg.de/";
-const PROPOSAL_START = /^(\S+vorlage) (\S+) zum TOP ([\d.]+?)\.? \(exportiert/;
+// Ältere Pakete schreiben "aktualisiert" statt "exportiert".
+const PROPOSAL_START =
+  /^(\S+vorlage) (\S+(?: \d+\. Ergänzung)?) zum TOP ([\d.]+?)\.? \((?:exportiert|aktualisiert)/;
 const ATTACHMENT_START = /^Anlage \d+ zum TOP /;
-const PAGE_FOOTER = /^\S+vorlage \S+ vom [\d.]+ Seite \d+$/;
-const REFERENCE = /\s+([A-Z]{2}-\d+\/\d{4})$/;
+const PAGE_FOOTER = /^\S+vorlage \S+(?: \d+\. Ergänzung)? vom [\d.]+ Seite \d+$/;
+const REFERENCE = /\s+([A-Z]{2}-\d+\/\d{4}(?: \d+\.)?)$/;
 const PARAGRAPH_GAP = 20;
 const REMOVED_ADDRESS = "[Anschrift im Original]";
+const REMOVED_NAME = "[Name im Original]";
+const REMOVED_TABLE = "[Tabelle im Original]";
 
 /* Zeilen und Absätze */
 
@@ -71,6 +75,38 @@ function toParagraphs(lines) {
   return paragraphs.map((text) => text.replace(/^- /, "– "));
 }
 
+/*
+ * Tabellen verlieren beim Auslesen ihre Spalten. Statt durcheinander
+ * geratener Zahlen steht dort ein Hinweis.
+ */
+export function replaceTables(paragraphs) {
+  // Drei Zahlen oder Währungen hintereinander stammen aus Spalten.
+  const isTable = (text) =>
+    /(^| )([+-]?\d[\d.,]*\d|\d)( ([+-]?\d[\d.,]*\d|\d)){2}( |$)/.test(text) ||
+    /(^| )(€|EUR)( (€|EUR)){2}( |$)/.test(text);
+
+  return paragraphs
+    .map((text) => (isTable(text) ? REMOVED_TABLE : text))
+    .filter(
+      (text, index, all) => text !== REMOVED_TABLE || all[index - 1] !== text
+    );
+}
+
+// Die hochgestellte Zahl von "m²" steht als eigene Zeile über dem Text.
+export function joinSuperscripts(lines) {
+  return lines.flatMap((line, index) => {
+    if (/^[23]$/.test(line.text) && / m(?= |$)/.test(lines[index + 1]?.text)) {
+      return [];
+    }
+
+    const above = lines[index - 1]?.text;
+
+    return /^[23]$/.test(above)
+      ? [{ ...line, text: line.text.replace(/(\d) m(?= |$)/, `$1 m${above === "2" ? "²" : "³"}`) }]
+      : [line];
+  });
+}
+
 function toText(lines) {
   return lines
     .reduce(
@@ -108,21 +144,41 @@ function parseItems(lines) {
   const items = [];
 
   for (const line of lines.slice(start + 1)) {
-    const match = line.text.match(/^(\d+(?:\.\d+)*)\.\s+(.+)$/);
+    // Bei "1.1.1.Umwandlung" fehlt manchmal der Abstand.
+    const match = line.text.match(
+      /^(?:(\d+)\.\s+|(\d+(?:\.\d+)+)\.\s*)(\S.*)$/
+    );
+    // Eingerückt gehört "1." oder ein Datum zum Titel davor, außer es ist
+    // ein Unterpunkt wie "1.1" nach "1".
+    const isIndented = items.length > 0 && line.x > items[0].x + 10;
+    const isSubitem =
+      match?.[2]?.split(".")[0] === items.at(-1)?.number.split(".")[0];
 
-    if (match) {
-      const reference = match[2].match(REFERENCE)?.[1] ?? null;
+    if (match && (!isIndented || isSubitem)) {
+      const reference = match[3].match(REFERENCE)?.[1] ?? null;
 
       items.push({
         x: line.x,
-        number: match[1],
-        title: match[2].replace(REFERENCE, ""),
+        number: match[1] ?? match[2],
+        title: match[3].replace(REFERENCE, ""),
         reference,
         isBroken: line.isBroken
       });
     } else if (items.length > 0 && line.x > items.at(-1).x + 10) {
       const item = items.at(-1);
-      item.title = joinLines(item.title, line.text, item.isBroken);
+      let { text } = line;
+
+      // "VL-119/2011 1." und "Ergänzung" stehen in der rechten Spalte
+      // untereinander.
+      if (/ \d+\.$/.test(item.reference ?? "") && /(^| )Ergänzung$/.test(text)) {
+        item.reference += " Ergänzung";
+        text = text.replace(/ ?Ergänzung$/, "");
+      }
+
+      if (text) {
+        item.title = joinLines(item.title, text, item.isBroken);
+      }
+
       item.isBroken = line.isBroken;
     } else {
       // Unterschrift oder nichtöffentlicher Teil: ab hier nichts übernehmen.
@@ -150,7 +206,7 @@ function parseProposal(lines) {
   const indexOf = (pattern) =>
     lines.findIndex(({ text }) => pattern.test(text));
   const headings = [
-    ["attachments", indexOf(/^Anlagen:$/)],
+    ["attachments", indexOf(/^Anlagen:/)],
     ["background", indexOf(/^Sachverhalt:$/)],
     ["costs", indexOf(/^Finanzielle Auswirkungen:$/)],
     ["decision", indexOf(/^Beschlussvorschlag:$/)]
@@ -163,12 +219,16 @@ function parseProposal(lines) {
       return [];
     }
 
-    return toParagraphs(
-      lines.slice(
-        headings[position][1] + 1,
-        headings[position + 1]?.[1] ?? lines.length
+    return replaceTables(
+      toParagraphs(
+        joinSuperscripts(
+          lines.slice(
+            headings[position][1] + 1,
+            headings[position + 1]?.[1] ?? lines.length
+          )
+        )
       )
-    );
+    ).filter((text) => !/^[-–—_ ]+$/.test(text));
   };
 
   const department = toText(
@@ -184,7 +244,7 @@ function parseProposal(lines) {
   const titleStart = lines.findIndex(
     ({ text }, index) =>
       index > indexOf(/^Beratungsfolge/) &&
-      !/\d{2}\.\d{2}\.\d{4}( |$)/.test(text)
+      !/^\p{Lu}\S*(rat|ausschuss|ausschusses|senat)( .*)? \d{2}\.\d{2}\.\d{4}( |$)/u.test(text)
   );
 
   return {
@@ -239,11 +299,8 @@ export function parseAgenda(pages, sourceUrl, councilMeetings = []) {
     sourceUrl ??
     councilMeetings.find((meeting) => meeting.date === date)?.agendaUrl;
 
-  if (!url?.startsWith(SOURCE_PREFIX)) {
-    throw new Error(
-      `Sitzung vom ${date}: Bitte --source-url angeben, ` +
-      `beginnend mit ${SOURCE_PREFIX}`
-    );
+  if (url && !url.startsWith(SOURCE_PREFIX)) {
+    throw new Error(`--source-url muss mit ${SOURCE_PREFIX} beginnen.`);
   }
 
   const proposals = proposalLines.map(parseProposal).filter(Boolean);
@@ -267,7 +324,7 @@ export function parseAgenda(pages, sourceUrl, councilMeetings = []) {
       location: fieldValue(cover, "Sitzungsort:") ?? ""
     },
     exportedAt: germanDate(cover[0].text) ?? date,
-    sourceUrl: url,
+    sourceUrl: url ?? null,
     items
   };
 }
@@ -393,7 +450,7 @@ async function importAgenda(args = process.argv.slice(2)) {
   if (!pdfPath || pdfPath.startsWith("--")) {
     throw new Error(
       "Aufruf: npm run import:agenda -- <PDF> [--source-url <Adresse>] " +
-      '[--remove-address "<Anschrift>"]'
+      '[--remove-name "<Name>"] [--remove-address "<Anschrift>"]'
     );
   }
 
@@ -410,12 +467,17 @@ async function importAgenda(args = process.argv.slice(2)) {
   );
   let json = JSON.stringify(agenda, null, 2);
 
-  for (const address of optionValues(args, "--remove-address")) {
-    if (!json.includes(address)) {
-      throw new Error(`Anschrift nicht gefunden: ${address}`);
-    }
+  for (const [option, replacement] of [
+    ["--remove-address", REMOVED_ADDRESS],
+    ["--remove-name", REMOVED_NAME]
+  ]) {
+    for (const text of optionValues(args, option)) {
+      if (!json.includes(text)) {
+        throw new Error(`Nicht gefunden: ${text}`);
+      }
 
-    json = json.replaceAll(address, REMOVED_ADDRESS);
+      json = json.replaceAll(text, replacement);
+    }
   }
 
   const agendasPath = resolve(dataPath, "agendas");
@@ -430,7 +492,7 @@ async function importAgenda(args = process.argv.slice(2)) {
     !history.some((meeting) => meeting.date === date)
   ) {
     const meetings = mergeCouncilMeetings(history, [
-      { date, title: "Stadtrat", agendaUrl: agenda.sourceUrl }
+      { date, title: "Stadtrat", agendaUrl: agenda.sourceUrl, manual: true }
     ]);
     await writeFile(
       historyPath,
@@ -449,6 +511,12 @@ async function importAgenda(args = process.argv.slice(2)) {
     `${JSON.stringify(dates, null, 2)}\n`,
     "utf8"
   );
+
+  if (!agenda.sourceUrl) {
+    console.warn(
+      "Kein Link zum Original bekannt. Er lässt sich mit --source-url angeben."
+    );
+  }
 
   const count = agenda.items.filter(({ proposal }) => proposal).length;
   console.log(

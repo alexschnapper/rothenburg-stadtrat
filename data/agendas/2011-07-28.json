@@ -1,0 +1,550 @@
+{
+  "meeting": {
+    "date": "2011-07-28",
+    "time": "19:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2011-07-22",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Neubau einer Dreifach-Mehrzweckhalle",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "1.1",
+      "title": "Vorstellung eines PPP-Projekts durch die Firma KPLAN",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "1.2",
+      "title": "Dreifach-Mehrzweckhalle - Standortvorschläge",
+      "reference": "VL-271/2011",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Technik",
+        "background": [
+          "Laut Beschluss des Stadtrats vom 26.05.2011 sind zum Neubau einer Dreifach-Mehrzweckhalle Vorschläge für einen möglichen Standort zu erarbeiten und vorzulegen. Vom Stadtbauamt wurden vier in Frage kommende Standorte näher untersucht, wobei folgende Auswahlkriterien im Vordergrund standen:",
+          "– Grundstücksgröße",
+          "– Grundstückseigentümer",
+          "– städtebauliche Situation - Lage zur Altstadt, zu Schulen, anderen Sport- und Veranstaltungsstätten, zu bestehenden Parkflächen, zu vorhandenen sozialen und kulturellen Einrichtungen (Kirchen, Seniorenheime, Jugendgruppen, Kindergärten, Reichsstadthalle)",
+          "– verkehrstechnische Anbindung - zu Fuß, per Fahrrad, Pkw und Bus sowie Zulieferverkehr mit Lkw.",
+          "Bei den Grundstücken handelt es sich um",
+          "I. Flst.Nr. 2217/2, Nähe Dinkelsbühler Straße, neben Grundstück Reichsstadtgymnasium",
+          "Eigentümer: Hospitalstiftung zum Heiligen Geist.",
+          "Grundstücksgröße: 16.665 qm. Benötigt werden ca. 4.500 qm. Lage zur Altstadt und zu anderen Stadtteilen, Verbindung zu anderen Schulen und Veranstaltungsräumen und -plätzen, wie Stadion: ungünstig. Anbindung mit Pkw, Bus und Lkw: gut. Anbindung zu Fuß und per Rad: sehr ungünstig.",
+          "Parken: Engpässe durch Veranstaltungen in Schulen, den Turnhallen und auf dem Sportplatz möglich. Lärmbelästigung durch zu- und abfließenden Verkehr im gesamten Wohngebiet zu befürchten.",
+          "II. Flst.Nr. 2256, Bodelschwinghstraße 1, neben Bahnübergang",
+          "Eigentümer: Privatbesitz benötigt werden ca. 4.500 qm Bestandsgebäude vorhanden. Lage zur Altstadt und zu anderen Stadtteilen, Verbindung zu anderen Schulen und Veranstaltungsräumen und -plätzen, wie Stadion: günstig. Parkplätze eingeschränkt am Gebäude möglich.",
+          "Anbindung mit Pkw, Bus und Lkw: gut. Anbindung zu Fuß und per Rad: sehr schlecht, Querung der Hauptstraße. Gefährliche Engstelle am Übergang bei der Bahnstrecke. Hohe Kosten für Grunderwerb und Baureifmachung in Höhe von ca. 1,2 Mio. EUR.",
+          "III. Flst.Nr. 2233, Nähe Nördlinger Straße, zwischen Kino und Fa. Breitschwert",
+          "Eigentümer: Hospitalstiftung zum Heiligen Geist.",
+          "Grundstücksgröße: 10.543 qm. Benötigt werden ca. 4.500 qm. Lage zur Altstadt und zu anderen Stadtteilen, Verbindung zu anderen Schulen und Veranstaltungsräumen und -plätzen, wie Stadion: günstig. Parkplätze eingeschränkt am Gebäude möglich. Hohes Verkehrsaufkommen durch Stellplatzsuche wahrscheinlich. Stellplätze für Wohnmobile müssten verlegt werden. Kosten ca. EUR 120.000,--. Anbindung mit Pkw, Bus und Lkw: gut. Anbindung zu Fuß und per Rad: gut. Bei Veranstaltungen Querung der Hauptverkehrsstraße trotz Fußgängerampel gefährlich.",
+          "IV. Flst.Nr. 1334, Nähe Friedrich-Hörner-Weg",
+          "Eigentümer: Stadt Rothenburg ob der Tauber",
+          "Grundstücksgröße: 2.853 qm Flst.Nr. 1334/1, Nähe Friedrich-Hörner-Weg",
+          "Eigentümer: Stadt Rothenburg ob der Tauber",
+          "Grundstücksgröße: 1.263 qm Flst.Nr. 1349, ehem. Gehweg zwischen Flst.Nr. 1334/1 und Parkplatz",
+          "Eigentümer: Stadt Rothenburg ob der Tauber",
+          "Grundstücksgröße: ca. 480 qm",
+          "Gesamtfläche: ca. 4.600 qm. Lage zur Altstadt und zu anderen Stadtteilen, Verbindung zu anderen Schulen und Veranstaltungsräumen, z. B. Reichsstadthalle, und -plätzen, wie Stadion: sehr günstig.",
+          "Parkplätze: ausreichend vorhanden. Auf der gleichen Straßenseite Zusatzplätze bei Fa. Lidl und entlang Friedrich-Hörner-Weg vorhanden. Anbindung mit Pkw, Bus und Lkw: sehr gut. Anbindung zu Fuß und per Rad: ausgezeichnet. Geringer Erschließungsaufwand. Nutzung der Halle als Ausstellungshalle für Sommermesse und sonstige Veranstaltungen in Verbindung mit dem Parkplatz möglich. Ein positiver Synergieeffekt würde sich durch die Möglichkeit ergeben, die geplanten WC-Anlagen am Parkplatz 1 –Kosten ca. EUR 300.000,00- mit in die Dreifach-Mehrzweckhalle zu integrieren. Durch die gemeinsame Nutzung dieser Ver- und Entsorgungsräume würden sich die Kosten stark reduzieren.",
+          "Nach Abwägung der Vor- und Nachteile der einzelnen Varianten wird von der Verwaltung der Standort IV, Nähe Friedrich-Hörner-Weg, als geeignetste Lage für die Dreifach-Mehrzweckhalle angesehen."
+        ],
+        "costs": [],
+        "decision": [
+          "Der Stadtrat stimmt dem Standort Nähe Friedrich-Hörner-Weg (Variante IV) für die Dreifach-Mehrzweckhalle zu. Weitere Planungen sind in die Wege zu leiten."
+        ]
+      }
+    },
+    {
+      "number": "2",
+      "title": "Halbjahresbericht zum 30.06.2011",
+      "reference": "MI-34/2011",
+      "proposal": {
+        "kind": "Mitteilungsvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Nach der Steuerschätzung vom Mai 2011 wird der Gemeindeanteil an der Einkommenssteuer im laufenden Jahr mit 1,8% nur geringfügig steigen während der Gemeindeanteil an der Umsatzsteuer mit 4,1% deutlicher nach oben geht. Damit ist zu erwarten sein, dass die vom Landesamt für Statistik mitgeteilten und im Haushalt eingeplanten Ansätze in dieser Höhe auch tatsächlich eingehen. In Bezug auf die Gewerbesteuer gehen die Steuerschätzer weiterhin von einem steigendem Aufkommen aus. Allerdings muss hier bedacht werden, dass die Entwicklung des Aufkommens von Kommune zu Kommune unterschiedlich sein kann.",
+          "Das Gewerbesteueraufkommen in Rothenburg war im 1. Quartal noch zufriedenstellend. Bis Ende Mai hatten wir bei einem Gewerbesteuersoll von 5,5 Mio. den Ansatz fast erreicht. Durch Anpassungen von Gewerbesteuerveranlagungen für Vorjahre reduzierte sich das Soll innerhalb kurzer Zeit um ca. 700.000 €. In diese Zusammenhang wird auf die Aussage im Halbjahresbericht 2010 (MV49/2010) verwiesen. Derzeit liegen wir rd. 1,16 Mio. EUR unter dem Ansatz.",
+          "Bei den größeren Gewerbesteuerzahlern ist das Jahr 2009 durchgehend veranlagt und die Vorauszahlungen sowohl für 2010 als auch für 2011 überwiegend angepasst. Es ist aus Sicht der Kämmerei im zweiten Halbjahr nicht mehr zu erwarten, dass der Ansatz bei der Gewerbesteuer erreicht wird. Bei gleichbleibenden Ausgaben wird als Folge die veranschlagte Zuführung an den Vermögenshaushalt in dieser Höhe nicht erreicht werden können.",
+          "Der Abgleich der Gesamteinnahmen und –ausgaben im Verwaltungshaushalt zeigt zum 30.06. folgendes Bild:",
+          "[Tabelle im Original]",
+          "Übersicht über das derzeitige Anordnungssoll bei den wichtigsten Einnahmehaushaltsstellen:",
+          "[Tabelle im Original]",
+          "Durch besonderer Entgelte finanzierte Einrichtungen:",
+          "[Tabelle im Original]",
+          "Der Deckungsring, den das RTS bewirtschaftet, hat ein Gesamtausgabevolumen von 393.130 €. Zum Stand 30.06. sind davon 171.732 € verausgabt. Somit verbleiben im Ring noch verfügbare Ausgabemittel von 221.398 €.",
+          "Im Vermögenshaushalt stehen neben den eingeplanten Ausgabenansätzen auch noch Haushaltsreste aus den Vorjahren zur Verfügung (siehe hierzu VL-238/2011).",
+          "Nachfolgend eine Auflistung der größeren Investitionsmaßnahmen aus dem Haushalt 2011:",
+          "UA 1300 Feuerwehrgerätehaus Leuzenbronn; Veranschlagte Gesamtkosten: 235.000 € Ausgaben bisher: 194.317 € zur Verfügung stehen noch: 40.682 €; Die Baumaßnahme wird heuer fertiggestellt und abgerechnet.",
+          "Fahrzeugbeschaffung HLF 16/20; Veranschlagte Gesamtkosten: 450.000 € Ausgaben bisher: 32.790 € zur Verfügung stehen noch: 417.210 € Förderung vss. 156.750 € Auslieferung und Abrechnung erfolgen im Spätherbst. Die Auszahlung der Förderung erfolgt voraussichtlich erst 2012.",
+          "UA 4313 Umbau Bürgerheim;",
+          "Kostenschätzung: 3.915.701 € Eingeplante Ausgabemittel: 4.695.000 €",
+          "Abrechnungssumme: 4.458.416 €",
+          "UA 4641 Krippenausbau KiGä Rappelkiste und AWO; Veranschlagte Gesamtkosten: 152.000 € Bewilligte Förderung: 111.700 € (ausbezahlt 37.500 €) Ausgaben bisher: 83.721 € zur Verfügung stehen noch 68.279 € Fertigstellung ist erfolgt; Abrechnung steht noch aus.",
+          "UA 5600 Stadion-Kunstrasenfeld; Veranschlagte Gesamtkosten: 430.000 € Zuschuss + Darlehen BLSV 126.550 € Zuschuss Lkr. AN 30.000 € Anteil TSV Rbg. 100.000 € Ausgaben bisher: 413.947 € Fertigstellung ist erfolgt; Abrechnung steht noch aus.",
+          "UA 6203 Veräußerung von Wohnbaugrundstücken;",
+          "Planansatz: 500.000 € Bisher vereinnahmt: 131.026 €",
+          "UA 6300 Erschließungsbeiträge;",
+          "Planansatz: 450.000 €",
+          "HER: 200.000 € Bisher vereinnahmt: 171.713 €",
+          "UA 6328 Ausbau Bezoldweg/Mergentheimer Straße; Veranschlagte Gesamtkosten: 1.807.300 € Eingeplante Hh-Mittel: 1.390.000 € Ausgaben bisher: 817.686 € Verfügbare Ausgabenmittel: 634.788 € VZ Straßenausbaubeiträge 137.476 € Erstattung Straßenbauamt 632.475 €",
+          "UA 6331/ Kanal- und Straßenbau Burggasse; 7037 Veranschlagte Gesamtkosten: 1.155.000 € abgerechnete Kosten: 920.319 €",
+          "UA 6340/ Kanal- und Straßenbau Obere Schmiedgasse; 7011 Kostenschätzung: 800.000 € abgerechnete Kosten: 731.441 €",
+          "UA 6352/ Kanal- und Straßenbau Mannstraße/Riemenschneiderstraße 6353/7005 Kostenschätzung: 360.000 € abgerechnete Kosten: 247.808 €",
+          "UA 7000 Bürgschaft KSV GmbH; Rückzahlung Darlehen zum 30.06. inkl. Vorfälligkeitsentschädigung 2.715.649 €",
+          "UA 7624 Sanierung ehem .Goethe-Institut (jetzt Montessori-Hauptschule); Veranschlagte Gesamtkosten: 600.000 € bisher verausgabt: 181.912 € vereinnahmte Miete: 106.667 €",
+          "UA 7711 Verlegung Stadtgärtnerei;",
+          "Kostenschätzung: 414.145 € abgerechnete Kosten: 479.398 €",
+          "UA 8801 Bebauter Grundbesitz; Verkaufserlöse Ansatz: 200.000 € bisher vereinnahmt: 54.000 €",
+          "Wohnungsmodernisierungen und Energiesparmaßnahmen Verfügbare Ausgabemittel: 190.698 € bisher verausgabt: 53.449 €.",
+          "Die Zahlungsbereitschaft der Stadtkasse war im ersten Halbjahr ausnahmslos gesichert. Der derzeitige Kassenbestand ist noch als gut zu bezeichnen."
+        ],
+        "costs": [
+          "Entfällt."
+        ],
+        "decision": []
+      }
+    },
+    {
+      "number": "3",
+      "title": "Jahresrechnung 2010 der Stadt Rothenburg ob der Tauber",
+      "reference": "VL-238/2011",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "A) Vorbemerkungen:",
+          "Die Haushaltsaufstellung 2010 war u.a. dadurch nachhaltig geprägt, dass die Staatl. Rechtsaufsicht die Genehmigung für die in 2010 vorgesehene Kreditaufnahme sowie die Verpflichtungsermächtigung für den Kauf eines Feuerwehrfahrzeuges zu Lasten des Haushaltes 2011, von drei kumulativ einzuhaltenden Kriterien abhängig gemacht hat, die die Stadt ab dem HJ 2011 erfüllen sollte.",
+          "Das Haushaltsjahres 2010 verlief dann, dank stark steigender Gewerbesteuereinnahmen, sehr positiv. Das gute Jahresergebnis wird nur etwas getrübt durch die Tatsache, dass diese Mittel nunmehr von der Ablösung der Kreditbürgschaft für die KSV GmbH aufgezehrt sind und für kommenden Investitionen nicht zur Verfügung stehen.",
+          "Um die angekündigten Auflagen zur rechtsaufsichtlichen Genehmigung für den Haushalt 2011 erfüllen zu können, wurde seitens der Kämmerei im Rahmen der Haushaltsaufstellung 2011 vorgeschlagen, den Sollüberschuss nicht zur Deckung der Kreditermächtigung des Jahres 2010 herzunehmen, sondern die Kreditermächtigung in Anspruch zu nehmen um zusammen mit dem Überschuss aus dem HJ 2010 die Bürgschaft abzulösen und den Haushalt 2011 ohne erneute Kreditaufnahme aufstellen zu können.",
+          "Der Sollüberschuss im Gesamthaushalt des Jahres 2010 betrug 2.484.496,94 € und wurde der Allg. Rücklage zugeführt. Der Stand der Allg. Rücklage zum 31.12.2010 beträgt 3.769.367,24 €. Im Haushalt 2011 ist vorgesehen, hiervon wieder 3.515.243 € zu entnehmen.",
+          "Der guten Einnahmesituation bei der Gewerbesteuer verdanken wir, dass der Verwaltungshaushalt einen Überschuss von 3.621.322,51 € erwirtschaften konnte. Dieser Überschuss wurde dem Vermögenshaushalt zugeführt (vorgesehen war im Haushaltsplan für 2010 noch eine Zuführung aus dem Vermögenshaushalt zum Ausgleich des Verwaltungshaushaltes i.H.v. 972.241 €).",
+          "Das Ergebnis des Verwaltungshaushaltes setzt sich insbesondere zusammen aus effektiven Mehreinnahmen von 4.069.210,21 €, denen effektive Mehrausgaben von 210.840,17 € gegenüberstehen. Das Einnahmeergebnis wurde stark von den hohen Gewerbesteuereinnahmen und Mehreinnahmen beim Einkommenssteueranteil beeinflusst (Mehreinnahmen Gewerbesteuer +3.425.370,16 € ggü. dem Ansatz von 4,8 Mio. €; Mehreinnahmen Einkommenssteueranteil +425.628,00 € ggü. dem Ansatz von 3,325 Mio. €). Die unerwarteten Mehreinnahmen bei der Gewerbesteuer resultierten überwiegend aus Nachholungen aus den Vorjahren. Der höhere Einkommenssteueranteil wiederum ist der unerwartet schnellen konjunkturellen Erholung der Wirtschaft nach der Finanzkrise zuzuschreiben.",
+          "Auf der Ausgabenseite blieben die kassenwirksamen Sollausgaben insbesondere bei den Personalkosten und hier insbesondere bei den Entgelten für tariflich Beschäftigte sowie bei den Verwaltungs- und Betriebsausgaben und den Zuweisungen und Zuschüssen unverhofft hinter den eingeplanten Ausgabeansätzen zurück. Leider musste auf Grund des hohen Gewerbesteueraufkommens auch eine höhere Umlage an den Staat abgeführt werden. Statt der eingeplanten 1.002.000 € summierte sich diese auf 2.220.238 €.",
+          "Im Gegensatz zum Verwaltungshaushalt schloss der Vermögenshaushalt mit einem Sollfehlbetrag von 1.136.825,57 € ab.",
+          "An Solleinnahmen im Vermögenshaushalt (ohne Zuführung aus dem Verwaltungshaushalt) konnten 1.693.318,71 € verbucht werden. Mehreinnahmen in nennenswerter Weise waren lediglich zu verzeichnen beim Verkauf von bebauten Grundbesitz. Mindereinnahmen fielen insbesondere an bei den Grundstücksverkäufen (Plan: 1.266.000 €; RE 671.930,40 €), den Beiträgen (Plan 744.000 €; RE 220.944,60 €) und den Investitionszuweisungen (Plan: 1.493.080 €; RE 821.885,10 €). Ein Teil dieser Einnahmeausfälle wurde, da der Zahlungseingang in 2011 noch zu erwarten ist, als Haushaltseinnahmereste übertragen, der Rest in Abgang gestellt.",
+          "Auf die im Haushaltsplan vorgesehene Entnahme aus der Allg. Rücklage von 1 Mio. € wurde verzichtet.",
+          "2010 standen auf der Ausgabenseite des Vermögenshaushaltes neben den Planansätzen noch Haushaltsausgabereste von insgesamt 4.534.493,91 € zur Verfügung. Davon wurden 2.299.885,59 verausgabt, 819.288,75 € in Abgang gestellt und 1.415.319,57 € erneut übertragen. Die Sollausgaben auf die Planansätze betrugen (ohne Zuführung an die Allgemeine Rücklage) 2.707.843,05 €. Neue Haushaltsausgabereste wurden in Höhe von 3.082.554,29 € gebildet und stehen im HJ 2011 zur Verfügung.",
+          "Das Rechnungsergebnis setzt sich im Einzelnen wie folgt zusammen:",
+          "B) Rechnungsergebnis:",
+          "a) Verwaltungshaushalt: Sollüberschuss +3.621.322,51 € b) Vermögenshaushalt: Sollfehlbetrag - 1.136.825,57 € c) Zuführung an die Allgemeine Rücklage +2.484.496,94 €",
+          "Der Vergleich des Rechnungsergebnisses mit dem Haushaltssoll zeigt folgendes Bild:",
+          "a) Verwaltungshaushalt:",
+          "Einnahmen: Haushaltsansatz 25.533.047,00 € Rechnungssoll 29.602.257,21 € Mehreinnahmen +4.069.210,21 €",
+          "Ausgaben: Haushaltsansatz 25.533.047,00 € Rechnungssoll 25.743.887,17 € Mehrausgaben - 210.840,17 €",
+          "Vorläufiger Sollüberschuss +3.858.370,04 €",
+          "./. Abgänge auf Haushaltsausgabereste aus dem Vorjahr + 152,97 €",
+          "./. Ausfälle bei Kasseneinnahmeresten aus dem Vorjahr - 4.697,73 €",
+          "./. Neue Haushaltsausgabereste die nach 2011 übertragen werden - 232.502,77 €",
+          "= Sollüberschuss +3.621.322,51 € ============",
+          "b) Vermögenshaushalt:",
+          "Einnahmen: Haushaltsansatz 7.265.864,00 €* Rechnungssoll 1.693.318,71 € Mindereinnahmen - 5.572.545,29 €",
+          "Ausgaben: Haushaltsansatz 7.265.864,00 €* Rechnungssoll 2.707.843,05 € Minderausgaben +4.558.020,95 €",
+          "vorläufiger Sollfehlbetrag - 1.014.524,34 €",
+          "./. Ausfälle bei Kasseneinnahmeresten aus dem Vorjahr - 193,09 € ./. Neue Haushaltsausgabereste die nach 2011 übertragen werden - 3.082.554,29 € ./. Abgänge auf Haushaltseinnahmereste aus dem Vorjahr - 1.184.602,60 € + Neue Haushaltseinnahmereste +3.325.760,00 € + Abgänge auf Haushaltsausgabereste aus dem Vorjahr + 819.288,75 € vorläufiger Sollfehlbetrag - 1.136.825,57 € + Zuführung vom Verwaltungshaushalt +3.621.322,51 €",
+          "Sollüberschuss Gesamthaushalt +2.484.496,94 € ============ * Der Haushaltsansatz weicht vom Planansatz ab wegen der im Vermögenshaushalt teilweise bestehenden Zweckbindungsringe.",
+          "Eine Erläuterung der übertragenen Haushaltsreste (Beträge über 10.000 €), die vom HJ 2010 in das HJ 2011 übertragen wurden, ist als Anlage beigefügt.",
+          "Als weitere Anlagen sind beigefügt eine Vermögensübersicht 2010 sowie ein Nachweis über die im HJ 2010 abgeschlossenen Baumaßnahmen.",
+          "Auf Wunsch des Stadtrates vom 26.07.2007 wird auf die Vorlage weiter erläuternder Anlage verzichtet.",
+          "Ungenehmigte Haushaltsüberschreitungen liegen nicht mehr vor. Die Zahlungsbereitschaft der Stadtkasse war ganzjährig gewährleistet. Lediglich im ersten Halbjahr mussten geringfügige Kontokorrentüberziehungen in Anspruch genommen werden.",
+          "Die durch besondere Entgelte finanzierten Einrichtungen der Stadt (kostenrechnende Einrichtungen) zeigen folgende Rechnungsergebnisse:",
+          "[Tabelle im Original]",
+          "Die vollständige Jahresrechnung 2010 der Stadt liegt in der Stadtkämmerei auf und wird über das Rechnungsprüfungsamt dem Rechungsprüfungsausschuss zugeleitet."
+        ],
+        "costs": [
+          "Entfällt."
+        ],
+        "decision": [
+          "Vom Ergebnis der Jahresrechnung 2010 der Stadt Rothenburg ob der Tauber wird Kenntnis genommen. Die Jahresrechnung 2010 wird dem Rechungsprüfungsausschuss zur örtlichen Prüfung zugeleitet (Art. 103 Abs. 1 GO)"
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Jahresrechnung 2010 der Hospitalstiftung z.Hl. Geist und der weiteren von der Stadt verwalteten rechtsfähigen Stiftungen",
+      "reference": "VL-239/2011",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "A) Vorbemerkungen:",
+          "Die Jahresrechnung 2010 der Hospitalstiftung z.Hl. Geist weist ein ausgeglichenes Ergebnis aus.",
+          "Im Verwaltungshaushalt stehen den bereinigten Solleinnahmen in Höhe von 511.887,48 € bereinigte Sollausgaben in gleicher Höhe gegenüber. Dies konnte allerdings nur durch eine höhere Zuführung als geplant erreicht werden (Planansatz: 57.997 €; tatsächliche Zuführung 65.993,46 €).",
+          "Anzumerken ist, dass der Verwaltungshaushalt in der Regel einen Überschuss erwirtschaften sollte, der dann für Ausgaben im Vermögenshaushalt verwendet werden kann (sog. freie Finanzspanne).",
+          "Effektiv wurden (unter Berücksichtigung der Ausfälle bei den Kasseneinnahmerest in Höhe von 82,83 €) gegenüber dem Haushaltsansatz 36.809,52 € weniger eingenommen. Auf der Ausgabenseite wurden demgegenüber effektiv 20.785,84 € weniger ausgegeben als veranschlagt. Unter Berücksichtigung der Abgänge auf noch vorhandene Haushaltsausgabereste in Höhe von 21.062,03 € und der Übernahme neuer Haushaltsreste auf das HJ 2011 in Höhe von 5.038,35 € ergab sich ein ausgeglichenes Ergebnis im Verwaltungshaushalt.",
+          "Im Vermögenshaushalt stehen den bereinigten Solleinnahmen von 100.623,73 € (hierin enthalten ist eine Rücklagenentnahme von 100.123,73 €) bereinigte Sollausgaben in gleicher Höhe gegenüber. Im Haushalt 2010 waren neben einer Rücklagenentnahme von 117.497 € noch weitere Einnahmen aus Zuschüssen (Planansatz 18.000 € für die Sanierung Herrngasse 14/Rückgebäude und 60.000 € aus dem Verkauf von Grundstücken) eingeplant. Diese Einnahmen konnten jedoch nicht realisiert werden.",
+          "Im Vermögenshaushalt wurden somit ggü. dem Haushaltsansatz effektiv 94.873,27 € weniger eingenommen als geplant. Dem stehen Ausgabeneinsparungen von effektiv 80.027,13 € gegenüber. Dieser Minussaldo wurde dadurch ausgeglichen, dass Haushaltsausgabereste in Höhe von 59.870,08 € abgesetzt und neue Haushaltsausgabereste lediglich in Höhe von 45.023,94 € gebildet und auf das HJ 2011 vorgetragen wurden.",
+          "Der Rücklagenbestand der Hosp.Stiftung zum 31.12.2010 beträgt 794.925,60 €. Die Hospitalstiftung ist schuldenfrei.",
+          "Fazit:",
+          "Das Rechnungsergebnis der Hospitalstiftung z.Hl. Geist für 2010 ist unbefriedigend. Es konnte gegenüber der Planung keine Verbesserung erreicht werden.",
+          "Die Hospitalstiftung erwirtschaftet lediglich noch Erträge aus der Verpachtung ihres Grundbesitzes (2010 rd. 91.574 €). Der Forst schnitt 2010 mit einem Minus von 87.008,87 € ab. Für 2011 wird ein Minus von rd. 124.000 € erwartet. Inwieweit die Neubewertung der Verwaltungskostenbeiträge der Hospitalstiftung an die Stadt (Aufwand 2010 € 196.176) zu einer Entlastung führt, kann noch nicht gesagt werden. Sollten die künftigen Rechnungsergebnisse ebenso wie 2010 den Planungsdaten entsprechen (siehe hierzu die Finanzplanung 2011 bis 2014), könnte dies die Hospitalstiftung in eine finanzielle Schieflage bringen.",
+          "B) Rechnungsergebnis:",
+          "Die Jahresrechnung 2010 der Hospitalstiftung weist folgende Ergebnisse aus:",
+          "a) Verwaltungshaushalt Sollüberschuss 0,00 EUR b) Vermögenshaushalt Sollüberschuss 0,00 EUR c) Gesamtsollüberschuss 0,00 EUR",
+          "Der Vergleich des Rechnungsergebnisses mit dem Haushaltssoll zeigt folgendes Bild:",
+          "a) Verwaltungshaushalt:",
+          "Einnahmen: Haushaltsansatz 548.697,00 EUR Rechnungssoll 511.907,31 EUR",
+          "Mindereinnahmen: - 36.726,69 EUR",
+          "Ausgaben: Haushaltsansatz 548.697,00 EUR Rechnungssoll 527.911,16 EUR Minderausgaben - 20.785,84 EUR",
+          "Vorläufiger Sollfehlbetrag - 15.940,85 EUR",
+          "./. neue HAR - 5.038,35 EUR + Abgänge auf HAR +21.062,03 EUR ./. Ausfälle bei KER 82,83 EUR",
+          "= endgültiges Ergebnis 0,00 EUR ============",
+          "b) Vermögenshaushalt:",
+          "Einnahmen: Haushaltsansatz 195.497,00 EUR Haushaltssoll 100.623,73 EUR Mindereinnahmen - 94.873,27 EUR",
+          "Ausgaben: Haushaltsansatz 195.497,00 EUR Haushaltssoll 115.469,87 EUR Minderausgaben +80.027,13 EUR",
+          "vorläufiger Sollfehlbetrag - 14.846,14 EUR",
+          "./. neue HAR - 45.023,94 EUR + Abgänge auf HAR a.VJ +59.870,08 EUR",
+          "= endgültiges Ergebnis 0,00 EUR. =============",
+          "Ein Nachweis über die übertragenen Haushaltsreste in das Haushaltsjahr 2011 ist als Anlage beigefügt. Auf Wunsch des Stadtrates vom 26.07.2007 wird auf die Vorlage weiterer erläuternder Anlagen verzichtet.",
+          "Die Zahlungsbereitschaft der Hospitalstiftung war während des gesamten Jahres 2010 gesichert. Kassenkredite mussten nicht in Anspruch genommen werden. Haushaltsüberschreitungen, die noch der Genehmigung bedürfen, liegen nicht vor.",
+          "c) Übrige rechtsfähige Stiftungen Rechnungssoll Einnahmen Ausgaben EUR EUR",
+          "Allgemeinde Unterrichtsstiftung:",
+          "Verwaltungshaushalt 1.658,10 1.658,10* Vermögenshaushalt 649,25 649,25**",
+          "* darin enthalten Zuführung zum Vermögenshaushalt 649,25 EUR (Plan: 250 EUR) **darin enthalten Zuführung zur Allg. Rücklage 649,25 (Plan 250 EUR).",
+          "Allgemeine Wohlfahrtsstiftung:",
+          "Verwaltungshaushalt 2.131,65 2.131,65* Vermögenshaushalt 655,82 655,82**",
+          "*darin enthalten Zuführung zum Vermögenshaushalt 655,82 EUR (Plan 210 EUR) **darin enthalten Zuführung zur Allg. Rücklage 655,82 EUR (Plan 210 EUR.",
+          "Dorndorff- und von Winterbachstiftung:",
+          "Verwaltungshaushalt 6.605,80 6.605,80* Vermögenshaushalt 34.929,54 34.929,54**",
+          "*darin enthalten Zuführung zum Vermögenshaushalt 4.929,54 EUR (Plan 3.910 EUR) ** darin enthalten Zuführung zur Allg. Rücklage 4.929,54 EUR (Plan 65.910 EUR).",
+          "Die Kassenlage der kleinen Stiftungen war ganzjährig gesichert. Ausschüttungen wurden entsprechend den Stiftungssatzungen und den dazu ergangenen Stadtratsbeschlüssen durchgeführt. Soweit Sollüberschüsse vorlagen, wurden diese der Allg. Rücklage zugeführt. Noch zu genehmigenden Haushaltsüberschreitungen liegen nicht vor. Haushaltsreste wurde lt. Anlage bei der Dorndorff- und von Winterbachstiftung gebildet. Bei der Dorndorffstiftung waren für den Verkauf von Grundstücken im Baugebiet Heckenacker Nord Einnahmen eingeplant, die leider nicht realisiert werden konnten. Daher fiel die Zuführung zur Allg. Rücklage entsprechend geringer aus."
+        ],
+        "costs": [
+          "Keine."
+        ],
+        "decision": [
+          "Vom Ergebnis der Jahresrechnungen 2010 der",
+          "Hospitalstiftung zum Heiligen Geist Rothenburg ob der Tauber, Allgemeinen Unterrichtsstiftung, Allgemeinen Wohlfahrtsstiftung und der Dorndorff- und von Winterbachstiftung",
+          "wird Kenntnis genommen.",
+          "Die Jahresrechnungen 2010 werden dem Rechnungsprüfungsausschuss zur örtlichen Prüfung zugeleitet (Art. 103 Abs. 1 GO)."
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "title": "Abwasserbeseitigung der Gemeinde Steinsfeld; Anschluss des OT Bettwar an die Kläranlage Rothenburg ob der Tauber",
+      "reference": "VL-231/2011",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Die Gemeinde Steinsfeld hat mit Schreiben vom 22.07.2009 darum gebeten, den Ortsteil Bettwar mit einer Einleitungsmenge von 300 Einwohnergleichwerten an die Kläranlage Rothenburg ob der Tauber anschließen zu dürfen. Vorgesehen ist, das Schmutzwasser des Ortsteiles zur bestehenden Pumpstation der Stadt in Steinbach zu leiten. Durch die vorhandenen Reserven ist die Aufnahme der zusätzlichen Abwassermenge möglich.",
+          "Bezüglich der Einleitung ist eine vertragliche Vereinbarung ausgearbeitet worden, die sich an den bestehenden Verträgen mit Gebsattel und Neusitz orientiert. Die Vertragsgestaltung erfolgte in Abstimmung mit dem Stadtbauamt und der Gemeinde Steinsfeld. Die Anlage soll Ende Juli in Betrieb gehen."
+        ],
+        "costs": [
+          "Einnahmen jährlich ca. 4.000 EUR (abhängig von der Einleitungsmenge)."
+        ],
+        "decision": [
+          "Der Stadtrat stimmt dem beiliegenden Vertragsentwurf über die Beteiligung der Gemeinde Steinsfeld an der Abwasseranlage der Stadt Rothenburg ob der Tauber zu."
+        ]
+      }
+    },
+    {
+      "number": "6",
+      "title": "Förderung der Erwachsenenbildung in Rothenburg o.d.T. im HJ 2011",
+      "reference": "VL-237/2011",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Das Evang. Erwachsenenbildungswerk Rothenburg und das Kath. Bildungswerk im Landkreis Ansbach, Herrieden, beantragen für die in Rothenburg ob der Tauber stattfindenden Bildungs- und Fortbildungsangebote eine Förderung durch die Stadt Rothenburg ob der Tauber.",
+          "Es wird vorgeschlagen, wie in den vergangenen Jahren auch, die im Haushalt zur Verfügung stehenden Mittel nach dem Verhältnis der Aufwendungen (90% Evang. Bildungswerk, 10% Kath. Erwachsenenbildung) zu verteilen.",
+          "Daraus ergibt sich folgende Aufteilung:",
+          "Planansatz 0.3501.7060: 760 € Evang. Bildungswerk 684 € Kath. Erwachsenenbildung 76 €."
+        ],
+        "costs": [
+          "Haushaltsmittel sind bei HhSt. 0.3501.7060 eingeplant."
+        ],
+        "decision": [
+          "Zur Förderung der Erwachsenenbildung im Jahr 2011 werden aus Mitteln der HhSt. 0.3501.7060 folgende Zuwendungen gewährt:",
+          "Evang. Erwachsenenbildungswerk e.V., Rothenburg o.d.T., 684 EUR Kath. Erwachsenenbildung e.V., Herrieden, 76 EUR."
+        ]
+      }
+    },
+    {
+      "number": "7",
+      "title": "Zuschuss zu den Kosten für eine Vorpraktikantin im Kath. Kindergarten St. Josef",
+      "reference": "VL-256/2011",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Das Kath. Pfarramt Rothenburg o.d.T., Kirchenstiftung St. Johannis, beabsichtigt im Kindergartenjahr 2011/2012 (beginnend ab 01.09.2011) im Kindergarten St. Josef, Rosengasse 17, eine Vorpraktikantin der Fachakademie für Sozialpädagogik Neuendettelsau zu beschäftigen. Die Vergütung beträgt für das ganze Jahr ca. 5.000 EUR. Wenn die Stadt bereit wäre sich mit 50% der Kosten zu beteiligen, könnte die Praktikantin eingestellt werden.",
+          "Die Stadt Rothenburg ob der Tauber hat in den vergangenen Jahren den Trägern wiederholt zu solchen Vorpraktikumsstellen Zuschüsse gewährt. Zuletzt wurden 40% der Kosten als Anteilsfinanzierung zugesagt (siehe VL-166/2010). Aus Gründen der Gleichbehandlung sollte aus Sicht der Verwaltung auch im vorliegenden Fall der Zuschuss 40% der Personalkosten, höchstens 2.000 EUR, betragen."
+        ],
+        "costs": [
+          "Bei der HhSt. 0.4641.7064 sind 4.400 EUR für die Kostenübernahme von zwei Vorpraktikantinnen im KiGa \"Rappelkiste\" eingeplant. Soweit der Zuschuss gewährt wird, würde eine überplanmäßige Ausgabe entstehen, die durch Mehreinnahmen bei der HhSt. 0.0331.1554 (Kassenversicherungsleistung Fa. Toros) gedeckt werden könnte."
+        ],
+        "decision": [
+          "Die Stadt Rothenburg ob der Tauber gewährt dem Kath. Pfarramt St. Johannis Rothenburg ob der Tauber zu den Kosten für eine Vorpraktikantenstelle im Kindergarten St. Josef, Rosengasse, für das Kindergartenjahr 2011/2012 einen Zuschuss von 40% der anfallenden Personalkosten, höchstens jedoch 2.000 EUR, als Anteilsfinanzierung."
+        ]
+      }
+    },
+    {
+      "number": "8",
+      "title": "Zuschuss zu den Kosten für drei Vorpraktikantenstellen in den Evang.-Luth. Kindergärten Heckenacker, Alter Sadtgraben und in der Kinderkrippe Alter Stadtgraben",
+      "reference": "VL-257/2011",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Auf das Antragsschreiben wird verwiesen. Bereits im vergangenem Jahr wurde dem Evang.- Luth. Pfarramt Hl. Geist für zwei Vorpraktikantenstellen im Kindergarten \"Rappelkiste\" ein Zuschuss von 4.400 EUR für das Kindergartenjahr 2010/2011 gewährt (siehe VL-166-2010).",
+          "Die Verwaltung schlägt vor, wie bei vergleichbaren Anträgen in der Vergangenheit, einen Zuschuss von 40% zu den Personalkosten in Höhe von 16.500 EUR, höchsten 6.600 EUR, zu gewähren."
+        ],
+        "costs": [
+          "Die Ausgabemittel bei der HhSt. 0.4641.7064 sind bereits überschritten. Mit der Genehmigung des Antrages entstehen zusätzliche Mehrkosten von 6.600 EUR. Die Überschreitung des Mittelansatz beträgt somit rd. 8.600 EUR und muss vom Stadtrat genehmigt werden. Deckung der Mehrausgaben kann über Mehreinnahmen bei der HhSt. 0.0331.1554 (Kassenversicherungsleistungen Fa. Toros) gedeckt werden."
+        ],
+        "decision": [
+          "Die Stadt Rothenburg ob der Tauber gewährt dem Evang.-Luth. Pfarramt St. Jakob zu den Kosten für drei Vorpraktikantenstellen in den Kindergärten Heckenacker und Alter Stadtgraben sowie in der Kinderkrippe Alter Stadtgraben für das Kindergartenjahr 2011/2012 einen Zuschuss in Höhe von 40% der anfallenden Personalkosten, höchstens jedoch 6.600 EUR, als Anteilsfinanzierung."
+        ]
+      }
+    },
+    {
+      "number": "9",
+      "title": "Städtebaufördermittel für die Sanierung des Anwesens Burggasse 6",
+      "reference": "VL-262/2011",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Herr [Name im Original], [Anschrift im Original], ist Eigentümer des Anwesens Burggasse 6 und möchte dieses sanieren. Zu den Gesamtkosten der Maßnahme von rd. 565.500 EUR beantragt Herr [Name im Original] die Bewilligung von Fördermitteln aus dem Städtebauförderprogramm.",
+          "Das Anwesen Burggasse 6 liegt im Sanierungsgebiet Altstadt und ist als Baudenkmal in der Denkmalliste aufgeführt.",
+          "Herr [Name im Original] beantragt zu den Gesamtkosten einen Kostenerstattungsbetrag von 30.000 EUR(60% StBauF, 40% Anteil Stadt). Der Regierung von Mittelfranken wurde der Antrag einschließlich der Wirtschaftlichkeitsberechnung zur Überprüfung vorgelegt. Weitere Ausführung erfolgen mündlich in der Sitzung.",
+          "Herr [Name im Original] hat ebenfalls Förderanträge an die Bayer. Landesstiftung, das Bayer. Landesamt für Denkmalpflege, den Bezirk Mittelfranken und den Landkreis Ansbach gestellt."
+        ],
+        "costs": [
+          "Haushaltsmittel stehen bei der HhSt. 1.3650.9880 zur Verfügung."
+        ],
+        "decision": [
+          "Das Sanierungsvorhaben Burggasse 6 von Herrn [Name im Original], [Anschrift im Original], wird mit einem Kostenerstattungsbetrag in Höhe von 30.000 EUR nach den Bestimmungen des BauGB/Städtebauförderungsprogrammes gefördert.",
+          "Zur Finanzierung werden Fördermittel in Höhe von 60% des Kostenerstattungsbetrages in Anspruch genommen. Mit Herrn [Name im Original] ist eine Modernisierungsvereinbarung abzuschließen."
+        ]
+      }
+    },
+    {
+      "number": "10",
+      "title": "Außenbestuhlung Herrngasse 21",
+      "reference": "VL-246/2011",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Einwohnermelde- und Ordnungsamt",
+        "background": [
+          "Am 14.04.2011 wurde für das im Anwesen Herrngasse 21 liegende Kellerlokal ein Antrag zur Außenbestuhlung gestellt. Die Außenbestuhlung soll auf ca. 22m² auf einer Tiefe von 2m mit 8 Tischen und 16 Stühlen stattfinden. Desweiteren soll noch die Aufstellung von 2 Tischen und 4 Stühlen direkt an der Hauswand auf einer Fläche von 3,16m² (Länge 3,72m x Breite 0,85m) erfolgen. Die Mindestdurchgangsbreite auf dem Gehweg von 1,50m ist jederzeit gegeben. Die Aufstellung des Vorgartens soll zum nächstmöglichen Zeitpunkt erfolgen.",
+          "Durch die Bestuhlung der Tische 1-8 würden ca. 2 Parkplätze wegfallen. Dies würde durch Reduzierung der Außenbestuhlung im Heringsbronnengäßchen 5, durch den gleichen Gastronomen, mit der Gewinnung eines zusätzlichen Parkplatzes zum Teil ausgeglichen werden."
+        ],
+        "costs": [
+          "ca. 1.000 Euro"
+        ],
+        "decision": [
+          "Die Außenbestuhlung vor dem Anwesen Herrngasse 21 wird erlaubt."
+        ]
+      }
+    },
+    {
+      "number": "11",
+      "title": "Außenbestuhlung gegenüber Spitalgasse 6",
+      "reference": "VL-253/2011",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Einwohnermelde- und Ordnungsamt",
+        "background": [
+          "Am 18.05.2011 wurde für das Anwesen Spitalgasse 6 auf der gegenüberliegenden Seite ein Antrag zur Außenbestuhlung gestellt. Die Außenbestuhlung soll auf ca. 19m² auf einer Tiefe von 1,80m mit 5 Tischen und 20 Stühlen erfolgen. Durch diese neue Bestuhlung würden 2 Parkplätze wegfallen.",
+          "Seitens der Verwaltung wird vorgeschlagen die Außenbestuhlung gegenüber dem Anwesen Spitalgasse 6 abzulehnen, da eine direkte Bestuhlung am Anwesen in einem geringeren Umfang möglich ist und durch die neue Bestuhlung 2 Parkplätze wegfallen würden. Desweiteren bestehen Bedenken, dass weitere Bezugsfälle die Folge sein könnten."
+        ],
+        "costs": [
+          "ca. 400€"
+        ],
+        "decision": [
+          "Die Außenbestuhlung gegenüber dem Anwesen Spitalgasse 6 wird abgelehnt."
+        ]
+      }
+    },
+    {
+      "number": "12",
+      "title": "3. Änderung der Sondernutzungssatzung; Warenpräsentation (VL 66/2011)",
+      "reference": "VL-264/2011",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Einwohnermelde- und Ordnungsamt",
+        "background": [
+          "Am 31.03.2011 wurde die 2. Änderungssatzung der Sondernutzungssatzung beschlossen. Hierin wurden auch Einschränkungen für die Warenpräsentation getroffen. Die Einzelhändler wurden durch Schreiben und Gespräche vor Ort vom 07.04.2011 bis zum 28.04.2011 eingehend informiert. Hierbei zeichnete sich bereits eine große Unzufriedenheit ab. Am 05.05.2011 demonstrierten die Einzelhändler für Ihren Vorschlag der Warenpräsentation auf dem Marktplatz. Am 19.05.2011 wurde im Sitzungssaal ein Gespräch mit Einzelhändlern, Oberbürgermeister, Stadtratsfraktionen und Verwaltung geführt. Eine Vorschlagsliste zur Warenpräsentation wurde von den Einzelhändlern übergeben. Nach Weiterleitung dieser Vorschläge an die Fraktionen wurde am 12.07.2011 ein erster Satzungsentwurf den Fraktionsvertretern und Einzelhändlern im Sitzungssaal präsentiert. Einzelne Änderungswünsche wurden noch besprochen und eingearbeitet."
+        ],
+        "costs": [],
+        "decision": [
+          "1. Die 3. Satzung zur Änderung der Satzung über die Erlaubnisse und Gebühren für Sondernutzungen an öffentlichem Verkehrsraum der Stadt Rothenburg ob der Tauber (3. Änderungssatzung zur Sondernutzungssatzung – 3. ÄSNS -) vom 28.07.2011 wird wie in der Anlage beigefügt beschlossen. 2. Die Richtlinie zu § 7a Absatz 2 der Satzung über die Erlaubnisse und Gebühren für Sondernutzungen an öffentlichen Verkehrsraum der Stadt Rothenburg ob der Tauber vom 28.07.2011 wird wie in der Anlage beigefügt beschlossen."
+        ]
+      }
+    },
+    {
+      "number": "13",
+      "title": "Außenbestuhlung Untere Schmiedgasse 14 (VL 176/2011)",
+      "reference": "VL-267/2011",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Einwohnermelde- und Ordnungsamt",
+        "background": [
+          "Am 07.07.2011 wurde für das Anwesen Untere Schmiedgasse 14 ein Antrag auf Außenbestuhlung auf der Verkehrsfläche innerhalb des gehfreundlichen Belages gestellt. Die Außenbestuhlung soll auf ca. 5,6m² auf einer Tiefe von 0,80m mit 4 Tischen und 8 Stühlen stattfinden. Die Aufstellung soll zum nächstmöglichen Zeitpunkt erfolgen.",
+          "Die Stellungnahme der Polizei lautet wie folgt: Wie bereits am 11.05.2011 ausgeführt, liegt die Ecke Untere Schmiedgasse/Wenggasse auf der einzig möglichen Route für Busse und Lkw, die aus der Stadt aus- oder einfahren wollen. Weiterhin wenden hier sehr viele Busse. Durch eine Außenbestuhlung wird dort ein Engpaß geschaffen, die es den Bussen und den Lkw nicht mehr erlaubt, gefahrlos (für andere Verkehrsteilnehmer) abbiegen zu können. Gerade bei Wendemanövern können dort sitzende Gäste übersehen und dadurch äußerst gefährdet werden. Eine Bestuhlung in diesem Bereich wird als problematisch und ,wie bereits genannt, äußerst gefährlich gesehen. Vor kurzem wurde vom Unterzeichner beobachtet, wie ein dort wendender Bus beim Anfahren an der Steigung der Wenggasse ca. 30 cm zurückrollte. Hier wäre es für dort sitzende Gäste nicht ohne Schaden abgegangen. Zudem sollte man auch die Abgasentwicklung dort anfahrender Busse/Lkw nicht außer Acht lassen. Gäste würden hier in einer \"Rußwolke\" (Gesundheitsschädigung) sitzen."
+        ],
+        "costs": [
+          "Ca. 20€ monatlich"
+        ],
+        "decision": [
+          "Eine Außenbestuhlung am Anwesen Untere Schmiedgasse 14 wird nicht erlaubt."
+        ]
+      }
+    },
+    {
+      "number": "14",
+      "title": "Reiterlesmarkt. Ausschank und Ausspeisung vom 1.Weihnachtsfeiertag bis Heilig-Drei-König im Lichthof.",
+      "reference": "VL-243/2011",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Gewerbeamt",
+        "background": [
+          "Im vergangenen Jahr wurde vom 1. Weihnachtsfeiertag bis einschl. Heilig-drei-Könige der Glühweinausschank einer Bude im Lichthof versuchs- und stundenweise betrieben. Der Stadt sind keine zusätzlichen Kosten entstanden. Die Einnahmen an Standgebühren betrugen 150.-€/ lfd. m = 600.-€ zuzüglich Gestattungskosten. Alle weiteren Aufwendungen wie Bewachung, Strom, Schließdienst, Reinigung, Spülen etc. sind vom Betreiber selbst organisiert und übernommen worden. Ziel war eine Attraktivitätssteigerung der Innenstadt für Bewohner und Gäste über die Weihnachtsfeiertage hinaus.",
+          "Dieses Jahr beantragen drei Beschicker die Zulassung für Ausschank und Ausspeisung über die Weihnachtsfeiertage bis 06.01.12 im Lichthof:",
+          "• Glühweinausschank • Wurstspezialitäten • Glühwein und kleines Speisenangebot",
+          "Die Städtischen Buden könnten ab Di., 27.12.11, (spätestens Mi. 28.12.11), ggf. abgebaut oder durch die neuen Antragssteller eingerichtet werden. Hier sind insbesondere die feuerpolizeilichen Vorschriften und einschlägigen Hygieneverordnungen zu beachten. Ein Wasser -oder Kanalanschluss besteht im Lichthof nicht."
+        ],
+        "costs": [
+          "Einnahmen: ca. 2000.-€"
+        ],
+        "decision": [
+          "Der Stadtrat beschließt, den Ausschank und die Ausspeisung vom 25.12.2011 bis einschließlich 06.01.12 täglich von 16.00 – 19.00 Uhr im Lichthof zu zulassen."
+        ]
+      }
+    },
+    {
+      "number": "15",
+      "title": "Bauleitplanung der Stadt Rothenburg ob der Tauber; Bebauungsplan X - Gewerbegebiet Ost - Tektur 2, Satzungsbeschluss",
+      "reference": "VL-221/2011 1. Ergänzung",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau-Verwaltung",
+        "background": [
+          "Die Beteiligung der betroffenen Behörden und sonstigen Träger öffentlicher Belange sowie die öffentliche Auslegung des Bebauungsplanentwurfs (Fassung vom 25.08.2010) wurde in der Zeit vom Mittwoch, 30. März 2011 bis zum Montag, 02. Mai 2011 durchgeführt. Im Rahmen dieser Beteiligungen wurde lediglich seitens des Staatlichen Bauamtes Ansbach der Einwand vorgetragen, dass Sichtdreiecke an den Einmündungen in die Staatsstraße dargestellt werden müssen. Im neuen Entwurf sind die Sichtdreiecke enthalten. Die Ergebnisse der Beteiligungen (im Übrigen nur Hinweise und Anmerkungen) können der beiliegenden Auflistung vom 22.06.2011 entnommen werden.",
+          "Der Bebauungsplan X – Gewerbegebiet Ost – Tektur 2 kann daher in der Fassung vom 27.06.2011 als Satzung beschlossen werden. Die sich aus dem Ergebnis der Abwägung ergebenden Änderungen wurden vollinhaltlich in die vorliegenden Entwürfe übernommen."
+        ],
+        "costs": [],
+        "decision": [
+          "Der Bebauungsplan X – Gewerbegebiet Südwest – Tektur 2 wird unter Berücksichtigung der sich aus dem Abwägungsergebnis (s. Auflistung vom 22.06.2011) ergebenden Änderungen und mit Begründung in der Planfassung vom 27.06.2011 gemäß § 10 Abs. 1 BauGB als Satzung beschlossen. Er ist durch den Oberbürgermeister auszufertigen und ortsüblich bekannt zu machen."
+        ]
+      }
+    },
+    {
+      "number": "16",
+      "title": "Änderung der Geschäftsordnung und der Satzung zur Regelung von Fragen des örtlichen Gemeindeverfassungsrechts",
+      "reference": "VL-218/2011 1. Ergänzung",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "I/1b Vorzimmer OB und RR",
+        "background": [
+          "1. Dem Bauausschuss wurde in der Sitzung am 06.06.2011 aufgezeigt, in welchen Bereichen häufig Anträge auf Befreiungen vom Bebauungsplan im Bebauungsgebiet Heckacker Nord gestellt werden. Hierbei wurde angeregt, geringfügig und häufig beantragte Abweichungen bzw. Befreiungen auf Verwaltungsebene zu entscheiden (vgl. hierzu VL 183/2011).",
+          "Der Bauausschuss hat einstimmig beschlossen, dass folgende Anträge auf Erteilung einer Befreiung von den Festsetzungen des Bebauungsplans XIII Heckenacker Nord durch die Verwaltung bearbeitet und erteilt werden können:",
+          "– Änderung der Firstrichtung",
+          "– Abweichung von der Festsetzung, dass das Nebengebäude dieselbe Dachneigung wie das Hauptgebäude aufweisen muss",
+          "– Verlegung der Garagen in das Grundstück hinein",
+          "– Breite der Zwerchgiebel größer als 3,00 m bis maximal 3,50 m",
+          "– Größe von Nebenanlagen mit max. 5,00 m²",
+          "Folgende Anträge auf Erteilung einer Befreiung von den Festsetzungen des Bebauungs plans XIII Heckenacker Nord bleiben dem Bauausschuss zur Entscheidung vorbehalten:",
+          "– Ausbildung des Dachgeschosses als Vollgeschoss:",
+          "– Verringerung der Dachneigung, dass auch sog. Toskanahäuser entstehen können",
+          "Für die rechtliche Umsetzung dieser Ermächtigung ist eine Anpassung der Geschäftsordnung erforderlich.",
+          "2. Der Kultur- und Fremdenverkehrsausschuss hat in seiner Sitzung am 27.06.2011 die Umbenennung des Ausschusses beraten. Die Bezeichnung soll künftig „Kultur- und Tourismusausschuss“ lauten. Die Regelung der Zuständigkeiten bleibt von der Umbenennung des Ausschusses unberührt.",
+          "Demgemäß ist eine Anpassung der Geschäftsordnung notwendig.",
+          "3. Der Stadtrat hat in der Sitzung am 30.06.2011 die Aufhebung der Eigenbetriebssatzung für die Stadtwerke Rothenburg beschlossen. Die Stadtwerke werden mit Wirkung zum 01.01.2009 in der Rechtsform einer GmbH geführt. Zuständiges Aufsichtsgremium ist der Aufsichtsrat der Stadtwerke Rothenburg GmbH. Der Werkausschuss ist seither hinfällig.",
+          "Auch insoweit ist die Geschäftsordnung anzupassen.",
+          "Darüber hinaus ist die Regelung in der Satzung zur Regelung von Fragen des örtlichen Gemeindeverfassungsrechts vom 07.05.2008 Ziffer 6. betreffend den Werkausschuss zu streichen."
+        ],
+        "costs": [],
+        "decision": [
+          "1. Der in der Anlage 1 beigefügten 1. Änderung der Geschäftsordnung wird zugestimmt. 2. Der in der Anlage 2 beigefügten 1. Änderungssatzung der Satzung zur Regelung von Fragen des örtlichen Gemeindeverfassungsrechts wird zugestimmt."
+        ]
+      }
+    },
+    {
+      "number": "17",
+      "title": "Beitritt zum Verein \"Haus & Grund Ansbach und Umgebung e.V.“",
+      "reference": "VL-258/2011",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "I/1b Vorzimmer OB und RR",
+        "background": [
+          "Der Verein „Haus & Grund Ansbach und Umgebung e.V.“ vertritt als eingetragener Verein auch im Einzugsbereich der Stadt Rothenburg die Interessen von Grundeigentümern und Vermietern. Im Landkreis Ansbach sind bereits einige Kommunen Mitglied im Haus- und Grundbesitzerverein.",
+          "Die Stadt Rothenburg ist derzeit Eigentümer von ca. 380 Wohnungen. Sie ist damit der größte Anbieter von Wohnungen am lokalen Wohnungsmarkt.",
+          "Die Rechtssprechung des Mietrechts ist äußerst umfangreich und immer wieder auch grundlegenden Änderungen unterworfen. Die Mitgliedschaft im Haus- und Grundbesitzerverein bietet der Verwaltung die Möglichkeit, dass man hier stets „am Ball“ bleibt und aktualisierte Informationen und Vertragsmuster erhält.",
+          "Von einer Mitgliedschaft sind folgende Leistungen umfasst:",
+          "– jährlich 11 Ausgaben der „Hausbesitzerzeitung“, die im Querschnitt eine Vielzahl von relevanten Themen für Grundstückseigentümer und Vermieter umfasst.",
+          "– Formulardienst, insbesondere Wohnraummietverträge, Geschäftsraummietverträge sowie Formulare zur Durchführung von Mieterhöhungsverfahren, die bei Änderungen der Rechtssprechung aktualisiert werden.",
+          "– einmal wöchentlich die kostenfreie Möglichkeit einer persönlichen oder telefonischen Beratung zu Fragen des Mietrechts durch die Rechtsanwaltskanzlei Piereth, Bauer, Wawarta in Ansbach.",
+          "Der Verein „Haus & Grund Ansbach und Umgebung e.V.“ ist parteipolitisch unabhängig.",
+          "Die Verwaltung empfiehlt, dem Verein beizutreten."
+        ],
+        "costs": [
+          "Jahresbeitrag: 100,00 Euro"
+        ],
+        "decision": [
+          "Die Stadt Rothenburg ob der Tauber tritt dem Verein „Haus & Grund Ansbach und Umgebung e. V.“ bei."
+        ]
+      }
+    },
+    {
+      "number": "18",
+      "title": "Neugestaltung Hallentarife",
+      "reference": "VL-212/2011",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Rothenburg Tourismus Service",
+        "background": [
+          "Miettarife Veranstaltungsräume",
+          "Die letzte Änderung der Miettarife für die Veranstaltungsräume der Stadt erfolgte im Zusammenhang mit der Umstellung auf den EUR, vor rund 10 Jahren. Aufgrund der defizitären Reichsstadthalle ist eine Anpassung des Miettarifs erforderlich.",
+          "Der Sachverhalt wurde im KFA am 27.06.2011 diskutiert. Die Anpassung des Miettarifs sowie eine leistungsangepasste Kostenaufstellung entsprechend der Anlagen wurde einstimmig beschlossen."
+        ],
+        "costs": [
+          "Erhöhung der Mieteinnahmen",
+          "Prognose der Mehreinnahmen: Auf Basis der Belegung von 2010 wird von Mehreinnahmen von ca. EUR 6000,- ausgegangen."
+        ],
+        "decision": [
+          "Der Stadtrat beschliesst die Anpassung des Miettarifs sowie eine leistungsangepasste Kostenstellung entsprechend der Anlagen Miettarife Veranstaltungsräume 1 und 2. Mit dem Beschluss verlieren alte Preislisten ihre Gültigkeit. Bereits bestehende Verträge und Angebote behalten ihre Gültigkeit. Der neue Tarif findet für Neubuchungen Anwendung."
+        ]
+      }
+    },
+    {
+      "number": "19",
+      "title": "Partnerschaftsreise nach Uchiko 2011 Auslandsdienstreisen von Herrn Oberbürgermeister Walter Hartl, Herrn Martin Klüh, Leiter der Städt. Musikschule und einem Mitarbeiter des RTS",
+      "reference": "VL-255/2011",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Rothenburg Tourismus Service",
+        "background": [
+          "Anlässlich der Unterzeichnung des Partnerschaftsvertrages mit der Stadt Uchiko wird eine Rothenburg-Delegation als Gegenbesuch nach Uchiko reisen und dort an den Feierlichkeiten am 29. Oktober teilnehmen. Zu diesem Anlass wird auch zum ersten Mal eine begleitende Rothenburgpräsentation im Rathaus unserer neuen Partnerstadt stattfinden. Um ein großes Stadtmodell herum zeigen wir unsere Stadt in den Bereichen Leben in der Stadt/Denkmalschutz, Kunst und Kultur, Wirtschaft und Tourismus. Herr Thilo Pohle wird bis dahin seinen neuen Film „Rothenburg mit japanischen Augen gesehen“ fertiggestellt haben, der dort in der Ausstellung laugen soll. Musikalische Beiträge, die von Herrn Klüh, Herrn [Name im Original] und dessen Tochter gestaltet werden, sollen das Programm ergänzen."
+        ],
+        "costs": [
+          "Die Reisekosten für Herrn Oberbürgermeister Hartl und einen Mitarbeiter des RTS, Reisebegleitung und Aufbau der Ausstellung, betragen voraussichtlich je 2.900,-- EUR. Herr Klüh wird früher zurückfliegen und damit liegen die Kosten bei 2.550.- EUR.",
+          "Ansatz HhSt. 0.0590.6318 18.000,-- EUR verfügbar am 19.07.2011 17.820,-- EUR"
+        ],
+        "decision": [
+          "Die Auslandsdienstreisen für Herrn Oberbürgermeister Hartl, Herrn Klüh und einen Mitarbeiter des RTS werden genehmigt"
+        ]
+      }
+    },
+    {
+      "number": "20",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "21",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

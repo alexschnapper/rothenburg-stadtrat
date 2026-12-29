@@ -41,7 +41,7 @@ describe("Datenprüfung", () => {
     [
       "doppelte vergangene Sitzungen",
       (data) => data.councilMeetings.push(data.councilMeetings[0]),
-      "2025-01-16 ist mehrfach vorhanden"
+      "2011-01-27 ist mehrfach vorhanden"
     ],
     [
       "falsche Haushaltssummen",

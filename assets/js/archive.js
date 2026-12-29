@@ -106,11 +106,18 @@ function countAvailable(meetings, dates) {
 const fillCounts = (text, count, total) =>
   text.replace("{count}", String(count)).replace("{total}", String(total));
 
+/*
+ * "manual" steht bei Sitzungen, die nur durch einen Import bekannt sind. Für
+ * diese Jahre fehlt eine Terminliste, also auch eine Gesamtzahl.
+ */
+const isListed = ({ manual }) => !manual;
+
 // Ein Reiter mit Jahr und Stand und der zugehörige Bereich mit der Liste.
 function createArchiveYear(year, meetings, dates, shownDate) {
   const tab = agendaElement("button", "archive-tab");
   const panel = agendaElement("div", "archive-panel");
   const list = agendaElement("ul", "archive-list");
+  const isComplete = meetings.every(isListed);
 
   tab.type = "button";
   tab.id = `archiveTab${year}`;
@@ -123,7 +130,9 @@ function createArchiveYear(year, meetings, dates, shownDate) {
       "span",
       "archive-tab-count",
       fillCounts(
-        uiText("archive.year", "{count} von {total}"),
+        isComplete
+          ? uiText("archive.year", "{count} von {total}")
+          : uiText("archive.yearIncomplete", "{count} eingepflegt"),
         countAvailable(meetings, dates),
         meetings.length
       )
@@ -144,6 +153,20 @@ function createArchiveYear(year, meetings, dates, shownDate) {
       )
     )
   );
+
+  if (!isComplete) {
+    panel.append(
+      agendaElement(
+        "p",
+        "archive-incomplete",
+        uiText(
+          "archive.incomplete",
+          "Für {year} liegt keine vollständige Terminliste vor. Weitere Sitzungen können fehlen."
+        ).replace("{year}", year)
+      )
+    );
+  }
+
   panel.append(list);
 
   return { tab, panel };
@@ -180,8 +203,27 @@ function setupArchiveTabs(years, selectedIndex) {
 }
 
 // Der Balken ist nur Bild, der Satz darüber nennt dieselben Zahlen.
-function renderArchiveProgress(meetings, dates) {
+function renderArchiveProgress(allMeetings, dates) {
+  const meetings = allMeetings.filter(isListed);
   const count = countAvailable(meetings, dates);
+  const older = countAvailable(
+    allMeetings.filter((meeting) => !isListed(meeting)),
+    dates
+  );
+
+  if (meetings.length === 0) {
+    return;
+  }
+
+  setMeetingText(
+    "archiveOlder",
+    older > 0
+      ? uiText(
+          "archive.older",
+          "Dazu kommen ältere Sitzungen ohne vollständige Terminliste, eingepflegt: {count}."
+        ).replace("{count}", String(older))
+      : ""
+  );
 
   setMeetingText(
     "archiveSummary",
