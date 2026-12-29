@@ -11,10 +11,10 @@
     ]
   },
   {
-    "id": "ur",
-    "name": "Unabhängige Rothenburger",
-    "shortName": "UR",
-    "color": "#55717f",
+    "id": "spd",
+    "name": "Sozialdemokratische Partei Deutschlands",
+    "shortName": "SPD",
+    "color": "#e3000f",
     "textColor": "#ffffff",
     "informationUrl": "https://ratsinfo.rothenburg.de/fraktionen"
   },
@@ -35,10 +35,10 @@
     "informationUrl": "https://ratsinfo.rothenburg.de/fraktionen"
   },
   {
-    "id": "spd",
-    "name": "Sozialdemokratische Partei Deutschlands",
-    "shortName": "SPD",
-    "color": "#e3000f",
+    "id": "ur",
+    "name": "Unabhängige Rothenburger",
+    "shortName": "UR",
+    "color": "#55717f",
     "textColor": "#ffffff",
     "informationUrl": "https://ratsinfo.rothenburg.de/fraktionen"
   }
