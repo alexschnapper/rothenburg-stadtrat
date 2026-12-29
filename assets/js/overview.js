@@ -2,15 +2,6 @@
  * Aktuelle Angaben auf der Übersicht. Jede Karte lädt für sich: Fehlen
  * Daten, bleibt nur ihre Beschreibung stehen. Nutzt site.js und meetings.js.
  */
-function overviewElement(name, className, ...content) {
-  const element = document.createElement(name);
-
-  element.className = className;
-  element.append(...content);
-
-  return element;
-}
-
 function showOverview(id, ...content) {
   const element = document.getElementById(id);
 
@@ -18,18 +9,18 @@ function showOverview(id, ...content) {
   element.hidden = content.length === 0;
 }
 
-const overviewMain = (text) => overviewElement("p", "overview-main", text);
-const overviewNote = (text) => overviewElement("p", "overview-note", text);
+const overviewMain = (text) => createElement("p", "overview-main", text);
+const overviewNote = (text) => createElement("p", "overview-note", text);
 
 function showSeatmapOverview([factions, councilMembers]) {
-  const list = overviewElement(
+  const list = createElement(
     "ul",
     "overview-factions",
     ...factions.map(({ id, shortName, color, textColor }) => {
       const seats = councilMembers.filter(
         ({ factionId }) => factionId === id
       ).length;
-      const item = overviewElement("li", "", `${shortName} ${seats}`);
+      const item = createElement("li", "", `${shortName} ${seats}`);
 
       item.style.backgroundColor = color;
       item.style.color = textColor;

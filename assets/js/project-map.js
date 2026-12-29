@@ -61,18 +61,6 @@ function spreadMarkers(markers, height) {
   }
 }
 
-function mapSvg(name, attributes, ...children) {
-  const element = document.createElementNS("http://www.w3.org/2000/svg", name);
-
-  for (const [attribute, value] of Object.entries(attributes)) {
-    element.setAttribute(attribute, value);
-  }
-
-  element.append(...children);
-
-  return element;
-}
-
 // Vorhaben mit geplanten Ausgaben im neuesten Haushalt, nach Orten
 function groupProjects({ documents }, { places, projects }) {
   const { year, projects: all } = documents.at(-1);
@@ -104,15 +92,15 @@ function groupProjects({ documents }, { places, projects }) {
 }
 
 function createProjectEntries(projects) {
-  return budgetElement(
+  return createElement(
     "ul",
     "place-projects",
     ...projects.map(({ name, expenses, income, page }) =>
-      budgetElement(
+      createElement(
         "li",
         "",
         name,
-        budgetElement(
+        createElement(
           "small",
           "",
           `Ausgaben ${formatEuro(expenses)}` +
@@ -136,14 +124,14 @@ function selectSite(site) {
 
   if (!site) {
     details.replaceChildren(
-      budgetElement("p", "", "Eine Nummer auswählen, um die Vorhaben zu sehen.")
+      createElement("p", "", "Eine Nummer auswählen, um die Vorhaben zu sehen.")
     );
 
     return;
   }
 
   details.replaceChildren(
-    budgetElement("h3", "", `${site.number}. ${site.name}`),
+    createElement("h3", "", `${site.number}. ${site.name}`),
     createProjectEntries(site.projects)
   );
 }
@@ -152,21 +140,21 @@ function selectSite(site) {
 function createPointer(site, view, position) {
   const target = projectPosition(view, site);
 
-  return mapSvg(
+  return createSvgElement(
     "g",
     { class: "map-pointer" },
-    mapSvg("line", {
+    createSvgElement("line", {
       x1: target.x,
       y1: target.y,
       x2: position.x,
       y2: position.y
     }),
-    mapSvg("circle", { cx: target.x, cy: target.y, r: 9 })
+    createSvgElement("circle", { cx: target.x, cy: target.y, r: 9 })
   );
 }
 
 function createMarker(site, position) {
-  const marker = mapSvg(
+  const marker = createSvgElement(
     "g",
     {
       class: "map-marker",
@@ -181,13 +169,13 @@ function createMarker(site, position) {
       "aria-pressed": "false",
       "aria-controls": "placeDetails"
     },
-    mapSvg("circle", {
+    createSvgElement("circle", {
       class: "map-disc",
       cx: position.x,
       cy: position.y,
       r: MARKER_RADIUS
     }),
-    mapSvg(
+    createSvgElement(
       "text",
       { x: position.x, y: position.y, dy: "0.35em" },
       String(site.number)
@@ -219,7 +207,7 @@ function createMapView(view, sites, inset) {
 
   spreadMarkers(markers, view.height);
 
-  const svg = mapSvg(
+  const svg = createSvgElement(
     "svg",
     {
       class: "project-map",
@@ -228,7 +216,7 @@ function createMapView(view, sites, inset) {
       "aria-label": `Karte ${view.name}, Norden ist oben`
     },
     ...MAP_LAYERS.map((layer) =>
-      mapSvg("path", { class: `map-${layer}`, d: view.layers[layer] })
+      createSvgElement("path", { class: `map-${layer}`, d: view.layers[layer] })
     )
   );
 
@@ -238,14 +226,14 @@ function createMapView(view, sites, inset) {
     const end = projectPosition(view, { lat: south, lon: east });
 
     svg.append(
-      mapSvg("rect", {
+      createSvgElement("rect", {
         class: "map-inset",
         x: start.x,
         y: start.y,
         width: end.x - start.x,
         height: end.y - start.y
       }),
-      mapSvg(
+      createSvgElement(
         "text",
         {
           class: "map-label",
@@ -266,10 +254,10 @@ function createMapView(view, sites, inset) {
     ...markers.map(({ site, ...position }) => createMarker(site, position))
   );
 
-  return budgetElement(
+  return createElement(
     "figure",
     "",
-    budgetElement("figcaption", "", view.name),
+    createElement("figcaption", "", view.name),
     svg
   );
 }
@@ -277,19 +265,19 @@ function createMapView(view, sites, inset) {
 function renderSites(sites, views) {
   document.getElementById("placeList").append(
     ...sites.map((site) => {
-      const heading = budgetElement("h3", "", site.name);
+      const heading = createElement("h3", "", site.name);
 
       if (site.note) {
-        heading.append(budgetElement("small", "", `Ungefähr: ${site.note}`));
+        heading.append(createElement("small", "", `Ungefähr: ${site.note}`));
       }
 
       if (!views.some((view) => isInView(view, site))) {
         heading.append(
-          budgetElement("small", "", "Liegt außerhalb der beiden Karten.")
+          createElement("small", "", "Liegt außerhalb der beiden Karten.")
         );
       }
 
-      return budgetElement("li", "", heading, createProjectEntries(site.projects));
+      return createElement("li", "", heading, createProjectEntries(site.projects));
     })
   );
 }

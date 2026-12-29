@@ -2,7 +2,6 @@
   "name": "rothenburg-stadtrat",
   "version": "0.6.0",
   "description": "Sitzplan, Sitzungen und Haushalt des Stadtrats Rothenburg ob der Tauber direkt durchstöbern.",
-  "main": "index.js",
   "scripts": {
     "serve": "node scripts/serve.mjs",
     "generate:build-info": "node scripts/generate-build-info.mjs",
