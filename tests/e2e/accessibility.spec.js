@@ -32,14 +32,14 @@ test.describe("Automatische Prüfung auf Barrieren", () => {
     await page.emulateMedia({ reducedMotion: "reduce" });
   });
 
-  test("Startansicht", async ({ page }) => {
-    await page.goto("/");
+  test("Sitzplan ohne Auswahl", async ({ page }) => {
+    await page.goto("/sitzplan.html");
     await expect(page.locator(".faction-area")).toHaveCount(5);
     await expectNoViolations(page);
   });
 
   test("ausgewählte Fraktionen", async ({ page }) => {
-    await page.goto("/");
+    await page.goto("/sitzplan.html");
 
     const areas = page.locator(".faction-area");
     await expect(areas).toHaveCount(5);
@@ -52,7 +52,7 @@ test.describe("Automatische Prüfung auf Barrieren", () => {
   });
 
   test("ausgewählte Stadtspitze", async ({ page }) => {
-    await page.goto("/");
+    await page.goto("/sitzplan.html");
     await page.locator(".official.lord-mayor").click();
     await expect(page.locator("#personDetails")).toBeVisible();
     await expectNoViolations(page);
@@ -76,6 +76,17 @@ test.describe("Automatische Prüfung auf Barrieren", () => {
       await expectNoViolations(page);
     });
   }
+
+  test("Übersicht", async ({ page }) => {
+    await page.goto("/");
+    await expectNoViolations(page);
+  });
+
+  test("Sitzungen mit geöffneter Vorlage", async ({ page }) => {
+    await page.goto("/sitzungen.html");
+    await page.locator("#agenda summary").first().click();
+    await expectNoViolations(page);
+  });
 
   test("Seite zur Barrierefreiheit", async ({ page }) => {
     await page.goto("/barrierefreiheit.html");

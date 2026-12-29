@@ -128,7 +128,7 @@ Reihenfolge bei der Tastaturbedienung fest.
 
 ### Noch nicht ausgelagert
 
-Die Tischgeometrie und der zentrale Bildschirm stehen fest in `index.html`,
+Die Tischgeometrie und der zentrale Bildschirm stehen fest in `sitzplan.html`,
 die Positionen der Stadtspitze in `officials.json`. Sie sollen später ebenfalls
 nach `room.json` verschoben werden.
 
@@ -203,7 +203,7 @@ Beschreibt die Plätze der Stadtspitze, der Verwaltung und der Gäste.
 
 Künftige Sitzungen, erzeugt von `scripts/update-meetings.mjs` aus dem
 iCal-Kalender der Stadt. Die Datei wird nicht von Hand gepflegt und nicht
-versioniert. Fehlt sie, bleibt der Terminbereich ausgeblendet.
+versioniert. Fehlt sie, steht auf der Seite ein Hinweis.
 
 ```json
 {
@@ -363,14 +363,16 @@ selben Import erzeugt.
 
 Enthält die redaktionellen Texte, gegliedert nach Oberflächenbereichen:
 
-- `page` für Seitentitel und Einführung
+- `site` für Navigation und Hinweis in der Fußzeile, eingesetzt von
+  `scripts/site-layout.mjs`
+- `page` für Seitentitel und Einführung des Sitzplans
+- `sessions`, `meetings` und `agenda` für die Seite mit den Sitzungen
 - `seatmap` für den Sitzplan und seine Bedienung
 - `display` für den zentralen Informationsbildschirm
 - `details` für den Informationsbereich
 - `categories` für Bezeichnungen der Official-Typen
 - `legend` für die Knöpfe unter dem Plan
 - `audience` für den Besucherbereich
-- `budget` für den Hinweis auf die Haushaltsseite
 - `explanation` für die Hinweise unter dem Plan
 - `footer` für Version, Build und Repository-Link
 - `errors` für Fehlermeldungen

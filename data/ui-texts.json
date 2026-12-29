@@ -1,10 +1,29 @@
 {
+  "site": {
+    "skipLink": "Zum Inhalt springen",
+    "navigationLabel": "Hauptnavigation",
+    "overviewLink": "Übersicht",
+    "seatmapLink": "Sitzplan",
+    "sessionsLink": "Sitzungen",
+    "budgetLink": "Haushalt",
+    "independence": "Unabhängiges Projekt, kein Angebot der Stadt"
+  },
   "page": {
-    "documentTitle": "Stadtrat Rothenburg ob der Tauber – Sitzplan",
+    "documentTitle": "Sitzplan – Stadtrat Rothenburg verständlich",
     "description": "Interaktiver Sitzplan des Stadtrats Rothenburg ob der Tauber",
     "eyebrow": "Kommunalpolitik verständlich dargestellt",
     "title": "Sitzordnung des Rothenburger Stadtrats",
     "lead": "Die Darstellung orientiert sich am tatsächlichen Sitzungssaal aus Sicht der Besuchertribüne. Einen Fraktionsbereich anklicken oder mit der Tastatur auswählen, um Details anzuzeigen."
+  },
+  "sessions": {
+    "documentTitle": "Sitzungen – Stadtrat Rothenburg verständlich",
+    "description": "Nächste Sitzung und Tagesordnung des Stadtrats Rothenburg ob der Tauber",
+    "eyebrow": "Termine und Tagesordnung",
+    "title": "Sitzungen des Stadtrats",
+    "lead": "Wann der Stadtrat das nächste Mal tagt und worüber er berät.",
+    "meetingsEmpty": "Zurzeit sind keine Termine verfügbar. Alle Sitzungen stehen im Ratsinformationssystem der Stadt.",
+    "agendaEmpty": "Zurzeit ist hier keine Tagesordnung verfügbar.",
+    "sourceLink": "Alle Sitzungen im Ratsinformationssystem"
   },
   "meetings": {
     "councilTitle": "Nächste Stadtratssitzung",
@@ -81,28 +100,23 @@
   },
   "audience": {
     "label": "BESUCHERTRIBÜNE · ZUHÖREN, KEIN REDERECHT WÄHREND DER SITZUNG"
-    },
-    "budget": {
-      "title": "Haushalt 2027",
-      "text": "Wofür die Stadt Geld ausgeben will und wie sich das seit 2019 entwickelt hat. Grundlage ist der Entwurf für 2027.",
-      "link": "Haushalt ansehen"
-    },
-    "explanation": {
-      "overviewTitle": "Hinweise zum Sitzungssaal",
-      "overviewText": "Stadtspitze, Verwaltung und geladene Gäste sitzen an der oberen Tischseite. Der zentrale Bildschirm zeigt Informationen zur Sitzordnung und zur aktuellen Auswahl."
-    },
-    "footer": {
-      "versionLabel": "Version",
-      "buildLabel": "Build",
-      "buildDateLabel": "Stand",
-      "localBuildHint": "Lokale Entwicklung",
-      "accessibilityLink": "Barrierefreiheit",
-      "repositoryLink": "Projekt auf GitHub"
-    },
-    "errors": {
-      "dataLoadTitle": "Der Sitzplan ist gerade nicht verfügbar.",
-      "dataLoadText": "Bitte die Seite neu laden oder es später noch einmal versuchen.",
-      "missingOfficialsLayer": "Das SVG-Element #officialsLayer wurde nicht gefunden.",
-      "missingSeatsLayer": "Das SVG-Element #seatsLayer wurde nicht gefunden."
-    }
+  },
+  "explanation": {
+    "overviewTitle": "Hinweise zum Sitzungssaal",
+    "overviewText": "Stadtspitze, Verwaltung und geladene Gäste sitzen an der oberen Tischseite. Der zentrale Bildschirm zeigt Informationen zur Sitzordnung und zur aktuellen Auswahl."
+  },
+  "footer": {
+    "versionLabel": "Version",
+    "buildLabel": "Build",
+    "buildDateLabel": "Stand",
+    "localBuildHint": "Lokale Entwicklung",
+    "accessibilityLink": "Barrierefreiheit",
+    "repositoryLink": "Projekt auf GitHub"
+  },
+  "errors": {
+    "dataLoadTitle": "Der Sitzplan ist gerade nicht verfügbar.",
+    "dataLoadText": "Bitte die Seite neu laden oder es später noch einmal versuchen.",
+    "missingOfficialsLayer": "Das SVG-Element #officialsLayer wurde nicht gefunden.",
+    "missingSeatsLayer": "Das SVG-Element #seatsLayer wurde nicht gefunden."
+  }
 }

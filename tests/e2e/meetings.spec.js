@@ -39,8 +39,8 @@ async function open(page, now, meetings = [committee, january, april]) {
       json: { updatedAt: "2027-01-10T03:17:00Z", meetings }
     })
   );
-  await page.goto("/");
-  await expect(page.locator(".faction-area")).toHaveCount(5);
+  await page.goto("/sitzungen.html");
+  await expect(page.locator("#agenda")).toBeVisible();
 }
 
 test.describe("Nächste Sitzung", () => {
@@ -132,17 +132,20 @@ test.describe("Nächste Sitzung", () => {
   test("zeigt nach dem letzten Termin nichts Veraltetes", async ({ page }) => {
     await open(page, "2027-05-01T12:00:00Z");
     await expect(page.locator("#nextMeeting")).toBeHidden();
+    await expect(page.locator("#meetingsEmpty")).toBeVisible();
   });
 
   for (const status of [404, 500]) {
-    test(`bleibt bei Status ${status} ausgeblendet`, async ({ page }) => {
+    test(`weist bei Status ${status} auf fehlende Termine hin`, async ({ page }) => {
       await page.route("**/data/meetings.json", (route) =>
         route.fulfill({ status })
       );
-      await page.goto("/");
+      await page.goto("/sitzungen.html");
 
-      await expect(page.locator(".faction-area")).toHaveCount(5);
+      // Die Tagesordnung erscheint trotzdem.
+      await expect(page.locator("#agenda")).toBeVisible();
       await expect(page.locator("#nextMeeting")).toBeHidden();
+      await expect(page.locator("#meetingsEmpty")).toBeVisible();
       await expect(page.getByRole("alert")).toHaveCount(0);
     });
   }

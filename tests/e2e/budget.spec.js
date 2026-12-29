@@ -6,9 +6,9 @@ async function open(page) {
 }
 
 test.describe("Haushaltsseite", () => {
-  test("ist vom Sitzplan aus erreichbar", async ({ page }) => {
+  test("ist von der Übersicht aus erreichbar", async ({ page }) => {
     await page.goto("/");
-    await page.getByRole("link", { name: "Haushalt ansehen" }).click();
+    await page.getByRole("main").getByRole("link", { name: "Haushalt" }).click();
 
     await expect(page.locator("h1")).toHaveText("Haushalt 2027");
     await expect(page.locator("#budgetContent")).toBeVisible();

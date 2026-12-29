@@ -1,5 +1,5 @@
 /*
- * Lesbare Tagesordnung unter dem Plan. Nutzt uiText() aus seatmap.js und
+ * Lesbare Tagesordnung. Nutzt uiText() aus site.js und
  * die Datumshelfer aus meetings.js.
  */
 

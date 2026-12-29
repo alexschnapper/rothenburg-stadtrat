@@ -8,7 +8,7 @@ test.describe("Touch-Bedienung", () => {
   test.beforeEach(async ({ page, hasTouch }) => {
     test.skip(!hasTouch, "Nur für Geräte mit Touch-Eingabe relevant.");
 
-    await page.goto("/");
+    await page.goto("/sitzplan.html");
     await expect(page.locator(".faction-area")).toHaveCount(5);
   });
 

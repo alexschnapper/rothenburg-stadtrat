@@ -1,0 +1,107 @@
+import { expect, test } from "@playwright/test";
+
+const SECTIONS = [
+  ["Übersicht", /\/(index\.html)?$/, "Stadtrat Rothenburg verständlich"],
+  ["Sitzplan", /\/sitzplan\.html$/, "Sitzordnung des Rothenburger Stadtrats"],
+  ["Sitzungen", /\/sitzungen\.html$/, "Sitzungen des Stadtrats"],
+  ["Haushalt", /\/haushalt\.html$/, "Haushalt 2027"]
+];
+const PAGES = [
+  "/",
+  "/sitzplan.html",
+  "/sitzungen.html",
+  "/haushalt.html",
+  "/haushalt/2025.html",
+  "/barrierefreiheit.html"
+];
+
+const navigation = (page) =>
+  page.getByRole("navigation", { name: "Hauptnavigation" });
+
+test.describe("Navigation", () => {
+  test("führt von jeder Seite zu jedem Bereich", async ({ page }) => {
+    for (const start of PAGES) {
+      for (const [name, url, heading] of SECTIONS) {
+        await page.goto(start);
+        await navigation(page).getByRole("link", { name }).click();
+        await expect(page).toHaveURL(url);
+        await expect(page.getByRole("heading", { level: 1 })).toHaveText(
+          heading
+        );
+        await expect(
+          navigation(page).locator('[aria-current="page"]')
+        ).toHaveText(name);
+      }
+    }
+  });
+
+  test("funktioniert ohne JavaScript", async ({ browser, baseURL }) => {
+    const context = await browser.newContext({
+      baseURL,
+      javaScriptEnabled: false
+    });
+    const page = await context.newPage();
+
+    await page.goto("/");
+    await page.getByRole("main").getByRole("link", { name: "Sitzungen" }).click();
+    await expect(page).toHaveURL(/\/sitzungen\.html$/);
+    await expect(
+      page.locator("noscript .sessions-empty")
+    ).toBeVisible();
+    await context.close();
+  });
+
+  test("lässt sich per Sprunglink überspringen", async ({ page }) => {
+    await page.goto("/sitzplan.html");
+
+    const link = page.getByRole("link", { name: "Zum Inhalt springen" });
+    await expect(link).not.toBeInViewport();
+    await link.focus();
+    await expect(link).toBeInViewport({ ratio: 1 });
+    await page.keyboard.press("Enter");
+    await expect(page.getByRole("main")).toBeFocused();
+  });
+
+  test("nennt Version und Unabhängigkeit auch auf Unterseiten", async ({
+    page
+  }) => {
+    await page.route("**/data/build-info.json", (route) =>
+      route.fulfill({
+        json: { version: "0.5.0", buildNumber: "42", buildDate: "04.08.2026" }
+      })
+    );
+    await page.goto("/haushalt/2025.html");
+
+    const footer = page.getByRole("contentinfo");
+    await expect(footer).toContainText("kein Angebot der Stadt");
+    await expect(footer).toContainText("Build 42 · Stand 04.08.2026");
+  });
+
+  for (const width of [320, 390, 768, 844, 1280]) {
+    test(`passt auf ${width} Pixel Breite`, async ({ page }) => {
+      await page.setViewportSize({ width, height: 700 });
+
+      for (const path of PAGES) {
+        await page.goto(path);
+
+        const { overflow, tops, heights } = await page.evaluate(() => {
+          const links = [...document.querySelectorAll(".site-header a")].map(
+            (link) => link.getBoundingClientRect()
+          );
+
+          return {
+            overflow:
+              document.documentElement.scrollWidth -
+              document.documentElement.clientWidth,
+            tops: new Set(links.map(({ top }) => top)).size,
+            heights: links.map(({ height }) => height)
+          };
+        });
+
+        expect(overflow).toBeLessThanOrEqual(0);
+        expect(tops).toBe(1);
+        expect(Math.min(...heights)).toBeGreaterThanOrEqual(44);
+      }
+    });
+  }
+});

@@ -24,7 +24,6 @@ describe("UI-Texte", () => {
     expect(Object.keys(uiTexts).sort()).toEqual(
       [
         "agenda",
-        "budget",
         "audience",
         "categories",
         "details",
@@ -35,13 +34,32 @@ describe("UI-Texte", () => {
         "legend",
         "meetings",
         "page",
-        "seatmap"
+        "seatmap",
+        "sessions",
+        "site"
       ].sort()
     );
   });
 
   test("alle Pflichttexte sind vorhanden und nicht leer", () => {
     const requiredTextPaths = [
+      "site.skipLink",
+      "site.navigationLabel",
+      "site.overviewLink",
+      "site.seatmapLink",
+      "site.sessionsLink",
+      "site.budgetLink",
+      "site.independence",
+
+      "sessions.documentTitle",
+      "sessions.description",
+      "sessions.eyebrow",
+      "sessions.title",
+      "sessions.lead",
+      "sessions.meetingsEmpty",
+      "sessions.agendaEmpty",
+      "sessions.sourceLink",
+
       "page.documentTitle",
       "page.description",
       "page.eyebrow",
@@ -73,9 +91,6 @@ describe("UI-Texte", () => {
       "agenda.backgroundLabel",
       "agenda.sourceNotice",
       "agenda.sourceLink",
-      "budget.title",
-      "budget.text",
-      "budget.link",
 
       "seatmap.title",
       "seatmap.summary",

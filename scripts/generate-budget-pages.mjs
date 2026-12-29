@@ -1,5 +1,6 @@
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
+import { createFooter, createHeader } from "./site-layout.mjs";
 
 /*
  * Erzeugt aus data/budget.json eine Seite je Haushaltsjahr (haushalt/*.html)
@@ -95,7 +96,7 @@ export function createYearPage(budget, year) {
   >
 
   <title>
-    Haushalt ${year} – Rothenburg ob der Tauber
+    Haushalt ${year} – Stadtrat Rothenburg verständlich
   </title>
 
   <link
@@ -110,7 +111,9 @@ export function createYearPage(budget, year) {
 
 <!-- Erzeugt von scripts/generate-budget-pages.mjs, nicht von Hand ändern -->
 <body data-budget-year="${year}">
-  <main class="page-shell budget-page">
+${createHeader({ section: "haushalt.html", prefix: "../" })}
+
+  <main id="inhalt" class="page-shell budget-page" tabindex="-1">
     <p>
       <a href="../haushalt.html">Zurück zur Haushaltsübersicht</a>
     </p>
@@ -259,18 +262,12 @@ ${pager}
     </nav>
   </main>
 
-  <footer class="site-footer">
-    <a href="../index.html">Zum Sitzplan</a>
+${createFooter({ prefix: "../" })}
 
-    <div class="footer-links">
-      <a href="../barrierefreiheit.html">Barrierefreiheit</a>
-
-      <a href="https://github.com/alexschnapper/rothenburg-stadtrat">
-        Projekt auf GitHub
-      </a>
-    </div>
-  </footer>
-
+  <script
+    src="../assets/js/site.js"
+    defer
+  ></script>
   <script
     src="../assets/js/budget-common.js"
     defer

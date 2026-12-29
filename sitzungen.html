@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1"
+  >
+
+  <meta
+    name="description"
+    data-ui-content="sessions.description"
+    content="Nächste Sitzung und Tagesordnung des Stadtrats Rothenburg ob der Tauber"
+  >
+
+  <title data-ui-text="sessions.documentTitle">
+    Sitzungen – Stadtrat Rothenburg verständlich
+  </title>
+
+  <link
+    rel="stylesheet"
+    href="assets/css/seatmap.css"
+  >
+</head>
+
+<body>
+  <!-- Kopf: erzeugt von scripts/site-layout.mjs -->
+  <a class="skip-link" href="#inhalt">Zum Inhalt springen</a>
+
+  <header class="site-header">
+    <nav aria-label="Hauptnavigation">
+      <ul role="list">
+        <li><a href="index.html">Übersicht</a></li>
+        <li><a href="sitzplan.html">Sitzplan</a></li>
+        <li><a href="sitzungen.html" aria-current="page">Sitzungen</a></li>
+        <li><a href="haushalt.html">Haushalt</a></li>
+      </ul>
+    </nav>
+  </header>
+  <!-- Ende Kopf -->
+
+  <main id="inhalt" class="page-shell sessions-page" tabindex="-1">
+    <div class="page-top">
+      <header class="intro">
+        <p class="eyebrow" data-ui-text="sessions.eyebrow">
+          Termine und Tagesordnung
+        </p>
+        <h1 data-ui-text="sessions.title">Sitzungen des Stadtrats</h1>
+        <p class="lead" data-ui-text="sessions.lead">
+          Wann der Stadtrat das nächste Mal tagt und worüber er berät.
+        </p>
+      </header>
+
+      <!-- Erscheint nur, wenn künftige Termine geladen wurden -->
+      <section
+        id="nextMeeting"
+        class="next-meeting"
+        aria-labelledby="nextMeetingTitle"
+        hidden
+      >
+        <div class="next-meeting-head">
+          <h2 id="nextMeetingTitle">Nächste Stadtratssitzung</h2>
+          <p id="nextMeetingCountdown" class="next-meeting-countdown"></p>
+        </div>
+
+        <p class="next-meeting-date"><time id="nextMeetingDate"></time></p>
+        <p id="nextMeetingSubject" class="next-meeting-subject"></p>
+        <p id="nextMeetingLocation"></p>
+
+        <a
+          id="nextMeetingAgenda"
+          class="next-meeting-link"
+          target="_blank"
+          rel="noopener"
+          data-ui-text="meetings.agendaLink"
+          hidden
+        >
+          Tagesordnung im Ratsinformationssystem
+        </a>
+
+        <a
+          id="agendaLink"
+          class="next-meeting-link"
+          href="#agenda"
+          hidden
+        ></a>
+
+        <p id="earlierMeeting" class="next-meeting-earlier"></p>
+        <p id="nextMeetingUpdated" class="next-meeting-updated"></p>
+      </section>
+    </div>
+
+    <noscript>
+      <p class="sessions-empty">
+        Für Termine und Tagesordnung wird JavaScript benötigt.
+      </p>
+    </noscript>
+
+    <p
+      id="meetingsEmpty"
+      class="sessions-empty"
+      data-ui-text="sessions.meetingsEmpty"
+      hidden
+    >
+      Zurzeit sind keine Termine verfügbar. Alle Sitzungen stehen im
+      Ratsinformationssystem der Stadt.
+    </p>
+
+    <p
+      id="agendaEmpty"
+      class="sessions-empty"
+      data-ui-text="sessions.agendaEmpty"
+      hidden
+    >
+      Zurzeit ist hier keine Tagesordnung verfügbar.
+    </p>
+
+    <!-- Erscheint nur, wenn eine Tagesordnung geladen wurde -->
+    <section
+      id="agenda"
+      class="agenda"
+      aria-labelledby="agendaTitle"
+      tabindex="-1"
+      hidden
+    >
+      <h2 id="agendaTitle">Tagesordnung</h2>
+      <p id="agendaMeeting" class="agenda-meeting"></p>
+      <p id="agendaNotice"></p>
+
+      <!-- Die Nummern stehen im Text, weil es auch Unterpunkte gibt -->
+      <ul id="agendaList" class="agenda-list" role="list"></ul>
+
+      <p id="agendaUpdated" class="agenda-updated"></p>
+      <a
+        id="agendaSource"
+        class="next-meeting-link"
+        target="_blank"
+        rel="noopener"
+        data-ui-text="agenda.sourceLink"
+        hidden
+      >
+        Original im Ratsinformationssystem
+      </a>
+    </section>
+
+    <p>
+      <a
+        class="next-meeting-link"
+        href="https://ratsinfo.rothenburg.de/"
+        target="_blank"
+        rel="noopener"
+        data-ui-text="sessions.sourceLink"
+      >
+        Alle Sitzungen im Ratsinformationssystem
+      </a>
+    </p>
+  </main>
+
+  <!-- Fußzeile: erzeugt von scripts/site-layout.mjs -->
+  <footer class="site-footer">
+    <div>
+      <p>Unabhängiges Projekt, kein Angebot der Stadt</p>
+      <p class="build-information">
+        <span>Version</span>
+        <span id="appVersion">v0.5.0</span>
+
+        <span id="buildDetails" hidden>
+          <span aria-hidden="true">·</span>
+          <span>Build</span>
+          <span id="appBuildNumber"></span>
+          <span aria-hidden="true">·</span>
+          <span>Stand</span>
+          <span id="appBuildDate"></span>
+        </span>
+
+        <span id="localBuildHint">
+          <span aria-hidden="true">·</span>
+          <span>Lokale Entwicklung</span>
+        </span>
+      </p>
+    </div>
+
+    <div class="footer-links">
+      <a href="barrierefreiheit.html">Barrierefreiheit</a>
+      <a href="https://github.com/alexschnapper/rothenburg-stadtrat" target="_blank" rel="noopener noreferrer">Projekt auf GitHub</a>
+    </div>
+  </footer>
+  <!-- Ende Fußzeile -->
+
+  <script
+    src="assets/js/site.js"
+    defer
+  ></script>
+  <script
+    src="assets/js/meetings.js"
+    defer
+  ></script>
+  <script
+    src="assets/js/agenda.js"
+    defer
+  ></script>
+  <script
+    src="assets/js/sessions.js"
+    defer
+  ></script>
+</body>
+</html>

@@ -30,13 +30,81 @@ body {
       circle at 10% 0%,
       rgba(183, 139, 46, 0.16),
       transparent 30rem
-    ),
+    )
+    no-repeat,
     var(--paper);
 }
 
 button,
 a {
   font: inherit;
+}
+
+/* Kopf mit Navigation, auf allen Seiten gleich */
+
+.skip-link {
+  position: absolute;
+  top: 0;
+  left: 16px;
+  z-index: 1;
+  padding: 12px 18px;
+  font-weight: 750;
+  color: #ffffff;
+  background: var(--ink);
+  border-radius: 0 0 12px 12px;
+  transform: translateY(-110%);
+}
+
+.skip-link:focus {
+  transform: none;
+}
+
+.site-header {
+  background: var(--surface);
+  border-bottom: 1px solid var(--line);
+}
+
+.site-header ul {
+  display: flex;
+  gap: 4px;
+  width: min(1320px, calc(100% - 32px));
+  margin: 0 auto;
+  padding: 0;
+  list-style: none;
+}
+
+.site-header a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 3px 16px 0;
+  font-weight: 750;
+  color: var(--ink);
+  text-decoration: none;
+  border-bottom: 3px solid transparent;
+}
+
+.site-header a:hover {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+/* Strich und dunkle Fläche, damit es nicht nur an der Farbe hängt */
+.site-header a[aria-current] {
+  background: var(--paper);
+  border-bottom-color: var(--wood);
+}
+
+.site-header a:focus-visible,
+.skip-link:focus-visible,
+.overview-card a:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: -3px;
+}
+
+main:focus {
+  outline: none;
 }
 
 .page-shell {
@@ -909,23 +977,59 @@ dl div[hidden] {
   color: var(--muted);
 }
 
-.budget-teaser {
-  margin-top: 24px;
-  padding: 24px 28px;
+/* Übersicht */
+
+.overview-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.overview-card,
+.sessions-empty {
   line-height: 1.55;
   background: var(--surface);
   border: 1px solid var(--line);
   border-radius: 18px;
 }
 
-.budget-teaser h2,
-.budget-teaser p {
+/* Der Link füllt die ganze Karte. */
+.overview-card {
+  position: relative;
+  padding: 24px 28px;
+}
+
+.overview-card h2,
+.overview-card p {
   margin: 0;
 }
 
-.budget-teaser p {
-  max-width: 850px;
-  margin-bottom: 14px;
+.overview-card a {
+  color: #004a9f;
+  text-underline-offset: 0.2em;
+}
+
+.overview-card a::after {
+  position: absolute;
+  inset: 0;
+  border-radius: 18px;
+  content: "";
+}
+
+.overview-card:hover {
+  border-color: var(--wood);
+}
+
+.sessions-empty {
+  margin: 0 0 16px;
+  padding: 18px 28px;
+}
+
+.sessions-empty[hidden] {
+  display: none;
 }
 
 .explanation {
@@ -1197,6 +1301,26 @@ code {
     font-size: 14px;
   }
 
+  .site-header ul {
+    width: auto;
+  }
+
+  .site-header li {
+    flex: 1 1 auto;
+  }
+
+  .site-header a {
+    padding-right: 4px;
+    padding-left: 4px;
+    font-size: clamp(0.8125rem, 4vw, 0.9375rem);
+  }
+
+  .overview-grid,
+  .sessions-page > p {
+    margin-right: 18px;
+    margin-left: 18px;
+  }
+
   .page-shell {
     width: 100%;
     padding: 18px 0 40px;
@@ -1314,11 +1438,6 @@ code {
 
   .legend-short {
     display: inline;
-  }
-
-  .budget-teaser {
-    margin: 20px 18px 0;
-    padding: 18px 16px;
   }
 
   .agenda {

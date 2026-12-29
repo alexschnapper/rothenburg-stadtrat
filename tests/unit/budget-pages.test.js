@@ -9,7 +9,7 @@ const read = (path) => readFileSync(path, "utf8");
 const budget = JSON.parse(read("data/budget.json"));
 const years = budget.documents.map(({ year }) => year);
 
-// Schlägt der Test fehl: npm run generate:budget-pages
+// Schlägt der Test fehl: npm run generate:pages
 test("die Jahresseiten passen zu Daten und Vorlage", () => {
   expect(readdirSync("haushalt").sort()).toEqual(
     years.map((year) => `${year}.html`)
