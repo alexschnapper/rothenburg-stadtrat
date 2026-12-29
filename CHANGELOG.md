@@ -9,6 +9,7 @@ Die Versionsnummern folgen [Semantic Versioning](https://semver.org/lang/de/).
 
 ### Added
 
+- Haushalt: Pläne 2011 bis 2016 und Ergebnisse 2011 bis 2015 aus den Sitzungsunterlagen, dazu Kredite, Schulden, Hebesatz der Gewerbesteuer und Links zu den Beschlüssen; 2017 und 2018 stehen als „noch nicht eingepflegt“
 - Haushalt: Inhaltsverzeichnis „Auf dieser Seite“ auf den Jahresseiten
 - Haushalt: Kosten je Einwohner im Jahr und am Tag seit 2022, auf den Jahresseiten nach Aufgabenbereichen
 - Haushalt: geplante und tatsächliche Gewerbesteuer von 2020 bis 2025 mit Abweichung in Euro und Prozent
@@ -30,6 +31,7 @@ Die Versionsnummern folgen [Semantic Versioning](https://semver.org/lang/de/).
 - Fraktionen stehen überall in derselben Reihenfolge, nach Zahl der Sitze: auch in der Legende des Sitzplans und im Suchfilter „Antrag von“
 - Der Kalender der Stadt wird nur noch montags und freitags abgefragt, nicht mehr täglich und bei jeder Veröffentlichung
 - vergangene Sitzungen stehen auf der Seite „Sitzungen“ direkt unter der Suche
+- alle Seiten sind gleich breit und beginnen links an derselben Kante; die Seiten zum Haushalt und zur Barrierefreiheit waren eingerückt
 - die Tagesordnung einer vergangenen Sitzung erscheint nur noch, wenn sie ausgewählt wurde, nicht mehr von selbst
 - Startseite zum Haushalt zeigt den aktuellen Stand, Karten für alle Jahre und die Entwicklung seit 2019: Gewerbesteuer, Kreisumlage und Personal als Liniendiagramm, dazu Investitionen, Schlüsselzuweisungen, Schulden und Rücklage
 - Sitzplan: Der öffentliche Bereich heißt „Gästebereich“ statt „Besuchertribüne“ und erscheint schematisch als einzelne Stühle entlang der unteren Wand und links bis ungefähr zur CSU; seine Beschriftung ist auf Smartphones größer

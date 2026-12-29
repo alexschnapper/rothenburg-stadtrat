@@ -22,7 +22,7 @@ Sitzplan, Sitzungen und Haushalt verständlich dargestellt.
 |---------|--------|
 | [Sitzplan](https://alexschnapper.github.io/rothenburg-stadtrat/sitzplan.html) | Fraktionen mit Mitgliedern, Stadtspitze und Verwaltung im Sitzungssaal |
 | [Sitzungen](https://alexschnapper.github.io/rothenburg-stadtrat/sitzungen.html) | nächste Stadtratssitzung mit Countdown, dazu lesbare Tagesordnungen von Stadtrat und Ausschüssen |
-| [Haushalt](https://alexschnapper.github.io/rothenburg-stadtrat/haushalt.html) | Entwicklung von 2019 bis 2030 und eigene Seiten für die Jahre 2021 bis 2027 |
+| [Haushalt](https://alexschnapper.github.io/rothenburg-stadtrat/haushalt.html) | Entwicklung von 2019 bis 2030, eigene Seiten für die Jahre 2021 bis 2027 und ältere Haushalte ab 2011 |
 
 Einstieg ist die [Übersicht](https://alexschnapper.github.io/rothenburg-stadtrat/). Die Demo auf GitHub Pages zeigt den aktuellen Stand von `main`.
 
@@ -77,6 +77,7 @@ fehlt er noch; die Seite weist dann darauf hin.
 ### Haushalt
 
 - Startseite mit aktuellem Stand, allen Jahren und der Entwicklung seit 2019: Steuern, Umlage, Personal, Investitionen, Schulden und Rücklage
+- ältere Haushalte von 2011 bis 2016 mit Plan, Ergebnis und Beschlüssen; 2017 und 2018 haben Platzhalter, bis Unterlagen vorliegen
 - Kosten je Einwohner im Jahr und am Tag, geplante und tatsächliche Gewerbesteuer
 - Investitionen nach Plan und Ergebnis, für 2021 bis 2025 auch je Vorhaben
 - eigene Seiten für die Jahre 2021 bis 2027 mit Entwurf, Plan und Ergebnis, soweit vorhanden, und Inhaltsverzeichnis
@@ -154,6 +155,7 @@ data/
 ├── meeting-counts.json     Zahl der Punkte und Beschlusstexte je Sitzung, erzeugt
 ├── past-meetings.json      Vergangene Sitzungen von Stadtrat und Ausschüssen aus dem Kalender der Stadt
 ├── budget.json             Haushaltszahlen, aus den Haushaltsplänen erzeugt
+├── budget-history.json     Haushalte vor 2019 aus Sitzungsunterlagen, von Hand
 ├── investments.json        Investitionen, aus den Haushaltsplänen erzeugt
 ├── project-places.json     Orte der Vorhaben, von Hand zugeordnet
 ├── project-map.json        Grundkarte aus OpenStreetMap, erzeugt

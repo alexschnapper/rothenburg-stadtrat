@@ -107,6 +107,8 @@ main:focus {
   outline: none;
 }
 
+/* Kopf, Inhalt und Fußzeile beginnen auf jeder Seite an derselben Kante.
+   Schmaler wird deshalb nur der Text, nicht die Seite. */
 .page-shell {
   width: min(1320px, calc(100% - 32px));
   margin: 0 auto;
@@ -1566,7 +1568,7 @@ dl div[hidden] {
   gap: 16px;
   width: min(1320px, calc(100% - 32px));
   margin: 0 auto;
-  padding: 18px 4px 36px;
+  padding: 18px 0 36px;
   border-top: 1px solid var(--line);
   color: var(--muted);
   font-size: 0.9rem;
@@ -1606,8 +1608,11 @@ dl div[hidden] {
 /* Textseiten */
 
 .text-page {
-  max-width: 760px;
   line-height: 1.6;
+}
+
+.text-page > * {
+  max-width: 760px;
 }
 
 .text-page h1 {

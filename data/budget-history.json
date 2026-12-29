@@ -1,0 +1,165 @@
+{
+  "years": [
+    {
+      "year": 2011,
+      "plan": {
+        "operating": 26546466,
+        "capital": 7965002,
+        "loans": 0
+      },
+      "tradeTaxRate": 340,
+      "adopted": {
+        "meeting": "2011-03-17",
+        "item": "1"
+      },
+      "changes": [],
+      "result": {
+        "operating": 26057073.06,
+        "capital": 8362654.03,
+        "meeting": "2012-07-26",
+        "item": "3",
+        "page": 9
+      },
+      "debt": null
+    },
+    {
+      "year": 2012,
+      "plan": {
+        "operating": 27505686,
+        "capital": 7970883,
+        "loans": 3193644
+      },
+      "tradeTaxRate": 380,
+      "adopted": {
+        "meeting": "2012-03-29",
+        "item": "2"
+      },
+      "changes": [],
+      "result": {
+        "operating": 31549272.43,
+        "capital": 7528294.94,
+        "meeting": "2013-07-25",
+        "item": "7",
+        "page": 19
+      },
+      "debt": 12224987
+    },
+    {
+      "year": 2013,
+      "plan": {
+        "operating": 29677546,
+        "capital": 13727752,
+        "loans": 3648881
+      },
+      "tradeTaxRate": 380,
+      "adopted": {
+        "meeting": "2013-03-21",
+        "item": "1"
+      },
+      "changes": [
+        {
+          "meeting": "2013-06-27",
+          "item": "6",
+          "text": "Das Landratsamt genehmigte 1 Mio. Euro weniger Kredit. Die Ausgaben für die Mehrzweckhalle sanken im Plan um denselben Betrag."
+        },
+        {
+          "meeting": "2013-11-28",
+          "item": "4",
+          "text": "Nachtragshaushalt für den neuen Kindergarten am Herterichweg."
+        }
+      ],
+      "result": {
+        "operating": 29912189.66,
+        "capital": 13866325.23,
+        "meeting": "2014-07-24",
+        "item": "4",
+        "page": 9
+      },
+      "debt": 11222320
+    },
+    {
+      "year": 2014,
+      "plan": {
+        "operating": 31572353,
+        "capital": 10821386,
+        "loans": 4000000
+      },
+      "tradeTaxRate": 380,
+      "adopted": {
+        "meeting": "2014-02-27",
+        "item": "2"
+      },
+      "changes": [
+        {
+          "meeting": "2014-05-22",
+          "item": "14",
+          "text": "Das Landratsamt genehmigte 4,0 statt 5,6 Mio. Euro Kredit. Der Vermögenshaushalt sank dadurch um 1,2 Mio. Euro."
+        }
+      ],
+      "result": {
+        "operating": 30785822.26,
+        "capital": 6466211.25,
+        "meeting": "2015-10-22",
+        "item": "6",
+        "page": 36
+      },
+      "debt": 11019406
+    },
+    {
+      "year": 2015,
+      "plan": {
+        "operating": 32382370,
+        "capital": 14982804,
+        "loans": 7264234
+      },
+      "tradeTaxRate": 380,
+      "adopted": {
+        "meeting": "2015-02-26",
+        "item": "5"
+      },
+      "changes": [],
+      "result": {
+        "operating": 31294804,
+        "capital": 14049916,
+        "meeting": "2016-12-22",
+        "item": "5",
+        "page": 23
+      },
+      "debt": 13461514
+    },
+    {
+      "year": 2016,
+      "plan": {
+        "operating": 33028320,
+        "capital": 10310562,
+        "loans": 2884886
+      },
+      "tradeTaxRate": 380,
+      "adopted": {
+        "meeting": "2016-03-17",
+        "item": "3"
+      },
+      "changes": [],
+      "result": null,
+      "debt": null
+    },
+    {
+      "year": 2017,
+      "plan": null,
+      "tradeTaxRate": null,
+      "adopted": null,
+      "changes": [],
+      "result": null,
+      "debt": null
+    },
+    {
+      "year": 2018,
+      "plan": null,
+      "tradeTaxRate": null,
+      "adopted": null,
+      "changes": [],
+      "result": null,
+      "debt": null
+    }
+  ]
+}

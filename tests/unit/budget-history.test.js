@@ -1,0 +1,61 @@
+import { readFileSync } from "node:fs";
+import { expect, test } from "vitest";
+
+const read = (path) => JSON.parse(readFileSync(path, "utf8"));
+const { years } = read("data/budget-history.json");
+const format = (value, digits = 0) =>
+  value.toLocaleString("de-DE", {
+    minimumFractionDigits: digits,
+    maximumFractionDigits: digits
+  });
+
+function textOf({ meeting, item }) {
+  const { items } = read(`data/agendas/${meeting}.json`);
+
+  return JSON.stringify(items.find(({ number }) => number === item));
+}
+
+// Der Nachtrag 2013 und die Ergebnisse ab 2012 stehen nur in PDF-Anlagen.
+test("Planzahlen stehen in den Beschlussvorlagen", () => {
+  for (const { year, plan, tradeTaxRate, adopted, changes } of years) {
+    if (year === 2013 || !plan) {
+      continue;
+    }
+
+    const text = [adopted, ...changes].map(textOf).join(" ");
+
+    expect(text).toContain(format(plan.operating));
+    expect(text).toContain(format(plan.capital));
+    expect(text).toContain(`Gewerbesteuer ${tradeTaxRate} v.H.`);
+    expect(text).toContain(
+      plan.loans === 0 ? "sind nicht vorgesehen" : format(plan.loans)
+    );
+  }
+});
+
+test("das Ergebnis 2011 steht im Sachverhalt der Jahresrechnung", () => {
+  const { result } = years[0];
+  const text = textOf(result);
+
+  expect(text).toContain(format(result.operating, 2));
+  expect(text).toContain(format(result.capital, 2));
+});
+
+test("die Summen entsprechen den Gesamthaushalten der Jahresrechnungen", () => {
+  const totals = years
+    .filter(({ year }) => year <= 2015)
+    .map(({ plan, result }) => [
+      plan.operating + plan.capital,
+      Math.round(result.operating + result.capital)
+    ]);
+
+  // Abweichungen im Original: 2014 steht als Plansumme 42.937.739, die Teile
+  // ergeben 42.393.739. 2015 sind die Teile gerundet, Summe dort 45.344.719.
+  expect(totals).toEqual([
+    [34511468, 34419727],
+    [35476569, 39077567],
+    [43405298, 43778515],
+    [42393739, 37252034],
+    [47365174, 45344720]
+  ]);
+});

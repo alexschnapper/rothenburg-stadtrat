@@ -371,6 +371,30 @@ Haushaltsplänen. Die Datei ist versioniert.
 - `keyFigures` vergleicht den Plan des Vorjahres mit dem Haushaltsjahr. `page`
   ist die Seite im jüngsten PDF.
 
+## budget-history.json
+
+Haushalte vor 2019, von Hand aus den Sitzungsunterlagen übernommen. Sie stehen
+getrennt von `budget.json`, weil es keine Aufteilung nach Aufgabenbereichen gibt.
+
+2017 und 2018 sind noch nicht eingepflegt: Dort sind `plan`, `tradeTaxRate`,
+`adopted`, `result` und `debt` `null`, und die Seite zeigt Platzhalter. Eingetragene
+Zahlen erscheinen von selbst, nur der Hinweis in `haushalt.html` ist anzupassen.
+
+| Feld | Beschreibung |
+|---|---|
+| `plan` | Verwaltungs- und Vermögenshaushalt (`operating`, `capital`) und geplante neue Kredite (`loans`) in Euro, nach der letzten Änderung |
+| `tradeTaxRate` | Hebesatz der Gewerbesteuer in Prozent, laut Haushaltssatzung |
+| `adopted` | Sitzung und Punkt der Verabschiedung |
+| `changes` | spätere Änderungen mit Sitzung, Punkt und Erklärung (`text`) |
+| `result` | bereinigtes Ergebnis laut Jahresrechnung mit Sitzung, Punkt und Seite im Sitzungspaket, sonst `null` |
+| `debt` | tatsächliche Schulden am 31.12. ohne offene Kreditermächtigungen, sonst `null` |
+
+Dass die Haushalte 2011 bis 2015 verabschiedet wurden, steht jeweils in der
+Jahresrechnung, für 2016 im Beschlusstext. Die Ergebnisse ab 2012 und der
+Nachtrag 2013 stehen nur in PDF-Anlagen, nicht in `data/agendas/`. In der
+Jahresrechnung 2014 passt die Plansumme (42.937.739 €) nicht zu ihren Teilen
+(zusammen 42.393.739 €); übernommen sind die Teile.
+
 ## investments.json
 
 Vorhaben aus dem Investitionsprogramm jedes Haushaltsplans, vom selben Import

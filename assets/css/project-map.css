@@ -167,6 +167,9 @@
 @media (max-width: 600px) {
   .project-maps {
     grid-template-columns: minmax(0, 1fr);
+
+    /* Nutzt den Kartenrand mit, damit die Nummern groß genug bleiben. */
+    margin: 0 -6px;
   }
 }
 
