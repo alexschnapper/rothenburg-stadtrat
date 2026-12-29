@@ -135,7 +135,8 @@ ${yearList(years, "", year)}
     </noscript>
 
     <p id="budgetError" class="budget-notice" role="alert" hidden>
-      Die Haushaltsdaten konnten nicht geladen werden.
+      <strong>Die Haushaltszahlen sind gerade nicht verfügbar.</strong>
+      Bitte die Seite neu laden oder es später noch einmal versuchen.
     </p>
 
     <div id="budgetContent" hidden>

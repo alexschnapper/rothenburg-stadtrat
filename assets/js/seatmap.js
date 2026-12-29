@@ -1486,26 +1486,34 @@ async function init() {
   } catch (error) {
     console.error(error);
 
-    const title = uiText(
-      "errors.dataLoadTitle",
-      "Hinweis:"
-    );
+    // Beim direkten Öffnen der Datei blockiert der Browser alle Abrufe.
+    if (location.protocol === "file:") {
+      console.info("Bitte über einen Server öffnen: npm run serve");
+    }
 
-    const text = uiText(
-      "errors.dataLoadText",
-      "Die Daten konnten nicht geladen werden."
-    );
-
-    document
-      .querySelector(".map-wrap")
-      .insertAdjacentHTML(
-        "afterbegin",
-        `<p role="alert">
-          <strong>${title}</strong>
-          ${text}
-        </p>`
-      );
+    showLoadError();
   }
+}
+
+function showLoadError() {
+  const message = document.createElement("p");
+  const title = document.createElement("strong");
+
+  title.textContent = uiText(
+    "errors.dataLoadTitle",
+    "Der Sitzplan ist gerade nicht verfügbar."
+  );
+  message.className = "load-error";
+  message.setAttribute("role", "alert");
+  message.append(
+    title,
+    " ",
+    uiText(
+      "errors.dataLoadText",
+      "Bitte die Seite neu laden oder es später noch einmal versuchen."
+    )
+  );
+  document.querySelector(".map-wrap").prepend(message);
 }
 
 init();

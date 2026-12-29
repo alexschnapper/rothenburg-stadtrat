@@ -23,9 +23,9 @@ jobs:
       - name: Abhängigkeiten installieren
         run: npm ci
 
-      - name: Validate HTML
-        run: npm run lint:html
-        
+      - name: HTML, JavaScript und CSS prüfen
+        run: npm run lint
+
       - name: Daten validieren
         run: npm run validate:data
 

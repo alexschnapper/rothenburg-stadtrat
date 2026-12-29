@@ -192,6 +192,16 @@ h1 {
   background: linear-gradient(#f8f5ef, #eee7dc);
 }
 
+.load-error {
+  margin: 0 0 16px;
+  padding: 14px 20px;
+  line-height: 1.5;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-left: 6px solid var(--wood);
+  border-radius: 12px;
+}
+
 #seatmap {
   display: block;
   width: 100%;
@@ -391,36 +401,6 @@ h1 {
 
 .monitor-faction-accent {
   fill: #777777;
-}
-
-.monitor-detail-faction {
-  font-size: 13px;
-  font-weight: 850;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  fill: #6c6861;
-}
-
-.monitor-detail-name {
-  font-size: 22px;
-  font-weight: 850;
-  fill: #24211e;
-}
-
-.monitor-detail-office {
-  font-size: 14px;
-  font-weight: 750;
-  fill: #403b35;
-}
-
-.monitor-detail-roles {
-  font-size: 13px;
-  fill: #6c6861;
-}
-
-.monitor-detail-hint {
-  font-size: 11px;
-  fill: #6c6861;
 }
 
 @keyframes central-display-content-in {
@@ -1090,8 +1070,10 @@ code {
   }
 
   .info-panel {
-    min-width: 0;
+    grid-row: 1;
+    grid-column: 2;
     align-items: flex-start;
+    min-width: 0;
     padding: 26px 24px;
   }
 
@@ -1152,11 +1134,6 @@ code {
   }
 
   /* Knöpfe unter Plan und Panel, im Dokument aber direkt nach dem Plan */
-  .info-panel {
-    grid-row: 1;
-    grid-column: 2;
-  }
-
   .legend-area {
     grid-row: 2;
     grid-column: 1 / -1;
