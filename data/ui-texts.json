@@ -14,7 +14,7 @@
     "description": "Interaktiver Sitzplan des Stadtrats Rothenburg ob der Tauber",
     "eyebrow": "Fraktionen, Stadtspitze und Verwaltung",
     "title": "Sitzordnung des Rothenburger Stadtrats",
-    "lead": "Die Darstellung orientiert sich am tatsächlichen Sitzungssaal aus Sicht des Gästebereichs. Einen Fraktionsbereich anklicken oder mit der Tastatur auswählen, um Details anzuzeigen."
+    "lead": "Der Plan zeigt den Sitzungssaal vereinfacht, vom Gästebereich aus gesehen. Wähle einen Fraktionsbereich mit Maus, Finger oder Tastatur aus, um Details zu sehen."
   },
   "sessions": {
     "documentTitle": "Sitzungen – Stadtrat Rothenburg",
@@ -106,7 +106,7 @@
     "eyebrow": "INFORMATIONSSYSTEM",
     "title": "Rothenburg ob der Tauber",
     "description": "Informationen zur Sitzordnung",
-    "defaultHint": "Bitte einen Fraktionsbereich auswählen",
+    "defaultHint": "Wähle einen Fraktionsbereich aus",
     "mobileDefaultHint": "Fraktion oder Platz antippen",
     "mobileSelectionHint": "Details unten ↓",
     "detailHintBeside": "Mehr dazu rechts neben dem Plan",
@@ -114,7 +114,7 @@
   },
   "details": {
     "emptyTitle": "Fraktion auswählen",
-    "emptyText": "Einen Bereich im Plan oder einen der Knöpfe darunter auswählen, um Fraktionen, ihre Mitglieder oder die Stadtspitze anzuzeigen.",
+    "emptyText": "Wähle einen Bereich im Plan oder einen der Knöpfe darunter, um Fraktionen, ihre Mitglieder oder die Stadtspitze zu sehen.",
     "selectionTitle": "Details zur Auswahl",
     "seatLabel": "Sitz",
     "membersLabel": "Mitglieder",
@@ -156,7 +156,7 @@
   },
   "errors": {
     "dataLoadTitle": "Der Sitzplan ist gerade nicht verfügbar.",
-    "dataLoadText": "Bitte die Seite neu laden oder es später noch einmal versuchen.",
+    "dataLoadText": "Bitte lade die Seite neu oder versuche es später noch einmal.",
     "missingOfficialsLayer": "Das SVG-Element #officialsLayer wurde nicht gefunden.",
     "missingSeatsLayer": "Das SVG-Element #seatsLayer wurde nicht gefunden."
   },
@@ -171,7 +171,7 @@
   },
   "search": {
     "title": "Tagesordnungen und Beschlüsse durchsuchen",
-    "hint": "Findet Punkte, in denen alle Suchwörter vorkommen, auch als Wortteil. Schlagwort, Antrag und Ergebnis lassen sich auch allein anzeigen. Anträge sind nur erfasst, wenn das Original sie ausdrücklich nennt. Beschlüsse liegen bisher nur zu einem Teil der Punkte vor. „Anders als vorgeschlagen“ vergleicht nur den Wortlaut, auch eine kleine Änderung zählt.",
+    "hint": "Findet Punkte, in denen alle Suchwörter vorkommen, auch als Wortteil. Schlagwort, Antrag und Ergebnis kannst du auch ohne Suchbegriff wählen. Anträge stehen nur dabei, wenn das Original sie ausdrücklich nennt. Beschlüsse liegen bisher nur zu einem Teil der Punkte vor. „Anders als vorgeschlagen“ vergleicht nur den Wortlaut, auch eine kleine Änderung zählt.",
     "queryLabel": "Suchbegriff",
     "yearLabel": "Jahr",
     "allYears": "Alle Jahre",
@@ -190,7 +190,7 @@
     "tagNone": "Keine Punkte zum Schlagwort „{query}“.",
     "tagOne": "1 Punkt zum Schlagwort „{query}“",
     "tagMany": "{count} Punkte zum Schlagwort „{query}“",
-    "required": "Bitte einen Suchbegriff, ein Schlagwort, eine Fraktion oder ein Ergebnis angeben.",
+    "required": "Bitte gib einen Suchbegriff, ein Schlagwort, eine Fraktion oder ein Ergebnis an.",
     "motionLabel": "Antrag von",
     "allMotions": "Alle Punkte",
     "motionNone": "Keine Punkte zu „{query}“.",
@@ -207,7 +207,7 @@
   },
   "topics": {
     "title": "Themen im Stadtrat",
-    "lead": "Wie viele Tagesordnungspunkte zu einem Thema gehören. Ein Thema führt zu den gezählten Punkten.",
+    "lead": "Wie viele Tagesordnungspunkte zu einem Thema gehören. Wähle ein Thema, um die gezählten Punkte zu sehen.",
     "yearLabel": "Zeitraum",
     "allYearsText": "aller Jahre",
     "basis": "Eingepflegte Stadtratssitzungen {year}: {count} von {total}. Punkte mit Schlagwort: {items}.",

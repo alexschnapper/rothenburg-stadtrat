@@ -207,6 +207,11 @@ Dabei ist insbesondere zu prüfen:
 - Texte werden nicht abgeschnitten,
 - Hoch- und Querformat bleiben nutzbar.
 
+## Texte
+
+Anrede, Begriffe und Schreibweise von Zahlen stehen in
+[docs/writing.md](docs/writing.md).
+
 ## Gestaltung
 
 Farben, Schriftgrößen und Rundungen kommen aus `assets/css/tokens.css`. Regeln

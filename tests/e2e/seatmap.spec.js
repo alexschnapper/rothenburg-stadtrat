@@ -1363,7 +1363,7 @@ for (const file of ["people.json", "ui-texts.json"]) {
     const alert = page.getByRole("alert");
     await expect(alert).toHaveText(
       "Der Sitzplan ist gerade nicht verfügbar. " +
-      "Bitte die Seite neu laden oder es später noch einmal versuchen."
+      "Bitte lade die Seite neu oder versuche es später noch einmal."
     );
     await expect(alert).toBeVisible();
   });

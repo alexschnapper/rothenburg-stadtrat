@@ -41,7 +41,7 @@ test.describe("Karte der Vorhaben", () => {
     const hall = page.getByRole("button", { name: /Reichsstadthalle/ });
     const school = page.getByRole("button", { name: /Mittelschule/ });
 
-    await expect(details).toContainText("Eine Nummer auswählen");
+    await expect(details).toContainText("Wähle eine Nummer");
     await hall.focus();
     await page.keyboard.press("Enter");
     await expect(hall).toHaveAttribute("aria-pressed", "true");
@@ -54,7 +54,7 @@ test.describe("Karte der Vorhaben", () => {
 
     await page.keyboard.press("Escape");
     await expect(school).toHaveAttribute("aria-pressed", "false");
-    await expect(details).toContainText("Eine Nummer auswählen");
+    await expect(details).toContainText("Wähle eine Nummer");
   });
 
   test("zeigt die Angaben nach dem Antippen im Bild", async ({ page }) => {

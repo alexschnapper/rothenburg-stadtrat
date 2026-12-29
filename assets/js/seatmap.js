@@ -1368,7 +1368,7 @@ function showLoadError() {
     " ",
     uiText(
       "errors.dataLoadText",
-      "Bitte die Seite neu laden oder es später noch einmal versuchen."
+      "Bitte lade die Seite neu oder versuche es später noch einmal."
     )
   );
   document.querySelector(".map-wrap").prepend(message);

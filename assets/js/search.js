@@ -531,7 +531,7 @@ function setupSearch(
       field.setCustomValidity(
         uiText(
           "search.required",
-          "Bitte einen Suchbegriff, ein Schlagwort, eine Fraktion oder ein Ergebnis angeben."
+          "Bitte gib einen Suchbegriff, ein Schlagwort, eine Fraktion oder ein Ergebnis an."
         )
       );
       field.reportValidity();
