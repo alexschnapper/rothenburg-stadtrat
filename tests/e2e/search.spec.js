@@ -126,6 +126,40 @@ test.describe("Suche in Tagesordnungen", () => {
     await expect(page.locator(".search-result")).toHaveCount(1);
   });
 
+  test("löscht die Eingabe mit dem x", async ({ page }) => {
+    await open(page);
+    const field = page.getByLabel("Suchbegriff");
+    const clear = page.getByRole("button", { name: "Suche löschen" });
+
+    await expect(clear).toBeHidden();
+    await search(page, "kanal");
+    await expect(page.locator(".search-result")).toHaveCount(2);
+    await clear.click();
+
+    await expect(field).toHaveValue("");
+    await expect(field).toBeFocused();
+    await expect(clear).toBeHidden();
+    await expect(page.locator("#searchStatus")).toBeHidden();
+    await expect(page.locator(".search-result")).toHaveCount(0);
+    await expect(page).toHaveURL(/sitzungen\.html$/);
+
+    await page.goBack();
+    await expect(field).toHaveValue("kanal");
+    await expect(page.locator(".search-result")).toHaveCount(2);
+  });
+
+  test("blendet das Beispiel beim Fokus aus", async ({ page }) => {
+    await open(page);
+    const field = page.getByLabel("Suchbegriff");
+    const color = () =>
+      field.evaluate((input) => getComputedStyle(input, "::placeholder").color);
+
+    await expect(field).toHaveAttribute("placeholder", /Stadion/);
+    expect(await color()).toBe("rgb(108, 104, 97)");
+    await field.focus();
+    expect(await color()).toBe("rgba(0, 0, 0, 0)");
+  });
+
   test("zeigt viele Treffer schrittweise", async ({ page }) => {
     await open(page, "#suche=zuschuss&jahr=2026&gremium=unbekannt");
     const results = page.locator(".search-result");

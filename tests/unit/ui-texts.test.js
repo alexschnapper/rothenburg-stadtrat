@@ -83,6 +83,8 @@ describe("UI-Texte", () => {
       "search.none",
       "search.incomplete",
       "search.item",
+      "search.example",
+      "search.clear",
 
       "page.documentTitle",
       "page.description",

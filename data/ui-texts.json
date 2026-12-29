@@ -160,6 +160,8 @@
     "many": "{count} Treffer für „{query}“",
     "none": "Keine Treffer für „{query}“.",
     "incomplete": "Nicht alle Tagesordnungen konnten geladen werden, es können Treffer fehlen.",
-    "item": "Punkt"
+    "item": "Punkt",
+    "example": "z. B. Stadion",
+    "clear": "Suche löschen"
   }
 }

@@ -1049,6 +1049,7 @@ dl div[hidden] {
 .search-field input:focus-visible,
 .search-field select:focus-visible,
 .search-button:focus-visible,
+.search-clear:focus-visible,
 .search-status:focus-visible,
 .search-result a:focus-visible,
 .archive-filter select:focus-visible {
@@ -1102,11 +1103,45 @@ dl div[hidden] {
 }
 
 .search-query {
+  position: relative;
   flex: 1 1 260px;
 }
 
 .search-field input {
   width: 100%;
+  padding-right: 48px;
+  appearance: none;
+}
+
+/* Statt des Browserzeichens gibt es überall denselben Löschknopf. */
+.search-field input::-webkit-search-cancel-button {
+  display: none;
+}
+
+.search-field input::placeholder {
+  color: var(--muted);
+  opacity: 1;
+}
+
+.search-field input:focus::placeholder {
+  color: transparent;
+}
+
+.search-clear {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  font: inherit;
+  font-size: 1.5rem;
+  line-height: 1;
+  color: var(--ink);
+  cursor: pointer;
+  background: none;
+  border: 0;
+  border-radius: 10px;
 }
 
 .search-button {

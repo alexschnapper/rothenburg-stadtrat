@@ -131,7 +131,7 @@
         Durchsucht werden nur die bisher eingepflegten Sitzungen.
       </p>
       <form id="searchForm" class="search-form" role="search">
-        <p class="search-field search-query">
+        <div class="search-field search-query">
           <label for="searchQuery" data-ui-text="search.queryLabel">
             Suchbegriff
           </label>
@@ -142,10 +142,22 @@
             minlength="2"
             maxlength="100"
             autocomplete="off"
+            placeholder="z. B. Stadion"
+            data-ui-placeholder="search.example"
             aria-describedby="searchHint"
             required
           >
-        </p>
+          <button
+            id="searchClear"
+            class="search-clear"
+            type="button"
+            aria-label="Suche löschen"
+            data-ui-aria-label="search.clear"
+            hidden
+          >
+            <span aria-hidden="true">×</span>
+          </button>
+        </div>
         <p class="search-field">
           <label for="searchCommittee" data-ui-text="archive.filterLabel">
             Gremium

@@ -75,7 +75,7 @@ Committee IDs and the patterns that recognize them live in `scripts/committees.m
 
 ### UI texts
 
-Static markup binds to `ui-texts.json` through `data-ui-text` / `data-ui-aria-label` attributes holding a dot path; JS uses `uiText("path", "fallback")`. The text in the HTML is a fallback, so change both. `index.html` and the budget pages keep their own texts in the HTML. Required keys are listed in `tests/unit/ui-texts.test.js`.
+Static markup binds to `ui-texts.json` through `data-ui-text` / `data-ui-aria-label` / `data-ui-placeholder` attributes holding a dot path; JS uses `uiText("path", "fallback")`. The text in the HTML is a fallback, so change both. `index.html` and the budget pages keep their own texts in the HTML. Required keys are listed in `tests/unit/ui-texts.test.js`.
 
 ### Version and build info
 

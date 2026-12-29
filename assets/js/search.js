@@ -250,6 +250,12 @@ function readSearchHash() {
   };
 }
 
+// Das "x" erscheint nur, wenn es etwas zu löschen gibt.
+function updateSearchClear() {
+  document.getElementById("searchClear").hidden =
+    document.getElementById("searchQuery").value === "";
+}
+
 async function runSearch(ids) {
   const status = document.getElementById("searchStatus");
   const search = readSearchHash();
@@ -265,6 +271,7 @@ async function runSearch(ids) {
   const fields = document.getElementById("searchForm").elements;
 
   fields.suche.value = search.query;
+  updateSearchClear();
   fields.gremium.value = search.committee;
   fields.jahr.value = search.year;
   // Unbekannte Werte aus der Adresse gelten wie "alle".
@@ -331,11 +338,26 @@ function setupSearch(ids) {
       location.hash = String(values);
     }
   });
+  form.elements.suche.addEventListener("input", updateSearchClear);
+  document.getElementById("searchClear").addEventListener("click", () => {
+    form.elements.suche.value = "";
+    updateSearchClear();
+
+    // Ohne "#" in der Adresse springt die Seite nicht nach oben.
+    if (readSearchHash()) {
+      history.pushState(null, "", location.pathname + location.search);
+      runSearch(ids);
+    }
+
+    form.elements.suche.focus();
+  });
   window.addEventListener("hashchange", () => {
     if (location.hash === "" || readSearchHash()) {
       runSearch(ids);
     }
   });
+  // Der Browser kann das Feld beim Zurückgehen selbst gefüllt haben.
+  updateSearchClear();
   document.getElementById("search").hidden = false;
 
   if (readSearchHash()) {
