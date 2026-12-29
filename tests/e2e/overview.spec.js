@@ -29,11 +29,12 @@ test.describe("Übersicht", () => {
       "24 Mitglieder"
     );
     await expect(page.locator(".overview-factions li")).toHaveText([
+      // Nach Sitzen, bei Gleichstand nach dem Alphabet
       "CSU 6",
-      "UR 3",
+      "SPD 6",
       "FRV 5",
       "Grüne 3",
-      "SPD 6"
+      "UR 3"
     ]);
     await expect(page.locator("#overviewMeeting")).toContainText(
       "Noch 18 Tage"
