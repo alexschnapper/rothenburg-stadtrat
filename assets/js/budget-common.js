@@ -648,6 +648,8 @@ async function loadBudget(render) {
 
     render(budget, investments, facilities);
     document.getElementById("budgetContent").hidden = false;
+    // Beim Laden war der Abschnitt aus der Adresse noch ausgeblendet.
+    document.getElementById(location.hash.slice(1))?.scrollIntoView();
     showProjectTarget();
     window.addEventListener("hashchange", showProjectTarget);
   } catch (error) {

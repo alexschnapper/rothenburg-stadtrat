@@ -23,6 +23,20 @@ test("die Jahresseiten passen zu Daten und Vorlage", () => {
   expect(insertYearList(overview, budget)).toBe(overview);
 });
 
+test("das Inhaltsverzeichnis nennt alle Abschnitte in ihrer Reihenfolge", () => {
+  for (const year of years) {
+    const page = createYearPage(budget, year);
+    const links = [...page.matchAll(/<li><a href="#([^"]+)">([^<]+)</g)];
+    const sections = [...page.matchAll(/<h2 id="([^"]+)">/g)]
+      .map(([, id]) => id)
+      .filter((id) => id !== "contentsTitle")
+      .filter((id) => year >= 2022 || id !== "yearEndTitle");
+
+    expect(links.map(([, id]) => id)).toEqual(sections);
+    expect(links[0][2]).toBe("Überblick");
+  }
+});
+
 test("nur der aktuelle Haushalt ist als Entwurf gekennzeichnet", () => {
   for (const year of years) {
     expect(createYearPage(budget, year).includes("Das ist ein Entwurf")).toBe(
