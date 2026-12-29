@@ -39,8 +39,8 @@
     "id": "official-bm03",
     "seat": "H04",
     "personId": "person-peter-wack",
-    "shortLabel": "3. BM",
-    "office": "Dritter Bürgermeister",
+    "shortLabel": "BM",
+    "office": "Bürgermeister",
     "type": "mayor",
     "roles": [
       "Stadtratsmitglied",

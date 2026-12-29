@@ -28,6 +28,10 @@ async function open(
     ],
     "agendas/2025-03-27.json": agenda("2025-03-27", "Alter Punkt"),
     "agendas/2026-11-26.json": agenda("2026-11-26", "Neuer Punkt"),
+    "meeting-counts.json": {
+      "2026-11-26": { items: 12, resolutions: 10 },
+      "2025-03-27": { items: 1, resolutions: 0 }
+    },
     "past-meetings.json": [
       ...older,
       past("2025-02-27", "Stadtrat – Verabschiedung Haushalt"),
@@ -81,7 +85,15 @@ test.describe("Vergangene Sitzungen", () => {
         name: "Original ansehen: 17. Dezember 2026, Stadtrat"
       })
     ).toHaveAttribute("href", /2026-12-17$/);
-    await expect(items.nth(1)).toContainText("Tagesordnung eingepflegt");
+    await expect(items.nth(1)).toContainText(
+      "12 Punkte · 10 mit Beschlusstext"
+    );
+
+    // Ohne Beschlusstexte steht nur die Zahl der Punkte.
+    await tabs.nth(1).click();
+    await expect(items.nth(0).locator(".archive-available")).toHaveText(
+      "1 Punkt"
+    );
   });
 
   test("öffnet eine ältere Tagesordnung", async ({ page }) => {

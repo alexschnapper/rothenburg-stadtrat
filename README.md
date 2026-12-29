@@ -63,7 +63,7 @@ Mitgliederliste sagt nichts über den genauen Sitzplatz aus.
 
 ### Sitzungen
 
-- nächste Stadtratssitzung mit Countdown, täglich aus dem Kalender der Stadt
+- nächste Stadtratssitzung mit Countdown, zweimal pro Woche aus dem Kalender der Stadt
 - Tagesordnung mit Beschlussvorschlägen, Kosten und Sachverhalt zum Aufklappen
 - gefasste Beschlüsse und Abstimmungsergebnisse, soweit der Beschlusstext eingepflegt ist
 - Suche über alle eingepflegten Tagesordnungen und Beschlüsse, einzugrenzen nach Schlagwort, Fraktionsantrag, Ergebnis (Gegenstimmen, anders als vorgeschlagen), Gremium und Jahr
@@ -104,7 +104,7 @@ fehlt er noch; die Seite weist dann darauf hin.
 
 | Daten | Quelle | Aktualisierung |
 |-------|--------|----------------|
-| Sitzungstermine | Kalender-Abo der Stadt | automatisch, täglich |
+| Sitzungstermine | Kalender-Abo der Stadt | automatisch, montags und freitags |
 | Tagesordnung | Sitzungspaket (PDF) | von Hand, siehe [Tagesordnung](#tagesordnung) |
 | Beschlüsse und Ergebnisse | Beschlusstexte (PDF) | von Hand, siehe [Beschlüsse](#beschlüsse) |
 | Haushalt | Haushaltspläne der Stadt (PDF) | von Hand, siehe [Haushalt importieren](#haushalt-importieren) |
@@ -152,6 +152,7 @@ data/
 ├── agenda-tags.json        Schlagwörter der Tagesordnungspunkte, von Hand vergeben
 ├── faction-motions.json    Punkte mit Anträgen der Fraktionen, von Hand erfasst
 ├── project-links.json      Tagesordnungspunkte zu Vorhaben im Haushalt, von Hand geprüft
+├── meeting-counts.json     Zahl der Punkte und Beschlusstexte je Sitzung, erzeugt
 ├── past-meetings.json      Vergangene Sitzungen von Stadtrat und Ausschüssen aus dem Kalender der Stadt
 ├── budget.json             Haushaltszahlen, aus den Haushaltsplänen erzeugt
 ├── budget-history.json     Haushalte vor 2019 aus Sitzungsunterlagen, von Hand
@@ -210,8 +211,8 @@ Die Bereiche zwischen den Kommentaren „Kopf“ und „Fußzeile“ nicht von H
 ### Sitzungstermine
 
 Die Termine stammen aus dem öffentlichen Kalender-Abo der Stadt. GitHub Actions
-ruft ihn täglich und bei jedem Deployment ab und veröffentlicht daraus
-`data/meetings.json`. Die Datei liegt nicht im Repository, lokal fehlt der
+ruft es montags und freitags ab und veröffentlicht daraus `data/meetings.json`. Andere
+Veröffentlichungen übernehmen diese Datei, ohne die Stadt abzufragen. Die Datei liegt nicht im Repository, lokal fehlt der
 Terminbereich deshalb zunächst. Für eine Vorschau:
 
 ```bash
@@ -276,6 +277,9 @@ Prüfen, ob der Text ein anderes Jahr meint, zum Beispiel den Entwurf für das
 nächste. Ein leerer Eintrag `{}` heißt: geprüft, gehört zu keinem Vorhaben.
 `npm run validate:data` nennt fehlende Punkte. Danach `npm run generate:pages`
 ausführen, auch nach neuen Beschlüssen.
+
+Nach jedem Import von Tagesordnungen oder Beschlüssen `npm run generate:pages`
+ausführen. Das aktualisiert auch die Zahlen in der Liste der Sitzungen.
 
 **Vergangene Sitzungen nachtragen:** Der Import funktioniert genauso, die Adresse
 kann dabei entfallen. Jede Sitzung bekommt eine eigene Datei. Ein erneuter Import

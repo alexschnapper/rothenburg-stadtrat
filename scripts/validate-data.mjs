@@ -161,6 +161,25 @@ function validateAgendaTags(tags, agendas) {
 // Nennt der Titel einen Fraktionsantrag, darf der Eintrag nicht fehlen.
 const MOTION_TITLE = /Antr(ag|äge)\b.*Fraktion/;
 
+// Alle Seiten zeigen die Fraktionen in der Reihenfolge der Datei: größte
+// zuerst, bei gleich vielen Sitzen nach dem Alphabet.
+function validateFactionOrder(factions, councilMembers) {
+  const seats = (faction) =>
+    councilMembers.filter(({ factionId }) => factionId === faction.id).length;
+  const expected = [...factions].sort(
+    (first, second) =>
+      seats(second) - seats(first) ||
+      first.shortName.localeCompare(second.shortName, "de")
+  );
+
+  return expected.some((faction, index) => faction !== factions[index])
+    ? [
+        "factions.json: Reihenfolge nach Sitzen erwartet: " +
+          expected.map(({ id }) => id).join(", ")
+      ]
+    : [];
+}
+
 function validateFactionMotions(motions, agendas, factions) {
   const errors = [];
   const factionIds = factions.map(({ id }) => id);
@@ -785,6 +804,8 @@ export function validateData(data) {
   const visibleFactionIds = new Set(
     (data.room.factionAreas ?? []).map(({ factionId }) => factionId)
   );
+
+  errors.push(...validateFactionOrder(data.factions, data.councilMembers));
 
   for (const faction of data.factions) {
     const members = data.councilMembers.filter(

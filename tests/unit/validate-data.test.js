@@ -180,6 +180,11 @@ describe("Datenprüfung", () => {
       "ist mehrfach zugeordnet"
     ],
     [
+      "falsche Reihenfolge der Fraktionen",
+      (data) => { data.factions.reverse(); },
+      "Reihenfolge nach Sitzen erwartet: csu, spd, frv, gruene, ur"
+    ],
+    [
       "doppelte Sortierung innerhalb einer Fraktion",
       (data) => { data.councilMembers[1].sortOrder = 1; },
       "sortOrder 1 ist mehrfach vergeben"
