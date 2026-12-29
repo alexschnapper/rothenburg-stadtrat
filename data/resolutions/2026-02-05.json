@@ -1,0 +1,34 @@
+{
+  "1": [
+    {
+      "text": [
+        "Die Niederschrift der Sitzung des öffentlichen Teils vom 22.01.2026 wird genehmigt."
+      ],
+      "result": [
+        "Einstimmig"
+      ]
+    }
+  ],
+  "2": [
+    {
+      "text": [
+        "1. Den Einzelanträgen der Ziffern 1-46 der Vorlage wird wie folgt zugestimmt:",
+        "2. Den sonstigen Zuschüssen, Beiträgen und Verrechnungen in den blauen Seiten (Ziffer 47 der Vorlage) wird zugestimmt."
+      ],
+      "result": [
+        "zu 1.: siehe einzelne Diskussionspunkte",
+        "zu 2.: einstimmig"
+      ]
+    }
+  ],
+  "2.1": [
+    {
+      "text": [
+        "In den Stellenplan 2026 werden die in der Verwaltungsvorlage unter Nummer 1 bis 6 genannten Änderungen aufgenommen."
+      ],
+      "result": [
+        "Einstimmig"
+      ]
+    }
+  ]
+}

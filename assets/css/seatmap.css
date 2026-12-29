@@ -1002,6 +1002,26 @@ dl div[hidden] {
   border-left: 4px solid var(--wood);
 }
 
+.agenda-resolution {
+  padding: 10px 14px;
+  background: #fff;
+  border: 2px solid var(--ink);
+  border-radius: 10px;
+}
+
+.agenda .agenda-vote {
+  font-weight: 750;
+}
+
+.agenda .agenda-result,
+.agenda .agenda-result-missing {
+  margin: 0 0 12px calc(2.4em + 8px);
+}
+
+.agenda-result-missing {
+  color: var(--muted);
+}
+
 .agenda .agenda-source {
   margin-left: 2.9rem;
   padding-bottom: 14px;
@@ -1813,6 +1833,11 @@ code {
   }
 
   .agenda-tags {
+    margin-left: calc(2em + 8px);
+  }
+
+  .agenda .agenda-result,
+  .agenda .agenda-result-missing {
     margin-left: calc(2em + 8px);
   }
 

@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "text": [
+        "Die Niederschrift der Sitzung des öffentlichen Teils vom 29.09.2016 wird genehmigt."
+      ],
+      "result": [
+        "Einstimmig"
+      ]
+    }
+  ],
+  "3.1": [
+    {
+      "text": [
+        "Der Auftrag für die Begrünung des Lärmschutzwalls an der Ansbacher Straße wird an die Fa. Schneider, Rothenburg ob der Tauber, erteilt. Auftragsgrundlage ist das Angebot vom 06.10.2016; die Auftragssumme beträgt 43.426,67 €."
+      ],
+      "result": [
+        "Einstimmig"
+      ]
+    }
+  ],
+  "3.2": [
+    {
+      "text": [
+        "Der Auftrag für die Sanierung der Straßenbeleuchtung in der „Bleiche“ wird an die Stadtwerke Rothenburg ob der Tauber GmbH erteilt. Auftragsgrundlage ist das Angebot vom 06.10.2016; die Auftragssumme beträgt 67.485,10 €."
+      ],
+      "result": [
+        "Einstimmig"
+      ]
+    }
+  ]
+}

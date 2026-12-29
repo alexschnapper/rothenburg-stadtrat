@@ -11,6 +11,8 @@ Die Versionsnummern folgen [Semantic Versioning](https://semver.org/lang/de/).
 
 - 43 Tagesordnungen aus 2014 und 2015: 28 vom Stadtrat, 15 von Ausschüssen, mit Schlagwörtern und Fraktionsanträgen
 - 43 Tagesordnungen aus 2025 und 2026: 22 vom Stadtrat, 21 von Ausschüssen; alle Stadtratssitzungen seit Januar 2025 sind damit eingepflegt
+- 15 Tagesordnungen aus 2016: zwölf vom Stadtrat, drei von Ausschüssen
+- gefasste Beschlüsse und Abstimmungsergebnisse zu 204 Tagesordnungspunkten aus 63 Sitzungen, neben dem Vorschlag der Verwaltung; fehlt ein Ergebnis, steht das dabei
 - vergangene Sitzungen lassen sich mit einem Klick nach einem oder mehreren Gremien filtern; „Alle Gremien“ setzt die Auswahl zurück
 
 ### Changed
@@ -21,6 +23,7 @@ Die Versionsnummern folgen [Semantic Versioning](https://semver.org/lang/de/).
 ### Fixed
 
 - Listenpunkte in Sachverhalt, Kosten und Beschluss stehen in allen Tagesordnungen einzeln untereinander statt in einem Absatz
+- Eintrittspreise für den Rathausturm (29.10.2026) stehen einzeln untereinander
 - eingescannte Anlagen ohne Kopfzeile landen nicht mehr im Text; Punkt 5.1 vom 19.12.2013 sowie zwei Punkte vom 26.01.2012 und 25.04.2013 sind bereinigt
 - leere Vordrucke erscheinen als kurzer Hinweis statt als lange Punktreihen
 

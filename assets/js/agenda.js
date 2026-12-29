@@ -136,7 +136,66 @@ function createAgendaTags(tags, motions) {
   return list;
 }
 
-function createAgendaItem(item, tags = [], motions = []) {
+const comparableText = (paragraphs) =>
+  paragraphs.join("").toLowerCase().replace(/[^\p{L}\d]/gu, "");
+
+/*
+ * Gefasster Beschluss mit Ergebnis, im Wortlaut des Originals. Steht darin
+ * dasselbe wie im Vorschlag, genügt ein Hinweis statt des doppelten Textes.
+ */
+function createResolution(votes, decision) {
+  const part = createAgendaPart(
+    uiText("agenda.resolutionLabel", "Beschluss und Abstimmung"),
+    [],
+    "agenda-resolution"
+  );
+  const text = votes.flatMap((vote) => vote.text);
+  const isUnchanged =
+    text.length > 0 && comparableText(text) === comparableText(decision);
+
+  if (isUnchanged) {
+    part.append(
+      agendaElement(
+        "p",
+        "",
+        uiText(
+          "agenda.resolutionUnchanged",
+          "Abgestimmt wurde über den unveränderten Vorschlag der Verwaltung."
+        )
+      )
+    );
+  }
+
+  for (const vote of votes) {
+    part.append(
+      ...(isUnchanged && votes.length === 1 ? [] : vote.text).map((paragraph) =>
+        agendaElement("p", "", paragraph)
+      ),
+      agendaElement(
+        "p",
+        "agenda-vote",
+        `${uiText("agenda.voteLabel", "Ergebnis:")} ` +
+        (vote.result.join(" · ") ||
+          uiText("agenda.voteMissing", "im Original nicht angegeben"))
+      )
+    );
+  }
+
+  return part;
+}
+
+// Kurzfassung für die Liste, solange der Punkt zugeklappt ist.
+function voteSummary(votes) {
+  return votes.length > 1
+    ? uiText("agenda.votesMany", "{count} Abstimmungen")
+        .replace("{count}", String(votes.length))
+    : votes[0].result[0] ?? "";
+}
+
+function createAgendaItem(
+  item,
+  { tags = [], motions = [], votes = [], isPast = false } = {}
+) {
   const element = agendaElement("li", "agenda-item");
 
   element.id = agendaItemId(item);
@@ -147,7 +206,7 @@ function createAgendaItem(item, tags = [], motions = []) {
 
   const hasTags = tags.length + motions.length > 0;
 
-  if (!item.proposal) {
+  if (!item.proposal && votes.length === 0) {
     element.append(createAgendaTitle(item));
 
     if (hasTags) {
@@ -157,7 +216,13 @@ function createAgendaItem(item, tags = [], motions = []) {
     return element;
   }
 
-  const { kind, department, background, costs, decision } = item.proposal;
+  const {
+    kind,
+    department,
+    background = [],
+    costs = [],
+    decision = []
+  } = item.proposal ?? {};
   const details = agendaElement("details");
   const summary = agendaElement("summary");
   const parts = [
@@ -167,18 +232,57 @@ function createAgendaItem(item, tags = [], motions = []) {
   ];
 
   summary.append(createAgendaTitle(item));
+  details.append(summary);
+
+  if (votes.length > 0) {
+    details.append(createResolution(votes, decision));
+  } else if (isPast && decision.length > 0) {
+    details.append(
+      agendaElement(
+        "p",
+        "agenda-result-missing",
+        uiText(
+          "agenda.resolutionMissing",
+          "Das Ergebnis der Abstimmung ist hier noch nicht eingepflegt."
+        )
+      )
+    );
+  }
+
   details.append(
-    summary,
     ...parts
       .filter(([, paragraphs]) => paragraphs.length > 0)
-      .map((part) => createAgendaPart(...part)),
-    agendaElement(
-      "p",
-      "agenda-source",
-      [`${kind} ${item.reference}`, department].filter(Boolean).join(" · ")
-    )
+      .map((part) => createAgendaPart(...part))
   );
+
+  if (item.proposal) {
+    details.append(
+      agendaElement(
+        "p",
+        "agenda-source",
+        [`${kind} ${item.reference}`, department].filter(Boolean).join(" · ")
+      )
+    );
+  }
+
   element.append(details);
+
+  const result = votes.length > 0 ? voteSummary(votes) : "";
+
+  if (result) {
+    const short = agendaElement(
+      "p",
+      "agenda-result",
+      `${uiText("agenda.voteLabel", "Ergebnis:")} ${result}`
+    );
+
+    // Aufgeklappt steht das Ergebnis schon beim Beschluss. Eine CSS-Regel mit
+    // "details[open] ~" wertet Safari beim Aufklappen nicht neu aus.
+    details.addEventListener("toggle", () => {
+      short.hidden = details.open;
+    });
+    element.append(short);
+  }
 
   if (hasTags) {
     element.append(createAgendaTags(tags, motions));
@@ -187,7 +291,7 @@ function createAgendaItem(item, tags = [], motions = []) {
   return element;
 }
 
-function agendaTexts(state, date, committee) {
+function agendaTexts(state, date, committee, hasResolutions) {
   const withDate = (text) => text.replace("{date}", date);
   const isCommittee = committee !== "council";
   const isPast = state === "last" || state === "past";
@@ -209,7 +313,12 @@ function agendaTexts(state, date, committee) {
     link:
       links[state] ??
       withDate(uiText("agenda.datedLink", "Tagesordnung vom {date} lesen")),
-    notice: isCommittee
+    notice: hasResolutions
+      ? uiText(
+          "agenda.resolutionNotice",
+          "Die Beschlussvorschläge stammen von der Verwaltung. Beschluss und Ergebnis stehen dabei, soweit der Beschlusstext der Stadt eingepflegt ist."
+        )
+      : isCommittee
       ? uiText(
           "agenda.committeeNotice",
           "Die Beschlussvorschläge stammen von der Verwaltung. Wie der Ausschuss entschieden hat oder entscheidet, steht hier nicht."
@@ -226,13 +335,19 @@ function agendaTexts(state, date, committee) {
   };
 }
 
-function updateAgendaState(agenda, calendar, now = new Date()) {
+function updateAgendaState(
+  agenda,
+  calendar,
+  hasResolutions = false,
+  now = new Date()
+) {
   const state = agendaState(agenda, calendar, now);
   const date = agenda.meeting.date.split("-").reverse().join(".");
   const { title, link, notice } = agendaTexts(
     state,
     date,
-    agenda.meeting.committee
+    agenda.meeting.committee,
+    hasResolutions
   );
 
   document
@@ -270,7 +385,7 @@ function showAgendaTarget() {
 function setupAgenda(
   agenda,
   calendar,
-  { tags = {}, motions = {}, factions = [] } = {}
+  { tags = {}, motions = {}, factions = [], resolutions = {} } = {}
 ) {
   factionNames = Object.fromEntries(
     factions.map(({ id, shortName }) => [id, shortName])
@@ -282,6 +397,7 @@ function setupAgenda(
 
   // Mittags in UTC liegt in Rothenburg immer derselbe Kalendertag.
   const date = new Date(`${agenda.meeting.date}T12:00:00Z`);
+  const isPast = meetingDayNumber(date) < meetingDayNumber(new Date());
   const exported = new Date(`${agenda.exportedAt}T12:00:00Z`);
 
   setMeetingText(
@@ -297,7 +413,12 @@ function setupAgenda(
     .getElementById("agendaList")
     .replaceChildren(
       ...agenda.items.map((item) =>
-        createAgendaItem(item, tags[item.number], motions[item.number])
+        createAgendaItem(item, {
+          tags: tags[item.number],
+          motions: motions[item.number],
+          votes: resolutions[item.number],
+          isPast
+        })
       )
     );
   setMeetingText(
@@ -314,7 +435,8 @@ function setupAgenda(
   );
   setMeetingLink("agendaSource", agenda.sourceUrl);
 
-  const update = () => updateAgendaState(agenda, calendar);
+  const update = () =>
+    updateAgendaState(agenda, calendar, Object.keys(resolutions).length > 0);
 
   update();
   document.getElementById("agenda").hidden = false;

@@ -1,0 +1,408 @@
+{
+  "meeting": {
+    "committee": "council",
+    "date": "2016-03-17",
+    "time": "19:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2016-03-10",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 18.02.16",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 25.02.16",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "3",
+      "title": "Haushaltsverabschiedung 2016",
+      "reference": "VL-60/2016",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Die Haushaltsplanentwürfe samt Anlagen der Stadt Rothenburg ob der Tauber, der Hospitalstiftung z.Hl. Geist und der weiteren von der Stadt verwalteten rechtsfähigen Stiftungen für das Jahr 2016 wurden in den Sitzungen am 28.01. und 18.02.2016 vom Stadtrat beraten. Die erste und zweite Fortschreibung sowie Änderungen, die sich im Rahmen der Beratungen ergeben haben bzw. beschlossen wurden, sind in den nunmehr zu beschließenden endgültigen Haushaltsplan nebst Anlagen eingearbeitet. Ebenfalls eingearbeitet ist die Korrektur der Ansätze, die dem Stadtrat am 25.02.2016 vorgelegt (vgl. MI-9/2016) bzw. beschlossen wurde (vgl. VL-26/2016)",
+          "Nachfolgend die Haushaltssatzungen der Stadt Rothenburg ob der Tauber, der Hospitalstiftung z.Hl. Geist und der weiteren rechtsfähigen Stiftungen für das Haushaltsjahr 2016:",
+          "1. Haushaltssatzung der Stadt Rothenburg ob der Tauber",
+          "Der Stadtrat erlässt folgende Haushaltssatzung der Stadt Rothenburg ob der Tauber unter Zustimmung zu den Haushaltsvollzugsvorschriften für das Haushaltsjahr 2016:",
+          "Haushaltssatzung der Stadt Rothenburg ob der Tauber (Landkreis Ansbach) für das Haushaltsjahr 2016",
+          "Auf Grund der Art. 63 ff. der Gemeindeordnung für den Freistaat Bayern (GO) erlässt die Stadt Rothenburg ob der Tauber folgende Haushaltssatzung:",
+          "§ 1",
+          "Der als Anlage beigefügte Haushaltsplan für das Haushaltsjahr 2016 wird hiermit festgesetzt; er schließt",
+          "im Verwaltungshaushalt in den Einnahmen und Ausgaben mit 33.028.320 EUR",
+          "und im Vermögenshaushalt in den Einnahmen und Ausgaben mit 10.310.562 EUR",
+          "ab.",
+          "§ 2",
+          "Der Gesamtbetrag der Kreditaufnahme für Investitionen und Investitionsförderungsmaßnahmen wird auf 2.884.886 EUR festgesetzt.",
+          "§ 3",
+          "Verpflichtungsermächtigungen im Vermögenshaushalt werden nicht festgesetzt.",
+          "§ 4",
+          "Die Steuersätze (Hebesätze) für nachstehende Gemeindesteuern werden wie folgt festgesetzt:",
+          "1. Grundsteuern",
+          "a) für die land- und forstwirtschaftlichen Betriebe (A) 340 v.H.",
+          "b) für die übrigen Grundstücke (B) 350 v.H.",
+          "2. Gewerbesteuer 380 v.H.",
+          "§ 5",
+          "Der Höchstbetrag der Kassenkredite zur rechtzeitigen Leistung von Ausgaben nach dem Haushaltsplan wird auf 750.000 EUR festgesetzt.",
+          "§ 6",
+          "Diese Haushaltssatzung tritt am 01. Januar 2016 in Kraft.",
+          "Rothenburg ob der Tauber,",
+          "Stadt Rothenburg ob der Tauber",
+          "Hartl",
+          "Oberbürgermeister",
+          "2. Finanzplan der Stadt Rothenburg ob der Tauber (Art. 70 GO, § 24 KommHV)",
+          "Der Finanzplan der Stadt Rothenburg ob der Tauber und der diesem zu Grunde liegende Investitionsplan für die Jahre 2015 bis 2019 werden mit folgenden Abschlusssummen genehmigt:",
+          "2015 14.982.804 EUR",
+          "2016 10.310.562 EUR",
+          "2017 12.266.139 EUR",
+          "2018 7.472.494 EUR",
+          "2019 5.003.677 EUR.",
+          "3. Haushaltssatzung der Hospitalstiftung z.Hl. Geist Rothenburg ob der Tauber und der weiteren von der Stadt verwalteten rechtsfähigen Stiftungen:",
+          "Haushaltssatzung für die von der Stadt Rothenburg ob der Tauber verwalteten rechtsfähigen Stiftungen für das Haushaltsjahr 2016",
+          "Auf Grund des Art. 20 Abs. 3 des Bayer. Stiftungsgesetzes (BayStG) in Verbindung mit Art. 63 ff. der Bayer. Gemeindeordnung (GO) erlässt die Stadt Rothenburg ob der Tauber folgende Haushaltssatzung:",
+          "§ 1",
+          "Die als Anlage beigefügten Haushaltspläne für das Haushaltsjahr 2016 werden hiermit festgesetzt; sie schließen",
+          "in den Einnahmen und Ausgaben",
+          "im Verwaltungshaushalt für die",
+          "Hospitalstiftung zum Hl. Geist 553.737 EUR Allgemeine Unterrichtsstiftung 450 EUR Allgemeine Wohlfahrtsstiftung 600 EUR Dorndorff- und von Winterbachstiftung 4.000 EUR",
+          "und im Vermögenshaushalt für die",
+          "Hospitalstiftung zum Hl. Geist 1.940.650 EUR Allgemeine Unterrichtsstiftung 150 EUR Allgemeine Wohlfahrtsstiftung 200 EUR Dorndorff- und von Winterbachstiftung 1.100 EUR.",
+          "§ 2",
+          "Der Gesamtbetrag der Kreditaufnahme für Investitionen und Investitionsförderungsmaßnahmen für die Hospitalstiftung z.Hl. Geist wird auf 1.100.000 EUR festgesetzt. Weitere Kreditaufnahmen sind nicht vorgesehen.",
+          "§ 3",
+          "Verpflichtungsermächtigungen im Vermögenshaushalt der Stiftungen werden nicht festgesetzt.",
+          "§ 4",
+          "Der Höchstbetrag der Kassenkredite zur rechtzeigen Leistung von Ausgaben nach dem Haushaltsplan der Hospitalstiftung zum Hl. Geist wird auf 75.000 EUR festgesetzt.",
+          "§ 5",
+          "Für den Vollzug der Haushaltspläne der Stiftungen gelten die Geschäftsordnung des Stadtrates und die Vollzugsvorschriften zum Haushalt der Stadt Rothenburg ob der Tauber sinngemäß.",
+          "§ 6",
+          "Diese Haushaltssatzung tritt am 01. Januar 2016 in Kraft.",
+          "Rothenburg ob der Tauber,",
+          "Stadt Rothenburg ob der Tauber",
+          "Hartl",
+          "Oberbürgermeister",
+          "4. Finanzplan der Hospitalstiftung zum Hl. Geist Rothenburg ob der Tauber (Art. 70 GO, § 24 KommHV)",
+          "Der Finanzplan der Hospitalstiftung und der diesem zu Grunde liegende Investitionsplan für die Jahre 2015 bis 2019 werden mit folgenden Abschlusssummen genehmigt:",
+          "2015 3.010.000 EUR",
+          "2016 1.940.650 EUR",
+          "2017 1.600.532 EUR",
+          "2018 212.626 EUR",
+          "2019 214.887 EUR."
+        ],
+        "costs": [
+          "Entfällt."
+        ],
+        "decision": [
+          "Zu 1: Der Stadtrat stimmt der Haushaltssatzung, dem Haushaltsplan und den Haushaltsvollzugsvorschriften der Stadt Rothenburg ob der Tauber für das Haushaltsjahr 2016 zu.",
+          "Zu 2: Der Stadtrat stimmt dem Finanz- und Investitionsplan der Stadt Rothenburg ob der Tauber für die Finanzplanungsjahre 2015 bis 2019 zu.",
+          "Zu 3: Der Stadtrat stimmt der Haushaltssatzung und den Haushaltsplänen für die Hospitalstiftung zum Hl. Geist Rothenburg ob der Tauber und der übrigen von der Stadt Rothenburg ob der Tauber verwalteten rechtsfähigen Stiftungen für das Haushaltsjahr 2016 zu.",
+          "Zu 4: Der Stadtrat stimmt dem Finanz- und Investitionsplan der Hospitalstiftung zum Hl. Geist Rothenburg ob der Tauber für die Finanzplanungsjahre 2015 bis 2019 zu."
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Bauleitplanung der Stadt Rothenburg ob der Tauber; Änderung des Flächennutzungsplans Tektur 11 - Sondergebiet Bodelschwinghstraße: Feststellungsbeschluss Aufstellung des Bebauungsplans XXIV - Sondergebiet Bodelschwinghstraße: Satzungsbeschluss",
+      "reference": "VL-84/2016",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Für die Bauleitplanverfahren wurden im Zeitraum vom 09.02.2016 bis zum 10.03.2016 die Beteiligung der betroffenen Behörden und sonstigen Träger öffentlicher Belange, sowie die öffentliche Auslegung durchgeführt. Es wurden keine wesentlichen neuen Einwendungen, Anregungen oder Hinweise vorgebracht. Lediglich einige redaktionelle Änderungen wurden in die Entwürfe eingearbeitet. Die detaillierten Ergebnisse der Beteiligungen können zusammen mit den Vorschlägen des Stadtbauamtes, wie diese im Rahmen der Abwägung behandelt werde können, der beiliegenden Verwaltungsvorlage „Abwägung Stellungnahmen TöB und Öffentlichkeit“ vom 10.03.2016 entnommen werden.",
+          "Hinsichtlich der in der Sitzung am 26.11.2015 (VL 371/2015) getroffenen Abwägungsentscheidungen haben sich keine entscheidenden Gesichtspunkte geändert. Deswegen wird inhaltlich an den Ergebnissen festgehalten. Die damalige Abwägungstabelle (Verwaltungsvorlage vom 18.11.2015) ist auch Bestandteil dieser Abwägung. Die sich daraus ergebenden Änderungen wurden bereits in die Planentwürfe vom 07.01.2016 eingearbeitet.",
+          "Zu klären ist noch die zulässige Höhe des geplanten Werbepylons. Derzeit sind im Entwurf des Bebauungsplans 11 m vorgesehen, geplant ist eine Ausführung mit 10,20 m. Der Pylon ist als Sammelwerbeanlage für sämtliche Nutzungen im Sondergebiet (Edeka, Aldi, Bäckerei evtl. Lotto) konzipiert, sodass eine große Höhe gerechtfertigt wäre. Allerdings ist auch zu beachten, dass die Gebäude selbst eine Höhe von maximal 8 m aufweisen dürfen. Nachdem das Baufeld mittlerweile weitgehend geräumt ist, soll zeitnah ein entsprechendes Gerüst aufgestellt werden, sodass in der Sitzung die Entscheidung getroffen werden kann. Ein vergleichbares Beispiel findet sich im Sondergebiet Nord. Die dortige Sammelwerbeanlage hat eine Höhe von 9,20 m, die Gebäude an der höchsten Stelle 8,14 m (Rewe) bzw. 8,50 m (Norma). Dafür ist der Pylon in der Bodelschwinghstraße wesentlich schmäler geplant.",
+          "Somit kann jetzt die Änderung des Flächennutzungsplans Tektur 11 – Sondergebiet Bodelschwinghstraße in der Fassung vom 14.03.2016 festgestellt und beschlossen werden. Außerdem kann der im Parallelverfahren aufgestellte Bebauungsplan XXIV – Sondergebiet Bodelschwinghstraße mit Begründung auf Grundlage der Entwürfe vom 14.03.2016 als Satzung beschlossen werden. Im Anschluss muss die Änderung des Flächennutzungsplans der Regierung von Mittelfranken zur Genehmigung vorgelegt werden. Sodann können beide Bauleitpläne durch ortsübliche Bekanntmachung der Genehmigung des Flächennutzungsplans bzw. dieses Satzungsbeschlusses für den Bebauungsplan in Kraft gesetzt werden."
+        ],
+        "costs": [],
+        "decision": [
+          "1. Die im Rahmen der öffentlichen Auslegung und der Beteiligung der betroffenen Behörden und sonstigen Träger öffentlicher Belange eingegangene Einwendungen, Bedenken, Anregungen und sonstigen Stellungnahmen werden im Sinne der Abwägungsvorschläge des Stadtbauamtes (siehe beiliegende Aufstellungen „Abwägung Stellungnahmen TöB und Öffentlichkeit vom 10.03.2016, sowie inhaltlich auch vom 18.11.2015) gewertet und dementsprechend berücksichtigt oder unberücksichtigt gelassen. Der Stadtrat kommt unter Berücksichtigung aller planungsrelevanten Umstände somit zu dem Ergebnis, dass die bei den öffentlichen Auslegungen und den Beteiligungen der Behörden und sonstigen Träger öffentlicher Belange eingegangenen Einwendungen, Bedenken, Anregungen und sonstigen Stellungnahmen hinreichend gewürdigt, sowie gegenseitig und untereinander gerecht abgewogen sind. Die schutzwürdigen Interessen der Betroffenen wurden in einen gerechten Ausgleich und in ein ausgewogenes Verhältnis zu den Allgemeininteressen gebracht.",
+          "2. Die Änderung des „Flächennutzungsplans Tektur 11 – Sondergebiet Bodelschwinghstraße“ wird mit Begründung unter Berücksichtigung des Abwägungsergebnisses (siehe Punkt 1) jeweils in der Planfassung vom 10.03.2016 festgestellt und beschlossen. Sie ist der Regierung von Mittelfranken zur Genehmigung nach § 6 BauGB vorzulegen.",
+          "3. Die „Aufstellung des Bebauungsplans XXIV – Sondergebiet Bodelschwinghstraße“ wird mit Begründung unter Berücksichtigung des Abwägungsergebnisses (siehe Punkt 1) in der Planfassung vom 10.03.2016 gemäß § 10 Abs. 1 BauGB als Satzung beschlossen. Er ist (nach Genehmigung der Flächennutzungsplanänderung) durch den Oberbürgermeister auszufertigen und zusammen mit der Flächennutzungsplanänderung in Kraft zu setzen."
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "title": "Sanierung Altstadtstraßen - Festlegung eines Ausbaustandards",
+      "reference": "VL-44/2016",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Ein Großteil der Straßen in der Altstadt sind sanierungsbedürftig. Aufgrund der Heterogenität der bestehenden Oberflächen bezüglich der vorhandenen Materialien kann sich bei der Planung von Sanierungen nicht einfach an dem Bestand orientiert werden. Um weitere Planungen, sowohl aus technischer als auch finanzieller Sicht, zu vereinfachen ist die Erstellung eines Ausbaukonzeptes hilfreich. In diesem Konzept sind die Straßen in verschiedene Klassen einzuteilen und die zukünftig zu verwendenden Materialien festzulegen.",
+          "Das Landesamt für Denkmalpflege, der Stadtheimatpfleger und der Verein Alt-Rothenburg e. V. wurden über die Absicht ein Ausbaukonzept zu erstellen informiert und um Stellungnahme gebeten.",
+          "Das Landesamt für Denkmalpflege weist ausdrücklich auf die Bedeutung der Straßengestaltung, insbesondere auf die noch in erheblichem Umfang vorhandenen alten Muschelkalkbeläge, für die Gesamtwirkung der historischen Altstadt hin. Vom Konzept her sollten die historischen Muschelkalkpflasterungen erhalten werden. Gegen eine Verwendung von Betonpflaster an untergeordneteren Stellen bestehen keine grundsätzlichen Bedenken. Im Hinblick auf die Barrierefreiheit wäre es ratsam ein Gesamtkonzept anzulegen, um die Eingriffe im Bereich der historischen Pflasterflächen zu minimieren und technisch wie denkmalpflegerisch überzeugende Lösungen für die Realisierung barrierearmer Bereiche zu liefern.",
+          "Von Seiten des Vereins Alt-Rothenburg e. V. wird darauf hingewiesen, dass vorhandenes Material bei Reparaturen oder sonstigen Maßnahmen soweit irgend möglich wiederverwendet werden sollte. Zusätzlich benötigtes Material sollte möglichst aus heimischer Produktion stammen. Aus denkmalpflegerischer Sicht käme nur Granit, Muschelkalk oder Basalt in Betracht, lediglich beim Ausbau der bisher asphaltierten Straßen sei Betonpflaster als kostengünstigere Alternative denkbar. Insgesamt begrüßt der Verein Alt-Rothenburg e. V. eine Reduzierung der bisher asphaltieren Bereiche durch Pflasterungen und weist darauf hin, dass nicht nur die Materialwahl, sondern auch die Oberfläche des Materials und das Fugenbild beachtet werden sollte. Gerade die Verwendung von geschnittenen Steinen mit engem Fugenbild kann deplatziert oder sogar störend wirken und sollte deshalb mit Augenmaß und eher kritisch betrachtet werden.",
+          "Von der Verwaltung wird vorgeschlagen, das bei Straßensanierungen grundsätzlich das vorhandene Material wiederverwendet werden soll. Wo dies nicht möglich ist, sind in den Straßen von besonderer öffentlicher Bedeutung Naturpflastersteine zu verwenden. Bei nachrangigen Straßen kann auch Betonpflaster verwendet werden."
+        ],
+        "costs": [],
+        "decision": [
+          "Dem Vorschlag der Verwaltung gemäß beiliegendem Plan vom 12.02.2016 wird grundsätzlich zugestimmt"
+        ]
+      }
+    },
+    {
+      "number": "6",
+      "title": "Sanierung der Straßen in der Altstadt, Erhebung von Straßenausbaubeiträgen unter Berücksichtigung der fiktiven Kosten bei Verwendung von Betonpflaster",
+      "reference": "VL-48/2016",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Zum 01. März 2015 trat die neue Satzung über die Erhebung von Beiträgen zur Deckung des Aufwandes für die Herstellung, Anschaffung, Verbesserung oder Erneuerung von Straßen, Wegen, Plätzen, Parkplätzen, Grünanlagen und Kinderspielplätzen (Ausbaubeitragssatzung – ABS) in Kraft. Hierdurch haben sich die Anteilssätze der Beitragspflichtigen erhöht. Die ersten nach der neuen Ausbaubeitragssatzung abzurechnenden Straßen in der Altstadt sind die Paradeisgasse und die Burggasse.",
+          "Grundsätzlich hat die Stadt Rothenburg ob der Tauber einen weiten Gestaltungsspielraum, wie aufwändig die Straßen in Ausführung und Materialwahl ausgebaut werden. So sind auch die Kosten eines aufwändigeren Ausbaus aus Denkmalschutzgründen grundsätzlich beitragsfähig. Die Straßenoberflächen der Straßen in der Altstadt sind sehr uneinheitlich, so ist sowohl Granit, Muschelkalk, Basalt, als auch Asphalt und seit kurzem auch Betonpflaster vorhanden.",
+          "Kostentreiber bei einer Sanierung sind vor allem die Material- und Verlegekosten von neuen Naturpflastersteinen. So belaufen sich die Kosten für neues Granitpflaster auf ca. 154,00 €/m² (Material und Pflasterung). Dagegen ist Betonpflaster bereits für ca. 70,00 €/m² (Material und Pflasterung) zu erhalten. Im direkten Bürgerkontakt bei der Erhebung von Vorauszahlungen auf den Straßenausbaubeitrag für die Paradeisgasse, beanstandeten die Anlieger den Ausbau ihrer, vor allem durch Wohnnutzung geprägten Straße, mit kostenintensivem Granitpflaster. Da bereits im Einzelfall in der Altstadt Betonpflaster zum Einsatz kam, ist es für die Anlieger nicht nachvollziehbar, warum z. B. in der Paradeisgasse ebenfalls kein Betonpflaster verwendet wurde.",
+          "Auch wenn ein aufwändigerer Ausbau grundsätzlich beitragsfähig ist, muss besonders abseits der Hauptachsen überlegt werden, ob eine Abrechnung nach den vorgegebenen Anteilssätzen noch dem Vorteilsgedanken des Kommunalabgabengesetzes entspricht. Im anliegenden Plan wurden die Straßen in der Altstadt bezüglich des bisher vorhandenen Materials und Zustands markiert. Die Stadt Rothenburg ob der Tauber hat in besonderen Fällen die Möglichkeit die Straßenoberfläche anstatt nach den tatsächlichen Kosten eines neuen Granitpflasters nach den fiktiven Kosten eines Betonpflasters abzurechnen oder die beitragsfähigen Kosten um einen Teil des Differenzbetrages zu reduzieren.",
+          "Aus haushaltsrechtlicher Sicht empfiehlt der Stadtkämmerer weiterhin nach den tatsächlich angefallenen Kosten Beiträge zu erheben.",
+          "Die Verwaltung schlägt vor, dass bei Ausbaumaßnahmen in der Altstadt, die nach der Ausbaubeitragssatzung vom 26.02.2015 abgerechnet werden, dann nach tatsächlichen Kosten abgerechnet wird, wenn Betonpflaster verwendet wird. Werden bei Baumaßnahmen Naturpflastersteine verwendet, hat eine Vergleichsberechnung zu erfolgen, in welcher die tatsächlich angefallenen Kosten den fiktiven Kosten einer Pflasterung mit Betonpflaster gegenübergestellt werden. Als beitragsfähige Kosten sind dann maximal die Kosten anzusetzen, die bei einer Pflasterung mit Betonpflaster entstanden wären.",
+          "Die Stadt Rothenburg ob der Tauber würde durch diese Billigkeitsmaßnahme auf einen Teil der Straßenausbaubeiträge verzichten. Die genaue Höhe der Einnahmeausfälle lässt sich derzeit lediglich schätzen. Da davon auszugehen ist, dass die bisher asphaltierten Straßen zukünftig i. d. R. nicht mit Natursteinen, sondern mit Betonsteinen gepflastert werden, sind bei der Abrechnung dieser Baumaßnahmen keine Einnahmeausfälle zu erwarten. Einnahmeausfälle sind in den bisher mit Natursteinen gepflasterten Altstadtstraßen zu erwarten, wenn das Material nicht wieder verwendet werden kann. Dies ist vor allem bei Muschelkalk- oder Basaltpflaster der Fall. Aufgrund der geschätzten Flächenanteile dieses Materials ist davonauszugehen, dass nach einer vollständigen Sanierung der Altstadt insgesamt auf Straßenausbaubeiträgen in Höhe von ca. 900.000 € verzichtet würde. Diese Einnahmeausfälle erstrecken sich über die gesamte Zeitdauer bis sämtliche Straßen in der Altstadt saniert sind."
+        ],
+        "costs": [
+          "Verzicht auf Einnahmen an Straßenausbaubeiträgen in Höhe von insgesamt ca. 900.000 € verteilt auf die nächsten 20 Jahre."
+        ],
+        "decision": [
+          "Die Verwaltung wird angewiesen, bei der Erhebung von Straßenausbaubeiträgen auf der Grundlage der Ausbaubeitragssatzung vom 26.02.2015 für Ausbaumaßnahmen in der Altstadt eine Vergleichsberechnung zwischen den tatsächlich entstandenen Kosten und den fiktiven Kosten für eine Pflasterung mit altstadtgerechten Betonpflastersteinen vorzunehmen. Die Festsetzung der zu erhebenden Straßenausbaubeiträge erfolgt grundsätzlich nur bis zur Höhe einer fiktiven Pflasterung mit altstadtgerechten Betonpflastersteine."
+        ]
+      }
+    },
+    {
+      "number": "7",
+      "title": "Neubau einer Mehrzweckhalle, Friedrich-Hörner-Weg 11, Rothenburg ob der Tauber; Aufwertung der Außenanlagen",
+      "reference": "VL-74/2016",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Technik",
+        "background": [
+          "Im Zuge der Realisierung des Neubaus Mehrzweckhalle sollten auch Außenanlagen im Umfeld der Baumaßnahme neu gestaltet werden.",
+          "Vom für den Hochbau zuständigen Architekturbüro wurden für eine Minimallösung in der Kostenschätzung EUR 130.000,-- angesetzt.",
+          "In diesem Kostenansatz sind die Gestaltung des direkten Umgriffs der Halle sowie die Befestigung der nötigen Zuwege enthalten. Höherwertige Materialien und zusätzliche gestalterische Elemente wurden im ursprünglichen Entwurf nicht vorgesehen.",
+          "Durch das Landschaftsarchitekturbüro Haider wurde ein alternatives Konzept erarbeitet welches mit Blick auf einen möglichst positiven ersten Eindruck für die zahlreichen Besucher der Stadt, die auf dem Parkplatz 1 ankommen, eine deutliche Aufwertung der Außenanlagen vorsieht. Die Kostenberechnung der geplanten Maßnahme beläuft sich auf EUR 380.000,--.",
+          "In der Sitzung des Stadtrates am 26.11.2015 wurde die Verwaltung beauftragt, weitere Einsparungen wie z.B. das Weglassen der zwei Wasserbecken vorzunehmen.",
+          "Durch Herrn Haider wurde der Arbeitsgruppe Mehrzweckhalle in der Sitzung am 11.02.2016 die reduzierte Planung mit einem Platzhalter für eine mögliche Parcour-Anlage vorgestellt.",
+          "Die Kosten belaufen sich auf EUR 300.000,-- (ohne Parcouranlage)."
+        ],
+        "costs": [
+          "Die zusätzlichen Kosten für die Aufwertung der Außenanlagen betragen EUR 170.000,-- (brutto). Das Gesamtbudget für die Gestaltung der Außenanlagen ist um diese Summe zu erhöhen."
+        ],
+        "decision": [
+          "Das Gesamtbudget für die Gestaltung der Außenanlagen der Mehrzweckhalle, Friedrich-Hörner-Weg 11, wird um EUR 170.000,-- erhöht."
+        ]
+      }
+    },
+    {
+      "number": "8",
+      "title": "Partnerschaftsreise nach Athis-Mons im Juli 2016",
+      "reference": "VL-85/2016",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Rothenburg Tourismus Service",
+        "background": [
+          "Die Städtepartnerschaft zwischen Rothenburg ob der Tauber und Athis-Mons wurde im Jahr 1976 begründet.",
+          "Aus Anlass des 40-jährigen Jubiläums wird vom 15.-17.07.2016 eine Festveranstaltung in Athis-Mons organisiert und durchgeführt, zu dem eine Delegation aus Rothenburg herzlichst eingeladen wurde. Der Gegenbesuch wird zu den Reichsstadtfesttagen stattfinden.",
+          "Wegen der politischen Veränderungen in Athis-Mons wäre es sehr zu begrüßen, wenn die gegenseitigen Kontakte wieder intensiviert würden.",
+          "Um einen Anreiz zu setzen, an dieser Partnerschaftsreise teilzunehmen, sollen die Reiseteilnehmer des Stadtrates einen Zuschuss in Höhe von 250,00 € erhalten.",
+          "Dieser Betrag wurde auch bei der letzten Reise zu den Feierlichkeiten in Susdal 2014 gewährt."
+        ],
+        "costs": [
+          "250,00 € pro Reiseteilnehmer"
+        ],
+        "decision": [
+          "Den Teilnehmern an der Partnerschaftsreise werden 250,00 € Zuschuss gewährt."
+        ]
+      }
+    },
+    {
+      "number": "9",
+      "title": "Vergaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "9.1",
+      "title": "Hosp. Gebäude Spitalgasse 48, Rothenburg ob der Tauber; Umbau zum Schülerwohnheim - Schreinerarbeiten - vorgefertigte Nasszellen und Möblierung",
+      "reference": "VL-73/2016",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Von den Firmen die im Rahmen einer öffentlichen Ausschreibung Angebotsunterlagen angefordert hatten, beteiligten sich an der Submission 5 Firmen. Das Architekturbüro Grellmann Kriebel Teichmann, Würzburg, schlägt nach Wertung der eingereichten Angebote vor, der Fa. Willi Wehr GmbH, Biebelried, den Auftrag auf der Grundlage des Angebotes vom 23.02.2016 zu erteilen. Nach Prüfung aller Kriterien schließt sich das Stadtbauamt dem Vergabevorschlag des Architekturbüros an."
+        ],
+        "costs": [
+          "Mittel stehen im Rahmen der Gesamtbaumaßnahme zur Verfügung. Kostenschätzung EUR 396.875,00; Auftragssumme EUR 415.531,34; Mehrkosten EUR 18.656,34"
+        ],
+        "decision": [
+          "Der Auftrag für die vorgefertigten Nasszellen und Möblierung beim Umbau des Hosp. Gebäudes Spitalgasse 48, Rothenburg ob der Tauber, zum Schülerwohnheim wird der Fa. Willi Wehr GmbH, Biebelried, erteilt. Auftragsgrundlage ist das Angebot vom 23.02.2016; die Auftragssumme beträgt EUR 415.531,34."
+        ]
+      }
+    },
+    {
+      "number": "9.2",
+      "title": "Hosp. Gebäude Spitalgasse 48, Rothenburg ob der Tauber; Umbau zum Schülerwohnheim - Lüftung",
+      "reference": "VL-80/2016",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Von den Firmen die im Rahmen einer öffentlichen Ausschreibung Angebotsunterlagen angefordert hatten, beteiligten sich an der Submission 4 Firmen. Das Ingenieurbüro Herzner und Schröder, Ansbach, schlägt nach Wertung der eingereichten Angebote vor, der Fa. ESW Luft- und Klimatechnik GmbH, Ellwangen, den Auftrag auf der Grundlage des Angebotes vom 01.03.2016 zu erteilen. Nach Prüfung aller Kriterien schließt sich das Stadtbauamt dem Vergabevorschlag des Ingenieurbüros an."
+        ],
+        "costs": [
+          "Mittel stehen im Rahmen der Gesamtbaumaßnahme zur Verfügung.",
+          "Kostenschätzung EUR 216.113,74; Auftragssumme EUR 138.385,73; Minderkosten EUR 77.728,01."
+        ],
+        "decision": [
+          "Der Auftrag für die Lüftungsanlage beim Umbau des hosp. Gebäudes Spitalgasse 48, Rothenburg ob der Tauber, zum Schülerwohnheim wird der Fa. ESW Luft- und Klimatechnik GmbH, Ellwangen, erteilt. Auftragsgrundlage ist das Angebot vom 01.03.2016; die Auftragssumme beträgt EUR 138.385,73."
+        ]
+      }
+    },
+    {
+      "number": "9.3",
+      "title": "Hosp. Gebäude Spitalgasse 48, Rothenburg ob der Tauber; Umbau zum Schülerwohnheim - Heizung",
+      "reference": "VL-81/2016",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Von den Firmen die im Rahmen einer öffentlichen Ausschreibung Angebotsunterlagen angefordert hatten, beteiligten sich an der Submission 5 Firmen. Das Ingenieurbüro Herzner und Schröder, Ansbach, schlägt nach Wertung der eingereichten Angebote vor, der Fa. Lungert GmbH, Langenfeld, den Auftrag auf der Grundlage des Angebotes vom 29.02.2016 zu erteilen. Nach Prüfung aller Kriterien schließt sich das Stadtbauamt dem Vergabevorschlag des Ingenieurbüros an."
+        ],
+        "costs": [
+          "Mittel stehen im Rahmen der Gesamtbaumaßnahme zur Verfügung.",
+          "Kostenschätzung EUR 236.488,34; Auftragssumme EUR 179.702,32; Minderkosten EUR 56.786,02."
+        ],
+        "decision": [
+          "Der Auftrag für die Heizungsarbeiten beim Umbau des hosp. Gebäudes Spitalgasse 48, Rothenburg ob der Tauber, zum Schülerwohnheim wird der Fa. Lungert GmbH, Langenfeld, erteilt. Auftragsgrundlage ist das Angebot vom 29.02.2016; die Auftragssumme beträgt EUR 179.702,32."
+        ]
+      }
+    },
+    {
+      "number": "9.4",
+      "title": "Hosp. Gebäude Spitalgasse 48, Rothenburg ob der Tauber; Umbau zum Schülerwohnheim - Sanitär",
+      "reference": "VL-82/2016",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Von den Firmen die im Rahmen einer öffentlichen Ausschreibung Angebotsunterlagen angefordert hatten, beteiligten sich an der Submission 3 Firmen. Das Ingenieurbüro Herzner und Schröder, Ansbach, schlägt nach Wertung der eingereichten Angebote vor, der Fa. Lungert GmbH, Langenfeld, den Auftrag auf der Grundlage des Angebotes vom 29.02.2016 zu erteilen. Nach Prüfung aller Kriterien schließt sich das Stadtbauamt dem Vergabevorschlag des Architekturbüros an."
+        ],
+        "costs": [
+          "Mittel stehen im Rahmen der Gesamtbaumaßnahme zur Verfügung.",
+          "Kostenschätzung EUR 419.791,46; Auftragssumme EUR 409.478,46; Minderkosten EUR 10.313,00."
+        ],
+        "decision": [
+          "Der Auftrag für die Sanitärarbeiten beim Umbau des hosp. Gebäudes Spitalgasse 48, Rothenburg ob der Tauber, zum Schülerwohnheim wird der Fa. Lungert GmbH, Langenfeld, erteilt. Auftragsgrundlage ist das Angebot vom 29.02.2016; die Auftragssumme beträgt EUR 409.478,46."
+        ]
+      }
+    },
+    {
+      "number": "9.5",
+      "title": "Hosp. Gebäude Spitalgasse 48, Rothenburg ob der Tauber; Umbau zum Schülerwohnheim - Elektroarbeiten",
+      "reference": "VL-83/2016",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Von den Firmen die im Rahmen einer öffentlichen Ausschreibung Angebotsunterlagen angefordert hatten, beteiligten sich an der Submission 3 Firmen. Das Planungsbüro für Gebäude- und Elektrotechnik Alfred Fetzer, Rot am See, schlägt nach Wertung der eingereichten Angebote vor, der Fa. Hornung Elektrotechnik GmbH, Rothenburg ob der Tauber, den Auftrag auf der Grundlage des Angebotes vom 01.03.2016 zu erteilen. Nach Prüfung aller Kriterien schließt sich das Stadtbauamt dem Vergabevorschlag des Planungsbüros an."
+        ],
+        "costs": [
+          "Mittel stehen im Rahmen der Gesamtbaumaßnahme zur Verfügung. Kostenschätzung EUR 316.756,51; Auftragssumme EUR 339.784,40; Mehrkosten EUR 23.027,89."
+        ],
+        "decision": [
+          "Der Auftrag für die Elektroarbeiten beim Umbau des hosp. Gebäudes Spitalgasse 48, Rothenburg ob der Tauber, zum Schülerwohnheim wird der Fa. Hornung Elektrotechnik GmbH, Rothenburg ob der Tauber, erteilt. Auftragsgrundlage ist das Angebot vom 01.03.2016; die Auftragssumme beträgt EUR 339.784,40."
+        ]
+      }
+    },
+    {
+      "number": "9.6",
+      "title": "Hosp. Gebäude Spitalgasse 48, Rothenburg ob der Tauber; Umbau zum Schülerwohnheim - Aufzugsanlage",
+      "reference": "VL-87/2016",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Vom Stadtbauamt wurden im Rahmen einer beschränkten Ausschreibung 9 Firmen zur Angebotsabgabe aufgefordert. An der Submission beteiligten sich 2 Firmen. Das Planungsbüro für Gebäude- und Elektrotechnik Alfred Fetzer, Rot am See, schlägt nach Wertung der eingereichten Angebote vor, der Fa. Kone GmbH, Nürnberg, den Auftrag auf der Grundlage des Angebotes vom 29.02.2016 zu erteilen. Nach Prüfung aller Kriterien schließt sich das Stadtbauamt dem Vergabevorschlag des Planungsbüros an."
+        ],
+        "costs": [
+          "Mittel stehen im Rahmen der Gesamtbaumaßnahme zur Verfügung.",
+          "Kostenschätzung: EUR 68.782,00; Auftragssumme: EUR 41.888,00; Minderkosten: EUR 26.894,00."
+        ],
+        "decision": [
+          "Der Auftrag für die Aufzugsanlage beim Umbau des hosp. Gebäudes Spitalgasse 48, Rothenburg ob der Tauber, zum Schülerwohnheim wird der Fa. Kone GmbH, Nürnberg, erteilt. Auftragsgrundlage ist das Angebot vom 29.02.2016; die Auftragssumme beträgt EUR 41.888,00."
+        ]
+      }
+    },
+    {
+      "number": "9.7",
+      "title": "Neubau einer Mehrzweckhalle, Friedrich-Hörner-Weg 11, Rothenburg ob der Tauber - Metallbauarbeiten - Mobile Tribüne",
+      "reference": "VL-75/2016",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Von den Firmen die im Rahmen einer öffentlichen Ausschreibung Angebotsunterlagen angefordert hatten, beteiligten sich an der Submission 4 Firmen. Das Architekturbüro Baurconsult, Haßfurt, schlägt nach Wertung der eingereichten Angebote vor, der Fa. MTB-GmbH, Dobbin, den Auftrag auf der Grundlage des Angebotes vom 12.02.2016 zu erteilen. Nach Prüfung aller Kriterien schließt sich das Stadtbauamt dem Vergabevorschlag des Architekturbüros an."
+        ],
+        "costs": [
+          "Mittel stehen im Rahmen der Gesamtbaumaßnahme zur Verfügung.",
+          "Kostenschätzung EUR 122.663,42; Auftragssumme EUR 113.088,75; Minderkosten EUR 9.574,67"
+        ],
+        "decision": [
+          "Der Auftrag für die Metallbauarbeiten – Mobile Tribüne beim Neubau einer Mehrzweckhalle, Friedrich-Hörner-Weg 11, wird der Fa. MTB-GmbH, Dobbin, erteilt. Auftragsgrundlage ist das Angebot vom 12.02.2016; die Auftragssumme beträgt EUR 115.396,68 ./. 2 % Nachlass ohne Bedingung."
+        ]
+      }
+    },
+    {
+      "number": "9.8",
+      "title": "Neubau einer Mehrzweckhalle, Friedrich-Hörner-Weg 11, Rothenburg ob der Tauber - Sportbodenarbeiten",
+      "reference": "VL-77/2016",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Von den Firmen die im Rahmen einer öffentlichen Ausschreibung Angebotsunterlagen angefordert hatten, beteiligten sich an der Submission 10 Firmen. Das Architekturbüro Baurconsult, Haßfurt, schlägt nach Wertung der eingereichten Angebote vor, der Fa. Hoppe GmbH, Holzgerlingen, den Auftrag auf der Grundlage des Angebotes vom 09.02.2016 zu erteilen. Nach Prüfung aller Kriterien schließt sich das Stadtbauamt dem Vergabevorschlag des Architekturbüros an."
+        ],
+        "costs": [
+          "Mittel stehen im Rahmen der Gesamtbaumaßnahme zur Verfügung.",
+          "Kostenschätzung EUR 175.829,86; Auftragssumme EUR 157.927,46; Minderkosten EUR 17.902,40."
+        ],
+        "decision": [
+          "Der Auftrag für die Sportbodenarbeiten beim Neubau einer Mehrzweckhalle, Friedrich-Hörner-Weg 11, wird der Fa. Hoppe GmbH, Holzgerlingen, erteilt. Auftragsgrundlage ist das Angebot vom 09.02.2016; die Auftragssumme beträgt EUR 166.239,43 ./. 5 % Nachlass ohne Bedingung."
+        ]
+      }
+    },
+    {
+      "number": "9.9",
+      "title": "Sanierung Burggasse - Tief- und Straßenbauarbeiten",
+      "reference": "VL-61/2016",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Tiefbau Technik",
+        "background": [
+          "Die Arbeiten für die Sanierung der Burggasse wurden öffentlich ausgeschrieben. 4 Firmen haben ein Angebot abgegeben. Nach Wertung durch das Stadtbauamt hat die Fa. Schmelzer Bau GmbH, Wolframs-Eschenbach, das wirtschaftlichste Angebot mit einer Summe von 739.028,16 € eingereicht. Es wird vorgeschlagen, dieser den Auftrag auf der Grundlage des Angebots vom 24.02.2016 zu erteilen. Der Anteil der Stadtwerke Rothenburg ob der Tauber GmbH beträgt 186.767,20 €. Somit ergibt sich für die Stadt eine Auftragssumme von 552.260,96 €."
+        ],
+        "costs": [
+          "Mittel stehen unter den folgenden Haushaltstellen in Form von Haushaltsresten zur Verfügung: HhSt. 1.6331.9511 – Sanierung Burggasse/Heringsbronnengäßchen 396.000,-- € HhSt. 1.7037.9535 – Kanal Burggasse (Heringsbronnengäßchen) 432.000,-- € HhSt. 1.7037.9536 – Kanal Burggasse (Heringsbronnengäßchen) HA 50.000,-- € Kostenschätzung 700.000,-- €."
+        ],
+        "decision": [
+          "Der Auftrag für die Tief- und Straßenbauarbeiten in der Burggasse wird an die Fa. Schmelzer Bau GmbH, Wolframs-Eschenbach, auf der Grundlage des Angebots vom 24.02.2016 erteilt. Die Auftragssumme (Anteil Stadt) beträgt 552.260,96 €."
+        ]
+      }
+    },
+    {
+      "number": "10",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "11",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

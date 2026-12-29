@@ -65,11 +65,13 @@ Mitgliederliste sagt nichts über den genauen Sitzplatz aus.
 
 - nächste Stadtratssitzung mit Countdown, täglich aus dem Kalender der Stadt
 - Tagesordnung mit Beschlussvorschlägen, Kosten und Sachverhalt zum Aufklappen
+- gefasste Beschlüsse und Abstimmungsergebnisse, soweit der Beschlusstext eingepflegt ist
 - Suche über alle eingepflegten Tagesordnungen, einzugrenzen nach Schlagwort, Fraktionsantrag, Gremium und Jahr
 - vergangene Sitzungen je Jahr, mit einem Klick nach Gremien gefiltert
 
-Die Beschlussvorschläge stammen von der Verwaltung. Abstimmungsergebnisse zeigt
-die Seite noch nicht.
+Die Beschlussvorschläge stammen von der Verwaltung. Beschluss und Ergebnis der
+Abstimmung stehen daneben, soweit ein Beschlusstext vorliegt. Bei vielen Punkten
+fehlt er noch; die Seite weist dann darauf hin.
 
 ### Haushalt
 
@@ -93,6 +95,7 @@ die Seite noch nicht.
 |-------|--------|----------------|
 | Sitzungstermine | Kalender-Abo der Stadt | automatisch, täglich |
 | Tagesordnung | Sitzungspaket (PDF) | von Hand, siehe [Tagesordnung](#tagesordnung) |
+| Beschlüsse und Ergebnisse | Beschlusstexte (PDF) | von Hand, siehe [Beschlüsse](#beschlüsse) |
 | Haushalt | Haushaltspläne der Stadt (PDF) | von Hand, siehe [Haushalt importieren](#haushalt-importieren) |
 | Fraktionen und Personen | öffentliche Angaben | von Hand in `data/` |
 
@@ -131,6 +134,7 @@ data/
 ├── council-members.json    Zuordnung von Personen und Fraktionen
 ├── officials.json          Stadtspitze, Verwaltung und Gäste
 ├── agendas/                Tagesordnungen je Sitzung, aus den Sitzungspaketen erzeugt
+├── resolutions/            Beschlüsse und Abstimmungsergebnisse je Sitzung
 ├── agenda-tags.json        Schlagwörter der Tagesordnungspunkte, von Hand vergeben
 ├── faction-motions.json    Punkte mit Anträgen der Fraktionen, von Hand erfasst
 ├── past-meetings.json      Vergangene Sitzungen von Stadtrat und Ausschüssen aus dem Kalender der Stadt
@@ -224,6 +228,20 @@ Sitzung. Die Gremien stehen in `scripts/committees.mjs`, ihre Anzeigenamen in
 `committees` in `data/ui-texts.json`. Bauanträge nennen oft Grundstücke, deshalb
 dort besonders auf private Angaben achten.
 
+<a id="beschlüsse"></a>
+
+**Beschlüsse:** Nach der Sitzung veröffentlicht die Stadt zu vielen Punkten einen
+Beschlusstext. Ist die Tagesordnung eingepflegt, übernimmt dieser Befehl beliebig
+viele davon nach `data/resolutions/`:
+
+```bash
+npm run import:resolutions -- Beschlusstext_*.pdf
+```
+
+Die Zuordnung läuft über die Vorlagennummer. Nichtöffentliches und fremde Gremien
+überspringt das Skript und nennt den Grund. Auch hier das Ergebnis auf private
+Angaben durchlesen; `--remove-address` und `--remove-name` gibt es ebenso.
+
 **Schlagwörter:** Jeder Punkt mit Vorlagennummer bekommt ein oder zwei Schlagwörter
 in `data/agenda-tags.json`. Die Liste steht in `scripts/tags.mjs`.
 `npm run validate:data` nennt Punkte ohne Schlagwort. Nach einem erneuten Import
@@ -310,7 +328,7 @@ npx playwright test tests/e2e/touch.spec.js
 | `tests/e2e/seatmap.spec.js` | Auswahl, Tastatur, Layout in mehreren Breiten, Größe der Tippflächen |
 | `tests/e2e/meetings.spec.js` | nächste Sitzung, Countdown, Zeitumstellung und fehlende Termine |
 | `tests/e2e/archive.spec.js` | Eingepflegte und fehlende Sitzungen, ältere Tagesordnungen |
-| `tests/e2e/agenda.spec.js` | Tagesordnung vor, am und nach dem Sitzungstag |
+| `tests/e2e/agenda.spec.js` | Tagesordnung vor, am und nach dem Sitzungstag, Beschlüsse |
 | `tests/e2e/budget.spec.js` | Haushaltsübersicht und Jahresseiten, Diagramme und Tabellen |
 | `tests/e2e/touch.spec.js` | Antippen, Scrollen zu den Details und zurück (nur Smartphone-Projekte) |
 | `tests/e2e/accessibility.spec.js` | automatische Prüfung mit [axe](https://github.com/dequelabs/axe-core) nach WCAG 2.2 A/AA |
