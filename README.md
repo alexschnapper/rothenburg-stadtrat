@@ -63,7 +63,7 @@ Mitgliederliste sagt nichts über den genauen Sitzplatz aus.
 
 ### Sitzungen
 
-- nächste Stadtratssitzung mit Countdown, täglich aus dem Kalender der Stadt
+- nächste Stadtratssitzung mit Countdown, zweimal pro Woche aus dem Kalender der Stadt
 - Tagesordnung mit Beschlussvorschlägen, Kosten und Sachverhalt zum Aufklappen
 - gefasste Beschlüsse und Abstimmungsergebnisse, soweit der Beschlusstext eingepflegt ist
 - Suche über alle eingepflegten Tagesordnungen und Beschlüsse, einzugrenzen nach Schlagwort, Fraktionsantrag, Ergebnis (Gegenstimmen, anders als vorgeschlagen), Gremium und Jahr
@@ -103,7 +103,7 @@ fehlt er noch; die Seite weist dann darauf hin.
 
 | Daten | Quelle | Aktualisierung |
 |-------|--------|----------------|
-| Sitzungstermine | Kalender-Abo der Stadt | automatisch, täglich |
+| Sitzungstermine | Kalender-Abo der Stadt | automatisch, montags und freitags |
 | Tagesordnung | Sitzungspaket (PDF) | von Hand, siehe [Tagesordnung](#tagesordnung) |
 | Beschlüsse und Ergebnisse | Beschlusstexte (PDF) | von Hand, siehe [Beschlüsse](#beschlüsse) |
 | Haushalt | Haushaltspläne der Stadt (PDF) | von Hand, siehe [Haushalt importieren](#haushalt-importieren) |
@@ -208,7 +208,7 @@ Die Bereiche zwischen den Kommentaren „Kopf“ und „Fußzeile“ nicht von H
 ### Sitzungstermine
 
 Die Termine stammen aus dem öffentlichen Kalender-Abo der Stadt. GitHub Actions
-ruft es einmal täglich ab und veröffentlicht daraus `data/meetings.json`. Andere
+ruft es montags und freitags ab und veröffentlicht daraus `data/meetings.json`. Andere
 Veröffentlichungen übernehmen diese Datei, ohne die Stadt abzufragen. Die Datei liegt nicht im Repository, lokal fehlt der
 Terminbereich deshalb zunächst. Für eine Vorschau:
 

@@ -6,8 +6,8 @@ on:
       - main
   workflow_dispatch:
   schedule:
-    # Täglich früh morgens (UTC), damit Terminänderungen erscheinen
-    - cron: "17 3 * * *"
+    # Montags und freitags früh (UTC), damit Terminänderungen erscheinen
+    - cron: "17 3 * * 1,5"
 
 permissions:
   contents: read
@@ -49,8 +49,8 @@ jobs:
           --build-number "${GITHUB_RUN_NUMBER}"
           --output "_site/data/build-info.json"
 
-      # Den Kalender der Stadt fragt nur der tägliche Lauf ab, dazu ein von
-      # Hand gestarteter. Schlägt der tägliche Abruf fehl, bricht er ab und die
+      # Den Kalender der Stadt fragt nur der geplante Lauf ab, dazu ein von
+      # Hand gestarteter. Schlägt der geplante Abruf fehl, bricht er ab und die
       # bisherige Seite bleibt online. Nach einem Push werden die zuletzt
       # veröffentlichten Termine übernommen.
       - name: Sitzungstermine abrufen

@@ -57,7 +57,7 @@ Data conventions: empty text is `""`, missing references are `null`, lists are a
 
 ### Meetings
 
-`scripts/update-meetings.mjs` turns the city's public iCal feed into the gitignored `data/meetings.json` (only the daily schedule and manual runs ask the city). `assets/js/meetings.js` renders the next meeting on `sitzungen.html`; without the file a notice appears instead. A failed scheduled fetch aborts the deployment so the published site stays; deployments after a push reuse the published file (`--reuse`). Do not scrape other ratsinfo pages: they reject automated requests, and a firewall blocks clients that ask too often. Preview locally with `npm run update:meetings`.
+`scripts/update-meetings.mjs` turns the city's public iCal feed into the gitignored `data/meetings.json` (only the schedule on Mondays and Fridays and manual runs ask the city). `assets/js/meetings.js` renders the next meeting on `sitzungen.html`; without the file a notice appears instead. A failed scheduled fetch aborts the deployment so the published site stays; deployments after a push reuse the published file (`--reuse`). Do not scrape other ratsinfo pages: they reject automated requests, and a firewall blocks clients that ask too often. Preview locally with `npm run update:meetings`.
 
 ### Agenda
 
