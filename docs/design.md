@@ -7,12 +7,15 @@ Seite lädt diese Datei vor den anderen CSS-Dateien.
 
 - **Farben:** für Text, Flächen und Rahmen immer eine Variable verwenden, zum
   Beispiel `var(--ink)` oder `var(--surface)`. Fehlt eine, zuerst prüfen, ob
-  eine vorhandene passt. Bei `color` und Rahmen prüft das `npm run lint:css`.
+  eine vorhandene passt.
 - **Schriftgrößen:** `--text-xs` bis `--text-3xl`. Sie sind in `rem` angegeben
   und folgen deshalb der Schriftgröße, die im Browser eingestellt ist.
 - **Rundungen:** `--radius-sm` für Eingabefelder, `--radius-md` für Hinweise und
   Schaltflächen im Raster, `--radius-lg` für Karten, `--radius-xl` für große
   Flächen und `--radius-pill` für runde Knöpfe und Marken.
+
+`npm run lint:css` meldet feste Farben bei Text, Rahmen und Hintergrund sowie
+feste Schriftgrößen in `rem`.
 
 ## Ausnahmen
 
@@ -23,10 +26,3 @@ Seite lädt diese Datei vor den anderen CSS-Dateien.
   4 px.
 - **Fraktionsfarben** stehen in `data/factions.json`.
 - **Überschriften**, die mit der Fensterbreite wachsen, verwenden `clamp()`.
-
-## Noch offen
-
-Einige Schriftgrößen liegen knapp neben der Skala, zum Beispiel `0.9rem` und
-`0.95rem` neben `0.9375rem`. Auch drei helle Hintergründe unterscheiden sich
-kaum von `--surface-hover`. Sie anzugleichen ändert das Aussehen und kommt
-deshalb getrennt, siehe Issue #110.
