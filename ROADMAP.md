@@ -13,9 +13,20 @@ Dort stehen die zugehörigen Issues und ihr aktueller Stand.
 - Browser-Tests für Auswahl und Zurücksetzen
 - Informationsseite zur Barrierefreiheit
 
-## v0.5.0 – Konfigurierbarer Raum
+## v0.4.1 – Mitgliederlisten und Smartphones (umgesetzt)
 
-- Mitgliederlisten je Fraktion anzeigen (umgesetzt in v0.4.1)
+- Mitgliederlisten je Fraktion
+- größere Auswahlknöpfe und bessere Bedienung auf Smartphones
+- Tests mit simuliertem iPhone, Touch-Eingaben und axe
+
+## v0.5.0 – Termine, Tagesordnung und Haushalt (umgesetzt)
+
+- nächste Stadtratssitzung mit Countdown
+- lesbare Tagesordnung
+- Haushalt mit Jahresseiten, Investitionen und Einrichtungen
+
+## Konfigurierbarer Raum (zurückgestellt, ohne feste Version)
+
 - Tischgeometrie, Monitor und Funktionsplätze nach `room.json` auslagern
 - Gästebereich realitätsnäher darstellen
 - manuelle Prüfung der Barrierefreiheit

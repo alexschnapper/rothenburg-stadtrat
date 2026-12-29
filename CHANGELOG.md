@@ -7,6 +7,8 @@ Die Versionsnummern folgen [Semantic Versioning](https://semver.org/lang/de/).
 
 ## [Unreleased]
 
+## [0.5.0] - 2026-12-28
+
 ### Added
 
 - nächste Stadtratssitzung mit Datum, Ort, Countdown und Link zur Tagesordnung; frühere Sitzungen anderer Gremien stehen darunter; auf dem Desktop steht der Bereich neben der Überschrift
