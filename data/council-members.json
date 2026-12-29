@@ -255,12 +255,12 @@
   {
     "id": "council-member-person-peter-wack",
     "personId": "person-peter-wack",
-    "factionId": null,
-    "office": "Dritter Bürgermeister",
+    "factionId": "csu",
+    "office": "Dritter Bürgermeister, Platz bei der Stadtspitze",
     "roles": [
       "Stadtratsmitglied"
     ],
     "committees": [],
-    "sortOrder": 1
+    "sortOrder": 7
   }
 ]
