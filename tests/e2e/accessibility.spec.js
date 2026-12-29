@@ -94,6 +94,7 @@ test.describe("Automatische Prüfung auf Barrieren", () => {
     await page.goto("/sitzungen.html?sitzung=2026-11-26");
     await page.locator("#agenda summary").first().click();
     await page.getByRole("button", { name: "Bauausschuss" }).first().click();
+    await page.getByText("Alle Jahre als Tabelle").click();
     await expectNoViolations(page);
   });
 

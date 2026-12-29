@@ -20,6 +20,7 @@ Die Versionsnummern folgen [Semantic Versioning](https://semver.org/lang/de/).
 - gefasste Beschlüsse und Abstimmungsergebnisse zu 204 Tagesordnungspunkten aus 63 Sitzungen, neben dem Vorschlag der Verwaltung; fehlt ein Ergebnis, steht das dabei
 - Vorhaben im Haushalt und Tagesordnungspunkte sind verknüpft: 78 Punkte aus 2025 und 2026 führen zum passenden Vorhaben und zurück
 - Suche findet auch gefasste Beschlüsse und nennt das Ergebnis der Abstimmung; als Filter gibt es „Mit Gegenstimmen“ und „Anders als vorgeschlagen“
+- Sitzungen: Themen im Stadtrat zeigt je Jahr, wie viele Tagesordnungspunkte zu welchem Schlagwort gehören, mit Links zu den Punkten
 - vergangene Sitzungen lassen sich mit einem Klick nach einem oder mehreren Gremien filtern; „Alle Gremien“ setzt die Auswahl zurück
 - Karte der Vorhaben: 31 geplante Investitionen an 26 Orten mit Beträgen von 2027 bis 2030, dazu eine Liste aller Orte und der Vorhaben ohne festen Ort; die Karte liegt auf der Seite selbst und lädt nichts von fremden Servern
 
