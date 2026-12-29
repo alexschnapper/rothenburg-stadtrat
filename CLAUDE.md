@@ -65,7 +65,7 @@ Data conventions: empty text is `""`, missing references are `null`, lists are a
 
 Adopted resolutions live in `data/resolutions/<meeting>.json` (item number → list of votes with `text` and `result`) plus an `index.json`. `npm run import:resolutions -- <pdf>…` reads the city's "Beschlusstext" PDFs and merges them; import the agenda first, because the item is matched by its reference. It skips non-public texts, other bodies, and meetings without an agenda. The wording is the original; never derive "adopted" or "rejected" from the numbers. Review the output like an agenda (`--remove-address`, `--remove-name`). If a re-import changes item numbers, re-import the resolutions too. Without a resolution, a past item with a proposal says that the result is missing.
 
-`search.js` searches all agendas in the browser and loads them on the first search. The query lives in the hash (`#suche=…&gremium=…&jahr=…`) so it never reaches a server; keep it there. `#top-<number>` opens an item.
+`search.js` searches all agendas and resolutions in the browser and loads them on the first search. The query lives in the hash (`#suche=…&gremium=…&jahr=…`) so it never reaches a server; keep it there. `#top-<number>` opens an item. The `ergebnis` filter only reads the original: opposing votes are matched in the result lines, and "Anders als vorgeschlagen" compares the wording with the proposal.
 
 Tags live in `data/agenda-tags.json` (meeting → item number → one or two IDs from `scripts/tags.mjs`), separate from the city's wording so an import never overwrites them. Assign them by hand after each import; `validate:data` fails for items with a reference but no tag. If a re-import changes item numbers, move the tags.
 

@@ -66,7 +66,7 @@ Mitgliederliste sagt nichts über den genauen Sitzplatz aus.
 - nächste Stadtratssitzung mit Countdown, täglich aus dem Kalender der Stadt
 - Tagesordnung mit Beschlussvorschlägen, Kosten und Sachverhalt zum Aufklappen
 - gefasste Beschlüsse und Abstimmungsergebnisse, soweit der Beschlusstext eingepflegt ist
-- Suche über alle eingepflegten Tagesordnungen, einzugrenzen nach Schlagwort, Fraktionsantrag, Gremium und Jahr
+- Suche über alle eingepflegten Tagesordnungen und Beschlüsse, einzugrenzen nach Schlagwort, Fraktionsantrag, Ergebnis (Gegenstimmen, anders als vorgeschlagen), Gremium und Jahr
 - vergangene Sitzungen je Jahr, mit einem Klick nach Gremien gefiltert
 
 Die Beschlussvorschläge stammen von der Verwaltung. Beschluss und Ergebnis der
