@@ -328,6 +328,19 @@ Die Kürzel stammen aus `factions.json`. Nennt ein Titel einen Antrag einer
 Fraktion, meldet `npm run validate:data` einen fehlenden Eintrag. Die Liste sagt
 nichts darüber, wie über den Antrag entschieden wurde.
 
+## quiz-timeline.json
+
+Tagesordnungspunkte für den Zeitstrahl im Quiz, von Hand ausgewählt.
+
+```json
+[{ "meeting": "2014-10-23", "item": "7", "title": "Anschaffung einer Marimba für die Städt. Musikschule" }]
+```
+
+`title` ist der Wortlaut der Tagesordnung. Nicht aufnehmen: Personennamen,
+Privatadressen, Titel mit Jahreszahl und Themen, die in mehreren Jahren auf der
+Tagesordnung standen. `validate:data` prüft Wortlaut, Jahreszahl und gleiche
+Titel, ähnliche Titel nur die Durchsicht.
+
 ## budget.json
 
 Haushaltszahlen der Stadt, erzeugt von `scripts/import-budget.mjs` aus den

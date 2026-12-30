@@ -95,7 +95,7 @@ Committee IDs and the patterns that recognize them live in `scripts/committees.m
 
 ### Quiz
 
-`quiz.html` (`assets/js/quiz.js`, `assets/css/quiz.css`) asks about the amounts of the project map; both get their places from `project-sites.js`. Questions use only figures that the site shows elsewhere, and answers are not stored.
+`quiz.html` (`assets/js/quiz.js`: flow and rendering, `quiz-questions.js`: questions and scoring without DOM, `quiz-share.js`: result image with a QR code, drawn on a canvas and never uploaded; a new site address needs a new code, `assets/css/quiz.css`) has two games. The estimate game takes amounts from `facilities.json` and, through `project-sites.js`, from the project map. The timeline uses `data/quiz-timeline.json`, picked by hand: no personal names, private addresses, years, or subjects that came up in several years. Every answer must be verifiable on this site and link to its source. No questions about individual members or factions, no invented items, nothing stored. Planned stages are in issue #181. The notes on the page name the missing agendas of 2020 to 2024 and the 2027 draft; review them when either changes.
 
 ### Design
 

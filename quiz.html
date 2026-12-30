@@ -14,7 +14,7 @@
 
   <meta
     name="description"
-    content="Fünf Fragen dazu, wofür die Stadt Rothenburg ob der Tauber Geld eingeplant hat"
+    content="Sechs Fragen zu Tagesordnungen und Haushalt der Stadt Rothenburg ob der Tauber"
   >
 
   <title>
@@ -26,7 +26,7 @@
   <meta property="og:locale" content="de_DE">
   <meta property="og:site_name" content="Stadtrat Rothenburg ob der Tauber">
   <meta property="og:title" content="Quiz – Stadtrat Rothenburg">
-  <meta property="og:description" content="Fünf Fragen dazu, wofür die Stadt Rothenburg ob der Tauber Geld eingeplant hat">
+  <meta property="og:description" content="Sechs Fragen zu Tagesordnungen und Haushalt der Stadt Rothenburg ob der Tauber">
   <meta property="og:url" content="https://alexschnapper.github.io/rothenburg-stadtrat/quiz.html">
   <meta property="og:image" content="https://alexschnapper.github.io/rothenburg-stadtrat/assets/images/share-card-1.png">
   <meta property="og:image:type" content="image/png">
@@ -71,7 +71,7 @@
         <li><a href="index.html">Übersicht</a></li>
         <li><a href="sitzplan.html">Sitzplan</a></li>
         <li><a href="sitzungen.html">Sitzungen</a></li>
-        <li><a href="haushalt.html" aria-current="true">Haushalt</a></li>
+        <li><a href="haushalt.html">Haushalt</a></li>
       </ul>
     </nav>
   </header>
@@ -79,12 +79,11 @@
 
   <main id="inhalt" class="page-shell budget-page" tabindex="-1">
     <header class="intro">
-      <p><a href="vorhabenkarte.html">Zurück zur Karte der Vorhaben</a></p>
-      <p class="eyebrow">Haushalt 2027, Entwurf</p>
+      <p class="eyebrow">Zum Mitraten</p>
       <h1>Quiz</h1>
       <p class="lead">
-        Fünf Fragen dazu, wofür die Stadt Rothenburg ob der Tauber von 2027 bis
-        2030 Geld eingeplant hat.
+        Wie gut kennst du Stadtrat und Haushalt von Rothenburg ob der Tauber?
+        Eine Runde hat sechs Fragen.
       </p>
     </header>
 
@@ -99,12 +98,37 @@
     <div id="quizContent" hidden>
       <section class="budget-card" aria-label="Fragen">
         <div id="quiz" class="quiz"></div>
-        <p id="quizStatus" class="quiz-status" role="status"></p>
+        <p id="quizStatus" class="visually-hidden" role="status"></p>
+        <p id="quizCheer" class="quiz-cheer" role="status"></p>
       </section>
-      <p>
-        Die Beträge stammen aus dem Entwurf 2027, der Stadtrat kann ihn noch
-        ändern. Deine Antworten werden nicht gespeichert.
-      </p>
+
+      <section class="budget-card" aria-labelledby="notesTitle">
+        <h2 id="notesTitle">Hinweise</h2>
+        <ul class="budget-notes">
+          <li>
+            Zeitstrahl: Die Titel sind Originale aus den Tagesordnungen, die
+            Auswahl stammt von diesem Projekt. Für 2020 bis 2024 sind die
+            Tagesordnungen noch nicht eingepflegt.
+          </li>
+          <li>
+            Schätzrunde: Bei Einrichtungen geht es um das Ergebnis des laufenden
+            Betriebs, bei Vorhaben um den Entwurf 2027. Der Stadtrat kann ihn
+            noch ändern.
+          </li>
+          <li>
+            Bis 10&nbsp;% daneben gibt es drei Punkte, bis 25&nbsp;% zwei und bis
+            50&nbsp;% einen.
+          </li>
+          <li>
+            „Es lebe Rothenburg!“ ist vor allem als traditioneller Jubel- und
+            Schlachtruf der historischen Feste in Rothenburg ob der Tauber
+            bekannt – allen voran beim Historischen Festspiel „Der
+            Meistertrunk“, das seit 1881 an Pfingsten gefeiert wird.
+          </li>
+          <li>Deine Antworten werden nicht gespeichert. Auch das Bild mit dem
+            Ergebnis bleibt auf deinem Gerät, bis du es selbst teilst.</li>
+        </ul>
+      </section>
     </div>
   </main>
 
@@ -151,6 +175,14 @@
   ></script>
   <script
     src="assets/js/project-sites.js"
+    defer
+  ></script>
+  <script
+    src="assets/js/quiz-questions.js"
+    defer
+  ></script>
+  <script
+    src="assets/js/quiz-share.js"
     defer
   ></script>
   <script

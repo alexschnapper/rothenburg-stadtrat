@@ -104,7 +104,7 @@ test.describe("Übersicht", () => {
     await page.goto("/");
 
     const cards = page.locator(".overview-card");
-    await expect(cards).toHaveCount(6);
+    await expect(cards).toHaveCount(7);
     await expect(page.locator(".overview-data:visible")).toHaveCount(0);
     await cards.nth(1).click();
     await expect(page).toHaveURL(/\/sitzungen\.html$/);

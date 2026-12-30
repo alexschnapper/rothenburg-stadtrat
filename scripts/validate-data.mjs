@@ -69,6 +69,7 @@ const fileNames = {
   investments: "investments.json",
   facilities: "facilities.json",
   projectPlaces: "project-places.json",
+  quizTimeline: "quiz-timeline.json",
   news: "news.json"
 };
 
@@ -179,6 +180,47 @@ function validateFactionOrder(factions, councilMembers) {
           expected.map(({ id }) => id).join(", ")
       ]
     : [];
+}
+
+// Ein Titel darf sein Datum nicht verraten und nicht in mehreren Jahren stehen.
+function validateQuizTimeline(entries, agendas) {
+  const errors = [];
+  const yearsByTitle = new Map();
+
+  for (const [id, { items }] of Object.entries(agendas)) {
+    for (const { title } of items) {
+      yearsByTitle.set(title, [
+        ...(yearsByTitle.get(title) ?? []),
+        id.slice(0, 4)
+      ]);
+    }
+  }
+
+  for (const { meeting, item, title } of entries) {
+    const check = (isValid, message) => {
+      if (!isValid) {
+        errors.push(`quiz-timeline.json: ${meeting}: Punkt ${item} ${message}`);
+      }
+    };
+
+    check(
+      agendas[meeting]?.items.some(
+        (entry) => entry.number === item && entry.title === title
+      ),
+      "gibt es mit diesem Titel nicht"
+    );
+    check(!/\b(19|20)\d\d\b/.test(title), "nennt eine Jahreszahl");
+    check(
+      new Set(yearsByTitle.get(title)).size <= 1,
+      "stand in mehreren Jahren auf der Tagesordnung"
+    );
+  }
+
+  for (const title of findDuplicates(entries.map((entry) => entry.title))) {
+    errors.push(`quiz-timeline.json: ${title} ist mehrfach vorhanden`);
+  }
+
+  return errors;
 }
 
 function validateFactionMotions(motions, agendas, factions) {
@@ -775,6 +817,7 @@ export function validateData(data) {
     ...validateResolutions(data.resolutions, data.resolutionIndex, data.agendas),
     ...validateFactionMotions(data.factionMotions, data.agendas, data.factions),
     ...validateBudgetHistory(data.budgetHistory, data.agendas, data.budget),
+    ...validateQuizTimeline(data.quizTimeline, data.agendas),
     ...validateProjectLinks(data.projectLinks, data.agendas, data.investments),
     ...validatePastMeetings(data.pastMeetings),
     ...validateBudget(data.budget),
