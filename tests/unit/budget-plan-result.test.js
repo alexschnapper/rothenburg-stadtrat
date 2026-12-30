@@ -55,6 +55,6 @@ test("umbenannte Vorhaben sind geprüft", () => {
     "2023 7209: Abfallbeseitigung → Bauschutt",
     "2023 7280: Wertstoffhöfe → Wertstoffhof",
     "2024 7009: Abwasser: ohne Namen (7009) → Abwasser: Feuerkessel",
-    "2025 5941: Radwanderweg → Radrwege"
+    "2025 5941: Radwanderweg → Radwege"
   ]);
 });

@@ -7,7 +7,7 @@
     "generate:build-info": "node scripts/generate-build-info.mjs",
     "import:agenda": "node scripts/import-agenda.mjs",
     "import:resolutions": "node scripts/import-resolutions.mjs",
-    "generate:pages": "node scripts/generate-meeting-counts.mjs && node scripts/generate-budget-pages.mjs && node scripts/generate-news-feed.mjs && node scripts/site-layout.mjs",
+    "generate:pages": "node scripts/generate-meeting-counts.mjs && node scripts/generate-place-items.mjs && node scripts/generate-budget-pages.mjs && node scripts/generate-news-feed.mjs && node scripts/site-layout.mjs",
     "import:budget": "node scripts/import-budget.mjs",
     "update:meetings": "node scripts/update-meetings.mjs",
     "validate:data": "node scripts/validate-data.mjs",

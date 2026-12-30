@@ -11,7 +11,9 @@
       "note": "Mitte des geplanten Baugebiets",
       "osm": [
         "way/1018268687"
-      ]
+      ],
+      "search": "Himmelweiher",
+      "icon": "crane"
     },
     {
       "id": "reichsstadthalle",
@@ -21,7 +23,8 @@
       "note": "",
       "osm": [
         "way/250948550"
-      ]
+      ],
+      "search": "Reichsstadthalle"
     },
     {
       "id": "mittelschule",
@@ -31,7 +34,8 @@
       "note": "",
       "osm": [
         "way/25055365"
-      ]
+      ],
+      "search": "Mittelschule"
     },
     {
       "id": "roedertor",
@@ -41,7 +45,9 @@
       "note": "",
       "osm": [
         "way/195577498"
-      ]
+      ],
+      "search": "Rödertor",
+      "icon": "gate"
     },
     {
       "id": "grundschule",
@@ -51,7 +57,8 @@
       "note": "",
       "osm": [
         "way/299016108"
-      ]
+      ],
+      "search": "Grundschule"
     },
     {
       "id": "gewerbegebiet-nord",
@@ -62,7 +69,8 @@
       "osm": [
         "way/1276092758",
         "way/1468976628"
-      ]
+      ],
+      "search": "Gewerbegebiet Nord"
     },
     {
       "id": "gewerbegebiet-suedwest",
@@ -87,7 +95,8 @@
         "way/1263463857",
         "way/1263463858",
         "way/1263463859"
-      ]
+      ],
+      "search": "Gewerbegebiet Südwest"
     },
     {
       "id": "bauhof",
@@ -97,7 +106,8 @@
       "note": "",
       "osm": [
         "way/155151719"
-      ]
+      ],
+      "search": "Bauhof"
     },
     {
       "id": "wolffstrasse",
@@ -111,7 +121,8 @@
         "way/137998470",
         "way/626446479",
         "way/1118398743"
-      ]
+      ],
+      "search": "Wolffstraße"
     },
     {
       "id": "rothenburgmuseum",
@@ -121,7 +132,8 @@
       "note": "",
       "osm": [
         "node/14172624364"
-      ]
+      ],
+      "search": "RothenburgMuseum"
     },
     {
       "id": "georgengasse-markt-kirchplatz",
@@ -156,7 +168,8 @@
         "way/1341760970",
         "way/1341760977",
         "way/1341760988"
-      ]
+      ],
+      "search": "Georgengasse"
     },
     {
       "id": "bruecke-noerdlinger-strasse",
@@ -166,7 +179,9 @@
       "note": "Lage der bisherigen Brücke, sie wird ersetzt",
       "osm": [
         "way/25211626"
-      ]
+      ],
+      "search": "Brücke Nördlinger",
+      "icon": "bridge"
     },
     {
       "id": "kreuzung-bahnhofstrasse",
@@ -178,7 +193,8 @@
         "way/24702782",
         "way/137998438",
         "way/237498624"
-      ]
+      ],
+      "search": "Obere Bahnhofstraße"
     },
     {
       "id": "thomas-zweiffel-strasse",
@@ -200,7 +216,8 @@
       "osm": [
         "way/24703140",
         "way/42440947"
-      ]
+      ],
+      "search": "Nuschweg"
     },
     {
       "id": "spitalgasse",
@@ -219,7 +236,8 @@
         "way/769807718",
         "way/1118398197",
         "way/1124362570"
-      ]
+      ],
+      "search": "Spitalgasse"
     },
     {
       "id": "vorbachstrasse",
@@ -232,7 +250,8 @@
         "way/34993986",
         "way/37062147",
         "way/43199217"
-      ]
+      ],
+      "search": "Vorbachstraße"
     },
     {
       "id": "jugendzentrum",
@@ -242,7 +261,8 @@
       "note": "",
       "osm": [
         "node/2062700043"
-      ]
+      ],
+      "search": "Jugendzentrum"
     },
     {
       "id": "friedhof",
@@ -254,7 +274,9 @@
         "way/25026814",
         "way/25026816",
         "way/25069565"
-      ]
+      ],
+      "search": "Friedhof",
+      "icon": "cemetery"
     },
     {
       "id": "kreuzung-bettenfeld-schnepfendorf",
@@ -265,7 +287,8 @@
       "osm": [
         "way/145172771",
         "way/25301150"
-      ]
+      ],
+      "search": "Schnepfendorf"
     },
     {
       "id": "stadtbuecherei",
@@ -275,7 +298,9 @@
       "note": "",
       "osm": [
         "node/14166834010"
-      ]
+      ],
+      "search": "Stadtbücherei",
+      "icon": "book"
     },
     {
       "id": "stadtarchiv",
@@ -285,7 +310,8 @@
       "note": "",
       "osm": [
         "node/14178284918"
-      ]
+      ],
+      "search": "Stadtarchiv"
     },
     {
       "id": "campus",
@@ -295,7 +321,8 @@
       "note": "",
       "osm": [
         "way/25069551"
-      ]
+      ],
+      "search": "Campus"
     },
     {
       "id": "musikschule",
@@ -305,7 +332,9 @@
       "note": "",
       "osm": [
         "node/2062700044"
-      ]
+      ],
+      "search": "Musikschule",
+      "icon": "music"
     },
     {
       "id": "mehrzweckhalle",
@@ -315,7 +344,8 @@
       "note": "",
       "osm": [
         "way/479475285"
-      ]
+      ],
+      "search": "Mehrzweckhalle"
     },
     {
       "id": "klingentor",
@@ -325,7 +355,9 @@
       "note": "am Tor, die Brücke liegt in der Nähe",
       "osm": [
         "way/27511592"
-      ]
+      ],
+      "search": "Klingentor",
+      "icon": "gate"
     },
     {
       "id": "bauschuttdeponie",
@@ -335,7 +367,8 @@
       "note": "",
       "osm": [
         "way/777988779"
-      ]
+      ],
+      "search": "Gothsteige"
     },
     {
       "id": "kinderhort",

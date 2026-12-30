@@ -53,6 +53,10 @@
   >
   <link
     rel="stylesheet"
+    href="assets/css/ring-chart.css"
+  >
+  <link
+    rel="stylesheet"
     href="assets/css/project-map.css"
   >
 </head>
@@ -83,7 +87,7 @@
       <p class="eyebrow">Haushalt 2027, Entwurf</p>
       <h1>Karte der Vorhaben</h1>
       <p class="lead">
-        Wo die Stadt von 2027 bis 2030 investieren will.
+        Wo die Stadt Rothenburg ob der Tauber von 2027 bis 2030 investieren will.
       </p>
     </header>
 
@@ -101,22 +105,43 @@
     <div id="budgetContent" hidden>
       <section class="budget-card" aria-labelledby="mapTitle">
         <h2 id="mapTitle">Karte</h2>
-        <p id="mapSummary"></p>
         <p>
-          Die Nummern sind nach Höhe der Ausgaben vergeben. Alle Orte stehen
+          Je größer der Kreis, desto höher die geplanten Ausgaben. Das
+          Piktogramm zeigt den Bereich mit den höchsten Ausgaben. Alle Orte stehen
           auch <a href="#listTitle">in der Liste</a>.
         </p>
-        <div id="projectMaps" class="project-maps"></div>
-        <div id="placeDetails" class="place-details" aria-live="polite"></div>
+        <div id="mapFilters" class="map-filters"></div>
+        <p id="mapSummary" class="map-summary" role="status"></p>
+        <div class="map-layout">
+          <div>
+            <div id="projectMap"></div>
+            <div id="tourButtons" class="map-tour"></div>
+            <div id="mapLegend"></div>
+          </div>
+          <div id="placeDetails" class="place-details"></div>
+        </div>
+        <p id="placeStatus" class="visually-hidden" role="status"></p>
         <p>
           Kartendaten:
           <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">© OpenStreetMap-Mitwirkende, ODbL</a>
         </p>
       </section>
 
+      <section class="budget-card" aria-labelledby="chartsTitle">
+        <h2 id="chartsTitle">Alle Vorhaben im Überblick</h2>
+        <p>
+          Alle geplanten Investitionen von 2027 bis 2030, auch die ohne Ort auf
+          der Karte.
+        </p>
+        <div id="projectShares"></div>
+        <div id="projectYears"></div>
+      </section>
+
       <section class="budget-card" aria-labelledby="listTitle">
         <h2 id="listTitle">Alle Orte</h2>
-        <ol id="placeList" class="place-list"></ol>
+        <div id="placeViews">
+          <ol id="placeList" class="place-list"></ol>
+        </div>
       </section>
 
       <section class="budget-card" aria-labelledby="unlocatedTitle">
@@ -125,7 +150,7 @@
         <div id="unlocatedList"></div>
       </section>
 
-      <section class="budget-card" aria-labelledby="notesTitle">
+      <section class="budget-card map-notes" aria-labelledby="notesTitle">
         <h2 id="notesTitle">Hinweise</h2>
         <ul class="budget-notes">
           <li>
@@ -141,11 +166,31 @@
             Einrichtungen geht es oft nur um Ausstattung, nicht um einen Bau.
           </li>
           <li>
+            Die Links bei den Orten führen zu den Tagesordnungen auf dieser
+            Website. Gesucht wird nach dem Namen des Ortes, deshalb geht es
+            nicht immer um das Vorhaben selbst.
+          </li>
+          <li>
             Zuschüsse können in einem anderen Jahr eingehen als die Ausgaben.
           </li>
           <li>
             Mehr zu den Beträgen steht beim
             <a href="haushalt/2027.html">Haushalt 2027</a>.
+          </li>
+        </ul>
+        <h3 id="reuseTitle">Karte und Piktogramme weiterverwenden</h3>
+        <ul class="budget-notes">
+          <li>
+            <strong>Piktogramme:</strong> mit künstlicher Intelligenz erzeugt,
+            mit dem Sprachmodell Claude Opus 5.6 von Anthropic. Sie sind frei
+            nach
+            <a href="https://creativecommons.org/publicdomain/zero/1.0/deed.de" target="_blank" rel="noopener noreferrer">CC0 1.0</a>:
+            Du darfst sie ohne Rückfrage und ohne Namensnennung verwenden.
+          </li>
+          <li>
+            <strong>Screenshots der Karte:</strong> gern auch für Präsentationen.
+            Nenne dabei bitte immer „© OpenStreetMap-Mitwirkende“, das verlangt
+            die Lizenz der Kartendaten.
           </li>
         </ul>
       </section>
@@ -190,7 +235,23 @@
     defer
   ></script>
   <script
+    src="assets/js/ring-chart.js"
+    defer
+  ></script>
+  <script
     src="assets/js/budget-common.js"
+    defer
+  ></script>
+  <script
+    src="assets/js/year-picker.js"
+    defer
+  ></script>
+  <script
+    src="assets/js/project-map-view.js"
+    defer
+  ></script>
+  <script
+    src="assets/js/project-lists.js"
     defer
   ></script>
   <script

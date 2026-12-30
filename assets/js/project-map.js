@@ -1,72 +1,21 @@
 /*
  * Karte der Vorhaben: Orte aus data/project-places.json auf der eigenen
- * Grundkarte aus data/project-map.json. Die Liste darunter enthält alles, was
- * die Karte zeigt, und kommt ohne sie aus.
+ * Grundkarte aus data/project-map.json, gezeichnet von project-map-view.js.
+ * Die Liste darunter enthält alles, was die Karte zeigt.
  */
-const MAP_WIDTH = 1000;
-// Auch bei 320 Pixeln Bildschirmbreite mindestens 24 Pixel groß
-const MARKER_RADIUS = 48;
-const MARKER_DISTANCE = 2 * MARKER_RADIUS + 4;
-const MAP_LAYERS = ["river", "rail", "minor", "major", "wall"];
+// Spalten der Beträge: Ergebnis, Plan, Entwurf und drei Jahre Finanzplanung
+const COLUMN_KINDS = ["result", "plan", "draft", "forecast", "forecast", "forecast"];
+const PLANNED_COLUMNS = [2, 3, 4, 5];
+const PLAY_INTERVAL = 1600;
 
-function projectPosition({ bounds, height }, { lat, lon }) {
-  const [south, west, north, east] = bounds;
-
-  return {
-    x: ((lon - west) / (east - west)) * MAP_WIDTH,
-    y: ((north - lat) / (north - south)) * height
-  };
-}
-
-const isInView = ({ bounds: [south, west, north, east] }, { lat, lon }) =>
-  lat > south && lat < north && lon > west && lon < east;
-
-/*
- * Schiebt Zeichen auseinander, die sich überdecken. Eine Linie führt dann zum
- * genauen Ort.
- */
-function spreadMarkers(markers, height) {
-  const clamp = (value, maximum) =>
-    Math.min(Math.max(value, MARKER_RADIUS + 4), maximum - MARKER_RADIUS - 4);
-
-  for (let round = 0; round < 300; round += 1) {
-    let isSettled = true;
-
-    markers.forEach((first, index) => {
-      for (const second of markers.slice(index + 1)) {
-        const x = second.x - first.x;
-        const y = second.y - first.y;
-        const distance = Math.hypot(x, y) || 1;
-
-        if (distance < MARKER_DISTANCE - 0.5) {
-          const shift = (MARKER_DISTANCE - distance) / 2 / distance;
-
-          first.x -= (x || 1) * shift;
-          first.y -= y * shift;
-          second.x += (x || 1) * shift;
-          second.y += y * shift;
-          isSettled = false;
-        }
-      }
-    });
-
-    for (const marker of markers) {
-      marker.x = clamp(marker.x, MAP_WIDTH);
-      marker.y = clamp(marker.y, height);
-    }
-
-    if (isSettled) {
-      break;
-    }
-  }
-}
+const sumColumn = (projects, field, column) =>
+  projects.reduce((sum, project) => sum + project[field][column], 0);
 
 // Vorhaben mit geplanten Ausgaben im neuesten Haushalt, nach Orten
 function groupProjects({ documents }, { places, projects }) {
   const { year, projects: all } = documents.at(-1);
   const assigned = projects[year] ?? {};
-  // Laufendes Jahr und drei Jahre Finanzplanung
-  const planned = rankProjects(all, [2, 3, 4, 5]);
+  const planned = rankProjects(all, PLANNED_COLUMNS);
   const sites = places
     .filter(({ lat }) => lat !== null)
     .map((place) => {
@@ -74,7 +23,14 @@ function groupProjects({ documents }, { places, projects }) {
         assigned[id]?.includes(place.id)
       );
 
-      return { ...place, projects: matches, total: sumExpenses(matches) };
+      return {
+        ...place,
+        projects: matches,
+        total: sumExpenses(matches),
+        yearly: PLANNED_COLUMNS.map((column) =>
+          sumColumn(matches, "spending", column)
+        )
+      };
     })
     .filter(({ projects: matches }) => matches.length > 0)
     .sort((first, second) => second.total - first.total)
@@ -85,6 +41,8 @@ function groupProjects({ documents }, { places, projects }) {
 
   return {
     year,
+    years: PLANNED_COLUMNS.map((column) => year + column - 2),
+    planned,
     sites,
     located: planned.filter(({ id }) => shown.has(id)),
     unlocated: planned.filter(({ id }) => !shown.has(id))
@@ -112,158 +70,624 @@ function createProjectEntries(projects) {
   );
 }
 
-function selectSite(site) {
-  for (const marker of document.querySelectorAll(".map-marker")) {
-    marker.setAttribute(
-      "aria-pressed",
-      String(Boolean(site) && marker.dataset.place === site.id)
+/* Auswahl: Jahr, Bereich und Ort */
+
+const mapState = {
+  year: null,
+  // Eintrag aus CATEGORIES oder null
+  category: null,
+  map: null,
+  site: null,
+  found: new Set(),
+  sites: [],
+  years: [],
+  items: {}
+};
+
+const isShown = (project) =>
+  !mapState.category || categoryOf(project) === mapState.category;
+
+function siteAmount({ projects }) {
+  const index = mapState.years.indexOf(mapState.year);
+
+  return projects
+    .filter(isShown)
+    .reduce(
+      (sum, project) =>
+        sum +
+        (index < 0
+          ? project.expenses
+          : project.spending[PLANNED_COLUMNS[index]]),
+      0
     );
-  }
-
-  const details = document.getElementById("placeDetails");
-
-  if (!site) {
-    details.replaceChildren(
-      createElement("p", "", "Wähle eine Nummer, um die Vorhaben zu sehen.")
-    );
-
-    return;
-  }
-
-  details.replaceChildren(
-    createElement("h3", "", `${site.number}. ${site.name}`),
-    createProjectEntries(site.projects)
-  );
 }
 
-// Genauer Ort und Linie dorthin, falls das Zeichen verschoben wurde
-function createPointer(site, view, position) {
-  const target = projectPosition(view, site);
+const visibleSites = () =>
+  mapState.sites.filter(({ projects }) => projects.some(isShown));
 
-  return createSvgElement(
-    "g",
-    { class: "map-pointer" },
-    createSvgElement("line", {
-      x1: target.x,
-      y1: target.y,
-      x2: position.x,
-      y2: position.y
-    }),
-    createSvgElement("circle", { cx: target.x, cy: target.y, r: 9 })
-  );
+function describePeriod() {
+  const { year, years } = mapState;
+
+  return year ? String(year) : `${years[0]} bis ${years.at(-1)}`;
 }
 
-function createMarker(site, position) {
-  const marker = createSvgElement(
-    "g",
-    {
-      class: "map-marker",
-      tabindex: "0",
-      role: "button",
-      "data-place": site.id,
-      // Beginnt mit der sichtbaren Nummer, damit Sprachsteuerung sie findet.
-      "aria-label":
-        `${site.number}. ${site.name}, ` +
-        `${site.projects.length} Vorhaben, ` +
-        formatEuro(site.total),
-      "aria-pressed": "false",
-      "aria-controls": "placeDetails"
-    },
-    createSvgElement("circle", {
-      class: "map-disc",
-      cx: position.x,
-      cy: position.y,
-      r: MARKER_RADIUS
-    }),
-    createSvgElement(
-      "text",
-      { x: position.x, y: position.y, dy: "0.35em" },
-      String(site.number)
+// Der Bereich mit den höchsten Ausgaben bestimmt Farbe und Piktogramm.
+// Manche Orte haben in ihrem Bereich ein eigenes Zeichen.
+function siteCategory({ projects, icon }) {
+  const category = mapState.category ?? categoryOf(projects[0]);
+
+  return PLACE_ICONS[icon]?.category === category.id
+    ? { ...category, icon: PLACE_ICONS[icon].icon }
+    : category;
+}
+
+// Passt Karte, Zusammenfassung und Fortschritt an die Auswahl an.
+function updateMap() {
+  const visible = visibleSites();
+  const maximum = Math.max(...mapState.sites.map(({ total }) => total));
+  const amounts = new Map(
+    visible.map((site) => [site.id, Math.max(siteAmount(site), 0)])
+  );
+
+  mapState.map.update(
+    new Map(
+      visible.map((site) => {
+        const amount = amounts.get(site.id);
+        const category = siteCategory(site);
+        const isFound = mapState.found.has(site.id);
+
+        return [
+          site.id,
+          {
+            amount,
+            category,
+            isFound,
+            isSelected: site === mapState.site,
+            text: `${describePeriod()}: ${formatEuro(amount)}`,
+            description:
+              `${site.name}, ${category.name}, ` +
+              `${site.projects.length} Vorhaben, ` +
+              `${describePeriod()}: ${formatEuro(amount)}` +
+              (isFound ? ", schon angesehen" : "")
+          }
+        ];
+      })
+    ),
+    maximum
+  );
+
+  const active = visible.filter(({ id }) => amounts.get(id) > 0);
+  const projects = new Set(
+    active.flatMap((site) => site.projects.filter(isShown).map(({ id }) => id))
+  );
+  const total = active.reduce((sum, { id }) => sum + amounts.get(id), 0);
+
+  document.getElementById("mapSummary").textContent = mapState.year
+    ? `${mapState.year}: ${formatMillions(total)} an ` +
+      `${active.length} ${active.length === 1 ? "Ort" : "Orten"}.`
+    : `${projects.size} Vorhaben an ${active.length} Orten, zusammen ` +
+      `${formatMillions(total, 1)} von ${mapState.years[0]} bis ${mapState.years.at(-1)}.`;
+}
+
+// Piktogramme und Namen der Bereiche, zu denen die Vorhaben gehören
+function createCategoryList({ projects, icon }) {
+  return createElement(
+    "p",
+    "place-categories",
+    ...[...new Set(projects.map(categoryOf))].map((category) =>
+      createElement(
+        "span",
+        "place-category",
+        ...(PLACE_ICONS[icon]?.category === category.id
+          ? [createCategoryIcon(PLACE_ICONS[icon])]
+          : []),
+        createCategoryIcon(category),
+        category.name
+      )
     )
   );
-
-  marker.addEventListener("click", () => {
-    selectSite(site);
-    // Auf Smartphones stehen die Angaben sonst außerhalb des Bildschirms.
-    document
-      .getElementById("placeDetails")
-      .scrollIntoView({ block: "nearest" });
-  });
-  marker.addEventListener("keydown", (event) => {
-    if (event.key === "Enter" || event.key === " ") {
-      event.preventDefault();
-      selectSite(site);
-    }
-  });
-
-  return marker;
 }
 
-function createMapView(view, sites, inset) {
-  const markers = sites.map((site) => ({
-    site,
-    ...projectPosition(view, site)
+// Kleine Beträge in Tausend Euro, sonst stünde überall 0,00.
+function createSiteChart(site) {
+  const groups = COLUMN_KINDS.map((kind, column) => ({
+    year: mapState.years[0] + column - 2,
+    columns: [
+      { kind, value: sumColumn(site.projects, "spending", column) }
+    ]
   }));
+  const isSmall = groups.every(({ columns: [{ value }] }) => value < 1e5);
+  const block = createColumnChart(
+    "Ausgaben je Jahr",
+    groups,
+    mapState.year ?? mapState.years[0],
+    isSmall
+      ? { unit: "in Tausend Euro", divisor: 1000, format: formatEuro }
+      : { ...MILLIONS, unit: "in Mio. Euro" }
+  );
 
-  spreadMarkers(markers, view.height);
-
-  const svg = createSvgElement(
-    "svg",
-    {
-      class: "project-map",
-      viewBox: `0 0 ${MAP_WIDTH} ${view.height}`,
-      role: "group",
-      "aria-label": `Karte ${view.name}, Norden ist oben`
-    },
-    ...MAP_LAYERS.map((layer) =>
-      createSvgElement("path", { class: `map-${layer}`, d: view.layers[layer] })
+  block
+    .querySelector(".chart")
+    .before(createKindLegend([...new Set(COLUMN_KINDS)]));
+  block.append(
+    createValueTable(
+      `${site.name}: Ausgaben und Zuschüsse in Euro`,
+      ["Jahr", "Ausgaben", "Zuschüsse"],
+      groups.map(({ year, columns: [{ kind, value }] }, column) => [
+        `${year} (${KIND_LABELS[kind]})`,
+        formatNumber(value),
+        formatNumber(sumColumn(site.projects, "grants", column))
+      ])
     )
   );
 
-  if (inset) {
-    const [south, west, north, east] = inset.bounds;
-    const start = projectPosition(view, { lat: north, lon: west });
-    const end = projectPosition(view, { lat: south, lon: east });
+  return block;
+}
 
-    svg.append(
-      createSvgElement("rect", {
-        class: "map-inset",
-        x: start.x,
-        y: start.y,
-        width: end.x - start.x,
-        height: end.y - start.y
-      }),
-      createSvgElement(
-        "text",
-        {
-          class: "map-label",
-          "aria-hidden": "true",
-          x: (start.x + end.x) / 2,
-          y: (start.y + end.y) / 2
-        },
-        "Altstadt"
+// Nur Tagesordnungen auf dieser Website, keine Links zum Ratsinformationssystem
+function createSiteItems({ id }) {
+  const { items = [], matches = 0, search = "" } = mapState.items[id] ?? {};
+  const heading = createElement("h4", "", "Im Stadtrat und in den Ausschüssen");
+
+  if (matches === 0) {
+    return createElement(
+      "div",
+      "",
+      heading,
+      createElement(
+        "p",
+        "",
+        "In den eingepflegten Tagesordnungen kommt dieser Ort nicht vor."
       )
     );
   }
 
-  // Erst alle Linien, damit keine über einer fremden Nummer liegt
-  svg.append(
-    ...markers.map(({ site, ...position }) =>
-      createPointer(site, view, position)
-    ),
-    ...markers.map(({ site, ...position }) => createMarker(site, position))
+  const link = createElement(
+    "a",
+    "",
+    matches === 1
+      ? `Suche nach „${search}“: 1 Punkt`
+      : `Suche nach „${search}“: alle ${matches} Punkte`
   );
 
+  link.href = `sitzungen.html#${new URLSearchParams({ suche: search })}`;
+
   return createElement(
-    "figure",
+    "div",
     "",
-    createElement("figcaption", "", view.name),
-    svg
+    heading,
+    createElement(
+      "ul",
+      "place-items",
+      ...items.map(({ meeting, date, committee, number, title, isLinked }) => {
+        const item = createElement("a", "", title);
+
+        item.href = `sitzungen.html?sitzung=${meeting}#top-${number}`;
+
+        return createElement(
+          "li",
+          "",
+          item,
+          createElement(
+            "small",
+            "",
+            `${formatBudgetDate(date)} · ${committee}, Punkt ${number}` +
+              (isLinked ? " · nennt das Vorhaben im Haushalt" : "")
+          )
+        );
+      })
+    ),
+    createElement("p", "", link)
   );
 }
 
-function renderSites(sites, views) {
-  document.getElementById("placeList").append(
+function createSiteDetails(site) {
+  const all = mapState.sites.reduce((sum, { total }) => sum + total, 0);
+
+  return [
+    createElement(
+      "h3",
+      "",
+      site.name,
+      ...(site.note
+        ? [createElement("small", "", `Ungefähr: ${site.note}`)]
+        : [])
+    ),
+    createCategoryList(site),
+    createElement(
+      "p",
+      "place-facts",
+      createElement("strong", "", formatEuro(site.total)),
+      ` von ${mapState.years[0]} bis ${mapState.years.at(-1)}. ` +
+        `Platz ${site.number} von ${mapState.sites.length}, ` +
+        `${site.total / all < 0.001 ? "unter 0,1\u00a0%" : formatShare(site.total, all)} der Ausgaben auf der Karte.`
+    ),
+    createElement(
+      "div",
+      "place-columns",
+      createSiteChart(site),
+      createElement(
+        "div",
+        "",
+        createElement("h4", "", "Vorhaben"),
+        createProjectEntries(site.projects),
+        createSiteItems(site)
+      )
+    )
+  ];
+}
+
+function selectSite(site, isAnnounced = false) {
+  mapState.site = site;
+
+  const details = document.getElementById("placeDetails");
+
+  if (site) {
+    mapState.found.add(site.id);
+    details.replaceChildren(...createSiteDetails(site));
+  } else {
+    details.replaceChildren(
+      createElement(
+        "p",
+        "",
+        "Wähle einen Ort auf der Karte oder lass dir einen zufälligen zeigen."
+      )
+    );
+  }
+
+  // Der Link zum gewählten Ort lässt sich so teilen.
+  history.replaceState(
+    null,
+    "",
+    site ? `#ort=${site.id}` : location.pathname + location.search
+  );
+  document.getElementById("placeStatus").textContent =
+    site && isAnnounced
+      ? `${site.name}, ${formatEuro(site.total)}. Einzelheiten stehen nach der Karte.`
+      : "";
+  updateMap();
+
+  if (site) {
+    mapState.map.focusSite(site);
+  } else {
+    mapState.map.hideLabel();
+  }
+}
+
+/*
+ * Holt die Karte ins Bild: auf breiten Seiten ab der Jahresauswahl, auf
+ * schmalen ab der Karte, damit darunter noch der Name des Orts zu sehen ist.
+ */
+function mapStart() {
+  const isNarrow = matchMedia("(max-width: 900px)").matches;
+
+  return document.getElementById(isNarrow ? "projectMap" : "mapFilters");
+}
+
+function scrollToMap() {
+  mapStart().scrollIntoView({
+    behavior: matchMedia("(prefers-reduced-motion: reduce)").matches
+      ? "auto"
+      : "smooth"
+  });
+}
+
+// Bewegt die Seite nur, wenn Karte oder Angaben nicht gut zu sehen sind.
+function revealPlace() {
+  const { top } = mapStart().getBoundingClientRect();
+  const { bottom } = document
+    .querySelector("#placeDetails h3")
+    .getBoundingClientRect();
+
+  if (top < 0 || top > innerHeight * 0.3 || bottom > innerHeight * 0.9) {
+    scrollToMap();
+  }
+}
+
+function showOnMap(site) {
+  chooseCategory(null);
+  selectSite(site, true);
+  scrollToMap();
+}
+
+/* Knöpfe über und unter der Karte */
+
+const categoryButtons = new Map();
+const playButton = createElement("button", "archive-chip play-button", "Abspielen");
+let yearPicker = null;
+let playTimer = 0;
+
+function chooseCategory(category) {
+  mapState.category = category;
+
+  for (const [value, button] of categoryButtons) {
+    button.setAttribute("aria-pressed", String(value === category));
+  }
+}
+
+function chooseYear(year) {
+  mapState.year = year;
+  yearPicker.set(year ?? "");
+  updateMap();
+}
+
+function stopPlaying() {
+  clearInterval(playTimer);
+  playTimer = 0;
+  playButton.textContent = "Abspielen";
+  playButton.classList.remove("is-playing");
+}
+
+// Zeigt die Jahre nacheinander und am Ende wieder alle zusammen.
+function togglePlaying() {
+  if (playTimer) {
+    stopPlaying();
+    return;
+  }
+
+  const steps = [...mapState.years, null];
+  const next = () => {
+    chooseYear(steps.shift());
+
+    if (steps.length === 0) {
+      stopPlaying();
+    }
+  };
+
+  playButton.textContent = "Anhalten";
+  playButton.classList.add("is-playing");
+  playTimer = setInterval(next, PLAY_INTERVAL);
+  next();
+}
+
+function createCategoryFilter() {
+  const used = CATEGORIES.filter((category) =>
+    mapState.sites.some(({ projects }) =>
+      projects.some((project) => categoryOf(project) === category)
+    )
+  );
+  const group = createElement(
+    "div",
+    "view-switch",
+    createElement("span", "view-switch-label", "Bereich"),
+    ...[null, ...used].map((category) => {
+      const button = createElement(
+        "button",
+        "archive-chip view-button",
+        category && createCategoryIcon(category),
+        category?.name ?? "Alle Bereiche"
+      );
+
+      button.type = "button";
+      button.addEventListener("click", () => {
+        chooseCategory(category);
+        updateMap();
+      });
+      categoryButtons.set(category, button);
+
+      return button;
+    })
+  );
+
+  group.setAttribute("role", "group");
+  group.setAttribute("aria-label", "Bereich");
+  chooseCategory(null);
+
+  return group;
+}
+
+/* Legende */
+
+// Muster wie auf der Karte, 34 mal 34 Punkte
+function createLegendSample(className, ...shapes) {
+  return createSvgElement(
+    "svg",
+    {
+      class: `project-map-sample ${className}`,
+      viewBox: "-17 -17 34 34",
+      "aria-hidden": "true",
+      focusable: "false"
+    },
+    ...shapes.map(([name, attributes]) => createSvgElement(name, attributes))
+  );
+}
+
+function createLegend() {
+  const disc = ["circle", { class: "map-disc", r: 10 }];
+  const createItem = (...content) => createElement("li", "", ...content);
+  const createList = (title, items) => {
+    const list = createElement("ul", "", ...items);
+
+    list.setAttribute("role", "list");
+
+    return createElement("div", "", createElement("h3", "", title), list);
+  };
+  const legend = createElement(
+    "details",
+    "map-legend",
+    createElement("summary", "", "Legende: Was die Zeichen bedeuten"),
+    createElement(
+      "div",
+      "map-legend-lists",
+      createList(
+        "Bereiche",
+        [...categoryButtons.keys()].filter(Boolean).flatMap((category) => [
+          createItem(createCategoryIcon(category), category.name),
+          ...Object.values(PLACE_ICONS)
+            .filter((entry) => entry.category === category.id)
+            .map((entry) => {
+              const item = createItem(
+                createCategoryIcon(entry),
+                entry.name,
+                createElement("span", "visually-hidden", ` (${category.name})`)
+              );
+
+              item.className = "map-legend-place";
+
+              return item;
+            })
+        ])
+      ),
+      createList("Zeichen", [
+        createItem(
+          createLegendSample("", ["circle", { class: "map-halo", r: 15 }]),
+          "Großer Kreis: hohe geplante Ausgaben. Kleine Beträge verschwinden hinter dem Zeichen."
+        ),
+        createItem(
+          createLegendSample("slice-rest is-chosen", disc),
+          "Dunkler Rand, größer und pulsierend: gewählter Ort"
+        ),
+        createItem(
+          createLegendSample("slice-rest is-empty", disc),
+          "Gestrichelt: im gewählten Jahr nichts geplant"
+        ),
+        createItem(
+          createLegendSample("slice-rest is-found", disc, [
+            "path",
+            { class: "map-check", d: "M3-9l4 4 8-9" }
+          ]),
+          "Haken: schon angesehen"
+        ),
+        createItem(
+          createLegendSample(
+            "slice-rest map-pointer",
+            ["line", { x1: -12, y1: 12, x2: 5, y2: -5 }],
+            ["circle", { cx: -12, cy: 12, r: 3 }],
+            ["circle", { class: "map-disc", cx: 5, cy: -5, r: 9 }]
+          ),
+          "Punkt mit Linie: genaue Lage, wenn es an der Stelle zu eng ist"
+        )
+      ]),
+      createList(
+        "Karte",
+        [
+          ["river", "Tauber"],
+          ["wall", "Stadtmauer"],
+          ["rail", "Bahn"],
+          ["major", "größere Straße"]
+        ].map(([layer, name]) =>
+          createItem(
+            createLegendSample("", [
+              "path",
+              { class: `map-${layer}`, d: "M-15 0h30" }
+            ]),
+            name
+          )
+        )
+      )
+    )
+  );
+
+  // Auf schmalen Seiten zunächst zu, damit die Angaben zum Ort nah bleiben.
+  legend.open = !matchMedia("(max-width: 900px)").matches;
+  document.getElementById("mapLegend").append(legend);
+}
+
+function setupControls() {
+  const picker = createElement("div");
+
+  picker.id = "mapYear";
+  yearPicker = createYearPicker(picker, {
+    label: "Jahr",
+    years: mapState.years,
+    allLabel: "Alle Jahre",
+    isUpcoming: true,
+    onChange: (year) => {
+      stopPlaying();
+      chooseYear(year || null);
+    }
+  });
+  yearPicker.set("");
+
+  const hint = createElement(
+    "p",
+    "map-hint",
+    `„Abspielen“ zeigt die Jahre ${mapState.years[0]} bis ${mapState.years.at(-1)} nacheinander. ` +
+      "Die Kreise wachsen oder schrumpfen dabei mit den geplanten Ausgaben."
+  );
+
+  hint.id = "playHint";
+  playButton.setAttribute("aria-describedby", hint.id);
+  playButton.type = "button";
+  playButton.addEventListener("click", togglePlaying);
+  document.getElementById("mapFilters").append(
+    createElement(
+      "div",
+      "view-switch",
+      createElement("span", "view-switch-label", "Jahr"),
+      picker,
+      playButton
+    ),
+    hint,
+    createCategoryFilter()
+  );
+  createLegend();
+
+  const step = (offset) => () => {
+    const visible = visibleSites();
+    const index = visible.indexOf(mapState.site);
+    const start = index < 0 && offset < 0 ? 0 : index;
+
+    selectSite(visible.at((start + offset) % visible.length), true);
+    revealPlace();
+  };
+  // Noch nicht angesehene Orte zuerst
+  const surprise = () => {
+    const others = visibleSites().filter((site) => site !== mapState.site);
+    const fresh = others.filter(({ id }) => !mapState.found.has(id));
+    const pool = fresh.length > 0 ? fresh : others;
+
+    if (pool.length > 0) {
+      selectSite(pool[Math.floor(Math.random() * pool.length)], true);
+      revealPlace();
+    }
+  };
+
+  document.getElementById("tourButtons").append(
+    ...[
+      ["Vorheriger Ort", step(-1)],
+      ["Nächster Ort", step(1)],
+      ["Zufälliger Ort", surprise]
+    ].map(([name, listener]) => {
+      const button = createElement("button", "archive-chip", name);
+
+      button.type = "button";
+      button.addEventListener("click", listener);
+
+      return button;
+    })
+  );
+}
+
+function selectFromHash() {
+  const id = new URLSearchParams(location.hash.slice(1)).get("ort");
+  const site = mapState.sites.find((entry) => entry.id === id);
+
+  if (site) {
+    selectSite(site, true);
+  }
+}
+
+function createSiteButton(site) {
+  const button = createElement(
+    "button",
+    "archive-chip",
+    "Mehr zu diesem Ort",
+    createElement("span", "visually-hidden", `: ${site.name}`)
+  );
+
+  button.type = "button";
+  button.addEventListener("click", () => showOnMap(site));
+
+  return button;
+}
+
+const countProjects = ({ length }) => `${length} Vorhaben`;
+
+function renderSites(sites, city) {
+  const list = document.getElementById("placeList");
+
+  list.append(
     ...sites.map((site) => {
       const heading = createElement("h3", "", site.name);
 
@@ -271,48 +695,178 @@ function renderSites(sites, views) {
         heading.append(createElement("small", "", `Ungefähr: ${site.note}`));
       }
 
-      if (!views.some((view) => isInView(view, site))) {
+      if (!isInView(city, site)) {
         heading.append(
-          createElement("small", "", "Liegt außerhalb der beiden Karten.")
+          createElement("small", "", "Liegt außerhalb der Karte.")
         );
       }
 
-      return createElement("li", "", heading, createProjectEntries(site.projects));
+      return createElement(
+        "li",
+        "",
+        heading,
+        createCategoryList(site),
+        createProjectEntries(site.projects),
+        createSiteButton(site)
+      );
     })
   );
+  setupEntryViews(document.getElementById("placeViews"), {
+    title: "Alle Orte",
+    restName: "weitere Orte",
+    list,
+    entries: sites.map((site) => ({
+      name: site.name,
+      note: countProjects(site.projects),
+      value: site.total,
+      createContent: () => [
+        createCategoryList(site),
+        createProjectEntries(site.projects),
+        createSiteButton(site)
+      ]
+    }))
+  });
 }
 
-function renderProjectMap(investments, places, map) {
-  const { year, sites, located, unlocated } = groupProjects(
+/* Diagramme zu allen Vorhaben */
+
+function renderCharts(planned, years) {
+  // Was zu keinem Bereich der Karte gehört, steht unter "Weitere Bereiche".
+  const areas = [...CATEGORIES, { name: "Verwaltung, Sicherheit, Erholung" }]
+    .map((category) => {
+      const projects = planned.filter((project) =>
+        category.pattern
+          ? category.pattern.test(project.id)
+          : !categoryOf(project)
+      );
+
+      return { ...category, projects, value: sumExpenses(projects) };
+    })
+    .filter(({ value }) => value > 0)
+    .sort((first, second) => second.value - first.value);
+  const total = sumExpenses(planned);
+  const isLarge = ({ value, pattern }) => pattern && value / total >= 0.03;
+  const small = areas.filter((area) => !isLarge(area));
+  const slices = areas.filter(isLarge).map(({ name, className, projects, value }) => ({
+    name,
+    note: `${projects.length} Vorhaben`,
+    value,
+    className,
+    createContent: () => [
+      createProjectEntries(projects.slice(0, 5)),
+      ...(projects.length > 5
+        ? [createElement("p", "", describeMore(projects.slice(5)))]
+        : [])
+    ]
+  }));
+
+  if (small.length > 0) {
+    slices.push(
+      createRestSlice(
+        "Weitere Bereiche",
+        small.map(({ name }) => name).join(", "),
+        small.reduce((sum, { value }) => sum + value, 0),
+        () =>
+          small.map(({ name, value }) =>
+            createElement("li", "", `${name}: ${formatMillions(value)}`)
+          )
+      )
+    );
+  }
+
+  const block = createColumnChart(
+    "Ausgaben je Jahr",
+    years.map((year, index) => ({
+      year,
+      columns: [
+        {
+          kind: COLUMN_KINDS[PLANNED_COLUMNS[index]],
+          value: sumColumn(planned, "spending", PLANNED_COLUMNS[index])
+        }
+      ]
+    })),
+    years[0]
+  );
+
+  block.querySelector(".chart").before(createKindLegend(["draft", "plan", "forecast"]));
+  block.append(
+    createValueTable(
+      "Alle Vorhaben: Ausgaben in Euro",
+      ["Jahr", "Ausgaben"],
+      years.map((year, index) => [
+        String(year),
+        formatNumber(sumColumn(planned, "spending", PLANNED_COLUMNS[index]))
+      ])
+    )
+  );
+  document.getElementById("projectShares").append(
+    createRingChart(slices, {
+      formatValue: (value) => formatMillions(value),
+      formatTotal: (total) => [formatNumber(total / 1e6, 2), "Mio. €"]
+    })
+  );
+  document.getElementById("projectYears").append(block);
+}
+
+const describeMore = (projects) =>
+  `Dazu ${projects.length === 1 ? "kommt 1 weiteres" : `kommen ${projects.length} weitere`} ` +
+  `Vorhaben mit zusammen ${formatMillions(sumExpenses(projects))}.`;
+
+function renderProjectMap(investments, places, map, items) {
+  const { years, planned, sites, unlocated } = groupProjects(
     investments,
     places
   );
   const [city, oldTown] = map.views;
-  const inOldTown = sites.filter((site) => isInView(oldTown, site));
-  const inCity = sites.filter(
-    (site) => isInView(city, site) && !inOldTown.includes(site)
-  );
 
-  document.getElementById("mapSummary").textContent =
-    `${located.length} Vorhaben an ${sites.length} Orten, zusammen ` +
-    `${formatMillions(sumExpenses(located), 1)} von ${year} bis ${year + 3}.`;
-  document.getElementById("projectMaps").append(
-    createMapView(city, inCity, oldTown),
-    createMapView(oldTown, inOldTown)
-  );
-  selectSite(null);
-  renderSites(sites, map.views);
+  Object.assign(mapState, { sites, years, items: items ?? {} });
+  mapState.map = createProjectMap(document.getElementById("projectMap"), {
+    city,
+    oldTown,
+    sites: sites.filter((site) => isInView(city, site)),
+    onSelect: (site, isPointer) => {
+      selectSite(site);
+
+      if (isPointer) {
+        revealPlace();
+      }
+    }
+  });
+  setupControls();
+  renderSites(sites, city);
+  renderCharts(planned, years);
 
   document.getElementById("unlocatedSummary").textContent =
     `${unlocated.length} Vorhaben mit zusammen ` +
     `${formatMillions(sumExpenses(unlocated), 1)} betreffen mehrere Orte, ` +
     "haben keinen festen Ort oder er ist nicht bekannt.";
-  document.getElementById("unlocatedList").append(
-    createProjectEntries(unlocated)
-  );
+  setupEntryViews(document.getElementById("unlocatedList"), {
+    title: "Vorhaben ohne Ort",
+    restName: "weitere Vorhaben",
+    entries: unlocated.map((project) => ({
+      name: project.name,
+      note: categoryOf(project)?.name ?? "Weitere Bereiche",
+      value: project.expenses,
+      createContent: () => [createProjectEntries([project])]
+    }))
+  });
 
+  if (location.hash.startsWith("#ort=")) {
+    selectFromHash();
+  }
+
+  if (!mapState.site) {
+    const { hash } = location;
+
+    selectSite(null);
+    // Ein Sprungziel wie "#listTitle" bleibt in der Adresse.
+    history.replaceState(null, "", hash || location.href);
+  }
+
+  window.addEventListener("hashchange", selectFromHash);
   document.addEventListener("keydown", (event) => {
     if (event.key === "Escape") {
+      stopPlaying();
       selectSite(null);
     }
   });
@@ -320,14 +874,20 @@ function renderProjectMap(investments, places, map) {
 
 async function initProjectMap() {
   try {
-    const [investments, places, map] = await Promise.all(
-      ["investments", "project-places", "project-map"].map((name) =>
+    const [investments, places, map, items] = await Promise.all([
+      ...["investments", "project-places", "project-map"].map((name) =>
         loadJson(`data/${name}.json`)
-      )
-    );
+      ),
+      // Ohne diese Datei entfallen nur die Links zu den Tagesordnungen.
+      loadOptionalJson("data/place-items.json")
+    ]);
 
-    renderProjectMap(investments, places, map);
+    renderProjectMap(investments, places, map, items);
     document.getElementById("budgetContent").hidden = false;
+
+    if (mapState.site) {
+      revealPlace();
+    }
   } catch (error) {
     console.error("Karte konnte nicht geladen werden:", error);
     document.getElementById("budgetError").hidden = false;

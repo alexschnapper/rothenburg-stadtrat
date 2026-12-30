@@ -680,7 +680,12 @@ function validateProjectPlaces({ places, projects }, { documents }) {
     check(false, `${id} ist mehrfach vorhanden`);
   }
 
-  for (const { id, name, lat, lon, note, osm } of places) {
+  for (const { id, name, lat, lon, note, osm, search, icon } of places) {
+    check(
+      [undefined, "book", "music", "gate", "crane", "bridge", "cemetery"].includes(icon),
+      `${id}: Piktogramm gibt es nicht`
+    );
+    check(search === undefined || isText(search), `${id}: Suchwort ist leer`);
     check(isText(id) && isText(name) && isString(note), `${id} ist unvollständig`);
     // Noch nicht ermittelte Orte haben weder Koordinaten noch Quelle.
     check(

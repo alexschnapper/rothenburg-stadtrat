@@ -2,6 +2,13 @@
   {
     "date": "2026-12-30",
     "area": "budget",
+    "title": "Karte der Vorhaben zum Entdecken",
+    "text": "Spiele die Jahre bis 2030 ab, filtere nach Bereichen und sieh dir zu jedem Ort Ausgaben und passende Tagesordnungen an.",
+    "href": "vorhabenkarte.html"
+  },
+  {
+    "date": "2026-12-30",
+    "area": "budget",
     "title": "Haushalt im Rückblick bis 2011",
     "text": "Gewerbesteuer, Personal, Investitionen, Schulden und Rücklage lassen sich jetzt ab 2011 anzeigen. Wähle dafür „Alle Jahre ab 2011“. Zahlen, die noch fehlen, sind gekennzeichnet.",
     "href": "haushalt.html#trendTitle"

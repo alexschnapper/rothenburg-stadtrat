@@ -1,0 +1,861 @@
+{
+  "himmelweiher": {
+    "search": "Himmelweiher",
+    "matches": 10,
+    "items": [
+      {
+        "meeting": "2025-02-27",
+        "date": "2025-02-27",
+        "committee": "Stadtrat",
+        "number": "4",
+        "title": "Erschließung Baugebiet \"Am Himmelweiher\", Rothenburg ob der Tauber – Beauftragung der weiteren Leistungsphasen 5 - 9",
+        "isLinked": true
+      },
+      {
+        "meeting": "2026-07-30",
+        "date": "2026-07-30",
+        "committee": "Stadtrat",
+        "number": "6",
+        "title": "Bauleitplanung der Stadt Rothenburg ob der Tauber; Bebauungsplan XXX \"Am Himmelweiher\" 1. Abwägung der eingegangenen Stellungnahmen der Öffentlichkeit sowie der Träger öffentlicher Belange und der Nachbargemeinden gemäß § 3 Abs. 2, § 4 Abs. 2 BauGB 2. Satzungsbeschluss",
+        "isLinked": false
+      },
+      {
+        "meeting": "2026-02-26",
+        "date": "2026-02-26",
+        "committee": "Stadtrat",
+        "number": "5",
+        "title": "Bauleitplanung der Stadt Rothenburg ob der Tauber; Bebauungsplan XXX „Am Himmelweiher“ Billigungs- und Auslegungsbeschluss für die Beteiligung der Öffentlichkeit, der Behörden und sonstigen Träger öffentlicher Belange sowie der Nachbargemeinden (§ 3 Abs. 2 und § 4 Abs. 2 BauGB) – 3. Auslegung",
+        "isLinked": false
+      },
+      {
+        "meeting": "2025-12-08",
+        "date": "2025-12-08",
+        "committee": "Stadtrat",
+        "number": "1",
+        "title": "Bebauungsplan XXX „Am Himmelweiher“ – Grundsatzbeschluss zur Änderung des Bebauungsplans XXX „Am Himmelweiher“ im Bauleitverfahren mit dem Erfordernis einer erneuten 3. Auslegung",
+        "isLinked": false
+      }
+    ]
+  },
+  "reichsstadthalle": {
+    "search": "Reichsstadthalle",
+    "matches": 35,
+    "items": [
+      {
+        "meeting": "2026-12-17",
+        "date": "2026-12-17",
+        "committee": "Stadtrat",
+        "number": "4.2",
+        "title": "Energetische Sanierung der Reichsstadthalle –Aufzüge (RSH 460)",
+        "isLinked": true
+      },
+      {
+        "meeting": "2026-11-26",
+        "date": "2026-11-26",
+        "committee": "Stadtrat",
+        "number": "15.1",
+        "title": "Energetische Sanierung der Reichsstadthalle – Vergabe der Putz und Malerarbeiten (RSH 38034)",
+        "isLinked": true
+      },
+      {
+        "meeting": "2026-10-01",
+        "date": "2026-10-01",
+        "committee": "Stadtrat",
+        "number": "13.1",
+        "title": "Energetische Sanierung der Reichsstadthalle – Vergabe der Elektroarbeiten (RSH 440)",
+        "isLinked": true
+      },
+      {
+        "meeting": "2026-10-01",
+        "date": "2026-10-01",
+        "committee": "Stadtrat",
+        "number": "13.2",
+        "title": "Energetische Sanierung der Reichsstadthalle – Vergabe der Trockenbauarbeiten (2)",
+        "isLinked": true
+      }
+    ]
+  },
+  "mittelschule": {
+    "search": "Mittelschule",
+    "matches": 30,
+    "items": [
+      {
+        "meeting": "2026-07-13-finanz",
+        "date": "2026-07-13",
+        "committee": "Finanzausschuss",
+        "number": "4",
+        "title": "Überplanmäßige Ausgabe Haushaltsstelle 0.2130.7130 (Verwaltungsumlage Schulverband Mittelschule)",
+        "isLinked": false
+      },
+      {
+        "meeting": "2026-05-12",
+        "date": "2026-05-12",
+        "committee": "Stadtrat",
+        "number": "13",
+        "title": "Bestellung der Verbandsräte/Verbandsrätinnen des Schulverbands Valentin-Ickelsamer-Mittelschule",
+        "isLinked": false
+      },
+      {
+        "meeting": "2025-09-25",
+        "date": "2025-09-25",
+        "committee": "Stadtrat",
+        "number": "2",
+        "title": "Entstehung eines Bikeparks auf dem landwirtschaftlichen Grundstück, Flst.Nr. 2219, Leonhardshöh, in der Nähe des Schulzentrums Valentin-Ickelsamer-Mittelschule, Reichsstadtgymnasium und Montessorischule",
+        "isLinked": false
+      },
+      {
+        "meeting": "2025-05-22",
+        "date": "2025-05-22",
+        "committee": "Stadtrat",
+        "number": "5",
+        "title": "Bestellung eines zusätzlichen Verbandsrates für den Schulverband Valentin-Ickelsamer-Mittelschule",
+        "isLinked": false
+      }
+    ]
+  },
+  "roedertor": {
+    "search": "Rödertor",
+    "matches": 4,
+    "items": []
+  },
+  "grundschule": {
+    "search": "Grundschule",
+    "matches": 124,
+    "items": [
+      {
+        "meeting": "2026-10-19-bau",
+        "date": "2026-10-19",
+        "committee": "Bauausschuss",
+        "number": "3.2",
+        "title": "Erweiterungsbau Toppler Grundschule – Beauftragung Nachtrag 02 LV TOP 3.39 Gewerk Trockenbau und Akustik-Abhangdecken, Fa. Lindner SE",
+        "isLinked": true
+      },
+      {
+        "meeting": "2026-07-20-bau",
+        "date": "2026-07-20",
+        "committee": "Bauausschuss",
+        "number": "2.2",
+        "title": "Erweiterungsbau Toppler-Grundschule – Vergabe des Gewerks 6.27 Ausstattung – loses Mobiliar",
+        "isLinked": true
+      },
+      {
+        "meeting": "2026-05-21",
+        "date": "2026-05-21",
+        "committee": "Stadtrat",
+        "number": "6.1",
+        "title": "Erweiterungsbau Toppler-Grundschule – Vergabe der Tischlerarbeiten - Einbaumobiliar Gewerk 3.27.1 (2) und Mengenmehrung im Gewerk 3.39 Trockenbau und Akustikabhangdecken",
+        "isLinked": true
+      },
+      {
+        "meeting": "2026-04-20-bau",
+        "date": "2026-04-20",
+        "committee": "Bauausschuss",
+        "number": "4.1",
+        "title": "Erweiterung Toppler-Grundschule – erneute Vergabe der Sanitärarbeiten, Gewerk 4.42",
+        "isLinked": true
+      }
+    ]
+  },
+  "gewerbegebiet-nord": {
+    "search": "Gewerbegebiet Nord",
+    "matches": 15,
+    "items": [
+      {
+        "meeting": "2019-05-23",
+        "date": "2019-05-23",
+        "committee": "Stadtrat",
+        "number": "4",
+        "title": "Bebauungsplan Nr. XXXI \"Gewerbegebiet Nord\"; Billigungs- und Auslegungsbeschluss für die frühzeitige Beteiligung der Öffentlichkeit, der Behörden, der Träger öffentlicher Belange sowie der Nachbargemeinden",
+        "isLinked": false
+      },
+      {
+        "meeting": "2018-09-27",
+        "date": "2018-09-27",
+        "committee": "Stadtrat",
+        "number": "3",
+        "title": "Bauleitplanung der Stadt Rothenburg ob der Tauber; Aufstellungsbeschluss für den Bebauungsplan Nr. XXXI - Gewerbegebiet Nord",
+        "isLinked": false
+      },
+      {
+        "meeting": "2018-09-20-bau",
+        "date": "2018-09-20",
+        "committee": "Bauausschuss",
+        "number": "3.1",
+        "title": "Bauleitplanung der Stadt Rothenburg ob der Tauber; Aufstellungsbeschluss für den Bebauungsplan Nr. XXXI – Gewerbegebiet Nord",
+        "isLinked": false
+      },
+      {
+        "meeting": "2011-02-24",
+        "date": "2011-02-24",
+        "committee": "Stadtrat",
+        "number": "3",
+        "title": "Gemeinde Gebsattel, Aufstellung des Bebauungsplans Gewerbegebiet Nordost, Beteiligung der Stadt am Verfahren - Bezug VL 411/2010",
+        "isLinked": false
+      }
+    ]
+  },
+  "gewerbegebiet-suedwest": {
+    "search": "Gewerbegebiet Südwest",
+    "matches": 9,
+    "items": [
+      {
+        "meeting": "2014-09-25",
+        "date": "2014-09-25",
+        "committee": "Stadtrat",
+        "number": "12.3",
+        "title": "Straßenfertigstellung Gewerbegebiet Südwest",
+        "isLinked": false
+      },
+      {
+        "meeting": "2011-09-29",
+        "date": "2011-09-29",
+        "committee": "Stadtrat",
+        "number": "8",
+        "title": "Bauleitplanung der Stadt Rothenburg ob der Tauber, Bebauungsplan VIII B - Gewerbegebiet Südwest - Tektur 1; Satzungsbeschluss",
+        "isLinked": false
+      },
+      {
+        "meeting": "2011-06-30",
+        "date": "2011-06-30",
+        "committee": "Stadtrat",
+        "number": "7",
+        "title": "Bauleitplanung der Stadt Rothenburg ob der Tauber; Aufstellungsbeschluss zur Änderung des Bebauungsplans VIII B - Gewerbegebiet Südwest – Tektur 1",
+        "isLinked": false
+      }
+    ]
+  },
+  "bauhof": {
+    "search": "Bauhof",
+    "matches": 26,
+    "items": [
+      {
+        "meeting": "2017-09-28",
+        "date": "2017-09-28",
+        "committee": "Stadtrat",
+        "number": "11",
+        "title": "Planung und Bau einer Kalthalle am städt. Bauhof, Am Igelsbach 15, Rothenburg ob der Tauber - Architektenleistungen",
+        "isLinked": false
+      },
+      {
+        "meeting": "2017-03-13-bau",
+        "date": "2017-03-13",
+        "committee": "Bauausschuss",
+        "number": "4.2",
+        "title": "Städt. Bauhof Rothenburg ob der Tauber, Am Igelsbach 15; Erweiterungsbau - Waschplatzüberdachung",
+        "isLinked": false
+      }
+    ]
+  },
+  "wolffstrasse": {
+    "search": "Wolffstraße",
+    "matches": 7,
+    "items": [
+      {
+        "meeting": "2026-06-25",
+        "date": "2026-06-25",
+        "committee": "Stadtrat",
+        "number": "6",
+        "title": "Bauleitplanung der Stadt Rothenburg ob der Tauber; vorhabenbezogener Bebauungsplan XLIV \"Urbanes Leben an der Wolffstraße\"; - Durchführungsvertrag",
+        "isLinked": false
+      },
+      {
+        "meeting": "2026-06-25",
+        "date": "2026-06-25",
+        "committee": "Stadtrat",
+        "number": "7",
+        "title": "Bauleitplanung der Stadt Rothenburg ob der Tauber; Vorhabenbezogener Bebauungsplan XLIV \"Urbanes Leben an der Wolffstraße\"; 1. Abwägung der eingegangenen Stellungnahmen der Träger öffentlicher Belange, Behörden, Nachbargemeinden und der Öffentlichkeit (§ 3 Abs. 1, § 4 Abs. 1 und § 2 Abs. 2 BauGB) 2. Satzungsbeschluss",
+        "isLinked": false
+      },
+      {
+        "meeting": "2025-10-23",
+        "date": "2025-10-23",
+        "committee": "Stadtrat",
+        "number": "4",
+        "title": "Bauleitplanung der Stadt Rothenburg ob der Tauber; Vorhabenbezogener Bebauungsplan XLIV \"Urbanes Leben an der Wolffstraße\"; – Abwägung der eingegangenen Stellungnahmen der Öffentlichkeit, der Träger öffentlicher Belange und der Behörden aus der frühzeitigen Beteiligung – Billigungs- und Auslegungsbeschluss zur Beteiligung der Öffentlichkeit, der Behörden und sonstigen Träger öffentlicher Belange sowie der Nachbargemeinden gem. § 3 Abs. 2, § 4 Abs. 2 und § 2 Abs. 2 BauGB",
+        "isLinked": false
+      },
+      {
+        "meeting": "2025-07-31",
+        "date": "2025-07-31",
+        "committee": "Stadtrat",
+        "number": "2",
+        "title": "Bauleitplanung der Stadt Rothenburg ob der Tauber; vorhabenbezogener Bebauungsplan XLIV „Urbanes Leben an der Wolffstraße“; - Aufstellungsbeschluss - Billigungs- und Auslegungsbeschluss für die frühzeitige Beteiligung der Öffentlichkeit, der Behörden und sonstigen Träger öffentlicher Belange sowie der Nachbargemeinden (§ 3 Abs. 1, § 4 Abs. 1 und § 2 Abs. 2 BauGB)",
+        "isLinked": false
+      }
+    ]
+  },
+  "rothenburgmuseum": {
+    "search": "RothenburgMuseum",
+    "matches": 13,
+    "items": [
+      {
+        "meeting": "2026-07-06-kultur",
+        "date": "2026-07-06",
+        "committee": "Kulturausschuss",
+        "number": "5",
+        "title": "Bericht aus dem RothenburgMuseum und der Kultur",
+        "isLinked": false
+      },
+      {
+        "meeting": "2026-03-23-kultur",
+        "date": "2026-03-23",
+        "committee": "Kulturausschuss",
+        "number": "3",
+        "title": "Bilanz und Ausblick RothenburgMuseum, inklusive Ausblick \"Kultur im Klosterhof\" 2026",
+        "isLinked": false
+      },
+      {
+        "meeting": "2025-12-01-kultur",
+        "date": "2025-12-01",
+        "committee": "Kulturausschuss",
+        "number": "5",
+        "title": "Bilanz und Ausblick RothenburgMuseum, inklusive Bilanz \"Kultur im Klosterhof\"",
+        "isLinked": false
+      },
+      {
+        "meeting": "2025-03-31-kultur",
+        "date": "2025-03-31",
+        "committee": "Kulturausschuss",
+        "number": "4",
+        "title": "Bilanz und Ausblick RothenburgMuseum, inklusive Vorschau \"Kultur im Klosterhof\"",
+        "isLinked": false
+      }
+    ]
+  },
+  "georgengasse-markt-kirchplatz": {
+    "search": "Georgengasse",
+    "matches": 10,
+    "items": [
+      {
+        "meeting": "2026-02-26",
+        "date": "2026-02-26",
+        "committee": "Stadtrat",
+        "number": "8.3",
+        "title": "Sanierung der Georgengasse und des Marktes – Vergabe der Straßen- und Kanalarbeiten und der Tiefbauarbeiten für Versorgungsleitungen",
+        "isLinked": true
+      },
+      {
+        "meeting": "2025-09-25",
+        "date": "2025-09-25",
+        "committee": "Stadtrat",
+        "number": "13",
+        "title": "Sanierung Georgengasse – Oberflächengestaltung",
+        "isLinked": true
+      },
+      {
+        "meeting": "2017-02-13-bau",
+        "date": "2017-02-13",
+        "committee": "Bauausschuss",
+        "number": "3.3",
+        "title": "Georgengasse 6, Nutzungsänderung im I. OG - Büroräume zu Einrichtung für Ausbildungsmaßnahmen",
+        "isLinked": false
+      }
+    ]
+  },
+  "bruecke-noerdlinger-strasse": {
+    "search": "Brücke Nördlinger",
+    "matches": 4,
+    "items": [
+      {
+        "meeting": "2026-05-21",
+        "date": "2026-05-21",
+        "committee": "Stadtrat",
+        "number": "3",
+        "title": "Errichtung einer Geh- und Radwegbrücke, Nördlinger Straße – Nachträge 01 - 03",
+        "isLinked": true
+      },
+      {
+        "meeting": "2025-07-31",
+        "date": "2025-07-31",
+        "committee": "Stadtrat",
+        "number": "3",
+        "title": "Staatsstraße 2419 Rothenburg ob der Tauber - B25 (Dorfgütingen); Vereinbarung über die Planung, den Bau, die Straßenbaulast und die spätere Unterhaltung eines Geh- und Radwegs bei Abschnitt 540, Station 0,000 bis 0,716 und Station 0,610 bis 0,880",
+        "isLinked": true
+      },
+      {
+        "meeting": "2025-04-10",
+        "date": "2025-04-10",
+        "committee": "Stadtrat",
+        "number": "4.1",
+        "title": "Nördlinger Straße über St 2419: Ersatzneubau einer Geh- und Radwegbrücke",
+        "isLinked": true
+      }
+    ]
+  },
+  "kreuzung-bahnhofstrasse": {
+    "search": "Obere Bahnhofstraße",
+    "matches": 4,
+    "items": [
+      {
+        "meeting": "2018-09-20-bau",
+        "date": "2018-09-20",
+        "committee": "Bauausschuss",
+        "number": "3.2",
+        "title": "Obere Bahnhofstraße 21, Antrag auf Vorbescheid - Umnutzung einer Ladeneinheit im EG in ein Wettbüro",
+        "isLinked": false
+      },
+      {
+        "meeting": "2015-04-30",
+        "date": "2015-04-30",
+        "committee": "Stadtrat",
+        "number": "2",
+        "title": "Rückbenennung der Ludwig-Siebert-Straße in Obere Bahnhofstraße",
+        "isLinked": false
+      }
+    ]
+  },
+  "nuschweg": {
+    "search": "Nuschweg",
+    "matches": 5,
+    "items": [
+      {
+        "meeting": "2025-03-27",
+        "date": "2025-03-27",
+        "committee": "Stadtrat",
+        "number": "2",
+        "title": "Ehem. Brauhaus, Nuschweg 2, Rothenburg ob der Tauber; – Präsentation neuer Planungsvariante sowie Aufstellungsbeschluss des Bebauungsplans Nr. XXVI \"Brauhausareal\" und 15. Änderung des Flächennutzungsplans",
+        "isLinked": false
+      },
+      {
+        "meeting": "2019-07-25",
+        "date": "2019-07-25",
+        "committee": "Stadtrat",
+        "number": "5.2",
+        "title": "Verkauf des ehem. Brauhauses, Nuschweg 2, Rothenburg ob der Tauber - Investorenangebotsverfahren - Feststellung des Bewertungsergebnisses",
+        "isLinked": false
+      },
+      {
+        "meeting": "2018-11-29",
+        "date": "2018-11-29",
+        "committee": "Stadtrat",
+        "number": "9",
+        "title": "Ehem. Brauhaus, Nuschweg 2, Rothenburg ob der Tauber - Grundsatzentscheidung über zukünftige Nutzung",
+        "isLinked": false
+      }
+    ]
+  },
+  "spitalgasse": {
+    "search": "Spitalgasse",
+    "matches": 66,
+    "items": [
+      {
+        "meeting": "2026-02-26",
+        "date": "2026-02-26",
+        "committee": "Stadtrat",
+        "number": "8.4",
+        "title": "Kanal Spitalgasse — Vergabe des Schachtbauwerks (3)",
+        "isLinked": true
+      },
+      {
+        "meeting": "2025-10-23",
+        "date": "2025-10-23",
+        "committee": "Stadtrat",
+        "number": "17.1",
+        "title": "1. Ergänzung: Kanal Spitalgasse – Schachtbauwerk",
+        "isLinked": true
+      },
+      {
+        "meeting": "2026-09-28-bau",
+        "date": "2026-09-28",
+        "committee": "Bauausschuss",
+        "number": "2.1",
+        "title": "Spitalgasse 12, Sanierung sowie Änderung bestehende Balkonanlage",
+        "isLinked": false
+      },
+      {
+        "meeting": "2026-09-28-bau",
+        "date": "2026-09-28",
+        "committee": "Bauausschuss",
+        "number": "3.1",
+        "title": "Spitalgasse Rothenburg ob der Tauber - Begrünung",
+        "isLinked": false
+      }
+    ]
+  },
+  "vorbachstrasse": {
+    "search": "Vorbachstraße",
+    "matches": 4,
+    "items": [
+      {
+        "meeting": "2013-03-21",
+        "date": "2013-03-21",
+        "committee": "Stadtrat",
+        "number": "6.6",
+        "title": "Vorbachstraße - Sicherung Felswand",
+        "isLinked": false
+      },
+      {
+        "meeting": "2012-11-29",
+        "date": "2012-11-29",
+        "committee": "Stadtrat",
+        "number": "2",
+        "title": "Vorbachstraße - Sicherung Felswand",
+        "isLinked": false
+      }
+    ]
+  },
+  "jugendzentrum": {
+    "search": "Jugendzentrum",
+    "matches": 9,
+    "items": [
+      {
+        "meeting": "2017-05-18",
+        "date": "2017-05-18",
+        "committee": "Stadtrat",
+        "number": "2",
+        "title": "Bericht Jugendzentrum",
+        "isLinked": false
+      },
+      {
+        "meeting": "2016-06-23-finanz",
+        "date": "2016-06-23",
+        "committee": "Finanzausschuss",
+        "number": "2",
+        "title": "Bericht Jugendzentrum",
+        "isLinked": false
+      },
+      {
+        "meeting": "2014-01-30",
+        "date": "2014-01-30",
+        "committee": "Stadtrat",
+        "number": "3",
+        "title": "Bericht Jugendzentrum über die Neukonzeption der gemeindlichen und offenen Jugendarbeit",
+        "isLinked": false
+      },
+      {
+        "meeting": "2013-07-25",
+        "date": "2013-07-25",
+        "committee": "Stadtrat",
+        "number": "5",
+        "title": "Jugendzentrum, Deutschherrngasse 1, Rothenburg ob der Tauber - Deckensanierung - Haushaltsüberschreitung",
+        "isLinked": false
+      }
+    ]
+  },
+  "friedhof": {
+    "search": "Friedhof",
+    "matches": 24,
+    "items": [
+      {
+        "meeting": "2026-11-26",
+        "date": "2026-11-26",
+        "committee": "Stadtrat",
+        "number": "2",
+        "title": "Neukalkulation der Friedhofsgebühren für den Zeitraum 2027 bis 2030",
+        "isLinked": false
+      },
+      {
+        "meeting": "2026-11-26",
+        "date": "2026-11-26",
+        "committee": "Stadtrat",
+        "number": "3",
+        "title": "Neufassung der Friedhofsgebührensatzung zum 01.01.2027",
+        "isLinked": false
+      },
+      {
+        "meeting": "2026-11-26",
+        "date": "2026-11-26",
+        "committee": "Stadtrat",
+        "number": "4",
+        "title": "Zweite Änderung der Friedhofssatzung der Stadt Rothenburg ob der Tauber",
+        "isLinked": false
+      },
+      {
+        "meeting": "2026-03-26",
+        "date": "2026-03-26",
+        "committee": "Stadtrat",
+        "number": "7",
+        "title": "Antrag Hospizverein Rothenburg e.V. zur Nutzung des Friedhofs als Begegnungsstätte „Gesprächsbank\"",
+        "isLinked": false
+      }
+    ]
+  },
+  "kreuzung-bettenfeld-schnepfendorf": {
+    "search": "Schnepfendorf",
+    "matches": 9,
+    "items": [
+      {
+        "meeting": "2026-10-01",
+        "date": "2026-10-01",
+        "committee": "Stadtrat",
+        "number": "5",
+        "title": "Kostenbeteiligung an der Errichtung einer Lichtsignalanlage an der Kreuzung ST 1022 / Schnepfendorf / Bettenfeld - Vereinbarung über die Änderung und den künftigen Unterhalt",
+        "isLinked": false
+      },
+      {
+        "meeting": "2025-10-23",
+        "date": "2025-10-23",
+        "committee": "Stadtrat",
+        "number": "5",
+        "title": "Bauleitplanung der Stadt Rothenburg ob der Tauber; Vorhabenbezogener Bebauungsplan XLV \"Agri-PV Schnepfendorf\" sowie 22. Änderung des Flächennutzungsplans – Aufstellungsbeschluss",
+        "isLinked": false
+      },
+      {
+        "meeting": "2025-10-23",
+        "date": "2025-10-23",
+        "committee": "Stadtrat",
+        "number": "12",
+        "title": "Kostenbeteiligung an der Errichtung einer Lichtsignalanlage an der Kreuzung ST1022/Schnepfendorf/Bettenfeld",
+        "isLinked": false
+      },
+      {
+        "meeting": "2017-09-18-bau",
+        "date": "2017-09-18",
+        "committee": "Bauausschuss",
+        "number": "2.5",
+        "title": "Bauvoranfrage - Neubau eines Einfamilienhauses, Schnepfendorf 7 (Flur-Nr. 838)",
+        "isLinked": false
+      }
+    ]
+  },
+  "stadtbuecherei": {
+    "search": "Stadtbücherei",
+    "matches": 13,
+    "items": [
+      {
+        "meeting": "2014-10-23",
+        "date": "2014-10-23",
+        "committee": "Stadtrat",
+        "number": "3",
+        "title": "Bericht über die Stadtbücherei durch deren Leiterin, Frau Hannelore Hochbauer",
+        "isLinked": false
+      },
+      {
+        "meeting": "2013-07-25",
+        "date": "2013-07-25",
+        "committee": "Stadtrat",
+        "number": "2",
+        "title": "Bericht über die Entwicklung der Stadtbücherei durch deren Leiterin, Frau Hannelore Hochbauer",
+        "isLinked": false
+      },
+      {
+        "meeting": "2013-07-25",
+        "date": "2013-07-25",
+        "committee": "Stadtrat",
+        "number": "3",
+        "title": "Beschaffung eines Programms zur Ausleihe von elektronischen Büchern für die Stadtbücherei",
+        "isLinked": false
+      },
+      {
+        "meeting": "2012-07-26",
+        "date": "2012-07-26",
+        "committee": "Stadtrat",
+        "number": "1",
+        "title": "Bericht über die Stadtbücherei",
+        "isLinked": false
+      }
+    ]
+  },
+  "stadtarchiv": {
+    "search": "Stadtarchiv",
+    "matches": 14,
+    "items": [
+      {
+        "meeting": "2015-10-01-finanz",
+        "date": "2015-10-01",
+        "committee": "Finanzausschuss",
+        "number": "2",
+        "title": "Stadtarchiv, Milchmarkt 2, Rothenburg ob der Tauber; Einbau einer Fahrregalanlage",
+        "isLinked": false
+      },
+      {
+        "meeting": "2015-06-25",
+        "date": "2015-06-25",
+        "committee": "Stadtrat",
+        "number": "6.2",
+        "title": "Stadtarchiv, Milchmarkt 2, Rothenburg ob der Tauber - Ertüchtigung einer Trockenbauwand zu F 90-Wand u.Einbau von Brandschutztüren T 30 Nachtrag",
+        "isLinked": false
+      },
+      {
+        "meeting": "2014-09-25",
+        "date": "2014-09-25",
+        "committee": "Stadtrat",
+        "number": "4",
+        "title": "Änderungen im Stadtarchiv",
+        "isLinked": false
+      }
+    ]
+  },
+  "campus": {
+    "search": "Campus",
+    "matches": 17,
+    "items": [
+      {
+        "meeting": "2025-09-25",
+        "date": "2025-09-25",
+        "committee": "Stadtrat",
+        "number": "15",
+        "title": "Entsiegelung des Campushofes am Hornburgweg für die Wiederherstellung der natürlichen Bodenfunktionen",
+        "isLinked": false
+      },
+      {
+        "meeting": "2025-07-31",
+        "date": "2025-07-31",
+        "committee": "Stadtrat",
+        "number": "7",
+        "title": "Entsiegelung Campus-Hof (ehem. Luitpold-Schulhof): KfW-Förderung zugesagt",
+        "isLinked": false
+      },
+      {
+        "meeting": "2018-07-09-bau",
+        "date": "2018-07-09",
+        "committee": "Bauausschuss",
+        "number": "4.1",
+        "title": "Außenanlagen Campusparkplatz, Hornburgweg 26, Rothenburg ob der Tauber - Pflasterarbeiten",
+        "isLinked": false
+      },
+      {
+        "meeting": "2015-12-17",
+        "date": "2015-12-17",
+        "committee": "Stadtrat",
+        "number": "3",
+        "title": "Campus Rothenburg der Hochschule Ansbach Übernahme der Betriebskosten",
+        "isLinked": false
+      }
+    ]
+  },
+  "musikschule": {
+    "search": "Musikschule",
+    "matches": 13,
+    "items": [
+      {
+        "meeting": "2025-09-25",
+        "date": "2025-09-25",
+        "committee": "Stadtrat",
+        "number": "6",
+        "title": "Änderung der Gebührensatzung der städtischen Musikschule ab 01.10.2025",
+        "isLinked": false
+      },
+      {
+        "meeting": "2025-06-26",
+        "date": "2025-06-26",
+        "committee": "Stadtrat",
+        "number": "8",
+        "title": "Gebührenerhöhung des „Auswärtigenzuschlags“ zum 1.10.2025 für Musikschüler aus den Umlandgemeinden",
+        "isLinked": false
+      },
+      {
+        "meeting": "2015-07-30",
+        "date": "2015-07-30",
+        "committee": "Stadtrat",
+        "number": "6",
+        "title": "Änderung der Gebührensatzung der städtischen Musikschule",
+        "isLinked": false
+      },
+      {
+        "meeting": "2015-07-23-finanz",
+        "date": "2015-07-23",
+        "committee": "Finanzausschuss",
+        "number": "4",
+        "title": "Vertrag zum Kopieren von Noten in Musikschulen",
+        "isLinked": false
+      }
+    ]
+  },
+  "mehrzweckhalle": {
+    "search": "Mehrzweckhalle",
+    "matches": 79,
+    "items": [
+      {
+        "meeting": "2019-05-23",
+        "date": "2019-05-23",
+        "committee": "Stadtrat",
+        "number": "8",
+        "title": "Kostenaufstellung Mehrzweckhalle - Ergänzung",
+        "isLinked": false
+      },
+      {
+        "meeting": "2019-04-11",
+        "date": "2019-04-11",
+        "committee": "Stadtrat",
+        "number": "5",
+        "title": "Kostenaufstellung Errichtung und Betrieb Mehrzweckhalle",
+        "isLinked": false
+      },
+      {
+        "meeting": "2018-07-26",
+        "date": "2018-07-26",
+        "committee": "Stadtrat",
+        "number": "5",
+        "title": "Mehrzweckhalle, Friedrich-Hörner-Weg 11, Strom- und Wasserkosten - Haushaltsüberschreitung",
+        "isLinked": false
+      },
+      {
+        "meeting": "2018-07-26",
+        "date": "2018-07-26",
+        "committee": "Stadtrat",
+        "number": "9",
+        "title": "Namensgebung für die Mehrzweckhalle",
+        "isLinked": false
+      }
+    ]
+  },
+  "klingentor": {
+    "search": "Klingentor",
+    "matches": 6,
+    "items": [
+      {
+        "meeting": "2026-02-26",
+        "date": "2026-02-26",
+        "committee": "Stadtrat",
+        "number": "6",
+        "title": "Antrag der UR-Fraktion vom 29.12.2025 auf Prüfung der Absicherung der Fußgänger am Klingentor und der Verbesserung der Verkehrssituation zum Weihnachtsmarkt",
+        "isLinked": false
+      },
+      {
+        "meeting": "2026-02-23-bau",
+        "date": "2026-02-23",
+        "committee": "Bauausschuss",
+        "number": "2.1",
+        "title": "Bürgerfest „Kunst an der Mauer/Lieder in der Bastei“ in der Klingentorbastei am 20.06.2026",
+        "isLinked": false
+      },
+      {
+        "meeting": "2015-03-09-bau",
+        "date": "2015-03-09",
+        "committee": "Bauausschuss",
+        "number": "3.1",
+        "title": "Pflasterarbeiten Klingentorbastei",
+        "isLinked": false
+      }
+    ]
+  },
+  "bauschuttdeponie": {
+    "search": "Gothsteige",
+    "matches": 7,
+    "items": [
+      {
+        "meeting": "2026-11-26",
+        "date": "2026-11-26",
+        "committee": "Stadtrat",
+        "number": "9",
+        "title": "Einstellung der Grüngutannahme an der Gothsteige",
+        "isLinked": false
+      },
+      {
+        "meeting": "2018-07-26",
+        "date": "2018-07-26",
+        "committee": "Stadtrat",
+        "number": "8.3",
+        "title": "Müllumladestation, An der Gothsteige 10, Rothenburg ob der Tauber - Baumeisterarbeiten",
+        "isLinked": false
+      },
+      {
+        "meeting": "2017-05-08-bau",
+        "date": "2017-05-08",
+        "committee": "Bauausschuss",
+        "number": "5.2",
+        "title": "Errichtung von Grundwassermessstellen im Bereich der Inertabfalldeponie An der Gothsteige 10",
+        "isLinked": false
+      },
+      {
+        "meeting": "2013-04-25",
+        "date": "2013-04-25",
+        "committee": "Stadtrat",
+        "number": "8.4",
+        "title": "Neubau einer Lager- und Gerätehalle, An der Gothsteige, Rothenburg ob der Tauber - Zimmererarbeiten",
+        "isLinked": false
+      }
+    ]
+  }
+}

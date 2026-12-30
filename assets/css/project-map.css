@@ -1,19 +1,25 @@
 /* Karte der Vorhaben, ergänzt budget.css */
 
-.project-maps {
+/* Breite Seiten: Karte links, Einzelheiten rechts daneben */
+.map-layout {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 20px;
+  grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+  gap: 24px;
   align-items: start;
 }
 
-.project-maps figure {
-  margin: 0;
+/* Bleibt im Bild, während rechts die Einzelheiten weiterlaufen. */
+.map-layout > div:first-child {
+  position: sticky;
+  top: 12px;
 }
 
-.project-maps figcaption {
-  margin-bottom: 6px;
-  font-weight: 750;
+.map-layout + p + p {
+  margin-top: 16px;
+}
+
+.map-frame {
+  position: relative;
 }
 
 .project-map {
@@ -31,47 +37,45 @@
   stroke-linejoin: round;
 }
 
+.project-map path,
+.map-pointer line {
+  vector-effect: non-scaling-stroke;
+}
+
+/* Vergrößert verschiebt der Finger die Karte statt der Seite. */
+.project-map.is-zoomed {
+  touch-action: none;
+  cursor: grab;
+}
+
+.map-ground {
+  fill: var(--surface-soft);
+}
+
 .map-river {
   stroke: #8fb8d6;
-  stroke-width: 10;
+  stroke-width: 6px;
 }
 
 .map-rail {
   stroke: #77716a;
-  stroke-width: 4;
-  stroke-dasharray: 14 8;
+  stroke-width: 2px;
+  stroke-dasharray: 8 5;
 }
 
 .map-minor {
   stroke: #ddd4c6;
-  stroke-width: 5;
+  stroke-width: 2px;
 }
 
 .map-major {
   stroke: #c7b9a4;
-  stroke-width: 9;
+  stroke-width: 4px;
 }
 
 .map-wall {
   stroke: #77716a;
-  stroke-width: 6;
-}
-
-.map-inset {
-  fill: rgb(255 255 255 / 70%);
-  stroke: var(--ink);
-  stroke-width: 4;
-  stroke-dasharray: 16 10;
-}
-
-.project-map text {
-  font-size: 48px;
-  font-weight: 750;
-  text-anchor: middle;
-}
-
-.map-label {
-  fill: var(--ink);
+  stroke-width: 3px;
 }
 
 .map-marker {
@@ -81,7 +85,7 @@
 
 .map-pointer line {
   stroke: var(--ink);
-  stroke-width: 4;
+  stroke-width: 1.5px;
 }
 
 .map-pointer circle {
@@ -89,32 +93,145 @@
 }
 
 .map-disc {
+  fill: var(--slice-color);
+  stroke: var(--surface);
+  stroke-width: 2;
+}
+
+.project-map .map-icon {
+  stroke: #ffffff;
+  stroke-width: 1.8px;
+}
+
+/* Ohne Ausgaben im gewählten Jahr: nur Umriss */
+.is-empty .map-disc {
   fill: var(--surface);
+  stroke: var(--slice-color);
+  stroke-dasharray: 4 3;
+}
+
+.project-map .is-empty .map-icon {
+  stroke: var(--slice-color);
+}
+
+.map-marker:hover .map-disc,
+.map-marker[aria-pressed="true"] .map-disc,
+.is-chosen .map-disc {
   stroke: var(--ink);
-  stroke-width: 6;
+  stroke-width: 4;
 }
 
-.map-marker:hover .map-disc {
-  fill: var(--surface-wood);
+/* Ring um den gewählten Ort. Ohne Bewegung bleibt er stehen. */
+.map-pulse {
+  display: none;
+  pointer-events: none;
+  fill: none;
+  stroke: var(--ink);
+  stroke-width: 3;
+  transform: scale(1.45);
 }
 
-/* Auswahl: gefüllt und mit weißer Zahl */
-.map-marker[aria-pressed="true"] .map-disc {
-  fill: var(--ink);
-}
-
-.map-marker[aria-pressed="true"] text {
-  fill: #ffffff;
+.map-marker[aria-pressed="true"] .map-pulse {
+  display: inline;
 }
 
 .map-marker:focus-visible .map-disc {
   stroke: var(--focus);
-  stroke-width: 16;
+  stroke-width: 5;
+}
+
+/* Piktogramm neben dem Namen des Bereichs */
+.category-icon {
+  flex: none;
+  width: 24px;
+  height: 24px;
+  padding: 3px;
+  background: var(--slice-color);
+  border-radius: 50%;
+}
+
+.category-icon path {
+  fill: none;
+  stroke: #ffffff;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* Namensschild und Zoom liegen über der Karte. */
+.budget-page .map-name {
+  position: absolute;
+  z-index: 2;
+  width: max-content;
+  max-width: min(260px, 80%);
+  margin: 0;
+  padding: 6px 10px;
+  font-size: var(--text-sm);
+  color: var(--on-dark);
+  pointer-events: none;
+  background: var(--ink);
+  border-radius: var(--radius-sm);
+  translate: -50% 0;
+}
+
+.map-name strong {
+  display: block;
+}
+
+.map-zooms {
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  display: grid;
+  gap: 6px;
+}
+
+.map-zoom {
+  width: 44px;
+  height: 44px;
+  font: inherit;
+  font-size: var(--text-xl);
+  font-weight: 750;
+  line-height: 1;
+  color: var(--ink);
+  cursor: pointer;
+  background: var(--surface);
+  border: 1px solid var(--muted);
+  border-radius: var(--radius-sm);
+}
+
+.map-zoom:hover {
+  background: var(--surface-hover);
+}
+
+.map-zoom[aria-disabled="true"] {
+  color: var(--control-line);
+  cursor: default;
+}
+
+.map-zoom:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+}
+
+.place-categories {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 16px;
+}
+
+.budget-page .place-categories {
+  margin: 6px 0;
+}
+
+.place-category {
+  display: inline-flex;
+  gap: 6px;
+  align-items: center;
 }
 
 .place-details {
   min-height: 9em;
-  margin: 16px 0;
   padding: 14px 18px;
   background: var(--surface-soft);
   border-radius: var(--radius-md);
@@ -164,30 +281,274 @@
   font-size: var(--text-base);
 }
 
-@media (max-width: 600px) {
-  .project-maps {
-    grid-template-columns: minmax(0, 1fr);
+/* Filter über der Karte */
 
-    /* Nutzt den Kartenrand mit, damit die Nummern groß genug bleiben. */
-    margin: 0 -6px;
+.map-filters,
+#projectMap {
+  scroll-margin-top: 12px;
+}
+
+.map-filters .view-switch {
+  margin-bottom: 10px;
+}
+
+.budget-page .map-hint {
+  margin: 0 0 14px;
+  color: var(--text-soft);
+}
+
+.play-button::before {
+  content: "▶\fe0e  " / "";
+}
+
+.play-button.is-playing::before {
+  content: "❚❚ " / "";
+}
+
+.budget-page .map-summary {
+  margin: 14px 0;
+  font-size: var(--text-lg);
+  font-weight: 750;
+}
+
+/* Die Fläche steht für die Ausgaben. */
+.map-halo {
+  pointer-events: none;
+  fill: rgb(196 100 31 / 26%);
+  stroke: var(--wood);
+  stroke-width: 1.5px;
+  vector-effect: non-scaling-stroke;
+}
+
+.map-check {
+  display: none;
+}
+
+.is-found .map-check {
+  display: inline;
+  stroke: #1a7a4c;
+  stroke-width: 3.5px;
+}
+
+.project-map .is-filtered {
+  display: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .map-halo {
+    transition: r 700ms ease-out;
+  }
+
+  .map-pulse {
+    animation: map-pulse 1.8s ease-out infinite;
+  }
+}
+
+@keyframes map-pulse {
+  from {
+    opacity: 1;
+    transform: scale(1);
+  }
+
+  to {
+    opacity: 0;
+    transform: scale(2.3);
+  }
+}
+
+/* Legende: dieselben Klassen wie auf der Karte */
+
+.map-legend {
+  margin-top: 16px;
+  padding: 4px 16px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+}
+
+.map-legend > summary {
+  padding: 10px 0;
+  font-weight: 750;
+  cursor: pointer;
+}
+
+.map-legend-lists {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  gap: 12px 24px;
+  padding-bottom: 12px;
+}
+
+.map-legend-lists > :first-child {
+  grid-row: span 2;
+}
+
+.map-legend h3 {
+  margin: 0 0 6px;
+}
+
+.map-legend ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.map-legend li {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  min-height: 34px;
+  margin-bottom: 4px;
+  font-size: var(--text-md);
+}
+
+.map-legend .map-legend-place {
+  padding-left: 22px;
+}
+
+.map-legend .category-icon,
+.project-map-sample {
+  flex: none;
+  width: 28px;
+  height: 28px;
+}
+
+.map-legend .project-map-sample {
+  width: 36px;
+  height: 36px;
+}
+
+.map-pointer .map-disc {
+  fill: var(--slice-color);
+}
+
+.project-map-sample path {
+  fill: none;
+}
+
+/* Rundgang */
+
+.map-tour {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+/* Einzelheiten zu einem Ort */
+
+.place-details h3 small {
+  display: block;
+  font-size: var(--text-md);
+  font-weight: 400;
+  color: var(--text-soft);
+}
+
+.place-details h4 {
+  margin: 0;
+}
+
+.place-columns > div:last-child > div {
+  margin-top: 18px;
+}
+
+.budget-page .place-facts {
+  margin: 4px 0 16px;
+}
+
+.place-columns {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr));
+  gap: 24px 36px;
+  align-items: start;
+}
+
+.place-items {
+  margin: 4px 0 8px;
+  padding-left: 20px;
+}
+
+.place-items li {
+  margin-bottom: 8px;
+}
+
+.place-items small {
+  display: block;
+  font-size: var(--text-md);
+  color: var(--text-soft);
+}
+
+.place-list .archive-chip {
+  margin-top: 10px;
+}
+
+#projectYears {
+  margin-top: 28px;
+}
+
+#placeViews [hidden],
+#unlocatedList [hidden] {
+  display: none;
+}
+
+.entry-views {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 28px;
+  margin-bottom: 14px;
+}
+
+.entry-views .view-switch {
+  margin: 0;
+}
+
+/* Der Pfeil zeigt die Richtung und ist nur Zugabe zum Text. */
+.sort-button::before {
+  content: "↓ " / "";
+}
+
+.sort-button.is-ascending::before {
+  content: "↑ " / "";
+}
+
+.entry-bars .area-bar {
+  min-width: 3px;
+}
+
+.entry-bars .archive-chip {
+  margin-top: 12px;
+}
+
+/* Kurze Hinweise nutzen auf breiten Seiten die ganze Zeile. */
+.map-notes .budget-notes,
+#unlocatedSummary {
+  max-width: none;
+}
+
+@media (max-width: 900px) {
+  .map-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .map-layout > div:first-child {
+    position: static;
+  }
+}
+
+@media (max-width: 600px) {
+  .map-legend-lists {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  /* Nutzt den Kartenrand mit, damit die Zeichen mehr Platz haben. */
+  .map-frame {
+    margin: 0 -8px;
   }
 }
 
 @media (forced-colors: active) {
-  .map-marker .map-disc {
-    fill: Canvas;
-    stroke: CanvasText;
-  }
-
-  .map-marker text {
-    fill: CanvasText;
-  }
-
-  .map-marker[aria-pressed="true"] .map-disc {
-    fill: Highlight;
-  }
-
-  .map-marker[aria-pressed="true"] text {
-    fill: HighlightText;
+  .project-map,
+  .project-map-sample,
+  .category-icon {
+    forced-color-adjust: none;
   }
 }

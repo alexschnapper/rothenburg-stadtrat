@@ -610,6 +610,7 @@
   position: absolute;
   right: 6px;
   margin-bottom: -0.7em;
+  white-space: nowrap;
   font-size: var(--text-xs);
   line-height: 1.4;
   color: var(--text-soft);
