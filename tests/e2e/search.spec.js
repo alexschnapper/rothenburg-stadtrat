@@ -149,7 +149,8 @@ test.describe("Suche in Tagesordnungen", () => {
     await search(page, "kanal");
     await expect(page.locator(".search-result")).toHaveCount(1);
 
-    await form.getByLabel("Jahr").selectOption("2012");
+    await form.getByRole("button", { name: "Jahr: Alle Jahre" }).click();
+    await form.getByRole("button", { name: "2012", exact: true }).click();
     await search(page, "kanal");
     await expect(page.locator("#searchStatus")).toHaveText(
       "Keine Treffer für „kanal“."

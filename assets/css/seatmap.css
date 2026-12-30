@@ -1043,50 +1043,25 @@ dl div[hidden] {
   margin-bottom: 16px;
 }
 
-.archive-tabs {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  margin: 16px 0;
-}
-
-.archive-tab,
 .archive-chip {
   min-height: 44px;
-  padding: 8px 18px;
+  padding: 8px 14px;
   font: inherit;
   color: var(--ink);
   cursor: pointer;
   background: var(--surface);
   border: 1px solid var(--muted);
-  border-radius: var(--radius-pill);
+  border-radius: var(--radius-sm);
 }
 
-.archive-tab:hover,
 .archive-chip:hover {
   background: var(--paper);
 }
 
-.archive-tab[aria-selected="true"],
 .archive-chip[aria-pressed="true"] {
   color: var(--surface);
   background: var(--ink);
   border-color: var(--ink);
-}
-
-.archive-tab-year {
-  margin-right: 4px;
-  font-weight: 750;
-}
-
-.archive-tab-count {
-  font-size: var(--text-sm);
-}
-
-/* Eckiger als die Jahre darunter: Hier lassen sich mehrere verbinden. */
-.archive-chip {
-  padding: 8px 14px;
-  border-radius: var(--radius-sm);
 }
 
 /* Der Haken zeigt die Auswahl auch ohne Farbe. */
@@ -1154,10 +1129,6 @@ dl div[hidden] {
 
 .archive [hidden] {
   display: none;
-}
-
-.archive .archive-incomplete {
-  margin-bottom: 12px;
 }
 
 .archive-progress .archive-older {
@@ -1286,6 +1257,314 @@ dl div[hidden] {
 .archive-bar {
   height: 100%;
   background: var(--wood);
+}
+
+/* Für Hilfsmittel lesbar, aber nicht zu sehen */
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* Jahresauswahl */
+
+.year-picker {
+  position: relative;
+  display: inline-flex;
+  gap: 4px;
+  align-items: center;
+}
+
+.year-picker-toggle {
+  min-width: 92px;
+  min-height: 44px;
+  padding: 8px 14px;
+  font: inherit;
+  font-weight: 750;
+  color: var(--ink);
+  cursor: pointer;
+  background: var(--surface);
+  border: 1px solid var(--muted);
+  border-radius: var(--radius-sm);
+}
+
+.year-picker-toggle::after {
+  content: " ▾" / "";
+}
+
+.year-picker-panel {
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 0;
+  z-index: 5;
+  display: grid;
+  grid-template-columns: repeat(4, 60px);
+  gap: 4px;
+  padding: 10px;
+  background: var(--surface);
+  border: 1px solid var(--muted);
+  border-radius: var(--radius-md);
+  box-shadow: 0 12px 32px rgba(70, 52, 31, 0.2);
+}
+
+.year-picker-panel[hidden] {
+  display: none;
+}
+
+.year-picker-year,
+.calendar-arrow {
+  min-height: 44px;
+  padding: 0;
+  font: inherit;
+  color: var(--ink);
+  cursor: pointer;
+  background: none;
+  border: 1px solid transparent;
+  border-radius: var(--radius-sm);
+}
+
+.year-picker-all {
+  grid-column: 1 / -1;
+}
+
+.calendar-arrow {
+  width: 44px;
+  font-size: var(--text-2xl);
+  line-height: 1;
+}
+
+.calendar-arrow:disabled {
+  color: var(--line);
+  cursor: default;
+}
+
+.year-picker-toggle:hover,
+.year-picker-year:hover,
+.calendar-arrow:not(:disabled):hover {
+  background: var(--surface-hover);
+}
+
+.year-picker-year[aria-pressed="true"],
+.calendar-month[aria-pressed="true"],
+.calendar-day[aria-pressed="true"] {
+  color: var(--on-dark);
+  background: var(--ink);
+  border-color: var(--ink);
+}
+
+.year-picker button:focus-visible,
+.calendar-arrow:focus-visible,
+.calendar-month:focus-visible,
+.calendar-day:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+}
+
+/* In der Suche wie die Auswahlfelder daneben */
+.search-field .year-picker {
+  font-weight: 400;
+}
+
+.search-field .year-picker-toggle {
+  font-weight: 400;
+}
+
+/* Monatskalender der vergangenen Sitzungen */
+
+.calendar-head {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 16px;
+  align-items: center;
+  margin-top: 20px;
+}
+
+.calendar-months {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 6px;
+  margin: 12px 0 20px;
+}
+
+.calendar-month {
+  position: relative;
+  display: grid;
+  justify-items: center;
+  min-height: 52px;
+  padding: 6px 2px;
+  font: inherit;
+  font-weight: 750;
+  line-height: 1.3;
+  color: var(--ink);
+  cursor: pointer;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+}
+
+.calendar-month:not(:disabled, [aria-pressed="true"]):hover {
+  background: var(--surface-hover);
+}
+
+.calendar-month:disabled {
+  font-weight: 400;
+  color: var(--muted);
+  cursor: default;
+  background: none;
+  border-color: transparent;
+}
+
+.calendar-month-count {
+  font-size: var(--text-sm);
+  font-weight: 400;
+}
+
+.calendar-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 380px) minmax(0, 1fr);
+  gap: 32px;
+  align-items: start;
+}
+
+.calendar {
+  padding: 12px;
+  background: var(--surface-soft);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+}
+
+.calendar-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.archive .calendar-title h3,
+.archive .calendar-meetings h3 {
+  margin: 0;
+  font-size: var(--text-lg);
+}
+
+.archive .calendar-meetings h3 {
+  margin: 12px 0;
+}
+
+.calendar-table {
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: collapse;
+}
+
+.calendar-table th {
+  padding: 8px 0;
+  font-size: var(--text-sm);
+  font-weight: 400;
+  color: var(--text-soft);
+}
+
+.calendar-table td {
+  height: 48px;
+  padding: 2px;
+  text-align: center;
+}
+
+.calendar-empty-day {
+  color: var(--text-soft);
+}
+
+.calendar-day {
+  width: 100%;
+  height: 44px;
+  padding: 0;
+  font: inherit;
+  font-weight: 750;
+  line-height: 1.2;
+  color: var(--ink);
+  cursor: pointer;
+  background: var(--surface-wood);
+  border: 1px solid var(--wood);
+  border-radius: var(--radius-sm);
+}
+
+.calendar-day:not([aria-pressed="true"]):hover {
+  background: var(--surface);
+}
+
+.calendar-day-missing,
+.calendar-legend-missing {
+  background: var(--surface);
+  border-style: dashed;
+}
+
+.calendar-marks {
+  display: flex;
+  gap: 4px;
+  justify-content: center;
+  margin-top: 3px;
+}
+
+/* Gefüllt: Stadtrat, nur Rand: Ausschuss */
+.calendar-mark {
+  display: inline-block;
+  box-sizing: border-box;
+  width: 9px;
+  height: 9px;
+  border: 2px solid currentcolor;
+  border-radius: 50%;
+}
+
+.calendar-mark-council {
+  background: currentcolor;
+}
+
+.calendar-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 16px;
+  margin: 10px 4px 2px;
+  padding: 0;
+  font-size: var(--text-sm);
+  list-style: none;
+}
+
+.calendar-legend li {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+
+.calendar-legend-missing {
+  width: 16px;
+  height: 16px;
+  border: 1px dashed var(--wood);
+  border-radius: 4px;
+}
+
+@media (max-width: 760px) {
+  .calendar-months {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+  }
+
+  .calendar-layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 8px;
+  }
+
+  .archive .calendar-title h3 {
+    font-size: var(--text-base);
+  }
+}
+
+@media (forced-colors: active) {
+  .calendar-mark-council {
+    forced-color-adjust: none;
+    background: CanvasText;
+  }
 }
 
 /* Themen im Stadtrat */
@@ -1434,8 +1713,6 @@ dl div[hidden] {
   color: var(--muted);
 }
 
-.archive-tab:focus-visible,
-.archive-panel:focus-visible,
 .archive-item a:focus-visible {
   outline: 3px solid var(--focus);
   outline-offset: 2px;
@@ -2141,8 +2418,10 @@ code {
     border-color: Highlight;
   }
 
-  .archive-tab[aria-selected="true"],
-  .archive-chip[aria-pressed="true"] {
+  .archive-chip[aria-pressed="true"],
+  .year-picker-year[aria-pressed="true"],
+  .calendar-month[aria-pressed="true"],
+  .calendar-day[aria-pressed="true"] {
     color: HighlightText;
     forced-color-adjust: none;
     background: Highlight;

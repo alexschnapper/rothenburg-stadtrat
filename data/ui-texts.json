@@ -72,11 +72,10 @@
   "archive": {
     "title": "Vergangene Sitzungen",
     "summary": "{count} von {total} Stadtratssitzungen seit {since} sind eingepflegt.",
-    "notice": "Diese Seite zeigt nur Tagesordnungen, die bisher übernommen wurden. Die Termine seit 2025 stammen aus dem Kalender der Stadt, ältere aus den Sitzungspaketen. Beschlusstexte liegen nicht zu allen Sitzungen vor.",
+    "notice": "Diese Seite zeigt nur Tagesordnungen, die bisher manuell übernommen wurden.",
     "progressTitle": "Stand der Tagesordnungen",
-    "year": "{count} von {total}",
-    "yearIncomplete": "{count} eingepflegt",
-    "incomplete": "Für {year} liegt keine vollständige Terminliste vor. Weitere Sitzungen können fehlen.",
+    "year": "{year}: {count} von {total} Tagesordnungen eingepflegt.",
+    "yearIncomplete": "{year}: {count} Tagesordnungen eingepflegt, weitere Sitzungen können fehlen.",
     "older": "Dazu kommen ältere Sitzungen ohne vollständige Terminliste, eingepflegt: {count}.",
     "available": "Tagesordnung eingepflegt",
     "oneItem": "1 Punkt",
@@ -90,7 +89,17 @@
     "filterOne": "1 Sitzung in dieser Auswahl.",
     "filterMany": "{count} Sitzungen in dieser Auswahl.",
     "empty": "Für diese Auswahl sind keine Sitzungen bekannt.",
-    "summaryCommittees": "{count} von {total} Ausschusssitzungen seit {since} sind eingepflegt."
+    "summaryCommittees": "{count} von {total} Ausschusssitzungen seit {since} sind eingepflegt.",
+    "yearLabel": "Jahr",
+    "monthGroup": "Monat wählen",
+    "previousMonth": "Vorheriger Monat mit Sitzungen",
+    "nextMonth": "Nächster Monat mit Sitzungen",
+    "oneMeeting": "1 Sitzung",
+    "meetings": "{count} Sitzungen",
+    "legendCommittee": "Ausschuss",
+    "showMonth": "Ganzen Monat zeigen",
+    "sourceTitle": "Woher die Termine stammen",
+    "source": "Die Stadt bietet ihren Terminkalender zum Abonnieren an. Daraus stammen die Termine seit 2025, ältere aus den Sitzungspaketen. Beschlusstexte liegen nicht zu allen Sitzungen vor."
   },
   "seatmap": {
     "title": "Großer Sitzungssaal",
@@ -237,5 +246,10 @@
     "umwelt": "Umwelt & Energie",
     "wirtschaft": "Wirtschaft",
     "verwaltung": "Verwaltung & Recht"
+  },
+  "yearPicker": {
+    "choose": "Jahr wählen",
+    "previous": "Vorheriges Jahr",
+    "next": "Nächstes Jahr"
   }
 }

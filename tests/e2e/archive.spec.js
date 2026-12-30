@@ -56,6 +56,20 @@ async function open(
   await expect(page.locator("#archive")).toBeVisible();
 }
 
+const yearToggle = (page) => page.locator("#archiveYear .year-picker-toggle");
+const month = (page, name) =>
+  page
+    .getByRole("group", { name: "Monat wählen" })
+    .getByRole("button", { name });
+
+async function pickYear(page, year) {
+  await yearToggle(page).click();
+  await page
+    .locator("#archiveYearPanel")
+    .getByRole("button", { name: year })
+    .click();
+}
+
 test.describe("Vergangene Sitzungen", () => {
   test("nennt eingepflegte und fehlende Sitzungen", async ({ page }) => {
     await open(page);
@@ -72,28 +86,82 @@ test.describe("Vergangene Sitzungen", () => {
         )
     ).toBeCloseTo(0.5, 1);
 
-    const tabs = page.getByRole("tab");
-    await expect(tabs).toHaveText(["2026 1 von 2", "2025 1 von 2"]);
-    await expect(tabs.nth(0)).toHaveAttribute("aria-selected", "true");
+    await expect(yearToggle(page)).toHaveText("Jahr: 2026");
+    await expect(page.locator("#archiveYearStatus")).toHaveText(
+      "2026: 1 von 2 Tagesordnungen eingepflegt."
+    );
+    await expect(page.locator("#archivePeriod")).toHaveText(
+      "Dezember 2026: 1 Sitzung"
+    );
 
-    const items = page.locator(".archive-item:visible");
-    await expect(items).toHaveCount(2);
-    await expect(items.nth(0)).toContainText("17. Dezember 2026");
-    await expect(items.nth(0)).toContainText("Noch nicht eingepflegt");
+    const items = page.locator(".archive-item");
+    await expect(items).toHaveCount(1);
+    await expect(items).toContainText("17. Dezember");
+    await expect(items).toContainText("Noch nicht eingepflegt");
     await expect(
-      items.nth(0).getByRole("link", {
+      items.getByRole("link", {
         name: "Original ansehen: 17. Dezember 2026, Stadtrat"
       })
     ).toHaveAttribute("href", /2026-12-17$/);
-    await expect(items.nth(1)).toContainText(
-      "12 Punkte · 10 mit Beschlusstext"
-    );
+
+    await month(page, "Nov 1 Sitzung").click();
+    await expect(items).toContainText("12 Punkte · 10 mit Beschlusstext");
 
     // Ohne Beschlusstexte steht nur die Zahl der Punkte.
-    await tabs.nth(1).click();
-    await expect(items.nth(0).locator(".archive-available")).toHaveText(
-      "1 Punkt"
+    await pickYear(page, "2025");
+    await expect(page.locator("#archivePeriod")).toHaveText("März 2025: 1 Sitzung");
+    await expect(items.locator(".archive-available")).toHaveText("1 Punkt");
+  });
+
+  test("zeigt den Monat als Kalender", async ({ page }) => {
+    await open(page, "/sitzungen.html", null, [
+      past("2026-12-07", "Ausschuss für Kultur", "kultur"),
+      past("2026-12-17", "Ausschuss für Bau", "bau")
+    ]);
+
+    const table = page.getByRole("table", { name: "Dezember 2026" });
+    const rows = table.getByRole("row");
+    // Der 1. Dezember 2026 ist ein Dienstag.
+    await expect(rows.nth(1).getByRole("cell")).toHaveText([
+      "", "1", "2", "3", "4", "5", "6"
+    ]);
+    await expect(table.getByRole("button")).toHaveCount(2);
+
+    const day = table.getByRole("button", {
+      name: "17. Dezember: Bauausschuss, Stadtrat, Noch nicht eingepflegt"
+    });
+    const items = page.locator(".archive-item");
+    await expect(items).toHaveCount(3);
+    await expect(items.first()).toContainText("7. Dezember");
+    await day.click();
+    await expect(day).toBeFocused();
+    await expect(day).toHaveAttribute("aria-pressed", "true");
+    await expect(items).toHaveCount(2);
+    await expect(page.locator("#archivePeriod")).toHaveText(
+      "Donnerstag, 17. Dezember 2026: 2 Sitzungen"
     );
+    await page.getByRole("button", { name: "Ganzen Monat zeigen" }).click();
+    await expect(items).toHaveCount(3);
+    await expect(day).toBeFocused();
+  });
+
+  test("blättert zu Monaten mit Sitzungen", async ({ page }) => {
+    await open(page);
+
+    const previous = page.getByRole("button", { name: "Vorheriger Monat" });
+    const next = page.getByRole("button", { name: "Nächster Monat" });
+    await expect(next).toBeDisabled();
+    await expect(month(page, "Okt – Sitzungen")).toBeDisabled();
+
+    for (const name of ["November 2026", "März 2025", "Februar 2025"]) {
+      await previous.click();
+      await expect(page.locator("#archiveMonth")).toHaveText(name);
+    }
+
+    await expect(previous).toBeDisabled();
+    await expect(yearToggle(page)).toHaveText("Jahr: 2025");
+    await next.click();
+    await expect(page.locator("#archiveMonth")).toHaveText("März 2025");
   });
 
   test("öffnet eine ältere Tagesordnung", async ({ page }) => {
@@ -102,8 +170,10 @@ test.describe("Vergangene Sitzungen", () => {
     await expect(page.locator("#agenda")).toBeHidden();
     await expect(page.locator("#agendaEmpty")).toBeHidden();
 
-    await page.getByRole("tab", { name: "2025" }).click();
+    await pickYear(page, "2025");
+    await month(page, "Feb").click();
     await expect(page.getByText("Verabschiedung Haushalt")).toBeVisible();
+    await month(page, "März").click();
     await page.getByRole("link", { name: "27. März 2025, Stadtrat", exact: true }).click();
 
     await expect(page).toHaveURL(/\?sitzung=2025-03-27#agenda$/);
@@ -114,31 +184,52 @@ test.describe("Vergangene Sitzungen", () => {
     await expect(page.locator("#agendaTitle")).toBeInViewport();
     await expect(page.locator("#agenda")).toBeFocused();
     await expect(page.locator(".archive-item a[aria-current]")).toHaveText(
-      "27. März 2025"
+      "27. März"
     );
-    await expect(page.locator(".archive-item:visible")).toHaveCount(2);
-    await expect(page.getByRole("tab", { name: "2025" })).toHaveAttribute(
-      "aria-selected",
-      "true"
-    );
+    await expect(page.locator("#archiveMonth")).toHaveText("März 2025");
   });
 
-  test("wechselt die Jahre per Pfeiltasten", async ({ page }) => {
+  test("wählt das Jahr mit der Tastatur", async ({ page }) => {
     await open(page);
-    await page.getByRole("tab", { name: "2026" }).focus();
 
-    for (const [key, year] of [
+    const toggle = yearToggle(page);
+    const panel = page.getByRole("group", { name: "Jahr wählen" });
+    const year = (name) => panel.getByRole("button", { name });
+
+    await toggle.focus();
+    await page.keyboard.press("Enter");
+    await expect(year("2026")).toBeFocused();
+    await expect(year("2026")).toHaveAttribute("aria-pressed", "true");
+
+    for (const [key, name] of [
       ["ArrowRight", "2025"],
-      ["ArrowRight", "2026"],
-      ["End", "2025"],
-      ["Home", "2026"],
-      ["ArrowLeft", "2025"]
+      ["ArrowLeft", "2026"],
+      ["End", "2025"]
     ]) {
       await page.keyboard.press(key);
-      await expect(page.getByRole("tab", { name: year })).toBeFocused();
-      await expect(page.getByRole("tabpanel")).toHaveCount(1);
-      await expect(page.getByRole("tabpanel")).toContainText(year);
+      await expect(year(name)).toBeFocused();
     }
+
+    await page.keyboard.press("Escape");
+    await expect(panel).toBeHidden();
+    await expect(toggle).toBeFocused();
+    await expect(toggle).toHaveText("Jahr: 2026");
+
+    await page.keyboard.press("Enter");
+    await page.keyboard.press("End");
+    await page.keyboard.press("Enter");
+    await expect(panel).toBeHidden();
+    await expect(toggle).toBeFocused();
+    await expect(toggle).toHaveText("Jahr: 2025");
+
+    // Ein Klick daneben schließt das Feld.
+    await toggle.click();
+    await page.locator("#archiveTitle").click();
+    await expect(panel).toBeHidden();
+
+    await page.getByRole("button", { name: "Nächstes Jahr" }).click();
+    await expect(toggle).toHaveText("Jahr: 2026");
+    await expect(page.getByRole("button", { name: "Nächstes Jahr" })).toBeDisabled();
   });
 
   test("zeigt bei unbekannter Sitzung einen Hinweis", async ({ page }) => {
@@ -158,11 +249,8 @@ test.describe("Vergangene Sitzungen", () => {
       { ...past("2011-01-27"), agendaUrl: null, manual: true }
     ]);
 
-    await expect(page.getByRole("tab", { name: "2011" })).toHaveText(
-      "2011 1 eingepflegt"
-    );
-    await expect(page.getByRole("tabpanel")).toContainText(
-      "Für 2011 liegt keine vollständige Terminliste vor."
+    await expect(page.locator("#archiveYearStatus")).toHaveText(
+      "2011: 1 Tagesordnungen eingepflegt, weitere Sitzungen können fehlen."
     );
     await expect(page.locator("#agendaList")).toContainText("Uralt");
     await expect(page.locator("#agendaSource")).toBeHidden();
@@ -191,21 +279,19 @@ test.describe("Vergangene Sitzungen", () => {
 
     const filter = page.getByRole("group", { name: "Nach Gremium filtern" });
     const chip = (name) => filter.getByRole("button", { name, exact: true });
-    const items = page.locator(".archive-item:visible");
+    const items = page.locator(".archive-item");
     const status = page.locator("#archiveStatus");
 
     await expect(filter.getByRole("button")).toHaveText([
       "Alle Gremien", "Stadtrat", "Bauausschuss", "Kulturausschuss"
     ]);
     await expect(chip("Alle Gremien")).toHaveAttribute("aria-pressed", "true");
-    await expect(items).toHaveCount(3);
+    await month(page, "Nov").click();
+    await expect(items).toHaveCount(2);
 
     // 2026 gibt es keinen Kulturausschuss: Das passende Jahr geht auf.
     await chip("Kulturausschuss").click();
-    await expect(page.getByRole("tab", { name: "2025" })).toHaveAttribute(
-      "aria-selected",
-      "true"
-    );
+    await expect(page.locator("#archiveMonth")).toHaveText("Mai 2025");
     await expect(items).toHaveCount(1);
     await expect(status).toHaveText("1 Sitzung in dieser Auswahl.");
     await expect(chip("Alle Gremien")).toHaveAttribute("aria-pressed", "false");
@@ -213,12 +299,12 @@ test.describe("Vergangene Sitzungen", () => {
     // Gremien lassen sich verbinden und einzeln wieder herausnehmen.
     await chip("Bauausschuss").click();
     await expect(status).toHaveText("2 Sitzungen in dieser Auswahl.");
-    await page.getByRole("tab", { name: "2026" }).click();
+    await pickYear(page, "2026");
     await expect(items).toHaveCount(1);
     await chip("Kulturausschuss").click();
     await expect(status).toHaveText("1 Sitzung in dieser Auswahl.");
-    await page.getByRole("tab", { name: "2025" }).click();
-    await expect(page.getByRole("tabpanel")).toContainText(
+    await pickYear(page, "2025");
+    await expect(page.locator("#archiveYearStatus")).toHaveText(
       "Für diese Auswahl sind keine Sitzungen bekannt."
     );
 
@@ -226,7 +312,6 @@ test.describe("Vergangene Sitzungen", () => {
     await chip("Alle Gremien").click();
     await expect(status).toHaveText("");
     await expect(chip("Bauausschuss")).toHaveAttribute("aria-pressed", "false");
-    await expect(items).toHaveCount(3);
 
     await chip("Bauausschuss").click();
     await expect(items).toHaveCount(1);
@@ -264,7 +349,14 @@ test.describe("Vergangene Sitzungen", () => {
   test("passt auf schmale Bildschirme", async ({ page }) => {
     await page.setViewportSize({ width: 320, height: 700 });
     await open(page);
-    await page.getByRole("tab", { name: "2025" }).click();
+    await yearToggle(page).click();
+    const panel = await page.locator("#archiveYearPanel").boundingBox();
+    expect(panel.x + panel.width).toBeLessThanOrEqual(320);
+    await page.keyboard.press("Escape");
+
+    for (const day of await page.locator(".calendar-day, .calendar-month").all()) {
+      expect((await day.boundingBox()).height).toBeGreaterThanOrEqual(44);
+    }
 
     expect(
       await page.evaluate(

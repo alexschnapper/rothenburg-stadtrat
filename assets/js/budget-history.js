@@ -132,7 +132,15 @@ function renderBudgetHistory({ years }) {
   document
     .getElementById("budgetHistoryDecisions")
     .append(...years.map(createHistoryEntry));
-  document.getElementById("budgetHistory").hidden = false;
+
+  const section = document.getElementById("budgetHistory");
+
+  section.hidden = false;
+
+  // Beim Laden war das Ziel noch ausgeblendet.
+  if (location.hash === "#budgetHistory") {
+    section.scrollIntoView();
+  }
 }
 
 // Fehlt die Datei, entfällt nur dieser Abschnitt.
