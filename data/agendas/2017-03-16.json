@@ -1,0 +1,208 @@
+{
+  "meeting": {
+    "committee": "council",
+    "date": "2017-03-16",
+    "time": "19:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2017-03-09",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 16.02.2017",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 23.02.2017",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "3",
+      "title": "Haushaltsberatung Teil 2",
+      "reference": "VL-61/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Beratungsfolge:",
+          "a) Beantwortung offener Anfragen aus der 1. Beratung",
+          "b) 3. Fortschreibung zum Haushaltsentwurf vom 15.12.2016",
+          "c) Gebühren- u. Entgeltanpassungen 2017",
+          "d) Anträge zum Haushalt der Stadt",
+          "e) Vermögenshaushalt der Stadt (graue Seiten ab S. 330) und Bauhaushalt (rosa Seiten ab S. 59)",
+          "f) Haushaltsentwürfe der Hosp.Stiftung z.Hl. Geist (graue Seiten ab S. 40)",
+          "g) Haushaltsentwürfe der sonstigen Stiftungen",
+          "h) Stellenplan der Stadt (lila Seiten ab S. 89).",
+          "Zu d) Einzelanträge zum Haushalt 2017:",
+          "1. Stadtratsfraktion der SPD: Es wurde kein Antrag eingereicht.",
+          "2. Stadtratsfraktion der CSU:",
+          "a) „Deckenbauprogramm“ für Straßen in den Siedlungsgebieten:",
+          "Es wird beantragt, Zug um Zug die sanierungsbedürftigen Straßen in den Siedlungsgebieten zu sanieren. Die Kosten sollen anteilig über die Erhebung eines Straßenausbaubeitrages refinanziert werden. Der Eigenanteil der Stadt soll jährlich 200.000 € betragen.",
+          "b) Verbesserung des Blumenschmucks in der Altstadt:",
+          "Es wird beantragt, für den Blumenschmuck an Häusern der Stadt und der Hosp.Stiftung jährlich 2.000 € sowie für Zuschüsse an Private 2.500 € einzuplanen.",
+          "c) Einrichtung von Fahrrad-Einstellmöglichkeiten:",
+          "Es wird beantragt, für die Errichtung von Fahrrad-Einstellmöglichkeiten 10.000 € einzuplanen; die Fördermöglichkeit aus dem LEADER-Programm ist von der Verwaltung zu prüfen.",
+          "3. Stadtratsfraktion der FRV: Es wurde kein Antrag eingereicht.",
+          "4. Stadtratsfraktion der UR: Es wurden Wünsche angemeldet, jedoch keine für den jetzigen Haushalt finanzwirksamen Anträge gestellt.",
+          "5. Stadtratsfraktion der Grünen:",
+          "a) Umbau des Foyers und Erweiterung der Stadtbücherei:",
+          "Es wird beantragt, in mehreren Bauabschnitten das Foyer der Stadtbücherei umzubauen und das leerstehende 1. Obergeschoss für die Erweiterung der Stadtbücherei nutzbar zu machen. Für einen 1.Bauabschnitt sind 500.000 € einzuplanen, der erforderliche Rest ist für das Jahr 2018 vorzusehen (Anm: Kostenschätzung ca. 1,3 Mio. €).",
+          "b) Bereitstellung finanzieller Mittel für die städtische Jugendarbeit ohne weitere Angaben zu deren Höhe.",
+          "6. Kulturforum Rothenburg o.d.T. e.V.:",
+          "Es wird beantragt, wie in den Vorjahren 3.000 € für geplante Kulturveranstaltungen zu gewähren. Hinweis: bei HhSt. 0.3000.7090 sind 5.000 € eingeplant (davon 3.000 € als Verrechnung wg. Konzert zum neuen Jahr).",
+          "7. EJSA Rothenburg gGmbH:",
+          "Es wird beantrag, einen Zuschuss in Höhe von 14.000 € wie in den vergangenen Jahren zur Fortführung der präventiven Maßnahmen der Jugendsozialarbeit zu gewähren. Hinweis: bei der HhSt. 0.4987.7888 ist hierfür ein Ansatz gebildet.",
+          "8. Stadtmarketing Rothenburg e.V.:",
+          "Es werden folgende Zuschüsse beantragt.",
+          "a) für die Veranstaltung Stadtmosphäre 4.000 €",
+          "b) für weitere Einzelveranstaltungen 6.200 €",
+          "c) ein Personalkostenzuschuss für das Citymanagement i.H.v. 41.250 €",
+          "Hinweis: zu a) Ansatz bei HhSt. 0.7300.7180 ist gebildet zu b) Ansatz bei HhSt. 0.7911.7099 ist gebildet zu c) bisher wurde eine Teilzeitkraft von der Stadt finanziert und über Städtebaufördermittel refinanziert. Hierfür sind entsprechende Ansätze bei HhSt. 0.7911.7090 i.H.v. 35.000 € bzw. 0.7910.1710 i.H.v. 21.000 € veranschlagt.",
+          "9. Kunst Kultur Korn:",
+          "Es wurde kein Antrag eingereicht.",
+          "Hinweis: in den zurückliegenden Jahren hat die Stadt jeweils einen Zuschuss von 5.000 € gewährt. Ein Ansatz in dieser Höhe ist bei der HhSt. 0.3320.7180 gebildet.",
+          "10. racesolution.de Sebastian Vorherr:",
+          "Es wird beantragt, einen Zuschuss von 5.000 € zur Durchführung einer Laufveranstaltungen zu gewähren. Hinweis: bei der HhSt. 0.5500.7170 ist ein Ansatz von 5.000 € eingeplant. In den vergangenen Jahren wurden mehrere Veranstaltungen (mindestens zwei) durchgeführt. Für 2017 ist nur noch eine Veranstaltung vorgesehen, so dass u.a. auch die Kosten für den städtischen Bauhof niedriger ausfallen werden. Die Verwaltung schlägt daher vor, den Ansatz auf 3.000 € zu kürzen.",
+          "11. Verkehrsverein Rothenburg e.V.:",
+          "Es wird beantragt, wie in den vergangenen Jahren einen Zuschuss in Höhe von 2.500 € zu gewähren. Hinweis: Mittel sind bei der HhSt. 0.7901.7099 eingeplant.",
+          "12. Blaues Kreuz Ortsverein Rothenburg e.V.:",
+          "Mit Schreiben vom 02.10.16 hat das Blaue Kreuz mitgeteilt, dass es künftig keine festen Beratungszeiten mehr geben soll. Beratung erfolgt nach Terminvereinbarung. Bisher hat die Stadt hierzu einen Zuschuss von 1.000 € gewährt. Auf Grund der Änderungen in den Beratungsleistungen wird vorgeschlagen, den Zuschuss auf 500 € zu kürzen. Hinweis: Mittel sind bei der HhSt. 0.5400.7096 eingeplant.",
+          "13. Freunde der FFW Rothenburg e.V.:",
+          "Es wird beantragt, einen Zuschuss von 1.500 € die Arbeit des Vereins, insbesondere für Jugendarbeit zu gewähren. Hinweis: Mittel sind bei der HhSt. 0.1300.7090 eingeplant.",
+          "14. Kath. Pfarramt St. Johannis:",
+          "a) Geplant ist der Bau einer barrierefreien Zufahrt und die behindertengerechte Neugestaltung des Eingangsbereichs am Kindergarten an der Erlbacher Straße sowie die Renovierung der Pfarrkirche St. Johannis. Kosten dieser Maßnahmen sind nicht angegeben. Die Verwaltung schlägt vor, vorerst noch keine Mittel einzuplanen und im konkreten Einzelfall eine Entscheidung zu treffen.",
+          "b) Zuschuss zu Sanierungsarbeiten im Kindergarten an der Erlbacher Straße mit Gesamtkosten von ca. 15.180 €. In der Vergangenheit hat die Stadt derartige Maßnahmen mit ca. 25% gefördert. Mittel sind in den Haushalt noch nicht eingeplant.",
+          "15. Evang.-Luth. Pfarramt St. Jakob:",
+          "Es wird beantragt, zu den Kosten für die Erneuerung der Beleuchtung in der St.Jakobs-Kirche einen Zuschuss zu gewähren. Es wird vorgeschlagen analog der Denkmalpflegerichtlinien einen Zuschuss von 7% der tatsächlichen Gesamtkosten (entspricht bei geschätzten Gesamtkosten von 146.000 € einem Zuschuss von 10.220 €). Haushaltsmittel sind noch nicht eingeplant.",
+          "16. Evang.-Luth. Pfarramt Hl. Geist:",
+          "a) Kinderhaus Rappelkiste: Es liegen derzeit noch keine belastbaren Zahlen vor. Es wird daher vorgeschlagen, vorerst noch keine Mittel einzuplanen.",
+          "b) Toilette an der Hl.Geist-Kirche: Die Kirche ist Eigentum der Hospitalstiftung, die derzeit nicht die finanziellen Mittel aufbringen kann für die Errichtung einer Toilette. Die Möglichkeit einer kostengünstigen Verlegung von Anschlussleitungen im Zusammenhang mit dem Umbau der Spitalgasse wird vom Stadtbauamt geprüft.",
+          "c) Veranstaltungen 2017: Diese können ggf. über das Budget von Frau Kätzel bezuschusst werden (HhSt. 0.3000.6320).",
+          "17. Verschiedene Träger der Kindertageseinrichtungen:",
+          "Zuschuss zur Finanzierung von Praktikantinnen/Praktikanten. Mit Beschluss vom 15.12.11 hat der Stadtrat die Deckelung der Zuschüsse für Kindergartenpraktikantinnen auf jährlich 10.000 € beschlossen. Ein Ansatz in dieser Höhe ist im Entwurf bei der HhSt. 0.4641.7064 eingeplant. Die Verteilung erfolgt verwaltungsseitig.",
+          "18. KMD Knörr:",
+          "Beantragt werden, wie in den Vorjahren, Zuschüsse zu verschiedenen kirchenmusikalischen Veranstaltungen. Insgesamt 7.400 €. Eingeplant sind 2.000 € bei der HhSt. 0.3320.7180 für Zuschuss Konzert nach Wahl, 900 € bei der HhSt. 0.7391.6317 für Adventschoräle und Orgelmusik und 4.500 € bei HhSt. 0.3320.7090 für Kirchenkonzerte.",
+          "19. Kleingartenverein Rothenburg e.V.:",
+          "Beantragt wird ein Zuschuss zur Renovierung des Vereinsheims. Die Gesamtkosten werde mit bis zu 20.000 € beziffert, können sich aber noch reduzieren. Es wird vorgeschlagen, vorerst noch keine Mittel einzuplanen und bei Konkretisierung des Projektes eine Einzelfallentscheidung zu treffen.",
+          "20. VDK Ortsverband Rothenburg e.V.:",
+          "Es wird beantragt, zu den Kosten für verschiedene Veranstaltungen einen Zuschuss zu gewähren. Der Landkreis Ansbach bezuschusst derartige Maßnahmen im Rahmen der Altenhilfe gem. § 71 SGB XII mit ca. 2 € pro Teilnehmer. Eine Kofinanzierung durch die jeweilige Kommune wird nicht gefordert.",
+          "21. Kneippverein Rothenburg e.V.:",
+          "Beantragt wird ein Zuschuss von 2.000 € für die Neugestaltung der Kneippanlage anlässlich von zwei Jubiläen durch den Verein. Haushaltsmittel sind noch nicht eingeplant.",
+          "22. Rothenburger Projektschmiede e.V.:",
+          "Beantragt wird",
+          "a) die vom Stadtrat beschlossene Defizitfinanzierung der Jahre 2016 bis 2018 in einer Gesamtsumme 2017 auszuzahlen. Hinweis: der Defizitausgleich 2016 i.H.v. 36.500 € wurde an die Projektschmiede bereits geleistet. Der Nachweis steht noch aus. Für 2017 sind bei HhSt. 0.4987.7885 Mittel i.H.v. 34.900 € eingeplant. Für 2018 ist ein Betrag von 16.500 € vorgesehen.",
+          "b) den früher gewährten Zuschuss von 5.000 € weiter zu gewähren. Mittel sind hierfür nicht eingeplant.",
+          "23. Spielmannszug Rothenburg o.d.T.:",
+          "Beantragt wird ein Zuschuss von 2.000 € zu den Buskosten für das Patenschaftstreffen 2017 in Waffensen. Haushaltsmittel sind hierfür noch nicht eingeplant.",
+          "24. Stadtmarketing Rothenburg e.V.:",
+          "Antrag auf Übernahme der lfd. jährlichen Kosten für den Freifunk WLAN-Anschluss im Rathaus in Höhe von derzeit 602,53 € brutto. Haushaltsmittel sind hierfür noch nicht eingeplant.",
+          "25. Hospizverein Rothenburg o.d.T. e.V.:",
+          "Beantragt wird ein Zuschuss in Höhe von 2.000 € für die Arbeit des Vereins. Mittel sind hierfür noch nicht eingeplant.",
+          "26. Blaue Seiten S. 5-11:",
+          "In den blauen Seiten sind weitere Zuschüsse, Verrechnungen und Mitgliedsbeiträge genannt, die im Haushalt bereits in Ansätzen hinterlegt sind."
+        ],
+        "costs": [
+          "Soweit Änderungen in den Planansätzen des Entwurfes durch die heutige Beschlussfassung notwendig werden, müssen diese noch in den endgültigen Haushalt eingearbeitet werden. Deckungsvorschläge werden seitens der Kämmerei geprüft."
+        ],
+        "decision": [
+          "1. Den Einzelanträgen der Ziffern 1-25 der Vorlage wird wie folgt zugestimmt:…….",
+          "2. Den sonstigen Zuschüssen und Verrechnungen in den blauen Seiten (Ziffer 26 der Vorlage) wird zugestimmt."
+        ]
+      }
+    },
+    {
+      "number": "3.1",
+      "title": "Änderungen im Stellenplan 2017",
+      "reference": "VL-72/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Personalamt",
+        "background": [
+          "Für den Stellenplan 2017 werden folgende Änderungen vorgeschlagen:",
+          "A) Beamte / Beschäftigte – Änderungen:",
+          "UA VK von nach Bemerkungen",
+          "0100 1,0 A 13 A 12 Absenkung einer Beamtenstelle wie im Rechnungsprüfung Rahmen der externen Stellenbewertung festgestellt",
+          "1100 1,0 EG 9 A 10 Gleichwertige Umwandlung einer TVöD-Öffentliche Ordnung Tarif- in eine Beamtenstelle",
+          "6000 1,0 A 11 EG 9 Umwandlung einer Beamten- in eine TVöD-Bauverwaltung Tarifstelle mit Absenkung analog A 9 aufgrund der externen Stellenbewertung",
+          "B) Beschäftigte – Schaffung von neuen TVöD-Planstellen:",
+          "UA VK Stelle Bemerkungen neu TVöD",
+          "0200 1,0 EG 9 Einrichtung einer zentralen Vergabestelle zur Hauptverwaltung rechtssicheren Abwicklung des neuen Vergaberechts",
+          "7201 1,0 EG 3 Lt. Genehmigungsbescheid des Landratsamtes An-Abfallbeseitigung sbach ist für den Betrieb der neuen Bauschuttdeponie Gothsteige eine zusätzliche Vollzeitstelle nötig",
+          "C) Zudem wird vorgeschlagen für:",
+          "UA Bemerkungen",
+          "1300 Aufwandsentschädigung i. H. v. mtl. 40,- € für den Jugendwart der Brandschutz FFW Rothenburg o. d. T. (analog Schriftführer)"
+        ],
+        "costs": [
+          "(A) Beamte: Absenkungen derzeit ohne Auswirkung, da Stellen schon entsprechend der neuen Bewertungen besetzt sind (A) Beamte / Beschäftigte: Verschiebungen im Wesentlichen kostenneutral (B) Beschäftigte UA 0200 brutto jährlich ca. 46.000 €; AG-Aufwand ca. 60.000 € (B) Beschäftigte UA 7201 brutto jährlich ca. 31.000 €; AG-Aufwand ca. 40.000 € (C) UA 1300 jährlich 480 € brutto/AG-Aufwand"
+        ],
+        "decision": [
+          "In den Stellenplan 2017 werden folgende Änderungen aufgenommen:",
+          "1. Absenkung einer Vollzeitstelle im UA 0100 Beamte von A 13 nach A 12",
+          "2. Umwandlung einer TVöD-Vollzeitstelle EG 9 in eine Beamten-Vollzeitstelle A 10 im UA 1100",
+          "3. Umwandlung mit Absenkung einer Beamten-Vollzeitstelle A 11 in eine TVöD-Vollzeitstelle EG 9 im UA 6000",
+          "4. Schaffung einer zusätzlichen Vollzeitstelle EG 9 TVöD im UA 0200 Beschäftigte",
+          "5. Schaffung einer zusätzlichen Vollzeitstelle EG 3 TVöD im UA 7201 Beschäftigte",
+          "6. Der Zahlung einer Aufwandsentschädigung i. H. v. mtl. brutto 40,- € an den Jugendwart der FFW Rothenburg o.d.T. wird zugestimmt."
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Vergaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "4.1",
+      "title": "Verwaltungsgebäude Grüner Markt 1, Rothenburg ob der Tauber, Energetische Sanierung Dach, Fassade, teilweise Beleuchtung und Fenstererneuerung - Fensterbauarbeiten",
+      "reference": "VL-79/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Von den Firmen, die im Rahmen einer öffentlichen Ausschreibung Angebote angefordert hatten, beteiligten sich an der Submission fünfzehn Bieter. Das Architekturbüro Ammon & Vogt, Creglingen, schlägt nach Prüfung und Wertung der eingereichten Angebote vor, der Fa. Schreinerei Karl, Dinkelsbühl, den Auftrag auf der Grundlage des Angebotes vom 15.02.2017 zu erteilen. Nach Prüfung aller Kriterien schließt sich das Stadtbauamt dem Vergabevorschlag des Architekturbüros an."
+        ],
+        "costs": [
+          "Mittel stehen im Rahmen der Gesamtbaumaßnahme zur Verfügung. Kostenschätzung: EUR 154.462,00; Auftragssumme EUR 112.434,77; Minderkosten: EUR 42.027,23."
+        ],
+        "decision": [
+          "Der Auftrag für die Fensterbauarbeiten am Verwaltungsgebäude Grüner Markt 1, Rothenburg ob der Tauber wird der Fa. Schreinerei Karl, Dinkelsbühl, erteilt. Auftragsgrundlage ist das Angebot vom 15.02.2017; die Auftragssumme beträgt EUR 112.434,77."
+        ]
+      }
+    },
+    {
+      "number": "4.2",
+      "title": "Verwaltungsgebäude Grüner Markt 1, Rothenburg ob der Tauber, Energetische Sanierung Dach, Fassade, teilweise Beleuchtung und Fenstererneuerung – Putz- und Malerarbeiten Fassade",
+      "reference": "VL-81/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Von den vom Stadtbauamt im Rahmen einer beschränkten Ausschreibung zur Angebotsabgabe aufgeforderten Firmen beteiligten sich an der Submission sieben Bieter. Das Architekturbüro Ammon & Vogt, Creglingen, schlägt nach Wertung und Prüfung der eingereichten Angebote vor, der Fa. ho-mar GmbH, Gebsattel, den Auftrag auf der Grundlage des Angebotes vom 06.03.2017 zu erteilen. Nach Prüfung aller Kriterien schließt sich das Stadtbauamt dem Vergabevorschlag des Architekturbüros an."
+        ],
+        "costs": [
+          "Mittel stehen im Rahmen der Gesamtbaumaßnahme zur Verfügung. Kostenschätzung: EUR 127.925,00; Auftragssumme: EUR 84.822,87; Minderkosten: EUR 43.102,13"
+        ],
+        "decision": [
+          "Der Auftrag für die Putz- und Malerarbeiten an der Fassade des Verwaltungsgebäudes Grüner Markt 1, Rothenburg ob der Tauber, wird der Fa. ho-mar GmbH, Gebsattel, erteilt. Auftragsgrundlage ist das Angebot vom 06.03.2017; die Auftragssumme beträgt EUR 84.822,87."
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "6",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "meeting": {
+    "committee": "council",
+    "date": "2019-02-14",
+    "time": "19:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2019-02-07",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Haushaltsberatung Teil 1",
+      "reference": "BV-1/2019",
+      "proposal": {
+        "kind": "Beratungsvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "1. Mündlicher Bericht",
+          "2. Beratungsfolge Haushaltsplanentwurf:",
+          "a) 1. Fortschreibung zum Haushaltsentwurf der Stadt vom 13.12.2018",
+          "b) Verwaltungshaushalt der Stadt (graue Seiten S. 82 bis 338)",
+          "c) Bauhaushalt der Stadt (nur Verwaltungshaushalt rosa Seiten von S. 49 bis S. 72))"
+        ],
+        "costs": [],
+        "decision": []
+      }
+    },
+    {
+      "number": "2",
+      "title": "Brunnen im Heringsbronnengäßchen (an der Franziskanerkirche), Rothenburg ob der Tauber; Brunnensanierung - Natursteinsanierungs- und restaurierungsarbeiten - Nachtrag 3",
+      "reference": "VL-27/2019",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Technik",
+        "background": [
+          "Das Steinatelier Herzig, Rot am See, erhielt am 27.05.2014 den Auftrag zur Ausführung der o.g. Arbeiten mit einer Auftragssumme von EUR 46.699,97 ./. 2 % Nachlass ohne Bedingung ergibt EUR 45.765,97. Die Nachtragsangebote 1 und 2 in Höhe von zusammen EUR 33.864,24 wurden bereits genehmigt.",
+          "Begründung Nachtrag 1 (EUR 20.397,66):",
+          "Nachdem der Abbau des Brunnens durch die anstehenden statischen Maßnahmen an der Franziskanerkirche unumgänglich geworden ist, wurde das tatsächliche Ausmaß der Schäden am durch Altergänzung überformten Brunnenaufbau sichtbar. Eine herkömmliche Konservierung bzw. Restaurierung der stark geschädigten Sandsteinteile ist demnach nicht sinnvoll. Sämtliche Altantragungen und Reprofilierungen aus früheren Restaurierungsmaßnahmen haben sich aufgrund unterschiedlicher Dehnungsparameter vom Untergrund abgelöst und liegen nur noch hohl auf. Eine langfristige restauratorische Behandlung der Steinbauteile scheidet hier aus, da weder mit dem Einsatz von Kieselsäureester, noch mit dem Antrag von Steinersatzmassen eine zufriedenstellende und vor allem nachhaltige Sanierung erreicht werden kann. Der Austausch der defekten Sandsteinelemente durch Neuteile ist unumgänglich!",
+          "Eine Stellungnahme des Bayerischen Landesamtes für Denkmalpflege (BLfD) kommt zum gleichen Ergebnis und befürwortet den Austausch durch Neuteile. Das vorliegende Nachtragsangebot des Steinateliers Herzig ist nach Auskunft des BLfD wirtschaftlich.",
+          "Der Nachtrag 2 (EUR 13.466,58) beinhaltet den Abbau des Brunnens, den dadurch notwendigen Transport, die Einlagerung und den Rücktransport.",
+          "Von der Fa. Herzig liegt nun eine Abschlagsrechnung vom 11.01.2019 über EUR 16.679,02 vor. Damit sind bisher Kosten in Höhe von EUR 85.885,-- aufgelaufen. Die Auftragssumme mit den genehmigten Nachträgen beläuft sich auf EUR 79.630,21. Die Mehrkosten in Höhe von EUR 6.254,79 entstanden durch Massenmehrungen bei der Restaurierung der eingelagerten Teile. Einige große Teile mussten neu gefertigt werden. Ferner sind Kosten durch Transport, Lagerung und Sicherung der Baustelle im Heringsbronnengäßchen entstanden.",
+          "Mit dem aktuellen Kostenstand in Höhe von EUR 85.885,-- ist die Restaurierung, das Fertigen der Neuteile, die Transporte und die Lagerung abgegolten.",
+          "Frühestens 2022, nach Fertigstellung der Giebelsanierung der Franziskanerkirche, werden Mittel in Höhe von ca. EUR 30.000,-- für das Erstellen des neuen Fundamentes und des Wiederaufbaus benötigt."
+        ],
+        "costs": [
+          "Im Haushalt sind bei HhSt. 1.7691.9531 nur Reste in Höhe von EUR 10.868,27 vorhanden. Zur Begleichung der aktuellen Rechnung sind noch Mittel in Höhe von rd. EUR 5.900,-- bereitzustellen."
+        ],
+        "decision": [
+          "Die Mehrkosten in Höhe von EUR 6.254,79 für Natursteinsanierungs- und restaurierungsarbeiten bei der Sanierung des Brunnens an der Franziskanerkirche im Heringsbronnengäßchen werden genehmigt.",
+          "Zusätzliche Mittel in Höhe von rd. EUR 6.000,-- sind in den Haushalt 2019 bei HhSt. 1.7691.9531 einzuplanen. Diese werden vorzeitig freigegeben."
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "title": "Verwaltungsgebäude Rathaus, Marktplatz 1, Rothenburg ob der Tauber - Einbau eines Aufzuges - Sachstandsmitteilung über die aktuelle Kostenentwicklung",
+      "reference": "MI-5/2019",
+      "proposal": {
+        "kind": "Mitteilungsvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Wird nachgereicht."
+        ],
+        "costs": [],
+        "decision": []
+      }
+    },
+    {
+      "number": "4",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "5",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

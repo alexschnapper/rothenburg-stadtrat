@@ -1,0 +1,240 @@
+{
+  "meeting": {
+    "committee": "council",
+    "date": "2018-03-12",
+    "time": "19:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2018-03-05",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Haushaltsberatung Teil 1",
+      "reference": "VL-45/2018",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Beratungsfolge:",
+          "a) Mündlicher Bericht",
+          "b) Verwaltungshaushalt der Stadt (graue Seiten von S. 80 bis S. 331)",
+          "c) Bauhaushalt (rosa Seiten von S. 38 bis S. 68)",
+          "d) Anträge zum Haushalt der Stadt",
+          "Zu d) Einzelanträge zum Haushalt 2018:",
+          "1. Stadtratsfraktion der SPD:",
+          "a) Es wird beantragt, Mittel für den sozialen Wohnungsbau in den Haushalt bzw. die Finanzplanung aufzunehmen.",
+          "b) Anschaffung eines Geschwindigkeitsmessgerätes für die Stadt.",
+          "Anm. der Verwaltung: siehe beiliegende Stellungnahme der Di. II",
+          "2. Stadtratsfraktion der CSU:",
+          "a) Ferienbetreuung an der Toppler-Grundschule",
+          "Es wird beantragt, den Haushaltsansatz von 20.000 € auf 25.000 € zu erhöhen sowie die Eltern frühzeitiger zu informieren und den Eigenanteil für Eltern mit geringerem Einkommen zu reduzieren.",
+          "Anm. der Verwaltung:",
+          "Die Information der Eltern erfolgte zum Schuljahr 2017/2018 im November 2017; es ist angestrebt, dies noch weiter in die Jahresmitte zu verlagern. Eine Reduzierung des Eigenanteils für Eltern ist bereits mit Beschluss vom 21.12.2017erfolgt.",
+          "b) Anschaffung von 5 mobilen/stationären Geschwindigkeitsmessgeräten.",
+          "Anm. der Verwaltung: siehe beiliegende Stellungnahme der Di. II.",
+          "c) Einrichtung von Fahrrad-Einstellmöglichkeiten:",
+          "Es wird beantragt, für die Errichtung von Fahrrad-Einstellmöglichkeiten 15.000 € einzuplanen; die Fördermöglichkeit aus dem LEADER-Programm ist von der Verwaltung zu prüfen. Der Standort soll der überdachte Bereich des Innenhofes der Schrannenscheue direkt bei den öffentlichen Toiletten vorgesehen werden.",
+          "3. Stadtratsfraktion der FRV: Es wurde kein Antrag eingereicht.",
+          "4. Stadtratsfraktion der UR: Es wurden keine haushaltswirksamen Anträge gestellt.",
+          "5. Stadtratsfraktion der Grünen:",
+          "a) Anlegen von Blühflächen im Stadtgebiet:",
+          "Es wird beantragt, städtische Rasenflächen in blühende Wiesen umzuwandeln und hierfür 10.000 € in den Haushalt einzustellen.",
+          "b) Einrichtung von öffentlichen WLAN-Spots:",
+          "Es wird beantragt, das öffentliche WLAN-Netz weiter auszubauen und hierfür 5.000 € in den Haushalt einzustellen.",
+          "Hinweis: Hierfür sind noch keine Haushaltsmittel bereitgestellt. Es erfolgt mündlicher Sachvortrag in der Sitzung",
+          "6. Kulturforum Rothenburg o.d.T. e.V./Topplertheater Rothenburg:",
+          "a) Es wird beantragt, wie in den Vorjahren 3.000 € für geplante Kulturveranstaltungen zu gewähren. Hinweis: bei HhSt. 0.3000.7090 sind 6.000 € eingeplant (davon 3.000 € als Verrechnung wg. Konzert zum neuen Jahr).",
+          "b) Es wird beantragt, den bisherigen Defizitausgleich von 28.000 € zu gewähren.",
+          "Hinweis: bei HhSt. 0.3310.7090 sind 28.000 € als Defizitausgleich im eingeplant.",
+          "c) Es wird die Übernahme eines Mitarbeiters des Topplertheaters durch die Stadt beantragt.",
+          "Anm. d. Verwaltung: die Verwaltung schlägt vor, diesen Antrag abzulehnen und beim bisherigen Verfahren des Defizitausgleichs zu bleiben.",
+          "7. EJSA Rothenburg gGmbH:",
+          "Es wird beantragt, wie in den vergangenen Jahren, einen Zuschuss in Höhe von 14.000 € zur Fortführung der präventiven Maßnahmen der Jugendsozialarbeit zu gewähren.",
+          "Hinweis: bei der HhSt. 0.4987.7888 ist hierfür ein Ansatz gebildet.",
+          "8. Stadtmarketing Rothenburg e.V.:",
+          "Es werden folgende Zuschüsse beantragt.",
+          "a) für die Veranstaltung „Stadtmosphäre“ 4.000 €",
+          "b) für weitere Einzelveranstaltungen 6.200 €",
+          "c) ein Personalkostenzuschuss für das Citymanagement i.H.v. 41.250 €",
+          "Hinweise: zu a) Ansatz bei HhSt. 0.7300.7180 ist gebildet zu b) Ansatz bei HhSt. 0.7911.7099 ist gebildet zu c) Ansatz bei HhSt. 0.7911.7090 ist gebildet.",
+          "9. Kunst Kultur Korn:",
+          "Es wird beantragt, wie in den vergangenen Jahren einen Zuschuss von 5.000 € für die Veranstaltungsreihe Kunst Kultur Korn zu gewähren.",
+          "Hinweis: Ein Ansatz in dieser Höhe ist bei der HhSt. 0.3000.7180 gebildet.",
+          "10. racesolution.de Sebastian Vorherr:",
+          "Es wird beantragt, einen Zuschuss von 5.000 € zur Durchführung des Rothenburger Lichterlaufes zu gewähren.",
+          "Hinweis: im vergangenem Jahr wurde ein Zuschuss von 3.000 € für die Laufveranstaltung gewährt. Haushaltsmittel sind noch nicht eingeplant.",
+          "11. Verkehrsverein Rothenburg e.V.:",
+          "Es wird beantragt wie in den Vorjahren ein Zuschuss von 2.500 € zu gewähren.",
+          "Hinweis: Mittel sind bei der HhSt. 0.7901.7099 eingeplant.",
+          "12. Blaues Kreuz Ortsverein Rothenburg e.V.:",
+          "Es wird ein Zuschuss in Höhe von 500 € beantragt.",
+          "Hinweis: Mittel sind bei der HhSt. 0.5400.7096 eingeplant.",
+          "13. Freunde der FFW Rothenburg e.V.:",
+          "Es wird beantragt, einen Zuschuss von 1.500 € für die Arbeit des Vereins, insbesondere für Jugendarbeit zu gewähren.",
+          "Hinweis: Mittel sind bei der HhSt. 0.1300.7090 eingeplant.",
+          "14. Kath. Pfarramt St. Johannis:",
+          "Es werden Zuschüsse zu folgenden Maßnahmen im Kindergarten St. Johannis beantragt:",
+          "a) Bau einer barrierefreien Zufahrt und die behindertengerechte Neugestaltung des Eingangsbereichs mit Kosten von ca. 79.500 €.",
+          "b) Neue Sechseck-Spielanlage und Instandsetzung alter Spielgeräte mit Kosten von ca. 13.000 €.",
+          "c) Erneuerung der Zaunanlage an der NW-Seite mit Kosten von ca. 28.000 €",
+          "d) Nachbesserung der 3 Spieleemporen mit Kosten von ca. 21.000 €",
+          "Anm.der Verwaltung: In der Vergangenheit wurden die beantragten Baumaßnahmen seitens der Kirche in der Regel erst zeitversetzt durchgeführt. Ob die jetzt beantragten Maßnahmen in 2018 tatsächlich kassenwirksam werden, ist daher fraglich. Die Verwaltung schlägt daher vor, hierüber jeweils Einzelbeschlüsse zu fassen, wenn die Maßnahmen tatsächlich anstehen.",
+          "15. Evang.-Luth. Kirchengemeinde Leuzenbronn:",
+          "Beantragt wird ein Zuschuss zur energetischen Sanierung und Erweiterung des Gemeindehauses Leuzenbronn. Die Gesamtkosten werden mit 220.327 € beziffert. Anm. der Verwaltung: Das Gemeindehaus in Leuzenbronn wird auch von städtischer Seite genutzt (z.B. als Wahllokal oder bei den Bürgerversammlungen). Es wird vorgeschlagen, einen Zuschuss von 5.000 € zu gewähren.",
+          "16. Evang.-Luth. Pfarramt St. Jakob:",
+          "Es wird beantragt",
+          "a) ein Zuschuss zu den Kosten der statischen Sicherung der Franziskanerkirche mit einem Kostenumfang von ca. 1.005.000 € zu gewähren.",
+          "b) ein Zuschuss zur Erneuerung der Beleuchtung in der St.-Jakobs-Kirche mit voraussichtlichen Gesamtkosten von 146.000 €.",
+          "c) ein Zuschuss zur Brandschutzertüchtigung des Gemeindezentrums Jakobsschulhaus mit voraussichtlichen Kosten von ca. 94.000 €.",
+          "Hinweis: zu a) siehe hierzu eigenen Tagesordnungspunkt. zu b) u. c) da nicht sichergestellt ist, dass die Maßnahmen 2018 auch tatsächlich durchgeführt werden, wird vorgeschlagen, analog zu Punkt 14 zu verfahren und hierüber Einzelbeschlüsse zu fassen.",
+          "17. Verschiedene Träger der Kindertageseinrichtungen:",
+          "Zuschuss zur Finanzierung von Praktikantinnen/Praktikanten.",
+          "Anm. der Verwaltung: Mit Beschluss vom 15.12.11 hat der Stadtrat die Deckelung der Zuschüsse für Kindergartenpraktikantinnen auf jährlich 10.000 € beschlossen. Ein Ansatz in dieser Höhe ist im Entwurf bei der HhSt. 0.4641.7064 eingeplant. Die Verteilung erfolgt verwaltungsseitig.",
+          "18. Kirchenkantorin Jasmin Neubauer:",
+          "Beantragt werden, wie in den Vorjahren, Zuschüsse zu verschiedenen kirchenmusikalischen Veranstaltungen. Insgesamt 7.400 €. Eingeplant sind 2.000 € bei der HhSt.",
+          "0.3320.7180 für Zuschuss Konzert nach Wahl, 900 € bei der HhSt. 0.7391.6317 für Adventschoräle und Orgelmusik und 4.500 € bei HhSt. 0.3320.7090 für Kirchenkonzerte.",
+          "19. Kleingartenverein Rothenburg e.V.:",
+          "Beantragt wird ein Zuschuss zur Renovierung des Vereinsheims. Die Gesamtkosten werde mit bis zu 14.000 € beziffert.",
+          "Hinweis: Haushaltsmittel sind noch nicht eingeplant. Es wird vorgeschlagen, einen Zuschuss in Höhe von 1.000 € zu gewähren.",
+          "20. Kneippverein Rothenburg e.V.:",
+          "Beantragt wird ein Zuschuss von 2.000 € zur Hangsicherung beim Barfußpfad. Die Kosten hierfür werden auf 4.200 € geschätzt.",
+          "Anm. der Verwaltung: Für den Unterhalt der städt. Anlage sind Mittel eingeplant. Die jetzt beantragte Maßnahme ist erst auf ihre Notwendigkeit durch das Stadtbauamt zu prüfen. Es wird vorgeschlagen, hierzu bei Bedarf einen Einzelbeschluss zu fassen.",
+          "21. Rothenburger Projektschmiede e.V.:",
+          "Beantragt wird ein Zuschuss von 20.000 € zur Unterstützung des Umzugs in die Industriestraße 7. Auf die Vorstellung in der Sitzung am 22.02. wird verwiesen.",
+          "Hinweis: Haushaltsmittel sind noch nicht eingeplant. Es wird vorgeschlagen, der Projektschmiede letztmalig einen Zuschuss in Höhe von 20.000 € zu gewähren.",
+          "22. Hist. Festspiel „Der Meistertrunk“ e.V.",
+          "Beantragt werden Zuschüsse wie in den letzten Jahren. Außerdem steht die Erneuerung des Mischpultes im Kaisersaal an. Zu den Kosten von ca. 3.700 € wird ein Zuschuss beantragt.",
+          "Anm. der Verwaltung: Laut Vereinbarung vom Oktober 1995 kann die Stadt bei eigenen Veranstaltungen die Lautsprecheranlage mitnutzen. Es wird vorgeschlagen zur Neubeschaffung einen Zuschuss von 1.800 € zu gewähren.",
+          "23. Hospizverein Rothenburg o.d.T. e.V.:",
+          "Beantragt wird ein Zuschuss in Höhe von 2.000 € für die Arbeit des Vereins.",
+          "Hinweis: Mittel sind hierfür noch nicht eingeplant. Es wird vorgeschlagen einen Zuschuss in der beantragten Höhe zu gewähren.",
+          "24. Reichsstadtgymnasium Rothenburg:",
+          "Beantragt wird ein Zuschuss zu den Fahrtkosten nach Czerwiensk im Rahmen der Schulpartnerschaft. Die Kosten belaufen sich auf ca. 4.200. €.",
+          "Hinweis: In der Vergangenheit hat die Stadt hiervon die Hälfte übernommen. Haushaltsmittel sind bei der HhSt. 0.3009.7180 eingeplant.",
+          "25. Arbeitsgemeinschaft TCM e.V.:",
+          "Beschluss vom 21.12.2017 über die Gewährung eines Zuschusses i.H.v. 20.000 €.",
+          "Hinweis: Haushaltsmittel sind bei der HhSt. 0.7901.7090 eingeplant.",
+          "26. Blaue Seiten S. 5-11:",
+          "In den blauen Seiten sind weitere Zuschüsse, Verrechnungen und Mitgliedsbeiträge genannt, die im Haushalt bereits in Ansätzen berücksichtigt sind."
+        ],
+        "costs": [
+          "Soweit Änderungen in den Planansätzen des Entwurfes durch die heutige Beschlussfassung notwendig werden, müssen diese noch in den endgültigen Haushalt eingearbeitet werden. Deckungsvorschläge werden seitens der Kämmerei geprüft."
+        ],
+        "decision": [
+          "1. Den Einzelanträgen der Ziffern 1-24 der Vorlage wird wie folgt zugestimmt:…….",
+          "2. Den sonstigen Zuschüssen und Verrechnungen in den blauen Seiten (Ziffer 25 der Vorlage) wird zugestimmt."
+        ]
+      }
+    },
+    {
+      "number": "2",
+      "title": "Zuschuss zur Denkmalpflege für Sanierungsmaßnahmen an der St. Johannis-Kirche",
+      "reference": "VL-47/2018",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Die Kath. Kirchenstiftung St. Johannis der Täufer, Burggasse 20, hat einen Antrag auf Gewährung eines Zuschusses für Sanierungsmaßnahmen an der Fassade, Dachtragwerk, Instandsetzung Innenflächen, Erneuerung Heizung usw. gestellt. Zu den Gesamtkosten in Höhe von 735.000 € wird ein städt. Zuschuss von 10.000 € beantragt (siehe beiliegenden Finanzierungsplan).",
+          "Gem. Nr. 1 der Förderrichtlinie der Stadt Rothenburg zur Förderung der Denkmalpflege werden Maßnahmen ab einem anerkannten denkmalpflegerischen Mehraufwand von 10.000 € bis 50.000 € mit 7% gefördert. Ab einem denkmalpflegerischen Mehraufwand von über 50.000 € wird eine Einzelfallentscheidung durch den Stadtrat getroffen.",
+          "Laut dem Landesamt für Denkmalpflege München beträgt der anerkannte denkmalpflegerische Mehraufwand für vorgenannte Maßnahme 210.000 €."
+        ],
+        "costs": [
+          "Bei der HhSt. 0.3650.7180 stehen noch 34.300 € Haushaltsreste aus dem Vorjahr zur Verfügung."
+        ],
+        "decision": [
+          "Für die Sanierungsmaßnahmen Fassaden, Dachtragwerk usw. an der St. Johannis-Kirche gewährt die Stadt zu den denkmalpflegerischen Mehraufwendungen einen Zuschuss in Höhe von 10.000 €."
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "title": "Zuschuss zur Denkmalpflege für die statische Sicherung der Franziskanerkirche",
+      "reference": "VL-63/2018",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Die Voruntersuchungen, zu der die Stadt 2014 einen Zuschuss von 4.200 € gegeben hat, sind abgeschlossen. Auf Grund der festgestellten Schäden soll nun die statische Sicherung mit einem Kostenumfang von ca. 1.005.000 € erfolgen. Der denkmalpflegerische Mehraufwand beträgt lt. dem Bayer. Landesamt für Denkmalpflege ca. 400.000 €.",
+          "Neben anderen Fördergebern wird auch ein Zuschuss der Stadt beantragt. Lt. den städtischen Zuschussrichtlinien erfolgt bei einem denkmalpflegerischen Mehraufwand von über 50.000 € eine Einzelfallentscheidung des Stadtrates. Im Finanzierungsplan ist der städt. Anteil mit 28.140 € veranschlagt. Der Landkreis Ansbach gewährt bei einem denkmalpflegerischen Mehraufwand bis 400.000 € einen Zuschuss von 3%, mindestens 10.500 €.",
+          "Es wird vorgeschlagen, in Anlehnung an die Zuschusshöhe des Landkreises einen städt. Zuschuss in Höhe von 15.000 € zu gewähren."
+        ],
+        "costs": [
+          "Haushaltsmittel stehen bei der HhSt. 0.3650.7180 zur Verfügung."
+        ],
+        "decision": [
+          "Zu den Kosten in Höhe von 1.005.000 € zur statischen Sanierung der Franziskanerkirche wird dem Evang.-Luth. Pfarramt St. Jakob ein städt. Zuschuss in Höhe von 15.000 € gewährt."
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Vergaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "4.1",
+      "title": "Kläranlage, Creglinger Straße 1a, Rothenburg ob der Tauber; Neubau Heizungsgebäude - Baumeisterarbeiten",
+      "reference": "VL-59/2018",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Technik",
+        "background": [
+          "1. Verfahren:",
+          "Die Arbeiten wurden auf der Grundlage der Vergabe- und Vertragsordnung für Bauleistungen (VOB) beschränkt ausgeschrieben.",
+          "2. Anzahl der Bieter:",
+          "Von den vom Stadtbauamt zur Angebotsabgabe aufgeforderten Firmen beteiligten sich an der Submission zwei Bieter.",
+          "3. Vergabevorschlag:",
+          "Nach Wertung und Prüfung der eingereichten Angebote durch das Stadtbauamt wird vorgeschlagen, der Fa. Wolfgang und Jochen Hepp GmbH, Rothenburg ob der Tauber, den Auftrag auf der Grundlage des Angebotes vom 02.03.2018 zu erteilen."
+        ],
+        "costs": [
+          "Mittel stehen zur Verfügung (Haushaltsreste bei HhSt. 1.7000.9401 EUR 160.000,--).",
+          "Kostenschätzung: EUR 97.379,63; Auftragssumme: EUR 127.628,67; Mehrkosten: EUR 30.249,04."
+        ],
+        "decision": [
+          "Der Auftrag für die Baumeisterarbeiten beim Neubau eines Heizungsgebäudes in der Kläranlage, Creglinger Straße 1a, wird der Fa. Wolfgang und Jochen Hepp, Rothenburg ob der Tauber, erteilt. Auftragsgrundlage ist das Angebot vom 02.03.2018; die Auftragssumme beträgt EUR 127.628,67"
+        ]
+      }
+    },
+    {
+      "number": "4.2",
+      "title": "Bezoldwegparkplatz, Pflasterarbeiten 2018",
+      "reference": "VL-62/2018",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Tiefbau Technik",
+        "background": [
+          "1. Verfahren:",
+          "Die Arbeiten wurden auf der Grundlage der Vergabe- und Vertragsordnung für Bauleistungen (VOB) beschränkt ausgeschrieben.",
+          "2. Anzahl der Bieter:",
+          "Von den vom Stadtbauamt zur Angebotsabgabe aufgeforderten Firmen beteiligten sich an der Submission drei Bieter.",
+          "3. Vergabevorschlag:",
+          "Nach Wertung und Prüfung der eingereichten Angebote durch das Stadtbauamt wird vorgeschlagen, der Fa. HBG Pflasterbau GmbH, Feuchtwangen, den Auftrag auf der Grundlage des Angebotes vom 20.02.2018 zu erteilen.",
+          "Aus witterungsbedingten Gründen besteht zur Zeit bei der Produktion von Pflastersteinen ein Engpass. Die zu beauftragende Firma muss die Pflastersteine jetzt vorab bestellen um den Fertigstellungstermin (vor Pfingsten) einhalten zu können."
+        ],
+        "costs": [
+          "Kostenschätzung EUR 170.000,--; Auftragssumme EUR 158.007,62; Minderkosten EUR 11.992,38.",
+          "Haushaltsreste stehen bei HhSt. 1.6800.9550 in Höhe von EUR 107.550,95 zur Verfügung. Im Haushalt 2018 sind EUR 50.000,-- eingeplant.",
+          "In der Auftragssumme sind EUR 8.093,49 für Reparaturarbeiten an vorhandenen Pflasterflächen enthalten. Die hierfür tatsächlich anfallenden Kosten sind im Verwaltungshaushalt unter der HhSt. 0.6800.5132 zu verausgaben."
+        ],
+        "decision": [
+          "1. Der Auftrag für die Pflasterarbeiten am Bezoldwegparkplatz wird der Fa. HBG Pflasterbau GmbH, Feuchtwangen, erteilt. Auftragsgrundlage ist das Angebot vom 20.02.2018; die Auftragssumme beträgt EUR 158.007,62.",
+          "2. Die bei HhSt. 1.6800.9550 für 2018 eingeplanten Mittel in Höhe von EUR 50.000,-- werden im Vorgriff auf den Haushalt 2018 freigegeben."
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "6",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

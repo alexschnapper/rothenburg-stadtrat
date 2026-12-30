@@ -1,0 +1,151 @@
+{
+  "meeting": {
+    "committee": "bau",
+    "date": "2018-12-10",
+    "time": "18:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2018-12-04",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 12.11.2018",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Bauausschuss mit Baubeirat",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2.1",
+      "title": "Paradeisgasse 8, Erweiterungsbau im EG",
+      "reference": "VL-276/2018",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Vorhaben:",
+          "Im rückwärtigen Bereich des Grundstückes soll ein Anbau entstehen. Dadurch kann die Wohnung im Erdgeschoß erweitert werden.",
+          "Bauplanungsrecht:",
+          "Nach den Bestimmungen des Bebauungsplans Altstadt ist die vorgesehene Wohnnutzung allgemein zulässig. Der erdgeschossige Anbau fügt sich in die geschlossene Bauweise ein. Aus dem Urkataster ist erkennbar, dass der Hinterhof damals schon bebaut war.",
+          "Bauordnungsrecht:",
+          "Für das vorgesehene Flachdach ist eine Abweichung von § 3 der Baugestaltungssatzung der Stadt Rothenburg ob der Tauber notwendig, da Flachdächer unzulässig sind. Die Abweichung ist vertretbar, da das Flachdach nicht von öffentlicher Verkehrsfläche aus einsehbar ist und zudem begrünt wird.",
+          "Die vorgetragenen Nachbareinwendungen werden in der Sitzung erörtert.",
+          "Das Einverständnis des Bayer. Landesamtes für Denkmalpflege sowie des Stadtheimatpflegers wurde anlässlich eines Ortstermins zu Protokoll gegeben und liegt nun auch noch schriftlich vor."
+        ],
+        "costs": [],
+        "decision": [
+          "Das gemeindliche Einvernehmen zur Errichtung eines Anbaus wird mit der notwendigen Abweichung von § 3 der Baugestaltungssatzung der Stadt Rothenburg ob der Tauber erteilt."
+        ]
+      }
+    },
+    {
+      "number": "2.2",
+      "title": "Judengasse 37, Austausch von Fenstern",
+      "reference": "VL-312/2018",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Am Anwesen Judengasse 37 sollen alle in den Lichtbildern markierten Fenster ausgetauscht werden. Verglasung der drei Fenster im EG Bereich Gaststätte mit Kathedralglas.",
+          "2. Rahmenbreite der Fenster 73 mm.",
+          "Seitens des Stadtbauamtes wird die Verwendung von Klarglas vorgeschlagen, welches dann mit einer undurchsichtigen Folie überzogen werden kann.",
+          "Die Rahmenbreite sollte 68 mm allseitig nicht überschreiten.",
+          "Das Bayer. Landesamt für Denkmalpflege führt hierzu folgendes aus:",
+          "In der Anlage ist noch ein Schreiben der Antragsteller enthalten, welches den Mitgliedern des Bauausschusses vorgelegt wird."
+        ],
+        "costs": [],
+        "decision": [
+          "Das gemeindliche Einvernehmen zu den beantragten Abweichungen von den Bestimmungen der Baugestaltungssatzung der Stadt Rothenburg ob der Tauber wird versagt."
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "title": "Bauausschuss",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "3.1",
+      "title": "Bodelschwinghstraße 1, Nutzungsänderung Lagerfläche zu Bürofläche",
+      "reference": "VL-314/2018",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Vorhaben:",
+          "Bestehende Lagerflächen sollen in dem Gebäude 8 in Büroflächen umgenutzt werden.",
+          "Bauplanungsrecht:",
+          "Die Nutzungsänderung ist in dem bestehenden Gebiet bauplanungsrechtlich zulässig.",
+          "Bauordnungsrecht:",
+          "Das bestehende Brandschutzkonzept wird auf die neue Nutzung angepasst und von einem Prüfsachverständigen auf die Richtigkeit hin bescheinigt.",
+          "Hinsichtlich der zusätzlich erforderlichen Stellplätze wurde eine Berechnung vorgelegt, wonach je drei Arbeitnehmern ein Stellplatz nachgewiesen wird. Dies entspricht der Garagen- und Stellplatzsatzung der Stadt Rothenburg ob der Tauber."
+        ],
+        "costs": [],
+        "decision": [
+          "Das gemeindliche Einvernehmen zur Nutzungsänderung von Lagerflächen zu Büroflächen wird erteilt."
+        ]
+      }
+    },
+    {
+      "number": "3.2",
+      "title": "Am Igelsbach 21, Errichtung einer Lagerhalle mit KFZ-Prüfstelle und Betriebsleiterwohnung",
+      "reference": "MI-113/2018",
+      "proposal": {
+        "kind": "Mitteilungsvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Das Bauvorhaben liegt im Geltungsbereich des Bebauungsplans VIII A. Da die Festsetzungen des Bebauungsplans eingehalten werden konnte das Genehmigungsfreistellungsverfahren durchgeführt werden."
+        ],
+        "costs": [],
+        "decision": []
+      }
+    },
+    {
+      "number": "4",
+      "title": "Vergaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "4.1",
+      "title": "Stadtmauer Hirschenweg / Kobolzeller Steige - Mauerwerksanierung, Massenmehrung",
+      "reference": "VL-313/2018",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Die Fa. Wüst Hochbau GmbH, Neusitz OT Schweinsdorf, erhielt am 31.08.2018 den Auftrag über o.g. Arbeiten mit einer Auftragssumme von EUR 59.996,38.",
+          "Diese Summe wäre in der ursprünglichen Planung auskömmlich gewesen. Die Ausführung hat sich aber dahingehend geändert, dass statt einer Vernadelung des Mauerwerks ein komplett neuer Strebepfeiler notwendig geworden ist. Das war während der Planungs- und Ausschreibungszeit nicht vorauszusehen.",
+          "Zusätzlich ist das Gelände schwer zugänglich, was die Arbeiten erschwert und dadurch verteuert hat.",
+          "Über ein Bodengutachten wurde festgestellt, dass sich hinter der Mauer entlang des Hirschenweges bis in vier Metern Tiefe nur lose Schüttung befindet. Das Haus Kobolzeller Steige 14 ist nicht unterkellert, wäre es zu einem Absacken der Mauer gekommen, dann hätte dies erhebliche Schäden an dem Gebäude hervorgerufen.",
+          "Die Gesamtkosten werden auf EUR 96.000,00 geschätzt, dadurch ergibt sich eine Massenmehrung von ca. EUR 36.000.",
+          "Die Mehrarbeiten wurden durch das Stadtbauamt geprüft und sind gerechtfertigt; die Preise sind angemessen."
+        ],
+        "costs": [
+          "Mittel stehen im Rahmen der Gesamtbaumaßnahme zur Verfügung."
+        ],
+        "decision": [
+          "Die Überschreitung der Auftragssumme bei der Mauerwerksanierung an der Stadtmauer im Bereich Hirschenweg / Kobolzeller Steige um ca. EUR 36.000 wird genehmigt."
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "6",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

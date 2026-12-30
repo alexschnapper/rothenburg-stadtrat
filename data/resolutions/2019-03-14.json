@@ -1,0 +1,35 @@
+{
+  "1": [
+    {
+      "text": [
+        "Die Niederschrift der Sitzung des öffentlichen Teils vom 14.02.2019 wird genehmigt."
+      ],
+      "result": [
+        "Einstimmig"
+      ]
+    }
+  ],
+  "2": [
+    {
+      "text": [
+        "1. Den Einzelanträgen der Ziffern 1-32 der Vorlage wird wie folgt zugestimmt:",
+        "2. Den sonstigen Zuschüssen und Verrechnungen in den blauen Seiten (Ziffer 33 der Vorlage) wird zugestimmt."
+      ],
+      "result": [
+        "zu 1: siehe einzelne Diskussionspunkte",
+        "zu 2: einstimmig"
+      ]
+    }
+  ],
+  "3": [
+    {
+      "text": [
+        "In das Rathaus, Marktplatz 1, soll ein Innenaufzug eingebaut werden.",
+        "Die erforderlichen Mittel sind in den Haushalt 2019 und 2020 aufzunehmen. Die Verwaltung wird ermächtigt, die notwendigen Ausschreibungen bereits jetzt vorzunehmen."
+      ],
+      "result": [
+        "Einstimmig"
+      ]
+    }
+  ]
+}

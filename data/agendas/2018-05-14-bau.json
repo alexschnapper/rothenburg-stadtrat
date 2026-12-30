@@ -1,0 +1,164 @@
+{
+  "meeting": {
+    "committee": "bau",
+    "date": "2018-05-14",
+    "time": "18:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2018-05-08",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 16.04.2018",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Bauausschuss mit Werbebeirat",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2.1",
+      "title": "Bodelschwinghstraße 1 a, Errichtung von drei Plakatwerbetafeln",
+      "reference": "VL-132/2018",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Der Antragsteller plant die Errichtung von drei Plakatwerbetafeln (4,30 m x 3,80 m) auf dem Anwesen Bodelschwinghstraße 1 a und 1 b. Die geplanten Plakatwerbetafeln sollen für wechselnde Produktwerbung dienen.",
+          "Bauplanungsrecht:",
+          "Das Vorhaben befindet sich im Geltungsbereich des Bebauungsplanes XXIV „Sondergebiet Bodelschwinghstraße“. Die geplanten Plakatwerbetafeln überschreiten die festgesetzte überbaubare Grundstücksfläche (Baufenster). Werbeanlagen dürfen nach den Festsetzungen des Bebauungsplanes nur außerhalb des Baufensters errichtet werden, sofern sie auf Betreiber oder Gewerbe an der Stätte der Leistung hindeuten. Dies ist hier nicht der Fall. Ferner befinden sich die Werbetafeln innerhalb einer festgesetzten Grünfläche. Die Befreiung hinsichtlich der Überschreitung des Baufensters betrifft die Grundzüge der Planung, da der vorhabenbezogene Bebauungsplan bewusst enge Baugrenzen zur Errichtung von zwei Lebensmittelmärkten festgesetzt hat. Ferner wurden private Grünflächen als Randbegrünung zwischen Grundstücke und den Kfz-Stellplätzen festgesetzt, die von einer zusätzlichen Bebauung freizuhalten sind. Es wird empfohlen die Befreiungen von den Festsetzungen des o. g. Bebauungsplanes nicht zu erteilen.",
+          "Bauordnungsrecht:",
+          "Im vereinfachten Genehmigungsverfahren nach Art. 59 BayBO werden bauordnungsrechtliche Belange nicht überprüft."
+        ],
+        "costs": [],
+        "decision": [
+          "Das gemeindliche Einvernehmen und die erforderlichen Befreiungen zur Errichtung von drei Plakatwerbetafeln werden nicht erteilt."
+        ]
+      }
+    },
+    {
+      "number": "2.2",
+      "title": "Ansbacher Straße 83, Errichtung von zwei Plakatwerbetafeln",
+      "reference": "VL-133/2018",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Der Antragsteller plant die Errichtung von zwei Plakatwerbetafeln (2,80 m x 3,60 m) auf dem Anwesen Ansbacher Straße 83. Die Plakatwerbetafeln sollen der Fremdwerbung dienen.",
+          "Bauplanungsrecht:",
+          "Das Vorhaben befindet sich im Geltungsbereich Nr. X – Gewerbegebiet Ost. Die beantragten Plakatwerbetafeln befinden sich außerhalb der überbaubaren Grundstücksfläche (Baufenster). Eine Befreiung ist städtebaulich nicht vertretbar, da der Bereich zwischen den zulässigen baulichen Anlagen und der Ansbacher Straße von einer zusätzlichen Bebauung freigehalten werden muss.",
+          "Bauordnungsrecht:",
+          "Es befinden sich bereits einige Werbefahnen und ein kleines Werbeschild außerhalb des Baufensters entlang der Ansbacher Straße. Es ist davon auszugehen, dass die Werbefahnen vor Erlass der Werbeanlagensatzung genehmigungsfrei errichtet wurden. Bei dem Hinweisschild (C & C Großhandel) handelt es sich um eine Anlage an der Stätte der Leistung, die allerdings nicht genehmigt wurde.",
+          "Durch die zusätzlich beantragten Plakatwerbetafeln für Fremdwerbung liegt auch eine störende Häufung nach Art. 8 BayBO vor. Diese Häufung von Werbeanlagen würde vom Betrachter im Verhältnis zur Umgebung als störend wahrgenommen werden, da das Auge keinen Ruhepunkt findet."
+        ],
+        "costs": [],
+        "decision": [
+          "Das gemeindliche Einvernehmen sowie die Erteilung einer Befreiung von den Baugrenzen werden verweigert."
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "title": "Bauausschuss",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "3.1",
+      "title": "Außenbewirtschaftung vor dem Anwesen Spitalgasse 18",
+      "reference": "VL-135/2018",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Einwohnermeldeamt",
+        "background": [
+          "Es wurde ein Antrag auf Außenbestuhlung vor dem Ladengeschäft und der Gaststätte in der Spitalgasse 18, 91541 Rothenburg ob der Tauber gestellt. Die Außenbestuhlung soll auf 4,29m² mit ca. 2 Tischen und 4 Stühlen stattfinden."
+        ],
+        "costs": [
+          "214,50€"
+        ],
+        "decision": [
+          "Die Außenbestuhlung vor dem Ladengeschäft und der Gaststätte Spitalgasse 18 wird laut beiliegendem Plan erlaubt. Die Ausführung der Bestuhlung hat in Absprache mit der Stadt Rothenburg ob der Tauber, Bauamt, zu erfolgen."
+        ]
+      }
+    },
+    {
+      "number": "3.2",
+      "title": "Außenbewirtschaftung vor dem Anwesen Galgengasse 12",
+      "reference": "VL-138/2018",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Einwohnermeldeamt",
+        "background": [
+          "Es wurde ein Antrag auf Außenbestuhlung vor dem Anwesen Galgengasse 12, 91541 Rothenburg ob der Tauber gestellt. Die Außenbestuhlung soll auf 1,5m² mit ca. 2 Tischen und 4 Stühlen stattfinden. Der Inhaber hat versichert, dass er eine Verkaufsstelle des Lebensmittelhandwerks betreibt und ausschließlich seinen eigenen gerösteten Kaffee ausschenkt. Dadurch wären die Voraussetzungen für ein verfahrensfreies Bauvorhaben nach Art. 57 Abs. 1 Nr. 15 Buchstabe d) BayBO erfüllt. Eine gaststättenrechtliche Erlaubnis ist hier nicht erforderlich."
+        ],
+        "costs": [
+          "75€"
+        ],
+        "decision": [
+          "Die Außenbestuhlung vor dem Anwesen Galgengasse 12, 91541 Rothenburg ob der Tauber wird laut beiliegendem Plan erlaubt. Die Ausführung der Bestuhlung hat in Absprache mit der Stadt Rothenburg ob der Tauber, Bauamt, zu erfolgen."
+        ]
+      }
+    },
+    {
+      "number": "3.3",
+      "title": "Benennung einer Straße im Industriegebiet \"Ansbacher Straße\" - Südosttangente",
+      "reference": "VL-140/2018",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Technik",
+        "background": [
+          "Es ist erforderlich für die Südosttangente (innerörtliche Entlastungsstraße) – Kreisverkehr Ansbacher Straße (Staatsstraße 2250) bis Kreisverkehr Erlbacher Straße (Igelsbach) einen Straßennamen zu vergeben.",
+          "Der Bereich des Industriegebietes „Ansbacher Straße“ ist u.a. mit dem Flurnamen Röthleinsäcker bezeichnet.",
+          "Vom Stadtarchiv wurde hierzu folgendes mitgeteilt:",
+          "Früher (Ersterwähnung 1249) befand sich dort ein Weiler, der Rode hieß. Die Ortschaft wurde Mitte des 13. Jahrhunderts von Lupold Küchenmeister von Nordenberg dem Dominikanerinnenkloster geschenkt - entweder gleich zu dessen Gründung 1255 oder testamentarisch nach Lupolds Tod 1265. Einzelne Höfe gingen in der Folgezeit aber wieder in Privathand über. Mitte des 14. Jahrhunderts erscheint die Namensform Rödlein. Um 1400 wurde die Siedlung – inzwischen wieder komplett Klosterbesitz – aufgegeben und die Bewohner zogen nach Rothenburg (mit Ausnahme eines Mannes, der sich in Neusitz niederließ). Das geschah auf Anweisung des Bürgermeisters Heinrich Toppler und betraf neben Rödlein noch zwei weitere Weiler im näheren Stadtumkreis; die Verteidigung Rothenburgs sollte dadurch erleichtert werden. Der Name Rode dürfte auf eine Rodung zurückgehen, durch die Platz für die Siedlung geschaffen wurde.",
+          "Vom Flurnamen Röthleinsäcker ausgehend könnte die neue Straße den Namen „Rödleinstraße“ erhalten.",
+          "Ein weiterer Vorschlag ist „Osttangente“ bzw. „Oststraße“ (die neue Straße ist als Entlastungsstraße ein erster Teil der im Flächennutzungsplan dargestellten Umgehungsstraße). Allerdings scheint der Name „Rödleinstraße“ für die Erschließung eines Industriegebietes nicht passend. Die Verwaltung schlägt deshalb den Namen „Osttangente“ bzw. „Oststraße“ vor."
+        ],
+        "costs": [
+          "Keine"
+        ],
+        "decision": [
+          "Der Bauausschuss empfiehlt dem Stadtrat folgenden Beschluss zu fassen:",
+          "Die Innerörtliche Entlastungsstraße zwischen dem Kreisverkehr an der Staatsstraße 2250 (Ansbacher Straße) und dem Kreisverkehr an der Erlbacher Straße (Nähe Igelsbach) erhält die Bezeichnung „………………………..“."
+        ]
+      }
+    },
+    {
+      "number": "3.4",
+      "title": "Bauleitplanung der Stadt Rothenburg ob der Tauber; Aufstellungsbeschluss für den Bebauungsplan Nr. XXIX \"Gesnerstraße\"",
+      "reference": "VL-145/2018",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Der Antragsteller beabsichtigt den im beiliegenden Lageplan markierten Bereich zu überplanen und eine Wohnbebauung (Geschosswohnungsbau) zu realisieren. Die betroffenen Grundstücke befinden sich im unbeplanten Innenbereich nach § 34 BauGB und sind im Flächennutzungsplan als gemischte Baufläche (M) dargestellt. Auf den Grundstücken befand sich ursprünglich ein holzverarbeitender Betrieb. Die umliegende Bebauung ist durch Wohnnutzung geprägt.",
+          "Es ist beabsichtigt, das Plangebiet über die Würzburger Straße zu erschließen.",
+          "Der Bebauungsplan soll im beschleunigten Verfahren nach § 13 a BauGB als Bebauungsplan der Innenentwicklung ohne Durchführung einer Umweltprüfung nach § 2 Abs. 4 BauGB aufgestellt werden und erhält die Bezeichnung Nr. XXIX „Gesnerstraße“. Die Voraussetzungen des § 13 a Abs. 1 Nr. 1 BauGB sind erfüllt, da die überbaubare Grundstücksfläche weniger als 20.000 m² beträgt. Gleichzeitig handelt es sich um einen vorhabenbezogenen Bebauungsplan (§12 BauGB), dem ein städtebaulicher Vertrag zugrunde gelegt wird.",
+          "Der Geltungsbereich des Bebauungsplanes „Gesnerstraße“ befindet sich westlich der Gesnerstraße, nördlich der Lehmusstraße und südlich der Kantstraße und ergibt sich im Übrigen aus dem beiliegenden Lageplan. Er umfasst folgende Flur-Nrn. der Gemarkung Rothenburg ob der Tauber:",
+          "1639, 1639/5, 1639/6, 1641, 4447/18 und eine Teilfläche der Flur-Nr. 1639/3.",
+          "Im Geltungsbereich des o. g. Bebauungsplanes sollen Flächen für ein allgemeines Wohngebiet (WA) in Form von Geschosswohnungsbau entstehen."
+        ],
+        "costs": [],
+        "decision": [
+          "Der Bauausschuss empfiehlt dem Stadtrat die Aufstellung des Bebauungsplanes XXIX „Gesnerstraße“ gemäß der Sachverhaltsdarstellung und des beiliegenden Lageplans."
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "5",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

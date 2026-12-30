@@ -1,0 +1,280 @@
+{
+  "meeting": {
+    "committee": "council",
+    "date": "2019-05-23",
+    "time": "19:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2019-05-16",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 11.04.2019",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Information zur Abschaffung der Straßenausbaubeiträge",
+      "reference": "MI-35/2019",
+      "proposal": {
+        "kind": "Mitteilungsvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Es erfolgt mündlicher Sachvortrag."
+        ],
+        "costs": [
+          "Entfällt."
+        ],
+        "decision": []
+      }
+    },
+    {
+      "number": "3",
+      "title": "Bebauungsplan Nr. XXXIV „Dienstleistungszentrum Ansbacher Straße“ sowie 13. Tektur des Flächennutzungsplanes 1. Aufstellungsbeschluss 2. Billigungs- und Auslegungsbeschluss für die frühzeitige Beteiligung der Öffentlichkeit, der Behörden, der Träger öffentlicher Belange sowie der Nachbargemeinden",
+      "reference": "VL-116/2019",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Der Antragsteller beantragt die Aufstellung eines vorhabenbezogenen Bebauungsplanes für die Errichtung von zwei Büro- und Geschäftsgebäuden.",
+          "Die beabsichtigte mehrgeschossige Bebauung stellt eine flächensparende Bauweise dar, die eine hohe Ausnutzung der Fläche ermöglicht. Auf dem Grundstück sollen zwei sechsgeschossige turmähnliche Gebäude entstehen, mit denen ein markanter Stadteingang an der östlichen Ortseinfahrt aus Richtung Autobahn kommend geschaffen werden soll. Die Gebäude mit rechteckigem Grundriss sollen um 90 Grad gedreht und versetzt zueinander errichtet werden, wie aus den Baufenstern ersichtlich ist. Damit wird zum einen die Belichtungssituation verbessert, zum anderen wird durch die räumlich kompakte Anordnung der Gebäude aus städtebaulicher Sicht Abwechslung und Spannung erzeugt.",
+          "Im Erdgeschoss der Gebäude soll jeweils eine gastronomische Nutzung zugelassen werden. Die übrige Nutzung ist primär auf Dienstleistungen und freie Berufe ausgerichtet. Durch ein festgesetztes Mindestmaß an Fensterflächen zu einem Drittel der Fassadenfläche und ein regelmäßiges Fensterraster in vertikaler Richtung soll eine anspruchsvolle Fassadengestaltung sichergestellt werden.",
+          "Der Bebauungsplan soll im regulären Verfahren nach §§ 1 ff. BauGB aufgestellt werden und erhält die Bezeichnung Bebauungsplan Nr. XXXIV „Dienstleistungszentrum Ansbacher Straße“. Es handelt sich um einen vorhabenbezogenen Bebauungsplan, dem ein städtebaulicher Vertrag zugrunde gelegt wird. Im Geltungsbereich des o. g. Bebauungsplanes wird ein Sondergebiet mit der Zweckbestimmung „Dienstleistungszentrum“ festgesetzt. Gleichzeitig ist der Flächennutzungsplan zu ändern. Dies erfolgt im Parallelverfahren.",
+          "Der Geltungsbereich des Bebauungsplanes liegt am südöstlichen Stadtrand von Rothenburg ob der Tauber und schließt hier über eine bereits vorhandene Straße an die westlich gelegene bestehende Bebauung (Erdgastankstelle und Polizeiinspektion Rothenburg ob der Tauber) an. Im Norden grenzt das Plangebiet an den parallel zur Staatsstraße St 2250 verlaufenden Geh- und Radweg. Gegenüber befindet sich Krankenhaus. Im Osten und Süden befinden sich landwirtschaftlich genutzte Flächen.",
+          "Im Übrigen ergibt sich der Geltungsbereich aus dem beiliegenden Lageplan. Er umfasst eine Teilfläche der Flur-Nr. 2442 der Gemarkung Rothenburg ob der Tauber.",
+          "Seitens des Stadtbauamtes wird empfohlen, dass die nord-westliche Fläche (siehe beiliegenden Lageplan) in den Geltungsbereich des B-Plans als „Grünfläche“ für die Einhaltung der Abstandsflächen des Gebäudes und insbesondere aus städtebaulichen Gründen mit aufgenommen werden soll.",
+          "Die vorliegenden Unterlagen müssen vom Stadtrat gebilligt und zur Auslegung für die Dauer eines Monats beschlossen werden.",
+          "Es werden folgende Unterlagen ausgelegt:",
+          "– Planentwurf vorhabenbezogener Bebauungsplan Nr. XXXIV „Dienstleistungszentrum Ansbacher Straße“ (Stand: 23.05.2019)",
+          "– Begründung mit Umweltbericht zum vorhabenbezogenen Bebauungsplan Nr. XXXIV „Dienstleistungszentrum Ansbacher Straße“ (Stand: 23.05.2019)",
+          "– Planentwurf 13. Tektur des Flächennutzungsplanes (Stand: 23.05.2019)",
+          "– Begründung mit Umweltbericht zur 13. Tektur des Flächennutzungsplanes (Stand: 23.05.2019)",
+          "– Speziell artenschutzrechtliche Prüfung (saP) vom 21.05.2018",
+          "– Verkehrsuntersuchung zum Dienstleistungszentrum Ansbacher Straße vom 08.04.2019",
+          "– Lageplan Aufstellungsbeschluss (Maßstab 1:2000)"
+        ],
+        "costs": [],
+        "decision": [
+          "1. Der Stadtrat beschließt die Aufstellung des Bebauungsplanes Nr. XXXIV „Dienstleistungszentrum Ansbacher Straße“ und die 13. Tektur des Flächennutzungsplanes gemäß der Sachverhaltsdarstellung und des beiliegenden Lageplans. Der Aufstellungsbeschluss ist gemäß § 2 Abs. 1 BauGB öffentlich bekannt zu machen.",
+          "2. Die vorliegenden Entwürfe samt Begründung zum vorhabenbezogenen Bebauungsplan Nr. XXXIV „Dienstleistungszentrum Ansbacher Straße“ und der 13. Tektur des Flächennutzungsplanes mit Planungsstand vom 23.05.2019 werden - vorbehaltlich der Aufnahme der nord-westlichen Fläche als „Grünfläche“ - gebilligt.",
+          "Die frühzeitige Beteiligung der Öffentlichkeit nach § 3 Abs. 1 BauGB und der Behörden und sonstigen Träger öffentlicher Belange, sowie der Nachbargemeinden nach § 4 Abs. 1 und § 2 Abs. 2 BauGB ist auf dieser Grundlage durchzuführen"
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Bebauungsplan Nr. XXXI \"Gewerbegebiet Nord\"; Billigungs- und Auslegungsbeschluss für die frühzeitige Beteiligung der Öffentlichkeit, der Behörden, der Träger öffentlicher Belange sowie der Nachbargemeinden",
+      "reference": "VL-120/2019",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Mit Beschluss vom 27.09.2018 hat der Stadtrat zur Deckung der Nachfrage hinsichtlich bebaubarer Flächen für kleine bis mittelständische Unternehmen die Aufstellung des „Gewerbegebiet Nord“ an der Würzburger Straße beschlossen.",
+          "Es wurde zwischenzeitlich ein Bebauungsplanentwurf erstellt. Der Vorentwurf enthält zwei Baugrundstücke mit einer Größe von 3.343 m² und 3.624 m². Es sollen grundsätzlich Gewerbebetriebe aller Art zugelassen werden. Die Nutzungen hinsichtlich Einzelhandelsbetrieben, Tankstellen, Vergnügungsstätten und Bordellen bzw. bordellähnlichen Betrieben wurden ausgeschlossen. Die maximale Firsthöhe der Gebäude wurde im Vorentwurf mit 8 m festgelegt.",
+          "Mit der Festsetzung einer Grundflächenzahl von 0,8 soll eine dem Gewerbegebiet dienende hohe Ausschöpfung an überbaubarer Fläche sichergestellt werden. In diesem Zusammenhang werden die dafür erforderlichen Ausgleichsflächen zum größten Anteil im Geltungsbereich des Bebauungsplanes nachgewiesen und zugleich als Abgrenzung zum Ortstrand und zu den nördlich und westlich gelegenen landwirtschaftlichen Flächen dienen.",
+          "Die vorliegenden Unterlagen müssen vom Stadtrat gebilligt und zur Auslegung für die Dauer eines Monats beschlossen werden.",
+          "Es werden folgende Unterlagen ausgelegt:",
+          "– Planentwurf des Bebauungsplanes Nr. XXXI „Gewerbegebiet Nord“ (Stand: 23.05.2019)",
+          "– Begründung mit Umweltbericht zum Bebauungsplan Nr. XXXI „Gewerbegebiet Nord“ (Planungsstand: 23.05.2019)",
+          "– speziell artenschutzrechtliche Prüfung (saP) (Stand: April 2019)"
+        ],
+        "costs": [],
+        "decision": [
+          "Der vorliegende Bebauungsplanentwurf samt Begründung und Umweltbericht mit Planungsstand vom 23.05.2019 werden gebilligt. Die frühzeitige Beteiligung der Öffentlichkeit nach § 3 Abs. 1 und der Behörden, Träger öffentlicher Belange, sowie der Nachbargemeinden nach § 4 Abs. 1 und § 2 Abs. 2 BauGB ist auf dieser Grundlage durchzuführen."
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "title": "Bioabfallentsorgung - Vollzug der Abfallwirtschaftssatzung und der Gebührensatzung sowie des Tierische-Nebenprodukte- Beseitigungsgesetzes mit Tierische Nebenprodukte-Beseitigung-Verordnung",
+      "reference": "MI-32/2019",
+      "proposal": {
+        "kind": "Mitteilungsvorlage",
+        "department": "Tiefbau Verwaltung",
+        "background": [
+          "1. Aufgrund der Sonderprüfung der örtlichen Rechnungsprüfung vom 19.06.2018 wurde die Bioabfallentsorgung den Bestimmungen der Abfallwirtschaftssatzung und der Gebührensatzung sowie dem Tierische-Nebenprodukte-Beseitigungsgesetzes mit der Tierischen Nebenprodukte-Beseitigungs-Verordnung angepasst.",
+          "2. Sämtliche Gaststätten, Gewerbebetriebe, Nahrungsmittelverarbeitungsbetriebe, Schulen, Kindergärten etc. wurden darüber informiert, dass für sie nur eine eingeschränkte Nutzung des Bioabfallbehälters der Stadt Rothenburg ob der Tauber bei der Entsorgung von Küchen- und Speiseabfällen besteht.",
+          "Die entsprechenden Betriebe wurden aufgefordert die speziellen Abfälle mit Anteilen aus tierischer Herkunft in einem gesonderten Behälter mit der Kennzeichnung/Aufschrift „K3-Material – nicht für den menschlichen Verzehr“ zu sammeln und mit der Abholung und Beseitigung, soweit es bisher noch nicht so gehandhabt wurde, einen dafür zugelassenen Entsorgungsbetrieb zu beauftragen. Zu diesem Entsorgungsweg wurde von jedem Gewerbebetrieb etc. die Vorlage des aktuellen Entsorgungsnachweises angefordert.",
+          "Durch die städtischen Arbeiter der Müllabfuhr wurde festgestellt, dass einzelne Betriebe immer wieder versuchen tierische Speiseabfälle über die städtische Biotonne bzw. über die Restmülltonne zu entsorgen. Insgesamt findet in diesem Bereich aber zwischenzeitlich eine ordnungsgemäße Abfallentsorgung statt.",
+          "3. Außerdem wurde über die Gebührenabrechnungsstelle, die bei der Stadtwerke Rothenburg o.d.T. GmbH angesiedelt ist, an alle Haushalte, die eine Restmülltonne angemeldet haben, eine Biotonnenmarke übersandt, um die Biotonnen dem jeweils anschlusspflichtigen Grundstück zuordnen zu können und um dadurch die Anzahl der ausgegebenen Biobehälter zu ermitteln.",
+          "Es wurde festgestellt, dass insbesondere in Mehrfamilienhäusern und auch in Gaststätten oftmals mehr Biotonnen vorhanden waren, als es dem angemeldeten Restmüllvolumen entsprochen hätte. Diese überzähligen Biotonnen wurden zwischenzeitlich eingezogen. In den Mehrfamilienhäusern gibt es häufig Probleme, die aber das nachbarschaftliche Gemeinschaftsverhältnis betreffen, da es unter den Bewohnern zum Teil problematisch ist, die Biotonnen gemeinsam zu nutzen. Diese Schwierigkeiten betreffen aber nicht die Stadt Rothenburg ob der Tauber als öffentlich-rechtlichen Entsorgungsträger.",
+          "Außerdem wurde festgestellt, dass es in einigen Mehrfamilienhäusern wegen Nachbarstreitigkeiten, aber auch aus Platzmangel keine Biotonnen gibt. Die jeweiligen Grundstückseigentümer wurden auf die gesetzliche Pflicht zur Mülltrennung hingewiesen und zur Bereitstellung der Biotonnen aufgefordert.",
+          "4. Die Biotonnenerfassung ist derzeit noch nicht ganz abgeschlossen. Bei der letzten Biotonnenentleerung waren noch ca. 5 % der Biotonnen ohne Marke zur Entleerung bereitgestellt worden. Auf diese Tonnen wurde von den städtischen Arbeitern ein Hinweis angebracht, dass diese ab der nächsten Leerung nicht mehr geleert werden."
+        ],
+        "costs": [],
+        "decision": []
+      }
+    },
+    {
+      "number": "6",
+      "title": "Verpackungsgesetz zum 01.01.2019 - Beauftragung einer Rechtsanwaltskanzlei zur Beratung der Stadt Rothenburg ob der Tauber im Hinblick auf die Anpassung an die neuen Rahmenbedingungen des § 22 VerpackG und die diesbezüglichen Verhandlungen mit den Systembetreibern",
+      "reference": "VL-115/2019",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Tiefbau Verwaltung",
+        "background": [
+          "Das Verpackungsgesetz setzt neue Akzente um hohe ökologische Standards bei der Sammlung und Verwertung der Verpackungsabfälle zu gewährleisten, u.a. mit einer deutlichen Erhöhung der von den Systemen zu erbringenden Recyclingquoten für Verpackungsabfälle. Neu ist die Einrichtung einer mit hoheitlichen Befugnissen installierten Zentralen Stelle zur Kontrolle der Tätigkeit der Systeme (u.a. Einhaltung der Recyclingquoten) und der Effizienz des Vollzugs. Die Zentrale Stelle unterliegt der Aufsicht durch das Umweltbundesamt.",
+          "Nach § 22 Abs. 7 VerpackG sind die Systembetreiber verpflichtet, einen gemeinsamen Vertreter zu benennen, der mit dem öffentlich-rechtlichen Entsorgungsträger die Verhandlungen über den Abschluss einer Abstimmungsvereinbarung führt. Zum Abschluss der Vereinbarung wird ein Übergangszeitraum von zwei Jahren (bis zum 31.12.2020) gewährt (§ 35 Abs. 3 VerpackG).",
+          "Auch unter dem neuen Recht bleibt es unverändert bei der dualen und teils privatisierten Entsorgung. Den Systemen obliegt es (wie bisher), die Entsorgung von haushaltsnah anfallenden Verkaufsverpackungen sicherzustellen.",
+          "Ein zentraler Bestandteil des VerpackG ist aufgrund des unverändert bestehenden zweigeteilten Entsorgungssystems, dass zwischen den öffentlich-rechtlichen Entsorgungsträgern einerseits und den Systemen andererseits schriftliche Abstimmungsvereinbarungen ausgehandelt werden müssen.",
+          "Die Abstimmung hat durch schriftliche Vereinbarung in Form eines öffentlich-rechtlichen Vertrags zu erfolgen.",
+          "Eine gesetzgeberische Zielvorstellung lautet dabei, dass im Rahmen der Abstimmungsvereinbarung die Belange des öffentlich-rechtlichen Entsorgungsträgers besonders zu berücksichtigen sind.",
+          "Gegenüber der bisherigen Rechtslage räumt das VerpackG den öffentlich-rechtlichen Entsorgungsträgern eine deutlich stärkere Position bei der erforderlichen Abstimmung mit den Systemen ein. Neben der Möglichkeit für die Mitbenutzung der vorhandenen kommunalen Sammelstrukturen ein Entgelt von den Systemen zu verlangen, besteht nun ein Recht auf einseitige Festlegung von Rahmenvorgaben, soweit die Sammlung von restentleerten Kunststoff-, Metall- und Verbundverpackungen bei privaten Haushaltungen betroffen ist.",
+          "Die Rahmenvorgaben können z. B. die Art des Sammelsystems (Einführung der gelben Tonne) und die Häufigkeit der Leerungen, soweit eine solche Vorgabe erforderlich ist, um eine möglichst effektive und umweltverträgliche Erfassung der Abfälle aus privaten Haushaltungen sicherzustellen, beinhalten.",
+          "Um die Interessen der Stadt Rothenburg ob der Tauber als öffentlich-rechtlicher Entsorgungsträger bestmöglich wahren zu können, sollte eine juristische Beratung im Hinblick auf die Verhandlungen mit den Systembetreibern bzw. deren gemeinsamen Vertreter beauftragt werden.",
+          "Auch der Landkreis Ansbach hat für diesen Zweck eine Rechtsanwaltskanzlei beauftragt."
+        ],
+        "costs": [
+          "Wie im Sachverhalt dargestellt, sind für die juristische Beratungstätigkeit Mittel in Höhe von EUR 15.000,-- (geschätzt - ausgehend von ca. 50 Stunden Beratungstätigkeit zzgl. der gesetzlichen Mehrwertsteuer und der jeweils anfallenden Reise-, Fahrt- und Übernachtungskosten) erforderlich. Die Ausgaben für den Beratungsvertrag sind bei der nächsten Kalkulation auf die Müllgebühren umzulegen."
+        ],
+        "decision": [
+          "Die geschätzten außerplanmäßigen Ausgaben für die juristische Beratungstätigkeit im Bereich der Abfallwirtschaft/HhSt. 0.7201.6550 in Höhe von EUR 15.000,-- werden genehmigt."
+        ]
+      }
+    },
+    {
+      "number": "7",
+      "title": "Verteilung von Zuschüssen an Sportvereine für die Jugendarbeit 2019",
+      "reference": "VL-66/2019",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Schul- und Sportverwaltung",
+        "background": [
+          "Aufgrund der Meldungen der Sportvereine wird die Verteilung der Zuschüsse für jugendliche Mitglieder wie folgt vorgeschlagen:",
+          "[Tabelle im Original]",
+          "Die Restsumme von 1.793,00 EUR wird nach der Anzahl der jeweiligen Mitglieder auf die anderen Vereine verteilt (4,23 EUR/Jugendlicher)."
+        ],
+        "costs": [
+          "Im Haushalt 2019 sind bei der Haushaltsstelle 0.5500.7093 für die Zuschüsse an Sportvereine insgesamt 44.184,00 EUR eingeplant. Davon sind 5.500,00 EUR als Zuschüsse für die Jugendarbeit vorgesehen."
+        ],
+        "decision": [
+          "Der Verteilung der Zuschüsse an Sportvereine für die Jugendarbeit mit einem Gesamtbetrag von 5.500,00 EUR wird zugestimmt. Die Verteilung erfolgt nach der Verwaltungsvorlage."
+        ]
+      }
+    },
+    {
+      "number": "8",
+      "title": "Kostenaufstellung Mehrzweckhalle - Ergänzung",
+      "reference": "MI-36/2019",
+      "proposal": {
+        "kind": "Mitteilungsvorlage",
+        "department": "Hochbau Technik",
+        "background": [
+          "Es wird Bezug genommen auf das als Anlage beigefügte Schreiben der UR-Fraktion.",
+          "Zunächst wird dem Eindruck widersprochen, dass die Verwaltung nicht bereit gewesen wäre, aussagekräftige Zahlen vorzulegen. Die in früheren Sitzungen geäußerte Bitte ging dahin, sobald möglich eine Endabrechnung der Kosten der Mehrzweckhalle darzustellen. Dies ist in der Sitzung vom 11.04.2019 erfolgt. Darüber hinaus wurden auch die mündlich vorgetragenen Ergänzungsfragen beantwortet.",
+          "In der Stadtratssitzung vom 11. April wurde bereits mitgeteilt, dass der schriftliche Prüfbericht noch nicht vorliegt. Selbstverständlich wird dieser wie sämtliche Prüfberichte über den Rechnungsprüfungsausschuss auch dem Stadtrat zugeleitet. Bisher erhielten wir nur im Rahmen einer mündlichen Information die Aussage, dass keine besonderen Feststellungen getroffen wären und die gegenüber der ursprünglichen Kostenberechnung festgestellte Kostenerhöhung der Mehrzweckhalle von 4 % unauffällig sei.",
+          "Der Stauraumkanal dient der Niederschlagswasserentsorgung des gesamten Gebiets (Topplerschule, Realschule, Jugendverkehrsübungsplatz, Lidl und Edeka). Der für die Mehrzweckhalle zu berechnende Anteil ist in den Gesamtkosten der Mehrzweckhalle enthalten (Kanalherstellungsbeitrag in Höhe von 39.182 € - davon 29.469,20 € für Schmutzwasser, der Restbetrag für Niederschlagswasser).",
+          "Die Kosten für die Außenanlagen waren in der am 11. April vorgelegten Kostenaufstellung enthalten. Herr Knappe hatte dies in der Stadtratssitzung auch ausdrücklich bejaht.",
+          "Weitere Erschließungskosten fallen nicht an, da der Friedrich-Hörner-Weg bereits vor langer Zeit endabgerechnet wurde.",
+          "Des Weiteren weisen wir nochmals darauf hin, dass Grundstückskosten nicht in der Kostenaufstellung enthalten sind, da dies auch bei anderen städtischen Bauvorhaben auf eigenem Grund (Kindergarten, Erweiterungsbau Topplerschule etc.) nicht üblich war.",
+          "Eine Berücksichtigung von „fiktiven“ Grundstückskosten würde somit bei städtischen Bauvorhaben auf eigenem Grund erstmalig und exklusiv bei der Mehrzweckhalle angesetzt, wofür kein Grund ersichtlich ist.",
+          "Die Mehrzweckhalle sollte nach den gleichen Maßstäben wie alle anderen Bauvorhaben abgerechnet werden, um einen fairen Kostenvergleich zu ermöglichen.",
+          "Im Übrigen sind auch lediglich die dargestellten Kosten, nicht aber „fiktive“ Grundstückskosten für den städtischen Haushalt relevant.",
+          "Die Stadt Rothenburg war und ist Eigentümer des Grundstücks."
+        ],
+        "costs": [
+          "keine"
+        ],
+        "decision": []
+      }
+    },
+    {
+      "number": "9",
+      "title": "Vergaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "9.1",
+      "title": "Verschiedene städtische und hospitalische Gebäude, Rothenburg ob der Tauber – Heizungsinstallationsarbeiten",
+      "reference": "VL-107/2019",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Zentrale Vergabestelle",
+        "background": [
+          "Die Ausschreibung der Rahmenvereinbarung für regelmäßig wiederkehrende Bauunterhaltungsarbeiten in verschiedenen städtischen und hospitalischen Gebäuden für die Heizungsinstallationsarbeiten erfolgte für die Zeit vom 01.06.2019 bis 31.05.2020 erneut. Der bestehende Vertrag wurde außerordentlich gekündigt.",
+          "1. Verfahren:",
+          "Die Arbeiten wurden als Rahmenvereinbarung für Zeitvertragsarbeiten im Angebotsverfahren auf der Grundlage der Vergabe- und Vertragsordnung für Bauleistungen (VOB/A) i. V. m. der Bekanntmachung des Bayerischen Staatsministeriums des Innern und für Integration über die Vergabe von Aufträgen im kommunalen Bereich vom 31. Juli 2018 (AllMBl. S. 547), die durch Bekanntmachung vom 27. Februar 2019 (BayMBl. Nr. 90) geändert worden ist, beschränkt ausgeschrieben.",
+          "2. Anzahl der Bieter:",
+          "Von den elf von der Zentralen Vergabestelle zur Angebotsabgabe aufgeforderten geeigneten Unternehmen beteiligte sich am Eröffnungstermin ein Bieter.",
+          "3. Vergabevorschlag des Architektur-/Ingenieurbüros:",
+          "Es wurde kein Büro beauftragt. Die Prüfung und Wertung des eingegangenen Angebotes erfolgte von der Zentralen Vergabestelle in enger Zusammenarbeit mit dem Zentralen Immobilienmanagement.",
+          "4. Vergabevorschlag der Zentralen Vergabestelle:",
+          "Das eingereichte Angebot des Bieters wurde auf Einhaltung der gestellten Anforderungen, insbesondere in rechnerischer, technischer und wirtschaftlicher Hinsicht geprüft. Die Zentrale Vergabestelle schlägt nach Prüfung der Zuschlags- und Eignungskriterien vor, der Fa. Hieber AG, [Anschrift im Original] den Auftrag auf der Grundlage des Angebotes vom 08.05.2019 zu erteilen."
+        ],
+        "costs": [
+          "Mittel stehen im Haushalt zur Verfügung. Kostenschätzung: brutto 116.000,00 €; Auftragssumme: brutto 134.777,32 €; Mehrkosten: brutto 18.777,32 €. Die Angebotsendsumme der Fa. Hieber AG, Weikersheim liegt damit über den Ansätzen der Kostenschätzung. Die höheren Einheitspreise sind der aktuellen Marktsituation und außergewöhnlich guten Auftragslage geschuldet und deswegen derzeit als marktüblich anzusehen."
+        ],
+        "decision": [
+          "Der Auftrag für die Heizungsinstallationsarbeiten für verschiedene städtische und hospitalische Gebäude, Rothenburg ob der Tauber für die Zeit vom 01.06.2019 bis 31.05.2020 wird der Fa. Hieber AG, [Anschrift im Original] erteilt. Auftragsgrundlage ist das Angebot vom 08.05.2019. Die Auftragssumme beträgt brutto 134.777,32 €."
+        ]
+      }
+    },
+    {
+      "number": "9.2",
+      "title": "Verschiedene städtische und hospitalische Gebäude, Rothenburg ob der Tauber – Sanitärinstallationsarbeiten",
+      "reference": "VL-108/2019",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Zentrale Vergabestelle",
+        "background": [
+          "Die Ausschreibung der Rahmenvereinbarungen für regelmäßig wiederkehrende Bauunterhaltungsarbeiten in verschiedenen städtischen und hospitalischen Gebäuden für die Sanitärinstallationsarbeiten erfolgte für die Zeit vom 01.06.2019 bis 31.05.2020 erneut. Der bestehende Vertrag wurde außerordentlich gekündigt.",
+          "1. Verfahren:",
+          "Die Arbeiten wurden als Rahmenvereinbarung für Zeitvertragsarbeiten im Angebotsverfahren auf der Grundlage der Vergabe- und Vertragsordnung für Bauleistungen (VOB/A) i. V. m. der Bekanntmachung des Bayerischen Staatsministeriums des Innern und für Integration über die Vergabe von Aufträgen im kommunalen Bereich vom 31. Juli 2018 (AllMBl. S. 547), die durch Bekanntmachung vom 27. Februar 2019 (BayMBl. Nr. 90) geändert worden ist, beschränkt ausgeschrieben.",
+          "2. Anzahl der Bieter:",
+          "Von den elf von der Zentralen Vergabestelle zur Angebotsabgabe aufgeforderten geeigneten Unternehmen beteiligten sich am Eröffnungstermin zwei Bieter.",
+          "3. Vergabevorschlag des Architektur-/Ingenieurbüros:",
+          "Es wurde kein Büro beauftragt. Die Prüfung und Wertung der eingegangenen Angebote erfolgte von der Zentralen Vergabestelle in enger Zusammenarbeit mit dem Zentralen Immobilienmanagement.",
+          "4. Vergabevorschlag der Zentralen Vergabestelle:",
+          "Die eingereichten Angebote der Bieter wurden auf Einhaltung der gestellten Anforderungen, insbesondere in rechnerischer, technischer und wirtschaftlicher Hinsicht geprüft. Die Zentrale Vergabestelle schlägt nach Prüfung der Zuschlags- und Eignungskriterien vor, der bestbietenden Fa. Hieber AG, [Anschrift im Original] den Auftrag auf der Grundlage des Angebotes vom 08.05.2019 zu erteilen."
+        ],
+        "costs": [
+          "Mittel stehen im Haushalt zur Verfügung. Kostenschätzung: brutto 142.000,00 €; Auftragssumme: brutto 180.133,26 € (inkl. 1 % Preisnachlass ohne Bedingung); Mehrkosten: brutto 38.133,26 €. Die Angebotssumme der Fa. Hieber AG, Weikersheim liegt damit über den Ansätzen der Kostenschätzung. Die höheren Einheitspreise sind der aktuellen Marktsituation und außergewöhnlich guten Auftragslage geschuldet und deswegen derzeit als marktüblich anzusehen."
+        ],
+        "decision": [
+          "Der Auftrag für die Sanitärinstallationsarbeiten für verschiedene städtische und hospitalische Gebäude, Rothenburg ob der Tauber für die Zeit vom 01.06.2019 bis 31.05.2020 wird der Fa. Hieber AG, [Anschrift im Original] erteilt. Auftragsgrundlage ist das Angebot vom 08.05.2019. Die Auftragssumme beträgt brutto 180.133,26 € (inkl. 1 % Preisnachlass ohne Bedingung)."
+        ]
+      }
+    },
+    {
+      "number": "9.3",
+      "title": "Seniorenwohnen Bürgerheim, Spitalhof 4, Rothenburg ob der Tauber – LV05 Fernmelde- und Informationstechnische Anlagen",
+      "reference": "VL-111/2019",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Zentrale Vergabestelle",
+        "background": [
+          "Im Gebäude Spitalhof 4 sind bauliche und anlagentechnische Brandschutzmaßnahmen sowie die Erneuerung der Technischen Gebäudeausrüstung notwendig. Auf die Beschlüsse des Bauausschusses vom 15.01.2018 und des Stadtrates vom 20.12.2018 wird verwiesen. Die erforderlichen Bauleistungen wurden ausgeschrieben.",
+          "1. Verfahren:",
+          "Die vorangegangene öffentliche Ausschreibung für die Arbeiten wurde auf Grundlage des § 17 Abs. 1 Nr. 1 VOB/A in Verbindung mit § 16 d Abs.1 Nr. 1 VOB/A durch Beschluss des Stadtrates vom 11.04.2019 wegen des unangemessen hohen Preises des einzigen Angebotes aus wirtschaftlichen Gründen aufgehoben. Die Zulässigkeitsvoraussetzungen für eine Freihändige Vergabe nach VOB/A sind damit erfüllt.",
+          "2. Anzahl der Bieter:",
+          "Von den acht von der Zentralen Vergabestelle zur Angebotsabgabe aufgeforderten geeigneten Unternehmen beteiligten sich am Eröffnungstermin zwei Bieter.",
+          "3. Vergabevorschlag des Architektur-/Ingenieurbüros:",
+          "Das Ingenieurbüro für Versorgungstechnik GmbH, Weidenbach schlägt nach Prüfung und Wertung der eingereichten Angebote insbesondere in rechnerischer, wirtschaftlicher und technischer Hinsicht vor, der Fa. GDS-Sicherheitssysteme GmbH, [Anschrift im Original] den Auftrag auf der Grundlage des Angebotes vom 02.05.2019 zu erteilen. Das Unternehmen hat auch unter Berücksichtigung der Instandhaltungsvergütung das wirtschaftlichste Angebot abgegeben.",
+          "4. Vergabevorschlag der Zentralen Vergabestelle:",
+          "Nach Prüfung der Zuschlags- und Eignungskriterien schließt sich die Zentrale Vergabestelle dem Vergabevorschlag des Ingenieurbüros an. Alleiniges Zuschlagskriterium ist der Preis."
+        ],
+        "costs": [
+          "Mittel stehen zum derzeitigen Stand im Haushalt zur Verfügung. Kostenberechnung (ohne Instandhaltungsvergütung): brutto 138.129,25 €; Auftragssumme (ohne Instandhaltungsvergütung): brutto 149.965,39 €; Mehrkosten: brutto 11.836,14 €. Die Angebotsendsumme der Fa. GDS-Sicherheitssysteme GmbH, Wolframs-Eschenbach liegt damit über den Ansätzen der Kostenberechnung. Die Einheitspreise wurden überprüft. Die höheren Einheitspreise sind der aktuellen Marktsituation und außergewöhnlich guten Auftragslage geschuldet und deswegen derzeit als marktüblich anzusehen."
+        ],
+        "decision": [
+          "Der Auftrag für die fernmelde- und Informationstechnischen Anlagen im Seniorenwohnen Bürgerheim, Spitalhof 4, Rothenburg ob der Tauber wird der Fa. GDS-Sicherheitssysteme GmbH, [Anschrift im Original] erteilt. Auftragsgrundlage ist das Angebot vom 02.05.2019. Die Auftragssumme (ohne Instandhaltungsvergütung) beträgt brutto 149.965,39 €."
+        ]
+      }
+    },
+    {
+      "number": "10",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "11",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

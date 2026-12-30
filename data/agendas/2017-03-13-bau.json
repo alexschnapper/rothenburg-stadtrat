@@ -1,0 +1,280 @@
+{
+  "meeting": {
+    "committee": "bau",
+    "date": "2017-03-13",
+    "time": "18:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2017-03-07",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 13.02.2017.",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Bauausschuss mit Baubeirat",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2.1",
+      "title": "Klingenschütt 3,Wohnhausumbau und Anbau",
+      "reference": "VL-40/2017 1. Ergänzung",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Vorhaben:",
+          "Das Anwesen Klingenschütt 3 soll saniert werden. An das Gebäude soll an der Westseite ein erdgeschossiger Anbau angegliedert werden. Auf dem Anbau entsteht ein Freisitz.",
+          "Der Anbau ist nach Angabe des Bauherrn notwendig, um eine Wärmepumpe unterzubringen. Eine Versorgung des Anwesens mit Erdgas ist aufgrund der neuen Zuleitung von ca. 80 m sehr teuer.",
+          "Bauplanungsrecht:",
+          "Nach den Festsetzungen des Bebauungsplans Nr. XII B - Äußere Altstadt – ist die vorgesehene Wohnnutzung allgemein zulässig.",
+          "Bauordnungsrecht:",
+          "Herr Stadtheimatpfleger Dr. Bedal spricht sich gegen das Vorhaben aus. Denkbar wäre ein kleiner Anbau mit einem Pultdach. Somit wäre der vorgesehene Freisitz nicht mehr möglich.",
+          "Die Stellungnahme des Bayer. Landesamt für Denkmalpflege ist als Tischvorlage beigefügt.",
+          "Seitens des Stadtbauamtes könnte ein Anbau erfolgen, jedoch wäre dieser um ca. die Hälfte zu reduzieren. Dem vorgesehenen Freisitz sollte in der beabsichtigten Größe zugestimmt werden, da dies der Steigerung der Wohnqualität dient."
+        ],
+        "costs": [],
+        "decision": [
+          "Das gemeindliche Einvernehmen zur Errichtung eines Anbaus sowie zum Umbau des Wohnhauses wird erteilt.",
+          "Die genaue Größe des Anbaus ist mit dem Stadtbauamt festzulegen."
+        ]
+      }
+    },
+    {
+      "number": "2.2",
+      "title": "Stollengasse 12, Sanierung des Wohngebäudes sowie Anbau eines Balkons",
+      "reference": "VL-69/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Vorhaben:",
+          "Das Anwesen Stollengasse 12 soll umfassend saniert werden. Zusätzlich ist der Anbau eines Balkons vorgesehen.",
+          "Bauplanungsrecht:",
+          "Nach den Festsetzungen des Bebauungsplans Nr. XII B - Äußere Altstadt – sind Wohngebäude allgemein zulässig.",
+          "Bauordnungsrecht:",
+          "Nach den Bestimmungen der Baugestaltungssatzung der Stadt Rothenburg ob der Tauber sind der Maßstab und die bestehende Gestaltung zu erhalten. Auch muss das Verhältnis bei Fenstern von Breite zu Höhe 2:3 bzw. 4:5 betragen.",
+          "Die vorgesehenen bodentiefen Fenster auf der Südseite erfüllen diese Voraussetzungen nicht. Da diese Fassade jedoch nicht von öffentlicher Verkehrsfläche aus einsehbar ist und in unmittelbarer Nähe bereits mehrfach Abweichungen erteilt wurden wäre hier eine Abweichung vertretbar.",
+          "Gleiches gilt für die Anbringung eines Vollwärmeschutzes auf der Südseite.",
+          "Das geplante Dachflächenfenster ist nicht von öffentlicher Verkehrsfläche aus einsehbar und daher zulässig."
+        ],
+        "costs": [],
+        "decision": [
+          "Das gemeindliche Einvernehmen zur Sanierung und zum Anbau eines Balkons wird mit den notwendigen Abweichungen von den Bestimmungen der Baugestaltungssatzung der Stadt Rothenburg ob der Tauber erteilt."
+        ]
+      }
+    },
+    {
+      "number": "2.3",
+      "title": "Einbau mechanischer Poller in der Hafengasse",
+      "reference": "VL-70/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Tiefbau Technik",
+        "background": [
+          "Für den Einbau eines mechanischen Pollers in der Hafengasse wurden von 4 Firmen Angebote eingeholt.",
+          "1. CAME GmbH, Korntal-Münchingen",
+          "Schlanke Ausführung mit wenig auffallender Ampelsäule",
+          "Preis: € 9.233,21",
+          "2. Bieter",
+          "Optisch sehr auffallende Ampelsäule",
+          "Preis: Angebot 1 mit schlankem Poller € 10.136,22",
+          "Angebot 2 mit wuchtigem Poller € 12.149,55",
+          "3. Bieter",
+          "Poller und Ampelsäule sehr wuchtig",
+          "Preis: € 11.355,00",
+          "4. Bieter",
+          "Poller nur in Edelstahl lieferbar, Ampelsäule sehr auffallend",
+          "Preis: € 12.922,00",
+          "Das Stadtbauamt schlägt vor, den mechanischen Poller mit wenig auffallender Ampelsäule wie im Angebot Nr. 1 beschrieben, einzubauen."
+        ],
+        "costs": [
+          "Mittel in Höhe von 20.000,-- € stehen bei der HhSt. 1.6305.9510 in Form von Haushaltsresten zur Verfügung."
+        ],
+        "decision": [
+          "Beim Einbau eines mechanischen Pollers in der Hafengasse kommt das Produkt der Fa. CAME GmbH, Korntal-Münchingen, zur Ausführung."
+        ]
+      }
+    },
+    {
+      "number": "2.4",
+      "title": "Würzburger Straße 1, Nutzungsänderung Wohngebäude zu Beherbergungsbetrieb - Voranfrage",
+      "reference": "VL-71/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Vorhaben:",
+          "Das bestehende Wohngebäude soll zu einem Beherbergungsbetrieb umgebaut werden. Hierzu wurden im Rahmen einer Voranfrage folgende zwei Fragen gestellt:",
+          "1. Ist eine Nutzungsänderung des gesamten Gebäudes zu einem Beherbergungsbetrieb zulässig",
+          "2. Kann eine zusätzliche Einfahrt auf das Grundstück hergestellt werden.",
+          "Bauplanungsrecht:",
+          "Für den betroffenen Bereich besteht kein Bebauungsplan. Im Flächennutzungsplan ist das Gebiet als gemischte Baufläche ausgewiesen.",
+          "In einem Mischgebiet sind Betriebe des Beherbergungsgewerbes allgemein zulässig.",
+          "Aus bauplanungsrechtlicher Sicht bestehen daher in dem betroffenen Vorstadtbereich keine Bedenken gegen die vorgesehene Nutzungsänderung.",
+          "Hinsichtlich der zusätzlichen Zufahrt auf das Grundstück muss noch die Stellungnahme des Staatlichen Bauamtes Ansbach und des Straßenverkehrsamtes eingeholt werden.",
+          "Bauordnungsrecht:",
+          "In dem Vorbescheidsverfahren werden noch keine bauordnungsrechtlichen Gesichtspunkte geprüft."
+        ],
+        "costs": [],
+        "decision": [
+          "Das gemeindliche Einvernehmen zur Nutzungsänderung des Anwesens Würzburger Straße 1 wird aus bauplanungsrechtlicher Sicht erteilt."
+        ]
+      }
+    },
+    {
+      "number": "2.5",
+      "title": "Mannstraße 9, Tektur Ausbau des 2. Dachgeschosses",
+      "reference": "VL-65/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Vorhaben:",
+          "Der Bauherr möchte, zusätzlich zu dem bereits genehmigten Umbau, den Spitzboden ausbauen und Fremdenzimmer einrichten. Hierfür sollen die auf der Südseite vorgesehenen Einzelgauben zum Teil in Doppelgauben mit Balkonaufbau geändert werden und im Spitzboden ebenfalls Doppelgauben errichtet werden. Auf der Nordseite ist im Spitzboden ein Gaubenband vorgesehen. Die Firsthöhe bleibt bestehen. Die Anzahl der Betten erhöht sich um zwei Betten. Die Nachbarunterschriften liegen noch nicht vor.",
+          "Bauplanungsrecht:",
+          "Das Vorhaben liegt im unbeplanten Innenbereich und muss sich nach § 34 BauGB in die nähere Umgebung einfügen. Lt. Flächennutzungsplan handelt es sich um ein Mischgebiet, in welchem Beherbergungsbetriebe allgemein zulässig sind.",
+          "Mit nun sechs Geschossen wird das Maß der bereits vorhandenen Umgebungsbebauung bezüglich der Geschossigkeit überschritten. Das Vorhaben darf das Ortsbild aus städtebaulicher Sicht nicht beeinträchtigen. Die direkt übereinander angebrachten Gauben und das große Gaubenband sind nicht ortsüblich und aus städtebaulicher Sicht auch nicht vertretbar.",
+          "Bauplanungsrecht:",
+          "Es handelt sich um einen Sonderbau, so dass das Vorhaben im umfassenden Baugenehmigungsverfahren zu prüfen ist. Der Brandschutz wird durch einen Prüfsachverständigen geprüft. Die notwendigen Abstandsflächen werden eingehalten."
+        ],
+        "costs": [],
+        "decision": [
+          "Das gemeindliche Einvernehmen wird versagt."
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "title": "Bauausschuss",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "3.1",
+      "title": "Herrnwinden 10, Neubau von drei Getreidelagersilos",
+      "reference": "VL-73/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Bauvorhaben:",
+          "Die bestehende Schlepperhalle soll abgebrochen werden. Der Abbruch der Schlepperhalle ist nur anzeigepflichtig. An der Ostseite des landwirtschaftlichen Gebäudes sollen drei Getreidesilos aus verzinkten Stahlblech mit einer Höhe von 16,17 m errichtet werden. Das Vorhaben dient einem landwirtschaftlichen Betrieb.",
+          "Bauplanungsrecht:",
+          "Das Vorhaben befindet sich im unbeplanten Innenbereich und ist nach § 34 BauGB zu bewerten. Der Ortsteil Herrnwinden ist insgesamt als Dorfgebiet im Sinne von § 5 BauNVO einzustufen. Landwirtschaftliche Hofstellen mit den dazugehörigen Nebenbauwerken sind im Dorfgebiet der Art nach allgemein zulässig.",
+          "Das Vorhaben übersteigt in der Höhe die Umgebungsbebauung, ist jedoch städtebaulich vertretbar, wenn die Außenflächen farblich unauffälliger gestaltet werden.",
+          "Bauordnungsrecht:",
+          "Das Vorhaben unterliegt dem vereinfachten Verfahren. Der Antragsteller beantragt die Befreiung von Art. 6 BayBO bezüglich der Nichteinhaltung der Abstandsflächen des Silo III zum Nachbarn. Die Abstandsflächen werden um 2,10 m unterschritten. Eine Abstandsflächenübernahme ist nicht möglich, da auch auf dem Nachbargrundstück Gebäude in Grenznähe vorhanden sind.",
+          "Die vorhandene Bebauung im Ortsteil Herrnwinden weist sowohl die offene als auch die geschlossene Bauweise auf. Die Wand des angrenzenden landwirtschaftlichen Gebäudes wird als Brandwand ertüchtigt und das Silo selbst ist lt. Brandschutznachweis in F-90A ausgeführt. Der Mindestabstand von 3 m zum Nachbargrundstück ist eingehalten. Der Nachbar hat dem Bauvorhaben zugestimmt, sodass eine Abweichung erteilt werden kann.",
+          "Es sind keine rechtlichen Gründe ersichtlich das gemeindliche Einvernehmen zu versagen."
+        ],
+        "costs": [],
+        "decision": [
+          "Das gemeindliche Einvernehmen wird mit der Maßgabe erteilt, dass die Außenflächen der Getreidesilos farblich in Absprache mit dem Stadtbauamt gestaltet werden. Gleichzeitig wird eine Abweichung von Art. 6 BayBO bezüglich der Einhaltung der Abstandsflächen von Silo III gewährt."
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Vergaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "4.1",
+      "title": "Verwaltungsgebäude Grüner Markt 1, Rothenburg ob der Tauber, Energetische Sanierung Dach, Fassade, teilweise Beleuchtung und Fenstererneuerung - Natursteinarbeiten",
+      "reference": "VL-75/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Von den vom Stadtbauamt im Rahmen einer beschränkten Ausschreibung zur Angebotsabgabe aufgeforderten Firmen beteiligten sich an der Submission vier Bieter. Das Architekturbüro Ammon & Vogt, Creglingen schlägt nach Wertung und Prüfung der eingereichten Angebote vor, der Fa. Herzig GmbH, Rot am See den Auftrag auf der Grundlage des Angebotes vom 02.03.2017 zu erteilen. Nach Prüfung aller Kriterien schließt sich das Stadtbauamt dem Vergabevorschlag des Architekturbüros an."
+        ],
+        "costs": [
+          "Mittel stehen im Rahmen der Gesamtbaumaßnahme zur Verfügung. Kostenschätzung: EUR 88.417,00; Auftragssumme: EUR 46.126,43; Minderkosten: EUR 42.290,57"
+        ],
+        "decision": [
+          "Der Auftrag für die Natursteinarbeiten am Verwaltungsgebäude Güner Markt 1, Rothenburg ob der Tauber, wird der Fa. Herzig GmbH, Rot am See erteilt. Auftragsgrundlage ist das Angebot vom 02.03.2017; die Auftragssumme beträgt EUR 49.598,32 ./. 7 % Nachlass ohne Bedingung."
+        ]
+      }
+    },
+    {
+      "number": "4.2",
+      "title": "Städt. Bauhof Rothenburg ob der Tauber, Am Igelsbach 15; Erweiterungsbau - Waschplatzüberdachung",
+      "reference": "VL-76/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Technik",
+        "background": [
+          "Von den vom Stadtbauamt im Rahmen einer beschränkten Ausschreibung zur Angebotsabgabe aufgeforderten Firmen beteiligten sich an der Submission drei Bieter.",
+          "Nach Wertung und Prüfung der eingereichten Angebote durch das Stadtbauamt wird vorgeschlagen, der Fa. Johann Stein GmbH, Neusitz, den Auftrag auf der Grundlage des Angebotes vom 13.02.2017 zu erteilen."
+        ],
+        "costs": [
+          "Haushaltsreste stehen in Höhe von EUR 115.000,-- zur Verfügung.",
+          "Kostenschätzung EUR 90.000,--; Auftragssumme EUR 64.085,07; Minderkosten EUR 25.914,93"
+        ],
+        "decision": [
+          "Der Auftrag für den Erweiterungsbau – Waschplatzüberdachung - am städt. Bauhof wird der Fa. Stein GmbH, Neusitz, erteilt. Auftragsgrundlage ist das Angebot vom 13.02.2017; die Auftragssumme beträgt EUR 64.085,07."
+        ]
+      }
+    },
+    {
+      "number": "4.3",
+      "title": "Neubau einer Mehrzweckhalle, Friedrich-Hörner-Weg 11, Rothenburg ob der Tauber - Sanitärarbeiten – Nachtrag 6 und 7",
+      "reference": "VL-78/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Technik",
+        "background": [
+          "Die Fa. Hochdanner GmbH, Bechhofen, erhielt am 28.10.2015 den Auftrag für die Sanitärarbeiten bei o.g. Baumaßnahme mit einer Auftragssumme von EUR 237.307,67.",
+          "Nachträge für Änderungen der Rohrdimension, zusätzliche vandalensichere und verstärkte Ausstattungsgegenstände sowie Mehrungen für die öffentliche",
+          "WC-Anlage, gedämmte Flachdachhauben unter Berücksichtigung des entfallenden Retentionsdaches und geänderte Regenwasserleitungen aufgrund der anderen Dachausführung von EUR 22.027,78 wurden bereits genehmigt.",
+          "Von der Fa. Hochdanner wurden am 30.01. und 20.02.2017 zwei weitere Nachtragsangebote (Nr. 6 und 7) vorgelegt. Die Auftragssummen betragen EUR 1.483,69 (Nr. 6 EUR 1.313,76, Nr. 7 EUR 169,93).",
+          "Sie beinhalten eine Duschspritz-Pendeltüre im Bereich UG Erste Hilfe und zusätzliche Ablagen in den Duschbereichen. Das Stadtbauamt schließt sich nach Prüfung aller Kriterien dem Vorschlag des Architekturbüros über die Vergabe der Nachträge an die Fa. Hochdanner GmbH, Bechhofen, an."
+        ],
+        "costs": [
+          "Mittel stehen im Rahmen der Gesamtbaumaßnahme zur Verfügung."
+        ],
+        "decision": [
+          "Die Nachtragsaufträge Nr. 6 und Nr. 7 für die Sanitärarbeiten beim Neubau der Mehrzweckhalle, Friedrich-Hörner-Weg 11, werden genehmigt. Auftragsgrundlage sind die Nachtragsangebote Nr. 6 vom 30.01.2017 und Nr. 7 vom 20.02.2017 in Höhe von zusammen EUR 1.483,69 (Nr. 6 EUR 1.313,76; Nr. 7 EUR 169,93)."
+        ]
+      }
+    },
+    {
+      "number": "4.4",
+      "title": "Südosttangente - Ingenieurleistungen",
+      "reference": "VL-51/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Tiefbau Technik",
+        "background": [
+          "Mit den Ingenieurleistungen für die Planung der Entlastungsstraße wurde das Büro H.P. Gauff Ingenieure GmbH & Co. KG, Nürnberg, mit Ingenieurvertrag vom 16./23.02.2015 und einer Summe von 306.000,00 € beauftragt. Aufgrund von Änderungen im Verlauf der Planung wurden Anpassungen an die beauftragte Leistung mit dem Nachtrag Nr. 1 in Höhe von 83.478,50 € vom Bau-, Umwelt-, Liegenschafts- und Stadtentwicklungsausschuss am 12.12.2016 genehmigt.",
+          "Für einen möglichen Investor wurden 3 Alternativen für die Entlastungsstraße auf eine Machbarkeit hin untersucht. Das Büro H.P. Gauff Ingenieure GmbH & Co. KG hat das Nachtragsangebot Nr. 2 mit einer Pauschalsumme in Höhe von 10.099,95 € für alle 3 Varianten vorgelegt."
+        ],
+        "costs": [
+          "Mittel stehen bei der HhSt. 1.6311.9513 – Entlastungsstraße – im Rahmen der Gesamtmaßnahme zur Verfügung."
+        ],
+        "decision": [
+          "Das Nachtragsangebot Nr. 2 des Büros H.P. Gauff Ingenieure GmbH & Co. KG, Nürnberg, vom 31.01.2017 in Höhe von 10.099,95 € wird genehmigt."
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "6",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

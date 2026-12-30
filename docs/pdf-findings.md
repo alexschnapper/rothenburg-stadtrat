@@ -1,7 +1,7 @@
 # Erkenntnisse beim Auslesen der Sitzungspakete
 
-Stand: 29.12.2026. Grundlage sind öffentliche Sitzungspakete des Stadtrats
-und seiner Ausschüsse aus den Jahren 2011 bis 2015, 2025 und 2026.
+Stand: 30.12.2026. Grundlage sind öffentliche Sitzungspakete des Stadtrats
+und seiner Ausschüsse aus den Jahren 2011 bis 2019, 2025 und 2026.
 
 Die Notizen helfen beim nächsten Import. Der zweite Teil enthält Tipps, wie
 solche PDFs noch leichter nutzbar wären. Sie sind als Anregung gemeint, nicht als
@@ -33,6 +33,10 @@ Kritik: Die Pakete sind öffentlich, zum größten Teil durchsuchbar und seit
 | Der Bauausschuss beginnt mit einer Ortsbesichtigung | Paket wurde nicht erkannt | es zählen Gremium und Uhrzeit der Sitzung |
 | Ältere Bauanträge nennen den Bauherrn im Titel | privater Name in der Überschrift | mit `--remove-name` entfernen |
 | Einzelne Vorlagen stehen in der Tagesordnung, aber nicht im Paket | Punkt erscheint ohne Vorlage | bleibt so, das Original ist maßgeblich |
+| Ab dem zehnten Unterpunkt stößt die Nummer an den Titel („11.10Umbau“), der Punkt rutscht in die nächste Zeile | die Tagesordnung brach nach 11.9 ab | Nummer ohne Punkt gilt, wenn ein Großbuchstabe folgt |
+| Die Tagesordnung nennt „VL-13/2017“, im Paket liegt „VL-13/2017 1. Ergänzung“ oder eine andere Nummer mit demselben Titel | der Text fehlte | es zählt der Punkt, wenn Nummer oder Titel passen |
+| „a) Ortsbesichtigung zu TOP 2.1.“ steht in der Zeile des Gremiums | Paket wurde nicht erkannt | dann zählt die Zeile „b) Sitzung des …“ |
+| Statt eines PDFs kommt eine Seite „Ihre Anfrage wurde blockiert“ mit der Endung `.pdf` | „Invalid PDF structure“ | Pause machen und die Datei neu laden |
 
 **Vor dem Übernehmen prüfen**
 
@@ -57,6 +61,9 @@ gesetzt, seit 2012 mit Sprachangabe Deutsch. Keines enthält Strukturangaben
 
 - Der Titel ist eingerückt, manchmal auch der Beschluss danach. Wo der Titel
   endet, verrät erst die Tagesordnung.
+- Zu reinen Berichten gibt es leere Beschlusstexte. Der Import überspringt sie.
+- „TOP I.“ enthält Abstimmungen vor Eintritt in die Tagesordnung, etwa über
+  einen Dringlichkeitsantrag. Sie gehören zu keinem Punkt und fehlen hier.
 - Ein Punkt kann mehrere Abstimmungen enthalten, jede mit eigenem Ergebnis.
 - Am Ende steht mitunter ein leerer Vordruck „Abstimmungsergebnis:“.
 - Der gefasste Beschluss weicht öfter vom Vorschlag ab, zum Beispiel bei Preisen

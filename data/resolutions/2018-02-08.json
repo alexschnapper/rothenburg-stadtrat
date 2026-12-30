@@ -1,0 +1,43 @@
+{
+  "2": [
+    {
+      "text": [
+        "Der Stadtrat beschließt die Aufstellung des Bebauungsplanes XXVIII „Sondergebiet Vorm Würzburger Tor“ gemäß der Sachverhaltsdarstellung und des beiliegenden Lageplans. Der Aufstellungsbeschluss ist gemäß § 2 Abs. 1 BauGB öffentlich bekannt zu machen."
+      ],
+      "result": [
+        "Einstimmig"
+      ]
+    }
+  ],
+  "3": [
+    {
+      "text": [
+        "Der Stadtrat beschließt den Erlass einer Veränderungssperre für den Geltungsbereich des Bebauungsplanes XXVIII „Sondergebiet Vorm Würzburger Tor“ gemäß der Sachverhaltsdarstellung und dem beiliegenden Lageplan der Bestandteil dieser Satzung ist."
+      ],
+      "result": [
+        "Einstimmig"
+      ]
+    }
+  ],
+  "4.1": [
+    {
+      "text": [
+        "Antrag:",
+        "§ 5 Nr. 3 Satz 2 des abzuschließenden Werkvertrages lautet wie folgt: Dies setzt voraus, dass vor der jeweiligen Teilzahlung der jeweilige Bearbeitungsstand gegenüber dem Stadtrat nachgewiesen wird."
+      ],
+      "result": [
+        "4 Ja-Stimmen, 19 Gegenstimmen",
+        "Antrag abgelehnt."
+      ]
+    },
+    {
+      "text": [
+        "Beschlussvorschlag:",
+        "Die Arbeiten für den Katalogteil der Bodendenkmäler der Stadt für die Publikation „Denkmäler in Bayern, Band V.64/2, Rothenburg ob der Tauber“ werden an Frau Andrea Lorenz M.A., Nürnberg vergeben. Einzelheiten sind in einem Werkvertrag gemäß § 631 Bürgerliches Gesetzbuch (BGB) zu regeln."
+      ],
+      "result": [
+        "Einstimmig"
+      ]
+    }
+  ]
+}

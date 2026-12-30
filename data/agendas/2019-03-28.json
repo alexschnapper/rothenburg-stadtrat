@@ -1,0 +1,406 @@
+{
+  "meeting": {
+    "committee": "council",
+    "date": "2019-03-28",
+    "time": "19:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2019-03-21",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 28.02.2019",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Haushaltsverabschiedung 2019",
+      "reference": "VL-39/2019",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Die Haushaltsplanentwürfe samt Anlagen der Stadt Rothenburg ob der Tauber, der Hospitalstiftung z.Hl. Geist und der weiteren von der Stadt verwalteten rechtsfähigen Stiftungen für das Jahr 2019 wurden in den Sitzungen am 14.02. und 14.03.2019 vom Stadtrat beraten. Änderungen, die sich im Rahmen der Beratungen ergeben haben bzw. beschlossen wurden, sind in den nunmehr zu beschließenden endgültigen Haushaltsplan nebst Anlagen eingearbeitet.",
+          "Nachfolgend die Haushaltssatzungen der Stadt Rothenburg ob der Tauber, der Hospitalstiftung z.Hl. Geist und der weiteren rechtsfähigen Stiftungen für das Haushaltsjahr 2019:",
+          "1. Haushaltssatzung der Stadt Rothenburg ob der Tauber",
+          "Der Stadtrat erlässt folgende Haushaltssatzung der Stadt Rothenburg ob der Tauber unter Zustimmung zu den Haushaltsvollzugsvorschriften für das Haushaltsjahr 2019:",
+          "Haushaltssatzung der Stadt Rothenburg ob der Tauber (Landkreis Ansbach) für das Haushaltsjahr 2019",
+          "Auf Grund der Art. 63 ff. der Gemeindeordnung für den Freistaat Bayern (GO) erlässt die Stadt Rothenburg ob der Tauber folgende Haushaltssatzung:",
+          "§ 1",
+          "Der als Anlage beigefügte Haushaltsplan für das Haushaltsjahr 2019 wird hiermit festgesetzt; er schließt",
+          "im Verwaltungshaushalt in den Einnahmen und Ausgaben mit 37.981.882 EUR und im Vermögenshaushalt in den Einnahmen und Ausgaben mit 10.271.523 EUR",
+          "ab.",
+          "§ 2",
+          "Der Gesamtbetrag der Kreditaufnahme für Investitionen und Investitionsförderungsmaßnahmen wird auf 4.099.190 EUR festgesetzt.",
+          "§ 3",
+          "Der Gesamtbetrag der Verpflichtungsermächtigungen im Vermögenshaushalt wird auf 880.000 EUR festgesetzt.",
+          "§ 4",
+          "Die Steuersätze (Hebesätze) für nachstehende Gemeindesteuern werden wie folgt festgesetzt:",
+          "1. Grundsteuern",
+          "a) für die land- und forstwirtschaftlichen Betriebe (A) 340 v.H.",
+          "b) für die übrigen Grundstücke (B) 350 v.H.",
+          "2. Gewerbesteuer 380 v.H.",
+          "§ 5",
+          "Der Höchstbetrag der Kassenkredite zur rechtzeitigen Leistung von Ausgaben nach dem Haushaltsplan wird auf 750.000 EUR festgesetzt.",
+          "§ 6",
+          "Diese Haushaltssatzung tritt am 01. Januar 2019 in Kraft.",
+          "Rothenburg ob der Tauber,",
+          "Stadt Rothenburg ob der Tauber",
+          "Hartl",
+          "Oberbürgermeister",
+          "2. Finanzplan der Stadt Rothenburg ob der Tauber (Art. 70 GO, § 24 KommHV)",
+          "Der Finanzplan der Stadt Rothenburg ob der Tauber und der diesem zu Grunde liegende Investitionsplan für die Jahre 2018 bis 2022 werden mit folgenden Abschlusssummen genehmigt:",
+          "2018 13.598.662 EUR",
+          "2019 10.271.523 EUR",
+          "2020 6.804.643 EUR",
+          "2021 5.615.527 EUR",
+          "2022 5.046.192 EUR.",
+          "3. Haushaltssatzung der Hospitalstiftung z.Hl. Geist Rothenburg ob der Tauber und der weiteren von der Stadt verwalteten rechtsfähigen Stiftungen:",
+          "Haushaltssatzung für die von der Stadt Rothenburg ob der Tauber verwalteten rechtsfähigen Stiftungen für das Haushaltsjahr 2019",
+          "Auf Grund des Art. 20 Abs. 3 des Bayer. Stiftungsgesetzes (BayStG) in Verbindung mit Art. 63 ff. der Bayer. Gemeindeordnung (GO) erlässt die Stadt Rothenburg ob der Tauber folgende Haushaltssatzung:",
+          "§ 1",
+          "Die als Anlage beigefügten Haushaltspläne für das Haushaltsjahr 2019 werden hiermit festgesetzt; sie schließen",
+          "in den Einnahmen und Ausgaben",
+          "im Verwaltungshaushalt für die Hospitalstiftung zum Hl. Geist 720.590 EUR Allgemeine Unterrichtsstiftung 300 EUR Allgemeine Wohlfahrtsstiftung 350 EUR Dorndorff- und von Winterbachstiftung 5.400 EUR",
+          "und im Vermögenshaushalt für die Hospitalstiftung zum Hl. Geist 277.000 EUR Allgemeine Unterrichtsstiftung 40 EUR Allgemeine Wohlfahrtsstiftung 0 EUR Dorndorff- und von Winterbachstiftung 142.300 EUR.",
+          "§ 2",
+          "Kreditaufnahmen für Investitionen und Investitionsförderungsmaßnahmen sind nicht vorgesehen.",
+          "§ 3",
+          "Verpflichtungsermächtigungen im Vermögenshaushalt der Stiftungen werden nicht festgesetzt.",
+          "§ 4",
+          "Der Höchstbetrag der Kassenkredite zur rechtzeigen Leistung von Ausgaben nach dem Haushaltsplan der Hospitalstiftung zum Hl. Geist wird auf 75.000 EUR festgesetzt.",
+          "§ 5",
+          "Für den Vollzug der Haushaltspläne der Stiftungen gelten die Geschäftsordnung des Stadtrates und die Vollzugsvorschriften zum Haushalt der Stadt Rothenburg ob der Tauber sinngemäß.",
+          "§ 6",
+          "Diese Haushaltssatzung tritt am 01. Januar 2019 in Kraft.",
+          "Rothenburg ob der Tauber,",
+          "Stadt Rothenburg ob der Tauber",
+          "Hartl",
+          "Oberbürgermeister",
+          "4. Finanzplan der Hospitalstiftung zum Hl. Geist Rothenburg ob der Tauber (Art. 70 GO, § 24 KommHV)",
+          "Der Finanzplan der Hospitalstiftung und der diesem zu Grunde liegende Investitionsplan für die Jahre 2018 bis 2022 werden mit folgenden Abschlusssummen genehmigt:",
+          "2018 257.027 EUR",
+          "2019 277.000 EUR",
+          "2020 156.000 EUR",
+          "2021 179.113 EUR",
+          "2022 182.813 EUR."
+        ],
+        "costs": [
+          "Entfällt."
+        ],
+        "decision": [
+          "Zu 1: Der Stadtrat stimmt der Haushaltssatzung, dem Haushaltsplan und den Haushaltsvollzugsvorschriften der Stadt Rothenburg ob der Tauber für das Haushaltsjahr 2019 zu.",
+          "Zu 2: Der Stadtrat stimmt dem Finanz- und Investitionsplan der Stadt Rothenburg ob der Tauber für die Finanzplanungsjahre 2018 bis 2022 zu.",
+          "Zu 3: Der Stadtrat stimmt der Haushaltssatzung und den Haushaltsplänen für die Hospitalstiftung zum Hl. Geist Rothenburg ob der Tauber und der übrigen von der Stadt Rothenburg ob der Tauber verwalteten rechtsfähigen Stiftungen für das Haushaltsjahr 2019 zu.",
+          "Zu 4: Der Stadtrat stimmt dem Finanz- und Investitionsplan der Hospitalstiftung zum Hl. Geist Rothenburg ob der Tauber für die Finanzplanungsjahre 2018 bis 2022 zu."
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "title": "Online-Petition gegen das Krankenhaussterben im ländlichen Raum",
+      "reference": "VL-76/2019",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "OB/RD Vorzimmer OB und RD",
+        "background": [
+          "Der Seniorenbeirat der Stadt Rothenburg ob der Tauber und der Krankenhausförderverein Mediroth wollen eine Online-Petition starten, die sich mit der Forderung an die Bundesregierung und die Landesregierungen richtet, auch im ländlichen Raum eine gute patienten- und zukunftsorientierte, wohnortnahe Krankenhausversorgung dauerhaft sicherzustellen. Der Petitions-Text ist als Anlage 1 beigefügt. Mit Schreiben vom 08.03.2019 bitten der Seniorenbeirat und der Krankenhausförderverein Mediroth die Stadt um Unterstützung (Anlage 2).",
+          "Hintergrund für diese Online-Petition ist der Umstand, dass die derzeitige Gesundheitspolitik die Schließung kleinerer Krankenhäuser - vor allem im ländlichen Raum - zur Folge hat. Dies ist auch eine Zielsetzung der Krankenkassen. So hat der Vorsitzende des AOK-Bundesverbandes im März 2018 verkündet, dass seiner Meinung nach zukünftig Kliniken mit mehr als 500 Betten die Regel sein sollten. Hintergrund sind in erster Linie wirtschaftliche Betrachtungen. Ein sogenannter Gemeinsamer Bundesausschuss ist vom Gesetzgeber beauftragt, Richtlinien zu entwickeln, die von den Krankenhäusern zu erfüllen sind und als Qualitätsmaßstab dienen. So legt dieser Ausschuss unter anderem fest, welche Mindestanzahl für einzelne Operationen nachzuweisen sind, um diese überhaupt durchführen zu können. Werden zum Beispiel diese Fallzahlen erhöht können sie von kleineren Krankenhäusern nicht mehr erfüllt werden, was zur Schließung einzelner Abteilungen und durch die damit verbundenen wirtschaftlichen Einbußen zu einer schrittweisen Schließung von kleinen Krankenhäusern führt.",
+          "Die Folge dieser Entwicklung ist eine deutliche Schwächung des ländlichen Raums. Eine gute medizinische Versorgung, zu der die Krankenhausversorgung zählt, spielt für die Wohnortwahl eine wichtige Rolle. Als weiterer negativer Effekt kommt hinzu, dass auch bei der Notarztversorgung zunehmend Defizite zu erkennen sind. Der festzustellende Notarztmangel führt bei gleichzeitiger Schließung von Krankenhäusern durch die längeren Fahrtwege und Fahrtzeiten dazu, dass in einem Notfall gegebenenfalls die notwendige Hilfe nicht rechtzeitig erfolgen kann.",
+          "Die Petition soll durch ihre bundesweite Ausrichtung den verantwortlichen Bundes- und Landespolitikern deutlich machen, dass die Bevölkerung diese Entwicklung der Gesundheitspolitik ablehnt und hier ein Umsteuern fordert, denn die oben dargestellte Entwicklung im Krankenhauswesen hat auch Auswirkungen auf die Klinik Rothenburg.",
+          "Die Petition soll über das Internetportal Open-Petition gestartet und durch eine breite Medienkampagne beworben werden."
+        ],
+        "costs": [
+          "keine"
+        ],
+        "decision": [
+          "Die Stadt Rothenburg unterstützt die Online-Petition „Stopp dem Krankenhaussterben im ländlichen Raum“ und appelliert an die Bevölkerung den Text der Petition ebenfalls zu unterzeichnen."
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Zuschuss zu Fahrtkosten des Reichsstadtgymnasiums zum Schüleraustausch mit Athis-Mons",
+      "reference": "VL-78/2019",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Siehe Anlage.",
+          "In den vergangenen Jahren wurde von der Stadt die Hälfte der Fahrtkosten übernommen, somit lt. Kostenvoranschlag 1.745 €."
+        ],
+        "costs": [
+          "Bei der HhSt. 0.3009.7180 (Städtepartnerschaftsverein, Schüleraustausche usw.) sind im Haushaltsentwurf 2019 EUR 13.000 eingeplant."
+        ],
+        "decision": [
+          "Die Stadt gewährt den Schülerinnen und Schülern des Reichsstadtgymnasiums, die am Schüleraustausch mit dem Lycèe Marcel Pagnol, Athis-Mons, vom 04. bis 11. April 2019 teilnehmen, einen Fahrtkostenzuschuss. Dieser beträgt 50% der tatsächlichen Kosten, maximal 1.745 €."
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "title": "Antrag des Inklusionsbeirates auf Einbau eines Treppenliftes im RothenburgMuseum",
+      "reference": "MI-14/2019",
+      "proposal": {
+        "kind": "Mitteilungsvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Siehe Anlage.",
+          "Nachdem sich im RothenburgMuseum mehrere Treppenaufgänge befinden und ein Treppenlift nur zum 1.OG lediglich einen geringen Teil des Museums für Menschen mit körperlichen Einschränkungen erschließen würde, wurde das Stadtbauamt gebeten, die technische Umsetzbarkeit zu prüfen und eine Aussage zu den Kosten zu treffen. Anzumerken wäre auch, dass das Museum keine behindertengerechte Toiletten besitzt und die Fluchttüren ggf. ebenfalls anzupassen wären.",
+          "Es wird daher vorgeschlagen, dass der Bauausschuss hierzu im Rahmen eines Ortstermins die Örtlichkeit besichtigt, bevor dem Stadtrat eine Beschlussvorlage vorgelegt wird."
+        ],
+        "costs": [
+          "Entfällt vorerst."
+        ],
+        "decision": []
+      }
+    },
+    {
+      "number": "6",
+      "title": "Vergaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "6.1",
+      "title": "Sanierung und Restaurierung Treppenturm Rathaus, Marktplatz 1, Rothenburg ob der Tauber – Gerüstbauarbeiten",
+      "reference": "VL-68/2019",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Zentrale Vergabestelle",
+        "background": [
+          "Der im Stil der Renaissance gestaltete Treppenturm des Rathauses ist sanierungsbedürftig. Der Dachstuhl des Gebäudeteiles ist der Auslöser der kommenden Sanierungs- und Restaurierungsarbeiten. Das Gebälk, das nach dem Bombenangriff im März 1945 neu errichtet werden musste, ist mittlerweile stark geschädigt. Diverse Holzschädlinge sowie Fäulnisschäden haben die Balken soweit geschädigt, dass die Standsicherheit bedroht ist. Ein Komplettaustausch ist unumgänglich. Da für diese Arbeiten ohnehin ein Baugerüst benötigt wird, ist es sinnvoll die weiteren am Gebäude aufgetretenen Schäden mit zu beseitigen. So ist die Natursteinfassade partiell stark angegriffen, die historisch bedeutsamen und sehr wertvollen Fenster sind schon schwer geschädigt. Die Stadtratsglocke wird in diesem Zug auf ein automatisches Läutwerk umgestellt. Der Zugang zum Dachstuhl des Turmes soll für die Baukontrolle verbessert werden. Die Maßnahmen werden so durchgeführt, dass Veranstaltungen am Marktplatz so wenig als möglich gestört werden. Die Arbeiten sollen möglichst bis zu den Reichsstadttagen abgeschlossen werden.",
+          "1. Verfahren:",
+          "Die Arbeiten wurden auf der Grundlage der Vergabe- und Vertragsordnung für Bauleistungen (VOB/A) öffentlich ausgeschrieben.",
+          "2. Anzahl der Bieter:",
+          "Die Vergabeunterlagen wurden auf der elektronischen Vergabeplattform bereitgestellt und von siebzehn Bietern heruntergeladen. Am Eröffnungstermin beteiligten sich zehn Bieter.",
+          "3. Vergabevorschlag des Architektur-/Ingenieurbüros:",
+          "Das Architekturbüro Friedrich Staib, Sommerhausen schlägt nach Prüfung und Wertung der eingereichten Angebote insbesondere in rechnerischer, wirtschaftlicher und technischer Hinsicht vor, der Fa. Gloser GmbH, [Anschrift im Original] den Auftrag auf der Grundlage des Angebotes vom 08.03.2019 zu erteilen.",
+          "4. Vergabevorschlag der Zentralen Vergabestelle:",
+          "Nach Prüfung der Zuschlags- und Eignungskriterien schließt sich die Zentrale Vergabestelle dem Vergabevorschlag des Architekturbüros an. Alleiniges Zuschlagskriterium ist der Preis. Die Fa. Gloser GmbH, Walzbachtal hat das günstigste Angebot abgegeben. Aufgrund der Angaben und Referenzen konnte die Fa. Gloser GmbH, Walzbachtal ihre Leistungsfähigkeit überzeugend darstellen."
+        ],
+        "costs": [
+          "Mittel stehen im Haushalt zur Verfügung. Kostenschätzung: brutto 65.521,40 €; Auftragssumme: brutto 76.836,40 €; Mehrkosten: brutto 11.315,00 €. Die Angebotssumme der Fa. Gloser GmbH, Walzbachtal liegt damit über den Ansätzen der Kostenschätzung. Die höheren Einheitspreise sind der aktuellen Marktsituation und außergewöhnlich guten Auftragslage geschuldet und deswegen derzeit als marktüblich anzusehen."
+        ],
+        "decision": [
+          "Der Auftrag für die Gerüstbauarbeiten zur Sanierung und Restaurierung Treppenturm Rathaus, Marktplatz 1, Rothenburg ob der Tauber wird der Fa. Gloser GmbH, [Anschrift im Original] erteilt. Auftragsgrundlage ist das Angebot vom 08.03.2019. Die Auftragssumme beträgt brutto 76.836,40 €."
+        ]
+      }
+    },
+    {
+      "number": "6.2",
+      "title": "Sanierung und Restaurierung Treppenturm Rathaus, Marktplatz 1, Rothenburg ob der Tauber – Zimmererarbeiten",
+      "reference": "VL-69/2019",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Zentrale Vergabestelle",
+        "background": [
+          "Der im Stil der Renaissance gestaltete Treppenturm des Rathauses ist sanierungsbedürftig. Der Dachstuhl des Gebäudeteiles ist der Auslöser der kommenden Sanierungs- und Restaurierungsarbeiten. Das Gebälk, das nach dem Bombenangriff im März 1945 neu errichtet werden musste, ist mittlerweile stark geschädigt. Diverse Holzschädlinge sowie Fäulnisschäden haben die Balken soweit geschädigt, dass die Standsicherheit bedroht ist. Ein Komplettaustausch ist unumgänglich. Da für diese Arbeiten ohnehin ein Baugerüst benötigt wird, ist es sinnvoll die weiteren am Gebäude aufgetretenen Schäden mit zu beseitigen. So ist die Natursteinfassade partiell stark angegriffen, die historisch bedeutsamen und sehr wertvollen Fenster sind schon schwer geschädigt. Die Stadtratsglocke wird in diesem Zug auf ein automatisches Läutwerk umgestellt. Der Zugang zum Dachstuhl des Turmes soll für die Baukontrolle verbessert werden. Die Maßnahmen werden so durchgeführt, dass Veranstaltungen am Marktplatz so wenig als möglich gestört werden. Die Arbeiten sollen möglichst bis zu den Reichsstadttagen abgeschlossen werden.",
+          "1. Verfahren:",
+          "Die Arbeiten wurden auf der Grundlage der Vergabe- und Vertragsordnung für Bauleistungen (VOB/A) öffentlich ausgeschrieben.",
+          "2. Anzahl der Bieter:",
+          "Die Vergabeunterlagen wurden auf der elektronischen Vergabeplattform bereitgestellt und von vierzehn Bietern heruntergeladen. Am Eröffnungstermin beteiligten sich drei Bieter.",
+          "3. Vergabevorschlag des Architektur-/Ingenieurbüros:",
+          "Das Architekturbüro Friedrich Staib, Sommerhausen schlägt nach Prüfung und Wertung der eingereichten Angebote insbesondere in rechnerischer, wirtschaftlicher und technischer Hinsicht vor, der Fa. Lederer Zimmerei GmbH, [Anschrift im Original] den Auftrag auf der Grundlage des Angebotes vom 19.02.2019 zu erteilen.",
+          "4. Vergabevorschlag der Zentralen Vergabestelle:",
+          "Nach Prüfung der Zuschlags- und Eignungskriterien schließt sich die Zentrale Vergabestelle dem Vergabevorschlag des Architekturbüros an. Alleiniges Zuschlagskriterium ist der Preis. Die Fa. Lederer Zimmerei GmbH, Flachslanden hat das günstigste Angebot abgegeben. Mit der Angebotsabgabe waren Referenzen zu nennen, die der angefragten Bauleistung in Umfang, technischem Handwerk und denkmalpflegerischem Anspruch entsprechen."
+        ],
+        "costs": [
+          "Mittel stehen im Haushalt zur Verfügung. Kostenschätzung: brutto 108.597,73 €; Auftragssumme: brutto 87.066,47 € (inkl. 5 % Preisnachlass ohne Bedingung); Minderkosten: brutto 21.531,26 €. Die Angebotssumme der Fa. Lederer Zimmerei GmbH, Flachslanden liegt damit unter den Ansätzen der Kostenschätzung."
+        ],
+        "decision": [
+          "Der Auftrag für die Zimmererarbeiten zur Sanierung und Restaurierung Treppenturm Rathaus, Marktplatz 1, Rothenburg ob der Tauber wird der Fa. Lederer Zimmerei GmbH, [Anschrift im Original] erteilt. Auftragsgrundlage ist das Angebot vom 19.02.2019. Die Auftragssumme beträgt brutto 87.066,47 € (inkl. 5 % Preisnachlass ohne Bedingung)."
+        ]
+      }
+    },
+    {
+      "number": "6.3",
+      "title": "Sanierung und Restaurierung Treppenturm Rathaus, Marktplatz 1, Rothenburg ob der Tauber – Spenglerarbeiten",
+      "reference": "VL-70/2019",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Zentrale Vergabestelle",
+        "background": [
+          "Der im Stil der Renaissance gestaltete Treppenturm des Rathauses ist sanierungsbedürftig. Der Dachstuhl des Gebäudeteiles ist der Auslöser der kommenden Sanierungs- und Restaurierungsarbeiten. Das Gebälk, das nach dem Bombenangriff im März 1945 neu errichtet werden musste, ist mittlerweile stark geschädigt. Diverse Holzschädlinge sowie Fäulnisschäden haben die Balken soweit geschädigt, dass die Standsicherheit bedroht ist. Ein Komplettaustausch ist unumgänglich. Da für diese Arbeiten ohnehin ein Baugerüst benötigt wird, ist es sinnvoll die weiteren am Gebäude aufgetretenen Schäden mit zu beseitigen. So ist die Natursteinfassade partiell stark angegriffen, die historisch bedeutsamen und sehr wertvollen Fenster sind schon schwer geschädigt. Die Stadtratsglocke wird in diesem Zug auf ein automatisches Läutwerk umgestellt. Der Zugang zum Dachstuhl des Turmes soll für die Baukontrolle verbessert werden. Die Maßnahmen werden so durchgeführt, dass Veranstaltungen am Marktplatz so wenig als möglich gestört werden. Die Arbeiten sollen möglichst bis zu den Reichsstadttagen abgeschlossen werden.",
+          "1. Verfahren:",
+          "Die Arbeiten wurden auf der Grundlage der Vergabe- und Vertragsordnung für Bauleistungen (VOB/A) öffentlich ausgeschrieben.",
+          "2. Anzahl der Bieter:",
+          "Die Vergabeunterlagen wurden auf der elektronischen Vergabeplattform bereitgestellt und von zwölf Bietern heruntergeladen. Am Eröffnungstermin beteiligten sich drei Bieter.",
+          "3. Vergabevorschlag des Architektur-/Ingenieurbüros:",
+          "Das Architekturbüro Friedrich Staib, Sommerhausen schlägt nach Prüfung und Wertung der eingereichten Angebote insbesondere in rechnerischer, wirtschaftlicher und technischer Hinsicht vor, der Fa. Wolfgang Huber Flaschnerei, [Anschrift im Original] den Auftrag auf der Grundlage des Angebotes vom 20.02.2019 zu erteilen.",
+          "4. Vergabevorschlag der Zentralen Vergabestelle:",
+          "Nach Prüfung der Zuschlags- und Eignungskriterien schließt sich die Zentrale Vergabestelle dem Vergabevorschlag des Architekturbüros an. Alleiniges Zuschlagskriterium ist der Preis. Die Fa. Wolfgang Huber Flaschnerei, Kißlegg hat das günstigste Angebot abgegeben. Mit der Angebotsabgabe waren Referenzen zu nennen, die der angefragten Bauleistung in Umfang, technischem Handwerk und denkmalpflegerischem Anspruch entsprechen."
+        ],
+        "costs": [
+          "Mittel stehen im Haushalt zur Verfügung. Kostenschätzung: brutto 163.457,21 €; Auftragssumme: brutto 140.943,86 €; Minderkosten: brutto 22.513,35 €. Die Angebotssumme der Fa. Wolfgang Huber Flaschnerei, Kißlegg liegt damit unter den Ansätzen der Kostenschätzung."
+        ],
+        "decision": [
+          "Der Auftrag für die Spenglerarbeiten zur Sanierung und Restaurierung Treppenturm Rathaus, Marktplatz 1, Rothenburg ob der Tauber wird der Fa. Wolfgang Huber Flaschnerei, [Anschrift im Original] erteilt. Auftragsgrundlage ist das Angebot vom 20.02.2019. Die Auftragssumme beträgt brutto 140.943,86 €."
+        ]
+      }
+    },
+    {
+      "number": "6.4",
+      "title": "Sanierung und Restaurierung Treppenturm Rathaus, Marktplatz 1, Rothenburg ob der Tauber – Natursteinarbeiten",
+      "reference": "VL-71/2019",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Zentrale Vergabestelle",
+        "background": [
+          "Der im Stil der Renaissance gestaltete Treppenturm des Rathauses ist sanierungsbedürftig. Der Dachstuhl des Gebäudeteiles ist der Auslöser der kommenden Sanierungs- und Restaurierungsarbeiten. Das Gebälk, das nach dem Bombenangriff im März 1945 neu errichtet werden musste, ist mittlerweile stark geschädigt. Diverse Holzschädlinge sowie Fäulnisschäden haben die Balken soweit geschädigt, dass die Standsicherheit bedroht ist. Ein Komplettaustausch ist unumgänglich. Da für diese Arbeiten ohnehin ein Baugerüst benötigt wird, ist es sinnvoll die weiteren am Gebäude aufgetretenen Schäden mit zu beseitigen. So ist die Natursteinfassade partiell stark angegriffen, die historisch bedeutsamen und sehr wertvollen Fenster sind schon schwer geschädigt. Die Stadtratsglocke wird in diesem Zug auf ein automatisches Läutwerk umgestellt. Der Zugang zum Dachstuhl des Turmes soll für die Baukontrolle verbessert werden. Die Maßnahmen werden so durchgeführt, dass Veranstaltungen am Marktplatz so wenig als möglich gestört werden. Die Arbeiten sollen möglichst bis zu den Reichsstadttagen abgeschlossen werden.",
+          "1. Verfahren:",
+          "Die Arbeiten wurden auf der Grundlage der Vergabe- und Vertragsordnung für Bauleistungen (VOB/A) öffentlich ausgeschrieben.",
+          "2. Anzahl der Bieter:",
+          "Die Vergabeunterlagen wurden auf der elektronischen Vergabeplattform bereitgestellt und von fünfzehn Bietern heruntergeladen. Am Eröffnungstermin beteiligten sich zwölf Bieter.",
+          "3. Vergabevorschlag des Architektur-/Ingenieurbüros:",
+          "Das Architekturbüro Friedrich Staib, Sommerhausen schlägt nach Prüfung und Wertung der eingereichten Angebote insbesondere in rechnerischer, wirtschaftlicher und technischer Hinsicht vor, der Fa. Herzig GmbH, [Anschrift im Original] den Auftrag auf der Grundlage des Angebotes vom 11.03.2019 zu erteilen.",
+          "4. Vergabevorschlag der Zentralen Vergabestelle:",
+          "Nach Prüfung der Zuschlags- und Eignungskriterien schließt sich die Zentrale Vergabestelle dem Vergabevorschlag des Architekturbüros an. Alleiniges Zuschlagskriterium ist der Preis. Die Fa. Herzig GmbH, Rot am See hat das günstigste Angebot abgegeben. Mit der Angebotsabgabe waren Referenzen zu nennen, die der angefragten Bauleistung in Umfang, technischem Handwerk und denkmalpflegerischem Anspruch entsprechen."
+        ],
+        "costs": [
+          "Mittel stehen im Haushalt zur Verfügung. Kostenschätzung: brutto 80.012,63 €; Auftragssumme: brutto 65.005,67 € (inkl. 6 % Preisnachlass ohne Bedingung); Minderkosten: brutto 15.006,96 €. Die Angebotssumme der Fa. Herzig GmbH, Rot am See liegt damit unter den Ansätzen der Kostenschätzung."
+        ],
+        "decision": [
+          "Der Auftrag für die Natursteinarbeiten zur Sanierung und Restaurierung Treppenturm Rathaus, Marktplatz 1, Rothenburg ob der Tauber wird der Fa. Herzig GmbH, [Anschrift im Original] erteilt. Auftragsgrundlage ist das Angebot vom 11.03.2019. Die Auftragssumme beträgt brutto 65.005,67 € (inkl. 6 % Preisnachlass ohne Bedingung)."
+        ]
+      }
+    },
+    {
+      "number": "6.5",
+      "title": "Sanierung und Restaurierung Treppenturm Rathaus, Marktplatz 1, Rothenburg ob der Tauber – Fensterrestaurierungsarbeiten",
+      "reference": "VL-72/2019",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Zentrale Vergabestelle",
+        "background": [
+          "Der im Stil der Renaissance gestaltete Treppenturm des Rathauses ist sanierungsbedürftig. Der Dachstuhl des Gebäudeteiles ist der Auslöser der kommenden Sanierungs- und Restaurierungsarbeiten. Das Gebälk, das nach dem Bombenangriff im März 1945 neu errichtet werden musste, ist mittlerweile stark geschädigt. Diverse Holzschädlinge sowie Fäulnisschäden haben die Balken soweit geschädigt, dass die Standsicherheit bedroht ist. Ein Komplettaustausch ist unumgänglich. Da für diese Arbeiten ohnehin ein Baugerüst benötigt wird, ist es sinnvoll die weiteren am Gebäude aufgetretenen Schäden mit zu beseitigen. So ist die Natursteinfassade partiell stark angegriffen, die historisch bedeutsamen und sehr wertvollen Fenster sind schon schwer geschädigt. Die Stadtratsglocke wird in diesem Zug auf ein automatisches Läutwerk umgestellt. Der Zugang zum Dachstuhl des Turmes soll für die Baukontrolle verbessert werden. Die Maßnahmen werden so durchgeführt werden, dass Veranstaltungen am Marktplatz so wenig als möglich gestört werden. Die Arbeiten sollen möglichst bis zu den Reichsstadttagen abgeschlossen werden.",
+          "1. Verfahren:",
+          "Die Arbeiten wurden auf der Grundlage der Vergabe- und Vertragsordnung für Bauleistungen (VOB/A) öffentlich ausgeschrieben.",
+          "2. Anzahl der Bieter:",
+          "Die Vergabeunterlagen wurden auf der elektronischen Vergabeplattform bereitgestellt und von fünfzehn Bietern heruntergeladen. Am Eröffnungstermin beteiligten sich acht Bieter.",
+          "3. Vergabevorschlag des Architektur-/Ingenieurbüros:",
+          "Das Architekturbüro Friedrich Staib, Sommerhausen schlägt nach Prüfung und Wertung der eingereichten Angebote insbesondere in rechnerischer, wirtschaftlicher und technischer Hinsicht vor, der Fa. Weinhardt Fenster und Türen, [Anschrift im Original] den Auftrag auf der Grundlage des Angebotes vom 11.03.2019 zu erteilen.",
+          "4. Vergabevorschlag der Zentralen Vergabestelle:",
+          "Nach Prüfung der Zuschlags- und Eignungskriterien schließt sich die Zentrale Vergabestelle dem Vergabevorschlag des Architekturbüros an. Alleiniges Zuschlagskriterium ist der Preis. Die Fa. Weinhardt Fenster und Türen, Rothenburg ob der Tauber hat das günstigste Angebot abgegeben. Mit der Angebotsabgabe waren Referenzen zu nennen, die der angefragten Bauleistung in Umfang, technischem Handwerk und denkmalpflegerischem Anspruch entsprechen."
+        ],
+        "costs": [
+          "Mittel stehen im Haushalt zur Verfügung. Kostenschätzung: brutto 46.714,64 €; Auftragssumme: brutto 11.779,99 €; Minderkosten: brutto 34,934,65 €. Die Angebotssumme der Fa. Weinhardt Fenster und Türen, Rothenburg ob der Tauber liegt damit unter den Ansätzen der Kostenschätzung. Im Aufklärungsgespräch und durch die Formblätter der Preisermittlung wurde zudem geklärt, dass trotz der günstigen Angebotsendsumme die Leistungen zuverlässig und vertragsgerecht erbracht werden können."
+        ],
+        "decision": [
+          "Der Auftrag für die Fensterrestaurierungsarbeiten zur Sanierung und Restaurierung Treppenturm Rathaus, Marktplatz 1, Rothenburg ob der Tauber wird der Fa. Weinhardt Fenster und Türen, [Anschrift im Original] erteilt. Auftragsgrundlage ist das Angebot vom 11.03.2019. Die Auftragssumme beträgt brutto 11.779,99 €."
+        ]
+      }
+    },
+    {
+      "number": "6.6",
+      "title": "Sanierung Kaisersaal, Rathaus, Marktplatz 1, Rothenburg ob der Tauber – Zimmererarbeiten",
+      "reference": "VL-67/2019",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Zentrale Vergabestelle",
+        "background": [
+          "Die Ausschreibung erfolgte für den zweiten Bauabschnitt der Sanierungs- und Restaurierungsmaßnahmen an der Decke des Kaisersaals.",
+          "1. Verfahren:",
+          "Die Arbeiten wurden auf der Grundlage der Vergabe- und Vertragsordnung für Bauleistungen (VOB/A) öffentlich ausgeschrieben.",
+          "2. Anzahl der Bieter:",
+          "Die Vergabeunterlagen wurden auf der elektronischen Vergabeplattform bereitgestellt und von fünfzehn Bietern heruntergeladen. Am Eröffnungstermin beteiligten sich fünf Bieter.",
+          "3. Vergabevorschlag des Architektur-/Ingenieurbüros:",
+          "Es wurde kein Büro beauftragt. Die Prüfung und Wertung der eingegangenen Angebote erfolgte von der Zentralen Vergabestelle in enger Zusammenarbeit mit dem Stadtbauamt.",
+          "4. Vergabevorschlag der Zentralen Vergabestelle:",
+          "Die eingereichten Angebote aller geeigneten Bieter wurden auf Einhaltung der gestellten Anforderungen, insbesondere in rechnerischer, technischer und wirtschaftlicher Hinsicht geprüft. Die Zentrale Vergabestelle schlägt vor, der bestbietenden Fa. Zimmerei Holger Krauß GmbH & Co.KG, [Anschrift im Original] den Auftrag auf der Grundlage des Angebotes vom 21.02.2019 zu erteilen."
+        ],
+        "costs": [
+          "Die für Sanierungsarbeiten im Kaisersaal im Haushalt 2019 bei der Hhst. 0.3650.5000 (Gebäude- und Grundstücksunterhalt Altes Rathaus, Turm, Fleischhaus, Schäferskirche, Blasiuskapelle) eingeplanten brutto 180.000,00 € sind für die Fensterarbeiten und die Deckensanierung ausreichend.",
+          "Kostenschätzung: brutto 165.917,36 €; Auftragssumme: brutto 140.374,84 €; Minderkosten: brutto 25.542,52 €. Die Angebotssumme der Fa. Zimmerei Holger Krauß GmbH & Co.KG, Leutershausen-Frommetsfelden liegt damit unter den Ansätzen der Kostenschätzung. Die Einheitspreise wurden überprüft. Es gibt keinerlei Auffälligkeiten. Die Preise erscheinen deshalb angemessen und auskömmlich.",
+          "Zusätzlich werden u. a. Malerarbeiten für brutto 11.000,00 €, Natursteinarbeiten brutto 15.000,00 €, Restauratorarbeiten brutto 5.000,00 €, Elektroarbeiten brutto 2.000,00 € und Metallbauarbeiten in Höhe von brutto 3.000,00 € erforderlich, um dem Kaisersaal sein altes Bild zurückzugeben und im Sinne der Denkmalpflege zu sichern. Im Vorgriff auf diese notwendigen Auftragsvergaben sind deshalb überplanmäßige Ausgaben in Höhe von insgesamt brutto 50.000,00 € notwendig. Die Deckung erfolgt durch Ausgabeeinsparungen bei der Hhst. 0.3650.5090 (Sonstige historische Gebäude und Mauern)."
+        ],
+        "decision": [
+          "1. Der Auftrag für die Zimmererarbeiten zur Sanierung Kaisersaal, Rathaus, Marktplatz 1, Rothenburg ob der Tauber wird der Fa. Zimmerei Holger Krauß GmbH & Co.KG, [Anschrift im Original] erteilt. Auftragsgrundlage ist das Angebot vom 21.02.2019. Die Auftragssumme beträgt brutto 140.374,84 €.",
+          "2. Die erforderlichen überplanmäßigen Ausgaben in Höhe von 50.000,00 € werden genehmigt. Eine Deckung erfolgt durch Ausgabeeinsparungen bei der Hhst. 0.3650.5090 (Sonstige historische Gebäude und Mauern)."
+        ]
+      }
+    },
+    {
+      "number": "6.7",
+      "title": "Südosttangente - Nachträge",
+      "reference": "VL-63/2019",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Tiefbau Technik",
+        "background": [
+          "Die Fa. Wolff & Müller GmbH, Waldenburg, erhielt am 23.11.2017 den Auftrag über Straßen- und Brückenbauarbeiten beim Bau der Südosttangente und der Sanierung der Staatsstraße. Die anteilige Auftragssumme beträgt 3.952.408,91 €.",
+          "Die Nachtragsangebote Nr. 1, 7, 8, 9, 10, 11, 12 und 14 mit insgesamt 207.022,74 € sind bereits beauftrag. Aufgrund von zusätzlichen bzw. geänderten Leistungen liegen derzeit von der Fa. Wolff & Müller GmbH die durch das Ingenieurbüro Gauff geprüften Nachträge Nr. 15 vom 12.10.2018, Nr. 17 vom 20.11.2018 und Nr. 19 vom 12.12.2018 vor:",
+          "Nachtragsangebot Nr. 15 € 17.435,88",
+          "– Begrünung im Bereich Südosttangente sowie beide Kreisverkehre",
+          "Für die Begrünung des Streifens zwischen Geh- und Radweg und Tangente ist in der Ausschreibung eine Rasenansaat vorgesehen.",
+          "In Abstimmung mit der Stadtgärtnerei wird eine Blumenwiese vorgeschlagen. Hier ist jährlich nur ein Pflegegang erforderlich gegenüber 3 bis 4",
+          "Pflegegängen durch Mulchen bei Grasansaat.",
+          "Die Bepflanzung der beiden Kreisverkehre erfolgte mit „Silbersommer“.",
+          "Die hierfür erforderlichen Arbeiten zur Vorbereitung der Pflanzfläche und die Pflegegänge sind in der Ausschreibung nicht enthalten.",
+          "Nachtragsangebot Nr. 17 € 48.029,65",
+          "– Herstellen von Blocksatzmauern",
+          "– Beckenauskleidung von RRB Erlbacher Straße",
+          "– HGT-Schicht",
+          "– Lieferung Leerrohre",
+          "– Betonsteinpflaster bei Blindenleitplatten",
+          "Die Notwendigkeit der geänderten Leistung entstand, da beim Bau des RRB",
+          "Erlbacher Straße seitlich des Auslaufbauwerks jeweils Blocksteinmauern zur Böschungsabfangung errichtet werden mussten.",
+          "Beim RRB Erlbacher Straße war im Sohl- und Böschungsbereich für die Beckenauskleidung der Einbau von verbessertem Bodenmaterial notwendig.",
+          "Aufgrund der Ergebnisse des begleitenden Prüfinstitutes für Bodenuntersuchungen war dies zwingend erforderlich, um die erforderlichen",
+          "Verdichtungswerte und somit die Dichtheit des Erdbeckens zu erreichen.",
+          "Im Anschlussbereich KV Ansbacher Straße/Tangente war im Kreuzungsbereich von Medienleitungen für die Bodenauffüllung keine Bodenverbesserung möglich. Um die erforderlichen Belastungswerte zu erfüllen, war daher der Einbau einer HGT-Schicht notwendig.",
+          "Bei den beiden KV Erlbacher Straße und Ansbacher Straße wurde bei den Blindenleitplatten in den Überquerungsbereichen durch die Koordinatorin für Barrierefreiheit der Bezirksgruppe Mittelfranken ein geänderter Pflasterbelag gefordert.",
+          "Für die Straßenbeleuchtung in beiden KV wurde in Abstimmung mit den Stadtwerken vereinbart, dass die dafür notwendigen Kabelschutzrohre durch die Fa. Wolff & Müller zu liefern sind.",
+          "Nachtragsangebot Nr. 19 € 7.285,63",
+          "– Geländerauskragungen bei Geh- und Radweg",
+          "Die Notwendigkeit der geänderten Leistung ergab sich aus der notwendigen Geländerunterbrechung im Bereich der Beleuchtungsmasten mit jeweiligem",
+          "Anbau einer Auskragung."
+        ],
+        "costs": [
+          "Die erforderlichen Mittel sind in den Gesamtbaukosten enthalten (siehe VL-211/2018)."
+        ],
+        "decision": [
+          "Die Nachträge der Fa. Wolff & Müller GmbH, Waldenburg, Nr. 15 über 17.435,88 €, Nr. 17 über 48.029,65 € und Nr. 19 über 7.285,63 € werden genehmigt."
+        ]
+      }
+    },
+    {
+      "number": "6.8",
+      "title": "Industriegebiet Ansbacher Straße - Nachtrag",
+      "reference": "VL-64/2019",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Tiefbau Technik",
+        "background": [
+          "Die Fa. Wolff & Müller GmbH, Waldenburg, erhielt am 22.12.2017 den Auftrag für die o.g. Arbeiten mit einer Auftragssumme von 547.981,67 €.",
+          "Die Nachtragsangebote Nr. 1, 2, 3 und 6 sowie Mehraufwendungen durch Massenmehrung wegen zusätzlicher Kanalleitung in Höhe von insgesamt 119.579,12 € sind bereits beauftragt.",
+          "Die Wiederherstellung der Asphaltschicht des Lichtengrasweges von der Umspannstation bis zur Gemarkungsgrenze Neusitz ist in der Ausschreibung nicht enthalten. Bei Erstellung des Leistungsverzeichnisses konnte man nicht davon ausgehen, dass die Firma Wolff & Müller auch den Auftrag für die Erschließung des Industriegebietes erhält.",
+          "Die Wiederherstellung des Lichtengrasweges kann erst nach Fertigstellung der Südosttangente erfolgen. Somit war der Ausführungszeitpunkt bei der Ausschreibung nicht bekannt.",
+          "Auch der Umfang der Arbeiten war zu diesem Zeitpunkt wegen evtl. durch die Baumaßnahme verursachten Schäden noch nicht absehbar.",
+          "Die Fa. Wolff & Müller hat hierfür das Nachtragsangebot Nr. 4 – Asphalttragdeckschicht herstellen – vom 14.09.2018 mit einer Summe von 43.557,57 € vorgelegt.",
+          "Die Kosten teilen sich auf die Kostenträger Stadtwerke, Main-Donau-Netzgesellschaft und Stadt auf. Der Kostenanteil der Stadt beträgt 31.864,83 €."
+        ],
+        "costs": [
+          "Die Mittel für den Kostenanteil der Stadt in Höhe von 31.864,83 € stehen bei der HhSt. 1.7041.9535 – Kanal Gewerbegebiet Ansbacher Straße – zur Verfügung."
+        ],
+        "decision": [
+          "Der Nachtrag Nr. 4 der Fa. Wolff & Müller GmbH, Waldenburg wird genehmigt und mit dem Kostenanteil der Stadt in Höhe von 31.864,83 € beauftragt."
+        ]
+      }
+    },
+    {
+      "number": "7",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "8",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

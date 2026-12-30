@@ -1,0 +1,98 @@
+{
+  "meeting": {
+    "committee": "kultur",
+    "date": "2017-10-05",
+    "time": "19:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2017-09-27",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 04.05.2017",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Resümee der Saison Toppler Theater 2017",
+      "reference": "MI-79/2017",
+      "proposal": {
+        "kind": "Mitteilungsvorlage",
+        "department": "Rothenburg Tourismus Service",
+        "background": [
+          "Erich Landgraf und Marian Jaworski resümieren im mündlichen Sachvortrag die Spielzeit 2017 des Toppler Theaters."
+        ],
+        "costs": [
+          "Offen"
+        ],
+        "decision": []
+      }
+    },
+    {
+      "number": "3",
+      "title": "Antrag auf Förderung des 3. Internationalen Lied-Festivals vom 8.-10. Juni 2018",
+      "reference": "VL-298/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Rothenburg Tourismus Service",
+        "background": [
+          "Bariton Christoph von Weitzel hat 2013 den Verein „Musik ins Leben“ e.V., Obernzenn gegründet, um im zweijährigen Wechsel im Wildbad ein mehrtägiges Lied-Festival, bestehend aus Workshops, Meisterkursen und Konzerten zu veranstalten.",
+          "Das Festival richtet sich einerseits an Rothenburger aller Altersstufen als Kursteilnehmer und andererseits an Konzertbesucher aus Rothenburg und Umland. Zudem sollen Musikstudenten und angehende Sänger für die Meisterkurse gewonnen werden.",
+          "Schirmherr des Lied-Festivals ist Landrat a.D. Rudolf Schwemmbauer.",
+          "Die vorangegangenen Lied-Festivals 2014 und 2016 zeitigten große Aufmerksamkeit.",
+          "Bei der dritten Auflage des Liedfestivals in 2018 werden programmatisch Lieder aus Italien und Polen miteinbezogen.",
+          "Details zum Lied-Festival 2018 stellt Christoph von Weitzel im kurzen mündlichen Sachvortrag vor."
+        ],
+        "costs": [
+          "Christoph von Weitzel erbittet einen Förderzuschuss in Höhe von 2.000 EUR von städtischer Seite.",
+          "Der RTS beteiligt sich unbar mit Sachwert-Leistungen im Bereich Kommunikation (Pressearbeit) und Werbung (Rotour)."
+        ],
+        "decision": [
+          "Der Kultur- und Tourismusausschuss empfiehlt dem Stadtrat, dem Verein „Musik ins Leben e.V.“ für das 3. Internationale Liedfestival einen Zuschuss von 2.000 € zu gewähren."
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Tourismusbilanz Januar - Juni 2017",
+      "reference": "MI-80/2017",
+      "proposal": {
+        "kind": "Mitteilungsvorlage",
+        "department": "Rothenburg Tourismus Service",
+        "background": [
+          "Im mündlichen Sachvortrag stellt das Team des RTS die wesentlichsten Aspekte des ersten Halbjahrs 2017 vor: Entwicklung der Ankunfts- und Übernachtungszahlen, Entwicklung ausgewählter Quellmärkte, Presse- und Kommunikationsarbeit (Print, Online, Social Media)."
+        ],
+        "costs": [],
+        "decision": []
+      }
+    },
+    {
+      "number": "5",
+      "title": "Sachstand zu den Themenjahren \"Pittoresk - Rothenburg als Landschaftsgarten\"",
+      "reference": "MI-81/2017",
+      "proposal": {
+        "kind": "Mitteilungsvorlage",
+        "department": "Rothenburg Tourismus Service",
+        "background": [
+          "Im mündlichen Sachvortrag stellt Dr. Christöphler den Fortgang in Konzeption und Planungen zu den Themenjahren 2020 – 2021 vor."
+        ],
+        "costs": [],
+        "decision": []
+      }
+    },
+    {
+      "number": "6",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "7",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

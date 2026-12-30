@@ -1,0 +1,344 @@
+{
+  "meeting": {
+    "committee": "bau",
+    "date": "2017-12-11",
+    "time": "18:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2017-12-05",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 13.11.2017",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Bauausschuss mit Werbebeirat",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2.1",
+      "title": "Bahnhofstraße 15, Errichtung von Werbeanlagen",
+      "reference": "VL-379/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Der Antragsteller plant die Errichtung eines Werbepylons (Nr. WA 3.1) mit einer Höhe von 5,20 m auf dem Außenparkplatz entlang der Bahnhofstraße und ein Werbetransparent (Nr. WA 9) mit den Außenmaßen von 1,50 m x 1,50 m über den Eingangsbereich in der Wolffstraße. Im Jahre 2016 wurde bereits ein Werbepylon mit einer geplanten Höhe von 7,00 m beantragt und mit Beschluss vom 19.09.2016 abgelehnt.",
+          "Bauordnungsrecht:",
+          "Der neu beantragte Werbepylon wurde auf 5,20 m reduziert, überschreitet jedoch trotzdem die in § 4 Nr. 12 der Werbeanlagensatzung festgesetzte Höhe von 3 m. Hiervon wurde eine Abweichung beantragt. In gleichgelagerten Fällen, insbesondere bei Lebensmittelmärkten, wurden bereits Abweichungen bezüglich der Höhe von Werbepylonen erteilt. Ferner befindet sich die Werbeanlage mit mehreren Werbetafeln an einer entlang der Bahnhofstraße zurückversetzten Lage und soll daher auch zur klaren Orientierung zum Lebensmittelmarkt bzw. zu den dort allgemeinen Kundenparkplätzen des „Zentro“ dienen."
+        ],
+        "costs": [],
+        "decision": [
+          "Das Einvernehmen und die beantragte Abweichung werden antragsgemäß erteilt."
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "title": "Bauausschuss mit Baubeirat",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "3.1",
+      "title": "Küblersgäßchen 5, Ausbau des Dachgeschosses zu einer Wohnung",
+      "reference": "VL-372/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Vorhaben:",
+          "Das Dachgeschoss der Scheune soll zu Wohnzwecken umgebaut werden.",
+          "Bauplanungsrecht:",
+          "Nach den Festsetzungen des Bebauungsplans Nr. XII A - Innere Altstadt – ist die Wohnnutzung allgemein zulässig.",
+          "Bauordnungsrecht:",
+          "Bei einem Sprechtag mit dem Bayer. Landesamt für Denkmalpflege fand bereits eine Ortsbesichtigung statt. Das Protokoll ist dieser Vorlage beigefügt. Ein Eigentümer eines benachbarten Grundstückes hat die Bauvorlagen aus grundsätzlichen Erwägungen heraus nicht unterzeichnet. Eine Verletzung nachbarschützender Vorschriften durch die Erteilung der Baugenehmigung ist nicht erkennbar.",
+          "Die Abweichung von der Anforderung, dass Aufenthaltsräume Fensteröffnungen von mindestens ein Achtel der Netto-Grundfläche haben müssen, kann erteilt werden, da der Einbau von zusätzlichen Dachgauben einen zu großen Eingriff in die bestehende Dachkonstruktion bedeuten würde."
+        ],
+        "costs": [],
+        "decision": [
+          "Das gemeindliche Einvernehmen zum Ausbau des Dachgeschosses wird erteilt."
+        ]
+      }
+    },
+    {
+      "number": "3.2",
+      "title": "Klostergasse 7, Einbau von Dachgauben, Glasbiberschwanzziegeln und Anbau eines Balkons",
+      "reference": "VL-375/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Vorhaben:",
+          "In die westliche Dachfläche des Anwesens Klostergasse 7 sollen zusätzliche Dachgauben eingebaut werden. In die östliche Dachfläche sollen Teilflächen mit Biberschwanzziegeln aus Glas gedeckt werden. An die nördliche Giebelseite soll ein Balkon im Bereich des Dachgeschosses angebaut werden.",
+          "Bauplanungsrecht:",
+          "Die Vorhaben entsprechen den Bestimmungen des Bebauungsplans Nr. XII A - Innere Altstadt - .",
+          "Bauordnungsrecht:",
+          "Nach § 9 der Baugestaltungssatzung sind Balkone zur Straßenseite nicht zulässig.",
+          "Bei dem Klostergarten handelt es sich zwar um keine Straßenseite, jedoch wirkt der aufgeständerte Balkon als modernes Element störend in den Klostergarten hinein.",
+          "Sowohl das Bayer. Landesamt für Denkmalpflege als auch der Stadtheimatpfleger sprechen sich daher entscheiden gegen diesen Balkon als neues Bauelement aus.",
+          "Die zusätzlichen Dachgauben sowie die Flächen aus Glasbiberschwanzziegeln wären zur besseren Belichtung des Dachgeschosses denkbar.",
+          "Für die Glasziegel auf der Ostseite ist eine Abweichung von § 5 Abs. 2 der Baugestaltungssatzung erforderlich."
+        ],
+        "costs": [],
+        "decision": [
+          "Das gemeindliche Einvernehmen zum Einbau von zusätzlichen Dachgauben auf der Westseite wird erteilt.",
+          "Das gemeindliche Einvernehmen zur Erteilung einer Abweichung von § 5 Abs. 2 der Baugestaltungssatzung hinsichtlich des Einbaus von Glasbiberschwanzziegeln in die östliche Dachfläche wird erteilt.",
+          "Das gemeindliche Einvernehmen zur Errichtung eines aufgeständerten Balkons an der Nordseite wird versagt."
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Bauausschuss",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "4.1",
+      "title": "Sondernutzung; Einbau eines Fettabscheiders",
+      "reference": "VL-355/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Einwohnermeldeamt",
+        "background": [
+          "In einem Restaurant in der Rödergasse 36 muss ein Fettabscheider eingebaut werden. Grundsätzlich wird dieser im eigenen Gebäude untergebracht. Dies wäre hier auch möglich. Allerdings ist dies technisch sehr schwierig. Alle geeigneten Standflächen sind bereits mit Ver- und Entsorgungsleitungen bzw. Aggregaten belegt. Auch ist der Zugang zum Keller sehr schwierig. Normalerweise würden sich die Einbaukosten zwischen 5.000 – 10.000 Euro bewegen. In diesem Falle werden die Kosten jedoch auf 30.000 – 35.000 Euro geschätzt.",
+          "Alternativ zum Einbau eines Fettabscheiders in den eigenen Keller wäre auch ein unterirdischer Fettabscheider im Straßenraum, hier in der Röderschütt, möglich. Die Anschaffungs- und Einbaukosten hierfür belaufen sich auf ca. 10.000 – 15.000 Euro.",
+          "Für die Nutzung des Straßenraumes werden Sondernutzungsgebühren erhoben. Im Gebührenverzeichnis ist diese Sondernutzung nicht aufgeführt. Vergleichbar könnte hier die Gebühr für das Aufstellen einer Trafostation sein. Hierfür werden 60 Euro / m² / Jahr berechnet. Da der Fettabscheider unterirdisch eingebaut wird, schlägt die Verwaltung eine Gebühr von 30 Euro / m³ / Jahr vor."
+        ],
+        "costs": [
+          "Jährliche Einnahmen von ca. 150 – 200 Euro"
+        ],
+        "decision": [
+          "Der Einbau eines Fettabscheiders für das Restaurant in der Rödergasse 36 in die Röderschütt wird erlaubt.",
+          "Die Sondernutzungsgebühr wird auf 30 Euro / m³ / Jahr festgesetzt."
+        ]
+      }
+    },
+    {
+      "number": "4.2",
+      "title": "Pürckhauer Straße, Errichtung eines Mehrfamilienwohnhauses - Voranfrage",
+      "reference": "VL-342/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Vorhaben:",
+          "Es soll auf dem Grundstück Pürckhauerstraße ein Mehrfamilienwohnhaus mit ca. 16 Wohnungen entstehen.",
+          "Das Haus soll mit 2 Vollgeschossen und einem Maisonettegeschoss mit begrüntem Flachdach errichtet werden.",
+          "Damit der Stellplatznachweis erbracht werden kann, soll die Wohnanlage zusätzlich eine Tiefgarage mit 19 Stellplätzen erhalten. Die restlichen Stellplätze werden auf dem Grundstück nachgewiesen.",
+          "Um eine möglichst vielfältige Wohnanlage zu schaffen, werden hier Wohnungen mit der Größe zwischen 60m² und 150m² entstehen, welche alle barrierefrei errichtet werden.",
+          "Die Geschossfläche beträgt nach aktueller Planung 1970m² und ergibt eine GFZ von 0,86.",
+          "Bauplanungsrecht:",
+          "Die Bauweise fügt sich mit drei Vollgeschossen in die nähere Umgebung ein.",
+          "In dem Antrag auf Erteilung eines Vorbescheides wurden folgende fünf Fragen gestellt:",
+          "1. Ist eine dreigeschossige Bauweise zulässig?",
+          "2. Ist eine Tiefgarage möglich?",
+          "3. Ist der Bau eines Flachdachs zulässig?",
+          "4. Darf das Grundstück mit der Grundflächenzahl 0,35 überbaut werden?",
+          "5. Darf das Grundstück mit einer Geschossflächenzahl von 0,89 überbaut werden?",
+          "Zu 1.: Die dreigeschossige Bauweise fügt sich in die Eigenart der näheren Umgebung ein. Die Umgebungsbebauung weist zweigeschossige Wohngebäude mit einem Satteldach auf. Die Höhenentwicklung wird beachtet.",
+          "Zu 2.: Die Errichtung einer Tiefgarage ist städtebaulich wünschenswert und sinnvoll.",
+          "Zu 3.: Es liegt kein Bebauungsplan vor, welcher die Dachform vorgibt. Zwar weisen die umliegenden Gebäude ein Satteldach auf, jedoch ist es nach heutigen Gesichtspunkten möglich, ein Flachdach auszubilden.",
+          "Zu 4.: Die Grundflächenzahl von 0,35 liegt noch in der Obergrenze (0,4) für ein Allgemeines Wohngebiet.",
+          "Zu 5.: Die Geschoßflächenzahl von 0,89 liegt ebenfalls in der Obergrenze (1,2) eines Allgemeinen Wohngebietes.",
+          "Insgesamt kann ausgeführt werden, dass das Vorhaben aus bauplanungsrechtlicher Sicht zulässig ist."
+        ],
+        "costs": [],
+        "decision": [
+          "Das gemeindliche Einvernehmen für die Errichtung eines Mehrfamilienwohnhauses in der Pürckhauerstraße wird aus bauplanungsrechtlicher Sicht erteilt. Die fünf gestellten Fragen werden allesamt positiv beantwortet."
+        ]
+      }
+    },
+    {
+      "number": "4.3",
+      "title": "Karl-Rahn-Weg 11, Errichtung eines Einfamilienwohnhauses mit Garage",
+      "reference": "VL-368/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Vorhaben:",
+          "Das Grundstück soll mit einem Einfamilienwohnhaus mit Garage bebaut werden.",
+          "Bauplanungsrecht:",
+          "Die Festsetzungen des Bebauungsplans XVII – Philosophenweg werden bis auf die Ausbildung eines Flachdaches bei dem Anbau eingehalten. Für dieses Flachdach ist eine Befreiung von den Vorgaben des Bebauungsplans notwendig. Im Geltungsbereich wurden bei anderen Wohngebäuden auch bereits solche Befreiungen erteilt. Aus städtebaulicher Sicht stellt die Befreiung für die Ausbildung eines Flachdaches für den Anbau eine Verbesserung dar. Die Nachbarzustimmung wurde erteilt.",
+          "Bauordnungsrecht:",
+          "Bauordnungsrechtliche Gesichtspunkte sind im vereinfachten Verfahren nicht Gegenstand der Prüfung."
+        ],
+        "costs": [],
+        "decision": [
+          "Das gemeindliche Einvernehmen zur Erteilung einer Befreiung von den Festsetzungen des Bebauungsplans hinsichtlich der Ausbildung eines Flachdaches im Bereich des Anbaus wird erteilt."
+        ]
+      }
+    },
+    {
+      "number": "4.4",
+      "title": "Öffentliche Telefonstellen - vorgesehener Abbau",
+      "reference": "MI-96/2017",
+      "proposal": {
+        "kind": "Mitteilungsvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Die Stadt ist von der Telekom angeschrieben worden, da ein weiterer Abbau von öffentlichen Telefonstellen geplant ist. Als Begründung wird angeführt, dass infolge der erreichten Vollversorgung mit privaten Telefonanschlüssen und der weit verbreiteten Handy-Nutzung in den letzten Jahren die Nutzung öffentlicher Telefonstellen zurückgegangen ist.",
+          "Folgende vier Standorte sollen abgebaut werden:",
+          "Rothenburg ob der Tauber – Schrannenplatz",
+          "Rothenburg ob der Tauber – Schweinsdorfer Straße",
+          "Rothenburg ob der Tauber – Hornburgweg",
+          "Bettenfeld – bei Haus Nr. 15",
+          "Vom Stadtbauamt werden hierzu noch bis zur nächsten Sitzung aktuelle Zahlen über die Benutzung der einzelnen Telefonstellen von der Telekom erbeten und es erfolgt die Beteiligung des RTS."
+        ],
+        "costs": [],
+        "decision": []
+      }
+    },
+    {
+      "number": "5",
+      "title": "Vergaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "5.1",
+      "title": "Umbau der Luitpoldschule zum Studienzentrum Rothenburg ob der Tauber, Hornburgweg 25 - Rohbauarbeiten, Nachtrag 15 und Massenmehrungen",
+      "reference": "MI-95/2017",
+      "proposal": {
+        "kind": "Dringlichkeitsentscheidung",
+        "department": "Hochbau Technik",
+        "background": [
+          "Die Fa. Endres GmbH, Ergersheim erhielt am 17.02.2017 den Auftrag über o.g. Bauleistung mit einer Auftragssumme von EUR 210.761,79 Die Nachträge 2 bis 14 in Höhe von insgesamt EUR 37.929,09 wurden bereits genehmigt.",
+          "Von der Fa. Endres liegt nun das Nachtragsangebot 15 vom 01.08.2017 vor.",
+          "Dieses beinhaltet neben einer Kernbohrung durch den Natursteinsockel eine Zulage für Wandscheiben beim Aufzug und Ausklinkungen an Stahlträgern. Es beläuft sich auf EUR 2.967,86 Außerdem kam es bei den Rohbauarbeiten zu Massenmehrungen u.a. bei der Entrümpelung und Schuttbeseitigung in Höhe von EUR 3.536,45.",
+          "Das Nachtragsangebot und die Teilschlussrechnung wurden vom beauftragten Architekturbüro Grellmann, Kriebel, Teichmann wirtschaftlich, fachtechnisch und rechnerisch geprüft; die Preise sind angemessen. Das Stadtbauamt schließt sich nach Prüfung aller Kriterien dem Vorschlag des Architekturbüros über die Vergabe des Nachtrages und die Anerkennung der Massenmehrungen an.",
+          "Da das Genehmigen des Nachtrages 15 und der Massenmehrungen Voraussetzung für die Anweisung der Teilschlussrechnung der Fa. Endres war (Rechnungsdatum 03.11.2017), hat Herr Oberbürgermeister Hartl am 30.11.2017 eine Dringlichkeitsentscheidung gem. Art. 37 Abs. 3 GO getroffen. Die Arbeiten mussten auf Grund des straffen Terminplans bereits ausgeführt werden."
+        ],
+        "costs": [
+          "Mittel stehen momentan im Rahmen der Gesamtbaumaßnahme zur Verfügung."
+        ],
+        "decision": []
+      }
+    },
+    {
+      "number": "5.2",
+      "title": "Umbau der Luitpoldschule zum Studienzentrum Rothenburg ob der Tauber, Hornburgweg 26 - Bodenbelagsarbeiten",
+      "reference": "VL-377/2017 1. Ergänzung",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "1. Verfahren:",
+          "Die Arbeiten wurden auf der Grundlage der Vergabe- und Vertragsordnung für Bauleistungen (VOB) beschränkt ausgeschrieben.",
+          "2. Anzahl der Bieter:",
+          "Von den vom Stadtbauamt zur Angebotsabgabe aufgeforderten Firmen beteiligten sich an der Submission sieben Bieter.",
+          "3. Vergabevorschlag Architekturbüro:",
+          "Das Büro Grellmann Kriebel Teichmann, Architekten BDA Diplomingenieure, Würzburg, schlägt nach Prüfung und Wertung der eingereichten Angebote vor, der Fa. Böhmler Einrichtungshaus GmbH, Nürnberg, den Auftrag auf der Grundlage des Angebotes vom 30.11.2017 zu erteilen.",
+          "4. Vergabevorschlag Stadtbauamt:",
+          "Nach Prüfung aller Kriterien schließt sich das Stadtbauamt dem Vergabevorschlag des Architekturbüros an."
+        ],
+        "costs": [
+          "Mittel stehen im Rahmen der Gesamtbaumaßnahme zur Verfügung.",
+          "Kostenschätzung: EUR 95.200,00; Auftragssumme: EUR 71.130,82; Minderkosten: EUR 24.069,18."
+        ],
+        "decision": [
+          "Der Auftrag für die Bodenbelagsarbeiten beim Umbau der Luitpoldschule zum Studienzentrum Rothenburg ob der Tauber wird der Fa. Böhmler Einrichtungshaus GmbH, Nürnberg, erteilt. Auftragsgrundlage ist das Angebot vom 30.11.2017; die Auftragssumme beträgt EUR 71.130,82."
+        ]
+      }
+    },
+    {
+      "number": "5.3",
+      "title": "Neubau einer Mehrzweckhalle, Friedrich-Hörner-Weg 11, Rothenburg ob der Tauber; Lüftungstechnik, Nachtrag 5",
+      "reference": "VL-373/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Technik",
+        "background": [
+          "Die Fa. WSH Wurzinger Klimatechnik GmbH, Hilpertsweiler, erhielt am 28.10.2015 den Auftrag für die Lüftungstechnik bei o.g. Baumaßnahme mit einer Auftragssumme von EUR 231.098,12. Die Nachträge 1 bis 4 wurden bereits genehmigt EUR 48.470,05. Sie beinhalten u.a. die Erweiterung der Regelung für die Aufschaltung, die Dachdurchführung mit Schwanenhals, Bauteile zur Luftführung über",
+          "Wand, eine Unterkonstruktion für das Lüftungsgerät Halle, die notwendigen",
+          "Artikel der Fa. Neuberger, Rothenburg ob der Tauber für die Umsetzung des gewünschten Versendens von Alarmmeldungen über SMS und eine Bedienung der Anlagen über eine gesicherte Internetverbindung über das Neuberger-Portal.",
+          "Hier wurden per GSM-Modem die Störmeldungen aller notwendigen Geräte der Gewerke Sanitär und Elektro zur Weitermeldung aufgeschaltet. Weiterhin ist die Endverlegung der Kabel an vier Raumlüftungstechnik-Anlagen enthalten.",
+          "Von der Fa. Wurzinger wurde am 21.11.2017 ein weiteres Nachtragsangebot",
+          "Nr. B-116.005.NA05 vom 17.05.2017 vorgelegt.",
+          "Die Auftragssumme beträgt EUR 2.204,83. Es beinhaltet v.a. den Einbau einer Motorbaugruppe und das Verpressen von zwei Brandschutzklappen. Diese Positionen waren aus der ersten Schlussrechnung gestrichen worden, da die Notwendigkeit nicht nachgewiesen war. Nach Rückkehr des zuständigen Mitarbeiters der ausführenden Firma konnten von diesem zweifelsfrei die technische Notwendigkeit und Marktüblichkeit der Preise nachgewiesen werden.",
+          "Das Stadtbauamt schließt sich nach Prüfung aller Kriterien dem Vorschlag des Architekturbüros über die Genehmigung des Nachtrages an die Fa. WSH Wurzinger an. Grundlage ist das v.g. Angebot."
+        ],
+        "costs": [
+          "Mittel stehen im Rahmen der Gesamtbaumaßnahme zur Verfügung."
+        ],
+        "decision": [
+          "Der Nachtrag 5 für die Lüftungstechnik in der Mehrzweckhalle, Friedrich-Hörner-Weg 11, Rothenburg ob der Tauber wird genehmigt. Grundlage ist das Angebot vom 17.05.2017, zugeleitet am 21.11.2017, Nr. B-116.005.NA05; die zusätzliche Vergütung beträgt EUR 2.204,83."
+        ]
+      }
+    },
+    {
+      "number": "5.4",
+      "title": "Erneuerung der Asphaltdecke in der Gerhart-Hauptmann-Straße 18 bis Uhlandstraße; Auftragserweiterung (Massenmehrung)",
+      "reference": "VL-374/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Technik",
+        "background": [
+          "Die Stadtwerke Rothenburg ob der Tauber GmbH führten im Jahr 2016 Erneuerungen am Wasserleitungs- und Stromkabelnetz aus. Im Zuge dieser Arbeiten zeigte sich, dass die Stärke des Straßenoberbaus nicht ausreichend dimensioniert ist.",
+          "Die Stadtwerke Rothenburg ob der Tauber GmbH wurden deshalb mit der Erneuerung des Straßenoberbaus zwischen dem Wasserleitungsgraben und dem Bordstein von der Gerhart-Hauptmannstraße 18 bis zur Eichendorffstraße beauftragt. Die Auftragssumme beläuft sich auf Grundlage der Kostenschätzung vom 15.06.2016 auf € 13.298,21. Im Abschnitt zwischen Eichendorff- und Uhlandstraße lagen ähnliche",
+          "Verhältnisse vor. Die Erneuerung des Straßenoberbaus erfolgte deshalb auch in diesem Bereich. Durch die Massenmehrung ergibt sich eine Abrechnungssumme von € 47.739,06 und somit Mehrkosten in Höhe von € 34.440,85. Es wurde leider versäumt die Auftragserweiterung vor Vergabe im Bauausschuss zu behandeln."
+        ],
+        "costs": [
+          "Mittel stehen bei der Haushaltsstelle 0.6300.5131 – Unterhalt Straßen, Wege u.ä. - zur Verfügung."
+        ],
+        "decision": [
+          "Der Auftragserweiterung bei der Erneuerung der Asphaltdecke in der Gerhart-Hauptmann-Straße durch die Stadtwerke Rothenburg ob der Tauber GmbH in Höhe von € 34.440,85 wird zugestimmt."
+        ]
+      }
+    },
+    {
+      "number": "5.5",
+      "title": "Neubau Spielplatz Philosophenweg, Rothenburg ob der Tauber; Budgeterhöhung und Vergabe Landschaftsbauarbeiten",
+      "reference": "VL-378/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Technik",
+        "background": [
+          "1. Budgeterhöhung:",
+          "Für den Neubau eines Spielplatzes im Baugebiet Philosophenweg wurden im Haushalt 2017 EUR 80.000,-- eingeplant (Planung und Ausführung).",
+          "Auf Grund im Folgenden aufgeführter Punkte ist es erforderlich, das Budget um EUR 20.000,-- zu erhöhen.",
+          "– Bei einem Ortstermin mit den Anliegern wurden zusätzliche Wünsche hinsichtlich der Ausstattung des Spielplatzes vorgetragen. U.A. die Anlage einer Boulebahn und eine Umzäunung. Die Umzäunung wird evtl. erst 2019 errichtet.",
+          "– Die Ausschreibung der Landschaftsbauarbeiten (einschließlich Boulebahn) ergab Mehrkosten gegenüber der Kostenschätzung in Höhe von EUR 10.214,58. Diese sind auf die erhöhten Baupreise zurückzuführen.",
+          "– Der städt. Bauhof ist zeitlich und personell nicht in der Lage, die Bauarbeiten wesentlich zu unterstützen.",
+          "– Die Nebenkosten (Honorar Landschaftsarchitektin) erhöhen sich durch die v.g. Punkte ebenfalls.",
+          "Der Auftrag für die Lieferung und Montage der Spielgeräte wird der Fa. Eibe, Röttingen, erteilt. Die Auftragssumme (EUR 29.687,57) liegt etwas unter der Kostenschätzung (EUR 30.345,--).",
+          "2. Vergabe Landschaftsbauarbeiten:",
+          "1. Verfahren:",
+          "Die Arbeiten wurden auf der Grundlage der Vergabe- und Vertragsordnung für Bauleistungen (VOB) beschränkt ausgeschrieben.",
+          "2. Anzahl der Bieter:",
+          "Von den vom Stadtbauamt zur Angebotsabgabe aufgeforderten Firmen beteiligten sich an der Submission fünf Bieter.",
+          "3. Vergabevorschlag Architekturbüro:",
+          "Das Büro Kerstin Gruber, Freiraumplanung, Neustadt a.d.Aisch, schlägt nach Prüfung und Wertung der eingereichten Angebote vor, der Fa. Schneider, Garten- und Landschaftsbau, Rothenburg ob der Tauber, den Auftrag auf der Grundlage des Angebotes vom 23.11.2017 zu erteilen.",
+          "4. Vergabevorschlag Stadtbauamt:",
+          "Nach Prüfung aller Kriterien schließt sich das Stadtbauamt dem Vergabevorschlag des Büros an."
+        ],
+        "costs": [
+          "Zu 1. Bei HhSt. 1.4601.9554 sind in den Haushalt 2018 weitere EUR 20.000,00 einzuplanen. Zu 2. Mittel stehen im Rahmen der Gesamtbaumaßnahme zur Verfügung. Kostenschätzung EUR 46.805,68; Auftragssumme EUR 57.020,04; Mehrkosten EUR 10.214,36."
+        ],
+        "decision": [
+          "1. In den Haushalt 2018 sind weitere EUR 20.000,00 für den Neubau des Spielplatzes Philosophenweg einzuplanen.",
+          "2. Der Auftrag für die Landschaftsbauarbeiten beim Neubau des Spielplatzes Philosophenweg wird der Fa. Schneider, Garten- und Landschaftsbau, Rothenburg ob der Tauber erteilt. Auftragsgrundlage ist das Angebot vom 23.11.2017; die Auftragssumme beträgt EUR 57.020,04."
+        ]
+      }
+    },
+    {
+      "number": "6",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "7",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

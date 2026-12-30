@@ -1,0 +1,307 @@
+{
+  "meeting": {
+    "committee": "council",
+    "date": "2017-11-30",
+    "time": "19:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2017-11-23",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 26.10.2017",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Bericht des Stadtmarketingvereins",
+      "reference": "MI-88/2017",
+      "proposal": {
+        "kind": "Mitteilungsvorlage",
+        "department": "OB/RD Vorzimmer OB und RD",
+        "background": [
+          "Im Rahmen der Beschlussfassung zu VL-183/2017 wurde ein Zwischenbericht des Stadtmarketingvereins in der Novembersitzung zugesagt."
+        ],
+        "costs": [],
+        "decision": []
+      }
+    },
+    {
+      "number": "3",
+      "title": "Möglichkeit einer saisonalen Schließung des Reichsstadtmuseums",
+      "reference": "VL-265/2017 1. Ergänzung",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Rothenburg Tourismus Service",
+        "background": [
+          "I.",
+          "Im Rechnungsprüfungsbericht vom 18.04.2017 (TZ 7) wird die Verwaltung aufgefordert, die Möglichkeit einer saisonalen Schließung des Reichsstadtmuseums zu überprüfen.",
+          "Stellungnahme: Aufgrund eines möglichen Image- und Bedeutungsverlusts des städtischen Museums im Vergleich zur möglichen Einsparung und der Unmöglichkeit, Themenjahre durchzuführen, die das touristische Gesamtkonzept stützen sollen, ist aus Sicht der Verwaltung eine saisonale Schließung abzulehnen, auch im Zuge der Neuorientierung und einer marktfähigen Neuaufstellung als „Rothenburg Museum“.",
+          "II.",
+          "Der Rechnungsprüfungsbericht fordert darüber hinaus, die Winteröffnungszeiten des Reichsstadtmuseums (13-16 Uhr) zu überprüfen, um ggf. parallele Öffnungszeiten anderer Museen zu vermeiden.",
+          "Stellungnahme: Während der Zeit des Weihnachtsmarktes öffnet das Museum wegen eines erhöhten Besucheraufkommens bereits zwischen 10-16 Uhr. Die generelle Winteröffnung zwischen 13 und 16 Uhr ist aus langjährigen Erfahrungen jedoch die Zeit, in der sich die meisten Besucher in Rothenburg aufhalten. Jede Verschiebung dieser Öffnungszeiten zöge zwangsläufig geringere Besucherzahlen nach sich."
+        ],
+        "costs": [],
+        "decision": [
+          "(I.) Eine saisonale Schließung (Jan-Mar) des Reichsstadtmuseums wird nicht vorgenommen, (II.) die Winteröffnungszeiten werden beibehalten."
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Abwasserbeseitigung; Neukalkulation der Abwassergebühren",
+      "reference": "VL-356/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Die letzte Gebührenkalkulation für die Schmutzwasser- und Niederschlagsgebühr erfolgte 2013 (siehe VL-362/2013) zum 01.01.2014. Der vierjährige Kalkulationszeitraum endet 2017. Somit ist eine neue Kalkulation notwendig. Mit der Neukalkulation wurde nach erfolgter Ausschreibung die Fa. Dr.Schulte/Röder Kommunalberatung aus Veitshöchheim beauftragt. Das Ergebnis der Neukalkulation liegt nunmehr vor. Die Änderungen sollen zum 01.01.2018 in Kraft treten (siehe VL-359 zur heutigen Sitzung).",
+          "Die Ergebnisse der Nachkalkulation für die Jahre 2014 bis 2017 sowie der Vorauskalkulation 2018 bis 2021 ergeben eine Anhebung der Schmutzwassergebühr von bisher 2,22 €/m³ auf 2,33 €/m³ und bei der Niederschlagswassergebühr von bisher 0,12 €/m² auf 0,34 €/m².",
+          "Damit erhöht sich die Schmutzwassergebühren für einen Vierpersonenhaushalt mit 140 m³ Frischwasserverbrauch um 15,40 € jährlich. Bei einem Grundstück mit Einzel- oder Doppelhausbebauung (Zone II der Gebietsabflussbeiwertkarte) und einer Grundstücksgröße von 750 m² erhöht sich die Niederschlagswassergebühr um 57,75 € jährlich. Bei einem Grundstück in der Altstadt z.B. Ratstrinkstube (Zone VI) mit einer Grundstücksfläche von 210 m² um 41,58 €.",
+          "Durch den Einbau einer Zisterne oder durch die Entsiegelung von Flächen können die Bürgerinnen und Bürger bei entsprechenden Nachweis die Gebührenhöhe bei der Niederschlagswassergebühr beeinflussen.",
+          "Die Kalkulation wird in der Sitzung vom Büro Dr.Schulte/Röder noch erläutert.",
+          "Die Berechnung der Gebühren ist als Anlage beigefügt.",
+          "Abwassergebührenvergleich mit anderen Städten und Gemeinden:",
+          "Bad Windsheim 2,89 €/m³ (zzgl. Grundgebühr zwischen 36 € und 300 € pro Jahr) Dinkelsbühl 3,70 €/m³",
+          "Feuchtwangen 3,40 €/m³ (3,04 €/m³ wenn nur Schmutzwasser eingeleitet wird) Geslau 3,14 €/m³",
+          "Herrieden 3,17 €/m³",
+          "Neustadt/Aisch 2,43 €/m³ Schmutwassergebühr + 0,38 €/m² Niederschlagswassergebühr.",
+          "Alle genannten Städte erheben daneben auch Beiträge."
+        ],
+        "costs": [
+          "Mehreinnahmen von ca. 400.000 € jährlich."
+        ],
+        "decision": [
+          "Der Stadtrat stimmt dem Ergebnis der Neukalkulation der Entwässerungsgebühren zu."
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "title": "Abwasserentsorgung; Änderung der Beitrags- und Gebührensatzung zur Entwässerungssatzung (BGS/EWS)",
+      "reference": "VL-359/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Auf Grund der vorgelegten Neukalkulation der Entwässerungsgebühren ist eine Änderung der derzeit gültigen Beitrags- und Gebührensatzung vom 23.12.2013 notwendig. Neben der Anpassung der Gebührensätze in den §§ 10 Abs. 1 Satz 2 und 10a Abs. 5 ist vorgesehen, den § 10 Abs. 3 um einen Satz 5 zu ergänzen. Damit soll die Festlegung einer Ausschlussfrist zur Antragstellung auf Gebührenermäßigung für auf dem Grundstück verbrauchte und zurückgehaltene Wassermengen normiert werden.",
+          "Des Weiteren soll der § 13 soll ergänzt werden um:",
+          "a) einer Festlegung der Gebührenschuldnerschaft von Wohnungseigentümergemeinschaften. Dies dient lediglich der Klarstellung.",
+          "b) der Aufnahme einer Regelung, dass die Gebührenschuld als öffentliche Last auf dem Grundstück liegt. Dies dient ebenfalls nur der Klarstellung und ist nicht konstitutiv zu sehen."
+        ],
+        "costs": [
+          "Siehe VL-356 in dieser Sitzung"
+        ],
+        "decision": [
+          "Der Stadtrat beschließt die beigefügte erste Änderungssatzung zur Beitrags- und Gebührensatzung vom 23.12.2013."
+        ]
+      }
+    },
+    {
+      "number": "6",
+      "title": "Abfallentsorgung; Neukalkulation der Abfallentsorgungsgebühren",
+      "reference": "VL-349/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Die Stadt Rothenburg betreibt eine eigene Abfallentsorgung und erhebt hierfür Gebühren. Die Höhe der derzeit erhobenen Gebühren richtet sich weitgehend linear nach der Größe des Restmüllbehältnisses. In dieser Gebühr inbegriffen sind die Kosten für die Entsorgung der meisten übrigen Abfallfraktionen wie z.B. Bioabfall, Papier und Problemabfall. Für die Anlieferung von Bauschutt und Erdaushub sowie für die Selbstanlieferung von Abfällen zur Containerstation werden gesonderte Gebühren erhoben. Die letzte Gebührenkalkulation wurde 2013 durchgeführt.",
+          "Gem. Art 8 Abs. 2 KAG soll das Gebührenaufkommen die nach betriebswirtschaftlichen Grundsätzen ansatzfähigen Kosten decken. Kostenüberdeckungen die sich am Ende des Bemessungszeitraums ergeben, sind innerhalb des folgenden Bemessungszeitraumes auszugleichen, Kostenunterdeckungen sollen in diesem Zeitraum ausgeglichen werden (Art. 8 Abs. 5 Satz 2 KAG).",
+          "Die Ergebnisse der Nachkalkulation sowie die erzielten Über-/Unterdeckungen sind aus der Anlage „Ergebnisse der Betriebsabrechnungsbögen“ ersichtlich.",
+          "Ebenfalls als Anlage beigefügt ist eine Übersicht zur Ermittlung der neuen Gebührensätze.",
+          "Im Endergebnis ergeben sich –bis auf die Gebühr für die Anlieferung zur Containerstationdurchweg höhere Gebühren.",
+          "Nachfolgend eine Gegenüberstellung der bisher erhobenen Gebühren für die Restmüllbehältnisse:",
+          "Größe Restmülltonne Gebühr bis 2013 Gebühr aktuell Gebühr neu In Liter In EUR In EUR In EUR ger.",
+          "[Tabelle im Original]",
+          "Für die Kostenstelle Bauschutt wird eine Gebühr von 19,60 € je m³ (bisher 12,50 €; vor 2014 10 €/m³) und für die Anlieferung von Abraum, Kies und Erde von 13,70 € je m³ (bisher 9,00 €; vor 2014 7 €/m³) errechnet.",
+          "Für die Selbstanlieferung zur Containerstation wird bisher eine Gebühr von 115 €/m³ verlangt. Laut dem Ergebnis der Kalkulation wird sich diese auf 86 €/m³ vermindern (vor 2014 betrug diese 125 €/m³).",
+          "Die Gebühr für die zweiwöchentliche Leerung einer 120-l-Biotonne wird vergleichbar der Anhebung der 120-l-Restmülltonne angehoben."
+        ],
+        "costs": [
+          "Jährliche Mehreinnahmen von rd. 200.000 €."
+        ],
+        "decision": [
+          "Der Stadtrat stimmt dem Ergebnis der Kalkulation der Benutzungsgebühren für die Abfallbeseitigungseinrichtung der Stadt zu."
+        ]
+      }
+    },
+    {
+      "number": "7",
+      "title": "Abfallentsorgung; Änderung der Gebührensatzung zur Abfallwirtschaftssatzung (GS/AWS)",
+      "reference": "VL-360/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Durch die Neukalkulation der Gebührensätze (siehe VL-349/2017) ist es notwendig, die bestehende Gebührensatzung vom 23.12.2013 anzupassen."
+        ],
+        "costs": [
+          "Siehe VL-349/2017"
+        ],
+        "decision": [
+          "Der Stadtrat beschließt die beigefügte erste Änderungssatzung zur Gebührensatzung zur Abfallwirtschaftssatzung der Stadt Rothenburg ob der Tauber (GS/AWS) vom 23.12.2013."
+        ]
+      }
+    },
+    {
+      "number": "8",
+      "title": "Vollzug des § 10 Ladenschlussgesetz (LadSchlG) Erlass einer Verordnung, die die Freigabe von zusätzlichen Ladenöffnungszeiten im Jahr 2018 regelt",
+      "reference": "VL-362/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Gewerbeamt",
+        "background": [
+          "Auf Grund der Änderung der Ladenschlussverordnung vom 02.06.2003 wurde die Zuständigkeit zum Erlass der Verordnung nach § 10 LadSchlG auf die Gemeinden übertragen. Nachfolgende Waren können an insgesamt 40 Sonn- und Feiertagen verkauft werden: frische Früchte, alkoholfreie Getränke, Milch und Milcherzeugnisse i. S. d. § 4 Abs. 2 des Milch- und Fettgesetzes, Süßwaren, Tabakwaren, Blumen und Zeitungen, ferner Waren die für Rothenburg ob der Tauber kennzeichnend sind. Eine Offenhaltung ist auf diejenigen Verkaufsstellen beschränkt, in denen die genannten Waren im Verhältnis zum Gesamtumsatz in erheblichem Umfang geführt werden. Diese Waren müssen unter Berücksichtigung des Gesamtumsatzes den Charakter der Verkaufsstelle wesentlich mitbestimmen.",
+          "Der Stadtmarketingverein Rothenburg ob der Tauber e.V. hat mit Schreiben vom 20.10.2017 Terminvorschläge eingereicht. Der Wunsch auf Sonderöffnung am Ostersonntag und zur Stadtmosphäre wurde berücksichtigt.",
+          "Nach Absprache mit Herrn Dr. Christöphler soll durchgehend rückgerechnet vom 4. Advent verkaufsoffen sein.",
+          "Dem Wunsch der örtlichen Evang. und Kath. Kirchen bezüglich späterer Öffnungszeiten an einigen besonderen Feiertagen wurde entsprochen."
+        ],
+        "costs": [
+          "keine"
+        ],
+        "decision": [
+          "Die beiliegende Verordnung in Vollzug des § 10 des Ladenschlussgesetzes wird beschlossen."
+        ]
+      }
+    },
+    {
+      "number": "9",
+      "title": "Städtebauförderung; Jahresanmeldung 2018",
+      "reference": "VL-348/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Im Rahmen des Bund-Länder-Städtebauförderungsprogramms Aktive Stadt- und Ortsteilzentren 2018 muss bis zum 01.12.2017 gegenüber der Regierung von Mittelfranken die Jahresanmeldung für die Jahre 2018 bis 2021 fortgeschrieben werden. Die Maßnahmenliste wurde mit der zuständigen Sachbearbeiterin der Regierung am 29.11.2017 besprochen. Soweit Änderungen angezeigt sind, werden diese als Tischvorlage vorgelegt.",
+          "Es wird erwartet, dass von den förderfähigen Kosten der Bund und das Land Bayern wie bisher 60% tragen und der Eigenanteil der Stadt weiterhin 40% beträgt.",
+          "Die Verwaltung schlägt vor, die in der Anlage aufgeführten Vorhaben anzumelden, wobei Änderungen vorbehalten bleiben sollen."
+        ],
+        "costs": [
+          "Die auf die Stadt Rothenburg ob der Tauber entfallenden Kostenanteile sind in den Haushalt 2018 mit Finanzplanung bis 2021 einzuplanen."
+        ],
+        "decision": [
+          "Die Stadt Rothenburg ob der Tauber meldet zum Bund-Länder-Städtebauförderungsprogramm Aktive Stadt- und Ortsteilzentren für die Jahre 2018 bis 2021 die in der Verwaltungsvorlage aufgeführten Vorhaben mit der darin enthaltenen Kostenverteilung an. Änderungen bleiben vorbehalten."
+        ]
+      }
+    },
+    {
+      "number": "10",
+      "title": "Antrag der CSU-Fraktion auf Einrichtung von Fahrrad-Einstellmöglichkeiten im Schrannenhof",
+      "reference": "VL-350/2017 1. Ergänzung",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Zentrales Immobilienmanagement",
+        "background": [
+          "Mit Herrn Manfred Birke, 1. Vorsitzender des ADFC-Ansbach (Allgemeiner Deutscher Fahrrad-Club), wurden die Gegebenheiten im Schrannenhof in Augenschein genommen. Herr Birke kann sich hier im Bereich vor den WC-Anlagen einen überdachten Platz für Fahrräder und Gepäckspinde durchaus vorstellen; aus seiner Sicht stellt sich jedoch die Frage, ob diese Örtlichkeit, abseits von den bekannten Motiven und Fahrradrouten überhaupt angenommen wird. Er persönlich würde dezentrale, fest montierte Fahrrad-Abstellmöglichkeiten, also keine mobilen Anlagen, in der Altstadt als sinnvoller erachten, da Touristen dezentrale Anlagen in der Nähe von touristischen Attraktionen eher annehmen. Dieser Auffassung schloss sich Herr Lassauer vom Straßenverkehrsamt an. Nach den Erfahrungswerten von Herrn Birke werden Gepäckspinde weniger benötigt, da Radler i.d. Regel ihre Gepäcktaschen ab- und mitnehmen.",
+          "Von Seiten der Verwaltung schließt man sich der Meinung von Herrn Birke an und könnte sich dezentrale Anlagen in der Altstadt sehr gut vorstellen. Mögliche Standorte kann man aus den Lichtbildern ersehen. Von einer zentralen Fahrrad-Einstellmöglichkeit im Schrannenhof, da abseits von touristischen Routen und schwer erkenn- und einsehbar, würde die Verwaltung absehen.",
+          "Die Vorberatung im Bauausschuss ergab die o.g. Abstimmungsergebnisse zu Ziffer 1 bis 3 des Beschlussvorschlages."
+        ],
+        "costs": [
+          "Noch nicht bekannt"
+        ],
+        "decision": [
+          "Der Stadtrat beschließt:",
+          "1. von einem zentralen Abstellplatz im Schrannenhof abzusehen",
+          "2. entsprechend des Vorschlags des ADFC das Straßenverkehrsamt in Abstimmung mit dem Stadtbauamt zu beauftragen, Standorte für dezentrale Fahrrad-Abstellmöglichkeiten darzustellen und Gestaltungsmöglichkeiten aufzuzeigen",
+          "3. Mittel in den Haushalt 2018 einzustellen."
+        ]
+      }
+    },
+    {
+      "number": "11",
+      "title": "Verjährung von Erschließungsbeiträgen für Straßen",
+      "reference": "MI-87/2017",
+      "proposal": {
+        "kind": "Mitteilungsvorlage",
+        "department": "Hochbau Technik",
+        "background": [
+          "Aufgrund der Neufassung des Art. 5a Abs. 7 Satz 2 Kommunalabgabengesetz (KAG), darf kein Erschließungsbeitrag mehr erhoben werden, wenn seit dem Beginn der erstmaligen technischen Herstellung einer Erschließungsanlage mindestens 25 Jahre vergangen sind.",
+          "Der Beginn der erstmaligen technischen Herstellung ist mit dem Beginn der Bauarbeiten an der jeweiligen Straße, gleichzusetzen. Da der Eintritt der 25-jährigen Ausschlussfrist an keinerlei weitere Voraussetzungen geknüpft ist, kommt es auch nicht darauf an ob und in welchem Umfang die Erschließungsanlagen technisch fertiggestellt wurden.",
+          "Diese am 01.04.2021 Kraft tretende Vorschrift des Art. 5a Abs. 7 Satz 2 KAG wird dazu führen, dass einzelne (ganz oder teilweise bereits hergestellte) Erschließungsanlagen mit allen Teileinrichtungen und Bestandteilen aus dem Erschließungsbeitragsrecht herausfallen werden.",
+          "Dies betrifft beginnend mit dem 01.04.2021 jene Erschließungsanlagen, bei denen der Beginn der erstmaligen technischen Herstellung vor dem 31.03.1996 erfolgt ist.",
+          "Aufwendungen, die nach Eintritt der Herstellungsfiktion (und damit nach Ablauf der in Art. 5a Abs. 7 Satz 2 KAG genannten Fristen), in Bezug auf Erschließungsanlagen getätigt werden, um unfertige Altanlagen auf den heutigen Stand zu bringen, können wie sonstige Maßnahmen der Erneuerung und Verbesserung nach Maßgaben des Straßenausbaubeitragsrechts auf die Anlieger umgelegt werden.",
+          "Nach Überprüfung der v. g. Voraussetzungen ist hiervon im Stadtgebiet nur die Erschließungsstraße „Am Luftsprung“ betroffen. Diese soll 2019 endgültig fertiggestellt werden.",
+          "Die sog. „historischen“ Straßen der Altstadt wurden vor dem 30.06.1961 (Inkrafttreten des Bundesbaugesetzbuches-BBauG-) erstmalig hergestellt und gelten als erschließungsbeitragsfrei. Die anderen Erschließungsstraßen im Stadtgebiet (Bleiche, Heckenacker, Dichterviertel, Sportplatzsiedlung usw.) sind bereits endgültig fertiggestellt und abgerechnet."
+        ],
+        "costs": [
+          "keine"
+        ],
+        "decision": []
+      }
+    },
+    {
+      "number": "12",
+      "title": "Vergaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "12.1",
+      "title": "Abfallwirtschaft, Entsorgung, Verwertung - Vertragsverlängerung",
+      "reference": "VL-357/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Tiefbau Technik",
+        "background": [
+          "Es wurde festgestellt, dass weder die erforderliche Kündigung noch die Ausschreibungen/Vergaben für verschiedene Abfallverwertungen zum 01.01.2018 erfolgt sind. Grund hierfür ist der Personalwechsel.",
+          "Da die erforderlichen Ausschreibungen/Vergaben zum 01.01.2018 nicht mehr realisierbar sind, wird vorgeschlagen, um die erforderliche Zeit für die förmlichen Vergabeverfahren zu erhalten, die bestehenden Verträge um ein Jahr zu verlängern.",
+          "Es handelt sich um folgende Verträge bzw. Auftragsvergaben:",
+          "Sammlung und Vermarktung von Altpapier jährliche Gesamtsumme: ca. € 56.000,--",
+          "Fa. Edelhäuser Wertstoffe GmbH, Rothenburg ob der Tauber",
+          "Der Vertrag über die Sammlung und Wiederverwertung von Altpapier wurde vom 01.01.2016 bis 31.12.2017 geschlossen. Der Vertrag verlängert sich ab 01.01.2018 jeweils um ein Jahr, wenn keiner der Vertragspartner den Vertrag unter Einhaltung einer Frist von 6 Monaten kündigt.",
+          "Verwertung von Gewerbemüll jährliche Gesamtsumme: ca. € 27.000,--",
+          "Spedition Weinreich GmbH & Co.KG, Rothenburg ob der Tauber",
+          "Die Auftragserteilung für die Verwertung von Gewerbemüll erfolgte für die Jahre 2016 und 2017. Bedingt durch die Änderung der Gewerbeabfallverordnung zum 01.08.2017 wird nur noch der Transport durch die Fa. Weinreich ausgeführt. Die Verwertung erfolgt seit 01.08.2017 über den Verwerter direkt.",
+          "Transport und Verwertung von Biomüll jährliche Gesamtsumme: ca. € 58.000,--",
+          "Spedition Weinreich GmbH & Co.KG, Rothenburg ob der Tauber",
+          "Die Auftragserteilung für den Transport und die Verwertung von Biomüll erfolgte für die Jahre 2016 und 2017.",
+          "Transport von Hausmüll jährliche Gesamtsumme: ca. € 14.000,--",
+          "(Hier fallen noch zusätzlich jährliche Kosten i.H.v. ca. € 200.000,-- für die thermische Verwertung im Müllheizkraftwerk in Würzburg an.)",
+          "Spedition Weinreich GmbH & Co.KG, Rothenburg ob der Tauber",
+          "Die Auftragserteilung für den Transport von Hausmüll erfolgte für die Jahre 2016 und 2017.",
+          "Entsorgung von Straßenkehricht jährliche Gesamtsumme: ca. € 5.400,--",
+          "Fa. Huprich & Sohn GmbH & Co.KG, 91620 Ohrenbach",
+          "Die Auftragserteilung für den Transport und die Entsorgung von Straßenkehricht erfolgte ohne zeitliche Befristung.",
+          "Verwertung von Grüngut und Friedhofsabfall jährliche Gesamtsumme: ca. € 40.000,--",
+          "(Hier fallen noch zusätzlich jährliche Transportkosten i.H.v. ca. € 20.000,-- an.)",
+          "T + E Humuswerk GmbH, Bechhofen",
+          "Die Auftragserteilung für die Verwertung von Grüngut und Friedhofsabfall erfolgte für die Jahre 2016 und 2017.",
+          "Führung Wertstoffhof und zur Ausführung der Tätigkeit als Übergabestelle gemäß ElektroG jährliche Gesamtsumme: ca. € 190.400,--",
+          "(Diese Gesamtsumme teilt sich auf: Betrieb Wertstoffhof ca. € 21.600,-- Verbrennung Sperrmüll ca. € 120.000,-- Entsorgung Fa. GBS ca. € 5.000,-- Entsorgung Wertstoffhof ca. € 43.800,--",
+          "Spedition Weinreich GmbH & Co. KG, Rothenburg ob der Tauber",
+          "Die Auftragserteilung zur Führung des Wertstoffhofes und zur Ausführung der Tätigkeit als Übergabestelle gemäß ElektroG mit den allen dazugehörigen Rechten und Pflichten erfolgte für die Jahre 2016, 2017 und 2018.",
+          "Entwässerung und Entsorgung von Klärschlamm jährliche Gesamtsumme: ca. € 140.000,--",
+          "Fa. SüdWasser GmbH, Erlangen",
+          "Die Auftragserteilung für die Entwässerung und Entsorgung von Klärschlamm erfolgte für das Jahr 2017.",
+          "Die Einholung von Angeboten für die Auftragserteilung für das Jahr 2018 wird von der Kläranlage veranlasst.",
+          "Entsorgung Sandfang-, Sieb- und Rechenrückstände und Abfälle aus der Kanalreinigung jährliche Gesamtsummer: ca. € 5.100,--",
+          "BSR Bodensanierung Recycling GmbH, Ingolstadt",
+          "Die Auftragserteilung für die Entsorgung von Sandfang-, Sieb- und Rechenrückstände und der Abfälle aus der Kanalreinigung erfolgte für das Jahr 2017.",
+          "Die Fortsetzung des Vertragsverhältnisses nach Ablauf der vereinbarten Vertragszeit erfolgt, sofern keiner der Vertragspartner die Kündigung zum Ablauf der Vertragszeit erklärt hat. Die Kündigung ist in diesem Fall drei Monate vor Ablauf der Vertragszeit auszusprechen.",
+          "Die Einholung von Angeboten für die Auftragserteilung für das Jahr 2018 wird von der Kläranlage veranlasst.",
+          "Bei den betroffenen Firmen (Weinreich und T + E Humuswerk) wurde bereits, vorbehaltlich der Zustimmung des Stadtrates, angefragt, ob damit Einverständnis besteht, die bestehenden Verträge bis zum 31.12.2018 zu verlängern. Von beiden Firmen liegt die Zustimmung vor."
+        ],
+        "costs": [
+          "Siehe Sachverhalt. Mittel in entsprechender Höhe sind im Haushalt 2018 eingeplant."
+        ],
+        "decision": [
+          "Die Firma Weinreich GmbH & Co.KG, Rothenburg ob der Tauber, erhält den Auftrag, wie bereits in den Jahren 2016 und 2017, für den Transport von Gewerbemüll, für den Transport und die Verwertung von Biomüll und für den Transport von Hausmüll weiterhin für das Jahr 2018. Die Firma T + E Humuswerk GmbH, Bechhofen, erhält den Auftrag, wie bereits in den Jahren 2016 und 2017, für die Verwertung von Grüngut und Friedhofsabfall weiterhin für das Jahr 2018."
+        ]
+      }
+    },
+    {
+      "number": "13",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "14",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

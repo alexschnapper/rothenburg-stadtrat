@@ -1,0 +1,281 @@
+{
+  "meeting": {
+    "committee": "bau",
+    "date": "2017-04-03",
+    "time": "18:30",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2017-03-28",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 13.03.2017",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Bauausschuss mit Baubeirat",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2.1",
+      "title": "Klingenschütt 3,Wohnhausumbau und Anbau",
+      "reference": "VL-40/2017 2. Ergänzung",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Vorhaben:",
+          "Das Anwesen Klingenschütt 3 soll saniert werden. An das Gebäude soll an der Westseite ein erdgeschossiger Anbau angegliedert werden. Auf dem Anbau entsteht ein Freisitz.",
+          "Der Anbau ist nach Angabe des Bauherrn notwendig, um eine Wärmepumpe unterzubringen. Eine Versorgung des Anwesens mit Erdgas ist aufgrund der neuen Zuleitung von ca. 80 m sehr teuer.",
+          "Bauplanungsrecht:",
+          "Nach den Festsetzungen des Bebauungsplans Nr. XII B - Äußere Altstadt – ist die vorgesehene Wohnnutzung allgemein zulässig.",
+          "Bauordnungsrecht:",
+          "Herr Stadtheimatpfleger Dr. Bedal spricht sich gegen das Vorhaben aus. Denkbar wäre ein kleiner Anbau mit einem Pultdach. Somit wäre der vorgesehene Freisitz nicht mehr möglich.",
+          "Die Stellungnahme des Bayer. Landesamt für Denkmalpflege liegt vor. Demnach ist der Anbau für die Wärmepumpe in seinem Abmessungen hin zu minimieren. Die Nutzung des Anbaus als Dachterrasse macht diesen Baukörper zu einem Fremdkörper im Altstadtbereich. Die Genehmigung einer neuen Dachterrasse an so prominenter Stelle würde einen schwerwiegenden Präzedenzfall für ähnlich gelagerte zukünftige Fälle darstellen.",
+          "Seitens des Stadtbauamtes könnte ein Anbau erfolgen, jedoch wäre dieser um ca. die Hälfte zu reduzieren. Dem vorgesehenen Freisitz sollte in der beabsichtigten Größe zugestimmt werden, da dies ein Ausgleich für die sehr beengten und beschränkten Wohnverhältnisse darstellen würde.",
+          "Balkone sind sogar grundsätzlich gewünscht und werden gemäß dem Sanierungsergänzungsprogramm bezuschusst.",
+          "Die Verwaltung ist nach wie vor der Meinung, dass der Freisitz der Steigerung der Wohnqualität dient. Die Sanierung des kleinen Gebäudes an der Stadtmauer und die geplante Nutzung als Einfamilienwohnhaus sollte aus Sicht des Stadtbauamtes unbedingt gefördert und unterstützt werden. Der Bau eines kleinen Freisitzes aus Holz stellt keinesfalls eine optische Verschlechterung, sondern eher eine Aufwertung des Objektes dar.",
+          "Aus Sicht der Verwaltung wird hier kein Präzedenzfall geschaffen, da es sich bei dem an die Stadtmauer angebauten Gebäude mit der geringen Breite von 3,00 m um einen Sonderfall handelt. Es gibt in der Altstadt wenig vergleichbare Fälle, in denen ein Gebäude so eingeschränkt ist und keine Erweiterung auf dem eigenen Grundstück erfahren kann."
+        ],
+        "costs": [],
+        "decision": [
+          "Das gemeindliche Einvernehmen zur Errichtung eines Anbaus sowie zum Umbau des Wohnhauses wird erteilt.",
+          "Die genaue Größe des Anbaus ist mit dem Stadtbauamt festzulegen."
+        ]
+      }
+    },
+    {
+      "number": "2.2",
+      "title": "Sanierung der Wege und Natursteinmauern um die Altstadt (zunächst \"Riviera\"), Festlegung der Belagsart",
+      "reference": "VL-111/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Technik",
+        "background": [
+          "Nach der in Augenscheinnahme durch den Behindertenbeauftragten vom Landkreis Ansbach, Herrn Seitz, das Landesamt für Denkmalpflege, Herrn Lange, und den Vorsitzenden des Seniorenbeirats, Herrn Dr. Kerscher, wurde einstimmig vorgeschlagen, eine Asphaltdecke als Belag für die Wege um die Altstadt aufzubringen. Aus Gründen der besseren Begehbarkeit, der einfacheren Bauausführung und Reinhaltung und nicht zuletzt auch aus Kostengründen wird dieser Vorschlag vom Stadtbauamt, Abteilung Tiefbau, ebenfalls favorisiert.",
+          "Im Bereich der Privatgrundstücke Nähe Burggarten sind die Natursteinmauern bergseitig einsturzgefährdet. Hier sind jedoch die Eigentumsverhältnisse durch eine Vermessung zu klären, was evtl. einige Zeit in Anspruch nehmen kann. Der Weg kann jedoch, um spätere Schäden zu vermeiden, erst nach Instandsetzung der Mauern saniert werden. Derzeit ist daher nur die Sanierung des ca. 180 m langen Teilstücks zwischen dem Kalkturm und der Kobolzeller Steige möglich.",
+          "Zur Beleuchtung des Fußwegs wird der Einbau von Leitsteinen am Wegrand, ca. alle 10 Meter, vorgeschlagen. Diese Beleuchtungsart ist kostengünstiger und vor Vandalismus geschützt."
+        ],
+        "costs": [
+          "Die erforderlichen Mittel in Höhe von ca. 72.475,-- € für den 1. Bauabschnitt (Kostenschätzung laut Ingenieurbüro Hübner, Nürnberg) stehen bei der HhSt. 1.6316.9511 zur Verfügung."
+        ],
+        "decision": [
+          "Der Belag der Wege um die Altstadt wird in Asphaltbauweise im Hocheinbau hergestellt. Als Beleuchtung kommen Leitsteine am Wegrand zum Einsatz. Zunächst wird der Abschnitt zwischen Kalkturm und Kobolzeller Steige mit etwa 180 m Länge ausgeführt."
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "title": "Bauausschuss",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "3.1",
+      "title": "Nördlinger Straße 20, Dachsanierung und Brandschutzmaßnahmen",
+      "reference": "VL-104/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Vorhaben:",
+          "Die Stadtwerke Rothenburg o. d. T. GmbH planen eine Dachsanierung und Brandschutzmaßnahmen am bestehenden Hallenbad.",
+          "Bauplanungsrechtliche Zulässigkeit:",
+          "Das Vorhaben befindet sich im planungsrechtlichen Außenbereich und ist als sonstiges Vorhaben nach § 35 Abs. 2 BauGB zulässig, sofern öffentliche Belange nicht beeinträchtigt werden und die Erschließung gesichert ist. Durch die beantragten Maßnahmen wird das Hallenbad – bis auf das neu entstehende Fluchttreppenhaus – lediglich im Bestand geändert, sodass man davon ausgehen kann, das öffentliche Belange nicht beeinträchtigt werden. Die Erschließung ist im Bestand gesichert.",
+          "Bauordnungsrecht:",
+          "Der notwendige Brandschutznachweis wird durch einen Sachverständigen geprüft. Es sind daher lediglich die baulichen Maßnahmen mit dem Stadtbauamt abzustimmen. Es müssen keine zusätzlichen Stellplätze nachgewiesen werden, da durch die beantragte Maßnahme kein Stellplatzmehrbedarf entsteht.",
+          "Gestaltung Fluchttreppenhaus:",
+          "Als Ausfluss aus dem Brandschutzkonzept wird ein Fluchttreppenhaus im Eingangsbereich des bestehenden Hallenbades errichtet. Hinsichtlich der Gestaltung sollte das Fluchttreppenhaus an den - mit einer Glasfront - bestehenden Eingangsbereich angepasst werden."
+        ],
+        "costs": [],
+        "decision": [
+          "Das gemeindliche Einvernehmen wird mit der Maßgabe erteilt, dass die Gestaltung des Fluchttreppenhauses mit dem Stadtbauamt abgestimmt wird."
+        ]
+      }
+    },
+    {
+      "number": "3.2",
+      "title": "Funkstattweg 2, Wohnhausneubau, Antrag auf Befreiung",
+      "reference": "VL-95/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Vorhaben:",
+          "Das Grundstück soll mit einem Einfamilienwohnhaus mit Doppelgarage bebaut werden.",
+          "Bauplanungsrecht:",
+          "Das vorgesehene Zwerchhaus überschreitet nach Norden geringfügig die Baugrenze und weist eine Breite von 4,00 m auf. Hier sieht der Bebauungsplan eine maximale Breite von 3,00 m fest. Vereinzelt wurden bereits Befreiungen von dieser Festsetzung erteilt, wenn dies städtebaulich vertretbar erschien. Hilfsweise ist auf die Festsetzung für Dachgauben im Bebauungsplan Rückgriff zu nehmen. Hier sind Dachgauben nur mit einem Mindestabstand von 2,50 m zum Giebel und einer Länge von 1/3 der Trauflänge zulässig.",
+          "Übertragen auf das Zwerchhaus würde dies bedeuten, dass die Breite des Zwerchhauses sich dieser Drittelregelung unterordnen würde. Damit wäre eine Befreiung auf 4,00 m Breite möglich.",
+          "Die Dachneigung der Garage soll abweichend von der Dachneigung des Haupthauses von 48 ° auf 38 ° reduziert werden. Dies ist so möglich und auch städtebaulich gewollt.",
+          "Bauordnungsrecht:",
+          "Bauordnungsrechtliche Gesichtspunkte werden im vereinfachten Genehmigungsverfahren nicht geprüft."
+        ],
+        "costs": [],
+        "decision": [
+          "Das gemeindliche Einvernehmen zur Errichtung eines Wohnhauses mit Doppelgarage wird mit den notwendigen drei Befreiungen von den Festsetzungen des Bebauungsplans XIII – Tektur 5 erteilt."
+        ]
+      }
+    },
+    {
+      "number": "3.3",
+      "title": "Herrnwinden 10, Neubau von drei Getreidelagersilos",
+      "reference": "VL-73/2017 1. Ergänzung",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Bauvorhaben:",
+          "An der Ostseite des landwirtschaftlichen Gebäudes sollen drei Getreidesilos aus verzinkten Stahlblech mit einer Höhe von 16,17 m errichtet werden. Das Vorhaben dient einem landwirtschaftlichen Betrieb.",
+          "In der Sitzung des Bauausschusses am 13.03.2017 wurde das gemeindliche Einvernehmen zu dem Vorhaben erteilt, mit der Maßgabe, dass die farbliche Gestaltung der Silos mit dem Stadtbauamt abzustimmen sind und eine Begrünung geprüft wird.",
+          "Der Antragsteller erklärte, dass eine andere farbliche Gestaltung der Silos den Anschaffungs- und Herstellungspreis um 25 % erhöhen würde. Diese Mehrkosten sind von seinem landwirtschaftlichen Betrieb nicht zu zahlen, sodass die Baumaßnahme nicht durchgeführt werden könnte. Eine andere Positionierung der Silos ist aus betrieblichen Gründen ebenfalls nicht möglich. Der Antragsteller ist bereit schnellwachsende Pflanzen um die Silos zu pflanzen. Lediglich bei der Entnahmeschnecke wird eine Zufahrt benötigt. Der Antragsteller hat die möglichen Standorte auf dem anliegenden Lageplan eingezeichnet."
+        ],
+        "costs": [],
+        "decision": [
+          "Abweichend vom in der Sitzung am 13.03.2017 erteilten gemeindlichen Einvernehmen besteht mit der Ausführung in verzinktem Stahlblech Einverständnis, mit der Maßgabe, dass entsprechend dem eingereichten Lageplan schnellwachsende Pflanzen zur Eingrünung gepflanzt werden."
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Vergaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "4.1",
+      "title": "Verwaltungsgebäude Grüner Markt 1, Rothenburg ob der Tauber; Energetische Sanierung Dach, Fassade, teilweise Beleuchtung und Fenstererneuerung - Putz- und Malerarbeiten innen",
+      "reference": "VL-114/2017 1. Ergänzung",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "1. Verfahren:",
+          "Die Arbeiten wurden auf der Grundlage der Vergabe- und Vertragsordnung für Bauleistungen (VOB) beschränkt ausgeschrieben.",
+          "2. Anzahl Bieter:",
+          "Von den vom Stadtbauamt zur Angebotsabgabe aufgeforderten Firmen beteiligten sich an der Submission vier Bieter.",
+          "3. Vergabevorschlag Architekturbüro:",
+          "Das Architekturbüro Ammon & Vogt, Creglingen, schlägt nach Wertung und Prüfung der eingereichten Angebote vor, der Fa. Karl Schmidt GmbH, Adelshofen, den Auftrag auf der Grundlage des Angebotes vom 17.03.2017 zu erteilen.",
+          "4. Vergabevorschlag Stadtbauamt:",
+          "Nach Prüfung aller Kriterien schließt sich das Stadtbauamt dem Vergabevorschlag des Architekturbüros an."
+        ],
+        "costs": [
+          "Mittel stehen im Rahmen der Gesamtbaumaßnahme zur Verfügung.",
+          "Kostenschätzung: EUR 38.675,00; Auftragssumme: EUR 46.039,91; Mehrkosten: 7.364,91"
+        ],
+        "decision": [
+          "Der Auftrag für die Putz- und Malerarbeiten innen bei der energetischen Sanierung des Verwaltungsgebäudes Grüner Markt 1, Rothenburg ob der Tauber, wird der Fa. Karl Schmidt GmbH, Adelshofen, erteilt. Auftragsgrundlage ist das Angebot vom 17.03.2017; die Auftragssumme beträgt EUR 46.039,91"
+        ]
+      }
+    },
+    {
+      "number": "4.2",
+      "title": "Hosp. Gebäude Spitalgasse 48, Rothenburg ob der Tauber; Umbau zum Schülerwohnheim - Zimmererarbeiten Dachstuhl, Nachtrag 8",
+      "reference": "VL-103/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Technik",
+        "background": [
+          "Die Fa. Lederer Zimmerei GmbH, Flachslanden, erhielt am 03.08.2015 den Auftrag über o.g. Arbeiten mit einer Auftragssumme von EUR 149.173,82. Die Nachträge 1 bis 7 wurden bereits genehmigt in Höhe von EUR 54.861,12. Mit dem Bayer. Landesamt für Denkmalpflege wurde festgelegt, dass die großen Risse an den Sichtfachwerkwänden im 2. OG geschlossen und ausgespänt werden sollen. Außerdem wurde nach dem Rückbau der Boden-Schutzabdeckungen im 1. OG festgelegt, im welchem Umfang die historischen Holzdielenböden saniert werden müssen. Hier ist der Aufwand größer als erwartet.",
+          "Das Nachtragsangebot der Fa. Lederer vom 10.02.2017 über v.g. Arbeiten beläuft sich auf EUR 15.174,11. Es wurde vom beauftragten Architekturbüro fachlich und rechnerisch geprüft. Das Stadtbauamt schließt sich nach Prüfung aller Kriterien dem Vorschlag des Architekturbüros über die Vergabe des Nachtrages an die Fa. Lederer an."
+        ],
+        "costs": [
+          "Mittel stehen im Rahmen der Gesamtbaumaßnahme zur Verfügung. Die Gesamtkostenprognose erhöht sich durch v.g. Nachtrag nicht."
+        ],
+        "decision": [
+          "Der Nachtragsauftrag Zimmererarbeiten für Risse schließen an Sichtfachwerkwänden im 2. OG und Sanierung der historischen Holzdielenböden im 1. OG beim Umbau des hosp. Gebäudes Spitalgasse 48 zum Schülerwohnheim wird der Fa. Lederer GmbH, Flachslanden, erteilt. Auftragsgrundlage ist das Angebot vom 10.02.2017; die Auftragssumme beträgt EUR 15.174,11."
+        ]
+      }
+    },
+    {
+      "number": "4.3",
+      "title": "Generalsanierung und Erweiterung der Luitpold-Grundschule Rothenburg o.d.T., Topplerschulhaus, Topplerweg 15, Rothenburg ob der Tauber - Trockenbauarbeiten Altbau, Nachtrag 3",
+      "reference": "VL-105/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Technik",
+        "background": [
+          "Die Fa. ATB GmbH & Co. KG Benedikt, Stettfeld, erhielt am 01.12.2015 den Auftrag für die Trockenbauarbeiten Altbau bei o.g. Baumaßnahme mit einer Auftragssumme von EUR 136.542,56. Die Nachträge 1 und 2 wurden bereits genehmigt Höhe von EUR 23.050,31. Nun liegt ein weiteres Nachtragsangebot (Nr. 3) vom 15.03.2017 für u.a. Massenmehrungen bei Akustikdecken, Einbau einer anderen Dampfbremsfolie und zusätzlichen Arbeiten auf Grund von Brandschutzforderungen in Höhe von EUR 54.490,10 vor.",
+          "Der Nachtrag wurde vom beauftragten Architekturbüro fachlich und rechnerisch geprüft. Das Stadtbauamt schließt sich nach Prüfung aller Kriterien dem Vorschlag des Architekturbüros über die Genehmigung des Nachtrages an."
+        ],
+        "costs": [
+          "Mittel stehen im Rahmen der Gesamtbaumaßnahme zur Verfügung."
+        ],
+        "decision": [
+          "Der Nachtrag Nr. 3 für Trockenbauarbeiten Altbau bei der Generalsanierung und Erweiterung der Luitpold-Grundschule Rothenburg o.d.T., Topplerschulhaus, Topplerweg 15, der Fa. ATB GmbH & Co. Benedikt, Stettfeld, in Höhe von EUR 54.490,10 wird auf der Grundlage des Angebotes vom 15.03.2017 genehmigt."
+        ]
+      }
+    },
+    {
+      "number": "4.4",
+      "title": "Generalsanierung und Erweiterung der Luitpold-Grundschule Rothenburg o.d.T., Topplerschulhaus, Topplerweg 15, Rothenburg ob der Tauber - Außenputz Altbau - Nachtrag 4",
+      "reference": "VL-108/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Technik",
+        "background": [
+          "Die Fa. Geschwister Ebert GmbH, Rothenburg ob der Tauber erhielt am 19.02.2016 den Auftrag über o.g. Bauleistung mit einer Auftragssumme von EUR 47.312,62. Die Nachträge 1 bis 3 sind bereits genehmigt in Höhe von EUR 34.287,85. Nun liegt ein weiteres Nachtragsangebot (Nr. 4) über Mehrungen für im Leistungsverzeichnis zu knapp geschätzte Massen, Einputzarbeiten und Reinigen und Verfestigen der Sichtbeton- und Sichtmauerwerke im Gebäudeinnern über EUR 6.087,21 vor.",
+          "Der Nachtrag wurde vom beauftragten Architekturbüro fachlich und rechnerisch geprüft. Das Stadtbauamt schließt sich nach Prüfung aller Kriterien dem Vorschlag des Architekturbüros über die Genehmigung des Nachtrages an."
+        ],
+        "costs": [
+          "Mittel stehen im Rahmen der Gesamtbaumaßnahme zur Verfügung."
+        ],
+        "decision": [
+          "Der Nachtrag Nr. 4 für Außenputz Altbau bei der Generalsanierung und Erweiterung der Luitpold-Grundschule Rothenburg o.d.T., Topplerschulhaus, Topplerweg 15, der Fa. Geschwister Ebert GmbH, Rothenburg ob der Tauber, in Höhe von EUR 6.087,21 wird auf der Grundlage des Angebotes vom 01.02.2017 genehmigt."
+        ]
+      }
+    },
+    {
+      "number": "4.5",
+      "title": "Generalsanierung und Erweiterung der Luitpold-Grundschule Rothenburg o.d.T., Topplerschulhaus, Topplerweg 15, Rothenburg ob der Tauber - Elektrotechnik, Nachtrag 28",
+      "reference": "VL-113/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Technik",
+        "background": [
+          "Die Fa. Hornung Elektrotechnik GmbH, Rothenburg ob der Tauber, erhielt am 30.06.2014 den Auftrag über o.g. Arbeiten mit einer Auftragssumme von EUR 562.352,17. Nachträge (u.a. neuer Hauptverteiler, Leitungsverlegung für Whiteboards, Brandschutzabschottungen und -schalter, Sonnenschutzsteuerung, Mehrmengen Leitung für Jalousien und Verdunklung, Leitungs- und Leuchtentypänderungen) sind bereits genehmigt in Höhe von EUR 71.786,27 Das vorliegende Nachtragsangebot Nr. 28 über EUR 9.317,14 enthält u.a. eine zusätzliche Brandmelde-Unterzentrale und weitere Rauchmelder.",
+          "Der Nachtrag wurde vom beauftragten Planungsbüro für Gebäude- und Elektrotechnik GmbH, Alfred Fetzer, Rot am See, fachlich und rechnerisch geprüft. Das Stadtbauamt schließt sich nach Prüfung aller Kriterien dem Vorschlag des Planungsbüros über die Ausführung des Nachtrages an."
+        ],
+        "costs": [
+          "Mittel stehen im Rahmen der Gesamtbaumaßnahme zur Verfügung."
+        ],
+        "decision": [
+          "Der Auftrag für den Nachtrag Nr. 28 über zusätzliche Elektroarbeiten bei der Generalsanierung und Erweiterung der Luitpold-Grundschule Rothenburg o.d.T., Topplerschulhaus, Topplerweg 15 wird der Fa. Hornung Elektrotechnik GmbH, Rothenburg ob der Tauber, erteilt. Auftragsgrundlage ist das Nachtragsangebot vom 15.03.2017 mit einer Auftragssumme in Höhe von EUR 9.317,14."
+        ]
+      }
+    },
+    {
+      "number": "4.6",
+      "title": "Neubau einer Mehrzweckhalle, Friedrich-Hörner-Weg 11, Rothenburg ob der Tauber – Tischlerarbeiten - Einrichtung, Nachtrag 2",
+      "reference": "VL-106/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Technik",
+        "background": [
+          "Die Fa. Kram, Burgebrach, erhielt am 21.03.2016 den Auftrag für o.g. Arbeiten mit einer Auftragssumme von EUR 40.554,01. Der Nachtrag 1 wurde bereits genehmigt EUR 19.742,70. Am 04.01. und 17.01.2017 wurden von dieser Firma zwei Nachtragsangebote, zusammengefasst im Auftrags-Leistungsverzeichnis als Nachtrag 2, über EUR 9.691,36 vorgelegt. Sie beinhalten zusätzliche Bohrungen, Abschlussblenden, Vorrichten von Schranktüren auf elektrische Profilzylinder, verstärkte Ständer für Bänke, Abdichten von Anschlussfugen, Änderung der Schwerlastkonsolen etc.. Die Nachträge wurden von beauftragten Architekturbüro fachlich und rechnerisch geprüft. Das Stadtbauamt schließt sich nach Prüfung aller Kriterien dem Vorschlag des Architekturbüros über die Genehmigung der Nachträge an."
+        ],
+        "costs": [
+          "Mittel stehen im Rahmen der Gesamtbaumaßnahme zur Verfügung."
+        ],
+        "decision": [
+          "Der Nachtrag Nr. 2 für Tischlerarbeiten – Einrichtung beim Neubau der Mehrzweckhalle, Friedrich-Hörner-Weg 11, der Fa. Kram Möbelwerkstätte e.K., Burgebrach, in Höhe von EUR 9.691,36 wird auf der Grundlage der Angebote vom 04.01.2017 und 17.01.2017 und dem Nachtrags-Auftragsleistungsverzeichnis vom 09.02.2017 genehmigt."
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "6",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

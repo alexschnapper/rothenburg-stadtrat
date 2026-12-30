@@ -1,0 +1,209 @@
+{
+  "meeting": {
+    "committee": "bau",
+    "date": "2017-06-19",
+    "time": "18:30",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2017-06-13",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 08.05.2017",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Bauausschuss mit Baubeirat",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2.1",
+      "title": "Hirtengasse 8, Errichtung eines Nebengebäudes",
+      "reference": "VL-185/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Vorhaben:",
+          "Im südlichen Grundstücksteil soll ein Nebengebäude entstehen, welches als Gästezimmer genutzt werden soll.",
+          "Bauplanungsrecht:",
+          "Das Vorhaben liegt im Geltungsbereich des Bebauungsplans Nr. XII B - Äußere Altstadt -. Hier sind Wohngebäude allgemein zulässig. Eine Bereitstellung des Nebengebäudes für Beherbergungszwecke – Ferienwohnung oder dgl. ist aber nicht zulässig. Dies wäre in einer Baugenehmigung entsprechend zu beauflagen.",
+          "Bauordnungsrecht:",
+          "Bauordnungsrechtliche Gesichtspunkte werden im vereinfachten Genehmigungsverfahren nicht geprüft."
+        ],
+        "costs": [],
+        "decision": [
+          "Das gemeindliche Einvernehmen zur Errichtung eines Nebengebäudes wird mit der Auflage erteilt, dass keine gewerbliche Nutzung des Nebengebäudes, z.B. Bereitstellung als Ferienwohnung oder Beherbergungsbetrieb erfolgen darf."
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "title": "Bauausschuss",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "3.1",
+      "title": "Funkstattweg 9, Antrag auf Befreiung",
+      "reference": "VL-184/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Vorhaben:",
+          "Das Grundstück soll mit einem Einfamilienwohnhaus mit Garage und Carport bebaut werden.",
+          "Bauplanungsrecht:",
+          "Nach den Festsetzungen des Bebauungsplans XIII – Tektur 5 sind Zwerchgiebel bis zu einer Breite von 3 m zulässig.",
+          "Der vorgesehene Zwerchgiebel weist eine Breite von 4,00 m auf. Bis zu einer Überschreitung um 0,50 m könnte das Stadtbauamt die Befreiung erteilen.",
+          "Aus städtebaulicher Sicht kann der Befreiung bei der vorgesehenen Länge des Gebäudes zugestimmt werden.",
+          "Bauordnungsrecht:",
+          "Bauordnungsrechtliche Gesichtspunkte werden im vereinfachten Baugenehmigungsverfahren nicht geprüft."
+        ],
+        "costs": [],
+        "decision": [
+          "Das gemeindliche Einvernehmen zur beantragten Befreiung wird erteilt."
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Vergaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "4.1",
+      "title": "Verwaltungsgebäude Grüner Markt 1, Rothenburg ob der Tauber, Energetische Sanierung Dach, Fassade, teilweise Beleuchtung und Fenstererneuerung - Natursteinarbeiten, Nachträge 2 und 3",
+      "reference": "VL-188/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Technik",
+        "background": [
+          "Die Fa. Herzig GmbH, Rot am See, erhielt am 16.03.2017 den Auftrag über o.g. Arbeiten mit einer Auftragssumme von EUR 49.598,32 ./. 7 % Nachlass o.B. ergibt EUR 46.126,44",
+          "Der erste Nachtrag in Höhe von EUR 13.972,39 für die Reinigung der Natursteingewände (ursprünglich im Gewerk Putz-",
+          "Malerarbeiten enthalten) wurde bereits genehmigt.",
+          "Von der Fa. Herzig wurde am 10.05.2017 das Nachtragsangebot Nr. 2 EUR 4.995,05 für das abschnittsweise Einhausen des Gerüstes und zusätzlichen Abklebe-/ Abdichtungsarbeiten auf den Fensterinnenseiten auf Grund der mit der Reinigung der Natursteinbauteile verbundenen Staubentwicklung vorgelegt.",
+          "Ein weiteres Nachtragsangebot (Nr. 3) vom 15.05.2017 in Höhe von EUR 18.788,63 beinhaltet Massenmehrungen bei den Positionen Ausbau von Fremdkörpern und defekte Altantragungen. Damit Mehrungen bei Steinergänzungen und Neuteilen. Zum Zeitpunkt der Erstellung des Leistungsverzeichnisses (LV) war die Fassade nicht zugänglich und sämtliche Natursteinbauteile mit einem mehrschichtigen Anstrich versehen. Eine exakte Erfassung des Ist-Zustandes war nicht möglich. Nach dem Partikelstrahlen zeigte sich ein schlechterer Allgemeinzustand als angenommen, Mehrung an schadhaften Altantragungen und Schadstellen an den Gewändebauteilen, an verschiedenen Fensterbänken würden Reparaturmaßnahmen keine langfristige Lösung darstellen.",
+          "Die Nachtragsangebote wurden vom beauftragten Architekturbüro Ammon & Vogt, Creglingen, wirtschaftlich, fachtechnisch und rechnerisch geprüft; die Preise sind angemessen. Das Stadtbauamt schließt sich nach Prüfung aller Kriterien dem Vorschlag des Architekturbüros über die Vergabe der Nachträge an."
+        ],
+        "costs": [
+          "Mittel stehen im Rahmen der Gesamtbaumaßnahme zur Verfügung.",
+          "Die Nachträge sind in der aktuellen Kostenkontrolle/Kostenfortschreibung bereits berücksichtigt. Die Gesamtkostenprognose ändert, bzw. erhöht sich dadurch nicht."
+        ],
+        "decision": [
+          "Der Nachtrag Nr. 2 in Höhe von EUR 4.995,05 der Fa. Herzig GmbH, Rot am See, für das abschnittsweise Einhausen des Gerüstes bei der Reinigung der Natursteinbauteile des Verwaltungsgebäudes Grüner Markt 1 wird auf der Grundlage des Angebotes vom 10.05.2017 genehmigt.",
+          "Der Nachtragsauftrag Nr. 3 über Massenmehrungen bei den zu erneuernden Gewänden und Fensterbänken am Verwaltungsgebäude Grüner Markt 1 wird der Fa. Herzig GmbH, Rot am See, erteilt. Auftragsgrundlage ist das Nachtragsangebot Nr. 3 vom 15.05.2017; die Auftragssumme beträgt EUR 18.788,63 (nach Gegenrechnung der entfallenden LV-Positionen)."
+        ]
+      }
+    },
+    {
+      "number": "4.2",
+      "title": "Hosp. Gebäude Spitalgasse 48, Rothenburg ob der Tauber; Umbau zum Schülerwohnheim - Elektroarbeiten, Nachträge 4 bis 19",
+      "reference": "VL-158/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Technik",
+        "background": [
+          "Die Fa. Hornung Elektrotechnik GmbH, Rothenburg ob der Tauber, erhielt am 06.04.2016 den Auftrag über o.g. Arbeiten mit einer Auftragssumme von EUR 339.784,40.",
+          "Der erste Nachtrag ist entfallen, da die Unterlagen vom Brandschutzsachverständigen geliefert wurden.",
+          "Der 2. und 3. Nachtrag für zwei Brandschutz-Vorsatztüren und Anpassung der Verteiler wurde bereits genehmigt in Höhe von EUR 14.760,00.",
+          "Die Fa. Hornung hat am 23.02., 13.03., 07.04., 18.04., 19.04., 18.05. und 19.05.2017 die Nachtragsangebote Nr. 4 bis 19 über zusammen EUR 55.231,33 vorgelegt (nach Gegenrechnung der entfallenden LV-Positionen).",
+          "Die Nachträge beinhalten u.a. zusätzliche Patchfelder für W-Lan (nach Messungen im umgebauten Zustand), geänderte Kabelquerschnitte, geänderte Leitungsverlegungswege, Ergänzungen des Beleuchtungskonzeptes (abgestimmt auf die Raum- und Deckenstrukturen), erweiterte Sicherheitsbeleuchtung, Mehrung bei den Warntongebern (auf Grund teilweise vorhandener, massiver, schallabsorbierender Bestandswände), Bewegungsmelder der Beleuchtung für die Bad-Bettboxen wegen Stolperkanten auf Grund baulicher Vorgaben, Ausleuchtung aller DG-Ebenen für Wartungszwecke sowie geänderte und erweiterte Brandschutzabschottungen.",
+          "Die Nachtragsangebote wurden vom beauftragten Planungsbüro Fetzer, Rot am See, wirtschaftlich, fachtechnisch und rechnerisch geprüft; die Preise sind angemessen. Das Stadtbauamt schließt sich nach Prüfung aller Kriterien dem Vorschlag des Planungsbüros über die Vergabe der Nachträge an."
+        ],
+        "costs": [
+          "Mittel stehen im Rahmen der Gesamtbaumaßnahme zur Verfügung.",
+          "Die Nachträge sind in der aktuellen Kostenkontrolle / Kostenfortschreibung bereits berücksichtigt. Die Gesamtkostenprognose ändert, bzw. erhöht sich dadurch nicht."
+        ],
+        "decision": [
+          "Die Nachträge Nr. 4 bis 19 für Elektroarbeiten beim Umbau des hosp. Gebäudes Spitalgasse 48, zum Schülerwohnheim werden auf der Grundlage der Angebote vom 23.02.2017, 13.03.2017, 07.04.2017, 18.04.2017, 19.04.2017, 18.05.2017 und 19.05.2017 genehmigt. Die Auftragssumme beträgt nach Gegenrechnung der entfallenden Positionen des Leistungsverzeichnisses EUR 55.231,33."
+        ]
+      }
+    },
+    {
+      "number": "4.3",
+      "title": "Generalsanierung und Erweiterung der Luitpold-Grundschule Rothenburg o.d.T., Topplerschulhaus, Topplerweg 15, Rothenburg ob der Tauber; Rohbauarbeiten - Abbrucharbeiten, Nachtrag 11",
+      "reference": "VL-189/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Technik",
+        "background": [
+          "Die Fa. Stein GmbH, Neusitz, erhielt am 05.08.2015 den Auftrag über o.g. Bauleistung mit einer Auftragssumme von EUR 371.737,32. Die Nachtragsangebote Nr. 1 bis 10 EUR 36.845,94 wurden bereits genehmigt.",
+          "Das vorliegende Nachtragsangebot Nr. 11 vom 04.04.2017 der Fa. Stein",
+          "GmbH beläuft sich auf EUR 3.082,70 und enthält u.a. den Pflasterbelag für die Bodenplatte des Eingangs vom Topplerweg und den Ausbau von Parkettböden im Flur 2. OG und einem weiteren Raum. Diese Arbeiten waren im Leistungsverzeichnis nicht enthalten.",
+          "Es wurde vom beauftragten Architekturbüro wirtschaftlich, fachlich und rechnerisch geprüft, die Preise sind angemessen.",
+          "Das Stadtbauamt schließt sich nach Prüfung aller Kriterien dem Vorschlag des Architekturbüros über die Vergabe des Nachtrages an."
+        ],
+        "costs": [
+          "Mittel stehen im Rahmen der Gesamtbaumaßnahme zur Verfügung."
+        ],
+        "decision": [
+          "Der Nachtrag 11 für u.a. den Belag der Bodenplatte des Eingangs Topplerweg und den Ausbau von Parkettböden im Rahmen der Generalsanierung und Erneuerung der Luitpold-Grundschule Rothenburg o.d.T., der Fa. Johann Stein GmbH, Neusitz, wird genehmigt. Auftragsgrundlage ist das Nachtragsangebot vom 04.04.2017; die Auftragssumme beträgt EUR 3.082,70."
+        ]
+      }
+    },
+    {
+      "number": "4.4",
+      "title": "Neubau einer Mehrzweckhalle, Friedrich-Hörner-Weg 11, Rothenburg ob der Tauber - Sanitärarbeiten – Nachtrag 8 und 9",
+      "reference": "VL-190/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Technik",
+        "background": [
+          "Die Fa. Hochdanner GmbH, Bechhofen, erhielt am 28.10.2015 den Auftrag für die Sanitärarbeiten bei o.g. Baumaßnahme mit einer Auftragssumme von EUR 237.307,67.",
+          "Nachträge für Änderungen der Rohrdimension, zusätzliche vandalensichere und verstärkte Ausstattungsgegenstände sowie Mehrungen für die öffentliche",
+          "WC-Anlage, gedämmte Flachdachhauben unter Berücksichtigung des entfallenden Retentionsdaches, geänderte Regenwasserleitungen aufgrund der anderen Dachausführung und zusätzliche Ablagen in den Duschbereichen in Höhe von EUR 23.511,47 wurden bereits genehmigt.",
+          "Von der Fa. Hochdanner wurden am 03.05.2017 zwei weitere Nachtragsangebote (Nr. 8 und 9) vorgelegt. Die Auftragssummen betragen EUR 13.984,61 (Nr. 8 EUR 13.209,--, Nr. 9 EUR 775,61).",
+          "Sie beinhalten eine nachträglich gewünschte Enthärtungsanlage, Seifenspender, einen Gartenwasseranschluss und einen Anschluss für die Waschmaschine des Reinigungsdienstes. Das Stadtbauamt schließt sich nach Prüfung aller Kriterien dem Vorschlag des Architekturbüros über die Vergabe der Nachträge an die Fa. Hochdanner GmbH, Bechhofen, an."
+        ],
+        "costs": [
+          "Mittel stehen im Rahmen der Gesamtbaumaßnahme zur Verfügung."
+        ],
+        "decision": [
+          "Die Nachträge Nr. 8 und 9 für die Sanitärarbeiten beim Neubau der Mehrzweckhalle, Friedrich-Hörner-.Weg 11, werden genehmigt. Auftragsgrundlage sind die Nachtragsangebote Nr. 8 und Nr. 9 vom 03.05.12017 in Höhe von zusammen EUR 13.984,61 (Nr. 8 EUR 13.209,--; Nr. 9 EUR 775,61)."
+        ]
+      }
+    },
+    {
+      "number": "4.5",
+      "title": "Grünanlagen Heckenacker Nord; Wege-, Gehwege- und Parkplatzbau",
+      "reference": "VL-182/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Tiefbau Technik",
+        "background": [
+          "1. Verfahren:",
+          "Die Arbeiten wurden auf der Grundlage der Vergabe- und Vertragsordnung für Bauleistungen (VOB) beschränkt ausgeschrieben.",
+          "2. Anzahl der Bieter:",
+          "Von den vom Stadtbauamt zur Angebotsabgabe aufgeforderten Firmen beteiligten sich an der Submission 3 Bieter.",
+          "3. Vergabevorschlag:",
+          "Das Stadtbauamt schlägt nach Wertung und Prüfung der eingereichten Angebote vor, der Fa. Hauf & Hauf, Colmberg, den Auftrag auf der Grundlage des Angebotes vom 16.05.2017 zu erteilen."
+        ],
+        "costs": [
+          "Mittel stehen bei der HhSt. 1.6313.9510 zur Verfügung.",
+          "Kostenschätzung: 77.350,-- €; Auftragssumme: 77.183,29 €; Minderkosten: 166,71 €"
+        ],
+        "decision": [
+          "Der Auftrag für den Wege-, Gehwege- und Parkplatzbau im Heckenacker Nord BA II wird der Fa. Hauf & Hauf, Colmberg, erteilt. Auftragsgrundlage ist das Angebot vom 16.05.2017; die Auftragssumme beträgt 77.183,29 €."
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "6",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

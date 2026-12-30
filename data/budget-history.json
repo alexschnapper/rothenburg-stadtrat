@@ -140,23 +140,49 @@
         "item": "3"
       },
       "changes": [],
-      "result": null,
-      "debt": null
+      "result": {
+        "operating": 33493526,
+        "capital": 9790880,
+        "meeting": "2017-09-28",
+        "item": "8",
+        "page": 11
+      },
+      "debt": 15721565
     },
     {
       "year": 2017,
-      "plan": null,
-      "tradeTaxRate": null,
-      "adopted": null,
+      "plan": {
+        "operating": 35624243,
+        "capital": 14714977,
+        "loans": 6737636
+      },
+      "tradeTaxRate": 380,
+      "adopted": {
+        "meeting": "2017-03-30",
+        "item": "5"
+      },
       "changes": [],
-      "result": null,
-      "debt": null
+      "result": {
+        "operating": 36543721.58,
+        "capital": 12195805.63,
+        "meeting": "2019-01-31",
+        "item": "5",
+        "page": 21
+      },
+      "debt": 17312406.45
     },
     {
       "year": 2018,
-      "plan": null,
-      "tradeTaxRate": null,
-      "adopted": null,
+      "plan": {
+        "operating": 36422263,
+        "capital": 13598662,
+        "loans": 4411578
+      },
+      "tradeTaxRate": 380,
+      "adopted": {
+        "meeting": "2018-03-22",
+        "item": "2"
+      },
       "changes": [],
       "result": null,
       "debt": null

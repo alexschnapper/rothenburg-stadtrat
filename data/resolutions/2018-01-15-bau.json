@@ -1,0 +1,26 @@
+{
+  "1": [
+    {
+      "text": [
+        "Die Niederschrift der Sitzung des öffentlichen Teils vom 11.12.2017 wird genehmigt."
+      ],
+      "result": [
+        "Einstimmig"
+      ]
+    }
+  ],
+  "4.1": [
+    {
+      "text": [
+        "1. Das gemeindliche Einvernehmen zur beantragten Befreiung Nr. 1 wird erteilt.",
+        "2. Das gemeindliche Einvernehmen zu den beantragten Befreiungen Nr. 2 und 3 wird versagt.",
+        "3. Der beantragte Antrag auf Erteilung eines Vorbescheides ist abzulehnen."
+      ],
+      "result": [
+        "zu 1.: einstimmig",
+        "zu 2.: 5 Ja-Stimmen, 6 Gegenstimmen",
+        "zu 3.: 5 Ja-Stimmen, 6 Gegenstimmen"
+      ]
+    }
+  ]
+}

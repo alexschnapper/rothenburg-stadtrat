@@ -1,0 +1,42 @@
+{
+  "1": [
+    {
+      "text": [
+        "Die Niederschrift des öffentlichen Teils vom 31.01.2019 wird genehmigt."
+      ],
+      "result": [
+        "Einstimmig"
+      ]
+    }
+  ],
+  "2": [
+    {
+      "text": [
+        "Der Stadtrat stimmt der Einrichtung einer Sicherheitswacht in Rothenburg durch die Polizei zu."
+      ],
+      "result": [
+        "20 Ja-Stimmen, 4 Gegenstimmen"
+      ]
+    }
+  ],
+  "3": [
+    {
+      "text": [
+        "Der Stadtrat beschließt die beigefügte Satzung zur Änderung der Satzung über die Vermeidung, Wiederverwertung, Verwertung und das Einsammeln und Befördern von Abfällen in der Stadt Rothenburg ob der Tauber. Die Änderungssatzung tritt zum 01. April 2019 in Kraft."
+      ],
+      "result": [
+        "Einstimmig"
+      ]
+    }
+  ],
+  "4": [
+    {
+      "text": [
+        "Der Landkreis Ansbach erhält aus Mitteln der Dorndorff- und vonWinterbach-Stiftung eine Zuwendung in Höhe von 500 EUR. Die Mittel sind zweckgebunden für das Projekt Musik AG des Elternbeirats am Förderzentrum in Rothenburg ob der Tauber."
+      ],
+      "result": [
+        "Einstimmig"
+      ]
+    }
+  ]
+}

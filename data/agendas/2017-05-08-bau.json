@@ -1,0 +1,267 @@
+{
+  "meeting": {
+    "committee": "bau",
+    "date": "2017-05-08",
+    "time": "18:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2017-05-02",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 03.04.2017",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Bauausschuss mit Werbebeirat",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2.1",
+      "title": "Hafengasse 7 / Jakobsgässchen 1, Fassadenbeschriftung und Anbringung eines Informationsschildes",
+      "reference": "VL-152/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Vorhaben:",
+          "Der Antragsteller (Textilhaus Haller GmbH) plant die Neubeschriftung der Fassade des Anwesens Hafengasse 7 und auf dem rückwärtigen Gebäude, Jakobsgässchen 7. Die Fassadenbeschriftung soll auf das Bekleidungsgeschäft „haller’s drunter & drüber“. Ferner wird eine Informationstafel aus Plexiglas im Eingangsbereich des Anwesens Jakobsgässchen 7 beantragt.",
+          "Bauordnungsrecht:",
+          "Im Altstadtbereich ist das Aufstellen bzw. Anbringen von Werbetafeln außerhalb von Verkaufsstellen oder den diesen Verkaufsstellen dienen Gebäuden grundsätzlich unzulässig (§ 5 Abs. 4 Altstadtwerbeanlagensatzung). Die beantragte Informationstafel enthält auch eine Aufzählung von einzelnen Bekleidungsmarken und ist daher einer Werbetafel i. S. des § 5 Abs. 4 der Altstadtwerbeanlagensatzung zuzuordnen.",
+          "Bei Wegfall der Aufzählung einzelner Bekleidungsmarken, weist die beantragte Beschilderung lediglich auf die verschiedenen Verkaufsräume innerhalb des Gebäudes hin und wäre unter den Voraussetzungen des § 5 Abs. 3 grundsätzlich zulässig.",
+          "Gestaltung:",
+          "Die Fassadenbeschriftung soll in zwei verschiedenen Farben erfolgen (siehe Anlage). Der „pinke“ Schriftzug (RAL 4010 telemagenta) wird seitens des Stadtbauamtes nicht befürwortet. Es wird ein dunkles gedecktes Rot vorgeschlagen.",
+          "Der Werbeschriftzug ist in den Antragsunterlagen ein- und zweizeilig dargestellt. Der Antragsteller bevorzugt die zweizeilige Anordnung."
+        ],
+        "costs": [],
+        "decision": [
+          "1. Der Fassadenbeschriftung wird zugestimmt. Die Anordnung der Fassadenbeschriftung (ein- oder zweizeilig) und die Farbgebung sind mit dem Stadtbauamt abzustimmen. Dem beantragten Schriftzug in der Farbe „telemagenta“ wird nicht zugestimmt.",
+          "2. Der Anbringung einer Informationstafel am Anwesen Jakobsgässchen 1 wird zugestimmt, sofern keine Aufzählung der einzelnen Bekleidungsmarken erfolgt."
+        ]
+      }
+    },
+    {
+      "number": "2.2",
+      "title": "Hafengasse 20, Fassadenbeschriftung und Umbeschriftung Ausleger",
+      "reference": "VL-153/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Vorhaben:",
+          "Der Antragsteller (Textilhaus Haller GmbH) beantragt die Neubeschriftung der Fassade des Anwesens Hafengasse 20. Die Fassadenbeschriftung soll auf das Bekleidungsgeschäft „haller’s Lieblingsstücke“ hinweisen. Ferner wird der im Bestand vorhandene Ausleger umbeschriftet.",
+          "Bauordnungsrecht:",
+          "Im Altstadtbereich sind Fassadenbeschriftungen mit verschiedenen Schriftarten grundsätzlich unzulässig (§ 6 Nr. 1 Altstadtwerbeanlagensatzung). Die beantragte Fassadenbeschriftung enthält zwei unterschiedliche Schriftarten. Hierfür wäre eine Abweichung von § 6 Nr. 1 der Altstadtwerbeanlagensatzung erforderlich",
+          "Im Bereich der Altstadt gibt es bereits gleichgelagerte Fälle. Einer Abweichung kann daher zugestimmt werden.",
+          "Gestaltung:",
+          "Die Fassadenbeschriftung soll in zwei verschiedenen Farben erfolgen (siehe Anlage). Der „pinke“ Schriftzug (RAL 4010 telemagenta) wird seitens des Stadtbauamtes nicht befürwortet. Es wird ein dunkles gedecktes Rot vorgeschlagen. Der Werbeschriftzug ist in den Antragsunterlagen ein- und zweizeilig dargestellt. Der Antragsteller bevorzugt eine zweizeilige Anordnung. Die Umbeschriftung des bestehenden Auslegers erfolgt in lichtgrau."
+        ],
+        "costs": [],
+        "decision": [
+          "1. Der Fassadenbeschriftung wird zugestimmt. Die Anordnung der Fassadenbeschriftung (ein- oder zweizeilig) und die Farbgebung sind mit dem Stadtbauamt abzustimmen. Dem beantragten Schriftzug in der Farbe „telemagenta“ wird nicht zugestimmt.",
+          "2. Der Umbeschriftung des vorhandenen Auslegers wird zugstimmt."
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "title": "Bauausschuss mit Baubeirat",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "3.1",
+      "title": "Hofbronnengasse 7-9, Planänderung in der Umbauphase",
+      "reference": "VL-149/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Vorhaben:",
+          "Mit Bescheid vom 15.05.2014 wurde die Genehmigung zur Umnutzung des Hotelbetriebes zu dauerhaftem Wohnraum erteilt. Von dieser Genehmigung ist bisher nur das Kaminzimmer zusammen mit einem Beherbergungszimmer im I. OG zu einem Appartement umgebaut worden. Die restlichen Beherbergungszimmer sind so noch im Bestand vorhanden. Der Bauherr möchte nun die Hotelnutzung wieder aufleben lassen und dazu die neu fertiggestellte Wohnung im I. OG wieder zu Beherbergungsräumen umbauen. Zusätzlich soll im II. OG die bestehende Betreiberwohnung zu Beherbergungsräumen umgebaut werden.",
+          "Grundsätzlich wurde geklärt, dass der Bauherr auf die bestehende Baugenehmigung der Hotelnutzung insoweit Rückgriff nehmen kann, als dies die noch nicht umgebauten Räumlichkeiten betrifft. Insoweit ist für die Nutzung des Anwesens als Beherbergungsbetrieb Bestandsschutz gegeben.",
+          "Bauplanungsrecht:",
+          "Nach den Bestimmungen des Bebauungsplans Nr. XII A - Innere Altstadt –befindet sich das Anwesen im Mischgebiet. Hier ist die Erweiterung von Beherbergungsbetrieben ausnahmsweise zulässig. Aus städtebaulicher Sicht kann der Umnutzung im I. OG zugestimmt werden, da die bisher umgebauten Räume aufgrund der Lage im Gebäude für eine dauerhafte Vermietung ungeeignet sind.",
+          "Ab dem II. OG sind auch im Mischgebiet nur Wohnungen zulässig. Für die bestehende Betreiberwohnung, welche auch für sich abgeschlossen und von dem Beherbergungsbetrieb abgetrennt benutzt werden kann, sollte daher keine Befreiung erteilt werden. Hier sollte es bei der bestehenden Wohnnutzung bleiben.",
+          "Bauordnungsrecht:",
+          "Für die Umnutzung ist das bestehende Brandschutzkonzept anzupassen.",
+          "Hinsichtlich der notwendigen Stellplätze ergibt sich kein Mehrbedarf aufgrund des Bestandsschutzes."
+        ],
+        "costs": [],
+        "decision": [
+          "Das gemeindliche Einvernehmen zur Nutzungsänderung des I. OG wird mit der notwendigen Ausnahme von den Festsetzungen des Bebauungsplans Nr. XII A - Innere Altstadt – erteilt.",
+          "Das gemeindliche Einvernehmen zur Nutzungsänderung des II. OG wird versagt. Hierzu wird auch das gemeindliche Einvernehmen für die notwendige Befreiung von den Festsetzungen des Bebauungsplans Nr. XII A - Innere Altstadt – versagt."
+        ]
+      }
+    },
+    {
+      "number": "3.2",
+      "title": "Hirtengasse 2, Nutzungsänderung - Ausstellungsraum zu Garagen",
+      "reference": "VL-150/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Vorhaben:",
+          "In das bestehende Gebäude sollen zwei Garagen eingebaut werden. Hierzu ist die Zufahrt von der Schrannengasse aus geplant.",
+          "Bauplanungsrecht:",
+          "Städtebaulich stellt die Veränderung in der Fassade keine Verbesserung dar. Andererseits werden durch die Garage zwei weitere Stellplätze in der Altstadt geschaffen.",
+          "Im Rahmen der Abwägung sollte den Stellplätzen gegenüber der Fassadenänderung der Vorzug gegeben werden.",
+          "Die Sektionaltore, welche aus Holz bestehen müssen, sind in Absprache mit dem Stadtbauamt auszubilden."
+        ],
+        "costs": [],
+        "decision": [
+          "Das gemeindliche Einvernehmen zur Nutzungsänderung - Ausstellungsraum zu Garagen wird erteilt."
+        ]
+      }
+    },
+    {
+      "number": "3.3",
+      "title": "Küblersgäßchen 5, Einbau von Stellplätzen in die bestehende Scheune",
+      "reference": "VL-151/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Vorhaben:",
+          "In das Erdgeschoß der bestehenden Scheune sollen Stellplätze eingebaut werden. Hierzu fand bereits ein Ortstermin mit dem Bayer. Landesamt für Denkmalpflege und Herrn Stadtheimatpfleger Dr. Bedal statt.",
+          "Die Stellungnahme des Bayer. Landesamtes für Denkmalpflege liegt vor.",
+          "Bauplanungsrecht:",
+          "Nach den Bestimmungen des Bebauungsplans Nr. XII A - Innere Altstadt – ist in dem vorhandenen Allgemeinen Wohngebiet die vorgesehene Nutzung des Scheunengebäudes allgemein zulässig.",
+          "Bauordnungsrecht:",
+          "Dier Gestaltung des Hofbereiches sowie der Garagentore, sofern welche vorgesehen werden, ist mit dem Stadtbauamt abzustimmen."
+        ],
+        "costs": [],
+        "decision": [
+          "Das gemeindliche Einvernehmen zum Einbau von Stellplätzen in die bestehende Scheune wird erteilt."
+        ]
+      }
+    },
+    {
+      "number": "3.4",
+      "title": "Mannstraße 9, Tektur Ausbau des 2. Dachgeschosses",
+      "reference": "VL-65/2017 1. Ergänzung",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Vorhaben:",
+          "Der Bauherr möchte, zusätzlich zu dem bereits genehmigten Umbau, den Spitzboden ausbauen und Fremdenzimmer einrichten. Der erste Bauantrag sah die Änderung der auf der Südseite vorgesehenen Einzelgauben zum Teil in Doppelgauben mit Balkonaufbau und im Spitzboden ebenfalls Doppelgauben vor. Auf der Nordseite war im Spitzboden ein Gaubenband geplant. In der Sitzung des Bauausschusses am 13.03.2017 wurde das Vorhaben abgelehnt.",
+          "Nach Gesprächen mit dem Bauherrn wurde die Planung insoweit geändert, dass nun im ersten Dachgeschoss (Ebene 5) bis auf eine Ausnahme Einzelgauben ohne Balkonaufbau errichtet werden sollen. Im zweiten Dachgeschoss (Ebene 6) sind Dachflächenfenster geplant. Lediglich im Bereich des zweiten Rettungsweges ist in dieser Ebene eine etwas breitere Gaube geplant.",
+          "Bauplanungsrecht:",
+          "Das Vorhaben liegt im unbeplanten Innenbereich und muss sich nach § 34 BauGB in die nähere Umgebung einfügen. Lt. Flächennutzungsplan handelt es sich um ein Mischgebiet, in welchem Beherbergungsbetriebe allgemein zulässig sind.",
+          "Die geänderte Planung stellt eine erhebliche Verbesserung aus städtebaulicher Sicht dar.",
+          "Bauplanungsrecht:",
+          "Es handelt sich um einen Sonderbau, so dass das Vorhaben im umfassenden Baugenehmigungsverfahren zu prüfen ist. Der Brandschutz wird durch einen Prüfsachverständigen geprüft. Die notwendigen Abstandsflächen werden eingehalten."
+        ],
+        "costs": [],
+        "decision": [
+          "Das gemeindliche Einvernehmen wird antragsgemäß erteilt."
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Bauausschuss",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "4.1",
+      "title": "Stadt, Bebauungsplan XXII - Heckenacker Mitte, Befreiungen wegen Gitterzäunen",
+      "reference": "VL-121/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Von mehreren Familien aus dem Neubaugebiet wird der Wunsch geäußert, ihr Grundstück mit anthrazitfarbenen Gitterzäunen einzufrieden.",
+          "Nach den Festsetzungen des Bebauungsplans sind hier nur folgende Arten der Einfriedung vorgesehen:",
+          "§ 10 Einfriedungen",
+          "Einfriedungen dürfen nur sockellos als grün beschichteter Maschendrahtzaun, Holzlattenzaun mit senkrechter Lattung, Sichtschutzelemente aus Holz oder verputzte Mauern ausgeführt werden. Kunststoffelemente in jeglicher Form und Stabgitterzäune sind unzulässig. Im Bereich von öffentlichen Verkehrsflächen darf die Höhe von Einfriedungen und deren Hinterpflanzung maximal 1,00 Meter betragen. Bei Doppelhäusern sind Sichtschutzzäune und Terrassentrennwände bis zu einer Höhe von 2,00 Meter und einer Tiefe von 4,00 Meter zulässig. Im Übrigen sind Einfriedungen bis zu einer Höhe von 1,80 Meter zulässig.",
+          "Entlang der Zäune bzw. Grenzen zwischen den Grundstücken sowie zur Straßenseite hin sind mindestens 50 % der Zaunlänge mit einheimischen Gehölzen zu hinterpflanzen. Thujahecken sind unzulässig.",
+          "Im Baugebiet selbst ist schon ein solcher Zaun bei der Kindertagesstätte vorhanden.",
+          "Aufgrund der gegebenen Bauweise fügen sich solche Zäune besser in die Umgebung ein.",
+          "Es sollte daher grundsätzlich einer notwendigen Befreiung zugestimmt werden. Weitere Anträge wären dann nur noch verwaltungsintern zu bearbeiten.",
+          "Hinsichtlich der vorgesehenen Höhen der Zäune sollte jedoch keine Befreiung erteilt werden. Hier sollten die bestehenden Vorschriften nicht geändert werden."
+        ],
+        "costs": [],
+        "decision": [
+          "Das gemeindliche Einvernehmen zu der notwendigen Befreiung wird nur für beschichtete Gitterzäune erteilt.",
+          "Zukünftige Anträge auf Befreiung von den Festsetzungen des Bebauungsplans hinsichtlich der Ausführungsart von Zaunanlagen können verwaltungsintern bearbeitet und ggf. genehmigt werden."
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "title": "Vergaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "5.1",
+      "title": "Generalsanierung und Erweiterung der Luitpold-Grundschule Rothenburg o.d.T., Topplerschulhaus, Topplerweg 15, Rothenburg ob der Tauber - Bodenbelagsarbeiten, Nachtrag 6",
+      "reference": "VL-156/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Technik",
+        "background": [
+          "Die Fa. Böhmler, Nürnberg, erhielt am 17.05.2016 den Auftrag für die Bodenbelagsarbeiten bei o.g. Baumaßnahme (Altbau) mit einer Auftragssumme von EUR 83.472,30.",
+          "Die Nachträge 1 bis 5 (u.a. für Feuchtigkeitssperre, Vlies-Entkoppelungs-",
+          "Unterlage, Randstreifen, zusätzlichen Trockenestrich und z.T. Alu-Sockelleisten in Höhe von EUR 24.802,82 wurden bereits genehmigt.",
+          "Da die Linoleum-Bodenbeläge nach Angabe des Brandschutz-Sachverständigen mittels nicht brennbarer Materialien unter den Brandschutztüren getrennt werden müssen und auf Grund von Unebenheiten mehr Spachtelarbeiten und Anpassarbeiten erforderlich wurden, hat die Fa. Böhmler,",
+          "Nürnberg, das Nachtragsangebot Nr. 6 vom 17.01.2017 über EUR 8.035,59 vorgelegt.",
+          "Das beauftragte Architekturbüro hat nach Prüfung des Nachtrages vorgeschlagen, der Fa. Böhmler, Nürnberg, den Nachtragsauftrag zu erteilen.",
+          "Das Stadtbauamt hat sich nach Prüfung aller Kriterien dem Vorschlag des Architekturbüros angeschlossen."
+        ],
+        "costs": [
+          "Mittel stehen im Rahmen der Gesamtbaumaßnahme zur Verfügung."
+        ],
+        "decision": [
+          "Der Nachtragsauftrag Nr. 6 für Bodenbelagsarbeiten bei der Generalsanierung und Erweiterung der Luitpold-Grundschule Rothenburg o.d.T., Topplerschulhaus, Topplerweg 15, wird der Fa. Böhmler, Nürnberg, erteilt. Auftragsgrundlage ist das Angebot vom 17.01.2017; die Auftragssumme beträgt EUR 8.035,59."
+        ]
+      }
+    },
+    {
+      "number": "5.2",
+      "title": "Errichtung von Grundwassermessstellen im Bereich der Inertabfalldeponie An der Gothsteige 10",
+      "reference": "VL-154/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Tiefbau Technik",
+        "background": [
+          "1. Verfahren:",
+          "Die Arbeiten wurden auf der Grundlage der Vergabe- und Vertragsordnung für Bauleistungen (VOB) beschränkt ausgeschrieben.",
+          "2. Anzahl der Bieter:",
+          "Von den vom Stadtbauamt zur Angebotsabgabe aufgeforderten Firmen beteiligte sich an der Submission ein Bieter.",
+          "3. Vergabevorschlag Büro für Altlastensanierung und Umweltberatung:",
+          "Das Büro für Altlastensanierung und Umweltberatung Rossmann, Nürnberg, schlägt nach Wertung des Angebotes vor, der Fa. Keller & Hahn, Insingen, den Auftrag auf der Grundlage des Angebotes vom 19.04.2017 zu erteilen.",
+          "4. Vergabevorschlag Stadtbauamt:",
+          "Nach Prüfung aller Kriterien schließt sich das Stadtbauamt dem Vergabevorschlag des Büros Rossmann an."
+        ],
+        "costs": [
+          "Mittel stehen bei der HhSt. 1.7201.9664 im Rahmen der Gesamtmaßnahme zur Verfügung.",
+          "Kostenschätzung: 67.000,00 €; Auftragssumme: 59.488,30 €; Minderkosten: 7.511,70 €"
+        ],
+        "decision": [
+          "Der Auftrag für die Errichtung von Grundwassermessstellen im Bereich der Inertabfalldeponie An der Gothsteige 10 wird an die Fa. Keller & Hahn, Insingen, erteilt. Auftragsgrundlage ist das Angebot vom 19.04.2017; die Auftragssumme beträgt 59.488,30 €."
+        ]
+      }
+    },
+    {
+      "number": "6",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "7",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

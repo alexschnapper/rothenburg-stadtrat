@@ -1,0 +1,160 @@
+{
+  "meeting": {
+    "committee": "council",
+    "date": "2017-02-16",
+    "time": "19:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2017-02-09",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 26.01.2017",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Haushaltsberatung Teil 1",
+      "reference": "BV-1/2017",
+      "proposal": {
+        "kind": "Beratungsvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "1. Mündlicher Bericht",
+          "2. Beratungsfolge Haushaltsplanentwurf:",
+          "a) 1. Fortschreibung zum Haushaltsentwurf der Stadt vom 15.12.2016",
+          "b) Verwaltungshaushalt der Stadt (graue Seiten von S. 68 bis S. 324)",
+          "c) Bauhaushalt der Stadt (nur Verwaltungshaushalt rosa Seiten von S. 35 bis S. 58)"
+        ],
+        "costs": [],
+        "decision": []
+      }
+    },
+    {
+      "number": "3",
+      "title": "Resolution Krankenhaus Rothenburg ob der Tauber",
+      "reference": "VL-48/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "OB/ORR Vorzimmer OB und ORR",
+        "background": [
+          "Mündlicher Vortrag."
+        ],
+        "costs": [],
+        "decision": [
+          "Der Stadtrat beschließt den als Anlage beigefügten Text der Resolution Krankenhaus Rothenburg ob der Tauber."
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Beschlussfassung Abschlussbericht ILEK Region Rothenburg ob der Tauber",
+      "reference": "VL-22/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "OB/ORR Vorzimmer OB und ORR",
+        "background": [
+          "Mit Beschluss des Stadtrates vom 26.09.2013 wurde dem Zusammenschluss der Kommunalen Allianzen „Rothenburger Land\" und „Obere Altmühl“ grundsätzlich zugestimmt. Die amtliche Bezeichnung lautet „ILE Region Rothenburg\".",
+          "Mit Beschluss vom 06.11.2014 wurde darüber hinaus zugestimmt, dass der Auftrag zur Erstellung eines Integrierten Ländlichen Entwicklungskonzeptes (ILEK) vergeben wird. Dieses Entwicklungskonzept wurde in mehreren Schritten erarbeitet. Ausgangspunkt war eine Klausurtagung am 21. und 22. November 2014 mit den Bürgermeistern und weiteren Vertretern der beteiligten Gemeinden. Eine Lenkungsgruppe wurde gebildet; Fachgespräche mit Experten und eine umfangreiche Bürgerbeteiligung fanden statt.",
+          "Der Abschlussbericht ist den Mitgliedern des Stadtrates über eine CD zugegangen. Als nächster Schritt steht nun die Beschlussfassung über das Integrierte Ländliche Entwicklungskonzept (ILEK) an, damit dieses beim Amt für Ländliche Entwicklung zur Anerkennung eingereicht werden kann. Vorsitzender der ILE Region Rothenburg ist Herr Bürgermeister Kieslinger aus Colmberg, der zudem beauftragt werden soll, die weiteren Verfahrensschritte nach Bedarf abzustimmen und zu veranlassen."
+        ],
+        "costs": [
+          "Keine unmittelbaren finanziellen Auswirkungen."
+        ],
+        "decision": [
+          "Der Stadtrat beschließt das Integrierte Ländliche Entwicklungskonzept (ILEK) Rothenburg ob der Tauber und beauftragt den Vorsitz der Allianz dieses beim Amt für Ländliche Entwicklung zur Anerkennung einzureichen.",
+          "Der Vorsitz der Allianz wird weiterhin beauftragt, die weiteren Verfahrensschritte nach Bedarf abzustimmen und zu veranlassen."
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "title": "Neubau einer Kindertagesstätte, Herterichweg 21, Rothenburg ob der Tauber - BA II, 4. Gruppe - Planungsleistungen",
+      "reference": "VL-33/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Technik",
+        "background": [
+          "Der erste Bauabschnitt (drei Gruppen) der Kindertagesstätte Herterichweg 21 wurde vom Büro Jechnerer, Architekten + Stadtplaner, Herrieden durchgeführt.",
+          "Für den zweiten Bauabschnitt wurden die Planungen bis Leistungsphase 3 bereits vom Büro Jechnerer erarbeitet.",
+          "Das Stadtbauamt schlägt vor, die Beauftragung für die Leistungsphasen 4 bis 9, ebenfalls an das Büro Jechnerer zu erteilen. Ebenso die Leistungen der Sicherheits- und Gesundheitsschutzkoordination (SiGeKo). Das eingeholte Honorarangebot beläuft sich auf der Grundlage der Kostenberechnung vom 19.08.2014 auf brutto ca. EUR 40.224,78.",
+          "Die SiGeKo auf ca. EUR 1.818,13.",
+          "Das Architekturbüro Jechnerer empfiehlt die Fachplanungen analog zum ersten Bauabschnitt zu vergeben.",
+          "Tragwerksplanung Ingenieurbüro Herrmann, Feuchtwangen",
+          "Heizung, Lüftung, Sanitär Ingenieurbüro ibb Bautz TGA, Ansbach",
+          "Elektro Planungsbüro Alfred Fetzer, Rot am See Brandschutzkonzept Ingenieurbüro Bauatelier Paul Benz, Tauberbischofsheim. Bauphysik, Wärmeschutznachweis – Als Ersatz für das Ing.Büro Fischer (besteht nicht mehr) Ingenieurbüro Jungbauer, Ansbach (Empfehlung des Architekturbüro Jechnerer).",
+          "Damit der Planungsauftrag sofort vergeben werden kann, sollten die für die Planung vorgesehenen Mittel in Höhe von EUR 150.000,-- sofort freigegeben werden."
+        ],
+        "costs": [
+          "Im Haushalt 2017 sind insgesamt EUR 700.000,-- eingeplant.",
+          "Die Gesamtkosten der Baumaßnahme belaufen sich lt. Kostenberechnung vom 19.08.2014 auf ca. EUR 642.000,--."
+        ],
+        "decision": [
+          "Die Architektenleistungen für den Neubau einer Kindertagesstätte, BA II, Herterichweg 21, werden an das Büro Jechnerer, Architekten + Stadtplaner, Herrieden, auf der Grundlage des Angebotes vom 23.01.2017 vergeben. Einzelheiten sind in einem Architektenvertrag zu regeln.",
+          "Mit der Vergabe der Fachplanungsleistungen an die Ingenieur- und Planungsbüros die jeweils bereits beim BA I beauftragt waren (bzw. Bauphysik das Ersatzbüro) besteht Einverständnis. Die notwendigen Haushaltsmittel für die Planungsleistungen werden im Vorgriff auf den Haushalt 2017 freigegeben."
+        ]
+      }
+    },
+    {
+      "number": "6",
+      "title": "Verwaltungsgebäude Grüner Markt 1, Rothenburg ob der Tauber, Energetische Sanierung Dach, Fassade, teilweise Beleuchtung und Fenstererneuerung - Mittelfreigabe im Vorgriff auf den Haushalt 2017",
+      "reference": "VL-37/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Technik",
+        "background": [
+          "In den Haushalt 2017 sind Mittel für o.g. Baumaßnahme in Höhe von EUR 755.000,-- eingeplant.",
+          "Die Maßnahme wird mit Mitteln aus dem Städtebauförderungsprogramm und und dem Kommunalinvestitionsprogramm (KIP) gefördert. Die Zustimmung zum Maßnahmenbeginn liegt jeweils vor.",
+          "Die Gewerke Gerüstbau, Dachdeckerarbeiten, Zimmererarbeiten, Natursteinarbeiten, Spenglerarbeiten, Fensterbauarbeiten, Putz- Malerarbeiten außen, Blitzschutz, Beleuchtung und Heizung sollen bis Anfang August dieses Jahres ausgeführt sein. Das Gerüst wird ab 20.Februar aufgebaut werden und soll bis 02.08.2017 (vor Aufbau Weindorf) abgebaut sein.",
+          "Die Auftragserteilung für die Gewerke Gerüstbau, Dachdecker, Zimmerer und Fensterbauarbeiten muss im Februar erfolgen damit die Arbeiten zügig begonnen werden können. Die restlichen Gewerke müssen im März bzw. Anfang April vergeben werden."
+        ],
+        "costs": [
+          "Mittel in Höhe von EUR 755.000,-- sind in den Haushalt 2017 eingeplant.",
+          "Förderung mit Städtebaufördermitteln voraussichtlich ca. EUR 80.000,--, mit Mitteln aus dem KIP EUR 250.400,--."
+        ],
+        "decision": [
+          "Die notwendigen Haushaltsmittel für die Vergabe der Arbeiten im Rahmen der Energetischen Sanierung Dach, Fassade, teilweise Beleuchtung und Fenstererneuerung des Verwaltungsgebäudes Grüner Markt 1 werden im Vorgriff auf den Haushalt 2017 freigegeben."
+        ]
+      }
+    },
+    {
+      "number": "7",
+      "title": "Vergaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "7.1",
+      "title": "Verwaltungsgebäude Grüner Markt 1, Rothenburg ob der Tauber, Energetische Sanierung Dach, Fassade, teilweise Beleuchtung und Fenstererneuerung - Dachdeckerarbeiten",
+      "reference": "VL-31/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Von den vom Stadtbauamt im Rahmen einer beschränkten Ausschreibung zur Angebotsabgabe aufgeforderten Firmen beteiligten sich an der Submission 8 Bieter. Das Architekturbüro Ammon & Vogt, Creglingen, schlägt nach Prüfung und Wertung der eingereichten Angebote vor, der Fa. Friedrich Schurz & Sohn KG, Schillingsfürst den Auftrag auf der Grundlage des Angebotes vom 25.01.2017 zu erteilen. Nach Prüfung aller Kriterien schließt sich das Stadtbauamt dem Vergabevorschlag des Architekturbüros an."
+        ],
+        "costs": [
+          "Mittel sind in den Haushalt 2017 eingeplant und im Vorgriff genehmigt.",
+          "Kostenschätzung: EUR 71.995,00; Auftragssumme: EUR 86.536,32; Mehrkosten: EUR 14.541,32."
+        ],
+        "decision": [
+          "Der Auftrag für die Dachdeckerarbeiten bei der energetischen Sanierung des Verwaltungsgebäudes Grüner Markt 1, wird der Fa. Friedrich Schurz & Sohn KG, Schillingsfürst, erteilt. Auftragsgrundlage ist das Angebot vom 25.01.2017; die Auftragssumme beträgt EUR 86.536,32."
+        ]
+      }
+    },
+    {
+      "number": "8",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "9",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

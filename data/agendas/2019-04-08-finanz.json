@@ -1,0 +1,50 @@
+{
+  "meeting": {
+    "committee": "finanz",
+    "date": "2019-04-08",
+    "time": "19:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2019-04-01",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 06.12.2018",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Umbau der Luitpoldschule zum Studienzentrum Rothenburg ob der Tauber, Hornburgweg 26 – anteilige Übertragung von Haushaltsresten",
+      "reference": "VL-88/2019",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Technik",
+        "background": [
+          "Von der Fa. HBG Pflasterbau GmbH, Feuchtwangen, liegt nun die Schlussrechnung für Pflasterarbeiten am Campusparkplatz vor."
+        ],
+        "costs": [
+          "Bei HhSt. 1.3100.9510 (Außenanlagen Fachhochschule) sind Haushaltsreste in Höhe von EUR 30.720,-- vorhanden. Die Schlussrechnung beläuft sich auf EUR 45.725,98.",
+          "Von den vorhandenen Haushaltsresten auf HhSt. 1.3100.9400 (Fachhochschule) können EUR 15.100,-- auf die HhSt. 1.3100.9510 übertragen werden.",
+          "Bei HhSt. 1.3100.9510 waren 2018 für die Pflasterarbeiten überplanmäßige Mittel bewilligt worden. Überplanmäßige Mittel wurden notwendig, da das günstigste Angebot (Fa. HBG Feuchtwangen) EUR 18.078,15 über der Kostenschätzung lag. Da die Schlussrechnung nicht im Haushaltsjahr 2018 vorgelegt wurde, sind die überplanmäßige Mittel verfallen."
+        ],
+        "decision": [
+          "Vom Haushaltsrest bei HhSt. 1.3100.9400 sind Mittel in Höhe von EUR 15.100,-- auf die HhSt. 1.3100.9510 zu übertragen."
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "4",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

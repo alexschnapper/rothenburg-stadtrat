@@ -1,0 +1,177 @@
+{
+  "meeting": {
+    "committee": "bau",
+    "date": "2018-07-09",
+    "time": "18:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2018-07-03",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 11.06.2018",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Bauausschuss mit Baubeirat",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2.1",
+      "title": "Heugasse 10, Umbau und Sanierung von zwei Wohnungen",
+      "reference": "VL-161/2018",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Vorhaben:",
+          "Das bestehende Wohngebäude soll umfassend saniert werden. Nach Abschluss der Maßnahme stehen zwei Wohneinheiten zur Verfügung.",
+          "Bauplanungsrecht:",
+          "Die vorgesehene Nutzung ist nach den Festsetzungen des Bebauungsplans Nr. XII B - Äußere Altstadt – allgemein zulässig.",
+          "Für den eigenständigen Zugang zu der Wohnung im I. OG wird eine neue Treppe im Innenhof angelegt. Diese Treppe ist aufgrund der Erhöhung der Außenmauer nicht von öffentlicher Verkehrsfläche aus einsehbar und somit städtebaulich vertretbar.",
+          "Bauordnungsrecht:",
+          "Das Bayer. Landesamt für Denkmalpflege hat der Maßnahme zugestimmt.",
+          "Für die Ausführung der Außentreppe in Stahl ist eine Abweichung von § 3 Abs. 4 der Baugestaltungssatzung der Stadt Rothenburg ob der Tauber erforderlich. Diese kann gewährt werden, da die Außentreppe von öffentlicher Verkehrsfläche aus nicht einsehbar ist."
+        ],
+        "costs": [],
+        "decision": [
+          "Das gemeindliche Einvernehmen zum Umbau und zur Sanierung des Wohngebäudes wird mit der notwendigen Abweichung von § 3 Abs. 4 der Baugestaltungssatzung erteilt."
+        ]
+      }
+    },
+    {
+      "number": "2.2",
+      "title": "Paradeisgasse 8, Erweiterung der Wohnung im EG",
+      "reference": "VL-186/2018",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Vorhaben:",
+          "Im rückwärtigen Bereich des Grundstückes soll ein Anbau entstehen. Dadurch kann die Wohnung im Erdgeschoß erweitert werden.",
+          "Bauplanungsrecht:",
+          "Nach den Bestimmungen des Bebauungsplans Altstadt ist die vorgesehene Wohnnutzung allgemein zulässig. Der erdgeschossige Anbau fügt sich in die geschlossene Bauweise ein. Aus dem Urkataster ist erkennbar, dass der Hinterhof damals schon bebaut war.",
+          "Bauordnungsrecht:",
+          "Für das vorgesehene Flachdach ist eine Abweichung von § 3 der Baugestaltungssatzung der Stadt Rothenburg ob der Tauber notwendig, da Flachdächer unzulässig sind. Die Abweichung ist vertretbar, da das Flachdach nicht von öffentlicher Verkehrsfläche aus einsehbar ist und zudem begrünt wird."
+        ],
+        "costs": [],
+        "decision": [
+          "Das gemeindliche Einvernehmen zur Errichtung eines Anbaus wird mit der notwendigen Abweichung von § 3 der Baugestaltungssatzung der Stadt Rothenburg ob der Tauber erteilt."
+        ]
+      }
+    },
+    {
+      "number": "2.3",
+      "title": "Spitalgasse 26, Umbau und Nutzungsänderung",
+      "reference": "VL-189/2018",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Vorhaben:",
+          "Das Anwesen soll umfassend saniert werden. Im Zuge des Umbaus finden Nutzungsänderungen statt. Die gastronomische Nutzung im EG wird zugunsten einer Wohnnutzung aufgegeben. Die bestehenden vier Fremdenzimmer werden von dem I. OG in das EG verlegt. Im Erdgeschoss entstehen dann neben der dauerhaften Wohnung noch zwei Ferienwohnungen. Ab dem I. OG entsteht dann ausschließlich dauerhaft genutzter Wohnraum.",
+          "Bauplanungsrecht:",
+          "Die vorgesehenen Nutzungen sind in dem Allgemeinen Wohngebiet hinsichtlich des Wohnens zulässig. Die zwei neuen Ferienwohnungen im EG sind aufgrund des Bestandsschutzes der vier Gästezimmer, welche dann von dem I. OG in das EG verlegt werden, zulässig.",
+          "Bauordnungsrecht:",
+          "Für die westliche Fassade besteht ein Gestaltungsentwurf, welcher aufgrund der Rücksprünge in der Fassade so nicht verwirklicht werden sollte. Denkbar wäre die „Vorschaltung“ eine Altane vor die gesamt Fassade entsprechend der Altane des Nachbargebäudes Spitalgasse 22.",
+          "Da die Gestaltung des Westgiebels noch nicht mit dem Bayer. Landesamt für Denkmalpflege und dem Stadtheimatpfleger abgestimmt ist sollte hierüber gesondert beraten und beschlossen werden."
+        ],
+        "costs": [],
+        "decision": [
+          "Das gemeindliche Einvernehmen zum Umbau sowie zur Nutzungsänderung wird erteilt. Für die Westfassade ist noch ein Änderungsentwurf vorzulegen, über den gesondert zu entscheiden ist."
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "title": "Bauausschuss",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "3.1",
+      "title": "Erweiterung der Außenbewirtschaftung vor dem Anwesen Rödergasse 5 und Aufstellung von Sonnenschirmen",
+      "reference": "VL-188/2018",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Einwohnermeldeamt",
+        "background": [
+          "Es wurde ein Antrag auf Erweiterung der Außenbewirtschaftungsfläche vor dem Ladengeschäft Rödergasse 5 gestellt. Die Außenbestuhlung soll direkt am Anwesen Rödergasse 5, rechts von der Treppe, auf einer Fläche von 8,50 m² (6,30m x 1,35m) stattfinden. Die Gehwegbreite von mind. 2m zur vorhandenen Außenbestuhlung muss gewährleistet sein. Die Aufstellung der zusätzlichen Außenbestuhlung soll zum nächstmöglichen Zeitpunkt erfolgen.",
+          "Zusätzlich zum Erweiterungsantrag wurde ein Antrag auf Aufstellung von Sonnenschirmen gestellt. Am 24.07.2014 hat der Stadtrat beschlossen, dass an dieser Örtlichkeit keine Sonnenschirme erlaubt werden. Der Stadtrat hat keine Sonnenschirme zugelassen, um das Fotomotiv des Markusbrunnens und des Markusturms nicht zu beeinträchtigen. In der Anlage befinden sich Lichtbilder mit einer Außenbestuhlung mit aufgestellten Sonnenschirmen. Der Antragsteller bittet nochmals über die Aufstellung von Sonnenschirmen zu entscheiden. Dies hätte zur Folge, dass man für die gesamte Außenbestuhlung in diesem Bereich Sonnenschirme erlauben müsste."
+        ],
+        "costs": [
+          "€ 425,--"
+        ],
+        "decision": [
+          "1. Die Erweiterung der Außenbestuhlung vor dem Ladengeschäft Rödergasse 5 wird laut beiliegendem Plan erlaubt.",
+          "2. Das Aufstellen der Sonnenschirme wird nicht gestattet."
+        ]
+      }
+    },
+    {
+      "number": "3.2",
+      "title": "Verkehrsberuhigter Bereich Heckenacker Nord, II. Bauabschnitt",
+      "reference": "VL-192/2018",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Straßenverkehrsamt / Verkehrsüberwachung",
+        "background": [
+          "Das Baugebiet Heckenacker Nord, II. Bauabschnitt ist mittlerweile zu einem großen Teil bebaut und bewohnt. Im Reichardsrother Weg ist auch der endgültige Ausbau inklusive Pflanzinseln zur optischen Aufwertung, Steigerung der Aufenthaltsqualität und Verkehrsberuhigung bereits erfolgt. Deswegen kann das Gebiet jetzt auch straßenverkehrsrechtlich als verkehrsberuhigter Bereich beschildert werden.",
+          "Im Bebauungsplan ist vorgesehen, die Straßen „Reichardsrother Weg“ und „An der Landhege“ mit den Stichen „Lichtelweg“, „Funkstattweg“ und „Habelseeweg“ als verkehrsberuhigter Bereich auszuweisen. Nachdem auch der „Steinacher Weg“ nach dem tatsächlichen, optischen Eindruck, der Zweckbestimmung und der Nutzung zu dem Gebiet gehört, wird seitens der Verwaltung vorgeschlagen, ihn ebenfalls in den verkehrsberuhigten Bereich miteinzubeziehen."
+        ],
+        "costs": [
+          "Mittel stehen bei der HH.St. 0.6300.5201 zur Verfügung."
+        ],
+        "decision": [
+          "Das o.a. Gebiet ist inklusive des Steinacher Wegs als zusammenhängender verkehrsberuhigter Bereich auszuweisen."
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Vergaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "4.1",
+      "title": "Außenanlagen Campusparkplatz, Hornburgweg 26, Rothenburg ob der Tauber - Pflasterarbeiten",
+      "reference": "VL-187/2018",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Zentrale Vergabestelle",
+        "background": [
+          "1. Verfahren:",
+          "Die Arbeiten wurden auf der Grundlage der Vergabe- und Vertragsordnung für Bauleistungen (VOB/A) i. V. m. der Bekanntmachung des Bayerischen Staatsministeriums des Innern über die Vergabe von Aufträgen im kommunalen Bereich vom 14.10.2005; zuletzt geändert durch Bekanntmachung vom 07.12.2016, beschränkt ausgeschrieben.",
+          "2. Anzahl der Bieter:",
+          "Von den insgesamt vier von der Zentralen Vergabestelle zur Angebotsabgabe aufgeforderten Firmen beteiligten sich am Eröffnungstermin drei Bieter.",
+          "3. Vergabevorschlag der Zentralen Vergabestelle:",
+          "Es wurden keine Nebenangebote eingereicht. Ein Preisnachlass wurde von keinem Unternehmen gewährt. Die formale und rechnerische Prüfung der Angebote erfolgte durch die Zentrale Vergabestelle. Die eingereichten Angebote sind vollständig. Die geforderten Bietereinträge wurden ausgefüllt. Es liegen keine Ausschlussgründe gegen die Bieter vor. Die fachtechnische Prüfung erfolgte durch das Stadtbauamt. Das wirtschaftlichste Angebot wurde von der Fa. HBG Pflasterbau GmbH, Feuchtwangen abgegeben.",
+          "Die Zentrale Vergabestelle schlägt nach Prüfung und Wertung der eingereichten Angebote vor, der Fa. HBG Pflasterbau GmbH, Feuchtwangen den Auftrag auf der Grundlage des Angebotes vom 07.06.2018 zu erteilen."
+        ],
+        "costs": [
+          "Mittel stehen zur Verfügung. Kostenschätzung: brutto 63.000,00 €; Auftragssumme: brutto 81.078,15 €; Mehrkosten: brutto 18.078,15 €. Die Angebotssumme der Fa. HBG Pflasterbau GmbH, Feuchtwangen liegt deutlich über den Ansätzen der Kostenschätzung. Die höheren Einheitspreise sind der aktuellen Marktsituation geschuldet und deswegen derzeit als marktüblich anzusehen."
+        ],
+        "decision": [
+          "Der Auftrag für die Pflasterarbeiten für die Außenanlagen Campusparkplatz, Hornburgweg 26, Rothenburg ob der Tauber wird der Fa. HBG Pflasterbau GmbH, Feuchtwangen erteilt. Auftragsgrundlage ist das Angebot vom 07.06.2018. Die Auftragssumme beträgt brutto 81.078,15 €."
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "6",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

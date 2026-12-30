@@ -1,0 +1,631 @@
+{
+  "meeting": {
+    "committee": "council",
+    "date": "2019-04-11",
+    "time": "19:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2019-04-04",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 14.03.2019",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 28.03.2019",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "3",
+      "title": "Europawahl am 26.05.2019 Erfrischungsgeld für Wahlhelfer",
+      "reference": "VL-86/2019",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Einwohnermeldeamt",
+        "background": [
+          "Für die Durchführung der Europawahl am 26.05.2019 werden für die Besetzung der Wahlvorstände ca. 102 Wahlhelfer benötigt. Die Mitglieder der Wahlvorstände üben diese Tätigkeit ehrenamtlich aus, mit der Folge, dass für diese Tätigkeit kein Entgelt geleistet wird.",
+          "Gemäß § 10 Europawahlordnung kann jedoch den Vorsitzenden der Wahlvorstände ein Erfrischungsgeld in Höhe von 35€ gewährt werden. Für die übrigen Mitglieder des Wahlvorstandes kann das Erfrischungsgeld 25€ betragen.",
+          "Das Erfrischungsgeld wird der Stadt Rothenburg ob der Tauber gemäß § 25 Abs. 1 Europawahlgesetz i. V. m. § 50 Abs. 2 Bundeswahlgesetz in dieser Höhe erstattet."
+        ],
+        "costs": [
+          "Mittel stehen im Haushalt zur Verfügung"
+        ],
+        "decision": [
+          "Bei der Europawahl am 26.05.2019 wird den Vorsitzenden der Wahlvorstände ein Erfrischungsgeld in Höhe von 35€ gewährt. Den übrigen Mitgliedern der Wahlvorstände wird ein Erfrischungsgeld in Höhe von 25€ gewährt."
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Neubau Belebungsbecken in der Kläranlagen Rothenburg; Antrag auf Förderung nach RzWas 2018",
+      "reference": "VL-80/2019",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Der Wasserrechtsbescheid für die Einleitung der Kläranlage in den Vorfluter wurde am 12.06.2018 unter Auflagen erteilt. Zur Erfüllung dieser Auflage ist es notwendig, das Belebungsbeckenvolumen in der Kläranlage zu vergrößern. Mit dem geplanten zusätzlichen Belebungsbecken können die Auflagen des Wasserrechtsbescheides zuverlässig eingehalten werden.",
+          "Daneben sollen die bestehenden Regenüberlaufbecken mit Tauchwänden zur Rückhaltung von Schwimmstoffen ausgestattet und die Becken mit Blitzschutzanlagen nachgerüstet werden. Die Gesamtkosten der Maßnahmen belaufen sich auf rd. 2.270.000 € brutto. Mit der Ausführungsplanung wird 2019 begonnen. Die weiteren Arbeiten sollen 2020/2021 erfolgen.",
+          "Mit Inkrafttreten der neuen RZWas 2018 vom 08.10.2018 wurde die Geltungsdauer der Richtlinie bis 31.12.2021 verlängert sowie die Härtefallschwellen im Raum mit besonderen Handlungsbedarf nach LEP für die Anlagenförderung abgesenkt, so dass die Stadt Rothenburg für den Neubau des Belebungsbeckens einen Förderantrag beim Wasserwirtschaftsamt einreichen kann.",
+          "Mit dem Antrag ist ein Beschluss des zuständigen Gremiums einzureichen, das Vorhaben tatsächlich durchführen zu wollen."
+        ],
+        "costs": [
+          "Voraussichtliche Gesamtkosten: rd. 2.270.000 € Voraussichtliche Förderung: rd. 1.587.000 €",
+          "Haushaltsansätze sind bei den HhSt. 1.7000.9580, HhSt.1.7000.9590, HhSt. 1.7000.9620 gebildet."
+        ],
+        "decision": [
+          "Der Stadtrat beschließt, den Neubau des Belebungsbeckens sowie die Aufrüstung der bestehenden Regenüberlaufbecken mit Tauchwänden und die Nachrüstung der Blitzschutzanlagen in den Jahren 2019 bis 2021 durchzuführen."
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "title": "Kostenaufstellung Errichtung und Betrieb Mehrzweckhalle",
+      "reference": "MI-10/2019",
+      "proposal": {
+        "kind": "Mitteilungsvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Siehe Anlage."
+        ],
+        "costs": [
+          "Siehe Anlage."
+        ],
+        "decision": []
+      }
+    },
+    {
+      "number": "6",
+      "title": "Vollzug des BayKiBiG; Bedarfsanerkennung nach Art. 7 BayKiBiG für 24 Krippenplätze in den noch zu errichtenden provisorischen Räumen am Kindergarten Heckenacker",
+      "reference": "VL-74/2019",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Seit 2013 besteht für Kinder ab dem ersten bis zum dritten Lebensjahr ein Rechtsanspruch auf einen Krippenplatz. In Rothenburg sind derzeit 81 Plätze für Kinder unter 3 Jahren vorhanden bei 196 mit Wohnsitz in Rothenburg gemeldeten Kindern von einem bis zum dritten Lebensjahr. Die Nachfrage nach Krippenplätzen nimmt stetig zu. Um den Bedarf kurzfristig zu decken, ist beabsichtigt, mit Containermodulen bis zu 24 zusätzliche Plätze zu schaffen.",
+          "Die Evang.-Luth. Kirchengemeinde St. Jakob hat sich bereits bereit erklärt, die Trägerschaft für 12 Plätze zu übernehmen. Diese zusätzlichen 12 Krippenplätze sollen an den Kindergarten im Heckenacker angedockt werden. Für weitere 12 Plätze wird von der Verwaltung noch nach einer Lösung gesucht. Auf Grund der Nachfrage schlägt die Verwaltung schlägt vor, diese zusätzlichen 24 Plätze als bedarfsnotwendig anzuerkennen.",
+          "Mittelfristig (in zwei bis drei Jahren) sollen diese Plätze dann in einen neuen Kindergarten überführt werden."
+        ],
+        "costs": [
+          "Mietkosten Containermodule jährlich ca. 30.000 €",
+          "Strom, Versicherungen etc. jährlich ca. 5.000 €",
+          "Bereitstellung Infrastruktureinrichtung einmalig ca. 50.000 € Städt. Anteil nach BayKiBiG jährlich ca. 100.000 € Einrichtungsgegenstände einmalig ca. 10.000 €.",
+          "Die zusätzlichen Kosten sind z.T. bereits im Haushalt 2019 hinterlegt."
+        ],
+        "decision": [
+          "Die bis zu 24 zusätzlichen Krippenplätze in den noch zu schaffenden provisorischen Unterkünften werden als bedarfsnotwendig anerkannt."
+        ]
+      }
+    },
+    {
+      "number": "7",
+      "title": "Fortführung der offenen Ganztagsbetreuung im Schuljahr 2019/20",
+      "reference": "VL-91/2019",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Schul- und Sportverwaltung",
+        "background": [
+          "Seit Beginn des Schuljahres 2016/17 gibt es in der Grundschule das Angebot der offenen Ganztagsbetreuung. Diese wurde sehr gut angenommen. Im Schuljahr 2018/19 konnten insgesamt 9 Gruppen (davon 4 Kurzgruppen) gebildet werden. Hierfür steht im lfd. Schuljahr ein Gesamtbudget i. H. v. 213.200,00 € durch den Freistaat Bayern zur Verfügung. Hierin ist der gesetzlich vorgeschriebene Mitfinanzierungsanteil des Sachaufwandsträgers i. H. v. insgesamt 47.500,00 € enthalten.",
+          "Die Durchführung der offenen Ganztagsbetreuung erfolgt mit der Jugendhilfe Creglingen e. V. als freiem gemeinnützigem Träger. Dies soll auch im neuen Schuljahr 2019/20 so fortgesetzt werden."
+        ],
+        "costs": [
+          "Davon ausgehend, dass sich aufgrund der Anmeldungen wieder die gleiche Anzahl an Gruppen ergibt, beträgt die gesetzl. festgelegte Mitfinanzierung der Stadt als Sachaufwandsträger im Schuljahr 2019/20 voraussichtlich 47.500,00 €. Sollte sich eine andere Gruppenkonstellation (zusätzliche oder weniger Gruppen) ergeben, erhöht bzw. verringert sich dieser Betrag entsprechend."
+        ],
+        "decision": [
+          "Die Stadt Rothenburg o.d.T. als Sachaufwandsträger der Grundschule stimmt der Fortsetzung der offenen Ganztagsbetreuung im Schuljahr 2019/20 zu und trägt die gesetzlich festgelegte Mitfinanzierung."
+        ]
+      }
+    },
+    {
+      "number": "8",
+      "title": "Bauleitplanung der Stadt Rothenburg ob der Tauber; Aufstellung eines vorhabenbezogenen Bebauungsplans Nr. XXXV \"Solarpark Oberer Weidleinsweg\" und 14. Tektur des Flächennutzungsplanes der Stadt Rothenburg ob der Tauber",
+      "reference": "VL-92/2019",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Der Antragsteller beabsichtigt westlich bzw. nördlich des Oberen Kaiserwegs eine Photovoltaik-Freiflächenanlage zu errichten. Der geplante Geltungsbereich umfasst eine Fläche von ca. 1,5 ha. Die Photovoltaikanlage hat eine Anlagenleistung von ca. 750 kW/p.",
+          "Die im Lageplan dargestellte Fläche befindet sich aktuell im baurechtlichen Außenbereich nach § 35 BauGB. Aus diesem Grund ist die Aufstellung eines vorhabenbezogenen Bebauungsplanes und die 14. Tektur des Flächennutzungsplanes erforderlich.",
+          "Der Bebauungsplan ist im regulären Verfahren nach § 1 ff BauGB aufzustellen und würde die Bezeichnung Nr. XXXV „Solarpark Oberer Weidleinsweg“ erhalten. Gleichzeitig handelt es sich um einen vorhabenbezogenen Bebauungsplan (§ 12 BauGB), dem ein städtebaulicher Vertrag zugrunde gelegt wird.",
+          "Grundsätzlich sollen Photovoltaik-Freiflächenanlagen auf „benachteiligten Flächen“ bzw. vorbelasteten Flächen entstehen (wie z. B. Flächen an Autobahnen, großen Gewerbegebieten etc.), jedoch grenzt die geplante Anlage an einem Gewerbegebiet bzw. befindet sich südlich der Bahnlinie Rothenburg – Schweinsdorf.",
+          "Im beiliegenden Antrag sind die Sichtachsen der Photovoltaikanlage dargestellt. Durch die Errichtung einer Photovoltaik-Freiflächenanlage wird es eine gewisse optische Fernwirkung geben. Durch bestimmte Festsetzungen im Bebauungsplan (z. B. Höhe und Gestaltung der Module, Eingrünung) könnte diese optische Fernwirkung lediglich eingeschränkt werden.",
+          "Der Geltungsbereich erstreckt sich auf Teilflächen der Flur-Nrn. 2478, 2483, 2485 und 2486 der Gemarkung Rothenburg ob der Tauber (siehe beiliegender Lageplan) und befindet sich südlich der Bahnstrecke Rothenburg – Schweinsdorf und östlich bzw. nördlich des Oberen Kaiserwegs."
+        ],
+        "costs": [],
+        "decision": [
+          "Der Stadtrat beschließt die Aufstellung des Bebauungsplanes XXXV „Solarpark Oberer Weidleinsweg“ sowie die 14. Tektur des Flächennutzungsplans gemäß der Sachverhaltsdarstellung und des beiliegenden Lageplans. Der Aufstellungsbeschluss ist gemäß § 2 Abs. 1 öffentlich bekannt zu machen."
+        ]
+      }
+    },
+    {
+      "number": "9",
+      "title": "Vergaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "9.1",
+      "title": "Verschiedene städtische und hospitalische Gebäude, Rothenburg ob der Tauber – Elektroinstallationsarbeiten",
+      "reference": "VL-42/2019",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Zentrale Vergabestelle",
+        "background": [
+          "Die Ausschreibung der Rahmenvereinbarungen für regelmäßig wiederkehrende Bauunterhaltungsarbeiten in verschiedenen städtischen und hospitalischen Gebäuden erfolgte für die Zeit vom 01.05.2019 bis 30.04.2020. Der Vertrag mit der Fa. Ernst Kaupert, Rothenburg ob der Tauber endet mit Ablauf des 30.04.2019.",
+          "1. Verfahren:",
+          "Die Arbeiten wurden als Rahmenvereinbarung für Zeitvertragsarbeiten im Angebotsverfahren auf der Grundlage der Vergabe- und Vertragsordnung für Bauleistungen (VOB/A) i. V. m. der Bekanntmachung des Bayerischen Staatsministeriums des Innern und für Integration über die Vergabe von Aufträgen im kommunalen Bereich vom 31. Juli 2018, beschränkt ausgeschrieben.",
+          "2. Anzahl der Bieter:",
+          "Von den acht von der Zentralen Vergabestelle zur Angebotsabgabe aufgeforderten geeigneten Unternehmen beteiligten sich am Eröffnungstermin zwei Bieter.",
+          "3. Vergabevorschlag des Architektur-/Ingenieurbüros:",
+          "Es wurde kein Büro beauftragt. Die Prüfung und Wertung der eingegangenen Angebote erfolgte von der Zentralen Vergabestelle in enger Zusammenarbeit mit dem Zentralen Immobilienmanagement.",
+          "4. Vergabevorschlag der Zentralen Vergabestelle:",
+          "Die eingereichten Angebote der Bieter wurden auf Einhaltung der gestellten Anforderungen, insbesondere in rechnerischer, technischer und wirtschaftlicher Hinsicht geprüft. Die Zentrale Vergabestelle schlägt nach Prüfung der Zuschlags- und Eignungskriterien vor, der bestbietenden Fa. Gehringer Elektrotechnik GmbH, [Anschrift im Original] den Auftrag auf der Grundlage des Angebotes vom 25.03.2019 zu erteilen."
+        ],
+        "costs": [
+          "Mittel stehen im Haushalt zur Verfügung. Kostenschätzung: brutto 86.870,00 €; Auftragssumme: brutto 73.171,08 €; Minderkosten: brutto 13.698,92 €. Die Angebotssumme der Fa. Gehringer Elektrotechnik GmbH, Rothenburg ob der Tauber liegt damit unter den Ansätzen der Kostenschätzung. Die Einheitspreise wurden überprüft. Dabei wurden keine untersetzten Preise oder Auffälligkeiten festgestellt. Das Angebot erscheint deshalb auskömmlich und angemessen."
+        ],
+        "decision": [
+          "Der Auftrag für die Elektroinstallationsarbeiten für verschiedene städtische und hospitalische Gebäude, Rothenburg ob der Tauber für die Zeit vom 01.05.2019 bis 30.04.2020 wird der Fa. Gehringer Elektrotechnik GmbH, [Anschrift im Original] erteilt. Auftragsgrundlage ist das Angebot vom 25.03.2019. Die Auftragssumme beträgt brutto 73.171,08 €."
+        ]
+      }
+    },
+    {
+      "number": "9.2",
+      "title": "Verschiedene städtische und hospitalische Gebäude, Rothenburg ob der Tauber – Bodenbelagsarbeiten",
+      "reference": "VL-43/2019",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Zentrale Vergabestelle",
+        "background": [
+          "Die Ausschreibung der Rahmenvereinbarungen für regelmäßig wiederkehrende Bauunterhaltungsarbeiten in verschiedenen städtischen und hospitalischen Gebäuden erfolgte für die Zeit vom 01.05.2019 bis 30.04.2020. Der Vertrag mit der Fa. Kotzmann, Dettelbach endet mit Ablauf des 30.04.2019.",
+          "1. Verfahren:",
+          "Die Arbeiten wurden als Rahmenvereinbarung für Zeitvertragsarbeiten im Angebotsverfahren auf der Grundlage der Vergabe- und Vertragsordnung für Bauleistungen (VOB/A) i. V. m. der Bekanntmachung des Bayerischen Staatsministeriums des Innern und für Integration über die Vergabe von Aufträgen im kommunalen Bereich vom 31. Juli 2018, beschränkt ausgeschrieben.",
+          "2. Anzahl der Bieter:",
+          "Von den acht von der Zentralen Vergabestelle zur Angebotsabgabe aufgeforderten geeigneten Unternehmen beteiligten sich am Eröffnungstermin vier Bieter.",
+          "3. Vergabevorschlag des Architektur-/Ingenieurbüros:",
+          "Es wurde kein Büro beauftragt. Die Prüfung und Wertung der eingegangenen Angebote erfolgte von der Zentralen Vergabestelle in enger Zusammenarbeit mit dem Zentralen Immobilienmanagement.",
+          "4. Vergabevorschlag der Zentralen Vergabestelle:",
+          "Die eingereichten Angebote der Bieter wurden auf Einhaltung der gestellten Anforderungen, insbesondere in rechnerischer, technischer und wirtschaftlicher Hinsicht geprüft. Die Zentrale Vergabestelle schlägt nach Prüfung der Zuschlags- und Eignungskriterien vor, der bestbietenden Fa. Wachtler Raumausstattung, [Anschrift im Original] den Auftrag auf der Grundlage des Angebotes vom 15.03.2019 zu erteilen."
+        ],
+        "costs": [
+          "Mittel stehen im Haushalt zur Verfügung. Kostenschätzung: brutto 70.000,00 €; Auftragssumme: brutto 50.835,82 € (inkl. 2 % Preisnachlass ohne Bedingung); Minderkosten: brutto 19.164,18 €. Die Angebotssumme der Fa. liegt damit unter den Ansätzen der Kostenschätzung. Die Einheitspreise wurden überprüft. Es wurden keine untersetzten Preise oder Auffälligkeiten festgestellt. Das Angebot erscheint deshalb auskömmlich und angemessen."
+        ],
+        "decision": [
+          "Der Auftrag für die Bodenbelagsarbeiten für verschiedene städtische und hospitalische Gebäude, Rothenburg ob der Tauber für die Zeit vom 01.05.2019 bis 30.04.2020 wird der Fa. Wachtler Raumausstattung, [Anschrift im Original] erteilt. Auftragsgrundlage ist das Angebot vom 15.03.2019. Die Auftragssumme beträgt brutto 50.835,82 € (inkl. 2 % Preisnachlass ohne Bedingung)."
+        ]
+      }
+    },
+    {
+      "number": "9.3",
+      "title": "Verschiedene städtische und hospitalische Gebäude, Rothenburg ob der Tauber – Fliesen- und Plattenarbeiten",
+      "reference": "VL-44/2019",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Zentrale Vergabestelle",
+        "background": [
+          "Die Ausschreibung der Rahmenvereinbarungen für regelmäßig wiederkehrende Bauunterhaltungsarbeiten in verschiedenen städtischen und hospitalischen Gebäuden erfolgte für die Zeit vom 01.05.2019 bis 30.04.2020. Der Vertrag mit der Fa. G. Budweiser GmbH, Ansbach endet mit Ablauf des 30.04.2019.",
+          "1. Verfahren:",
+          "Die Arbeiten wurden als Rahmenvereinbarung für Zeitvertragsarbeiten im Angebotsverfahren auf der Grundlage der Vergabe- und Vertragsordnung für Bauleistungen (VOB/A) i. V. m. der Bekanntmachung des Bayerischen Staatsministeriums des Innern und für Integration über die Vergabe von Aufträgen im kommunalen Bereich vom 31. Juli 2018, beschränkt ausgeschrieben.",
+          "2. Anzahl der Bieter:",
+          "Von den zwölf von der Zentralen Vergabestelle zur Angebotsabgabe aufgeforderten geeigneten Unternehmen beteiligten sich am Eröffnungstermin vier Bieter.",
+          "3. Vergabevorschlag des Architektur-/Ingenieurbüros:",
+          "Es wurde kein Büro beauftragt. Die Prüfung und Wertung der eingegangenen Angebote erfolgte von der Zentralen Vergabestelle in enger Zusammenarbeit mit dem Zentralen Immobilienmanagement.",
+          "4. Vergabevorschlag der Zentralen Vergabestelle:",
+          "Die eingereichten Angebote der Bieter wurden auf Einhaltung der gestellten Anforderungen, insbesondere in rechnerischer, technischer und wirtschaftlicher Hinsicht geprüft. Die Zentrale Vergabestelle schlägt nach Prüfung aller Zuschlags- und Eignungskriterien vor, der bestbietenden Fa. Fliesen Jörke, [Anschrift im Original] den Auftrag auf der Grundlage des Angebotes vom 20.03.2019 zu erteilen."
+        ],
+        "costs": [
+          "Mittel stehen im Haushalt zur Verfügung. Kostenschätzung: brutto 84.000,00 €; Auftragssumme: brutto 79.829,37 €; Minderkosten: brutto 4.170,63 €. Die Angebotssumme der Fa. Fliesen Jörke, Rothenburg ob der Tauber liegt damit unter den Ansätzen der Kostenschätzung. Die Einheitspreise wurden überprüft. Dabei wurden keine Auffälligkeiten oder untersetzte Preise festgestellt. Das Angebot erscheint deshalb auskömmlich und angemessen."
+        ],
+        "decision": [
+          "Der Auftrag für die Fliesen- und Plattenarbeiten für verschiedene städtische und hospitalische Gebäude, Rothenburg ob der Tauber für die Zeit vom 01.05.2019 bis 30.04.2020 wird der Fa. Fliesen Jörke, [Anschrift im Original] erteilt. Auftragsgrundlage ist das Angebot vom 20.03.2019. Die Auftragssumme beträgt brutto 79.829,37 €."
+        ]
+      }
+    },
+    {
+      "number": "9.4",
+      "title": "Verschiedene städtische und hospitalische Gebäude, Rothenburg ob der Tauber – Heizungsinstallationsarbeiten",
+      "reference": "VL-45/2019",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Zentrale Vergabestelle",
+        "background": [
+          "Die Ausschreibung der Rahmenvereinbarungen für regelmäßig wiederkehrende Bauunterhaltungsarbeiten in verschiedenen städtischen und hospitalischen Gebäuden erfolgte für die Zeit vom 01.05.2019 bis 30.04.2020. Der Vertrag mit der Fa. Haustechnik Lungert GmbH, Langenfeld endet mit Ablauf des 30.04.2019.",
+          "1. Verfahren:",
+          "Die Arbeiten wurden als Rahmenvereinbarung für Zeitvertragsarbeiten im Angebotsverfahren auf der Grundlage der Vergabe- und Vertragsordnung für Bauleistungen (VOB/A) i. V. m. der Bekanntmachung des Bayerischen Staatsministeriums des Innern und für Integration über die Vergabe von Aufträgen im kommunalen Bereich vom 31. Juli 2018, beschränkt ausgeschrieben.",
+          "2. Anzahl der Bieter:",
+          "Von den zwölf von der Zentralen Vergabestelle zur Angebotsabgabe aufgeforderten geeigneten Unternehmen beteiligten sich am Eröffnungstermin drei Bieter.",
+          "3. Vergabevorschlag des Architektur-/Ingenieurbüros:",
+          "Es wurde kein Büro beauftragt. Die Prüfung und Wertung der eingegangenen Angebote erfolgte von der Zentralen Vergabestelle in enger Zusammenarbeit mit dem Zentralen Immobilienmanagement.",
+          "4. Vergabevorschlag der Zentralen Vergabestelle:",
+          "Die eingereichten Angebote der Bieter wurden auf Einhaltung der gestellten Anforderungen, insbesondere in rechnerischer, technischer und wirtschaftlicher Hinsicht geprüft. Die Zentrale Vergabestelle schlägt nach Prüfung der Zuschlags- und Eignungskriterien vor, der bestbietenden Fa. Georg Linder GmbH, [Anschrift im Original] den Auftrag auf der Grundlage des Angebotes vom 22.03.2019 zu erteilen."
+        ],
+        "costs": [
+          "Mittel stehen im Haushalt zur Verfügung. Kostenschätzung: brutto 116.000,00 €; Auftragssumme: brutto 122.840,13 € (inkl. 5 % Preisnachlass ohne Bedingung); Mehrkosten: brutto 6.840,13 €. Die Angebotssumme der Fa. Georg Linder GmbH, Niederstetten liegt damit über den Ansätzen der Kostenschätzung. Die höheren Einheitspreise sind der aktuellen Marktsituation und außergewöhnlich guten Auftragslage geschuldet und deswegen derzeit als marktüblich anzusehen."
+        ],
+        "decision": [
+          "Der Auftrag für die Heizungsinstallationsarbeiten für verschiedene städtische und hospitalische Gebäude, Rothenburg ob der Tauber für die Zeit vom 01.05.2019 bis 30.04.2020 wird der Fa. Georg Linder GmbH, [Anschrift im Original] erteilt. Auftragsgrundlage ist das Angebot vom 22.03.2019. Die Auftragssumme beträgt brutto 122.840,13 € (inkl. 5 % Preisnachlass ohne Bedingung)."
+        ]
+      }
+    },
+    {
+      "number": "9.5",
+      "title": "Verschiedene städtische und hospitalische Gebäude, Rothenburg ob der Tauber – Malerarbeiten",
+      "reference": "VL-46/2019",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Zentrale Vergabestelle",
+        "background": [
+          "Die Ausschreibung der Rahmenvereinbarungen für regelmäßig wiederkehrende Bauunterhaltungsarbeiten in verschiedenen städtischen und hospitalischen Gebäuden erfolgte für die Zeit vom 01.05.2019 bis 30.04.2020. Der Vertrag mit der Fa. Jürgen Gebhart, Neusitz endet mit Ablauf des 30.04.2019.",
+          "1. Verfahren:",
+          "Die Arbeiten wurden als Rahmenvereinbarung für Zeitvertragsarbeiten im Angebotsverfahren auf der Grundlage der Vergabe- und Vertragsordnung für Bauleistungen (VOB/A) i. V. m. der Bekanntmachung des Bayerischen Staatsministeriums des Innern und für Integration über die Vergabe von Aufträgen im kommunalen Bereich vom 31. Juli 2018, beschränkt ausgeschrieben.",
+          "2. Anzahl der Bieter:",
+          "Von den fünfzehn von der Zentralen Vergabestelle zur Angebotsabgabe aufgeforderten geeigneten Unternehmen beteiligten sich am Eröffnungstermin sechs Bieter.",
+          "3. Vergabevorschlag des Architektur-/Ingenieurbüros:",
+          "Es wurde kein Büro beauftragt. Die Prüfung und Wertung der eingegangenen Angebote erfolgte von der Zentralen Vergabestelle in enger Zusammenarbeit mit dem Zentralen Immobilienmanagement.",
+          "4. Vergabevorschlag der Zentralen Vergabestelle:",
+          "Die eingereichten Angebote der Bieter wurden auf Einhaltung der gestellten Anforderungen, insbesondere in rechnerischer, technischer und wirtschaftlicher Hinsicht geprüft. Die Zentrale Vergabestelle schlägt nach Prüfung der Zuschlags- und Eignungskriterien vor, der bestbietenden Fa. Jürgen Gebhart, [Anschrift im Original] den Auftrag auf der Grundlage des Angebotes vom 11.03.2019 zu erteilen."
+        ],
+        "costs": [
+          "Mittel stehen im Haushalt zur Verfügung. Kostenschätzung: brutto 146.000,00 €; Auftragssumme: brutto 107.210,67 €; Minderkosten: brutto 38.789,33 €. Die Angebotssumme der Fa. Jürgen Gebhart, Neusitz liegt damit unter den Ansätzen der Kostenschätzung. Die Einheitspreise wurden überprüft. Dabei wurden keine untersetzten Preise oder Auffälligkeiten festgestellt. Das Angebot erscheint deshalb auskömmlich und angemessen."
+        ],
+        "decision": [
+          "Der Auftrag für die Malerarbeiten für verschiedene städtische und hospitalische Gebäude, Rothenburg ob der Tauber für die Zeit vom 01.05.2019 bis 30.04.2020 wird der Fa. Jürgen Gebhart, [Anschrift im Original] erteilt. Auftragsgrundlage ist das Angebot vom 11.03.2019. Die Auftragssumme beträgt brutto 107.210,67 €."
+        ]
+      }
+    },
+    {
+      "number": "9.6",
+      "title": "Verschiedene städtische und hospitalische Gebäude, Rothenburg ob der Tauber – Maurerarbeiten",
+      "reference": "VL-47/2019",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Zentrale Vergabestelle",
+        "background": [
+          "Die Ausschreibung der Rahmenvereinbarungen für regelmäßig wiederkehrende Bauunterhaltungsarbeiten in verschiedenen städtischen und hospitalischen Gebäuden erfolgte für die Zeit vom 01.05.2019 bis 30.04.2020. Der Vertrag mit der Fa. Seybold Bauunternehmen, Rothenburg ob der Tauber endet mit Ablauf des 30.04.2019.",
+          "1. Verfahren:",
+          "Die Arbeiten wurden als Rahmenvereinbarung für Zeitvertragsarbeiten im Angebotsverfahren auf der Grundlage der Vergabe- und Vertragsordnung für Bauleistungen (VOB/A) i. V. m. der Bekanntmachung des Bayerischen Staatsministeriums des Innern und für Integration über die Vergabe von Aufträgen im kommunalen Bereich vom 31. Juli 2018, beschränkt ausgeschrieben.",
+          "2. Anzahl der Bieter:",
+          "Von den elf von der Zentralen Vergabestelle zur Angebotsabgabe aufgeforderten geeigneten Unternehmen beteiligten sich am Eröffnungstermin sechs Bieter.",
+          "3. Vergabevorschlag des Architektur-/Ingenieurbüros:",
+          "Es wurde kein Büro beauftragt. Die Prüfung und Wertung der eingegangenen Angebote erfolgte von der Zentralen Vergabestelle in enger Zusammenarbeit mit dem Zentralen Immobilienmanagement.",
+          "4. Vergabevorschlag der Zentralen Vergabestelle:",
+          "Die eingereichten Angebote der Bieter wurden auf Einhaltung der gestellten Anforderungen, insbesondere in rechnerischer, technischer und wirtschaftlicher Hinsicht geprüft. Die Zentrale Vergabestelle schlägt nach Prüfung der Zuschlags- und Eignungskriterien vor, der bestbietenden Fa. Seybold Bauunternehmen, [Anschrift im Original] den Auftrag auf der Grundlage des Angebotes vom 25.03.2019 zu erteilen."
+        ],
+        "costs": [
+          "Mittel stehen im Haushalt zur Verfügung. Kostenschätzung: brutto 62.000,00 €; Auftragssumme: brutto 52.913,89 €; Minderkosten: brutto 9.086,11 €. Die Angebotssumme der Fa. Seybold Bauunternehmen, Rothenburg ob der Tauber liegt damit unter den Ansätzen der Kostenschätzung. Die Einheitspreise wurden überprüft. Es gab keine Auffälligkeiten. Das Angebot erscheint deshalb auskömmlich und angemessen."
+        ],
+        "decision": [
+          "Der Auftrag für die Maurerarbeiten für verschiedene städtische und hospitalische Gebäude, Rothenburg ob der Tauber für die Zeit vom 01.05.2019 bis 30.04.2020 wird der Fa. Seybold Bauunternehmen, [Anschrift im Original] erteilt. Auftragsgrundlage ist das Angebot vom 25.03.2019. Die Auftragssumme beträgt brutto 52.913,89 €."
+        ]
+      }
+    },
+    {
+      "number": "9.7",
+      "title": "Verschiedene städtische und hospitalische Gebäude, Rothenburg ob der Tauber – Putz- und Trockenbauarbeiten",
+      "reference": "VL-48/2019",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Zentrale Vergabestelle",
+        "background": [
+          "Die Ausschreibung der Rahmenvereinbarungen für regelmäßig wiederkehrende Bauunterhaltungsarbeiten in verschiedenen städtischen und hospitalischen Gebäuden erfolgte für die Zeit vom 01.05.2019 bis 30.04.2020. Der Vertrag mit der Fa. ho-mar GmbH, Gebsattel endet mit Ablauf des 30.04.2019.",
+          "1. Verfahren:",
+          "Die Arbeiten wurden als Rahmenvereinbarung für Zeitvertragsarbeiten im Angebotsverfahren auf der Grundlage der Vergabe- und Vertragsordnung für Bauleistungen (VOB/A) i. V. m. der Bekanntmachung des Bayerischen Staatsministeriums des Innern und für Integration über die Vergabe von Aufträgen im kommunalen Bereich vom 31. Juli 2018, beschränkt ausgeschrieben.",
+          "2. Anzahl der Bieter:",
+          "Von den sechzehn von der Zentralen Vergabestelle zur Angebotsabgabe aufgeforderten geeigneten Unternehmen beteiligten sich am Eröffnungstermin sechs Bieter.",
+          "3. Vergabevorschlag des Architektur-/Ingenieurbüros:",
+          "Es wurde kein Büro beauftragt. Die Prüfung und Wertung der eingegangenen Angebote erfolgte von der Zentralen Vergabestelle in enger Zusammenarbeit mit dem Zentralen Immobilienmanagement.",
+          "4. Vergabevorschlag der Zentralen Vergabestelle:",
+          "Die eingereichten Angebote der Bieter wurden auf Einhaltung der gestellten Anforderungen, insbesondere in rechnerischer, technischer und wirtschaftlicher Hinsicht geprüft. Die Zentrale Vergabestelle schlägt nach Prüfung der Zuschlags- und Eignungskriterien vor, der bestbietenden Fa. ho-mar GmbH, [Anschrift im Original] den Auftrag auf der Grundlage des Angebotes vom 07.03.2019 zu erteilen."
+        ],
+        "costs": [
+          "Mittel stehen im Haushalt zur Verfügung. Kostenschätzung: brutto 147.000,00 €; Auftragssumme: brutto 121.736,41 €; Minderkosten: brutto 25.263,59 €. Die Angebotssumme der Fa. homar GmbH, Gebsattel liegt damit unter den Ansätzen der Kostenschätzung. Die Einheitspreise wurden überprüft. Es wurde keine untersetzten Preise und Auffälligkeiten festgestellt. Das Angebot erscheint deshalb auskömmlich und angemessen."
+        ],
+        "decision": [
+          "Der Auftrag für die Putz- und Trockenbauarbeiten für verschiedene städtische und hospitalische Gebäude, Rothenburg ob der Tauber für die Zeit vom 01.05.2019 bis 30.04.2020 wird der Fa. ho-mar GmbH, [Anschrift im Original] erteilt. Auftragsgrundlage ist das Angebot vom 07.03.2019. Die Auftragssumme beträgt brutto 121.736,41 €."
+        ]
+      }
+    },
+    {
+      "number": "9.8",
+      "title": "Verschiedene städtische und hospitalische Gebäude, Rothenburg ob der Tauber – Sanitärinstallationsarbeiten",
+      "reference": "VL-49/2019",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Zentrale Vergabestelle",
+        "background": [
+          "Die Ausschreibung der Rahmenvereinbarungen für regelmäßig wiederkehrende Bauunterhaltungsarbeiten in verschiedenen städtischen und hospitalischen Gebäuden erfolgte für die Zeit vom 01.05.2019 bis 30.04.2020. Der Vertrag mit der Fa. Lungert Haustechnik GmbH, Langenfeld endet mit Ablauf des 30.04.2019.",
+          "1. Verfahren:",
+          "Die Arbeiten wurden als Rahmenvereinbarung für Zeitvertragsarbeiten im Angebotsverfahren auf der Grundlage der Vergabe- und Vertragsordnung für Bauleistungen (VOB/A) i. V. m. der Bekanntmachung des Bayerischen Staatsministeriums des Innern und für Integration über die Vergabe von Aufträgen im kommunalen Bereich vom 31. Juli 2018, beschränkt ausgeschrieben.",
+          "2. Anzahl der Bieter:",
+          "Von den zwölf von der Zentralen Vergabestelle zur Angebotsabgabe aufgeforderten geeigneten Unternehmen beteiligten sich am Eröffnungstermin drei Bieter.",
+          "3. Vergabevorschlag des Architektur-/Ingenieurbüros:",
+          "Es wurde kein Büro beauftragt. Die Prüfung und Wertung der eingegangenen Angebote erfolgte von der Zentralen Vergabestelle in enger Zusammenarbeit mit dem Zentralen Immobilienmanagement.",
+          "4. Vergabevorschlag der Zentralen Vergabestelle:",
+          "Die eingereichten Angebote der Bieter wurden auf Einhaltung der gestellten Anforderungen, insbesondere in rechnerischer, technischer und wirtschaftlicher Hinsicht geprüft. Die Zentrale Vergabestelle schlägt nach Prüfung der Zuschlags- und Eignungskriterien vor, der bestbietenden Fa. Georg Linder GmbH, [Anschrift im Original] den Auftrag auf der Grundlage des Angebotes vom 22.03.2019 zu erteilen."
+        ],
+        "costs": [
+          "Mittel stehen im Haushalt zur Verfügung. Kostenschätzung: brutto 142.000,00 €; Auftragssumme: brutto 153.160,14 € (inkl. 5 % Preisnachlass ohne Bedingung); Mehrkosten: brutto 11.160,14 €. Die Angebotssumme der Fa. Georg Linder GmbH, Niederstetten liegt damit über den Ansätzen der Kostenschätzung. Die höheren Einheitspreise sind der aktuellen Marktsituation und außergewöhnlich guten Auftragslage geschuldet und deswegen derzeit als marktüblich anzusehen."
+        ],
+        "decision": [
+          "Der Auftrag für die Sanitärinstallationsarbeiten für verschiedene städtische und hospitalische Gebäude, Rothenburg ob der Tauber für die Zeit vom 01.05.2019 bis 30.04.2020 wird der Fa. Georg Linder GmbH, [Anschrift im Original] erteilt. Auftragsgrundlage ist das Angebot vom 22.03.2019. Die Auftragssumme beträgt brutto 153.160,14 € (inkl. 5 % Preisnachlass ohne Bedingung)."
+        ]
+      }
+    },
+    {
+      "number": "9.9",
+      "title": "Verschiedene städtische und hospitalische Gebäude, Rothenburg ob der Tauber – Schreinerarbeiten",
+      "reference": "VL-51/2019",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Zentrale Vergabestelle",
+        "background": [
+          "Die Ausschreibung der Rahmenvereinbarungen für regelmäßig wiederkehrende Bauunterhaltungsarbeiten in verschiedenen städtischen und hospitalischen Gebäuden erfolgte für die Zeit vom 01.05.2019 bis 30.04.2020. Der Vertrag mit der Fa. Holzwerkstatt Johannes Göttfert, Neusitz endet mit Ablauf des 30.04.2019.",
+          "1. Verfahren:",
+          "Die Arbeiten wurden als Rahmenvereinbarung für Zeitvertragsarbeiten im Angebotsverfahren auf der Grundlage der Vergabe- und Vertragsordnung für Bauleistungen (VOB/A) i. V. m. der Bekanntmachung des Bayerischen Staatsministeriums des Innern und für Integration über die Vergabe von Aufträgen im kommunalen Bereich vom 31. Juli 2018, beschränkt ausgeschrieben.",
+          "2. Anzahl der Bieter:",
+          "Von den zehn von der Zentralen Vergabestelle zur Angebotsabgabe aufgeforderten geeigneten Unternehmen beteiligten sich am Eröffnungstermin zwei Bieter.",
+          "3. Vergabevorschlag des Architektur-/Ingenieurbüros:",
+          "Es wurde kein Büro beauftragt. Die Prüfung und Wertung der eingegangenen Angebote erfolgte von der Zentralen Vergabestelle in enger Zusammenarbeit mit dem Zentralen Immobilienmanagement.",
+          "4. Vergabevorschlag der Zentralen Vergabestelle:",
+          "Die eingereichten Angebote der Bieter wurden auf Einhaltung der gestellten Anforderungen, insbesondere in rechnerischer, technischer und wirtschaftlicher Hinsicht geprüft. Die Zentrale Vergabestelle schlägt nach Prüfung aller Zuschlags- und Eignungskriterien vor, der bestbietenden Fa. Holzwerkstatt Johannes Göttfert, [Anschrift im Original] den Auftrag auf der Grundlage des Angebotes vom 25.03.2019 zu erteilen."
+        ],
+        "costs": [
+          "Mittel stehen im Haushalt zur Verfügung. Kostenschätzung: brutto 67.000,00 €; Auftragssumme: brutto 58.788,98 €; Minderkosten: brutto 8.211,02 €. Die Angebotssumme der Fa. Holzwerkstatt Johannes Göttfert, Neusitz liegt damit unter den Ansätzen der Kostenschätzung. Die Einheitspreise wurden überprüft. Dabei gab es keine Auffälligkeiten auf untersetzte Einheitspreise. Das Angebot erscheint deshalb auskömmlich und angemessen."
+        ],
+        "decision": [
+          "Der Auftrag für die Schreinerarbeiten für verschiedene städtische und hospitalische Gebäude, Rothenburg ob der Tauber für die Zeit vom 01.05.2019 bis 30.04.2020 wird der Fa. Holzwerkstatt Johannes Göttfert, [Anschrift im Original] erteilt. Auftragsgrundlage ist das Angebot vom 25.03.2019. Die Auftragssumme beträgt brutto 58.788,98 €."
+        ]
+      }
+    },
+    {
+      "number": "9.10",
+      "title": "Verschiedene städtische und hospitalische Gebäude, Rothenburg ob der Tauber – Zimmerer- und Holzbauarbeiten",
+      "reference": "VL-52/2019",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Zentrale Vergabestelle",
+        "background": [
+          "Die Ausschreibung der Rahmenvereinbarungen für regelmäßig wiederkehrende Bauunterhaltungsarbeiten in verschiedenen städtischen und hospitalischen Gebäuden erfolgte für die Zeit vom 01.05.2019 bis 30.04.2020. Der Vertrag mit der Fa. Friedrich Schurz & Sohn KG, Schillingsfürst endet mit Ablauf des 30.04.2019.",
+          "1. Verfahren:",
+          "Die Arbeiten wurden als Rahmenvereinbarung für Zeitvertragsarbeiten im Angebotsverfahren auf der Grundlage der Vergabe- und Vertragsordnung für Bauleistungen (VOB/A) i. V. m. der Bekanntmachung des Bayerischen Staatsministeriums des Innern und für Integration über die Vergabe von Aufträgen im kommunalen Bereich vom 31. Juli 2018, beschränkt ausgeschrieben.",
+          "2. Anzahl der Bieter:",
+          "Von den zwölf von der Zentralen Vergabestelle zur Angebotsabgabe aufgeforderten geeigneten Unternehmen beteiligten sich am Eröffnungstermin fünf Bieter.",
+          "3. Vergabevorschlag des Architektur-/Ingenieurbüros:",
+          "Es wurde kein Büro beauftragt. Die Prüfung und Wertung der eingegangenen Angebote erfolgte von der Zentralen Vergabestelle in enger Zusammenarbeit mit dem Zentralen Immobilienmanagement.",
+          "4. Vergabevorschlag der Zentralen Vergabestelle:",
+          "Die eingereichten Angebote der Bieter wurden auf Einhaltung der gestellten Anforderungen, insbesondere in rechnerischer, technischer und wirtschaftlicher Hinsicht geprüft. Die Zentrale Vergabestelle schlägt nach Prüfung aller Zuschlags- und Eignungskriterien vor, der bestbietenden Fa. Lederer Zimmerei GmbH, [Anschrift im Original] den Auftrag auf der Grundlage des Angebotes vom 04.03.2019 zu erteilen."
+        ],
+        "costs": [
+          "Mittel stehen im Haushalt zur Verfügung. Kostenschätzung: brutto 78.500,00 €; Auftragssumme: brutto 61.432,80 €; Minderkosten: brutto 17.067,20 €. Die Angebotssumme der Fa. Lederer Zimmerei GmbH, Flachslanden liegt damit unter den Ansätzen der Kostenschätzung. Die Einheitspreise wurden überprüft. Dabei waren keine untersetzten Preise und Auffälligkeiten festzustellen. Das Angebot erscheint deshalb auskömmlich und angemessen."
+        ],
+        "decision": [
+          "Der Auftrag für die Zimmerer- und Holzbauarbeiten für verschiedene städtische und hospitalische Gebäude, Rothenburg ob der Tauber für die Zeit vom 01.05.2019 bis 30.04.2020 wird der Fa. Lederer Zimmerei GmbH, [Anschrift im Original] erteilt. Auftragsgrundlage ist das Angebot vom 04.03.2019. Die Auftragssumme beträgt brutto 61.432,80 €."
+        ]
+      }
+    },
+    {
+      "number": "9.11",
+      "title": "Seniorenwohnen Bürgerheim, Spitalhof 4, Rothenburg ob der Tauber – LV02 Stahlbauarbeiten",
+      "reference": "VL-53/2019",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Zentrale Vergabestelle",
+        "background": [
+          "Im Gebäude Spitalhof 4 sind bauliche und anlagentechnische Brandschutzmaßnahmen sowie die Erneuerung der Technischen Gebäudeausrüstung notwendig. Auf die Beschlüsse des Bauausschusses vom 15.01.2018 und des Stadtrates vom 20.12.2018 wird verwiesen. Die erforderlichen Bauleistungen wurden ausgeschrieben.",
+          "1. Verfahren:",
+          "Die Arbeiten wurden auf der Grundlage der Vergabe- und Vertragsordnung für Bauleistungen (VOB/A) öffentlich ausgeschrieben.",
+          "2. Anzahl der Bieter:",
+          "Die Vergabeunterlagen wurden auf der elektronischen Vergabeplattform bereitgestellt und von zwölf Bietern heruntergeladen. Am Eröffnungstermin beteiligten sich zehn Bieter.",
+          "3. Vergabevorschlag des Architektur-/Ingenieurbüros:",
+          "Das Architekturbüro Andreas Burkart, Rothenburg ob der Tauber schlägt nach Prüfung und Wertung der eingereichten Angebote insbesondere in rechnerischer, wirtschaftlicher und technischer Hinsicht vor, der Fa. Alfred Benz Bauschlosserei-Metallbau, [Anschrift im Original] den Auftrag auf der Grundlage des Angebotes vom 11.03.2019 zu erteilen.",
+          "4. Vergabevorschlag der Zentralen Vergabestelle:",
+          "Nach Prüfung der Zuschlags- und Eignungskriterien schließt sich die Zentrale Vergabestelle dem Vergabevorschlag des Architekturbüros an. Alleiniges Zuschlagskriterium ist der Preis. Die Fa. Alfred Benz Bauschlosserei-Metallbau, Creglingen hat das günstigste Angebot abgegeben."
+        ],
+        "costs": [
+          "Mittel stehen nach derzeitigem Stand im Haushalt zur Verfügung. Kostenberechnung: brutto 53.275,00 €; Auftragssumme: brutto 54.919,26 €; Mehrkosten: brutto 1.644,26 €. Die Angebotsendsumme der Fa. Alfred Benz Bauschlosserei-Metallbau, Creglingen liegt damit über den Ansätzen der Kostenschätzung. Die höheren Einheitspreise sind der aktuellen Marktsituation und außergewöhnlich guten Auftragslage geschuldet und deswegen derzeit als marktüblich anzusehen."
+        ],
+        "decision": [
+          "Der Auftrag für die Stahlbauarbeiten im Seniorenwohnen Bürgerheim, Spitalhof 4, Rothenburg ob der Tauber wird der Fa. Alfred Benz Bauschlosserei-Metallbau, [Anschrift im Original] erteilt. Auftragsgrundlage ist das Angebot vom 11.03.2019. Die Auftragssumme beträgt brutto 54.919,26 €."
+        ]
+      }
+    },
+    {
+      "number": "9.12",
+      "title": "Seniorenwohnen Bürgerheim, Spitalhof 4, Rothenburg ob der Tauber – LV04.1 Türen Holz",
+      "reference": "VL-56/2019",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Zentrale Vergabestelle",
+        "background": [
+          "Im Gebäude Spitalhof 4 sind bauliche und anlagentechnische Brandschutzmaßnahmen sowie die Erneuerung der Technischen Gebäudeausrüstung notwendig. Auf die Beschlüsse des Bauausschusses vom 15.01.2018 und des Stadtrates vom 20.12.2018 wird verwiesen. Die erforderlichen Bauleistungen wurden ausgeschrieben.",
+          "1. Verfahren:",
+          "Die Arbeiten wurden auf der Grundlage der Vergabe- und Vertragsordnung für Bauleistungen (VOB/A) öffentlich ausgeschrieben.",
+          "2. Anzahl der Bieter:",
+          "Die Vergabeunterlagen wurden auf der elektronischen Vergabeplattform bereitgestellt und von sechs Bietern heruntergeladen. Am Eröffnungstermin beteiligte sich ein Bieter.",
+          "3. Vergabevorschlag des Architektur-/Ingenieurbüros:",
+          "Das Architekturbüro Andreas Burkart, Rothenburg ob der Tauber schlägt nach Prüfung und Wertung des eingereichten Angebotes insbesondere in rechnerischer, wirtschaftlicher und technischer Hinsicht vor, der Fa. Schreinerei Ott, [Anschrift im Original] den Auftrag auf der Grundlage des Angebotes vom 13.03.2019 zu erteilen.",
+          "4. Vergabevorschlag der Zentralen Vergabestelle:",
+          "Nach Prüfung der Zuschlags- und Eignungskriterien schließt sich die Zentrale Vergabestelle dem Vergabevorschlag des Architekturbüros an. Alleiniges Zuschlagskriterium ist der Preis."
+        ],
+        "costs": [
+          "Mittel stehen nach derzeitigem Stand im Haushalt zur Verfügung. Kostenberechnung: brutto 49.569,45 €; Auftragssumme: brutto 46.602,78 €; Minderkosten: brutto 2.966,67 €. Die Angebotsendsumme der Fa. Schreinerei Ott, Oettingen liegt damit unter den Ansätzen der Kostenberechnung. Die Einheitspreise wurden überprüft. Es wurden keine untersetzten Preise oder Aufälligkeiten festgestellt. Das Angebot erscheint deshalb auskömmlich und angemessen."
+        ],
+        "decision": [
+          "Der Auftrag für die Türen Holz im Seniorenwohnen Bürgerheim, Spitalhof 4, Rothenburg ob der Tauber wird der Fa. Schreinerei Ott, [Anschrift im Original] erteilt. Auftragsgrundlage ist das Angebot vom 13.03.2019. Die Auftragssumme beträgt brutto 46.602,78 €."
+        ]
+      }
+    },
+    {
+      "number": "9.13",
+      "title": "Seniorenwohnen Bürgerheim, Spitalhof 4, Rothenburg ob der Tauber – LV04.2 Türen Stahlrohrrahmen",
+      "reference": "VL-57/2019",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Zentrale Vergabestelle",
+        "background": [
+          "Im Gebäude Spitalhof 4 sind bauliche und anlagentechnische Brandschutzmaßnahmen sowie die Erneuerung der Technischen Gebäudeausrüstung notwendig. Auf die Beschlüsse des Bauausschusses vom 15.01.2018 und des Stadtrates vom 20.12.2018 wird verwiesen. Die erforderlichen Bauleistungen wurden ausgeschrieben.",
+          "1. Verfahren:",
+          "Die Arbeiten wurden auf der Grundlage der Vergabe- und Vertragsordnung für Bauleistungen (VOB/A) öffentlich ausgeschrieben.",
+          "2. Anzahl der Bieter:",
+          "Die Vergabeunterlagen wurden auf der elektronischen Vergabeplattform bereitgestellt und von fünf Bietern heruntergeladen. Am Eröffnungstermin beteiligten sich zwei Bieter.",
+          "3. Vergabevorschlag des Architektur-/Ingenieurbüros:",
+          "Das Architekturbüro Andreas Burkart, Rothenburg ob der Tauber schlägt nach Prüfung und Wertung der eingereichten Angebote insbesondere in rechnerischer, wirtschaftlicher und technischer Hinsicht vor, der Fa. Georg Diezinger GmbH, [Anschrift im Original] den Auftrag auf der Grundlage des Angebotes vom 14.03.2019 zu erteilen.",
+          "4. Vergabevorschlag der Zentralen Vergabestelle:",
+          "Nach Prüfung der Zuschlags- und Eignungskriterien schließt sich die Zentrale Vergabestelle dem Vergabevorschlag des Architekturbüros an. Alleiniges Zuschlagskriterium ist der Preis. Die Fa. Georg Diezinger GmbH, Leutershausen hat das günstigste Angebot abgegeben."
+        ],
+        "costs": [
+          "Mittel stehen nach derzeitigem Stand im Haushalt zur Verfügung. Kostenberechnung: brutto 95.624,83 €; Auftragssumme: brutto 91.344,40 €; Minderkosten: brutto 4.290,43 €. Die Angebotsendsumme der Fa. Georg Diezinger GmbH, Leutershausen liegt damit unter den Ansätzen der Kostenberechnung. Die Einheitspreise wurden überprüft. Es wurden keine untersetzten Preise oder Auffälligkeiten festgestellt. Das Angebot erscheint deshalb auskömmlich und angemessen."
+        ],
+        "decision": [
+          "Der Auftrag für die Türen Stahlrohrrahmen im Seniorenwohnen Bürgerheim, Spitalhof 4, Rothenburg ob der Tauber wird der Fa. Georg Diezinger GmbH, [Anschrift im Original] erteilt. Auftragsgrundlage ist das Angebot vom 14.03.2019. Die Auftragssumme beträgt brutto 91.344,40 €."
+        ]
+      }
+    },
+    {
+      "number": "9.14",
+      "title": "Seniorenwohnen Bürgerheim, Spitalhof 4, Rothenburg ob der Tauber – LV05 Fernmelde- und Informationstechnische Anlagen",
+      "reference": "VL-93/2019",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Zentrale Vergabestelle",
+        "background": [
+          "Im Gebäude Spitalhof 4 sind bauliche und anlagentechnische Brandschutzmaßnahmen sowie die Erneuerung der Technischen Gebäudeausrüstung notwendig. Auf die Beschlüsse des Bauausschusses vom 15.01.2018 und des Stadtrates vom 20.12.2018 wird verwiesen. Die erforderlichen Bauleistungen wurden ausgeschrieben.",
+          "1. Verfahren:",
+          "Die Arbeiten wurden auf der Grundlage der Vergabe- und Vertragsordnung für Bauleistungen (VOB/A) öffentlich ausgeschrieben.",
+          "2. Anzahl der Bieter:",
+          "Die Vergabeunterlagen wurden auf der elektronischen Vergabeplattform bereitgestellt und von drei Bietern heruntergeladen. Am Eröffnungstermin beteiligten sich ein Bieter.",
+          "3. Vergabevorschlag Architektur-/Ingenieurbüro:",
+          "Die fernmelde- und informationstechnischen Anlagen wurden allein von der Fa. Siemens AG, Nürnberg mit einer Angebotsendsumme in Höhe von brutto 274.035,10 € angeboten. Im Vergleich zur sachgerechten Kostenberechnung von brutto 143.841,25 €, ergibt dies eine Mehrung von 90,51 %. Die Ausschreibung sollte deshalb auf Grundlage des § 17 Abs. 1 Nr. 1 VOB/A in Verbindung mit § 16 d Abs.1 Nr. 1 VOB/A wegen des unangemessen hohen Preises aus wirtschaftlichen Gründen aufgehoben werden. Das Ingenieurbüro IGV GmbH, Weidenbach hält die Aufhebung für begründet und eine Freihändige Vergabe der Bauleistung für zielführend.",
+          "4. Vergabevorschlag der Zentralen Vergabestelle:",
+          "Nach Prüfung Sachverhalts schließt sich die Zentrale Vergabestelle dem Vorschlag des Ingenieurbüros an. Die Zulässigkeitsvoraussetzungen für eine Freihändige Vergabe nach VOB/A sind erfüllt. Das Ergebnis soll dem Stadtrat in seiner Sitzung am 23.05.2019 zur Entscheidung vorgelegt werden."
+        ],
+        "costs": [
+          "keine"
+        ],
+        "decision": [
+          "Die Ausschreibung für die fernmelde- und informationstechnischen Anlagen im Seniorenwohnen Bürgerheim, Spitalhof 4, Rothenburg ob der Tauber wird aufgehoben."
+        ]
+      }
+    },
+    {
+      "number": "9.15",
+      "title": "Seniorenwohnen Bürgerheim, Spitalhof 4, Rothenburg ob der Tauber – LV06 Abwasser-, Wasser- und Gasanlagen",
+      "reference": "VL-59/2019",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Zentrale Vergabestelle",
+        "background": [
+          "Im Gebäude Spitalhof 4 sind bauliche und anlagentechnische Brandschutzmaßnahmen sowie die Erneuerung der Technischen Gebäudeausrüstung notwendig. Auf die Beschlüsse des Bauausschusses vom 15.01.2018 und des Stadtrates vom 20.12.2018 wird verwiesen. Die erforderlichen Bauleistungen wurden ausgeschrieben.",
+          "1. Verfahren:",
+          "Die Arbeiten wurden auf der Grundlage der Vergabe- und Vertragsordnung für Bauleistungen (VOB/A) öffentlich ausgeschrieben.",
+          "2. Anzahl der Bieter:",
+          "Die Vergabeunterlagen wurden auf der elektronischen Vergabeplattform bereitgestellt und von fünf Bietern heruntergeladen. Am Eröffnungstermin beteiligten sich zwei Bieter.",
+          "3. Vergabevorschlag des Architektur-/Ingenieurbüros:",
+          "Das Ingenieurbüro IGA Ingenieurgesellschaft, Ansbach schlägt nach Prüfung und Wertung der eingereichten Angebote insbesondere in rechnerischer, wirtschaftlicher und technischer Hinsicht vor, der Fa. Bächner Heizungsbau GmbH, [Anschrift im Original] den Auftrag auf der Grundlage des Angebotes vom 19.03.2019 zu erteilen.",
+          "4. Vergabevorschlag der Zentralen Vergabestelle:",
+          "Nach Prüfung der Zuschlags- und Eignungskriterien schließt sich die Zentrale Vergabestelle dem Vergabevorschlag des Ingenieurbüros an. Alleiniges Zuschlagskriterium ist der Preis. Die Fa. Bächner Heizungsbau GmbH, Leutershausen hat unter Berücksichtigung der Instandhaltungsangebote das wirtschaftlichste Angebot abgegeben."
+        ],
+        "costs": [
+          "Mittel stehen nach derzeitigem Stand im Haushalt zur Verfügung. Kostenberechnung: brutto 91.894,35 €; Auftragssumme (ohne Instandhaltungsvergütung): brutto 70.225,97 €; Minderkosten: brutto 21.668,38 €. Die Angebotssumme der Fa. Bächner Heizungsbau GmbH, Leutershausen liegt damit unter den Ansätzen der Kostenberechnung. Die Einheitspreise wurden überprüft. Es wurden keine untersetzten Preise oder Auffälligkeiten festgestellt. Das Angebot erscheint deshalb auskömmlich und angemessen."
+        ],
+        "decision": [
+          "Der Auftrag für die Abwasser-, Wasser- und Gasanlagen im Seniorenwohnen Bürgerheim, Spitalhof 4, Rothenburg ob der Tauber wird der Fa. Bächner Heizungsbau GmbH, [Anschrift im Original] erteilt. Auftragsgrundlage ist das Angebot vom 19.03.2019. Die Auftragssumme beträgt (ohne Instandhaltungsvergütung) brutto 70.225,97 €."
+        ]
+      }
+    },
+    {
+      "number": "9.16",
+      "title": "Seniorenwohnen Bürgerheim, Spitalhof 4, Rothenburg ob der Tauber – LV07 Wärmeversorgungsanlagen",
+      "reference": "VL-60/2019",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Zentrale Vergabestelle",
+        "background": [
+          "Im Gebäude Spitalhof 4 sind bauliche und anlagentechnische Brandschutzmaßnahmen sowie die Erneuerung der Technischen Gebäudeausrüstung notwendig. Auf die Beschlüsse des Bauausschusses vom 15.01.2018 und des Stadtrates vom 20.12.2018 wird verwiesen. Die erforderlichen Bauleistungen wurden ausgeschrieben.",
+          "1. Verfahren:",
+          "Die Arbeiten wurden auf der Grundlage der Vergabe- und Vertragsordnung für Bauleistungen (VOB/A) öffentlich ausgeschrieben.",
+          "2. Anzahl der Bieter:",
+          "Die Vergabeunterlagen wurden auf der elektronischen Vergabeplattform bereitgestellt und von vier Bietern heruntergeladen. Am Eröffnungstermin beteiligten sich zwei Bieter.",
+          "3. Vergabevorschlag des Architektur-/Ingenieurbüros:",
+          "Das Ingenieurbüro IGA Ingenieurgesellschaft, Ansbach schlägt nach Prüfung und Wertung der eingereichten Angebote insbesondere in rechnerischer, wirtschaftlicher und technischer Hinsicht vor, der Fa. Bächner Heizungsbau GmbH, [Anschrift im Original] den Auftrag auf der Grundlage des Angebotes vom 16.03.2019 zu erteilen.",
+          "4. Vergabevorschlag der Zentralen Vergabestelle:",
+          "Nach Prüfung der Zuschlags- und Eignungskriterien schließt sich die Zentrale Vergabestelle dem Vergabevorschlag des Ingenieurbüros an. Alleiniges Zuschlagskriterium ist der Preis. Die Fa. Bächner Heizungsbau GmbH, Leutershausen hat auch unter Berücksichtigung von Instandhaltungsangeboten das günstigste Angebot abgegeben."
+        ],
+        "costs": [
+          "Mittel stehen nach derzeitigem Stand im Haushalt zur Verfügung. Kostenberechnung: brutto 202.811,33 €; Auftragssumme (ohne Instandhaltungsvergütung): brutto 187.614,54 €; Minderkosten: brutto 15.196,79 €. Die Angebotssumme der Fa. Bächner Heizungsbau GmbH, Leutershausen liegt damit unter den Ansätzen der Kostenberechnung. Die Einheitspreise wurden überprüft. Dabei wurden keine untersetzten Preise oder Auffälligkeiten festgestellt. Das Angebot erscheint auskömmlich und angemessen."
+        ],
+        "decision": [
+          "Der Auftrag für die Wärmeversorgungsanlagen im Seniorenwohnen Bürgerheim, Spitalhof 4, Rothenburg ob der Tauber wird der Fa. Bächner Heizungsbau GmbH, [Anschrift im Original] erteilt. Auftragsgrundlage ist das Angebot vom 16.03.2019. Die Auftragssumme beträgt (ohne Instandhaltungsvergütung): brutto 187.614,54 €."
+        ]
+      }
+    },
+    {
+      "number": "9.17",
+      "title": "Seniorenwohnen Bürgerheim, Spitalhof 4, Rothenburg ob der Tauber – LV08 Lufttechnische Anlagen",
+      "reference": "VL-61/2019",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Zentrale Vergabestelle",
+        "background": [
+          "Im Gebäude Spitalhof 4 sind bauliche und anlagentechnische Brandschutzmaßnahmen sowie die Erneuerung der Technischen Gebäudeausrüstung notwendig. Auf die Beschlüsse des Bauausschusses vom 15.01.2018 und des Stadtrates vom 20.12.2018 wird verwiesen. Die erforderlichen Bauleistungen wurden ausgeschrieben.",
+          "1. Verfahren:",
+          "Die Arbeiten wurden auf der Grundlage der Vergabe- und Vertragsordnung für Bauleistungen (VOB/A) öffentlich ausgeschrieben.",
+          "2. Anzahl der Bieter:",
+          "Die Vergabeunterlagen wurden auf der elektronischen Vergabeplattform bereitgestellt und von zwei Bietern heruntergeladen. Am Eröffnungstermin beteiligte sich ein Bieter.",
+          "3. Vergabevorschlag des Architektur-/Ingenieurbüros:",
+          "Das Ingenieurbüro IGA Ingenieurgesellschaft, Ansbach schlägt nach Prüfung und Wertung des eingereichten Angebotes insbesondere in rechnerischer, wirtschaftlicher und technischer Hinsicht vor, der Fa. WSH Wurzinger Klimatechnik GmbH, [Anschrift im Original] den Auftrag auf der Grundlage des Angebotes vom 13.03.2019 zu erteilen.",
+          "4. Vergabevorschlag der Zentralen Vergabestelle:",
+          "Nach Prüfung der Zuschlags- und Eignungskriterien schließt sich die Zentrale Vergabestelle dem Vergabevorschlag des Ingenieurbüros an. Alleiniges Zuschlagskriterium ist der Preis."
+        ],
+        "costs": [
+          "Mittel stehen nach derzeitigem Stand im Haushalt zur Verfügung. Kostenberechnung: brutto 233.672,08 €; Auftragssumme (ohne Instandhaltungsvergütung): brutto 261.278,90 €; Mehrkosten: brutto 27.606,82 €. Die Angebotssumme der Fa. WSH Wurzinger Klimatechnik GmbH, Hilpertsweiler liegt damit über den Ansätzen der Kostenschätzung. Die höheren Einheitspreise sind der aktuellen Marktsituation und außergewöhnlich guten Auftragslage geschuldet und deswegen derzeit als marktüblich anzusehen."
+        ],
+        "decision": [
+          "Der Auftrag für die Lufttechnische Anlagen im Seniorenwohnen Bürgerheim, Spitalhof 4, Rothenburg ob der Tauber wird der Fa. WSH Wurzinger Klimatechnik GmbH, [Anschrift im Original] erteilt. Auftragsgrundlage ist das Angebot vom 13.03.2019. Die Auftragssumme beträgt (ohne Instandhaltungsvergütung) brutto 261.278,90 €."
+        ]
+      }
+    },
+    {
+      "number": "9.18",
+      "title": "Seniorenwohnen Bürgerheim, Spitalhof 4, Rothenburg ob der Tauber – LV09 Elektrotechnik",
+      "reference": "VL-62/2019",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Zentrale Vergabestelle",
+        "background": [
+          "Im Gebäude Spitalhof 4 sind bauliche und anlagentechnische Brandschutzmaßnahmen sowie die Erneuerung der Technischen Gebäudeausrüstung notwendig. Auf die Beschlüsse des Bauausschusses vom 15.01.2018 und des Stadtrates vom 20.12.2018 wird verwiesen. Die erforderlichen Bauleistungen wurden ausgeschrieben.",
+          "1. Verfahren:",
+          "Die Arbeiten wurden auf der Grundlage der Vergabe- und Vertragsordnung für Bauleistungen (VOB/A) öffentlich ausgeschrieben.",
+          "2. Anzahl der Bieter:",
+          "Die Vergabeunterlagen wurden auf der elektronischen Vergabeplattform bereitgestellt und von zwei Bietern heruntergeladen. Am Eröffnungstermin beteiligte sich ein Bieter.",
+          "3. Vergabevorschlag des Architektur-/Ingenieurbüros:",
+          "Das Ingenieurbüro für Versorgungstechnik GmbH, Weidenbach schlägt nach Prüfung und Wertung des eingereichten Angebotes insbesondere in rechnerischer, wirtschaftlicher und technischer Hinsicht vor, der Fa. Hornung Elektrotechnik GmbH, [Anschrift im Original] den Auftrag auf der Grundlage des Angebotes vom 18.03.2019 zu erteilen.",
+          "4. Vergabevorschlag der Zentralen Vergabestelle:",
+          "Nach Prüfung der Zuschlags- und Eignungskriterien schließt sich die Zentrale Vergabestelle dem Vergabevorschlag des Ingenieurbüros an. Alleiniges Zuschlagskriterium ist der Preis."
+        ],
+        "costs": [
+          "Mittel stehen zum derzeitigen Stand im Haushalt zur Verfügung. Kostenberechnung: brutto 174.595,40 €; Auftragssumme (ohne Instandhaltungsvergütung): brutto 171.240,58 €; Minderkosten: brutto 3.354,82 €. Die Angebotssumme der Fa. Hornung Elektrotechnik GmbH, Rothenburg ob der Tauber liegt damit unter den Ansätzen der Kostenberechnung. Die Einheitspreise wurden überprüft. Es waren keine untersetzten Preise oder Auffälligkeiten festzustellen. Das Angebot erscheint deshalb auskömmlich und angemessen."
+        ],
+        "decision": [
+          "Der Auftrag für die Elektrotechnik im Seniorenwohnen Bürgerheim, Spitalhof 4, Rothenburg ob der Tauber wird der Fa. Hornung Elektrotechnik GmbH, [Anschrift im Original] erteilt. Auftragsgrundlage ist das Angebot vom 18.03.2019. Die Auftragssumme (ohne Instandhaltungsvergütung) beträgt brutto 171.240,58 €."
+        ]
+      }
+    },
+    {
+      "number": "10",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "11",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

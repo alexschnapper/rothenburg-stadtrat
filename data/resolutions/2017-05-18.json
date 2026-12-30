@@ -1,0 +1,43 @@
+{
+  "1": [
+    {
+      "text": [
+        "Die Niederschrift der Sitzung des öffentlichen Teils vom 27.04.2017 wird genehmigt."
+      ],
+      "result": [
+        "Einstimmig"
+      ]
+    }
+  ],
+  "3": [
+    {
+      "text": [
+        "Der Stadtrat beschließt die Neufassung der als Anlage beigefügten Verordnung über die Reinhaltung und Reinigung der öffentlichen Straßen und die Sicherung der Gehbahnen im Winter in der Stadt Rothenburg ob der Tauber vom 18.05.2017."
+      ],
+      "result": [
+        "Einstimmig"
+      ]
+    }
+  ],
+  "4": [
+    {
+      "text": [
+        "Die vorliegenden Entwürfe zum o. g. Bebauungsplan XIX Industriegebiet „Ansbacher Straße“ und der 9. Tektur des Flächennutzungsplanes (Planungsstand: 11.05.2017) werden gebilligt. Die frühzeitige Beteiligung der Öffentlichkeit, der Nachbargemeinden und Behörden sind auf dieser Grundlage durchzuführen."
+      ],
+      "result": [
+        "Einstimmig"
+      ]
+    }
+  ],
+  "6": [
+    {
+      "text": [
+        "Die Auslandsdienstreisen von Herrn Bürgermeister Kölle und Herrn Kempter werden genehmigt."
+      ],
+      "result": [
+        "Einstimmig",
+        "Abstimmung ohne Bürgermeister Kölle."
+      ]
+    }
+  ]
+}

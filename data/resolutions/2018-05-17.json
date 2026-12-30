@@ -1,0 +1,43 @@
+{
+  "1": [
+    {
+      "text": [
+        "Der Stadtrat beschließt den Antrag abzulehnen."
+      ],
+      "result": [
+        "Der Antrag wurde zurückgezogen."
+      ]
+    }
+  ],
+  "2": [
+    {
+      "text": [
+        "Die beigefügte Satzung der Stadt Rothenburg ob der Tauber über die Erhebung von Gebühren für die Märkte und die Volksfeste vom 17.05.2018 wird beschlossen."
+      ],
+      "result": [
+        "Einstimmig"
+      ]
+    }
+  ],
+  "7": [
+    {
+      "text": [
+        "Der Stadtrat beschließt die Aufstellung des Bebauungsplanes XXIX „Gesnerstraße“ gemäß der Sachverhaltsdarstellung und des beiliegenden Lageplans. Der Aufstellungsbeschluss ist gemäß § 2 Abs. 1 BauGB öffentlich bekannt zu machen."
+      ],
+      "result": [
+        "Einstimmig"
+      ]
+    }
+  ],
+  "9.1": [
+    {
+      "text": [
+        "Der Auftrag für die Errichtung des Busbahnhofes am Friedrich-Hörner-Weg wird an die Fa. Hähnlein Bau GmbH, Feuchtwangen, erteilt. Auftragsgrundlage ist das Angebot vom 24.04.2018; die Auftragssumme beträgt 257.810,91 €.",
+        "Die überplanmäßige Ausgabe in Höhe von 72.000,-- € wird genehmigt."
+      ],
+      "result": [
+        "Einstimmig"
+      ]
+    }
+  ]
+}

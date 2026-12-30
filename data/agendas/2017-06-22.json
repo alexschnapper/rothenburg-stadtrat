@@ -1,0 +1,186 @@
+{
+  "meeting": {
+    "committee": "council",
+    "date": "2017-06-22",
+    "time": "19:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2017-06-22",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 18.05.2017",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Vollzug des Art. 20 Kostengesetz Neufassung der Kostensatzung für Amtshandlungen im eigenen Wirkungskreis",
+      "reference": "VL-99/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Steuerstelle",
+        "background": [
+          "Die Stadt Rothenburg ist durch Art. 20 des Kostengesetzes ermächtigt, für Amtshandlungen im eigenen Wirkungskreis Verwaltungskosten zu erheben. Die Kostensatzung und das Kostenverzeichnis vom 28.08.2009 bedurften der Überarbeitung und der Anpassung. Nach Anhörung der Sachgebiete wurden die Änderungen vorgenommen. Die Änderungen sind rot markiert. Neben rein redaktionellen Änderungen wurden folgende weitere Änderungen vorgenommen:",
+          "In Tarif-Nr. 001 Nr. 2 wurde der Text entsprechend des MusterKVz in die Spalte Gebühr/Euro gesetzt. Bisher war dieser unter Nr. 2 im Textteil. In Nr. 005 wurde der Text wie in der Mustersatzung gefast. Die Nr. 007 ist neu. Entfernt wurde die Nr. 030 „Mitteilung von Besteuerungsgrundlagen“. Die Nrn. 615, 670 und 671 wurde in Anpassung an das MusterKVz neu gefasst. Die Gebühr für die Erteilung eines Negativattests in Nr. 617 wurde auf Grund einer Anregung des Rechnungsprüfungsamtes von 25 € auf 50 € erhöht. In Nr. 752 wurde der Gebührenrahmen auf 10 € bis 150 € geändert. Die Nrn. 810 und 811 wurde gestrichen, da es die Wasserabgabesatzung nicht mehr gibt.",
+          "Auf Grund der Vielzahl an Änderungen wird zur besseren Lesbarkeit der Neuerlass vorgeschlagen."
+        ],
+        "costs": [
+          "Die Änderungen beeinflussen das Gebührenaufkommen aus eigenen Amtshandlungen nur minimal."
+        ],
+        "decision": [
+          "Der Stadtrat beschließt die als Anlage beigefügte Satzung über die Erhebung von Verwaltungskosten für Amtshandlungen im eigenen Wirkungskreis (Kostensatzung) mit Kostenverzeichnis. Die Satzung tritt am 01.07.2017 in Kraft. Gleichzeitig tritt die Kostensatzung vom 28.08.2009 mit Kostenverzeichnis außer Kraft."
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "title": "Haushaltsüberschreitung",
+      "reference": "MI-38/2017",
+      "proposal": {
+        "kind": "Dringlichkeitsentscheidung",
+        "department": "Kämmerei",
+        "background": [
+          "Siehe Anlage."
+        ],
+        "costs": [
+          "Siehe Anlage."
+        ],
+        "decision": []
+      }
+    },
+    {
+      "number": "4",
+      "title": "Verteilung von Zuschüssen an Sportvereine für die Jugendarbeit 2017",
+      "reference": "VL-112/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Schul- und Sportverwaltung",
+        "background": [
+          "Aufgrund der Meldungen der Sportvereine wird die Verteilung der Zuschüsse für jugendliche Mitglieder wie folgt vorgeschlagen:",
+          "[Tabelle im Original]",
+          "Die Restsumme von 1.793,00 EUR wird nach der Anzahl der jeweiligen Mitglieder auf die anderen Vereine verteilt (4,74 EUR/Jugendlicher)."
+        ],
+        "costs": [
+          "Im Haushalt 2017 sind bei der Haushaltsstelle 0.5500.7093 für die Zuschüsse an Sportvereine insgesamt 44.184,00 EUR eingeplant. Davon sind 5.500,00 EUR als Zuschüsse für die Jugendarbeit vorgesehen."
+        ],
+        "decision": [
+          "Der Verteilung der Zuschüsse an Sportvereine für die Jugendarbeit mit einem Gesamtbetrag von 5.500,00 EUR wird zugestimmt. Die Verteilung erfolgt nach der Verwaltungsvorlage."
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "title": "Gewährung eines Zuschusses der Dorndorff- und von Winterbachstiftung an das Evang. Jugendwerk für die Durchführung des Konfi-Camps 2017",
+      "reference": "VL-177/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Das Evang. Jugendwerk Rothenburg hat mit Schreiben vom 13.05.2017 einen Antrag auf finanzielle Unterstützung des Konficamps 2017 aus Mitteln der Dorndorff- und von Winterbachstiftung gestellt.",
+          "In den vergangenen Jahren hat die Stadt für jede teilnehmende Schülerin/Schüler aus Rothenburg einen Zuschuss von 5 € pro Person gewährt. Im letzten Jahr wurde dieser Zuschuss auf 10 € pro Person erhöht. Am Konficamp 2017 nehmen voraussichtlich 61 Schülerinnen und Schüler aus Rothenburg daran teil. Außerdem sollen 3 Auszubildende sowie 14 Schülerinnen und Schüler als MitarbeiterInnen angelernt werden. Beantragt wird ein Zuschuss somit für insgesamt ca. 78 Personen.",
+          "Da in der Vergangenheit die der Stiftung zur Verfügung stehenden Mittel nicht ausgeschöpft wurden, schlägt die Verwaltung vor, einen Zuschuss wie im vergangenem Jahr in Höhe von 10 € pro Person zu gewähren."
+        ],
+        "costs": [
+          "Zuschuss insgesamt ca. 780 €; Haushaltsmittel in Höhe von 1.600 € stehen bei der HhSt. 0.8811.7180 zur Verfügung."
+        ],
+        "decision": [
+          "Für das Konficamp 2017 wird dem Evang. Jugendwerk Rothenburg aus Mitteln der Dorndorff- und von Winterbachstiftung je Teilnehmer aus Rothenburg ein Zuschuss in Höhe von 10 € gewährt."
+        ]
+      }
+    },
+    {
+      "number": "6",
+      "title": "Unterstützung der Charta zur Betreuung schwerstkranker und sterbender Menschen in Deutschland",
+      "reference": "VL-173/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "OB/ORR Vorzimmer OB und ORR",
+        "background": [
+          "Der Hospizverein Rothenburg ob der Tauber e.V. hat den Antrag gestellt, die Stadt Rothenburg ob der Tauber möge der Charta zur Betreuung schwerstkranker und sterbender Menschen in Deutschland beitreten. Die Charta wurde initiiert und getragen von der Deutschen Gesellschaft für Palliativmedizin, dem Deutschen Hospiz- und Palliativverband und der Bundesärztekammer. Entstanden ist das Deutsche Charta-Projekt vor dem Hintergrund einer internationalen Initiative, die als Budapest-Commitments auf dem 10.Kongress der European Association for Palliative Care im Jahr 2007 vereinbart wurde. Mit dem Ziel, die Betreuung schwerstkranker und sterbender Menschen zu verbessern, sollten fünf Bereiche fokussiert und in ihrer Entwicklung gefördert werden: Aus-, Fort- und Weiterbildung, Forschung, Politik, Qualitätsmanagement, allgemeine Zugänglichkeit der Versorgung mit Arzneimitteln. Mehr als 150 Expertinnen und Experten in fünf Arbeitsgruppen waren in den Charta-Prozess eingebunden. Näheres unter www.charta-zurbetreuung-sterbender.de",
+          "Allein in Bayern sind die in der Anlage aufgeführten Landkreise, Städte, Märkte und Gemeinden beigetreten."
+        ],
+        "costs": [
+          "keine"
+        ],
+        "decision": [
+          "Die Stadt Rothenburg ob der Tauber erklärt die Unterstützung der Charta zur Betreuung schwerstkranker und sterbender Menschen"
+        ]
+      }
+    },
+    {
+      "number": "7",
+      "title": "Vergaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "7.1",
+      "title": "Reichsstadtmuseum, Klosterhof 5, Rothenburg ob der Tauber; Sanierung des Treppenturmes, Unterfangung Treppenturm - Rohbauarbeiten",
+      "reference": "VL-195/2017 1. Ergänzung",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Technik",
+        "background": [
+          "1. Verfahren:",
+          "Die Arbeiten wurden auf der Grundlage der Vergabe- und Vertragsordnung für Bauleistungen (VOB) beschränkt ausgeschrieben.",
+          "2. Anzahl der Bieter:",
+          "Von den vom Stadtbauamt zur Angebotsabgabe aufgeforderten Firmen beteiligten sich an der Submission fünf Bieter.",
+          "3. Vergabevorschlag Architekturbüro:",
+          "Das Büro Hussenöder Ingenieure, Würzburg, schlägt nach Wertung und Prüfung der eingereichten Angebote vor, der Fa. Wolfgang und Jochen Hepp, Bauunternehmung GmbH, Rothenburg ob der Tauber, den Auftrag auf der Grundlage des Angebotes vom 13.06.2017 zu erteilen.",
+          "4. Vergabevorschlag Stadtbauamt:",
+          "Nach Prüfung aller Kriterien schließt sich das Stadtbauamt dem Vergabevorschlag des Ingenieurbüros an."
+        ],
+        "costs": [
+          "Mittel stehen zur Verfügung.",
+          "Kostenschätzung: ca. EUR 50.000,--; Auftragssumme: EUR 63.722,60; Mehrkosten EUR 13.722,60."
+        ],
+        "decision": [
+          "Der Auftrag für die Rohbauarbeiten bei der Unterfangung des Treppenturmes im Reichsstadtmuseum, Klosterhof 5, wird der Fa. Wolfgang und Jochen Hepp, Bauunternehmung GmbH, Rothenburg ob der Tauber erteilt. Auftragsgrundlage ist das Angebot vom 13.06.2017; die Auftragssumme beträgt EUR 63.722,60."
+        ]
+      }
+    },
+    {
+      "number": "7.2",
+      "title": "Umbau der Luitpoldschule zum Studienzentrum Rothenburg ob der Tauber, Hornburgweg 26 - Trockenbauarbeiten",
+      "reference": "VL-196/2017 1. Ergänzung",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Technik",
+        "background": [
+          "1. Verfahren:",
+          "Die Arbeiten wurden auf der Grundlage der Vergabe- und Vertragsordnung für Bauleistungen (VOB) beschränkt ausgeschrieben.",
+          "2. Anzahl der Bieter:",
+          "Von den vom Stadtbauamt zur Angebotsabgabe aufgeforderten Firmen beteiligte sich an der Submission nur ein Bieter.",
+          "3. Vergabevorschlag Architekturbüro:",
+          "Das Architekturbüro Grellmann Kriebel Teichmann, Würzburg, schlägt nach Wertung und Prüfung des eingereichten Angebotes vor, der Fa. Bauereiß GmbH, Rothenburg ob der Tauber, den Auftrag auf der Grundlage des Angebotes vom 12.06.2017 zu erteilen.",
+          "4. Vergabevorschlag Stadtbauamt:",
+          "Nach Prüfung aller Kriterien schließt sich das Stadtbauamt dem Vergabevorschlag des Architekturbüros an."
+        ],
+        "costs": [
+          "Mittel stehen im Rahmen der Gesamtbaumaßnahme zur Verfügung.",
+          "Kostenschätzung: EUR 125.000,--; Auftragssumme: EUR 174.223,97; Mehrkosten EUR 49.223,97.",
+          "Die Angebotspreise liegen über dem Ansatz der Kostenberechnung.",
+          "Die hohe Arbeitsauslastung auf dem Baumarkt führt dazu, dass kurzfristig erforderliche Arbeiten nur noch von einem kleinen Bieterkreis angeboten werden. Hinzu kommt die Auslastung der Firmen vor den Sommerferien und den damit verbundenen Fertigstellungsterminen.",
+          "Die Vergabe wird trotz der Mehrkosten empfohlen, da hier das Angebot einer leistungsfähigen Firma zu den vorgegebenen Terminen vorliegt."
+        ],
+        "decision": [
+          "Der Auftrag für die Trockenbauarbeiten beim Umbau der Luitpoldschule zum Studienzentrum Rothenburg ob der Tauber, Hornburgweg 26, wird der Fa. Bauereiß GmbH, Rothenburg ob der Tauber, erteilt. Auftragsgrundlage ist das Angebot vom 12.06.2017; die Auftragssumme beträgt EUR 174.223,97."
+        ]
+      }
+    },
+    {
+      "number": "8",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "9",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

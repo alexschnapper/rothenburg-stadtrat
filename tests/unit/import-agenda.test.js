@@ -84,6 +84,18 @@ describe("Aufbereitung", () => {
     ]);
   });
 
+  test("entfernt Trennlinien am Ende eines Absatzes", () => {
+    const lines = ["Verein Mitglieder", "_".repeat(40)].map((text, index) => ({
+      text,
+      x: 71,
+      end: 300,
+      y: 800 - index * 13,
+      page: 0
+    }));
+
+    expect(toParagraphs(lines)).toEqual(["Verein Mitglieder"]);
+  });
+
   test("setzt hochgestellte Ziffern wieder ein", () => {
     const lines = ["Fläche", "2", "maximal 1 m betragen"].map((text) => ({
       text
@@ -109,6 +121,8 @@ describe("Aufbereitung", () => {
           ["1. Änderung des Plans Ergänzung", 99],
           ["22.03.2012 Aufstellung", 99],
           ["1.1.Unterpunkt", 99],
+          ["1.10Umbau der Schule zum VL-9/2011"],
+          [". Studienzentrum"],
           ["2. Anfragen"]
         ].map((entry) => line(...entry)),
         [
@@ -125,7 +139,11 @@ describe("Aufbereitung", () => {
       SOURCE
     );
 
-    expect(old.items.map(({ number }) => number)).toEqual(["1", "1.1", "2"]);
+    expect(old.items.map(({ number }) => number)).toEqual(["1", "1.1", "1.10", "2"]);
+    expect(old.items[2]).toMatchObject({
+      title: "Umbau der Schule zum Studienzentrum",
+      reference: "VL-9/2011"
+    });
     expect(old.items[0]).toMatchObject({
       reference: "VL-370/2011 2. Ergänzung",
       title: "Änderung der Satzung vom 01.01.2011",
@@ -205,6 +223,43 @@ describe("Import der Tagesordnung", () => {
       ["Fahrzeug."],
       ["Abfall."]
     ]);
+  });
+
+  test("findet Gremium und Ergänzung, die nicht an der üblichen Stelle stehen", () => {
+    const { meeting, items } = parseAgenda(
+      [
+        page(
+          "Gremium: a) Ortsbesichtigung zu TOP 2.1., Treffpunkt: Lichthof",
+          "b) Sitzung des Bau-, Umwelt-, Liegenschafts- und Stadtentwick-",
+          "lungsausschusses mit Baubeirat",
+          "Sitzungsdatum: Montag, 16.04.2018",
+          "Sitzungsbeginn: 18:00 Uhr",
+          "Öffentliche Sitzung",
+          "1. Rohbauarbeiten VL-1/2026",
+          "2. Dacharbeiten VL-2/2026",
+          "3. Titel aus VL-9/2026 VL-8/2026"
+        ),
+        proposal("VL-1/2026 1. Ergänzung", "1"),
+        proposal("VL-9/2026", "3").toSpliced(6, 0, {
+          x: 71,
+          y: 730,
+          text: "legenheiten"
+        }),
+        proposal("VL-2/2026 1. Ergänzung", "3")
+      ],
+      SOURCE
+    );
+
+    expect(meeting.committee).toBe("bau");
+    expect(items[0]).toMatchObject({
+      reference: "VL-1/2026 1. Ergänzung",
+      proposal: { kind: "Beschlussvorlage" }
+    });
+    expect(items[1]).toMatchObject({ reference: "VL-2/2026", proposal: null });
+    expect(items[2]).toMatchObject({
+      reference: "VL-9/2026",
+      proposal: { kind: "Beschlussvorlage" }
+    });
   });
 
   test("übernimmt keine Anlagen ohne Kopfzeile", () => {
