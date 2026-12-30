@@ -58,6 +58,9 @@ const NAME_GROUPS = [
   [/^Tageseinrichtung(en)? für Kinder\b/, "Kinderbetreuung"]
 ];
 
+// Tippfehler im Haushaltsplan. Das Original bleibt über die PDF-Seite auffindbar.
+const TYPOS = [[/\bRadrwege\b/, "Radwege"]];
+
 const cleanLine = (text) => text.replace(/^│\s*|\s*│$/g, "").trim();
 // "-050-" oder "-a-" nummeriert nur gleichartige Einträge.
 const joinAll = (lines) =>
@@ -71,7 +74,10 @@ export function projectName(id, lines) {
     return PROJECT_NAMES[id];
   }
 
-  const name = joinAll(lines);
+  const name = TYPOS.reduce(
+    (text, [typo, correct]) => text.replace(typo, correct),
+    joinAll(lines)
+  );
   const group = NAME_GROUPS.find(([pattern]) => pattern.test(name));
 
   if (!group) {

@@ -135,6 +135,10 @@ test.describe("Karte der Vorhaben", () => {
     await open(page);
     await page.locator("#listTitle").scrollIntoViewIfNeeded();
     await page
+      .getByRole("group", { name: "Darstellung: Alle Orte" })
+      .getByRole("button", { name: "Liste" })
+      .click();
+    await page
       .getByRole("button", { name: /^Mehr zu diesem Ort.*Reichsstadthalle/ })
       .click();
     const top = await page
@@ -146,6 +150,47 @@ test.describe("Karte der Vorhaben", () => {
     await page.evaluate(() => window.scrollBy(0, 120));
     await page.getByRole("button", { name: /^Musikschule, / }).click();
     await expect(page.getByRole("button", { name: "Abspielen" })).toBeInViewport();
+  });
+
+  test("zeigt alle Orte als Balken, Ring und Liste und sortiert sie", async ({
+    page
+  }) => {
+    await open(page);
+    const views = page.locator("#placeViews");
+    const names = views.locator(".entry-bars .area-name");
+    const sorting = views.getByRole("group", { name: "Sortierung: Alle Orte" });
+
+    await expect(names).toHaveCount(26);
+    await expect(names.first()).toHaveText("Baugebiet Am Himmelweiher");
+    await sorting.getByRole("button", { name: "Niedrigste zuerst" }).click();
+    await expect(names.last()).toHaveText("Baugebiet Am Himmelweiher");
+    await views.locator(".entry-bars summary").last().click();
+    await expect(
+      views.getByRole("button", { name: /^Mehr zu diesem Ort.*Himmelweiher/ })
+    ).toBeVisible();
+
+    // Die Sortierung gilt auch für die Liste.
+    await views.getByRole("button", { name: "Liste" }).click();
+    await expect(views.locator(".place-list h3").last()).toContainText("Himmelweiher");
+    await sorting.getByRole("button", { name: "Höchste zuerst" }).click();
+    await expect(views.locator(".place-list h3").first()).toContainText("Himmelweiher");
+
+    await views.getByRole("button", { name: "Ring" }).click();
+    await expect(sorting).toBeHidden();
+    await expect(views.locator(".ring-button")).toHaveCount(6);
+    await views.locator(".ring-button").last().click();
+    await expect(views.locator(".ring-detail .area")).toHaveCount(21);
+  });
+
+  test("zeigt Vorhaben ohne Ort als Balken und Ring", async ({ page }) => {
+    await open(page);
+    const list = page.locator("#unlocatedList");
+
+    await expect(list.locator(".entry-bars > li")).toHaveCount(35);
+    await expect(list).toContainText("Radwege");
+    await list.getByRole("button", { name: "Ring" }).click();
+    await expect(list.locator(".ring")).toBeVisible();
+    await expect(list.locator(".entry-bars").first()).toBeHidden();
   });
 
   test("erklärt die Zeichen in einer Legende", async ({ page }) => {
@@ -224,7 +269,7 @@ test.describe("Karte der Vorhaben", () => {
     await page.getByRole("button", { name: "Vorheriger Ort" }).click();
     await expect(details).toContainText("Bauschuttdeponie");
     await page.getByRole("button", { name: "Zufälliger Ort" }).click();
-    await expect(page.locator("#tourText")).toHaveText("Entdeckt: 3 von 26 Orten");
+    await expect(page.locator("#tourText")).toHaveText("Schon angesehen: 3 von 26 Orten");
     await expect(page).toHaveURL(/#ort=/);
   });
 

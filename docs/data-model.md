@@ -427,7 +427,8 @@ neuer Eintrag.
 ## investments.json
 
 Vorhaben aus dem Investitionsprogramm jedes Haushaltsplans, vom selben Import
-erzeugt.
+erzeugt. Offensichtliche Tippfehler in Namen berichtigt `TYPOS` in
+`scripts/budget-investments.mjs`.
 
 ```json
 {

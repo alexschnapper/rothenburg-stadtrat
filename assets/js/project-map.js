@@ -148,7 +148,7 @@ function updateMap() {
               `${site.name}, ${category.name}, ` +
               `${site.projects.length} Vorhaben, ` +
               `${describePeriod()}: ${formatEuro(amount)}` +
-              (isFound ? ", schon entdeckt" : "")
+              (isFound ? ", schon angesehen" : "")
           }
         ];
       })
@@ -175,8 +175,8 @@ function updateMap() {
   progress.value = count;
   document.getElementById("tourText").textContent =
     count === mapState.sites.length
-      ? `Alle ${count} Orte entdeckt`
-      : `Entdeckt: ${count} von ${mapState.sites.length} Orten`;
+      ? `Alle ${count} Orte angesehen`
+      : `Schon angesehen: ${count} von ${mapState.sites.length} Orten`;
 }
 
 // Piktogramme und Namen der Bereiche, zu denen die Vorhaben gehören
@@ -546,7 +546,7 @@ function createLegend() {
             "path",
             { class: "map-check", d: "M3-9l4 4 8-9" }
           ]),
-          "Haken: schon entdeckt"
+          "Haken: schon angesehen"
         ),
         createItem(
           createLegendSample(
@@ -631,7 +631,7 @@ function setupControls() {
     selectSite(visible.at((start + offset) % visible.length), true);
     revealPlace();
   };
-  // Noch nicht entdeckte Orte zuerst
+  // Noch nicht angesehene Orte zuerst
   const surprise = () => {
     const others = visibleSites().filter((site) => site !== mapState.site);
     const fresh = others.filter(({ id }) => !mapState.found.has(id));
@@ -668,17 +668,28 @@ function selectFromHash() {
   }
 }
 
+function createSiteButton(site) {
+  const button = createElement(
+    "button",
+    "archive-chip",
+    "Mehr zu diesem Ort",
+    createElement("span", "visually-hidden", `: ${site.name}`)
+  );
+
+  button.type = "button";
+  button.addEventListener("click", () => showOnMap(site));
+
+  return button;
+}
+
+const countProjects = ({ length }) => `${length} Vorhaben`;
+
 function renderSites(sites, city) {
-  document.getElementById("placeList").append(
+  const list = document.getElementById("placeList");
+
+  list.append(
     ...sites.map((site) => {
       const heading = createElement("h3", "", site.name);
-      const bar = createElement("span", "place-bar");
-      const button = createElement(
-        "button",
-        "archive-chip",
-        "Mehr zu diesem Ort",
-        createElement("span", "visually-hidden", `: ${site.name}`)
-      );
 
       if (site.note) {
         heading.append(createElement("small", "", `Ungefähr: ${site.note}`));
@@ -690,22 +701,31 @@ function renderSites(sites, city) {
         );
       }
 
-      bar.style.width = `${(site.total / sites[0].total) * 100}%`;
-      bar.setAttribute("aria-hidden", "true");
-      button.type = "button";
-      button.addEventListener("click", () => showOnMap(site));
-
       return createElement(
         "li",
         "",
         heading,
         createCategoryList(site),
-        bar,
         createProjectEntries(site.projects),
-        button
+        createSiteButton(site)
       );
     })
   );
+  setupEntryViews(document.getElementById("placeViews"), {
+    title: "Alle Orte",
+    restName: "weitere Orte",
+    list,
+    entries: sites.map((site) => ({
+      name: site.name,
+      note: countProjects(site.projects),
+      value: site.total,
+      createContent: () => [
+        createCategoryList(site),
+        createProjectEntries(site.projects),
+        createSiteButton(site)
+      ]
+    }))
+  });
 }
 
 /* Diagramme zu allen Vorhaben */
@@ -821,9 +841,16 @@ function renderProjectMap(investments, places, map, items) {
     `${unlocated.length} Vorhaben mit zusammen ` +
     `${formatMillions(sumExpenses(unlocated), 1)} betreffen mehrere Orte, ` +
     "haben keinen festen Ort oder er ist nicht bekannt.";
-  document.getElementById("unlocatedList").append(
-    createProjectEntries(unlocated)
-  );
+  setupEntryViews(document.getElementById("unlocatedList"), {
+    title: "Vorhaben ohne Ort",
+    restName: "weitere Vorhaben",
+    entries: unlocated.map((project) => ({
+      name: project.name,
+      note: categoryOf(project)?.name ?? "Weitere Bereiche",
+      value: project.expenses,
+      createContent: () => [createProjectEntries([project])]
+    }))
+  });
 
   if (location.hash.startsWith("#ort=")) {
     selectFromHash();

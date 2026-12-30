@@ -497,21 +497,31 @@
   color: var(--text-soft);
 }
 
-.place-bar {
-  display: block;
-  min-width: 3px;
-  height: 10px;
-  margin: 6px 0;
-  background: var(--wood);
-  border-radius: 0 4px 4px 0;
-}
-
 .place-list .archive-chip {
   margin-top: 10px;
 }
 
 #projectYears {
   margin-top: 28px;
+}
+
+#placeViews [hidden],
+#unlocatedList [hidden] {
+  display: none;
+}
+
+.entry-bars .area-bar {
+  min-width: 3px;
+}
+
+.entry-bars .archive-chip {
+  margin-top: 12px;
+}
+
+/* Kurze Hinweise nutzen auf breiten Seiten die ganze Zeile. */
+.map-notes .budget-notes,
+#unlocatedSummary {
+  max-width: none;
 }
 
 /* Schätzfragen */
@@ -586,8 +596,7 @@
 @media (forced-colors: active) {
   .project-map,
   .project-map-sample,
-  .category-icon,
-  .place-bar {
+  .category-icon {
     forced-color-adjust: none;
   }
 }

@@ -155,7 +155,9 @@
 
       <section class="budget-card" aria-labelledby="listTitle">
         <h2 id="listTitle">Alle Orte</h2>
-        <ol id="placeList" class="place-list"></ol>
+        <div id="placeViews">
+          <ol id="placeList" class="place-list"></ol>
+        </div>
       </section>
 
       <section class="budget-card" aria-labelledby="unlocatedTitle">
@@ -164,7 +166,7 @@
         <div id="unlocatedList"></div>
       </section>
 
-      <section class="budget-card" aria-labelledby="notesTitle">
+      <section class="budget-card map-notes" aria-labelledby="notesTitle">
         <h2 id="notesTitle">Hinweise</h2>
         <ul class="budget-notes">
           <li>
@@ -266,6 +268,10 @@
   ></script>
   <script
     src="assets/js/project-map-view.js"
+    defer
+  ></script>
+  <script
+    src="assets/js/project-lists.js"
     defer
   ></script>
   <script

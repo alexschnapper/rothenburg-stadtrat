@@ -19,6 +19,14 @@ const VIEW_ICONS = {
     ["path", { d: "M9 .9a7 7 0 0 1 6.1 6.1h-3.6A3.6 3.6 0 0 0 9 4.5z" }],
     ["path", { d: "M7 .9v3.6a3.6 3.6 0 1 0 4.5 4.5h3.6A7.1 7.1 0 1 1 7 .9z" }]
   ],
+  Liste: () => [
+    ["rect", { x: 1, y: 2.5, width: 2.5, height: 2.5, rx: 0.6 }],
+    ["rect", { x: 5.5, y: 3, width: 9.5, height: 1.6, rx: 0.8 }],
+    ["rect", { x: 1, y: 6.8, width: 2.5, height: 2.5, rx: 0.6 }],
+    ["rect", { x: 5.5, y: 7.3, width: 9.5, height: 1.6, rx: 0.8 }],
+    ["rect", { x: 1, y: 11, width: 2.5, height: 2.5, rx: 0.6 }],
+    ["rect", { x: 5.5, y: 11.5, width: 9.5, height: 1.6, rx: 0.8 }]
+  ],
   Wolke: () => [
     ["path", { d: "M4.5 13a3.5 3.5 0 0 1-.4-6.98 4.2 4.2 0 0 1 8.1-.9A3.95 3.95 0 0 1 11.9 13z" }]
   ]

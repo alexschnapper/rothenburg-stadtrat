@@ -149,7 +149,7 @@ assets/
                             sessions.js, meetings.js, agenda.js, archive.js, year-picker.js, ring-chart.js, topics.js
                             (Sitzungen),
                             budget-*.js (Haushalt),
-                            project-map*.js, project-quiz.js (Karte der Vorhaben)
+                            project-map*.js, project-lists.js, project-quiz.js (Karte der Vorhaben)
 data/
 ├── room.json               Raumgeometrie und Fraktionsbereiche
 ├── factions.json           Fraktionen
