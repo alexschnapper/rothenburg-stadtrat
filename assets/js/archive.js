@@ -1,6 +1,7 @@
 /*
- * Vergangene Sitzungen von Stadtrat und Ausschüssen und ob ihre Tagesordnung eingepflegt ist.
- * Nutzt site.js, meetings.js und agenda.js.
+ * Vergangene Sitzungen von Stadtrat und Ausschüssen als Monatskalender und ob
+ * ihre Tagesordnung eingepflegt ist.
+ * Nutzt site.js, meetings.js, agenda.js und year-picker.js.
  */
 // Stadtrat: "2026-11-26", Ausschüsse mit Kürzel: "2026-09-28-bau".
 const AGENDA_ID_PATTERN = /^\d{4}-\d{2}-\d{2}(-[a-z]+)?$/;
@@ -91,6 +92,8 @@ function createArchiveItem(meeting, isAvailable, isShown, counts) {
     month: "long",
     year: "numeric"
   });
+  // Das Jahr steht schon in der Überschrift.
+  const shortDate = longDate.replace(/ \d{4}$/, "");
   const label = committeeLabel(committee);
   // Beim Stadtrat nennt der Kalender den Anlass, etwa "2. Lesung Haushalt".
   const subject =
@@ -105,7 +108,7 @@ function createArchiveItem(meeting, isAvailable, isShown, counts) {
   );
 
   if (isAvailable) {
-    const link = createElement("a", "", longDate);
+    const link = createElement("a", "", shortDate);
 
     link.href = `?sitzung=${meetingId(meeting)}#agenda`;
     link.setAttribute("aria-label", `${longDate}, ${label}`);
@@ -116,7 +119,7 @@ function createArchiveItem(meeting, isAvailable, isShown, counts) {
 
     name.append(link);
   } else {
-    name.append(longDate);
+    name.append(shortDate);
   }
 
   name.append(" ", createCommitteeTag(committee));
@@ -160,91 +163,132 @@ const countAvailable = (meetings, ids) =>
 const fillCounts = (text, count, total) =>
   text.replace("{count}", String(count)).replace("{total}", String(total));
 
-// Ein Reiter mit Jahr und Stand und der zugehörige Bereich mit der Liste.
-function createArchiveYear(year, isComplete, ids, shownId, counts) {
-  const tab = createElement("button", "archive-tab");
-  const count = createElement("span", "archive-tab-count");
-  const panel = createElement("div", "archive-panel");
-  const notice = createElement("p", "archive-incomplete");
-  const empty = createElement(
-    "p",
-    "archive-incomplete",
-    uiText("archive.empty", "Für diese Auswahl sind keine Sitzungen bekannt.")
-  );
-  const list = createElement("ul", "archive-list");
+const ARCHIVE_WEEKDAYS = [
+  "Montag",
+  "Dienstag",
+  "Mittwoch",
+  "Donnerstag",
+  "Freitag",
+  "Samstag",
+  "Sonntag"
+];
 
-  tab.type = "button";
-  tab.id = `archiveTab${year}`;
-  tab.setAttribute("role", "tab");
-  tab.setAttribute("aria-controls", `archivePanel${year}`);
-  tab.append(createElement("span", "archive-tab-year", year), " ", count);
+const monthOf = ({ date }) => date.slice(0, 7);
+const formatMonth = (month, options = { month: "long", year: "numeric" }) =>
+  formatMeetingDate(archiveDate(`${month}-01`), options);
 
-  panel.id = `archivePanel${year}`;
-  panel.setAttribute("role", "tabpanel");
-  panel.setAttribute("aria-labelledby", tab.id);
-  panel.tabIndex = 0;
-  notice.textContent = uiText(
-    "archive.incomplete",
-    "Für {year} liegt keine vollständige Terminliste vor. Weitere Sitzungen können fehlen."
-  ).replace("{year}", year);
-  list.setAttribute("role", "list");
-  panel.append(notice, empty, list);
+const meetingTotal = (count) =>
+  (count === 1
+    ? uiText("archive.oneMeeting", "1 Sitzung")
+    : uiText("archive.meetings", "{count} Sitzungen")
+  ).replace("{count}", String(count));
 
-  const update = (meetings) => {
-    count.textContent = fillCounts(
-      isComplete
-        ? uiText("archive.year", "{count} von {total}")
-        : uiText("archive.yearIncomplete", "{count} eingepflegt"),
-      countAvailable(meetings, ids),
-      meetings.length
-    );
-    notice.hidden = isComplete;
-    empty.hidden = meetings.length > 0;
-    list.replaceChildren(
-      ...meetings.map((meeting) =>
-        createArchiveItem(
-          meeting,
-          ids.includes(meetingId(meeting)),
-          meetingId(meeting) === shownId,
-          counts
-        )
-      )
-    );
+// Zahl der Leerfelder vor dem Ersten (Woche ab Montag) und der Tage.
+function monthLayout(month) {
+  const [year, number] = month.split("-").map(Number);
+
+  return {
+    offset: (new Date(Date.UTC(year, number - 1, 1)).getUTCDay() + 6) % 7,
+    days: new Date(Date.UTC(year, number, 0)).getUTCDate()
   };
-
-  return { tab, panel, update };
 }
 
-// Nur der gewählte Reiter liegt in der Tab-Reihenfolge, Pfeiltasten wechseln.
-function setupArchiveTabs(years, selectedIndex) {
-  const select = (index) =>
-    years.forEach(({ tab, panel }, other) => {
-      tab.setAttribute("aria-selected", String(other === index));
-      tab.tabIndex = other === index ? 0 : -1;
-      panel.hidden = other !== index;
-    });
+/*
+ * Tag mit Sitzungen. Die Punkte darunter sind nur Bild, der Name des Knopfs
+ * nennt die Gremien und ob eine Tagesordnung fehlt.
+ */
+function createCalendarDay(day, meetings, ids, isSelected, onSelect) {
+  const { date } = meetings[0];
+  const isMissing = meetings.some(
+    (meeting) => !ids.includes(meetingId(meeting))
+  );
+  const marks = createElement(
+    "span",
+    "calendar-marks",
+    ...meetings.map((meeting) =>
+      createElement(
+        "span",
+        `calendar-mark${isCouncil(meeting) ? " calendar-mark-council" : ""}`
+      )
+    )
+  );
+  const button = createElement(
+    "button",
+    `calendar-day${isMissing ? " calendar-day-missing" : ""}`,
+    String(day),
+    marks
+  );
 
-  years.forEach(({ tab }, index) => {
-    tab.addEventListener("click", () => select(index));
-    tab.addEventListener("keydown", (event) => {
-      const target = {
-        ArrowLeft: (index - 1 + years.length) % years.length,
-        ArrowRight: (index + 1) % years.length,
-        Home: 0,
-        End: years.length - 1
-      }[event.key];
+  marks.setAttribute("aria-hidden", "true");
+  button.type = "button";
+  button.dataset.date = date;
+  button.setAttribute("aria-pressed", String(isSelected));
+  button.setAttribute(
+    "aria-label",
+    [
+      `${formatMeetingDate(archiveDate(date), { day: "numeric", month: "long" })}: ${meetings
+        .map(({ committee }) => committeeLabel(committee))
+        .join(", ")}`,
+      isMissing ? uiText("archive.missing", "Noch nicht eingepflegt") : ""
+    ]
+      .filter(Boolean)
+      .join(", ")
+  );
+  button.addEventListener("click", () => onSelect(date));
 
-      if (target !== undefined) {
-        event.preventDefault();
-        select(target);
-        years[target].tab.focus();
-      }
-    });
-  });
+  return button;
+}
 
-  select(selectedIndex);
+function createCalendarTable(month, meetings, ids, selectedDate, onSelect) {
+  const { offset, days } = monthLayout(month);
+  const head = createElement("tr");
+  const body = createElement("tbody");
+  const cells = [
+    ...Array.from({ length: offset }, () => createElement("td")),
+    ...Array.from({ length: days }, (_, index) => {
+      const date = `${month}-${String(index + 1).padStart(2, "0")}`;
+      const onDay = meetings.filter((meeting) => meeting.date === date);
 
-  return select;
+      return createElement(
+        "td",
+        "",
+        onDay.length > 0
+          ? createCalendarDay(
+              index + 1,
+              onDay,
+              ids,
+              date === selectedDate,
+              onSelect
+            )
+          : createElement("span", "calendar-empty-day", String(index + 1))
+      );
+    })
+  ];
+
+  // Immer sechs Wochen, damit beim Blättern nichts springt.
+  while (cells.length < 42) {
+    cells.push(createElement("td"));
+  }
+
+  for (const weekday of ARCHIVE_WEEKDAYS) {
+    const cell = createElement("th", "", weekday.slice(0, 2));
+
+    cell.scope = "col";
+    cell.abbr = weekday;
+    head.append(cell);
+  }
+
+  for (let start = 0; start < cells.length; start += 7) {
+    body.append(createElement("tr", "", ...cells.slice(start, start + 7)));
+  }
+
+  return createElement(
+    "table",
+    "calendar-table",
+    createElement("caption", "visually-hidden", formatMonth(month)),
+    createElement("thead", "", head),
+    body
+  );
 }
 
 // Angeboten wird nur, was in der Liste vorkommt, der Stadtrat zuerst.
@@ -375,6 +419,21 @@ function renderArchiveProgress(meetings, ids) {
   document.getElementById("archiveProgress").hidden = groups.length === 0;
 }
 
+function describeArchiveYear(year, meetings, ids) {
+  const isComplete = meetings.every(isListed);
+
+  return fillCounts(
+    isComplete
+      ? uiText("archive.year", "{year}: {count} von {total} Tagesordnungen eingepflegt.")
+      : uiText(
+          "archive.yearIncomplete",
+          "{year}: {count} Tagesordnungen eingepflegt, weitere Sitzungen können fehlen."
+        ),
+    countAvailable(meetings, ids),
+    meetings.length
+  ).replace("{year}", year);
+}
+
 function setupArchive(history, calendar, ids, shownId, counts) {
   const meetings = archiveMeetings(history, calendar);
 
@@ -382,55 +441,121 @@ function setupArchive(history, calendar, ids, shownId, counts) {
     return;
   }
 
-  const names = [...new Set(meetings.map(({ date }) => date.slice(0, 4)))];
-  const years = names.map((year) =>
-    createArchiveYear(
-      year,
-      meetings.filter(({ date }) => date.startsWith(year)).every(isListed),
-      ids,
-      shownId,
-      counts
-    )
-  );
-  const show = (committees) => {
-    const matches = meetings.filter(
+  const element = (id) => document.getElementById(id);
+  const years = [...new Set(meetings.map(({ date }) => date.slice(0, 4)))].reverse();
+  const shown = meetings.find((meeting) => meetingId(meeting) === shownId);
+  // Neueste zuerst, wie "meetings"
+  let matches = meetings;
+  let month = monthOf(shown ?? meetings[0]);
+  let selectedDate = null;
+
+  const picker = createYearPicker(element("archiveYear"), {
+    label: uiText("archive.yearLabel", "Jahr"),
+    years,
+    onChange: (year) => showMonth(latestMonth(year) ?? `${year}-12`)
+  });
+  const latestMonth = (year) => {
+    const meeting = matches.find(({ date }) => date.startsWith(year));
+
+    return meeting && monthOf(meeting);
+  };
+  // Nächster Monat mit Sitzungen in dieser Richtung, auch in anderen Jahren
+  const neighborMonth = (step) =>
+    step < 0
+      ? matches.map(monthOf).find((value) => value < month)
+      : matches.map(monthOf).findLast((value) => value > month);
+
+  // Nach dem Neuzeichnen soll der Fokus nicht verloren gehen.
+  const focusDay = (date) =>
+    element("archiveCalendar").querySelector(`[data-date="${date}"]`).focus();
+
+  const render = () => {
+    const year = month.slice(0, 4);
+    const inYear = matches.filter(({ date }) => date.startsWith(year));
+    const inMonth = inYear.filter((meeting) => monthOf(meeting) === month);
+    const listed = selectedDate
+      ? inMonth.filter(({ date }) => date === selectedDate)
+      : inMonth;
+
+    picker.set(year);
+    element("archiveYearStatus").textContent =
+      inYear.length > 0
+        ? describeArchiveYear(year, inYear, ids)
+        : uiText("archive.empty", "Für diese Auswahl sind keine Sitzungen bekannt.");
+    element("archiveMonth").textContent = formatMonth(month);
+    element("archivePrevious").disabled = !neighborMonth(-1);
+    element("archiveNext").disabled = !neighborMonth(1);
+    element("archiveCalendar").replaceChildren(
+      createCalendarTable(month, inMonth, ids, selectedDate, (date) => {
+        // Ein zweiter Klick zeigt wieder den ganzen Monat.
+        selectedDate = date === selectedDate ? null : date;
+        render();
+        focusDay(date);
+      })
+    );
+    element("archivePeriod").textContent = `${
+      selectedDate
+        ? formatMeetingDate(archiveDate(selectedDate), {
+            weekday: "long",
+            day: "numeric",
+            month: "long",
+            year: "numeric"
+          })
+        : formatMonth(month)
+    }: ${meetingTotal(listed.length)}`;
+    element("archiveAll").hidden = !selectedDate;
+    // Im Monat steht der früheste Termin oben, wie im Kalender.
+    element("archiveList").replaceChildren(
+      ...[...listed]
+        .reverse()
+        .map((meeting) =>
+          createArchiveItem(
+            meeting,
+            ids.includes(meetingId(meeting)),
+            meetingId(meeting) === shownId,
+            counts
+          )
+        )
+    );
+  };
+  const showMonth = (value) => {
+    month = value;
+    selectedDate = null;
+    render();
+  };
+
+  for (const [id, step] of [["archivePrevious", -1], ["archiveNext", 1]]) {
+    element(id).addEventListener("click", () => showMonth(neighborMonth(step)));
+  }
+
+  element("archiveAll").addEventListener("click", () => {
+    const date = selectedDate;
+
+    selectedDate = null;
+    render();
+    // Der Knopf verschwindet, der Fokus geht zum Tag.
+    focusDay(date);
+  });
+  setupArchiveFilter(meetings, (committees) => {
+    matches = meetings.filter(
       ({ committee }) => committees.size === 0 || committees.has(committee)
     );
-    const inYear = names.map((year) =>
-      matches.filter(({ date }) => date.startsWith(year))
-    );
-    const shown = years.findIndex(({ panel }) => !panel.hidden);
-
-    years.forEach(({ update }, index) => update(inYear[index]));
-
-    // Manche Gremien gab es nur in einzelnen Jahren.
-    if (inYear[shown].length === 0) {
-      selectYear(inYear.findIndex((list) => list.length > 0));
-    }
-
-    document.getElementById("archiveStatus").textContent =
+    element("archiveStatus").textContent =
       committees.size === 0
         ? ""
         : (matches.length === 1
             ? uiText("archive.filterOne", "1 Sitzung in dieser Auswahl.")
             : uiText("archive.filterMany", "{count} Sitzungen in dieser Auswahl.")
           ).replace("{count}", String(matches.length));
-  };
 
-  document
-    .getElementById("archiveTabs")
-    .replaceChildren(...years.map(({ tab }) => tab));
-  document
-    .getElementById("archivePanels")
-    .replaceChildren(...years.map(({ panel }) => panel));
-
-  const selectYear = setupArchiveTabs(
-    years,
-    Math.max(0, names.indexOf(shownId?.slice(0, 4)))
-  );
-
-  setupArchiveFilter(meetings, show);
-  show(new Set());
+    // Manche Gremien tagen selten: Dann geht der neueste passende Monat auf.
+    showMonth(
+      matches.some((meeting) => monthOf(meeting) === month)
+        ? month
+        : latestMonth(month.slice(0, 4)) ?? monthOf(matches[0])
+    );
+  });
+  render();
   renderArchiveProgress(meetings, ids);
-  document.getElementById("archive").hidden = false;
+  element("archive").hidden = false;
 }

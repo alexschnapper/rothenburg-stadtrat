@@ -16,6 +16,7 @@ let searchTags = {};
 let searchMotions = {};
 let searchResolutionIds = [];
 let searchRun = 0;
+let searchYearPicker = null;
 
 // Groß- und Kleinschreibung, Akzente und "ß" spielen keine Rolle.
 const foldText = (text) =>
@@ -405,13 +406,15 @@ async function runSearch(ids) {
     ["schlagwort", search.tag],
     ["antrag", search.motion],
     ["ergebnis", search.outcome],
-    ["gremium", search.committee],
-    ["jahr", search.year]
+    ["gremium", search.committee]
   ]) {
     fields[name].value = value;
     // Unbekannte Werte aus der Adresse gelten wie "alle".
     fields[name].selectedIndex = Math.max(0, fields[name].selectedIndex);
   }
+
+  searchYearPicker.set(search.year);
+  fields.jahr.value = searchYearPicker.getValue();
 
   const tag = fields.schlagwort.value;
   const motion = fields.antrag.value;
@@ -483,7 +486,7 @@ function setupSearch(
   const usedTags = [
     ...new Set(Object.values(tags).flatMap((items) => Object.values(items).flat()))
   ].sort((first, second) => tagLabel(first).localeCompare(tagLabel(second), "de"));
-  const years = [...new Set(ids.map((id) => id.slice(0, 4)))].sort().reverse();
+  const years = [...new Set(ids.map((id) => id.slice(0, 4)))].sort();
   const committees = ids.map((id) => ({ committee: id.slice(11) || "council" }));
 
   form.elements.schlagwort.replaceChildren(
@@ -513,10 +516,17 @@ function setupSearch(
   document.getElementById("searchOutcomeField").hidden =
     resolutionIds.length === 0;
   form.elements.gremium.replaceChildren(...committeeOptions(committees));
-  form.elements.jahr.replaceChildren(
-    new Option(uiText("search.allYears", "Alle Jahre"), ""),
-    ...years.map((year) => new Option(year, year))
-  );
+  searchYearPicker = createYearPicker(document.getElementById("searchYear"), {
+    label: uiText("search.yearLabel", "Jahr"),
+    years,
+    allLabel: uiText("search.allYears", "Alle Jahre"),
+    hasArrows: false,
+    onChange: (year) => {
+      form.elements.jahr.value = year;
+    }
+  });
+  searchYearPicker.set("");
+  form.elements.jahr.value = "";
   form.addEventListener("submit", (event) => {
     event.preventDefault();
 

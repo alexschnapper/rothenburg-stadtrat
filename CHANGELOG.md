@@ -9,6 +9,7 @@ Die Versionsnummern folgen [Semantic Versioning](https://semver.org/lang/de/).
 
 ### Added
 
+- Sitzungen: Monatskalender für vergangene Sitzungen mit Auswahl von Jahr, Monat und Tag; die Suche nutzt dieselbe Jahresauswahl
 - Seite „Neuigkeiten“: was bei Sitzungen, Haushalt, Sitzplan und Website dazugekommen ist, nach Tagen sortiert; die neuesten drei Einträge stehen oben auf der Übersicht
 - Symbole für Sitzplan, Sitzungen und Haushalt auf der Übersicht und neben den Seitentiteln, dazu ein Symbol im Browser-Tab
 - Neuigkeiten lassen sich als RSS-Feed abonnieren
@@ -58,6 +59,7 @@ Die Versionsnummern folgen [Semantic Versioning](https://semver.org/lang/de/).
 
 ### Fixed
 
+- Haushalt: Links zu „Ältere Haushalte“ landen zuverlässig an der richtigen Stelle
 - Links zu „Vergangene Sitzungen“ springen auch beim ersten Laden an die richtige Stelle
 - Tagesordnung vom 30.07.2015 endet nicht mehr bei Punkt 15.9: Die Punkte 15.10 bis 19 sind ergänzt
 - Import liest Punktnummern ab „11.10“, Sitzungen mit Ortsbesichtigung und Vorlagen, die als Ergänzung beiliegen

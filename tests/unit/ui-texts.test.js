@@ -53,7 +53,8 @@ describe("UI-Texte", () => {
         "sessions",
         "site",
         "tags",
-        "topics"
+        "topics",
+        "yearPicker"
       ].sort()
     );
   });
@@ -180,7 +181,18 @@ describe("UI-Texte", () => {
       "archive.notice",
       "archive.year",
       "archive.yearIncomplete",
-      "archive.incomplete",
+      "archive.yearLabel",
+      "archive.previousMonth",
+      "archive.nextMonth",
+      "archive.oneMeeting",
+      "archive.meetings",
+      "archive.legendCommittee",
+      "archive.showMonth",
+      "archive.sourceTitle",
+      "archive.source",
+      "yearPicker.choose",
+      "yearPicker.previous",
+      "yearPicker.next",
       "archive.older",
       "archive.progressTitle",
       "archive.available",

@@ -212,10 +212,12 @@
           </label>
           <select id="searchCommittee" name="gremium"></select>
         </p>
-        <p class="search-field">
-          <label for="searchYear" data-ui-text="search.yearLabel">Jahr</label>
-          <select id="searchYear" name="jahr"></select>
-        </p>
+        <div class="search-field">
+          <span aria-hidden="true" data-ui-text="search.yearLabel">Jahr</span>
+          <!-- Füllt search.js über year-picker.js -->
+          <div id="searchYear"></div>
+          <input name="jahr" type="hidden">
+        </div>
         <button class="search-button" type="submit" data-ui-text="search.submit">
           Suchen
         </button>
@@ -244,9 +246,7 @@
         Vergangene Sitzungen
       </h2>
       <p data-ui-text="archive.notice">
-        Diese Seite zeigt nur Tagesordnungen, die bisher übernommen wurden. Die
-        Termine seit 2025 stammen aus dem Kalender der Stadt, ältere aus den
-        Sitzungspaketen. Beschlusstexte liegen nicht zu allen Sitzungen vor.
+        Diese Seite zeigt nur Tagesordnungen, die bisher manuell übernommen wurden.
       </p>
       <!-- Füllt archive.js mit einem Knopf je Gremium -->
       <div
@@ -257,13 +257,72 @@
         data-ui-aria-label="archive.filterGroup"
       ></div>
       <p id="archiveStatus" class="archive-status" role="status"></p>
-      <div
-        id="archiveTabs"
-        class="archive-tabs"
-        role="tablist"
-        aria-labelledby="archiveTitle"
-      ></div>
-      <div id="archivePanels"></div>
+      <div class="calendar-head">
+        <!-- Füllt archive.js über year-picker.js -->
+        <div id="archiveYear"></div>
+        <p id="archiveYearStatus" role="status"></p>
+      </div>
+      <div class="calendar-layout">
+        <div class="calendar">
+          <div class="calendar-title">
+            <button
+              id="archivePrevious"
+              class="calendar-arrow"
+              type="button"
+              aria-label="Vorheriger Monat mit Sitzungen"
+              data-ui-aria-label="archive.previousMonth"
+            >
+              <span aria-hidden="true">‹</span>
+            </button>
+            <h3 id="archiveMonth"></h3>
+            <button
+              id="archiveNext"
+              class="calendar-arrow"
+              type="button"
+              aria-label="Nächster Monat mit Sitzungen"
+              data-ui-aria-label="archive.nextMonth"
+            >
+              <span aria-hidden="true">›</span>
+            </button>
+          </div>
+          <div id="archiveCalendar"></div>
+          <ul class="calendar-legend" role="list">
+            <li>
+              <span class="calendar-mark calendar-mark-council" aria-hidden="true"></span>
+              <span data-ui-text="committees.council">Stadtrat</span>
+            </li>
+            <li>
+              <span class="calendar-mark" aria-hidden="true"></span>
+              <span data-ui-text="archive.legendCommittee">Ausschuss</span>
+            </li>
+            <li>
+              <span class="calendar-legend-missing" aria-hidden="true"></span>
+              <span data-ui-text="archive.missing">Noch nicht eingepflegt</span>
+            </li>
+          </ul>
+        </div>
+        <div class="calendar-meetings">
+          <div role="status"><h3 id="archivePeriod"></h3></div>
+          <ul id="archiveList" class="archive-list" role="list"></ul>
+          <button
+            id="archiveAll"
+            class="archive-chip"
+            type="button"
+            data-ui-text="archive.showMonth"
+            hidden
+          >
+            Ganzen Monat zeigen
+          </button>
+        </div>
+      </div>
+      <details class="topics-values">
+        <summary data-ui-text="archive.sourceTitle">Woher die Termine stammen</summary>
+        <p data-ui-text="archive.source">
+          Die Stadt bietet ihren Terminkalender zum Abonnieren an. Daraus stammen
+          die Termine seit 2025, ältere aus den Sitzungspaketen. Beschlusstexte
+          liegen nicht zu allen Sitzungen vor.
+        </p>
+      </details>
     </section>
 
     <!-- Füllt assets/js/topics.js -->
@@ -421,6 +480,10 @@
   ></script>
   <script
     src="assets/js/agenda.js"
+    defer
+  ></script>
+  <script
+    src="assets/js/year-picker.js"
     defer
   ></script>
   <script

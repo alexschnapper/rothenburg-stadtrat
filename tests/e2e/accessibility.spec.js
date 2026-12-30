@@ -5,8 +5,9 @@ import { expect, test } from "@playwright/test";
  * Automatische Prüfung nach WCAG 2.2 A/AA und bewährten Regeln. Sie findet
  * nur einen Teil möglicher Barrieren und ersetzt keine manuelle Prüfung.
  */
-async function expectNoViolations(page) {
+async function expectNoViolations(page, area = "html") {
   const { violations } = await new AxeBuilder({ page })
+    .include(area)
     .withTags([
       "wcag2a",
       "wcag2aa",
@@ -88,6 +89,14 @@ test.describe("Automatische Prüfung auf Barrieren", () => {
     });
   }
 
+  test("Sitzungen mit offener Jahresauswahl", async ({ page }) => {
+    await page.goto("/sitzungen.html");
+    await page.locator("#archiveYear .year-picker-toggle").click();
+    await expect(page.locator("#archiveYearPanel")).toBeVisible();
+    // Das offene Feld verdeckt kurz den Kalender darunter.
+    await expectNoViolations(page, "#archiveYear");
+  });
+
   test("Neuigkeiten", async ({ page }) => {
     await page.goto("/neuigkeiten.html");
     await expect(page.locator(".news-list").first()).toBeVisible();
@@ -161,9 +170,10 @@ test.describe("Kontrastmodus", () => {
       .not.toBe(
         await css(".site-header a:not([aria-current])", "borderBottomColor")
       );
-    expect(await css('.archive-tab[aria-selected="true"]', "backgroundColor"))
+    await page.locator("#archiveYear .year-picker-toggle").click();
+    expect(await css('.year-picker-year[aria-pressed="true"]', "backgroundColor"))
       .not.toBe(
-        await css('.archive-tab[aria-selected="false"]', "backgroundColor")
+        await css('.year-picker-year[aria-pressed="false"]', "backgroundColor")
       );
   });
 });

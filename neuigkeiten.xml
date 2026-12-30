@@ -9,6 +9,14 @@
     <lastBuildDate>Wed, 30 Dec 2026 12:00:00 GMT</lastBuildDate>
     <atom:link href="https://alexschnapper.github.io/rothenburg-stadtrat/neuigkeiten.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Kalender für vergangene Sitzungen</title>
+      <link>https://alexschnapper.github.io/rothenburg-stadtrat/sitzungen.html#archive</link>
+      <guid isPermaLink="false">2026-12-30: Kalender für vergangene Sitzungen</guid>
+      <pubDate>Wed, 30 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Sitzungen</category>
+      <description>Vergangene Sitzungen stehen jetzt in einem Monatskalender. Wähle Jahr, Monat oder Tag, um die Tagesordnungen zu sehen.</description>
+    </item>
+    <item>
       <title>Eigene Seiten für alle Haushalte ab 2011</title>
       <link>https://alexschnapper.github.io/rothenburg-stadtrat/haushalt.html</link>
       <guid isPermaLink="false">2026-12-30: Eigene Seiten für alle Haushalte ab 2011</guid>

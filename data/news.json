@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-12-30",
+    "area": "sessions",
+    "title": "Kalender für vergangene Sitzungen",
+    "text": "Vergangene Sitzungen stehen jetzt in einem Monatskalender. Wähle Jahr, Monat oder Tag, um die Tagesordnungen zu sehen.",
+    "href": "sitzungen.html#archive"
+  },
+  {
+    "date": "2026-12-30",
     "area": "budget",
     "title": "Eigene Seiten für alle Haushalte ab 2011",
     "text": "2019 und 2020 mit Aufgabenbereichen, Einrichtungen und Investitionen, davor mit Eckwerten. Anteile lassen sich auf den Seiten ab 2019 auch als Ring anzeigen, soweit kein Betrag negativ ist.",
