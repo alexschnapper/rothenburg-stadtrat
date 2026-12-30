@@ -9,15 +9,16 @@ import {
 } from "./site-layout.mjs";
 
 /*
- * Erzeugt aus data/budget.json eine Seite je Haushaltsjahr (haushalt/*.html)
- * und die Jahresauswahl in haushalt.html, dort auch die früheren Jahre ohne
- * eigene Seite, ergänzt aus data/budget-history.json. Die Seiten nicht von Hand ändern.
+ * Erzeugt eine Seite je Haushaltsjahr (haushalt/*.html) und in haushalt.html
+ * die Karten der Jahre und die Liste, was noch fehlt. Ab 2019 kommen die
+ * Zahlen aus data/budget.json, davor nur Eckwerte aus data/budget-history.json.
+ * Die Seiten nicht von Hand ändern.
  */
 const root = new URL("../", import.meta.url);
 const YEARS_BLOCK =
   /(<!-- Jahre: erzeugt [^\n]*-->\n)[\s\S]*?(\n *<!-- Ende Jahre -->)/;
-const EARLIER_YEARS_BLOCK =
-  /(<!-- Frühere Jahre: erzeugt [^\n]*-->\n)[\s\S]*?(\n *<!-- Ende frühere Jahre -->)/;
+const MISSING_BLOCK =
+  /(<!-- Fehlende Angaben: erzeugt [^\n]*-->\n)[\s\S]*?(\n *<!-- Ende fehlende Angaben -->)/;
 
 const germanDate = (value) => value.split("-").reverse().join(".");
 
@@ -29,6 +30,10 @@ const agendaLink = (date, item, label) =>
  * gepflegt: beim Beschluss des Haushalts und bei neuen Terminen anpassen.
  */
 const COUNCIL_NOTES = {
+  2019: `Der Stadtrat hat den Haushalt am
+      ${agendaLink("2019-03-28", "2", "28.03.2019")} verabschiedet. Geplant waren
+      37.981.882&nbsp;€ im Verwaltungshaushalt und 10.271.523&nbsp;€ im
+      Vermögenshaushalt.`,
   2025: `Der Stadtrat hat den Haushalt am
       ${agendaLink("2025-02-27", "2", "27.02.2025")} beschlossen und nach
       Einwänden der Rechtsaufsicht überarbeitet am
@@ -42,6 +47,10 @@ const COUNCIL_NOTES = {
 
 // Hinweise, die nur zu den Zahlen eines Haushalts passen
 const YEAR_NOTES = {
+  2014: `          <li>
+            In der Jahresrechnung passt die Plansumme (42.937.739&nbsp;€) nicht
+            zu ihren Teilen (zusammen 42.393.739&nbsp;€). Hier stehen die Teile.
+          </li>`,
   2027: `          <li>
             Erschließungsbeiträge sind bei den Investitionen nicht mitgezählt.
             Die Stadt zahlt sie für eigene Grundstücke an sich selbst, und der
@@ -104,22 +113,51 @@ const formatTotal = (total) =>
     maximumFractionDigits: 1
   }) + "&nbsp;Mio.&nbsp;€";
 
+// Alle Jahre mit eigener Seite: ab 2019 ausführlich, davor nur Eckwerte
+export function pageYears(budget, history) {
+  const detailed = budget.entries
+    .filter(({ year }) => year <= budget.year)
+    .map(({ year }) => year);
+  const older = history.years
+    .filter(({ plan, result }) => plan || result)
+    .map(({ year }) => year);
+
+  return [...new Set([...older, ...detailed])].sort();
+}
+
+const historyEntry = (history, year) =>
+  history.years.find((entry) => entry.year === year);
+
 // Karten der Startseite, das neueste Jahr zuerst
-function yearCards(budget) {
-  const items = budget.documents
-    .map(({ year }) => {
+function yearCards(budget, history) {
+  const items = pageYears(budget, history)
+    .map((year) => {
+      const older = historyEntry(history, year);
+
+      if (older) {
+        const { operating, capital } = older.result ?? older.plan;
+
+        return {
+          year,
+          kind: older.result ? "result" : "plan",
+          total: operating + capital,
+          note: `
+          <span class="year-card-note">nur Eckwerte</span>`
+        };
+      }
+
       const { kind, operating, capital } = latestEntry(budget, year);
       const total = operating.expenses.total + capital.expenses.total;
 
-      return { year, kind, total };
+      return { year, kind, total, note: "" };
     })
     .reverse();
   const maximum = Math.max(...items.map(({ total }) => total));
-  const cards = items.map(({ year, kind, total }) =>
+  const cards = items.map(({ year, kind, total, note }) =>
     `        <li class="overview-card year-card">
           <a href="haushalt/${year}.html">Haushalt ${year}</a>
           <span class="year-card-total">${formatTotal(total)}</span>
-          <span class="year-card-kind">${KIND_NAMES[kind]}</span>
+          <span class="year-card-kind">${KIND_NAMES[kind]}</span>${note}
           <span class="year-card-bar bar-${kind}" style="width: ${((total / maximum) * 100).toFixed(1)}%" aria-hidden="true"></span>
         </li>`
   );
@@ -127,74 +165,106 @@ function yearCards(budget) {
   return `      <ul class="year-cards" role="list">\n${cards.join("\n")}\n      </ul>`;
 }
 
-/*
- * Jahre ohne eigene Seite, das neueste zuerst: Ergebnisse aus späteren
- * Haushaltsplänen, davor die Eckwerte aus den Sitzungsunterlagen. Kommen Daten
- * dazu, ändert sich die Kachel beim nächsten Erzeugen.
- */
-function earlierYears(budget, history) {
-  const ownPages = new Set(budget.documents.map(({ year }) => year));
-  const items = new Map();
+// "2011, 2018 bis 2021"
+function formatYears(years) {
+  const ranges = [];
 
-  for (const { year, plan, result } of history.years) {
-    const source = result ?? plan;
+  for (const year of [...years].sort()) {
+    const last = ranges.at(-1);
 
-    items.set(year, {
-      year,
-      kind: result ? "result" : "plan",
-      total: source && source.operating + source.capital
-    });
-  }
-
-  for (const { year } of budget.entries) {
-    if (year < budget.documents[0].year) {
-      const { kind, operating, capital } = latestEntry(budget, year);
-
-      items.set(year, {
-        year,
-        kind,
-        total: operating.expenses.total + capital.expenses.total
-      });
+    if (last && year === last.at(-1) + 1) {
+      last.push(year);
+    } else {
+      ranges.push([year]);
     }
   }
 
-  return [...items.values()]
-    .filter(({ year }) => !ownPages.has(year))
-    .sort((first, second) => second.year - first.year);
+  return ranges
+    .flatMap((range) =>
+      range.length > 2 ? [`${range[0]} bis ${range.at(-1)}`] : range
+    )
+    .join(", ");
 }
 
-function earlierYearCards(budget, history) {
-  const cards = earlierYears(budget, history).map(({ year, kind, total }) => {
-    const figures = total
-      ? `<span class="earlier-year-total">${formatTotal(total)}</span>
-          <span>${kind === "result" ? "Ergebnis" : "Plan, Ergebnis fehlt noch"}</span>`
-      : "<span>Noch keine Daten</span>";
+/*
+ * Was zu den vergangenen Haushalten noch fehlt. Kommen Daten dazu, wird die
+ * Liste beim nächsten Erzeugen kürzer.
+ */
+function missingData(budget, history) {
+  const past = budget.year - 1;
+  const has = (year, kind) =>
+    budget.entries.some((entry) => entry.year === year && entry.kind === kind);
+  const older = history.years;
+  const detailed = [
+    ...new Set(budget.entries.map(({ year }) => year).filter((year) => year < past))
+  ];
 
-    return `        <li>
-          <strong>${year}</strong>
-          ${figures}
-        </li>`;
-  });
-
-  return `      <ul class="earlier-years" role="list">\n${cards.join("\n")}\n      </ul>`;
+  return [
+    ["Haushalt", older.filter(({ plan, result }) => !plan && !result)],
+    [
+      "Ergebnis",
+      [
+        ...older.filter(({ plan, result }) => plan && !result),
+        ...detailed.filter((year) => !has(year, "result"))
+      ]
+    ],
+    [
+      "Schulden am Jahresende",
+      [
+        ...older.filter(({ debt }) => debt === null),
+        ...detailed.filter(
+          (year) => !budget.yearEnds.some((entry) => entry.year === year)
+        )
+      ]
+    ],
+    ["Plan nach Aufgabenbereichen", detailed.filter((year) => !has(year, "plan"))],
+    ["Aufgabenbereiche, Einrichtungen und Investitionen", older]
+  ]
+    .map(([label, entries]) => [
+      label,
+      entries.map((entry) => entry.year ?? entry)
+    ])
+    .filter(([, years]) => years.length > 0);
 }
 
-function sourceItems(budget, document) {
-  const { year } = document;
+function missingList(budget, history) {
+  const items = missingData(budget, history).map(
+    ([label, years]) => `        <li>
+          <strong>${label}</strong>
+          <span>${formatYears(years)}</span>
+        </li>`
+  );
+
+  return `      <ul class="missing-data" role="list">\n${items.join("\n")}\n      </ul>`;
+}
+
+function sourceItems(budget, year) {
+  const document = budget.documents.find((entry) => entry.year === year);
   const byYear = (value) =>
     budget.documents.find((entry) => entry.year === value);
   const pages = ({ page, financePage, personnelPage }) =>
     `PDF-Seiten ${[page, personnelPage, financePage].join(", ")}`;
-  const link = document.url
-    ? `<a href="${document.url}" target="_blank" rel="noopener">Original als PDF</a>`
-    : `das Original steht im
-            <a href="${budget.sourceUrl}" target="_blank" rel="noopener">Ratsinformationssystem</a>`;
-  const items = [
-    `Entwurf: Haushalt ${year}, Stand ${germanDate(document.createdAt)},
-            ${pages(document)}; ${link}`
-  ];
+  const archive = `<a href="${budget.sourceUrl}" target="_blank" rel="noopener">Ratsinformationssystem</a>`;
+  const items = [];
 
-  if (byYear(year + 1)) {
+  if (document) {
+    const link = document.url
+      ? `<a href="${document.url}" target="_blank" rel="noopener">Original als PDF</a>`
+      : `das Original steht im
+            ${archive}`;
+
+    items.push(
+      `Entwurf: Haushalt ${year}, Stand ${germanDate(document.createdAt)},
+            ${pages(document)}; ${link}`
+    );
+  } else {
+    items.push(
+      `Der Haushaltsplan ${year} selbst liegt hier nicht vor. Die Zahlen stehen
+            in späteren Haushaltsplänen im ${archive}.`
+    );
+  }
+
+  if (budget.entries.some((entry) => entry.year === year && entry.kind === "plan")) {
     items.push(
       `Plan: Vorjahresspalte im Haushalt ${year + 1}, ${pages(byYear(year + 1))}`
     );
@@ -312,12 +382,6 @@ const grantsSection = (year) => `
       </section>
 `;
 
-const changesScript = `  <script
-    src="../assets/js/budget-changes.js"
-    defer
-  ></script>
-`;
-
 // Füllt assets/js/budget-changes.js
 const projectChangesSection = (year) => `
       <section class="budget-card" aria-labelledby="projectChangesTitle">
@@ -396,12 +460,11 @@ ${items.join("\n")}
   );
 }
 
-export function createYearPage(budget, year) {
-  const years = budget.documents.map((document) => document.year);
-  const document = budget.documents.find((entry) => entry.year === year);
-  const { kind } = latestEntry(budget, year);
-  const isNewest = year === budget.year;
-  const newest = budget.documents.at(-1);
+/*
+ * Rahmen aller Jahresseiten. "content" steht zwischen Jahresauswahl und
+ * Blättern, "scripts" nennt die Dateien nach site.js.
+ */
+function createPage({ years, year, title, description, notice, content, scripts }) {
   const pager = [
     [year - 1, `← Haushalt ${year - 1}`],
     [year + 1, `Haushalt ${year + 1} →`]
@@ -410,15 +473,7 @@ export function createYearPage(budget, year) {
     .map(([value, label]) => `      <a href="${value}.html">${label}</a>`)
     .join("\n");
 
-  // Vor 2022 fehlen Einwohnerzahl, Rücklage und Schulden.
-  const hasYearEnd = budget.yearEnds.some((entry) => entry.year === year);
-
-  const title = `Haushalt ${year} – Stadtrat Rothenburg`;
-  const description =
-    `Haushalt ${year} der Stadt Rothenburg ob der Tauber: ` +
-    "Einnahmen, Ausgaben, Investitionen und Einrichtungen";
-
-  const page = `<!doctype html>
+  return `<!doctype html>
 <html lang="de">
 <head>
 ${HEAD_START}
@@ -472,10 +527,198 @@ ${yearList(years, year)}
     </nav>
 
     <p class="budget-notice">
-      ${[NOTICES[kind](document), COUNCIL_NOTES[year]].filter(Boolean).join("\n      ")}
+      ${notice}
     </p>
 
-    <noscript>
+${content}
+
+    <nav class="budget-pager" aria-label="Vorheriges und nächstes Jahr">
+${pager}
+    </nav>
+  </main>
+
+${createFooter({ prefix: "../" })}
+
+  <script
+    src="../assets/js/site.js"
+    defer
+  ></script>
+${scripts
+  .map(
+    (file) => `  <script
+    src="../assets/js/${file}"
+    defer
+  ></script>
+`
+  )
+  .join("")}</body>
+</html>
+`;
+}
+
+const formatEuro = (value) =>
+  `${Math.round(value).toLocaleString("de-DE").replace("-", "−")}&nbsp;€`;
+
+function historyRow(label, note, plan, result, maximum) {
+  const difference = plan !== null && result !== null
+    ? Math.round(result) - Math.round(plan)
+    : null;
+  const cells = [
+    ["Plan", formatEuro(plan)],
+    ["Ergebnis", result === null ? "fehlt noch" : formatEuro(result)],
+    [
+      "Unterschied",
+      difference === null
+        ? "–"
+        : `${difference > 0 ? "+" : ""}${formatEuro(difference)}`
+    ]
+  ];
+  const bars = [["plan", plan], ["result", result]]
+    .filter(([, value]) => value !== null)
+    .map(
+      ([kind, value]) =>
+        `<span class="plan-result-bar bar-${kind}" style="width: ${((value / maximum) * 100).toFixed(1)}%"></span>`
+    )
+    .join("");
+
+  return `            <tr role="row">
+              <th scope="row" role="rowheader">${label}<small>${note}</small><span class="history-bars" aria-hidden="true">${bars}</span></th>
+${cells
+  .map(([name, value]) => `              <td role="cell" data-label="${name}">${value}</td>`)
+  .join("\n")}
+            </tr>`;
+}
+
+// Vor 2019 gibt es nur Eckwerte. Diese Seiten kommen ohne eigenes Skript aus.
+function createHistoryPage(budget, history, year) {
+  const { plan, result, debt, tradeTaxRate, adopted, changes } =
+    historyEntry(history, year);
+  const sum = (values) => values && values.operating + values.capital;
+  const maximum = Math.max(sum(plan), sum(result) ?? 0);
+  const details = [
+    ["Geplante neue Kredite", formatEuro(plan.loans), "nicht immer oder erst später aufgenommen"],
+    [
+      "Schulden am 31.12.",
+      debt === null ? "fehlt noch" : formatEuro(debt),
+      "ohne genehmigte und noch nicht genutzte Kredite"
+    ],
+    ["Hebesatz der Gewerbesteuer", `${tradeTaxRate}&nbsp;%`, "bestimmt, wie viel Gewerbesteuer Betriebe zahlen"]
+  ];
+  const decisions = [
+    `${agendaLink(adopted.meeting, adopted.item, `Verabschiedet am ${germanDate(adopted.meeting)}`)}`,
+    ...changes.map(
+      ({ meeting, item, text }) =>
+        `${agendaLink(meeting, item, `Geändert am ${germanDate(meeting)}`)}: ${text}`
+    ),
+    ...(result
+      ? [
+          `${agendaLink(result.meeting, result.item, `Jahresrechnung vom ${germanDate(result.meeting)}`)}, PDF-Seite&nbsp;${result.page} im Sitzungspaket`
+        ]
+      : [])
+  ];
+  const content = `    <section class="budget-card" aria-labelledby="overviewTitle">
+      <h2 id="overviewTitle">Plan und Ergebnis</h2>
+      <p>
+        Gesamte Ausgaben. Der Plan ist der zuletzt geänderte Stand.${
+          result ? RESULT_NOTE : ""
+        }
+      </p>
+      <ul class="budget-legend" role="list">
+        <li><span class="budget-swatch bar-plan" aria-hidden="true"></span>Plan</li>${
+          result
+            ? `
+        <li><span class="budget-swatch bar-result" aria-hidden="true"></span>Ergebnis</li>`
+            : ""
+        }
+      </ul>
+      <!-- Die Rollen bleiben so auch in der Smartphone-Ansicht erhalten -->
+      <table
+        class="budget-table budget-changes"
+        role="table"
+        aria-labelledby="overviewTitle"
+      >
+        <thead role="rowgroup">
+          <tr role="row">
+            <th scope="col" role="columnheader">Ausgaben</th>
+            <th scope="col" role="columnheader">Plan</th>
+            <th scope="col" role="columnheader">Ergebnis</th>
+            <th scope="col" role="columnheader">Unterschied</th>
+          </tr>
+        </thead>
+        <tbody role="rowgroup">
+${[
+  historyRow("Gesamthaushalt", "beide Teile zusammen", sum(plan), sum(result), maximum),
+  historyRow("Verwaltungshaushalt", "laufender Betrieb", plan.operating, result?.operating ?? null, maximum),
+  historyRow("Vermögenshaushalt", "vor allem Investitionen", plan.capital, result?.capital ?? null, maximum)
+].join("\n")}
+        </tbody>
+      </table>
+    </section>
+
+    <section class="budget-card" aria-labelledby="debtTitle">
+      <h2 id="debtTitle">Kredite, Schulden und Gewerbesteuer</h2>
+      <dl class="budget-totals">
+${details
+  .map(
+    ([label, value, note]) => `        <div>
+          <dt>${label}</dt>
+          <dd class="budget-total">${value}</dd>
+          <dd>${note}</dd>
+        </div>`
+  )
+  .join("\n")}
+      </dl>
+    </section>
+
+    <section class="budget-card" aria-labelledby="decisionsTitle">
+      <h2 id="decisionsTitle">Beschlüsse und Quellen</h2>
+      <ul class="budget-notes">
+${[...decisions.map((item) => `          <li>${item}</li>`), YEAR_NOTES[year]].filter(Boolean).join("\n")}
+      </ul>
+      <p>
+        Dies ist kein offizielles Angebot der Stadt. Den Vergleich mit anderen
+        Jahren zeigen <a href="../haushalt.html#historyTitle">Ältere Haushalte</a>.
+      </p>
+    </section>`;
+
+  return createPage({
+    years: pageYears(budget, history),
+    year,
+    title: `Haushalt ${year} – Stadtrat Rothenburg`,
+    description:
+      `Haushalt ${year} der Stadt Rothenburg ob der Tauber: ` +
+      "Plan, Ergebnis, Kredite und Beschlüsse",
+    notice: `<strong>Hier gibt es nur Eckwerte.</strong>
+      Sie stammen aus den Sitzungsunterlagen des Stadtrats. Der Haushaltsplan
+      liegt hier nicht vor, deshalb fehlen Aufgabenbereiche, Einrichtungen und
+      Investitionen.${result ? "" : " Auch das Ergebnis ist noch nicht eingepflegt."}`,
+    content,
+    scripts: []
+  });
+}
+
+export function createYearPage(budget, history, year) {
+  if (historyEntry(history, year)) {
+    return createHistoryPage(budget, history, year);
+  }
+
+  const document = budget.documents.find((entry) => entry.year === year);
+  const { kind } = latestEntry(budget, year);
+  const isNewest = year === budget.year;
+  const newest = budget.documents.at(-1);
+  const hasPlanAndResult = ["plan", "result"].every((value) =>
+    budget.entries.some((entry) => entry.year === year && entry.kind === value)
+  );
+
+  // Vor 2022 fehlen Einwohnerzahl, Rücklage und Schulden.
+  const hasYearEnd = budget.yearEnds.some((entry) => entry.year === year);
+
+  const title = `Haushalt ${year} – Stadtrat Rothenburg`;
+  const description =
+    `Haushalt ${year} der Stadt Rothenburg ob der Tauber: ` +
+    "Einnahmen, Ausgaben, Investitionen und Einrichtungen";
+
+  const content = `    <noscript>
       <p class="budget-notice">
         Für die Zahlen und Diagramme wird JavaScript benötigt.
       </p>
@@ -576,6 +819,28 @@ ${hasYearEnd ? perResidentSection : ""}
         </div>
       </section>
 
+      <section class="budget-card" aria-labelledby="investmentAreasTitle">
+        <h2 id="investmentAreasTitle">Vermögenshaushalt nach Aufgaben: <span data-budget-kind></span></h2>
+        <p>
+          Vor allem Investitionen. Die Allgemeine Finanzwirtschaft, zum Beispiel
+          mit der Tilgung von Krediten, ist nicht enthalten. In Ergebnissen sind
+          einzelne Beträge im Original negativ; sie bekommen keinen Balken.
+        </p>
+
+        <ul class="budget-legend" role="list">
+          <li>
+            <span class="budget-swatch swatch-covered" aria-hidden="true"></span>
+            durch Einnahmen des Bereichs gedeckt, zum Beispiel Zuschüsse
+          </li>
+          <li>
+            <span class="budget-swatch swatch-open" aria-hidden="true"></span>
+            übrige Ausgaben
+          </li>
+        </ul>
+
+        <ul id="budgetInvestmentAreas" class="budget-areas" role="list"></ul>
+      </section>
+
       <section class="budget-card" aria-labelledby="investmentsTitle">
         <h2 id="investmentsTitle">Die größten Investitionen: <span data-budget-kind></span></h2>
         <p>
@@ -598,11 +863,11 @@ ${hasYearEnd ? perResidentSection : ""}
         <ul id="budgetInvestments" class="budget-areas" role="list"></ul>
         <p id="budgetInvestmentsRest"></p>
       </section>
-${isNewest ? projectChangesSection(year) : ""}${kind === "result" ? planResultSection(year) : ""}${createCouncilSection(year)}${isNewest ? outlookSection(year) + grantsSection(year) : ""}
+${isNewest ? projectChangesSection(year) : ""}${hasPlanAndResult ? planResultSection(year) : ""}${createCouncilSection(year)}${isNewest ? outlookSection(year) + grantsSection(year) : ""}
       <section class="budget-card" aria-labelledby="methodTitle">
         <h2 id="methodTitle">Quellen</h2>
         <ul class="budget-notes">
-${[sourceItems(budget, document), YEAR_NOTES[year]].filter(Boolean).join("\n")}
+${[sourceItems(budget, year), YEAR_NOTES[year]].filter(Boolean).join("\n")}
         </ul>
         <p>
           Dies ist kein offizielles Angebot der Stadt. Begriffe und Hinweise
@@ -610,52 +875,37 @@ ${[sourceItems(budget, document), YEAR_NOTES[year]].filter(Boolean).join("\n")}
           <a href="../haushalt.html#termsTitle">Haushaltsübersicht</a>.
         </p>
       </section>
-    </div>
-
-    <nav class="budget-pager" aria-label="Vorheriges und nächstes Jahr">
-${pager}
-    </nav>
-  </main>
-
-${createFooter({ prefix: "../" })}
-
-  <script
-    src="../assets/js/site.js"
-    defer
-  ></script>
-  <script
-    src="../assets/js/budget-common.js"
-    defer
-  ></script>
-${isNewest ? changesScript : ""}${isNewest ? `  <script
-    src="../assets/js/budget-grants.js"
-    defer
-  ></script>
-` : ""}  <script
-    src="../assets/js/budget-plan-result.js"
-    defer
-  ></script>
-  <script
-    src="../assets/js/budget-year.js"
-    defer
-  ></script>
-</body>
-</html>
-`;
+    </div>`;
+  const page = createPage({
+    years: pageYears(budget, history),
+    year,
+    title,
+    description,
+    notice: [NOTICES[kind](document), COUNCIL_NOTES[year]]
+      .filter(Boolean)
+      .join("\n      "),
+    content,
+    scripts: [
+      "budget-common.js",
+      ...(isNewest ? ["budget-changes.js", "budget-grants.js"] : []),
+      "budget-plan-result.js",
+      "budget-year.js"
+    ]
+  });
 
   return insertContents(page, hasYearEnd ? [] : ["yearEndTitle"]);
 }
 
 export function insertYearList(html, budget, history) {
-  if (!YEARS_BLOCK.test(html) || !EARLIER_YEARS_BLOCK.test(html)) {
+  if (!YEARS_BLOCK.test(html) || !MISSING_BLOCK.test(html)) {
     throw new Error("In haushalt.html fehlt der Bereich für die Jahre.");
   }
 
   return html
-    .replace(YEARS_BLOCK, (_, start, end) => start + yearCards(budget) + end)
+    .replace(YEARS_BLOCK, (_, start, end) => start + yearCards(budget, history) + end)
     .replace(
-      EARLIER_YEARS_BLOCK,
-      (_, start, end) => start + earlierYearCards(budget, history) + end
+      MISSING_BLOCK,
+      (_, start, end) => start + missingList(budget, history) + end
     );
 }
 
@@ -667,10 +917,10 @@ export async function writeBudgetPages(budget) {
 
   await mkdir(new URL("haushalt/", root), { recursive: true });
 
-  for (const { year } of budget.documents) {
+  for (const year of pageYears(budget, history)) {
     await writeFile(
       new URL(`haushalt/${year}.html`, root),
-      createYearPage(budget, year),
+      createYearPage(budget, history, year),
       "utf8"
     );
   }

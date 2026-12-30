@@ -24,7 +24,7 @@ durchsuchbar.
 |---------|--------|
 | [Sitzplan](https://alexschnapper.github.io/rothenburg-stadtrat/sitzplan.html) | Fraktionen mit Mitgliedern, Stadtspitze und Verwaltung im Sitzungssaal |
 | [Sitzungen](https://alexschnapper.github.io/rothenburg-stadtrat/sitzungen.html) | nächste Stadtratssitzung mit Countdown, dazu lesbare Tagesordnungen von Stadtrat und Ausschüssen |
-| [Haushalt](https://alexschnapper.github.io/rothenburg-stadtrat/haushalt.html) | Entwicklung über die Jahre, eigene Seiten für die Jahre 2021 bis 2027 und ältere Haushalte ab 2011 |
+| [Haushalt](https://alexschnapper.github.io/rothenburg-stadtrat/haushalt.html) | Entwicklung über die Jahre, eigene Seiten für die Jahre 2011 bis 2027 |
 
 Einstieg ist die [Übersicht](https://alexschnapper.github.io/rothenburg-stadtrat/). Die Demo auf GitHub Pages zeigt den aktuellen Stand von `main`.
 
@@ -79,17 +79,18 @@ fehlt er noch; die Seite weist dann darauf hin.
 
 ### Haushalt
 
-- Startseite mit aktuellem Stand, allen Jahren (vor 2021 nur Eckwerte) und der Entwicklung über die Jahre: Steuern, Umlage, Personal, Investitionen, Schulden und Rücklage
+- Startseite mit aktuellem Stand, allen Jahren, einer Liste der Lücken und der Entwicklung über die Jahre: Steuern, Umlage, Personal, Investitionen, Schulden und Rücklage
 - ältere Haushalte von 2011 bis 2018 mit Plan, Ergebnis und Beschlüssen; das Ergebnis 2018 hat einen Platzhalter, bis Unterlagen vorliegen
 - Kosten je Einwohner im Jahr und am Tag, geplante und tatsächliche Gewerbesteuer
-- Investitionen nach Plan und Ergebnis, für 2021 bis 2025 auch je Vorhaben
-- eigene Seiten für die Jahre 2021 bis 2027 mit Entwurf, Plan und Ergebnis, soweit vorhanden, und Inhaltsverzeichnis
+- Investitionen nach Plan und Ergebnis, für 2020 bis 2025 auch je Vorhaben
+- eigene Seiten für die Jahre 2011 bis 2027 mit Entwurf, Plan und Ergebnis, soweit vorhanden; vor 2019 nur Eckwerte und Beschlüsse
 - dort Aufgabenbereiche, Einrichtungen und größte Investitionen, jeweils mit Verlauf
 - beim Haushalt 2027 Zuschüsse bis 2030 nach Geldgeber und Vorhaben
 - Investitionen 2027 im Vergleich mit der früheren Planung
 
 ![Startseite zum Haushalt mit Karten für jedes Jahr und einem Liniendiagramm zur Entwicklung](docs/images/budget-overview.png)
 
+- Anteile wahlweise als Balken oder Ring, mit Einzelheiten nach einem Klick
 - jedes Diagramm auch als Tabelle
 - Karte der Vorhaben: wo die Stadt von 2027 bis 2030 investieren will, auch als Liste
 

@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-12-30",
+    "area": "budget",
+    "title": "Eigene Seiten für alle Haushalte ab 2011",
+    "text": "2019 und 2020 mit Aufgabenbereichen, Einrichtungen und Investitionen, davor mit Eckwerten. Anteile lassen sich auf den Seiten ab 2019 auch als Ring anzeigen, soweit kein Betrag negativ ist.",
+    "href": "haushalt.html"
+  },
+  {
+    "date": "2026-12-30",
     "area": "sessions",
     "title": "71 Tagesordnungen von Januar 2017 bis Juli 2019",
     "text": "37 vom Stadtrat und 34 von Ausschüssen, dazu 227 Beschlusstexte mit Abstimmungsergebnis. In der Tagesordnung vom 30.07.2015 sind die Punkte 15.10 bis 19 ergänzt.",

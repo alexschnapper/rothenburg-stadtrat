@@ -169,6 +169,83 @@ function createGrantProject(row, columns, year, maximum) {
   );
 }
 
+// Vorhaben, für die ein Geldgeber zahlt, mit Beträgen je Jahr
+function createSourceContent(source, projects, columns) {
+  const rows = projects
+    .map(({ name, items }) => ({
+      name,
+      amounts: GRANT_COLUMNS.map((column) =>
+        items
+          .filter(({ type, label }) => type === "grant" && grantSource(label) === source)
+          .reduce((sum, { amounts }) => sum + amounts[column], 0)
+      )
+    }))
+    .map((row) => ({
+      ...row,
+      total: row.amounts.reduce((sum, amount) => sum + amount, 0)
+    }))
+    .filter(({ total }) => total !== 0)
+    .sort((first, second) => second.total - first.total);
+
+  return [
+    createTable(
+      `${source}: Zuschüsse in Euro`,
+      ["Vorhaben", ...GRANT_COLUMNS.map((column) => String(columns[column].year)), "Zusammen"],
+      rows.map(({ name, amounts, total }) => [
+        name,
+        ...amounts.map((amount) => formatNumber(amount)),
+        formatNumber(total)
+      ])
+    )
+  ];
+}
+
+function renderGrantSources(projects, sources, columns) {
+  const total = sources.reduce((sum, [, amount]) => sum + amount, 0);
+  const list = document.getElementById("budgetGrantSources");
+  const createContent = (name) => createSourceContent(name, projects, columns);
+  const createItem = ([name, amount]) =>
+    createElement(
+      "li",
+      "",
+      createElement(
+        "details",
+        "area",
+        createAreaSummary({
+          name,
+          income: amount,
+          expenses: amount,
+          maximum: sources[0][1],
+          mainText: `${formatMillions(amount)} (${formatShare(amount, total)})`,
+          incomeText: ""
+        }),
+        createElement("div", "area-content", ...createContent(name))
+      )
+    );
+  const single = sources.slice(0, 4);
+  const rest = sources.slice(4);
+
+  list.append(...sources.map(createItem));
+  addRingView(list, "Wer Geld gibt", {
+    values: sources.map(([, amount]) => amount),
+    createSlices: () => [
+      ...single.map(([name, value], index) => ({
+        name,
+        value,
+        className: `slice-${index}`,
+        createContent: () => createContent(name)
+      })),
+      createRestSlice(
+        `Übrige ${rest.length} Geldgeber`,
+        rest.map(([name]) => name).join(" · "),
+        rest.reduce((sum, [, amount]) => sum + amount, 0),
+        () => rest.map(createItem)
+      )
+    ],
+    note: "100 Prozent sind alle geplanten Zuschüsse in diesen vier Jahren."
+  });
+}
+
 const kindedColumn = ({ year, kind }) => `${year} (${KIND_LABELS[kind]})`;
 
 function renderGrants({ documents }, year) {
@@ -222,22 +299,7 @@ function renderGrants({ documents }, year) {
   document
     .getElementById("budgetGrantsOverview")
     .append(createGrantLegend(), overview);
-  document.getElementById("budgetGrantSources").append(
-    ...sources.map(([name, amount]) =>
-      createElement(
-        "li",
-        "area-static",
-        createAreaHead({
-          name,
-          income: amount,
-          expenses: amount,
-          maximum: sources[0][1],
-          mainText: formatMillions(amount),
-          incomeText: ""
-        })
-      )
-    )
-  );
+  renderGrantSources(projects, sources, columns);
   document
     .getElementById("budgetGrants")
     .append(

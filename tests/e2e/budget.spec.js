@@ -27,7 +27,7 @@ test.describe("Haushaltsseite", () => {
     await expect(current).toContainText("64,2\u00a0Mio.");
 
     const cards = page.locator(".year-card");
-    await expect(cards).toHaveCount(7);
+    await expect(cards).toHaveCount(17);
     await expect(cards.first()).toContainText("Haushalt 2027");
     await expect(cards.filter({ hasText: "Haushalt 2025" })).toContainText(
       "66,3\u00a0Mio.\u00a0€ Ergebnis"
@@ -37,24 +37,23 @@ test.describe("Haushaltsseite", () => {
     await expect(page.locator("#budgetDocuments li")).toHaveCount(7);
   });
 
-  test("kennzeichnet frühere Jahre ohne eigene Seite", async ({ page }) => {
+  test("führt zu allen Jahren und nennt, was fehlt", async ({ page }) => {
     await open(page);
 
-    const section = page.getByRole("region", { name: /^Frühere Jahre/ });
-    const tiles = section.getByRole("listitem");
+    const cards = page.locator(".year-card");
+    await expect(cards).toHaveCount(17);
+    await expect(cards.filter({ hasText: "Haushalt 2018" })).toContainText(/Plan\s*nur Eckwerte/);
 
-    await expect(tiles).toHaveCount(10);
-    await expect(tiles.first()).toContainText("2020");
-    await expect(tiles.filter({ hasText: "2018" })).toContainText(
-      "Ergebnis fehlt noch"
-    );
-    await expect(tiles.filter({ hasText: "2016" })).toContainText(
-      "Ergebnis"
-    );
-    await expect(tiles.getByRole("link")).toHaveCount(0);
+    const missing = page.getByRole("region", { name: "Was noch fehlt" });
+    await expect(missing.getByRole("listitem").first()).toHaveText(/Ergebnis\s*2018/);
 
-    await section.getByRole("link", { name: "Ältere Haushalte" }).click();
-    await expect(page.locator("#historyTitle")).toBeInViewport();
+    await cards.filter({ hasText: "Haushalt 2017" }).click();
+    await expect(page.locator("h1")).toHaveText("Haushalt 2017");
+    await expect(
+      page.getByRole("row", { name: /^Gesamthaushalt/ }).getByRole("cell")
+    ).toHaveText(["50.339.220\u00a0€", "48.739.527\u00a0€", "−1.599.693\u00a0€"]);
+    await page.getByRole("link", { name: "Jahresrechnung vom 31.01.2019" }).click();
+    await expect(page.locator('[id="top-5"] details')).toHaveAttribute("open", "");
   });
 
   test("zeigt die Entwicklung als Linien und Tabelle", async ({ page }) => {
@@ -228,7 +227,7 @@ test.describe("Seiten der Haushaltsjahre", () => {
   test("zeigt Verlauf und Tabelle per Tastatur", async ({ page }) => {
     await openYear(page, 2027);
 
-    const area = page.locator(".area").filter({ hasText: "Soziale Sicherung" });
+    const area = page.locator("#budgetAreas .area").filter({ hasText: "Soziale Sicherung" });
     await area.locator("> summary").focus();
     await page.keyboard.press("Enter");
 
@@ -246,7 +245,7 @@ test.describe("Seiten der Haushaltsjahre", () => {
   test("zeichnet negative Ergebnisse unter der Nulllinie", async ({ page }) => {
     await openYear(page, 2027);
 
-    const area = page.locator(".area").filter({ hasText: "Wissenschaft" });
+    const area = page.locator("#budgetAreas .area").filter({ hasText: "Wissenschaft" });
     await area.locator("> summary").click();
 
     const { bar, zero } = await area
@@ -424,7 +423,7 @@ test.describe("Seiten der Haushaltsjahre", () => {
     const years = page.getByRole("navigation", {
       name: "Einzelne Haushaltsjahre"
     });
-    await expect(years.getByRole("link")).toHaveCount(7);
+    await expect(years.getByRole("link")).toHaveCount(17);
     await years.getByRole("link", { name: "Haushalt 2024" }).click();
     await expect(page.locator("h1")).toHaveText("Haushalt 2024");
     await expect(page.locator("[aria-current=page]")).toHaveText("2024");
@@ -450,6 +449,8 @@ test.describe("Seiten der Haushaltsjahre", () => {
   });
 
   for (const [year, kinds, hasYearEnd] of [
+    [2019, ["Ergebnis"], false],
+    [2020, ["Plan", "Ergebnis"], false],
     [2021, ["Entwurf", "Plan", "Ergebnis"], false],
     [2026, ["Entwurf", "Plan"], true],
     [2027, ["Entwurf"], true]
@@ -559,7 +560,7 @@ test.describe("Seiten der Haushaltsjahre", () => {
     await openYear(page, 2027);
 
     const contents = page.getByRole("navigation", { name: "Auf dieser Seite" });
-    await expect(contents.getByRole("link")).toHaveCount(11);
+    await expect(contents.getByRole("link")).toHaveCount(12);
     await contents.getByRole("link", { name: /^Wer zahlt mit/ }).click();
     await expect(page.locator("#grantsTitle")).toBeInViewport();
 
