@@ -506,6 +506,10 @@ ${createShareTags({ title, description, path: `haushalt/${year}.html` })}
     rel="stylesheet"
     href="../assets/css/budget.css"
   >
+  <link
+    rel="stylesheet"
+    href="../assets/css/ring-chart.css"
+  >
 </head>
 
 <!-- Erzeugt von scripts/generate-budget-pages.mjs, nicht von Hand ändern -->
@@ -886,6 +890,7 @@ ${[sourceItems(budget, year), YEAR_NOTES[year]].filter(Boolean).join("\n")}
       .join("\n      "),
     content,
     scripts: [
+      "ring-chart.js",
       "budget-common.js",
       ...(isNewest ? ["budget-changes.js", "budget-grants.js"] : []),
       "budget-plan-result.js",

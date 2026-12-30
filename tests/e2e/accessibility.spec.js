@@ -61,6 +61,7 @@ test.describe("Automatische Prüfung auf Barrieren", () => {
 
   test("Haushaltsseite mit geöffneter Tabelle", async ({ page }) => {
     await page.goto("/haushalt.html");
+    await expect(page.locator("#budgetContent")).toBeVisible();
     await page.locator(".budget-values > summary").first().click();
     await expect(page.locator(".budget-table").first()).toBeVisible();
     await expectNoViolations(page);
@@ -95,6 +96,17 @@ test.describe("Automatische Prüfung auf Barrieren", () => {
     await expect(page.locator("#archiveYearPanel")).toBeVisible();
     // Das offene Feld verdeckt kurz den Kalender darunter.
     await expectNoViolations(page, "#archiveYear");
+  });
+
+  test("Themen als Ring und Wolke", async ({ page }) => {
+    await page.goto("/sitzungen.html");
+    const topics = page.locator("#topics");
+
+    await topics.getByRole("button", { name: "Ring" }).click();
+    await topics.locator(".ring-button").first().click();
+    await expectNoViolations(page);
+    await topics.getByRole("button", { name: "Wolke" }).click();
+    await expectNoViolations(page);
   });
 
   test("Neuigkeiten", async ({ page }) => {

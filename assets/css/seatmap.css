@@ -1527,9 +1527,64 @@ dl div[hidden] {
   margin-bottom: 16px;
 }
 
-.topics .topics-year {
-  justify-items: start;
+.topics .year-picker {
   margin-top: 16px;
+}
+
+.topics [hidden] {
+  display: none;
+}
+
+.topics h4 {
+  margin: 12px 0 8px;
+}
+
+.topics-cloud {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 28px;
+  align-items: center;
+  justify-content: center;
+  margin: 0 0 12px;
+  padding: 20px 16px;
+  list-style: none;
+  background: var(--surface-soft);
+  border-radius: var(--radius-lg);
+}
+
+/* Größe von 1 bis 2,75 rem, auf schmalen Seiten bis 1,5 rem */
+.topics-cloud a {
+  --topic-growth: 1.75rem;
+
+  display: inline-flex;
+  gap: 0.3em;
+  align-items: baseline;
+  min-height: 44px;
+  font-size: calc(1rem + var(--topic-weight) * var(--topic-weight) * var(--topic-growth));
+  font-weight: 750;
+  line-height: 1.2;
+  color: var(--link);
+  text-decoration: none;
+}
+
+@media (max-width: 760px) {
+  .topics-cloud {
+    gap: 0 18px;
+  }
+
+  .topics-cloud a {
+    --topic-growth: 0.5rem;
+  }
+}
+
+.topics-cloud a:hover {
+  text-decoration: underline;
+}
+
+.topic-cloud-count {
+  font-size: max(0.5em, var(--text-sm));
+  font-weight: 400;
+  color: var(--text-soft);
 }
 
 .topics .topics-basis {
@@ -1588,6 +1643,7 @@ dl div[hidden] {
 }
 
 .topic a:focus-visible,
+.topics-cloud a:focus-visible,
 .topics-values summary:focus-visible,
 .topics-table-wrap:focus-visible {
   outline: 3px solid var(--focus);

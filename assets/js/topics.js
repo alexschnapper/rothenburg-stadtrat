@@ -4,8 +4,10 @@
  * Ein Vergleich mit den Ausgaben fehlt bewusst: Schlagwörter und
  * Aufgabenbereiche des Haushalts lassen sich nicht eindeutig zuordnen.
  * Nutzt site.js und tagLabel() aus agenda.js, die Jahre und Sitzungen
- * aus archive.js.
+ * aus archive.js, Jahresauswahl und Ring aus year-picker.js und ring-chart.js.
  */
+// So viele Teile hat der Ring höchstens, danach folgt "Übrige".
+const TOPIC_SLICES = 5;
 function countTopics(ids, tags) {
   const counts = {};
   let items = 0;
@@ -34,9 +36,9 @@ function topicSearchHash(tag, year) {
   return `#${values}`;
 }
 
-function createTopicItem(tag, count, maximum, year) {
+function createTopicItem(tag, count, maximum, year, label = tagLabel(tag)) {
   const item = createElement("li", "topic");
-  const link = createElement("a", "", tagLabel(tag));
+  const link = createElement("a", "", label);
   const track = createElement("div", "topic-track");
   const bar = createElement("div", "topic-bar");
 
@@ -48,6 +50,136 @@ function createTopicItem(tag, count, maximum, year) {
   item.append(link, createElement("span", "topic-count", String(count)), track);
 
   return item;
+}
+
+const topicPoints = (count) =>
+  (count === 1
+    ? uiText("topics.onePoint", "1 Punkt")
+    : uiText("topics.points", "{count} Punkte")
+  ).replace("{count}", String(count));
+
+/*
+ * Einzelheiten zu einem Teil des Rings: die Punkte dieses Themas in jedem
+ * Jahr. Jedes Jahr führt zu seinen Punkten in der Suche.
+ */
+function createTopicDetail(tag, period, periods) {
+  const maximum = Math.max(...periods.map(({ counts }) => counts[tag] ?? 0));
+  const link = createElement(
+    "a",
+    "next-meeting-link",
+    uiText("topics.showPoints", "Diese Punkte ansehen: {count}").replace(
+      "{count}",
+      String(period.counts[tag])
+    )
+  );
+  const list = createElement(
+    "ul",
+    "archive-list",
+    ...periods.map(({ year, counts }) =>
+      createTopicItem(tag, counts[tag] ?? 0, maximum, year, year)
+    )
+  );
+
+  link.href = topicSearchHash(tag, period.year);
+  list.setAttribute("role", "list");
+
+  return [
+    link,
+    createElement("h4", "", uiText("topics.byYear", "Punkte je Jahr")),
+    list,
+    createElement(
+      "p",
+      "",
+      uiText(
+        "topics.byYearNote",
+        "Für manche Jahre sind weniger Sitzungen eingepflegt, dann sind es auch weniger Punkte."
+      )
+    )
+  ];
+}
+
+/*
+ * Viele Punkte haben zwei Schlagwörter. Ein Ganzes ergeben deshalb nur die
+ * vergebenen Schlagwörter, nicht die Punkte.
+ */
+function createTopicRing(order, period, periods) {
+  const slices = order.slice(0, TOPIC_SLICES).map((tag, index) => ({
+    name: tagLabel(tag),
+    value: period.counts[tag],
+    className: `slice-${index}`,
+    createContent: () => createTopicDetail(tag, period, periods)
+  }));
+  const rest = order.slice(TOPIC_SLICES);
+  const total = order.reduce((sum, tag) => sum + period.counts[tag], 0);
+
+  if (rest.length > 0) {
+    slices.push({
+      name: uiText("topics.rest", "Übrige Themen: {count}").replace(
+        "{count}",
+        String(rest.length)
+      ),
+      value: rest.reduce((sum, tag) => sum + period.counts[tag], 0),
+      className: "slice-rest",
+      createContent: () => {
+        const list = createElement(
+          "ul",
+          "archive-list",
+          ...rest.map((tag) =>
+            createTopicItem(tag, period.counts[tag], period.counts[rest[0]], period.year)
+          )
+        );
+
+        list.setAttribute("role", "list");
+
+        return [list];
+      }
+    });
+  }
+
+  return [
+    createRingChart(slices, {
+      formatValue: topicPoints,
+      formatTotal: (value) => [
+        String(value),
+        uiText("topics.ringTotal", "Schlagwörter")
+      ]
+    }),
+    createElement(
+      "p",
+      "ring-note",
+      uiText(
+        "topics.ringNote",
+        "100 Prozent sind alle vergebenen Schlagwörter: {total}. Das sind mehr als die {items} Punkte, weil viele zwei haben."
+      )
+        .replace("{total}", String(total))
+        .replace("{items}", String(period.items))
+    )
+  ];
+}
+
+// Je mehr Punkte, desto größer. Die Zahl steht dabei, die Größe schätzt nur.
+function createTopicCloud(order, { counts, year }) {
+  const maximum = counts[order[0]];
+
+  return [...order]
+    .sort((first, second) => tagLabel(first).localeCompare(tagLabel(second), "de"))
+    .map((tag) => {
+      const link = createElement(
+        "a",
+        "",
+        tagLabel(tag),
+        " ",
+        createElement("span", "topic-cloud-count", String(counts[tag]))
+      );
+
+      link.href = topicSearchHash(tag, year);
+      link.style.setProperty(
+        "--topic-weight",
+        String(Math.sqrt(counts[tag] / maximum))
+      );
+
+      return createElement("li", "", link);
+    });
 }
 
 /*
@@ -170,36 +302,47 @@ function setupTopics(ids, tags, history, calendar, now = new Date()) {
         counts[second] - counts[first] ||
         tagLabel(first).localeCompare(tagLabel(second), "de")
     );
-  const select = document.getElementById("topicsYear");
+  const list = document.getElementById("topicsList");
+  const ring = document.getElementById("topicsRing");
+  const cloud = document.getElementById("topicsCloud");
 
-  const show = () => {
-    const period =
-      periods.find(({ year }) => year === select.value) ?? total;
+  const show = (selected) => {
+    const period = periods.find(({ year }) => year === selected) ?? total;
     const order = byCount(period.counts);
 
-    document
-      .getElementById("topicsList")
-      .replaceChildren(
-        ...order.map((tag) =>
-          createTopicItem(
-            tag,
-            period.counts[tag],
-            period.counts[order[0]],
-            period.year
-          )
+    list.replaceChildren(
+      ...order.map((tag) =>
+        createTopicItem(
+          tag,
+          period.counts[tag],
+          period.counts[order[0]],
+          period.year
         )
-      );
+      )
+    );
+    ring.replaceChildren(...createTopicRing(order, period, periods));
+    cloud.replaceChildren(...createTopicCloud(order, period));
     document.getElementById("topicsBasis").textContent = topicBasis(period);
   };
 
-  select.replaceChildren(
-    ...years.map((year) => new Option(year, year)),
-    new Option(uiText("search.allYears", "Alle Jahre"), "")
+  const { group, select } = createViewSwitch(
+    uiText("topics.title", "Themen im Stadtrat"),
+    [
+      ["Balken", [list]],
+      ["Ring", [ring]],
+      ["Wolke", [cloud]]
+    ]
   );
-  select.addEventListener("change", show);
-  // Firefox stellt beim Neuladen sonst eine alte Auswahl wieder her.
-  select.value = years[0];
-  show();
+
+  list.before(group);
+  select("Balken");
+  createYearPicker(document.getElementById("topicsYear"), {
+    label: uiText("topics.yearLabel", "Zeitraum"),
+    years: [...years].reverse(),
+    allLabel: uiText("search.allYears", "Alle Jahre"),
+    onChange: show
+  }).set(years[0]);
+  show(years[0]);
   document
     .getElementById("topicsTable")
     .replaceChildren(createTopicTable(byCount(total.counts), periods));
