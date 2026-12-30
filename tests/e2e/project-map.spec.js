@@ -100,8 +100,65 @@ test.describe("Karte der Vorhaben", () => {
     await expect(name).toBeHidden();
     await page.getByRole("button", { name: /^Reichsstadthalle, / }).click();
     await expect(name).toContainText("Reichsstadthalle");
+    // Der ruhende Mauszeiger liegt danach vielleicht über einem anderen Ort.
+    await page.waitForTimeout(800);
+    await expect(name).toContainText("Reichsstadthalle");
     await page.keyboard.press("Escape");
     await expect(name).toBeHidden();
+  });
+
+  test("hebt den gewählten Ort dauerhaft hervor", async ({ page }) => {
+    await open(page);
+    await page.getByRole("button", { name: "Zufälliger Ort" }).click();
+    const chosen = page.locator('.map-marker[aria-pressed="true"]');
+    const place = await page.locator("#placeDetails h3").first().textContent();
+
+    // Die Kreuzung außerhalb der Karte hat kein Zeichen.
+    if ((await chosen.count()) === 0) {
+      return;
+    }
+
+    await expect(chosen.locator(".map-pulse")).toBeVisible();
+    await expect(page.locator(".map-name")).toBeVisible();
+    expect(place).toContain(
+      await page.locator(".map-name strong").textContent()
+    );
+    await expect(page.locator(".project-map")).toBeInViewport();
+  });
+
+  test("zeigt nach der Auswahl die Karte ab der Jahresauswahl", async ({
+    page,
+    isMobile
+  }) => {
+    test.skip(isMobile, "Auf schmalen Seiten beginnt der Ausschnitt mit der Karte.");
+    await page.emulateMedia({ reducedMotion: "reduce" });
+    await open(page);
+    await page.locator("#listTitle").scrollIntoViewIfNeeded();
+    await page
+      .getByRole("button", { name: /^Mehr zu diesem Ort.*Reichsstadthalle/ })
+      .click();
+    const top = await page
+      .locator("#mapFilters")
+      .evaluate((element) => element.getBoundingClientRect().top);
+    expect(Math.abs(top - 12)).toBeLessThanOrEqual(2);
+
+    // Auch nach einem Klick in die Karte bleibt die Zeile "Jahr" im Bild.
+    await page.evaluate(() => window.scrollBy(0, 120));
+    await page.getByRole("button", { name: /^Musikschule, / }).click();
+    await expect(page.getByRole("button", { name: "Abspielen" })).toBeInViewport();
+  });
+
+  test("erklärt die Zeichen in einer Legende", async ({ page }) => {
+    await open(page);
+    const legend = page.locator(".map-legend");
+
+    if (!(await legend.evaluate((element) => element.open))) {
+      await legend.locator("summary").click();
+    }
+
+    for (const text of ["Abwasser", "Musikschule (Kultur)", "gewählter Ort", "Stadtmauer"]) {
+      await expect(legend).toContainText(text);
+    }
   });
 
   test("lässt sich vergrößern und verschieben", async ({ page, isMobile }) => {
@@ -268,7 +325,7 @@ test.describe("Karte der Vorhaben", () => {
         )
       ).toBeLessThanOrEqual(0);
 
-      const discs = await page.locator(".map-disc").evaluateAll((elements) =>
+      const discs = await page.locator(".project-map .map-disc").evaluateAll((elements) =>
         elements.map((element) => {
           const { x, y, width: size } = element.getBoundingClientRect();
           return { x, y, size };

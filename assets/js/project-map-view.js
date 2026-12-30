@@ -7,6 +7,8 @@ const MAP_LAYERS = ["river", "rail", "minor", "major", "wall"];
 // Zeichen sind immer gleich groß, mindestens 24 Pixel.
 const MARKER_SIZES = { small: 13, large: 17 };
 const MARKER_GAP = 3;
+// Der gewählte Ort ist größer als die anderen.
+const SELECTED_SCALE = 1.35;
 // Fläche des größten Kreises. Kleine Beträge verschwinden hinter dem Zeichen.
 const HALO_RADIUS = 150;
 const ZOOM_LEVELS = [1, 1.7, 2.8];
@@ -14,8 +16,9 @@ const ZOOM_DURATION = 450;
 const DRAG_DISTANCE = 6;
 
 /*
- * Bereiche der Vorhaben nach ihrer Nummer. Die Piktogramme sind für dieses
- * Projekt gezeichnet, 24 mal 24 Punkte, nur Linien.
+ * Bereiche der Vorhaben nach ihrer Nummer. Die Piktogramme (24 mal 24 Punkte,
+ * nur Linien) hat Claude Opus 5.6 von Anthropic erzeugt. Sie stehen unter
+ * CC0 1.0: https://creativecommons.org/publicdomain/zero/1.0/deed.de
  */
 const CATEGORIES = [
   {
@@ -69,6 +72,21 @@ const CATEGORIES = [
   }
 ];
 
+// Eigene Piktogramme einzelner Orte, Feld "icon" in project-places.json.
+// Lizenz und Herkunft wie bei den Bereichen.
+const PLACE_ICONS = {
+  book: {
+    name: "Bücherei",
+    className: "slice-area-3",
+    icon: "M12 6.5C10 5 7 4.5 3.5 5v13c3.5-.5 6.5 0 8.5 1.5 2-1.5 5-2 8.5-1.5V5C17 4.5 14 5 12 6.5zM12 6.5v13"
+  },
+  music: {
+    name: "Musikschule",
+    className: "slice-area-3",
+    icon: "M9 17.5v-12l10-2v12M9 17.5a2.7 2.7 0 1 1-5.4 0 2.7 2.7 0 0 1 5.4 0zM19 15.5a2.7 2.7 0 1 1-5.4 0 2.7 2.7 0 0 1 5.4 0z"
+  }
+};
+
 const categoryOf = ({ id }) => CATEGORIES.find(({ pattern }) => pattern.test(id));
 
 // Nur Schmuck: Der Name des Bereichs steht immer daneben.
@@ -101,9 +119,8 @@ const isInView = ({ bounds: [south, west, north, east] }, { lat, lon }) =>
  * Schiebt Zeichen auseinander, die sich überdecken. Eine Linie führt dann zum
  * genauen Ort.
  */
-function spreadMarkers(markers, radius, { width, height }) {
-  const distance = 2 * radius + MARKER_GAP;
-  const clamp = (value, maximum) =>
+function spreadMarkers(markers, { width, height }) {
+  const clamp = (value, radius, maximum) =>
     Math.min(Math.max(value, radius + 2), maximum - radius - 2);
 
   for (let round = 0; round < 400; round += 1) {
@@ -114,6 +131,7 @@ function spreadMarkers(markers, radius, { width, height }) {
         const x = second.x - first.x || 0.1;
         const y = second.y - first.y;
         const current = Math.hypot(x, y);
+        const distance = first.radius + second.radius + MARKER_GAP;
 
         if (current < distance - 0.5) {
           const shift = (distance - current) / 2 / current;
@@ -128,8 +146,8 @@ function spreadMarkers(markers, radius, { width, height }) {
     });
 
     for (const marker of markers) {
-      marker.x = clamp(marker.x, width);
-      marker.y = clamp(marker.y, height);
+      marker.x = clamp(marker.x, marker.radius, width);
+      marker.y = clamp(marker.y, marker.radius, height);
     }
 
     if (isSettled) {
@@ -184,6 +202,8 @@ function createMarker(site, { onSelect, onPoint }) {
       "aria-pressed": "false",
       "aria-controls": "placeDetails"
     },
+    // Pulsiert um den gewählten Ort
+    createSvgElement("circle", { class: "map-pulse" }),
     createSvgElement("circle", { class: "map-disc" }),
     icon,
     // Haken für entdeckte Orte
@@ -197,9 +217,9 @@ function createMarker(site, { onSelect, onPoint }) {
       onSelect(site, false);
     }
   });
-  marker.addEventListener("pointerenter", (event) => {
+  marker.addEventListener("pointermove", (event) => {
     if (event.pointerType === "mouse") {
-      onPoint(site);
+      onPoint(site, false, event);
     }
   });
   marker.addEventListener("pointerleave", () => onPoint(null));
@@ -224,22 +244,18 @@ function createProjectMap(container, { city, oldTown, sites, onSelect }) {
   const view = { x: 0, y: 0, zoom: 1 };
   let entries = new Map();
   let animation = 0;
-  let labelTimer = 0;
-  let labelSite = null;
+  let pointedSite = null;
+  let rest = { x: -1, y: -1 };
   let isDragged = false;
 
   label.hidden = true;
   // Der Name steht auch in der Beschriftung des Zeichens.
   label.setAttribute("aria-hidden", "true");
 
-  const showLabel = (site, isShort = false) => {
-    clearTimeout(labelTimer);
-    labelSite = site;
+  // Nennt den Ort unter dem Zeiger, sonst dauerhaft den gewählten.
+  const showLabel = (site) => {
+    pointedSite = site;
     placeLabel();
-
-    if (site && isShort) {
-      labelTimer = setTimeout(() => showLabel(null), 4000);
-    }
   };
   const parts = sites.map((site) => {
     const halo = createSvgElement("circle", { class: "map-halo", r: 0 });
@@ -253,7 +269,13 @@ function createProjectMap(container, { city, oldTown, sites, onSelect }) {
           onSelect(chosen, isPointer);
         }
       },
-      onPoint: (pointed, isFocus) => {
+      onPoint: (pointed, isFocus, event) => {
+        // Nach der Auswahl rücken Seite und Zeichen unter dem ruhenden
+        // Mauszeiger weiter. Das zählt nicht als Zeigen.
+        if (event && event.clientX === rest.x && event.clientY === rest.y) {
+          return;
+        }
+
         if (pointed && isFocus) {
           reveal(pointed);
         }
@@ -271,7 +293,8 @@ function createProjectMap(container, { city, oldTown, sites, onSelect }) {
       pointer,
       marker,
       icon,
-      disc: marker.querySelector(".map-disc")
+      disc: marker.querySelector(".map-disc"),
+      pulse: marker.querySelector(".map-pulse")
     };
   });
 
@@ -286,7 +309,11 @@ function createProjectMap(container, { city, oldTown, sites, onSelect }) {
   const unit = () => MAP_WIDTH / view.zoom / (svg.clientWidth || MAP_WIDTH);
 
   function placeLabel() {
-    const part = parts.find(({ site }) => site === labelSite);
+    const part = parts.find(({ site }) =>
+      pointedSite
+        ? site === pointedSite
+        : entries.get(site.id)?.isSelected
+    );
     const entry = part && entries.get(part.site.id);
 
     label.hidden = !entry;
@@ -304,38 +331,48 @@ function createProjectMap(container, { city, oldTown, sites, onSelect }) {
     const x = (part.x - view.x) / scale;
     const y = (part.y - view.y) / scale;
     const half = label.offsetWidth / 2;
-    const above = y - label.offsetHeight - 24;
+    const space = part.radius + 12;
+    const above = y - label.offsetHeight - space;
 
     label.style.left =
       `${Math.min(Math.max(x, half + 4), frame.clientWidth - half - 4)}px`;
-    label.style.top = `${above > 4 ? above : y + 24}px`;
+    label.style.top = `${above > 4 ? above : y + space}px`;
   }
 
   // Verteilt die Zeichen für den Ausschnitt, in dem sie gleich groß bleiben.
   function draw() {
     const scale = unit();
-    const radius =
+    const size =
       svg.clientWidth < 500 ? MARKER_SIZES.small : MARKER_SIZES.large;
     const shown = parts.filter(({ site }) => entries.has(site.id));
     const positions = shown.map(({ target }) => ({
       x: target.x / scale,
-      y: target.y / scale
+      y: target.y / scale,
+      radius: size
     }));
+
+    shown.forEach(({ site }, index) => {
+      if (entries.get(site.id).isSelected) {
+        positions[index].radius *= SELECTED_SCALE;
+      }
+    });
 
     svg.setAttribute(
       "viewBox",
       [view.x, view.y, MAP_WIDTH / view.zoom, city.height / view.zoom].join(" ")
     );
-    spreadMarkers(positions, radius, {
+    spreadMarkers(positions, {
       width: MAP_WIDTH / scale,
       height: city.height / scale
     });
     shown.forEach((part, index) => {
       const x = positions[index].x * scale;
       const y = positions[index].y * scale;
-      const { target, halo, line, dot, marker, icon, disc } = part;
+      const { radius } = positions[index];
+      const { target, halo, line, dot, marker, icon, disc, pulse } = part;
 
-      Object.assign(part, { x, y });
+      Object.assign(part, { x, y, radius });
+      pulse.setAttribute("r", radius);
       disc.setAttribute("r", radius);
       icon.setAttribute(
         "transform",
@@ -470,6 +507,7 @@ function createProjectMap(container, { city, oldTown, sites, onSelect }) {
 
   // Vergrößert lässt sich die Karte mit Maus oder Finger verschieben.
   svg.addEventListener("pointerdown", (event) => {
+    rest = { x: event.clientX, y: event.clientY };
     isDragged = false;
 
     if (view.zoom === 1 || !event.isPrimary) {
@@ -551,7 +589,7 @@ function createProjectMap(container, { city, oldTown, sites, onSelect }) {
     },
     focusSite: (site) => {
       reveal(site);
-      showLabel(site, true);
+      showLabel(null);
     },
     hideLabel: () => showLabel(null)
   };

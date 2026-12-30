@@ -112,8 +112,14 @@ function describePeriod() {
 }
 
 // Der Bereich mit den höchsten Ausgaben bestimmt Farbe und Piktogramm.
-const siteCategory = ({ projects }) =>
-  mapState.category ?? categoryOf(projects[0]);
+// Bücherei und Musikschule haben in der Kultur ein eigenes Zeichen.
+function siteCategory({ projects, icon }) {
+  const category = mapState.category ?? categoryOf(projects[0]);
+
+  return icon && category.id === "culture"
+    ? { ...category, icon: PLACE_ICONS[icon].icon }
+    : category;
+}
 
 // Passt Karte, Zusammenfassung und Fortschritt an die Auswahl an.
 function updateMap() {
@@ -174,7 +180,7 @@ function updateMap() {
 }
 
 // Piktogramme und Namen der Bereiche, zu denen die Vorhaben gehören
-function createCategoryList(projects) {
+function createCategoryList({ projects, icon }) {
   return createElement(
     "p",
     "place-categories",
@@ -182,6 +188,7 @@ function createCategoryList(projects) {
       createElement(
         "span",
         "place-category",
+        icon && category.id === "culture" && createCategoryIcon(PLACE_ICONS[icon]),
         createCategoryIcon(category),
         category.name
       )
@@ -294,14 +301,14 @@ function createSiteDetails(site) {
         ? [createElement("small", "", `Ungefähr: ${site.note}`)]
         : [])
     ),
-    createCategoryList(site.projects),
+    createCategoryList(site),
     createElement(
       "p",
       "place-facts",
       createElement("strong", "", formatEuro(site.total)),
       ` von ${mapState.years[0]} bis ${mapState.years.at(-1)}. ` +
         `Platz ${site.number} von ${mapState.sites.length}, ` +
-        `${formatShare(site.total, all)} der Ausgaben auf der Karte.`
+        `${site.total / all < 0.001 ? "unter 0,1\u00a0%" : formatShare(site.total, all)} der Ausgaben auf der Karte.`
     ),
     createElement(
       "div",
@@ -355,20 +362,40 @@ function selectSite(site, isAnnounced = false) {
   }
 }
 
-// Auf Smartphones stehen die Angaben sonst außerhalb des Bildschirms.
-function revealPlace() {
-  const heading = document.querySelector("#placeDetails h3");
-  const { top, bottom } = heading.getBoundingClientRect();
+/*
+ * Holt die Karte ins Bild: auf breiten Seiten ab der Jahresauswahl, auf
+ * schmalen ab der Karte, damit darunter noch der Name des Orts zu sehen ist.
+ */
+function mapStart() {
+  const isNarrow = matchMedia("(max-width: 900px)").matches;
 
-  if (top < 0 || bottom > innerHeight * 0.75) {
-    heading.scrollIntoView({ block: "center" });
+  return document.getElementById(isNarrow ? "projectMap" : "mapFilters");
+}
+
+function scrollToMap() {
+  mapStart().scrollIntoView({
+    behavior: matchMedia("(prefers-reduced-motion: reduce)").matches
+      ? "auto"
+      : "smooth"
+  });
+}
+
+// Bewegt die Seite nur, wenn Karte oder Angaben nicht gut zu sehen sind.
+function revealPlace() {
+  const { top } = mapStart().getBoundingClientRect();
+  const { bottom } = document
+    .querySelector("#placeDetails h3")
+    .getBoundingClientRect();
+
+  if (top < 0 || top > innerHeight * 0.3 || bottom > innerHeight * 0.9) {
+    scrollToMap();
   }
 }
 
 function showOnMap(site) {
   chooseCategory(null);
   selectSite(site, true);
-  document.getElementById("mapFilters").scrollIntoView();
+  scrollToMap();
 }
 
 /* Knöpfe über und unter der Karte */
@@ -457,6 +484,105 @@ function createCategoryFilter() {
   return group;
 }
 
+/* Legende */
+
+// Muster wie auf der Karte, 34 mal 34 Punkte
+function createLegendSample(className, ...shapes) {
+  return createSvgElement(
+    "svg",
+    {
+      class: `project-map-sample ${className}`,
+      viewBox: "-17 -17 34 34",
+      "aria-hidden": "true",
+      focusable: "false"
+    },
+    ...shapes.map(([name, attributes]) => createSvgElement(name, attributes))
+  );
+}
+
+function createLegend() {
+  const disc = ["circle", { class: "map-disc", r: 10 }];
+  const createItem = (...content) => createElement("li", "", ...content);
+  const createList = (title, items) => {
+    const list = createElement("ul", "", ...items);
+
+    list.setAttribute("role", "list");
+
+    return createElement("div", "", createElement("h3", "", title), list);
+  };
+  const legend = createElement(
+    "details",
+    "map-legend",
+    createElement("summary", "", "Legende: Was die Zeichen bedeuten"),
+    createElement(
+      "div",
+      "map-legend-lists",
+      createList(
+        "Bereiche",
+        [...categoryButtons.keys()].filter(Boolean).flatMap((category) => [
+          createItem(createCategoryIcon(category), category.name),
+          ...(category.id === "culture"
+            ? Object.values(PLACE_ICONS).map((entry) =>
+                createItem(createCategoryIcon(entry), `${entry.name} (Kultur)`)
+              )
+            : [])
+        ])
+      ),
+      createList("Zeichen", [
+        createItem(
+          createLegendSample("", ["circle", { class: "map-halo", r: 15 }]),
+          "Großer Kreis: hohe geplante Ausgaben. Kleine Beträge verschwinden hinter dem Zeichen."
+        ),
+        createItem(
+          createLegendSample("slice-rest is-chosen", disc),
+          "Dunkler Rand, größer und pulsierend: gewählter Ort"
+        ),
+        createItem(
+          createLegendSample("slice-rest is-empty", disc),
+          "Gestrichelt: im gewählten Jahr nichts geplant"
+        ),
+        createItem(
+          createLegendSample("slice-rest is-found", disc, [
+            "path",
+            { class: "map-check", d: "M3-9l4 4 8-9" }
+          ]),
+          "Haken: schon entdeckt"
+        ),
+        createItem(
+          createLegendSample(
+            "slice-rest map-pointer",
+            ["line", { x1: -12, y1: 12, x2: 5, y2: -5 }],
+            ["circle", { cx: -12, cy: 12, r: 3 }],
+            ["circle", { class: "map-disc", cx: 5, cy: -5, r: 9 }]
+          ),
+          "Punkt mit Linie: genaue Lage, wenn es an der Stelle zu eng ist"
+        )
+      ]),
+      createList(
+        "Karte",
+        [
+          ["river", "Tauber"],
+          ["wall", "Stadtmauer"],
+          ["rail", "Bahn"],
+          ["major", "größere Straße"]
+        ].map(([layer, name]) =>
+          createItem(
+            createLegendSample("", [
+              "path",
+              { class: `map-${layer}`, d: "M-15 0h30" }
+            ]),
+            name
+          )
+        )
+      )
+    )
+  );
+
+  // Auf schmalen Seiten zunächst zu, damit die Angaben zum Ort nah bleiben.
+  legend.open = !matchMedia("(max-width: 900px)").matches;
+  document.getElementById("mapLegend").append(legend);
+}
+
 function setupControls() {
   const picker = createElement("div");
 
@@ -472,6 +598,16 @@ function setupControls() {
     }
   });
   yearPicker.set("");
+
+  const hint = createElement(
+    "p",
+    "map-hint",
+    `„Abspielen“ zeigt die Jahre ${mapState.years[0]} bis ${mapState.years.at(-1)} nacheinander. ` +
+      "Die Kreise wachsen oder schrumpfen dabei mit den geplanten Ausgaben."
+  );
+
+  hint.id = "playHint";
+  playButton.setAttribute("aria-describedby", hint.id);
   playButton.type = "button";
   playButton.addEventListener("click", togglePlaying);
   document.getElementById("mapFilters").append(
@@ -482,8 +618,10 @@ function setupControls() {
       picker,
       playButton
     ),
+    hint,
     createCategoryFilter()
   );
+  createLegend();
 
   const step = (offset) => () => {
     const visible = visibleSites();
@@ -561,7 +699,7 @@ function renderSites(sites, city) {
         "li",
         "",
         heading,
-        createCategoryList(site.projects),
+        createCategoryList(site),
         bar,
         createProjectEntries(site.projects),
         button

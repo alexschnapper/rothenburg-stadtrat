@@ -422,3 +422,9 @@ Eingebettet wird die Seite mit dem Sitzplan samt Navigation und Fußzeile.
 ## Lizenz
 
 [MIT](LICENSE)
+
+Ausnahmen: Die Kartendaten stehen unter der
+[ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/) von OpenStreetMap. Die
+Piktogramme der Vorhabenkarte (`CATEGORIES` und `PLACE_ICONS` in
+`assets/js/project-map-view.js`) sind mit Claude Opus 5.6 von Anthropic erzeugt und
+frei nach [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/deed.de).

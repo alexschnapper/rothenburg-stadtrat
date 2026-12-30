@@ -295,7 +295,8 @@
       "osm": [
         "node/14166834010"
       ],
-      "search": "Stadtbücherei"
+      "search": "Stadtbücherei",
+      "icon": "book"
     },
     {
       "id": "stadtarchiv",
@@ -328,7 +329,8 @@
       "osm": [
         "node/2062700044"
       ],
-      "search": "Musikschule"
+      "search": "Musikschule",
+      "icon": "music"
     },
     {
       "id": "mehrzweckhalle",

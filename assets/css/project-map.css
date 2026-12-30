@@ -52,28 +52,28 @@
   fill: var(--surface-soft);
 }
 
-.project-map .map-river {
+.map-river {
   stroke: #8fb8d6;
   stroke-width: 6px;
 }
 
-.project-map .map-rail {
+.map-rail {
   stroke: #77716a;
   stroke-width: 2px;
   stroke-dasharray: 8 5;
 }
 
-.project-map .map-minor {
+.map-minor {
   stroke: #ddd4c6;
   stroke-width: 2px;
 }
 
-.project-map .map-major {
+.map-major {
   stroke: #c7b9a4;
   stroke-width: 4px;
 }
 
-.project-map .map-wall {
+.map-wall {
   stroke: #77716a;
   stroke-width: 3px;
 }
@@ -104,7 +104,7 @@
 }
 
 /* Ohne Ausgaben im gewählten Jahr: nur Umriss */
-.map-marker.is-empty .map-disc {
+.is-empty .map-disc {
   fill: var(--surface);
   stroke: var(--slice-color);
   stroke-dasharray: 4 3;
@@ -115,9 +115,24 @@
 }
 
 .map-marker:hover .map-disc,
-.map-marker[aria-pressed="true"] .map-disc {
+.map-marker[aria-pressed="true"] .map-disc,
+.is-chosen .map-disc {
   stroke: var(--ink);
   stroke-width: 4;
+}
+
+/* Ring um den gewählten Ort. Ohne Bewegung bleibt er stehen. */
+.map-pulse {
+  display: none;
+  pointer-events: none;
+  fill: none;
+  stroke: var(--ink);
+  stroke-width: 3;
+  transform: scale(1.45);
+}
+
+.map-marker[aria-pressed="true"] .map-pulse {
+  display: inline;
 }
 
 .map-marker:focus-visible .map-disc {
@@ -268,8 +283,18 @@
 
 /* Filter über der Karte */
 
+.map-filters,
+#projectMap {
+  scroll-margin-top: 12px;
+}
+
 .map-filters .view-switch {
   margin-bottom: 10px;
+}
+
+.budget-page .map-hint {
+  margin: 0 0 14px;
+  color: var(--text-soft);
 }
 
 .play-button::before {
@@ -299,7 +324,7 @@
   display: none;
 }
 
-.project-map .is-found .map-check {
+.is-found .map-check {
   display: inline;
   stroke: #1a7a4c;
   stroke-width: 3.5px;
@@ -313,6 +338,87 @@
   .map-halo {
     transition: r 700ms ease-out;
   }
+
+  .map-pulse {
+    animation: map-pulse 1.8s ease-out infinite;
+  }
+}
+
+@keyframes map-pulse {
+  from {
+    opacity: 1;
+    transform: scale(1);
+  }
+
+  to {
+    opacity: 0;
+    transform: scale(2.3);
+  }
+}
+
+/* Legende: dieselben Klassen wie auf der Karte */
+
+.map-legend {
+  margin-top: 16px;
+  padding: 4px 16px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+}
+
+.map-legend > summary {
+  padding: 10px 0;
+  font-weight: 750;
+  cursor: pointer;
+}
+
+.map-legend-lists {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  gap: 12px 24px;
+  padding-bottom: 12px;
+}
+
+.map-legend-lists > :first-child {
+  grid-row: span 2;
+}
+
+.map-legend h3 {
+  margin: 0 0 6px;
+}
+
+.map-legend ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.map-legend li {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  min-height: 34px;
+  margin-bottom: 4px;
+  font-size: var(--text-md);
+}
+
+.map-legend .category-icon,
+.project-map-sample {
+  flex: none;
+  width: 28px;
+  height: 28px;
+}
+
+.map-legend .project-map-sample {
+  width: 36px;
+  height: 36px;
+}
+
+.map-pointer .map-disc {
+  fill: var(--slice-color);
+}
+
+.project-map-sample path {
+  fill: none;
 }
 
 /* Entdeckertour */
@@ -467,6 +573,10 @@
 }
 
 @media (max-width: 600px) {
+  .map-legend-lists {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
   /* Nutzt den Kartenrand mit, damit die Zeichen mehr Platz haben. */
   .map-frame {
     margin: 0 -8px;
@@ -475,6 +585,7 @@
 
 @media (forced-colors: active) {
   .project-map,
+  .project-map-sample,
   .category-icon,
   .place-bar {
     forced-color-adjust: none;
