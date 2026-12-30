@@ -45,6 +45,7 @@ Die Versionsnummern folgen [Semantic Versioning](https://semver.org/lang/de/).
 
 ### Changed
 
+- Quiz: Bild, QR-Code und Text zum Teilen nennen die kurze Adresse `quiz.rothenburg.digital`
 - Fraktionen stehen überall in derselben Reihenfolge, nach Zahl der Sitze: auch in der Legende des Sitzplans und im Suchfilter „Antrag von“
 - Der Kalender der Stadt wird nur noch montags und freitags abgefragt, nicht mehr täglich und bei jeder Veröffentlichung
 - Übersicht und Fußzeile laden zum Stöbern ein und erklären, wie die Inhalte entstehen: heruntergeladen, eingelesen und aufbereitet, mit möglichen Lücken
