@@ -16,8 +16,10 @@ const SIGNATURE = /^(Der|Die) Vorsitzende:?$|^Für die Übereinstimmung /;
 // Zeilen, die nach "Abstimmungsergebnis:" noch zum Ergebnis gehören, wenn
 // danach der nächste Teil des Beschlusses folgt.
 const RESULT_LINE =
-  /^(einstimmig|\d+ Ja-Stimme|Antrag (angenommen|abgelehnt)|Abstimmung ohne |keine Gegenstimme)/i;
-const TITLE = /^(\d+(?:\.\d+)*)\.\s*(?:([A-Z]{2}-\d+\/\d{4}(?: \d+\. Ergänzung)?)\s*)?(.*)$/;
+  /^(einstimmig|\d+ Ja-Stimme|Antrag (angenommen|abgelehnt)|Abstimmung ohne |Ohne Abstimmung$|keine Gegenstimme)/i;
+// Lange Nummern stoßen an die Vorlage: "11.10VL-101/2017", der Punkt rutscht in
+// die nächste Zeile.
+const TITLE = /^(\d+(?:\.\d+)*)(?:\.|(?=[A-Z]{2}-\d))\s*(?:([A-Z]{2}-\d+\/\d{4}(?: \d+\. Ergänzung)?)\s*)?(.*)$/;
 
 // "22 Ja-Stimme(n), 1 Gegenstimme(n)," ist ein Vordruck.
 export function cleanResult(text) {
@@ -116,8 +118,9 @@ export function parseResolution(pages, agendas) {
 
   while (
     position < end &&
-    lines[position].x > left + 10 &&
-    titleText.length < titleLength - 3
+    (lines[position].x > left + 10 || /^\. /.test(lines[position].text)) &&
+    (titleText.length < titleLength - 3 ||
+      /\p{L}-$/u.test(lines[position - 1].text))
   ) {
     titleText += plainText(lines[position].text);
     position += 1;
@@ -157,7 +160,7 @@ export function parseResolution(pages, agendas) {
     votes.push({ text, result: [] });
   }
 
-  return {
+  const result = {
     id,
     number: item.number,
     votes: votes
@@ -172,6 +175,13 @@ export function parseResolution(pages, agendas) {
       // Am Ende steht manchmal noch ein leerer Vordruck.
       .filter((vote) => vote.text.length + vote.result.length > 0)
   };
+
+  // Bei reinen Berichten bleibt der Vordruck leer.
+  if (result.votes.length === 0) {
+    throw new Error("Der Beschlusstext enthält weder Beschluss noch Ergebnis.");
+  }
+
+  return result;
 }
 
 const plainText = (value) => value.toLowerCase().replace(/[^\p{L}\d]/gu, "");
@@ -184,8 +194,15 @@ export function findItem(items, { number, reference, title }) {
   if (reference) {
     const matches = items.filter((item) => item.reference === reference);
 
+    // Beschlusstext und Tagesordnung nennen eine Ergänzung nicht immer beide.
+    const base = (value) => value?.replace(/ \d+\. Ergänzung$/, "");
+
     return matches.find((item) => item.number === number) ??
-      (matches.length === 1 ? matches[0] : undefined);
+      (matches.length === 1 ? matches[0] : undefined) ??
+      items.find(
+        (item) =>
+          item.number === number && base(item.reference) === base(reference)
+      );
   }
 
   const start = plainText(title).slice(0, 20);

@@ -1,0 +1,557 @@
+{
+  "meeting": {
+    "committee": "bau",
+    "date": "2018-04-16",
+    "time": "18:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2018-04-10",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 19.02.2018",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Bauausschuss mit Baubeirat",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2.1",
+      "title": "Rathaus Marktplatz 1, Rothenburg ob der Tauber; Einbau Aufzug – Gegenüberstellung der Planungsvarianten - Einbaulage im Gebäude  Lage außen im Innenhof",
+      "reference": "VL-105/2018",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Technik",
+        "background": [
+          "Vom Architekturbüro Vix wurden für den geplanten Aufzug im Rathaus zwei Entwurfsvarianten vorgelegt.",
+          "Variante 1 mit der Lage im Gebäude. Variante 2 als Außenaufzug im Innenhof.",
+          "Für Lage als Außenaufzug ergeben sich zwei Vorteile gegenüber der Lage im Gebäude:",
+          "– Die Brandschutz- / Fluchtwegsituation ist gegenüber der Innenlage einfacher durchzuführen.",
+          "– Die Baustellendurchführung, Materialanlieferung, etc. ist einfacher auszuführen",
+          "Mit der Lage an der Fassade im Innenhof ergeben sich folgende Nachteile:",
+          "– Die Eingriffe in die historische Bausubstanz sind größer als beim Innenaufzug. Türdurchbrüche durch die Außenwand, bzw. Vergrößerung der Fensteröffnungen zu barrierearmen Türdurchgängen.",
+          "– Der Außenaufzug ist im Innenhof sichtbar und stört die historische Struktur.",
+          "– Durch den Außenaufzug würde der Durchgang durch den Innenhof deutlich verkleinert / eingeengt, was sich auch auf die Gestaltung des Weihnachtsmarktes auswirken würde.",
+          "– Der Aufzugschacht ist bewittert. Evtl. Verglasungsflächen müssen gereinigt werden.",
+          "– Am Übergang Aufzug / Innenraum ist für „barrierefrei“ eine Bewegungsfläche von 1,50 Meter x 1,50 Meter erforderlich. Dies kann nur mit großen Mauerwerksdurchbrüchen hergestellt werden."
+        ],
+        "costs": [
+          "Für die beiden Varianten wurden keine Kostenberechnungen erstellt. Die Mehr- / Minderaufwendungen für Außenaufzug / Innenaufzug können als im wesentlichen identische Baukosten geschätzt werden."
+        ],
+        "decision": [
+          "Die Planungen sollen für die Variante 1 Innenaufzug fortgeführt werden. Nach Abschluss der Leistungsphase 3 mit Vorlage der Entwurfspläne und der Kostenberechnung wird über die Durchführung der Maßnahme erneut entschieden."
+        ]
+      }
+    },
+    {
+      "number": "2.2",
+      "title": "Seniorenwohnen Bürgerheim, Spitalhof 4, Rothenburg ob der Tauber; Bauliche und anlagentechnische Brandschutzmaßnahmen, Errichtung eines Fluchttreppenturmes (Gestaltungsvarianten)",
+      "reference": "VL-89/2018",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Technik",
+        "background": [
+          "In dem Gebäude „Seniorenwohnen“ Spitalhof 4 in Rothenburg ob der Tauber sind bauliche und anlagentechnische Brandschutzmaßnahmen erforderlich.",
+          "Als Teilmaßnahme soll ein Fluchttreppenturm im Innenhof Ostseite errichtet werden. Mit dem Ersteller des Brandschutzkonzeptes und dem Prüfsachverständigen Brandschutz ist diese Maßnahme abgestimmt.",
+          "Es liegen 2 Gestaltungsvarianten vor.",
+          "V3: Fluchttreppe als offene Stahlkonstruktion mit dunkelgrauem Farbanstrich.",
+          "V4: Fluchttreppe als Stahlkonstruktion, dunkelgrauer Farbanstrich und 3-seitige Verkleidung mit Holzschalung / Holzlamellen. Holzverkleidung ohne Anstrich.",
+          "Bei beiden Varianten schließt die Höhe des Treppenturmes ca. mit der Fensterunterkante der Dachgauben ab. Von der Stadtmauer und von der Spitaltoraußenseite ist damit maximal der oberste Treppenturmbereich einsehbar. Von der Spitalgasse aus ist der Treppenturm in Höhe Fachwerkobergeschoss und Dachgeschoss einsehbar.",
+          "Der Zugang zur Dachgaube ist im Zuge des noch vorzulegenden Bauantrages und der weiteren Ausführungsplanung noch zu detaillieren."
+        ],
+        "costs": [
+          "Haushaltsmittel stehen im Rahmen der Gesamtbaumaßnahme zur Verfügung."
+        ],
+        "decision": [
+          "a) Der erforderliche Fluchttreppenturm wird ohne 3-seitige Holzverkleidung ausgeführt. oder",
+          "b) Am erforderlichen Fluchttreppenturm wird 3-seitig eine Holzverkleidung eingebaut."
+        ]
+      }
+    },
+    {
+      "number": "2.3",
+      "title": "Mühlacker 1, Anbau eines Fluchttreppenturms an der Ostfassade der Rossmühle",
+      "reference": "VL-113/2018",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Vorhaben:",
+          "Im Zuge von Anforderungen des vorbeugenden Brandschutzes muss an die Ostfassade des Gebäudes ein Fluchttreppenhaus angebaut werden.",
+          "Bauplanungsrecht:",
+          "Das neue Fluchttreppenhaus fügt sich in die Umgebungsbebauung ein.",
+          "Bauordnungsrecht:",
+          "Nach § 3 Abs. 4 der Baugestaltungssatzung sind Metalltreppen an der Rückseite eines Gebäudes im Wege der Abweichung zulässig. Dies wäre hier vertretbar, da die Metalltreppe mit Holz verkleidet wird.",
+          "Die ursprüngliche Planung sah einen Treppenturm bis zum obersten Geschoß vor. Aufgrund von Einwendungen des Bayer. Landesamt für Denkmalpflege und des Stadtheimatpflegers konnte der Treppenturm um ein Geschoß reduziert werden. Eine weitere Reduzierung des Treppenturmes auf die Traufhöhe des Gebäudes ist ohne umfassende Grundrißänderungen nicht möglich.",
+          "Die Stellungnahme des Bayer. Landesamtes für Denkmalpflege ist beigefügt. Sollte eine Stellungnahme des Stadtheimatpflegers eingehen, wird diese als Tischvorlage ausgeteilt. Zur Stellungnahme erfolgt ein mündlicher Vortrag in der Sitzung."
+        ],
+        "costs": [],
+        "decision": [
+          "Das gemeindliche Einvernehmen zur Errichtung eines Fluchttreppenturmes wird mit der Abweichung von § 3 Abs. 4 der Baugestaltungssatzung erteilt."
+        ]
+      }
+    },
+    {
+      "number": "2.4",
+      "title": "Spitalgasse 6, Einbau von Dachgauben sowie Anbau einer Fluchttreppe",
+      "reference": "VL-86/2018",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Vorhaben:",
+          "Das Anwesen Spitalgasse 6 wird als Schank- und Speisewirtschaft sowie als Beherbergungsbetrieb genutzt. Im Rahmen einer Feuerbeschau wurden Mängel festgestellt, welche nun durch bauliche Maßnahmen beseitigt werden sollen.",
+          "Im Dachgeschoß sollen zwei Dachgauben eingebaut und im rückwärtigen Bereich eine Fluchttreppe angebaut werden.",
+          "Bauplanungsrecht:",
+          "Nach den Bestimmungen des Bebauungsplans Nr. XII B - Äußere Altstadt – sind in dem Allgemeinen Wohngebiet Beherbergungsbetriebe im Bestand zulässig. Eine Erweiterung des Beherbergungsbetriebes in das II. OG ist denkbar, da hierfür drei Beherbergungsräume im Dachgeschoß, welche aufgrund brandschutztechnischer Vorgaben so nicht mehr genutzt werden können, aufgegeben werden. Somit findet im Gebäude nur ein Flächentausch statt. Im DG sind die vorgesehenen neuen Wohnräume dann zulässig.",
+          "Durch den Einbau der Dachgauben ist der zweite bauliche Rettungsweg für das Dachgeschoß als gesichert anzusehen.",
+          "Bauordnungsrecht:",
+          "Für die neue Fluchttreppe ist eine Abweichung wegen der Ausführung aus Metall erforderlich. Diese kann mit der Maßgabe erteilt werden, dass die Details mit dem Stadtbauamt abzustimmen sind."
+        ],
+        "costs": [],
+        "decision": [
+          "Das gemeindliche Einvernehmen zum Einbau von Dachgauben sowie zum Anbau einer Fluchttreppe wird erteilt."
+        ]
+      }
+    },
+    {
+      "number": "2.5",
+      "title": "Spitalgasse 35, Umbaumaßnahmen und Errichtung Nebengebäude",
+      "reference": "VL-87/2018",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Vorhaben:",
+          "Das Anwesen Spitalgasse 35 soll umfassend saniert werden. Im rückwärtigen Bereich wird ein bestehender erdgeschossiger Flachdachanbau entfernt. Als Ersatz hierfür ist ein kleiner Balkon im I. OG vorgesehen. Im Gartenbereich soll ein Schuppen aufgestellt werden. Die Grundstückseinfassung ist mittels eines 2,00 m hohen Holzlattenzaunes vorgesehen.",
+          "Das Bayer. Landesamt für Denkmalpflege spricht sich gegen den Balkon und den 2,00 m hohen Lattenzaun aus. Denkbar wäre ein Holzlattenzaun mit einer Höhe von 1,20 m.",
+          "Bauplanungsrecht:",
+          "Das Vorhaben ist nach den textlichen Festsetzungen des Bebauungsplan Nr. XII B - Äußere Altstadt – allgemein zulässig.",
+          "Bauordnungsrecht:",
+          "Hinsichtlich der Einfriedung ist eine Abweichung von § 11 Abs. 1 der Baugestaltungssatzung notwendig, da grundsätzlich nur Natursteinmauern mit einer Höhe von mind. 1,70 m zulässig sind. Wegen der Höhe der Einfriedung sollte aber der Stellungnahme des Bayer. Landesamt für Denkmalpflege gefolgt werden.",
+          "Der Balkon im I. OG ist von öffentlicher Verkehrsfläche aus einsehbar und damit nach den Festsetzungen des § 9 Abs. 1 der Baugestaltungssatzung der Stadt Rothenburg ob der Tauber nicht zulässig. Bedenkt man jedoch, dass durch den Abbruch des erdgeschossigen Anbaus ein städtebaulicher Missstand beseitigt wird und im Bereich der Sterngasse schon mannigfaltige Störungen vorhanden sind, so ist hier für den geringfügigen Balkonanbau eine Abweichung vertretbar."
+        ],
+        "costs": [],
+        "decision": [
+          "Das gemeindliche Einvernehmen zu den Umbaumaßnahmen und der Errichtung eines Nebengebäudes wird erteilt. Das gemeindliche Einvernehmen zur Errichtung eines Holzlattenzaunes mit der Höhe von 2,00 m wird versagt.",
+          "Das gemeindliche Einvernehmen zur Errichtung eines Holzlattenzaunes mit 1,20 m Höhe wird mit der notwendigen Abweichung von § 11 Abs. 1 der Baugestaltungssatzung der Stadt Rothenburg ob der Tauber erteilt.",
+          "Das gemeindliche Einvernehmen zur Errichtung eines Balkons wird mit der notwendigen Abweichung von § 9 Abs. 1 der Baugestaltungssatzung der Stadt Rothenburg ob der Tauber erteilt."
+        ]
+      }
+    },
+    {
+      "number": "2.6",
+      "title": "Galgengasse 26, Errichtung eines Anbaus",
+      "reference": "VL-90/2018",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Vorhaben:",
+          "Im rückwärtigen Bereich des Anwesens Galgengasse 26 soll der vorhandene Gastraum erweitert werden.",
+          "Bauplanungsrecht:",
+          "Nach den Bestimmungen des Bebauungsplans Nr. XII B - Äußere Altstadt – ist im Mischgebiet die Erweiterung bestehender Schank- und Speisewirtschaften ausnahmsweise zulässig.",
+          "Die Ausnahme kann aus städtebaulichen Gründen gewährt werden.",
+          "Bauordnungsrecht:",
+          "Der Nachweis des vorbeugenden Brandschutzes ist noch zu erstellen. Auch muss noch nachgewiesen werden, dass für eine geplante Lüftungsanlage die Immissionsgrenzwerte eingehalten werden."
+        ],
+        "costs": [],
+        "decision": [
+          "Das gemeindliche Einvernehmen zur Errichtung eines Anbaus wird erteilt."
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "title": "Bauausschuss",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "3.1",
+      "title": "Außenbewirtschaftung vor dem Anwesen Rödergasse 5",
+      "reference": "VL-88/2018",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Einwohnermeldeamt",
+        "background": [
+          "Es wurde ein Antrag auf Außenbestuhlung vor dem Ladengeschäft Rödergasse 5, 91541 Rothenburg ob der Tauber gestellt (neben der vorhandenen Außenbestuhlung Rödergasse 10). Die Außenbestuhlung soll auf 15,95 m² (genaue Angaben siehe Pläne) mit ca. 8 Tischen und 32 Stühlen stattfinden. Die Gehwegbreite von 2 m muss zwingend eingehalten werden. Sonnenschirme dürfen nicht aufgestellt werden. Die Aufstellung des Vorgartens soll zum nächstmöglichen Zeitpunkt erfolgen."
+        ],
+        "costs": [
+          "Einnahmen ca. 800 € im Jahr"
+        ],
+        "decision": [
+          "Die Außenbestuhlung vor dem Ladengeschäft Rödergasse 5 wird laut beiliegendem Plan erlaubt. Die Ausführung der Bestuhlung und Gestaltung der Abgrenzung hat in Absprache mit der Stadt Rothenburg ob der Tauber zu erfolgen und muss sich an der bestehenden Bestuhlung orientieren. Das Aufstellen von Sonnenschirmen wird nicht gestattet."
+        ]
+      }
+    },
+    {
+      "number": "3.2",
+      "title": "Notsicherung Stützmauer entlang der Tauber (Weinsteige 8)",
+      "reference": "MI-18/2018",
+      "proposal": {
+        "kind": "Mitteilungsvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Die Stützmauer entlang der Tauber auf Höhe des Anwesens Weinsteige 8 ist auf einer Breite von ca. 5 m eingestürzt. Nach einer ersten Begutachtung durch das LGA (TÜV Rheinland) wird das Wasserwirtschaftsamt Ansbach eine Notsicherung mittels einer Gabionenwand vornehmen. Diese Ausführung dient als vorübergehendes Provisorium."
+        ],
+        "costs": [],
+        "decision": []
+      }
+    },
+    {
+      "number": "3.3",
+      "title": "Industriegebiet „Ansbacher Straße“ - Werksneubau European Headquarter; Errichtung eines Bürokomplexes, einer Lagerhalle und einer Produktionsstätte mit angegliederter Produktionsspange",
+      "reference": "VL-104/2018",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Die Firma Teknor Germany GmbH möchte seine Betriebsstandorte in Steinsfeld und Adelshofen in das Industriegebiet „Ansbacher Straße“ verlagern und plant den Werksneubau eines European Headquarter mit Errichtung eines Bürokomplexes, einer Lagerhalle und einer Produktionsstätte mit angegliederter Produktionsspange. Die Firma Teknor Germany GmbH ist auf die Herstellung von technischen Kunststoffen spezialisiert, der u. a. in der Automobil- und Elektronikbranche weiterverarbeitet wird.",
+          "Bauplanungsrecht:",
+          "Das o. g. Vorhaben befindet sich im Geltungsbereich des noch in Aufstellung befindlichen Bebauungsplan XIX Industriegebiet „Ansbacher Straße“. Nach § 33 BauGB sind Bauvorhaben die sich innerhalb des Geltungsbereiches eines in Aufstellung befindlichen Bebauungsplan befinden zulässig, wenn",
+          "– die Öffentlichkeits- und Behördenbeteiligung nach § 3 Abs. 2, § 4 Abs. 2 und § 4 a Abs. 2 bis 5 BauGB durchgeführt worden ist.",
+          "– anzunehmen ist, dass das Vorhaben den künftigen Festsetzungen des Bebauungsplans nicht entgegensteht,",
+          "– der Antragsteller diese Festsetzungen für sich und seine Rechtsnachfolger schriftlich anerkennt",
+          "– die Erschließung gesichert ist.",
+          "Der Aufstellungsbeschluss des o. g. Bebauungsplanes wurde am 27.04.2017 gefasst und öffentlich bekannt gemacht. Die Öffentlichkeits- und Behördenbeteiligung nach § 3 Abs. 2 und § 4 Abs. 2 BauGB ist bereits vom 08.08.2017 – 22.09.2017 durchgeführt worden und wird aufgrund diverser Änderungen im Bebauungsplan erneut vom 04.04.2018 – 07.05.2018 durchgeführt. Die vorgenommenen Änderungen (geringfügige Änderung des Geltungsbereiches, eigenständiger Umweltbericht für Flächennutzungsplan etc.) im Bebauungsplan wirken sich allerdings nicht auf das beantragte Bauvorhaben aus.",
+          "Das Vorhaben steht den künftigen Festsetzungen des Bebauungsplanes auch nicht entgegen. Es werden die festgesetzten planerischen und textlichen Festsetzungen des Bebauungsplanes eingehalten. Das o. g. Vorhaben ist nach § 9 Abs. 2 BauNVO in einem Industriegebiet zulässig. Die Anforderungen des Landesentwicklungsprogramms (LEP), wonach es sich um einen produzierenden Gewerbebetrieb mit einer Mindestgröße von 3 ha handeln muss, werden erfüllt. Die Planung des Bebauungsplanes ist inhaltlich entsprechend fortgeschritten, dass er mit den aktuellen Festsetzungen in Kraft treten kann.",
+          "Der Antragsteller hat die Festsetzungen des Bebauungsplanes XIX Industriegebiet „Ansbacher Straße“ schriftlich für sich und seine Rechtsnachfolger anerkannt.",
+          "Die Erschließung ist durch die im Bau befindliche Südosttangente gesichert. Die Fertigstellung der Erschließungsanlage muss bis zur Nutzungsaufnahme erfolgt sein. Die Erschließung soll dabei dem Fortschritt der Bebauung des Vorhabens entsprechen. Das anfallende Abwasser wird im Trennsystem über verschiedene Abscheidersysteme in die städtische Kanalisation eingeleitet. Das anfallende Oberflächenwasser wird über einen Regenwasserkanal in das im Bebauungsplan vorgesehene Regenrückhaltebecken abgeleitet.",
+          "Bauordnungsrecht:",
+          "Da es sich um einen Sonderbau handelt wird das Bauordnungsrecht vollumfänglich geprüft. Für das o. g. Vorhaben werden insgesamt 119 Stellplätze nachgewiesen. Die Stellplatzpflicht ist somit erfüllt. Auf Antrag wurde nach Art. 66 a BayBO eine öffentliche Nachbarbeteiligung durchgeführt. Das Brandschutzkonzept wird von einem Prüfsachverständigen bescheinigt."
+        ],
+        "costs": [],
+        "decision": [
+          "Das gemeindliche Einvernehmen wird antragsgemäß erteilt."
+        ]
+      }
+    },
+    {
+      "number": "3.4",
+      "title": "Bodelschwinghstraße 1 b, Nutzungsänderung von Lager- in Verkaufsfläche",
+      "reference": "VL-92/2018",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Der Antragsteller plant die bestehende Lagerfläche des ALDI-Marktes zur Verkaufsfläche umzunutzen.",
+          "Bauplanungsrecht:",
+          "Das Vorhaben befindet sich im Geltungsbereich des Bebauungsplanes XXIV – Sondergebiet Bodelschwinghstraße. Der Bebauungsplan setzt für den Aldi-Markt eine Verkaufsfläche von 950 m² fest. Durch die geplante Nutzungsänderung wird die zulässige Verkaufsfläche um 153,70 m² überschritten.",
+          "Die Überschreitung der zulässigen Verkaufsfläche erfordert eine Befreiung von den Festsetzungen des o. g. Bebauungsplanes. Eine Befreiung kann erteilt werden, wenn die Grundzüge der Planung nicht berührt werden, das Vorhaben städtebaulich vertretbar ist und die nachbarlichen sowie öffentlichen Belange nicht beeinträchtigt werden.",
+          "Die Begrenzung von Verkaufsflächen von Einzelhandelsgeschäften ist auf das jeweilig gültige Landesentwicklungsprogramm (LEP) zurückzuführen. Für den Vollzug ist die Regierung von Mittelfranken als höhere Landesplanungsbehörde zuständig. Die Regierung von Mittelfranken hat keine Einwände gegen die Verkaufsflächenerweiterung geäußert, sodass man davon ausgehen kann, dass durch das Vorhaben die Grundzüge der Planung nicht berührt werden.",
+          "Bauordnungsrecht:",
+          "Da es sich um einen Sonderbau handelt, wird das Vorhaben vollumfänglich geprüft. Der Brandschutznachweis wird durch einen Prüfsachverständigen bescheinigt. Für die Erweiterung der Verkaufsfläche sind zusätzlich 10 Stellplätze nachzuweisen. Diese werden mittels einer Ablösevereinbarung abgelöst. Die Nachbarunterschriften wurden vollständig nachgewiesen."
+        ],
+        "costs": [],
+        "decision": [
+          "Das gemeindliche Einvernehmen und die Erteilung der Befreiung werden antragsgemäß erteilt."
+        ]
+      }
+    },
+    {
+      "number": "3.5",
+      "title": "Am Luftsprung 7, Neubau einer Garage / Überdachung des Abstellplatzes",
+      "reference": "VL-112/2018",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Der Antragsteller plant die Errichtung einer Garage auf dem Anwesen „Am Luftsprung 7“.",
+          "Bauplanungsrecht:",
+          "Das Vorhaben befindet sich im Geltungsbereich des Bebauungsplan IX für das Gebiet zwischen der Heckenackerstraße und dem Walnussweg.",
+          "Für das Vorhaben ist eine Befreiung von der überbaubaren Grundstücksfläche (Baufenster) und der Dachgestaltung (Pultdach) erforderlich.",
+          "Da es sich um ein sehr großes Grundstück handelt ist die Befreiung hinsichtlich der Überschreitung des Baufensters städtebaulich vertretbar. Die Höchstgrenze der überbaubaren Fläche (Versiegelung) wird nicht überschritten.",
+          "Die Befreiung von der Dachgestaltung kann aus städtebaulicher Sicht erteilt werden, da bereits das Hauptgebäude mit einem gegenläufigen Pultdach errichtet wurde. Die Dachflächen werden begrünt.",
+          "Bauordnungsrecht:",
+          "Die Nachbarunterschriften liegen vollständig vor. Bei einer Mittelgarage i. S. des § 1 Abs. 7 S. 1 Nr. 2 GaStellV ist ein Brandschutzkonzept vorzulegen. Es wurde beantragt, dieses Brandschutzkonzept bauaufsichtlich zu prüfen."
+        ],
+        "costs": [],
+        "decision": [
+          "Das gemeindliche Einvernehmen zur Errichtung einer Garage sowie der Überdachung eines Abstellplatzes wird mit den notwendigen Befreiungen von den Festsetzungen des Bebauungsplanes Nr. IX erteilt."
+        ]
+      }
+    },
+    {
+      "number": "3.6",
+      "title": "An der Landhege 22, Antrag auf Befreiung von den Festsetzungen des Bebauungsplanes XIII \"Heckenacker Nord\" - Tektur 5",
+      "reference": "VL-96/2018",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Der Antragsteller beantragt von § 4 des Bebauungsplanes XIII „Heckenacker Nord“ – Tektur 5 hinsichtlich der maximal begrenzten Anzahl von zwei Wohneinheiten je Einzelgebäude.",
+          "Bauplanungsrecht:",
+          "Der Bebauungsplan XIII Tektur 4 trat im Jahre 2009 in Kraft und sollte durch eine erneute Überplanung (Tektur 5) in Teilbereichen den geänderten Ansprüchen der Bevölkerung nach Wohnbaugrundstücken angepasst werden.",
+          "Es wurde daraufhin im Bereich WA 1 (nördlich der Straße „An der Landhege“) eine vermehrte Ausweisung von freistehenden Einfamilienhäusern mit einer Grundstücksgröße von 620 bis 750 m² auf Flächen ermöglicht, die im bisherigen Bebauungsplan weitgehend für Reihen- und Doppelhäuser vorgesehen waren.",
+          "Der beabsichtigten Planung des Antragstellers auf einem Grundstück bis zu 4 Wohnungen zu schaffen widerspricht grundsätzlich dem durch den Bebauungsplan festgesetzten Planungswillen in diesem Bereich Flächen für Einfamilienhäuser zur Verfügung zu stellen."
+        ],
+        "costs": [],
+        "decision": [
+          "Eine Befreiung von § 4 des Bebauungsplanes XIII „Heckenacker Nord“ – Tektur 5 wird nicht erteilt."
+        ]
+      }
+    },
+    {
+      "number": "3.7",
+      "title": "Gustav-Adolf-Straße 30, Errichtung eines Gartentores",
+      "reference": "VL-117/2018",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Der Antragsteller plant die Errichtung eines Gartentores mit einer Höhe von 1,80 m und einer Breite von 4 m. Die Standpfosten werden in Metall (verzinkt) ausgeführt. Die Torflügel werden mit Holzbrettern verkleidet.",
+          "Bauplanungsrecht:",
+          "Das o. g. Grundstück befindet sich im unbeplanten Innenbereich nach § 34 BauGB. Die Errichtung von baulichen Anlagen muss sich demnach in die Eigenart der Umgebung einfügen. Im Gebiet der Gustav-Adolf-Straße und der Perkhoferstraße sind überwiegend Zäune bzw. Gartentore entlang der öffentlichen Verkehrsfläche mit einer Höhe von 1,20 m vorzufinden. Das Grundstück Gustav-Adolf-Straße 30 ist mit einer Hecke von 2 m Höhe eingefriedet und stellt bauplanungsrechtlich keine bauliche Anlage dar. In der Vergangenheit wurden Einfriedungen (Zäune), die eine Höhe von 1,20 m überschreiten, nicht genehmigt.",
+          "Das beantragte Gartentor mit einer Breite von 4 m wirkt - bezogen auf die Gesamtbreite des Grundstückes von 22 m - als untergeordnet. Um diese „Unterordnung“ klarzustellen wird seitens des Stadtbauamtes eine max. Höhe des Gartentores von 1,60 m befürwortet."
+        ],
+        "costs": [],
+        "decision": [
+          "Das gemeindliche Einvernehmen wird bei einer Ausführung des Gartentores mit einer Höhe von 1,60 m erteilt."
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Vergaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "4.1",
+      "title": "Verschiedene städt. und hosp. Mietgebäude, Rothenburg ob der Tauber; Unterhalt, Renovierung u. Sanierung von Wohnungen, Fassaden u. öff. WC-Anlagen - Elektroinstallationsarbeiten - Jahresrahmenvertrag",
+      "reference": "VL-80/2018",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "1. Verfahren:",
+          "Die Arbeiten wurden auf der Grundlage der Vergabe- und Vertragsordnung für Bauleistungen (VOB) beschränkt ausgeschrieben.",
+          "2. Anzahl der Bieter:",
+          "Von den vom Stadtbauamt zur Angebotsabgabe aufgeforderten Firmen beteiligten sich an der Submission zwei Bieter.",
+          "3. Vergabevorschlag:",
+          "Nach Wertung und Prüfung der eingereichten Angebote durch das Stadtbauamt wird vorgeschlagen der Fa. Ernst Kaupert, Rothenburg ob der Tauber, den Auftrag auf der Grundlage des Angebotes vom 13.03.2018 zu erteilen."
+        ],
+        "costs": [
+          "Mittel stehen im städt. sowie im hosp. Haushalt zur Verfügung.",
+          "Kostenschätzung: EUR 84.393,61; Auftragssumme: EUR 81.477,40; Minderkosten: EUR 2.916,21."
+        ],
+        "decision": [
+          "Der Auftrag für die Elektroinstallationsarbeiten bei Unterhalt, Renovierung und Sanierung von Wohnungen, Fassaden und öffentlichen WC-Anlagen im Stadtgebiet Rothenburg ob der Tauber wird der Fa. Ernst Kaupert, Rothenburg ob der Tauber, erteilt. Auftragsgrundlage ist das Angebot vom 13.03.2018; die Auftragssumme beträgt EUR 81.477,40."
+        ]
+      }
+    },
+    {
+      "number": "4.2",
+      "title": "Verschiedene städt. und hosp. Mietgebäude, Rothenburg ob der Tauber; Unterhalt, Renovierung u. Sanierung von Wohnungen, Fassaden u. öff. WC-Anlagen - Zimmer- und Holzbauarbeiten - Jahresrahmenvertrag",
+      "reference": "VL-81/2018",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "1. Verfahren:",
+          "Die Arbeiten wurden auf der Grundlage der Vergabe- und Vertragsordnung für Bauleistungen (VOB) beschränkt ausgeschrieben.",
+          "2. Anzahl der Bieter:",
+          "Von den vom Stadtbauamt zur Angebotsabgabe aufgeforderten Firmen beteiligten sich an der Submission drei Bieter.",
+          "3. Vergabevorschlag:",
+          "Nach Wertung und Prüfung der eingereichten Angebote durch das Stadtbauamt wird vorgeschlagen der Fa. Friedrich Schurz & Sohn KG, Schillingsfürst, den Auftrag auf der Grundlage des Angebotes vom 27.02.2018 zu erteilen."
+        ],
+        "costs": [
+          "Mittel stehen im städt. sowie im hosp. Haushalt zur Verfügung.",
+          "Kostenschätzung: EUR 77.707,00; Auftragssumme: EUR: 72.406,15; Minderkosten: EUR 5.300,85."
+        ],
+        "decision": [
+          "Der Auftrag für die Zimmer- und Holzbauarbeiten bei Unterhalt, Renovierung und Sanierung von Wohnungen, Fassaden und öffentlichen WC-Anlagen im Stadtgebiet Rothenburg ob der Tauber wird der Fa. Friedrich Schurz & Sohn KG, Schillingsfürst, erteilt. Auftragsgrundlage ist das Angebot vom 27.02.2018; die Auftragssumme beträgt EUR 72.406,15."
+        ]
+      }
+    },
+    {
+      "number": "4.3",
+      "title": "Verschiedene städt. u. hosp. Mietgebäude, Rothenburg ob der Tauber; Unterhalt, Renovierung u. Sanierung von Wohnungen, Fassaden u. öff. WC-Anlagen - Heizungsinstallationsarbeiten - Jahresrahmenvertrag",
+      "reference": "VL-84/2018",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "1. Verfahren:",
+          "Die Arbeiten wurden auf der Grundlage der Vergabe- und Vertragsordnung für Bauleistungen (VOB) beschränkt ausgeschrieben.",
+          "2. Anzahl der Bieter:",
+          "Von den vom Stadtbauamt zur Angebotsabgabe aufgeforderten Firmen beteiligten sich an der Submission vier Bieter.",
+          "3. Vergabevorschlag:",
+          "Nach Wertung und Prüfung der eingereichten Angebote durch das Stadtbauamt wird vorgeschlagen der Fa. Haustechnik Lungert GmbH, Langenfeld, den Auftrag auf der Grundlage des Angebotes vom 12.03.2018 zu erteilen."
+        ],
+        "costs": [
+          "Mittel stehen im städt. sowie im hosp. Haushalt zur Verfügung.",
+          "Kostenschätzung: EUR 116.939,52; Auftragssumme: EUR: 83.941,85; Minderkosten: EUR 32.997,67."
+        ],
+        "decision": [
+          "Der Auftrag für die Heizungsinstallationsarbeiten bei Unterhalt, Renovierung und Sanierung von Wohnungen, Fassaden und öffentlichen WC-Anlagen im Stadtgebiet Rothenburg ob der Tauber wird der Fa. Haustechnik Lungert GmbH, Langenfeld, erteilt. Auftragsgrundlage ist das Angebot vom 12.03.2018; die Auftragssumme beträgt EUR 83.941,85."
+        ]
+      }
+    },
+    {
+      "number": "4.4",
+      "title": "Verschiedene städt. und hosp. Mietgebäude, Rothenburg ob der Tauber; Unterhalt, Renovierung u. Sanierung von Wohnungen, Fassaden u. öff. WC-Anlagen - Schreinerarbeiten - Jahresrahmenvertrag",
+      "reference": "VL-97/2018",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "1. Verfahren:",
+          "Die Arbeiten wurden auf der Grundlage der Vergabe- und Vertragsordnung für Bauleistungen (VOB) beschränkt ausgeschrieben.",
+          "2. Anzahl der Bieter:",
+          "Von den vom Stadtbauamt zur Angebotsabgabe aufgeforderten Firmen beteiligten sich an der Submission vier Bieter.",
+          "3. Vergabevorschlag:",
+          "Nach Wertung und Prüfung der eingereichten Angebote durch das Stadtbauamt wird vorgeschlagen der Fa. Holzwerkstatt Johannes Göttfert, Rothenburg ob der Tauber, den Auftrag auf der Grundlage des Angebotes vom 14.03.2018 zu erteilen."
+        ],
+        "costs": [
+          "Mittel stehen im städt. sowie im hosp. Haushalt zur Verfügung.",
+          "Kostenschätzung: EUR 64.628,90; Auftragssumme: EUR 60.178,30; Minderkosten: EUR 4.450,60."
+        ],
+        "decision": [
+          "Der Auftrag für die Schreinerarbeiten bei Unterhalt, Renovierung und Sanierung von Wohnungen, Fassaden und öffentlichen WC-Anlagen im Stadtgebiet Rothenburg ob der Tauber wird der Fa. Holzwerkstatt Johannes Göttfert, Rothenburg ob der Tauber, erteilt. Auftragsgrundlage ist das Angebot vom 14.03.2018; die Auftragssumme beträgt EUR 60.178,30."
+        ]
+      }
+    },
+    {
+      "number": "4.5",
+      "title": "Verschiedene städt. und hosp. Mietgebäude, Rothenburg ob der Tauber; Unterhalt, Renovierung u. Sanierung von Wohnungen, Fassaden u. öff. WC-Anlagen - Bodenbelagsarbeiten - Jahresrahmenvertrag",
+      "reference": "VL-98/2018",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "1. Verfahren:",
+          "Die Arbeiten wurden auf der Grundlage der Vergabe- und Vertragsordnung für Bauleistungen (VOB) beschränkt ausgeschrieben.",
+          "2. Anzahl der Bieter:",
+          "Von den vom Stadtbauamt zur Angebotsabgabe aufgeforderten Firmen beteiligten sich an der Submission drei Bieter.",
+          "3. Vergabevorschlag:",
+          "Nach Wertung und Prüfung der eingereichten Angebote durch das Stadtbauamt wird vorgeschlagen der Fa. Kotzmann, Dettelbach, den Auftrag auf der Grundlage des Angebotes vom 16.03.2018 zu erteilen."
+        ],
+        "costs": [
+          "Mittel stehen im städt. sowie im hosp. Haushalt zur Verfügung.",
+          "Kostenschätzung: EUR 57.596,00: Auftragssumme: EUR 46.243,40; Minderkosten: EUR 11.352,60."
+        ],
+        "decision": [
+          "Der Auftrag für die Bodenbelagsarbeiten bei Unterhalt, Renovierung und Sanierung von Wohnungen, Fassaden und öffentlichen WC-Anlagen im Stadtgebiet Rothenburg ob der Tauber wird der Fa. Kotzmann, Dettelbach, erteilt. Auftragsgrundlage ist das Angebot vom 16.03.2018; die Auftragssumme beträgt EUR 46.243,40."
+        ]
+      }
+    },
+    {
+      "number": "4.6",
+      "title": "Verschiedene städt. und hosp. Mietgebäude, Rothenburg ob der Tauber; Unterhalt, Renovierung u. Sanierung von Wohnungen, Fassaden u. öff. WC-Anlagen - Fliesen- und Plattenarbeiten - Jahresrahmenvertrag",
+      "reference": "VL-100/2018",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "1. Verfahren:",
+          "Die Arbeiten wurden auf der Grundlage der Vergabe- und Vertragsordnung für Bauleistungen (VOB) beschränkt ausgeschrieben.",
+          "2. Anzahl der Bieter:",
+          "Von den vom Stadtbauamt zur Angebotsabgabe aufgeforderten Firmen beteiligten sich an der Submission vier Bieter.",
+          "3. Vergabevorschlag:",
+          "Nach Wertung und Prüfung der eingereichten Angebote durch das Stadtbauamt wird vorgeschlagen der Fa. G. Budweiser GmbH, Ansbach, den Auftrag auf der Grundlage des Angebotes vom 22.03.2018 zu erteilen."
+        ],
+        "costs": [
+          "Mittel stehen im städt. sowie im hosp. Haushalt zur Verfügung.",
+          "Kostenschätzung: EUR 85.368,22; Auftragssumme: EUR: 74.952,75; Minderkosten: EUR 10.415,47."
+        ],
+        "decision": [
+          "Der Auftrag für die Fliesen- und Plattenarbeiten bei Unterhalt, Renovierung und Sanierung von Wohnungen, Fassaden und öffentlichen WC-Anlagen im Stadtgebiet Rothenburg ob der Tauber wird der Fa. G. Budweiser GmbH, Ansbach, erteilt. Auftragsgrundlage ist das Angebot vom 22.03.2018; die Auftragssumme beträgt EUR 74.952,75."
+        ]
+      }
+    },
+    {
+      "number": "4.7",
+      "title": "Verschiedene städt. und hosp. Mietgebäude, Rothenburg ob der Tauber; Unterhalt, Renovierung u. Sanierung von Wohnungen, Fassaden u. öff. WC-Anlagen - Maurerarbeiten - Jahresrahmenvertrag",
+      "reference": "VL-101/2018",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "1. Verfahren:",
+          "Die Arbeiten wurden auf der Grundlage der Vergabe- und Vertragsordnung für Bauleistungen (VOB) beschränkt ausgeschrieben.",
+          "2. Anzahl der Bieter:",
+          "Von den vom Stadtbauamt zur Angebotsabgabe aufgeforderten Firmen beteiligten sich an der Submission fünf Bieter.",
+          "3. Vergabevorschlag:",
+          "Nach Wertung und Prüfung der eingereichten Angebote durch das Stadtbauamt wird vorgeschlagen der Fa. Seybold Bauunternehmen, Rothenburg ob der Tauber, den Auftrag auf der Grundlage des Angebotes vom 22.03.2018 zu erteilen."
+        ],
+        "costs": [
+          "Mittel stehen im städt. sowie im hosp. Haushalt zur Verfügung.",
+          "Kostenschätzung: EUR 59.940,30; Auftragssumme: EUR 53.815,31; Minderkosten: EUR 6.124,99."
+        ],
+        "decision": [
+          "Der Auftrag für die Maurerarbeiten bei Unterhalt, Renovierung und Sanierung von Wohnungen, Fassaden und öffentlichen WC-Anlagen im Stadtgebiet Rothenburg ob der Tauber wird der Fa. Seybold Bauunternehmen, Rothenburg ob der Tauber, erteilt. Auftragsgrundlage ist das Angebot vom 22.03.2018; die Auftragssumme beträgt EUR 53.815,31."
+        ]
+      }
+    },
+    {
+      "number": "4.8",
+      "title": "Hosp. Gebäude Spitalgasse 48, Rothenburg ob der Tauber; Umbau zum Schülerwohnheim – Schreinerarbeiten – vorgefertigte Nasszellen und Möblierung, Nachträge 2",
+      "reference": "VL-106/2018",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Technik",
+        "background": [
+          "Die Fa. Wehr, Biebelried, erhielt am 04.04.2016 den Auftrag über o.g. Leistung mit einer Auftragssumme von EUR 415.531,34. Die ersten Nachträge in Höhe von EUR 41.580,98 (Möblierung) und EUR 4.248,30 (vorgefertigte Nasszellen – Bad-Bett-Boxen) wurden bereits genehmigt.",
+          "Mit dem o.g. Auftrag Bad-Bett-Boxen wurde auch ein Teil der Möblierung, die Betten und Schreibtische, ausgeschrieben.",
+          "Es liegen zwei weitere Nachtragsangebote der Fa. Wehr vom 21.03.2018 für Möblierung über EUR 19.547,65 und für vorgefertigte Nasszellen - Bad-Bett-Boxen über EUR 21.236,74 vor.",
+          "Sie beinhalten für Möblierung u.a. zusätzliche Leistungen wie Anleimer für die Schränke, 40 Unterkonstruktionsrahmen zwischen Schrankrückwand und Wand (erforderlich auf Grund der schiefen Bestandswände), einen Schrankraumteiler, Garderobenstangen und –haken, Einbauschrank und Regal für die Küche und größere Tiefe bei 47 Schreibtischen.",
+          "Für die vorgefertigten Nasszellen wurden u.a. durch Höhenversatz in Zimmerböden längere Paneele und längere Türen benötigt. Außerdem auf Grund der schiefen Raumwände Unterkonstruktionsrahmen für die Schattenfugen.",
+          "Die Angebote wurden vom beauftragten Architekturbüro geprüft. Die angebotenen Preise sind angemessen, bzw. entsprechen den LV-Angebotspositionen.",
+          "Das Stadtbauamt schließt sich nach Prüfung aller Kriterien und Absprache mit dem Landratsamt (Mieter) dem Vorschlag des Architekturbüros über die Genehmigung der Nachträge an."
+        ],
+        "costs": [
+          "Die Summe liegt im Rahmen der Ansätze in der Kostenberechnung. Die Gesamtkosten erhöhen sich damit nicht.",
+          "Die Möblierung fällt in den Zuständigkeitsbereich des Mieters. Die Möblierung des Nachtrages ist mit dem Landratsamt abgestimmt und vom Landratsamt freigegeben.",
+          "Die Abrechnung erfolgt deshalb über den Mieter. Auch der Anteil „lose Möblierung“ aus dem Hauptauftrag wird über das Landratsamt abgerechnet."
+        ],
+        "decision": [
+          "Die Nachtragsaufträge 2 im Gewerk Schreinerarbeiten – vorgefertigte Nasszellen und Möblierung beim Umbau des hosp. Gebäudes Spitalgasse 48 zum Schülerwohnheim an die Fa. Wehr, Biebelried, werden genehmigt. Auftragsgrundlage sind die Nachtragsangebote 2 vom 21.03.2018; die Auftragssummen betragen EUR 19.547,65 (Möblierung) und EUR 21.236,74 (Bad-Bett-Boxen)."
+        ]
+      }
+    },
+    {
+      "number": "4.9",
+      "title": "Umbau der Luitpoldschule zum Studienzentrum Rothenburg ob der Tauber, Hornburgweg 26 - Putz- und Malerarbeiten außen",
+      "reference": "MI-20/2018",
+      "proposal": {
+        "kind": "Dringlichkeitsentscheidung",
+        "department": "Hochbau Technik",
+        "background": [
+          "1. Verfahren:",
+          "Die Arbeiten wurden auf der Grundlage der Vergabe- und Vertragsordnung für Bauleistungen (VOB) beschränkt ausgeschrieben.",
+          "2. Anzahl der Bieter:",
+          "Von den vom Stadtbauamt zur Angebotsabgabe aufgeforderten Firmen beteiligten sich an der Submission fünf Bieter.",
+          "3. Vergabevorschlag:",
+          "Das Architekturbüro BDA, Grellmann, Kriebel, Teichmann, Würzburg, schlägt nach Wertung der eingereichten Angebote vor, der Fa. Pevak, Nordenberg, den Auftrag auf der Grundlage des Angebotes vom 22.03.2018, mit einer Auftragssumme von EUR 99.292,89 zu erteilen.",
+          "Nach Prüfung aller Kriterien schließt sich das Stadtbauamt dem Vergabevorschlag des Architekturbüros an.",
+          "4. Vergabe:",
+          "Mit den Arbeiten musste in der KW 15/2018 begonnen werden, da die beauftragte Firma Musterflächen anbringen muss. Über die Ausführung wird beim Amtstag des Bayer. Landesamtes für Denkmalpflege, am 12.04.2018 entschieden.",
+          "Herr Bürgermeister Förster hat deshalb am 04.04.2018 eine Dringlichkeitsentscheidung gem. Art. 37 Abs. 3 GO über die Vergabe an die Fa. Pevak getroffen."
+        ],
+        "costs": [
+          "Mittel stehen im Rahmen der Gesamtbaumaßnahme zur Verfügung."
+        ],
+        "decision": []
+      }
+    },
+    {
+      "number": "5",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "6",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

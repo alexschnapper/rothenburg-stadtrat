@@ -1,0 +1,318 @@
+{
+  "meeting": {
+    "committee": "council",
+    "date": "2018-11-29",
+    "time": "19:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2018-11-23",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 25.10.2018.",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Bericht des Stadtmarketingvereins",
+      "reference": "VL-307/2018",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "OB/RD Vorzimmer OB und RD",
+        "background": [
+          "Im Rahmen der Beschlussfassung zu VL-183/2017 wurde ein Bericht des Stadtmarketingvereins in der Novembersitzung zugesagt."
+        ],
+        "costs": [
+          "keine"
+        ],
+        "decision": []
+      }
+    },
+    {
+      "number": "3",
+      "title": "Fremdreinigung – Haushaltsüberschreitung 2018",
+      "reference": "VL-295/2018",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Personalamt",
+        "background": [
+          "siehe Anlage"
+        ],
+        "costs": [
+          "siehe Anlage"
+        ],
+        "decision": [
+          "Die überplanmäßige Ausgabe in Höhe von 2.000,- € im Deckungsring 55 bei der HhSt. 0.0689.5433 (Fremdreinigung) wird genehmigt. Die Deckung erfolgt durch Ausgabeeinsparungen im Deckungsring 9 bei HhSt. 0.0609.6322 (EDV-Anlagen, Kosten an Dritte)."
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Städtebauförderung; Jahresanmeldung 2019",
+      "reference": "VL-274/2018",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Im Rahmen des Bund-Länder-Städtebauförderungsprogramms Aktive Stadt- und Ortsteilzentren 2019 muss bis zum 15.12.2018 gegenüber der Regierung von Mittelfranken die Jahresanmeldung für die Jahre 2019 bis 2022 fortgeschrieben werden. Die Maßnahmenliste wurde mit der zuständigen Sachbearbeiterin der Regierung am 25.10.2018 besprochen. Soweit Änderungen angezeigt sind, werden diese als Tischvorlage vorgelegt.",
+          "Es wird erwartet, dass von den förderfähigen Kosten der Bund und das Land Bayern wie bisher 60% tragen und der Eigenanteil der Stadt weiterhin 40% beträgt.",
+          "Die Verwaltung schlägt vor, die in der Anlage aufgeführten Vorhaben anzumelden, wobei Änderungen vorbehalten bleiben sollen."
+        ],
+        "costs": [
+          "Die auf die Stadt Rothenburg ob der Tauber entfallenden Kostenanteile sind in den Haushalt 2019 mit Finanzplanung bis 2022 einzuplanen."
+        ],
+        "decision": [
+          "Die Stadt Rothenburg ob der Tauber meldet zum Bund-Länder-Städtebauförderungsprogramm Aktive Stadt- und Ortsteilzentren für die Jahre 2019 bis 2022 die in der Verwaltungsvorlage aufgeführten Vorhaben mit der darin enthaltenen Kostenverteilung an. Änderungen bleiben vorbehalten."
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "title": "Zuschussantrag des Reichsstadtgymnasiums für Schüleraustausche mit Italien und USA",
+      "reference": "VL-275/2018",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Das Reichsstadtgymnasium beantragt die Förderungen von zwei Schüleraustauschen mit Italien und den USA. Auf den Inhalt der beigefügten Schreiben vom 08.10./15.10.2018 und September 2018 wird verwiesen.",
+          "Die Stadt Rothenburg selbst hat in der Vergangenheit nur Reisen von Schülerinnen und Schülern in Partnerstädte oder befreundete Städte unterstützt. Diese Verfahrensweise sollte beibehalten werden.",
+          "Es besteht allerdings die Möglichkeit, die Schülerinnen und Schüler des Reichsstadtgymnasiums –analog dem KonfiCamp der Evang. Jugend-, aus Mitteln der Dorndorff- und von Winterbachstiftung zu unterstützen.",
+          "Seitens der Verwaltung wird vorgeschlagen, die Fahrten der Schülerinnen und Schüler des Reichsstadtgymnasiums zum Schüleraustausch nach Camarillo/Kalifornien und Fermo/Italien mit jeweils 1.000 € aus Mitteln der Dorndorff- und von Winterbachstiftung zu unterstützen."
+        ],
+        "costs": [
+          "Entsprechende Haushaltsmittel sind in den Haushalt 2019 der Dorndorff- und von Winterbachstiftung einzustellen."
+        ],
+        "decision": [
+          "Zum Schüleraustausch des Reichsstadtgymnasiums mit Camarillo/USA und Fermo/Italien im Jahr 2019 wird jeweils ein Zuschuss von 1.000 € aus Mitteln der Dorndorff- und von Winterbachstiftung gewährt."
+        ]
+      }
+    },
+    {
+      "number": "6",
+      "title": "Grüngutbeseitigung",
+      "reference": "VL-306/2018",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Tiefbau Verwaltung",
+        "background": [
+          "A) Rechnungsprüfungsausschuss",
+          "Das städtische Rechnungsprüfungsamt hat einen Sonderprüfungsbericht „Grüngutbeseitigung“ vorgelegt. Danach entsprechen die Abläufe bei der Beseitigung des Grünguts weder einer verursachergerechten Gebührenkalkulation noch den einschlägigen Entsorgungsgesetzen entsprechend.",
+          "In seiner Sitzung vom 02.07.2018 hat der Rechnungsprüfungsausschuss daraufhin folgenden Beschluss gefasst:",
+          "„Die Verwaltung wird angewiesen, die rechtlichen Vorgaben zum Betrieb eines Grüngutplatzes in Abstimmung mit dem Landratsamt einzuhalten. Die kostenlose Annahme von pflanzlichen Abfällen aus Gewerbebetrieben ist zu unterlassen. Die Einführung einer Gebühr für private Haushalte bei Anlieferung von Schnittgut, analog des Bauschuttes, an der Deponie ist zu überprüfen. Die kostenlosen Abholungen sind einzustellen.",
+          "B) Bisherige Situation",
+          "1.",
+          "Grüngut konnte bisher kostenfrei am Umschlagplatz \"An der Gothsteige 10“ abgeladen werden. Der Umschlagplatz war nicht befestigt, nicht abgesperrt und nicht beaufsichtigt.",
+          "Folge: Nicht nur die Rothenburger Bevölkerung, sondern auch die Einwohner der Umlandgemeinden und Gewerbebetriebe nutzten die Möglichkeit, dort Grüngut unkontrolliert abzuladen. Eine Trennung von Grasschnitt, Strauch- und Baumschnitt fand nicht statt.",
+          "Das auf dem Umschlagplatz angefallene Grüngut wurde durch eine externe Firma entsorgt; der Strauch- und Baumschnitt zuvor gehäckselt.",
+          "2.",
+          "An insgesamt 10 Sammelstellen im Stadtgebiet (siehe Anlage) kann Grüngut in bereitgestellten Mulden abgeladen werden. Auch hier gilt, dass zum Teil keine Trennung zwischen Grasschnitt und Strauch- und Baumschnitt erfolgt. Die Muldenstandorte sind nicht eingezäunt und stehen allen offen. Nach Aussagen der Anwohnerschaft wird diese Möglichkeit der Grüngutbeseitigung ebenfalls stark von Einwohnern der Umlandgemeinden genutzt.",
+          "Teilweise ist festzustellen, dass auch anderer Müll in den Mulden entsorgt wird – bis hin zu Ölkanistern.",
+          "Die Mulden von sieben Sammelstellen werden vom Bauhof zum Grüngutumschlagplatz „An der Gothsteige“ verbracht; die Mulden der drei weiteren Sammelstellen durch eine beauftragte Firma. Für diese Leistung wurden 2017 ca. 21.000 € in Rechnung gestellt. Die Kosten für die Abfuhr durch den Bauhof sind 2017 mit ca. 72.000 € verrechnet.",
+          "Nach den Vorgaben des Wasserwirtschaftsamtes sind diese Sammelplätze mit einem wasserundurchlässigen Bodenbelag auszustatten, um das Eintreten von Sickersäften in den Untergrund zu vermeiden. Derzeit sind 3 Sammelplätze entsprechend befestigt. Die Kosten für die Befestigung der weiteren Sammelplätze werden mit ca. 100.000,- € veranschlagt. Hinzu kommen die jährlichen Unterhaltskosten.",
+          "3.",
+          "Durch die Vermischung von Grünschnitt, Strauch- und Baumschnitt müssen die Mitarbeiter auf dem Grüngutumschlagplatz das einzelne Schnittgut aufwändig voneinander trennen.",
+          "4.",
+          "Ein in der Bevölkerung nur teilweise bekannter Service des Bauhofs bestand darin, größere Mengen von Strauch- und Baumschnitt kostenfrei abzuholen und abzufahren. Damit trat die Stadt in Konkurrenz zu privatwirtschaftlich tätigen Firmen. Auf Anweisung von Oberbürgermeister Hartl ist dieser Service zwischenzeitlich eingestellt.",
+          "5.",
+          "Es besteht bereits derzeit die Möglichkeit Gartenabfälle über die Biotonne zu entsorgen. Zusätzlich besteht laut der Abfallwirtschaftssatzung noch die Möglichkeit die Biotonne für eine Gebühr von 21,- € pro Monat wöchentlich leeren zu lassen.",
+          "C) Rechtliche Situation",
+          "1.",
+          "Oberste Zielsetzung des Abfallwirtschaftsgesetzes ist die Abfall- und Schadstoffvermeidung. Für Grüngut und Bioabfälle bedeutet dies, dass grundsätzlich die Eigenkompostierung und Entsorgung durch die Biotonne Vorrang haben müssen. Rasenschnitt, Laub, Pflanzenreste und Zweige dürfen nach § 1 Abs. 8 der Städtischen Abfallwirtschaftssatzung über die Biotonne entsorgt werden.",
+          "2.",
+          "Der Grüngutumschlagplatz „An der Gothsteige“ muss den Anforderungen des Wasserwirtschaftsamtes entsprechend ertüchtigt werden (Einzäunung, Befestigung, Überwachung etc). Hierfür werden Kosten in Höhe von ca. 125.000,- € veranschlagt.",
+          "Diese Kosten entstehen unabhängig von dem in B.2 dargestellten Verfahren.",
+          "3.",
+          "Die Muldensammelstellen müssen entsprechend Ziffer B.2 befestigt werden.",
+          "D) Vergleich mit der Entsorgung andernorts",
+          "Eine ähnliche Handhabung der Grüngutbeseitigung wie in Rothenburg bisher praktiziert (Grüngutsammelstellen, unkontrollierte Ablagerungsmöglichkeiten, Kostenfreiheit, Abholung größerer Mengen durch den Bauhof) ist andernorts unbekannt. Zahlreiche Kommunen bieten ihrer Bevölkerung die Möglichkeit an, Grüngut zu bestimmten Zeiten an einem überwachten Sammelplatz zum Teil gegen Gebühr abzugeben.",
+          "Für gewerblich angeliefertes Grüngut werden im Regelfall Gebühren erhoben. Die städtische Gebührensatzung sieht für diese Fälle eine Gebühr von 13,70 €/m³ bzw. 7,70 €/t vor.",
+          "Ansonsten finden die Eigenkompostierung und die Entsorgung über die Biotonne statt. Im Landkreis Ansbach sind mit diesen Angeboten keine Probleme bekannt, obwohl im ländlichen Bereich, aber auch in den anderen Städten des Landkreises ebenfalls größere Gartengrundstücke existieren. Dabei ist zur berücksichtigen, dass der Landkreis nur eine 80 l Biotonne kostenlos zur Verfügung stellt, während die städtischen Biotonnen ein Fassungsvolumen von 120 l haben, d. h. ein um 50 % höheres Volumen.",
+          "E) Finanzieller Aspekt",
+          "Der Sonderbericht Grüngut des Rechnungsprüfungsamtes vom 19.06.2018 weist für die jährliche Grüngutbeseitigung nach B. und C. Kosten in Höhe von 320.000 € aus, was 20 % der aktuellen Müllgebühr verursacht. Die in B. und C. genannten Investitionskosten sind dabei noch nicht berücksichtigt. Die Fortführung dieses Verfahrens stößt beim Rechnungsprüfungsamt unter dem Aspekt der Gebührengerechtigkeit auf Bedenken. Schließlich bedeutet dies, dass Haushalte, die über keinen Garten verfügen, mit einem Fünftel ihrer Müllgebühren die Beseitigung des Grünguts der Gartenbesitzer mitfinanzieren. Die derzeitige Praxis führt dazu, dass die Einwohner der Stadt über ihre Müllgebühr auch die Entsorgung des von Umlandbewohnern und von Gewerbetreibenden an den Sammelstellen abgelagerten Grünguts mitfinanzieren.",
+          "F) Vorschlag der Verwaltung",
+          "1.",
+          "Die Muldensammelstellen für Grüngut werden zum 01.03.2019 geschlossen.",
+          "2.",
+          "Grüngut kann von der Rothenburger Einwohnerschaft zu den Öffnungszeiten des Grüngutumschlagplatzes \"An der Gothsteige\" kostenlos abgegeben werden. Für gewerblich angeliefertes Grüngut sind Gebühren entsprechend der städtischen Gebührensatzung zu erheben.",
+          "Ab 01.04.2019 werden erweiterte Öffnungszeiten an Samstagen angeboten.",
+          "3.",
+          "Um die Eigenkompostierung zu fördern gewährt die Stadt Rothenburg für den Erwerb von Schnellkompostern gegen Vorlage der Rechnung einen Zuschuss von 20,- € je Haushalt, maximal aber der Höhe des Kaufpreises. Dieses Angebot wird begrenzt bis zum 31.12.2019.",
+          "4.",
+          "Über das veränderte Verfahren ist die Bevölkerung durch eine Informationskampagne hinzuweisen."
+        ],
+        "costs": [
+          "Momentan fehlt noch der Überblick, wie sich die Kosten entwickeln werden. Es müssen erst Erfahrungen gesammelt werden. Die Verwaltung wird prüfen, ob durch die Änderungen Einsparungen erzielt werden können.",
+          "Durch die Informationskampagne sollte es möglich sein bei der Rothenburger Einwohnerschaft ein Umdenken zu generieren. Durch das Kompostieren sollte sich die Menge des Grünguts zur Beseitigung reduzieren, da es ein wichtiger Beitrag ist, um natürliche Stoffkreisläufe zu schließen und biologische Abfälle zu verwerten, so kann in gartenreichen Siedlungen durch Kompostierung die Menge des Grünguts fast halbiert werden.",
+          "Die geschätzten Kosten i.H.v. 100.000 Euro für die Ertüchtigung der 10 Grüngutsammelplätze können eingespart werden. Außerdem fallen die laufenden Unterhaltungskosten für die Grüngutsammelplätze weg.",
+          "Ferner fallen die Kosten für die Abfuhr des Grünguts von den Sammelplätzen durch den Bauhof i.H.v. 72.000 Euro (im Jahr 2017) und von einer externen Firma i.H.v. 21.000 Euro (im Jahr 2017) weg. Zusätzlich kann der personelle Aufwand für das aufwändige Trennen des nicht ordnungsgemäß abgelagerten Grünguts eingespart werden."
+        ],
+        "decision": [
+          "a) Der Stadtrat beschließt die Umsetzung des Konzeptes zur Grüngutbeseitigung entsprechend Buchstabe F. des Sachverhalts. oder",
+          "b) Im Frühjahr und Herbst werden zentral in den Stadtteilen Grüngutsammlungen durchgeführt.",
+          "Hierfür stehen an bestimmten Standorten Container bzw. Sammelfahrzeuge mit Personal bereit, so dass unter Aufsicht das Grüngut angenommen wird."
+        ]
+      }
+    },
+    {
+      "number": "7",
+      "title": "Bebauungsplan XVII \"Philosophenweg\" - Ost Antrag der FRV Rothenburg o.d.T auf Teilaufhebung des Bebauungsplanes XVII \"Philosophenweg\" (östlicher Teil)",
+      "reference": "VL-304/2018",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Der Bebauungsplan Nummer XVII „Philosophenweg“ wurde nach einer zeitintensiven Beteiligung einer breiten Öffentlichkeit und einer Vielzahl von Trägern Öffentlicher Belange nach einem intensiven Abwägungsprozess am 01.10.2009 rechtskräftig.",
+          "Die vorgetragenen Argumente wurden bereits im Rahmen der Entwicklung des Bebauungsplans intensiv diskutiert und abgewogen. Wesentlich neue Erkenntnisse liegen nicht vor. Unter Bezug auf den Antrag von Teilen der FRV-Fraktion vom 11.09.2018 empfiehlt die Verwaltung deshalb den Bebauungsplan nicht aufzuheben bzw. abzuändern.",
+          "Wir weisen darauf hin, dass der Stadt einerseits bereits erhebliche Kosten durch Grunderwerb und Planungsleistungen entstanden sind und bei Aufhebung weiterhin Einnahmen durch Grundstücksverkäufe in Höhe von EUR 1.043.100,- entgehen würden."
+        ],
+        "costs": [],
+        "decision": [
+          "Der Antrag der FRV auf Aufhebung des Bebauungsplan XVII \"Philosophenweg\" - Ost wird abgelehnt.",
+          "Mit der Erschließung des Baugebietes wird schnellstmöglich begonnen."
+        ]
+      }
+    },
+    {
+      "number": "8",
+      "title": "Anpassung des Verkaufspreises für das Baugebiet in Leuzenbronn, nördlicher Teil",
+      "reference": "VL-292/2018",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Zentrales Immobilienmanagement",
+        "background": [
+          "Mit Beschluss des Stadtrates vom 24.05.2012 wurde der Verkaufspreis für Baugrundstücke im Bereich des Bebauungsplanes XX-Leuzenbronn - nördlicher Teil – auf 20,00 €/m² (unerschlossen) festgelegt.",
+          "Nachdem seither mehr als 6 Jahre vergangen sind und nunmehr die Hälfte der Bauplätze in diesem Bereich verkauft worden sind, sollte der Verkaufspreis angepasst werden. Die Verwaltung schlägt einen Preis von 30,00 €/m² für den Grund und Boden vor."
+        ],
+        "costs": [
+          "2.639 m² x 30,00 €/m² = 79.170,00 € somit Erhöhung um 26.390,00 €"
+        ],
+        "decision": [
+          "Der Verkaufspreis für die Baugrundstücke im Bereich des Bebauungsplanes XX – Leuzenbronn – nördlicher Teil – wird auf 30,00 €/m², unerschlossen, festgesetzt. Der neue Verkaufspreis findet ab 01.12.2018 Anwendung, wobei ausschlaggebend der Zeitpunkt des Beschlusses des zuständigen Gremiums ist.",
+          "Ansonsten gelten neben den Bestimmungen des Bebauungsplanes XX – Leuzenbronn – die üblichen Verkaufsbedingungen für städtische Baugrundstücke, v.a. soll die Bauverpflichtung, wie bisher, 3 Jahre betragen."
+        ]
+      }
+    },
+    {
+      "number": "9",
+      "title": "Ehem. Brauhaus, Nuschweg 2, Rothenburg ob der Tauber - Grundsatzentscheidung über zukünftige Nutzung",
+      "reference": "VL-296/2018",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Technik",
+        "background": [
+          "Die Verwaltung und der Stadtrat hat sich in den vergangenen Monaten über verschiedene Realisierungsmöglichkeiten informiert. In einem ersten Schritt soll nun auf dieser Grundlage über die Art der Nutzung (Hotel, Dienstleistung, Wohnraum etc.) entschieden werden.",
+          "Da bei der Baureifmachung des Areals in Bezug auf die massive Unterhöhlung des Geländes mit hohen Kosten zu rechnen ist, wird ein Investor voraussichtlich aus wirtschaftlichen Gründen vorwiegend hochpreisige Wohnungen in verdichteter Bauweise realisieren wollen, bzw. müssen.",
+          "Was den zukünftigen Bedarf nach Räumlichkeiten für Dienstleister und freiberuflich Tätige angeht, so wird wohl, durch das von dem an der Ansbacher Straße projektierten Dienstleistungszentrum, der Bedarf der kommenden Jahre gut abgedeckt sein.",
+          "Die Verwaltung gemeinsam mit dem Rothenburg Tourismus Service (RTS) empfiehlt daher, für das Gelände eine Hauptnutzung als gehobene Hotellerie, mind. Vier Sterne DEHOGA-Klassifizierung auszuschreiben.",
+          "Außerdem wäre eine Erweiterung des touristischen Angebot-Portfolios von Rothenburg in den Bereichen Wellness und Medical Care sinnvoll. Wichtig sind auch Schaffung neuer Tagungsräumlichkeiten und Möglichkeiten für kulturelle Veranstaltungen."
+        ],
+        "costs": [],
+        "decision": [
+          "Als Hauptnutzung einer neuen Planung für das Brauhausgelände soll ein Hotel im mindestens 4-Sterne-Bereich vorgesehen werden."
+        ]
+      }
+    },
+    {
+      "number": "10",
+      "title": "Vergaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "10.1",
+      "title": "Sanierung der Bodelschwinghstraße, Rothenburg ob der Tauber – Straßenbauarbeiten",
+      "reference": "VL-287/2018",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Zentrale Vergabestelle",
+        "background": [
+          "Die Stadt Rothenburg ob der Tauber beabsichtigt die Sanierung des westlichen Gehweges und der Grundstückszufahrten entlang des EDEKA-Verbrauchermarktes an der Bodelschwinghstraße am nördlichen Rand des Gewerbegebietes Südost.",
+          "1. Verfahren:",
+          "Die Arbeiten wurden auf der Grundlage der Vergabe- und Vertragsordnung für Bauleistungen (VOB/A) öffentlich ausgeschrieben.",
+          "2. Anzahl der Bieter:",
+          "Die Vergabeunterlagen wurden auf der elektronischen Vergabeplattform bereitgestellt und von sieben Bietern heruntergeladen. Am Eröffnungstermin beteiligten sich drei Bieter.",
+          "3. Vergabevorschlag des Ingenieurbüros:",
+          "Das Ingenieurbüro für Tiefbau Hübner, Nürnberg schlägt nach Prüfung und Wertung der eingereichten Angebote insbesondere in rechnerischer, Wirtschaftlicher und technischer Hinsicht vor, der Fa. Trend-Bau GmbH & Co.KG Bauunternehmung, [Anschrift im Original] den Auftrag auf der Grundlage des Angebotes vom 29.10.2018 zu erteilen.",
+          "4. Vergabevorschlag der Zentralen Vergabestelle:",
+          "Nach Prüfung der Zuschlags- und Eignungskriterien schließt sich die Zentrale Vergabestelle dem Vergabevorschlag des Ingenieurbüros an. Als alleiniges Zuschlagskriterium wurde der Preis festgelegt. Die Fa. Trend-Bau GmbH & Co.KG, Röttingen hat das günstigste Angebot abgegeben."
+        ],
+        "costs": [
+          "Mittel stehen im Haushalt zur Verfügung. Kostenschätzung: brutto 110.000,00 €; Auftragssumme: brutto 113.267,87 €; Mehrkosten: brutto 3.267,87 €. Die Angebotssumme der Fa. Trend-Bau GmbH & Co.KG, Röttingen liegt damit über den Ansätzen der Kostenschätzung. Die höheren Einheitspreise sind der aktuellen Marktsituation und außergewöhnlich guten Auftragslage geschuldet und deswegen derzeit als marktüblich anzusehen."
+        ],
+        "decision": [
+          "Der Auftrag für die Straßenbauarbeiten zur Sanierung der Bodelschwinghstraße, Rothenburg ob der Tauber wird der Fa. Trend-Bau GmbH & Co.KG Bauunternehmung, [Anschrift im Original] erteilt. Auftragsgrundlage ist das Angebot vom 29.10.2018. Die Auftragssumme beträgt brutto 113.267,87 €."
+        ]
+      }
+    },
+    {
+      "number": "10.2",
+      "title": "Rathaus, Marktplatz 1, Rothenburg ob der Tauber - Zimmererarbeiten, Massenmehrungen",
+      "reference": "VL-290/2018",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Technik",
+        "background": [
+          "Die Fa. Lederer-Zimmerei GmbH, Flachslanden, erhielt am 30.07.2018 den Auftrag über o.g. Arbeiten mit einer Auftragssumme von EUR 60.749,33. Diese Summe begründet sich aus dem zum damaligen Zeitpunkt bekannten Schadensbild. Im Zuge der Arbeiten sind massive weitere Schäden sichtbar geworden, deshalb haben sich die Massen erhöht.",
+          "Nachweisstunden angeboten 80 Std à EUR 56,- = EUR 4.480,- abgerechnet bis zum 14.11.2018 sind 476 Std. = EUR 26.656,-. Diese Nachweisstunden sind gerechtfertigt, sie sind begründet in den nicht bekannten zusätzlichen Arbeitsleistungen wie Entschutten der Mauerkronen, Beräumen des Dachstuhles, statische Sicherungs- und Abfangmaßnahmen, dem Einsatz von Hebegeräten, Herstellen von kraftschlüssigen Mauerwerksverbindungen und vieler weiterer zusätzlicher notwendiger Leistungen.",
+          "Des Weiteren haben sich die Massen an benötigtem Holz, Arbeitsmaterial wie Schrauben, Bleche etc. erweitert, die angebotenen Arbeitsleistungen wie Blattverbindungen, Verschalungen Dachlatten und Dachdeckung sind insgesamt deutlich gestiegen.",
+          "Die Zimmererarbeiten werden für diesen Abschnitt schlussgerechnet mit ca. EUR 115.000.- Die Massenmehrung betragen EUR 54.250,67.",
+          "Die Schlussrechnung wurde vom Stadtbauamt fachlich und rechnerisch geprüft, die Preise sind angemessen.",
+          "Das Stadtbauamt schlägt vor, die Massenmehrungen zu genehmigen.",
+          "Ausdrücklich wird darauf hingewiesen, dass das Dach und die Decke Kaisersaal nur auf der Westseite gerichtet ist und auch hier sind noch Schäden in der weiter oben gelegenen Dachfläche verblieben. Das Ziegelmaterial ist partiell stark geschädigt, verborgene Schäden im Gebälk sind nicht auszuschließen. Die Ostseite Dach sowie die darunter liegende Kaisersaal Decke wird mit großer Wahrscheinlichkeit das gleiche Schadensbild aufweisen wie die Westseite. Das Dach des Neuen Rathauses steht insgesamt besser da, aber auch hier sind Schäden an den Gauben und vor allem in der Ziegeldeckung, die in den nächsten Jahren Kosten verursachen werden."
+        ],
+        "costs": [
+          "Die Gerüstarbeiten werden schlussgerechnet mit ca. EUR 14.000,- Die Spenglerarbeiten werden schlussgerechnet mit ca. EUR 4.000,- Bauschuttcontainer ca. EUR 1.000,- Planungskosten nicht höher als EUR 10.000,- Restaurator ca. EUR 5.000,- Zimmererarbeiten (s.o.) EUR 115.000,- Gesamtkosten dieser Gewerke werden beziffert mit ca. EUR 149.000,-",
+          "Geschätzte Gesamtkosten der Maßnahme nach der Beschlussvorlage vom 24.07.2018 waren EUR 158.000,-. In dieser Summe waren aber die Malerarbeiten im Kaisersaal mit EUR 25.000,- und der Fenstersanierung mit geschätzten EUR 10.000,- beinhaltet.",
+          "Somit voraussichtliche Kosten der Gesamtmaßnahme bis dahin EUR 185.000,-.",
+          "Mittel für die im laufenden Haushaltsjahr anfallenden Kosten stehen zur Verfügung.",
+          "Weitere Mittel sind im Haushalt 2019 einzuplanen."
+        ],
+        "decision": [
+          "Die Überschreitung der Auftragssumme durch Massenmehrungen bei den Zimmererarbeiten im Rathaus in Höhe von ca. EUR 55.000,-- wird genehmigt."
+        ]
+      }
+    },
+    {
+      "number": "10.3",
+      "title": "Südosttangente - Nachträge",
+      "reference": "VL-286/2018",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Tiefbau Technik",
+        "background": [
+          "Die Fa. Wolff & Müller GmbH, Waldenburg, erhielt am 23.11.2017 den Auftrag über Straßen- und Brückenbauarbeiten beim Bau der Südosttangente und der Sanierung der Staatsstraße. Die anteilige Auftragssumme beträgt 3.952.408,91 €.",
+          "Die Nachtragsangebote Nr. 1, 7, 8, 9, 10 und 11 mit insgesamt 111.547,65 € sind bereits beauftragt. Aufgrund von zusätzlichen bzw. geänderten Leistungen liegen derzeit von der Fa. Wolff & Müller GmbH die durch das Ingenieurbüro Gauff geprüften der Nachträge Nr. 12 vom 13.11.2018 und Nr. 14 vom 12.10.2018 vor:",
+          "Nachtragsangebot Nr. 12 – Änderungen an der Brücke Lichtengrasweg € 30.979,54",
+          "– Verbreiterung von Überbau und Traggerüsten",
+          "– Einbau von Tropftüllen inkl. notwendiger Ableitungen, Durchführungen und Gerüste",
+          "– Umplanungsarbeiten",
+          "Die Notwendigkeit der geänderten Leistung entstand, da im Zuge des Genehmigungsverfahrens durch die Regierung v. Mfr. im Brücken- und Dammbereich ein beidseitiges Schutzplankensystem als zusätzliche Sicherung gefordert wurde. Aus diesem Grund musste aufgrund der dafür notwendigen Kappenverbreiterung der Überbau der Brücke verbreitert werden. Des Weiteren war für die Brücke eine Entwässerung vorzusehen, die in der Entwurfsplanung noch nicht vorhanden war.",
+          "Nachtragsangebot Nr. 14 – Schutz- und Leiteinrichtungen € 64.495,55",
+          "– Schutz und Leiteinrichtungen im Brücken- und Dammbereich der Brücke Lichtengrasweg",
+          "– Einbau von Leitpfosten",
+          "Die Notwendigkeit der geänderten Leistung entstand, da im Zuge des Genehmigungsverfahrens durch die Regierung von Mittelfranken im Brücken- und Dammbereich ein beidseitiges Schutzplankensystem als zusätzliche Sicherung gefordert wurde."
+        ],
+        "costs": [
+          "Die erforderlichen Mittel sind in den Gesamtbaukosten enthalten (siehe VL-211/2018)."
+        ],
+        "decision": [
+          "Die Nachträge der Fa. Wolff & Müller GmbH, Waldenburg, Nr. 12 über 30.979,54 € und Nr. 14 über 64.495,55 € werden genehmigt."
+        ]
+      }
+    },
+    {
+      "number": "11",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "12",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

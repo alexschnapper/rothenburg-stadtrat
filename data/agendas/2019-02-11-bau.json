@@ -1,0 +1,82 @@
+{
+  "meeting": {
+    "committee": "bau",
+    "date": "2019-02-11",
+    "time": "18:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2019-02-05",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 21.01.2019.",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Bauausschuss",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2.1",
+      "title": "Umbau/Neubau der Sauna am RothenburgBad",
+      "reference": "VL-21/2019",
+      "proposal": null
+    },
+    {
+      "number": "2.2",
+      "title": "Änderung der Satzung über die Vermeidung, Wiederverwertung, Verwertung und das Einsammeln und Befördern von Abfällen in der Stadt Rothenburg ob der Tauber (Abfallwirtschaftssatzung – AWS)",
+      "reference": "VL-306/2018 1. Ergänzung",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Tiefbau Verwaltung",
+        "background": [
+          "In der Sitzung am 29.11.2018 hat der Stadtrat beschlossen, Grüngutsammelplätze im Stadtgebiet Rothenburg ob der Tauber beizubehalten.",
+          "Nach Abstimmung mit dem Landratsamt Ansbach, Fachkundige Stelle für Wasserrecht, sind die Grüngutsammelplätze mit einem wasserundurchlässigen Bodenbelag auszustatten, da es sich beim Grüngut im Sinne der Wassergesetze und insbesondere der Anlagenverordnung AwSV um allgemein wassergefährdende Stoffe handelt.",
+          "Ferner muss jeder Grüngutsammelplatz mit jeweils zwei wasserundurchlässigen Containern bestückt werden.",
+          "Durch die räumliche Nähe der Grüngutsammelplätze Nr. 6 Friedrich-Hörner-Weg und Nr. 7 P 1 Spitaltorparkplatz kann aus Sicht der Verwaltung auf den Grüngutsammelplatz Nr. 7 verzichtet werden, da er nur ganz wenig frequentiert wird.",
+          "Um Ordnungswidrigkeiten besser, als in der Vergangenheit ahnden zu können, werden folgende Änderungen der Abfallwirtschaftssatzung (AWS) vorgeschlagen:",
+          "Außerdem sollen Hinweisschildern mit den Benutzungsbedingungen an den jeweiligen Grüngutsammelplätzen angebracht werden.",
+          "§ 4 Abs. 1 wird um Nr. 12 ergänzt:",
+          "12. Abfälle, die außerhalb der Stadt Rothenburg ob der Tauber angefallen sind, dürfen auf den Abfallentsorgungsanlagen der Stadt nicht angeliefert werden",
+          "§ 11 Abs. 1 wird nach sonstigen Sammeleinrichtungen….eingefügt:",
+          "(Wertstoffhof, Grüngutsammelplätze)",
+          "§ 11 Abs. 2 Buchstabe l) wird geändert:",
+          "l) pflanzliche Abfälle (Gartenabfälle, Rasen-, Baum- und Strauchschnitt, soweit der Abfallbesitzer die Abfälle nicht selbst verwertet (Eigenkompostierung) oder über die Biotonne entsorgt.",
+          "§ 17 Abs. 1 wird um Satz 3 ergänzt:",
+          "In Benutzungsordnungen können für die einzelnen Anlagen auch die jeweils zugelassenen Abfallarten und Höchstmengen festgelegt werden. Die Stadt kann im Übrigen die Anlieferungen durch Anordnung für den Einzelfall abweichend von Satz 1 und 2 regeln.",
+          "§ 21 Abs. 1 wird um Nr. 7 ergänzt:",
+          "7. entgegen § 4 Abs. 1 Satz 1 Nr. 9 Abfälle, die außerhalb der Stadt angefallen sind, auf einer Abfallentsorgungsanlage der Stadt anliefert oder ablagert oder eine solche Anlieferung oder Ablagerung veranlasst.",
+          "Die Abfallwirtschaftssatzung wird ergänzt:",
+          "Anlage 4 - Benutzungsordnung für die Grüngutsammelplätze der Stadt Rothenburg ob der Tauber"
+        ],
+        "costs": [
+          "Von den vorhandenen 13 Grüngutsammelplätzen müssen 9 ertüchtigt werden. Dafür betragen laut Tiefbauamt-Technik die geschätzten Kosten ca. 120.000,-- €. Ebenso wird davon ausgegangen, dass ca. 12 wasserdichte Container angeschafft werden müssen. Die Kosten dafür betragen geschätzt 30.000,-- €. Zusätzlich werden für die erforderliche Beschilderung der Grüngutsammelplätze noch ca. 5.000,-- € benötigt.",
+          "Für die erforderliche Ertüchtigung der Grüngutsammelplätze sind somit im Haushalt 2019 Mittel in Höhe von ca. 155.000,-- € bereit zu stellen.",
+          "Die jährlichen laufenden Kosten für die Grüngutbeseitigung betrugen laut dem Sonderprüfungsbericht des Rechnungsprüfungsamtes im Jahr 2017 320.000,-- €.",
+          "Bei den jährlichen laufenden Kosten für die Übernahme und Verwertung des Grünguts ist ab 01.01.2019 durch die Ausschreibung eine Erhöhung von ca. 64 % (bisher 27,94 €/Tonne – neu 45,75 €/Tonne) eingetreten.",
+          "Ferner fallen die Kosten für die Abfuhr des Grünguts von den Sammelplätzen durch den Bauhof i.H.v. 72.000,-- € (im Jahr 2017) und von einer externen Firma in Höhe von 21.000,-- € (im Jahr 2017) an.",
+          "Momentan fehlt noch der Überblick, wie sich die Kosten entwickeln werden. Es müssen erst Erfahrungen gesammelt werden. Die Verwaltung wird prüfen, ob durch die Änderungen Einsparungen erzielt werden können."
+        ],
+        "decision": [
+          "Das Gremium beschließt den Grüngutsammelplatz Nr. 7 P 1 Spitaltorparkplatz aufzulösen. Die o.g. Änderungen der Abfallwirtschaftssatzung (AWS) einschließlich der Benutzungsordnung für die Grüngutsammelplätze sollen vom Stadtrat beschlossen werden."
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "4",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "1": [
+    {
+      "text": [
+        "Die Niederschrift des öffentlichen Teils vom 19.01.2017 wird genehmigt."
+      ],
+      "result": [
+        "Einstimmig"
+      ]
+    }
+  ],
+  "3": [
+    {
+      "text": [
+        "Der Kultur- und Tourismusausschuss empfiehlt dem Stadtrat die Annahme des Gestaltungsvorschlags und die Anbringung nach dem Vorbild in der Herrngasse."
+      ],
+      "result": [
+        "Einstimmig"
+      ]
+    }
+  ],
+  "5": [
+    {
+      "text": [
+        "Der Kultur- und Tourismusausschuss empfiehlt die Umsetzung des Konzeptes eines Märchenmarktes für 2018 und das Einstellen der dafür notwendigen Mittel im Haushalt."
+      ],
+      "result": [
+        "Ergebnis siehe Beschlusstext",
+        "Der Tagesordnungspunkt wird vertagt."
+      ]
+    }
+  ]
+}

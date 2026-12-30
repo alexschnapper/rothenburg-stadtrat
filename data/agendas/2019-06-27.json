@@ -1,0 +1,422 @@
+{
+  "meeting": {
+    "committee": "council",
+    "date": "2019-06-27",
+    "time": "19:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2019-06-19",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 23.05.2019.",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Vorstellung der Konzeption für die Feuerwehr in den kommenden Jahren",
+      "reference": "MI-41/2019",
+      "proposal": {
+        "kind": "Mitteilungsvorlage",
+        "department": "OB/RD Vorzimmer OB und RD",
+        "background": [
+          "Es erfolgt ein mündlicher Sachvortrag durch Herrn Feuerwehrkommandant Jürgen Holstein in der Sitzung."
+        ],
+        "costs": [
+          "Entfällt."
+        ],
+        "decision": []
+      }
+    },
+    {
+      "number": "3",
+      "title": "Bestätigung des Feuerwehrkommandanten und dessen Stellvertreter",
+      "reference": "VL-135/2019",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Straßenverkehrsamt / Verkehrsüberwachung",
+        "background": [
+          "Der Kommandant und dessen Stellvertreter der Freiwilligen Feuerwehr Bettenfeld bedarf gem. Art 8 Abs. 4 und 5 des Bayerischen Feuerwehrgesetzes (BayFwG) der Bestätigung der Gemeinde im Benehmen mit dem Kreisbrandrat. Die Bestätigung ist zu versagen, wenn fachliche, gesundheitliche oder sonstige wichtige Gründe dagegensprechen.",
+          "Die Wahl des Kommandanten der FFW Bettenfeld und seines Stellvertreters fand am 27.03.2019 statt. Gewählt wurde Herr Dieter Düring als Kommandant und Herr Daniel Belleth als Stellvertreter. Die fachliche Eignung wurde durch das Benehmen des Kreisbrandrates festgestellt. Als Auflagen für Herrn Düring wurde durch den Kreisbrandrat festgelegt, dass innerhalb eines Jahres der Lehrgang „Leiter einer Feuerwehr“ nachzuweisen ist. Für dessen Stellvertreter wurde festgelegt, dass innerhalb eines Jahres der Lehrgang „Gruppenführer“ und innerhalb von zwei Jahren der Lehrgang „Leiter einer Feuerwehr“ nachzuweisen sind. Gesundheitliche oder sonstige wichtige Gründe, die gegen die Bestätigung sprechen könnten, sind nicht bekannt."
+        ],
+        "costs": [
+          "keine finanziellen Auswirkungen"
+        ],
+        "decision": [
+          "Für die Freiwillige Feuerwehr Bettenfeld wird als Kommandant Herr Dieter Düring und als Stellvertreter Herr Daniel Belleth bestätigt."
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Mitgliederveränderung im Jugendbeirat und im Gemeinschaftsbeirat",
+      "reference": "VL-124/2019",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Einwohnermeldeamt",
+        "background": [
+          "Frau [Name im Original] ist aus dem Jugendbeirat und aus dem Gemeinschaftsbeirat ausgetreten. Ihr Sitz und die Funktion als stellvertretene Sprecherin entfallen dadurch. Frau [Name im Original] wurde als stellvertretende Sprecherin in den Jugendbeirat gewählt. Sie soll auch den Jugendbeirat im Gemeinschaftsbeirat vertreten.",
+          "[Name im Original] ist aus dem Jugendbeirat ausgetreten. [Name im Original] wurde als Nachrückerin gewählt."
+        ],
+        "costs": [
+          "ohne"
+        ],
+        "decision": [
+          "Der Stadtrat beruft Frau [Name im Original] aus dem Jugendbeirat und aus dem Gemeinschaftsbeirat ab.",
+          "Frau [Name im Original] wird als Mitglied in den Jugendbeirat und in den Gemeinschaftsbeirat bestellt.",
+          "Der Stadtrat beruft Herrn [Name im Original] aus dem Jugendbeirat ab.",
+          "Der Stadtrat bestellt Frau [Name im Original] in den Jugendbeirat."
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "title": "Jahresrechnung 2018 der Hospitalstiftung z.Hl. Geist",
+      "reference": "VL-114/2019",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Jahresrechnung 2018 der Hospitalstiftung z.Hl. Geist",
+          "Vorbemerkungen:",
+          "Der Stadtrat hat die Haushaltspläne und die Haushaltssatzung der Hospitalstiftung z.Hl. Geist, sowie der sonstigen von der Stadt verwalteten rechtsfähigen Stiftungen für das Haushaltsjahr 2018 in der Sitzung am 22.03.2018 verabschiedet. Die rechtsaufsichtliche Stellungnahme – genehmigungspflichtige Bestandteile waren nicht enthalten- erfolgte mit Schreiben des LRA Ansbach vom 17.04.2018, Az.: 910-10 SG 22. Die Haushaltssatzung wurde am 30.04.2018 ausgefertigt und im Mitteilungsblatt der Stadt Rothenburg Nr. 21 am 04.05.2018 bekannt gemacht.",
+          "Die Jahresrechnung 2018 der Hospitalstiftung z.Hl. Geist schließt wie folgt ab:",
+          "Haushaltsplan 2018 Rechnungsergebnis 2018 Verwaltungshaushalt 692.627 661.042,90 Vermögenshaushalt 257.027 116.312,66 Gesamthaushalt 949.654 777.355,56",
+          "Neben den Planansätzen standen im Verwaltungshaushalt noch Haushaltsausgabereste in Höhe von 30.367,23 € sowie im Vermögenshaushalt von 1.034.291,86 € zur Verfügung. Auf der Einnahmenseite im Vermögenshaushalt waren zudem noch Haushaltseinnahmereste i.H.v. 345.000 € aus dem Jahr 2017 übertragen.",
+          "A) Verwaltungshaushalt:",
+          "Wie bereits in den letzten Jahren, konnte auch 2018 im Verwaltungshaushalt wiederum ein Überschuss erzielt werden. Im Haushalt veranschlagt war ein Überschuss von 148.630 €. Im Ergebnis beträgt dieser nunmehr 201.929,40 €. Somit hat sich das rechnerische Ergebnis im Jahr 2018 ggü. dem planerischen Ergebnis deutlich verbessert. Trotz Einnahmeausfällen konnte dank hoher Ausgabeneinsparungen dieses gute Ergebnis erreicht werden.",
+          "Das Ergebnis des Verwaltungshaushalts setzt sich wie folgt zusammen:",
+          "Mindereinnahmen von effektiv EUR -31.584,10 Ausgabeneinsparungen von EUR +92.935,39 effektiv ./. neue HAR EUR -71.257,58 + Abgänge auf HAR aus Vorjah- EUR 9.906,29 ren ./. Abgänge bei KER aus Vorjah- EUR 0,00 ren + Zuf.z. Vermögenshaushalt EUR 201.929,40 =Überschuss Verw.haushalt EUR 201.929,40",
+          "Erläuterungen:",
+          "Mehreinnahmen sind zu verzeichnen bei",
+          "0.8551.1710 Zuweisungen v. Land +11.200,48 €",
+          "0.8801.1411 Mieten aus Wohnungen + 2.153,63 €",
+          "0.8801.1554 Ersätze v. Versicherungen + 2.098,51 € 0.8811.1451 Pachten + 5.698,75 €",
+          "Sonstige HhSt. (unter 550 €) + 1.748,83 € + 22.900,20 €",
+          "Einahmeausfälle sind zu verzeichnen bei",
+          "0.8551.119 Entgelte Kletterwald - 957,98 €",
+          "0.8551.1311 Holzverkauf - 33.159,70 €",
+          "0.8551.1319 Sonstiger Holzverkauf - 3.250,00 €",
+          "0.8551.1455 Jagd- u. Fischereipachten - 728,42 €",
+          "0.8551.1599 Vermischte Einnahmen - 1.500,00 €",
+          "0.8807.1430 NK Ersätze Schülerwohnheim - 10.000,00 €",
+          "0.8891.1680 Erstattungen Schandhof - 4.621,00 €",
+          "Sonstige HhSt. (unter 550 €) - 267,20 € - 54.484,30 €",
+          "mithin Mindereinnahmen von effektiv - 31.584,10 €",
+          "Mehrausgaben sind zu verzeichnen bei",
+          "0.8551.6412 Umsatzsteuer Forst + 2.099,91 €",
+          "0.8801.5200 Beb.Grundbesitz Ausstattung + 1.993,06 €",
+          "0.9161.8600 Zuführung z. Verm.haushalt + 53.299,40 €",
+          "Sonstige HhSt. (unter 1.200 €) + 2.251,92 € + 59.644,29 €",
+          "Ausgabeneinsparungen sind zu verzeichnen bei",
+          "0.8551.4… Personalkosten - 17.536,14 €",
+          "0.8551.5131 Forst Wegeunterhalt - 3.091,36 €",
+          "0.8551.5170 Forst Unterhalt Grundbesitz - 9.538,22 €",
+          "0.8551.6320 Forst versch.Betriebsaufwand - 24.668,00 €",
+          "0.8801.5000 Bauunterhalt Wohnungen - 32.292,17 €",
+          "0.8801.5010 Bauunterhalt eigene Gebäud e - 20.531,10 €",
+          "0.8801.5440 Strom, Gas - 6.162,53 €",
+          "0.8807.5040 Schülerwohnheim-Techn.Unterhalt - 6.835,96 €",
+          "0.8811.5142 Unterhalt Gewässer - 10.000,00 €",
+          "0.8891.5000 Bauunterhalt Schandhof - 9.600,00 €",
+          "Sonstige HhSt. (unter 2.000 €) - 12.324,20 € -152.579,68 €",
+          "mithin Minderausgaben von effektiv - 92.935,39 €",
+          "Im Bereich des Forsthaushaltes gab es Mindereinnahmen bei Holzeinschlag. Es konnten nur geringere Mengen eingeschlagen und verkauft werden als nach der Forsteinrichtung zu erwarten war, dadurch verringerten sich auch die tatsächlich geleisteten Arbeitsstunden für die Hosp.Stift. Ebenfalls geringer ausgefallen sind die Kosten bei der Holzrückung, da zum einen die gerückte Menge geringer ausfiel und die Rückungskosten oft mit großem zeitlichen Verzug in Rechnung gestellt werden und somit ein Teil der haushaltsmäßig auf 2018 zu buchenden Kosten erst in 2019 kassenwirksam werden. Mehreinnahmen konnten wiederum bei der Förderung der Naturverjüngung erzielt werden, da mehr Flächen in die Förderung einbezogen wurden als angenommen. Insgesamt schließt der Forsthaushalt der Stiftung mit einem Minus von rd. 55.000 € ab.",
+          "Beim Gut Schandhof konnte die Abrechnung personalbedingt in 2018 nicht durchgeführt werden. Für die Abdichtung des Damms Großer Lindleinsee wurde ein Ansatz für Planungsleistungen gebildet, der nicht kassenwirksam wurde.",
+          "Das positive Ergebnis des Verwaltungshaushaltes wurde maßgeblich beeinflusst von Ausgabeneinsparungen insbesondere im Bereich des Bauunterhaltes und bei den Personalausgaben des Forstes.",
+          "B) Vermögenshaushalt:",
+          "Planansätze waren vorgesehen für die Anschaffung einer Drohne im Forst (527 €), Erschließungsbeiträge (1.500 €), Wohnungsmodernisierungen (100.000 €) u. Tilgungsleistungen (155.000 €). Daneben standen bei verschiedenen Haushaltsstellen noch HAR in der eingangs erwähnten Höhe zur Verfügung. An Einnahmen waren eingeplant Zuschüsse für die Sanierung Spitalgasse 48 von zusammen 108.397 € (zzgl. Einnahmereste aus 2017 i.H.v. 345.000 €) und eine Zuführung aus dem Verwaltungshaushalt (148.630 €).",
+          "Das Ergebnis des Vermögenshaushaltes setzt sich wie folgt zusammen:",
+          "Mindereinnahmen EUR -9.111,34 Minderausgaben EUR +104.527,00 ./. neue HAR EUR -102.027,00 + neue HER EUR +63.397,00 + Abgänge auf HAR EUR +138.214,34 ./. Abgänge auf HER EUR -195.000,00 +Zuf.an d. allg. Rücklage EUR 0,00 =Sollüberschuss Gesamt EUR 0,00",
+          "Erläuterungen:",
+          "Mehreinnahmen sind zu verzeichnen bei",
+          "1.9101.3100 Entnahme aus allg. Rücklage + 23.986,26 €",
+          "1.9161.3000 Zuf.vom Verwaltungshaushalt + 53.299,40 € + 77.285,66 €",
+          "Einnahmeausfälle sind zu verzeichnen bei",
+          "1.8807.3610 Inv.Zuschüsse Spitalgasse 48",
+          "StBauF - 3.000,00 €",
+          "1.8807.3620 Inv.Zuschüsse Spitalgasse 48",
+          "Landkreis Ansbach - 43.397,00 €",
+          "1.8807.3680 Inv.Zuschüsse Spitalgasse 48",
+          "Deutsche Stiftung Denkmalschutz - 40.000,00 € - 86.397,00 €",
+          "mithin Mindereinnahmen von effektiv - 9.111,34 €",
+          "Mehrausgaben sind keine angefallen",
+          "Ausgabeneinsparungen sind zu verzeichnen bei",
+          "1.8551.9350 Forst; Erw.v.bewegl. Sachen - 527,00 €",
+          "1.8801.9328 Erschließungsbeiträge - 1.500,00 €",
+          "1.8801.9401 Wohnungsmodernisierungen - 100.000,00 € 1.9121.9756 Tilgungen - 2.500,00 € - 104.527,00 €",
+          "mithin Minderausgaben von effektiv - 104.527,00 €",
+          "C) Haushaltseinnahmereste",
+          "Vermögenshaushalt",
+          "HER übertragen aus Haushaltsjahr 2017 + 345.000,00 € ./. Anordnungen auf HER aus Vorjahren - 150.000,00 € ./. Abgänge auf HER aus Vorjahren - 195.000,00 €* + neue HER zum Übertrag nach 2019 + 63.397,00 € * HER können nur einmal übertragen werden.",
+          "D) Haushaltsausgabereste",
+          "1. Abwicklung der Haushaltsausgabereste aus Vorjahren:",
+          "a) im Verwaltungshaushalt",
+          "HAR übertragen aus Haushaltsjahr 2017 + 30.367,23 € ./. Anordnungen auf HAR aus 2017 - 20.460,94 € ./. Abgänge auf HAR aus 2017 - 9.906,29 € = Übertrag nach Haushaltsjahr 2019 0,00 €",
+          "b) im Vermögenshaushalt",
+          "HAR übertragen aus Haushaltsjahr 2017 +1.003.924,63 € + HAR aus Vorjahren + 30.103,00 € ./. Anordnungen auf HAR - 644.280,74 € ./. Abgänge auf HAR - 138.214,34 € = HAR aus Vorjahren, die 2019 noch zur Verfügung stehen + 251.532,55 €",
+          "2. Haushaltsausgabereste aus 2018 (Rechnungsjahr) zum Übertrag nach 2019 wurden",
+          "a) im Verwaltungshaushalt in Höhe von 71.257,58 € und",
+          "b) im Vermögenshaushalt in Höhe von 102.027,00 € gebildet.",
+          "Die Höhe der einzelnen Kassen- bzw. Haushaltsreste, die in das Jahr 2019 übertragen werden, sind der beiliegenden Auswertung der AKDB zu entnehmen.",
+          "E) Gesamthaushalt",
+          "Sowohl Verwaltungs- als auch Vermögenshaushalt konnten ausgeglichen werden.",
+          "F) Haushaltsüberschreitungen",
+          "Alle über- oder außerplanmäßig angefallenen Ausgaben konnten durch entsprechende Ausgabeeinsparungen oder Mehreinnahmen gedeckt werden und sind genehmigt.",
+          "G) Unerledigte Verwahr- und Vorschussgelder",
+          "Unerledigte Vorschussgelder liegen in Höhe 3,83 € aus Vorvorjahren vor. Die Abwicklung soll 2019 erfolgen. Der Stand der unerledigten Verwahrgelder beträgt 387.837,20 €. Darin enthalten die allg. Rücklage zum Stand 31.12.2018 mit 334.718,06 €.",
+          "H) Schulden",
+          "Der Schuldenstand der Hospitalstiftung zum 31.12.2017 betrug 2.947.500 €. Getilgt wurden im Rechnungsjahr 2018 EUR 155.000. Der Schuldenstand zum 31.12.2018 beträgt 2.792.500 €. An Kreditzinsen fielen 25.297,33 € an.",
+          "J) Allgemeine Rücklage",
+          "Der Bestand der allgemeinen Rücklage zum 01.01.2018 betrug 358.704,32 €. Planmäßig war keine Entnahme in 2018 vorgesehen. Zum Ausgleich der Jahresrechnung musste ein Betrag von 23.986,26 entnommen werden. Der Bestand der allgemeinen Rücklage zum 31.12.2018 beträgt somit 334.718,06 €.",
+          "K) Nachweis des Grundstockvermögens",
+          "In den überörtlichen Prüfungsberichten des Bayer. Kommunalen Prüfungsverbandes für die Jahre 2004 bis 2008 und 2009 bis 2012 wurde für die Hospitalstiftung festgestellt, dass der Erhalt des Grundstockvermögens wegen einer fehlenden Differenzierung bei der allg. Rücklage (Grundstockvermögen, freie Rücklage, Verwendungsrücklage, ggf. Instandhaltungsrücklage) nicht bestätigt werden kann und keine Vermögensbewertung vorliegt. Eine externe Bewertung des Waldbesitzes ist bereits 2013 erfolgt. Zwischenzeitlich liegen auch die Bewertungen der unbebauten und bebauten Grundstücke vor. Die Ergebnisse werden in 2019 der Stiftungsaufsicht vorgelegt und mit dieser abgestimmt."
+        ],
+        "costs": [
+          "Entfällt."
+        ],
+        "decision": [
+          "Das Ergebnis der Jahresrechnung 2018 der Hospitalstiftung z.Hl. Geist Rothenburg o.d.T. wird zur Kenntnis genommen. Die Jahresrechnung 2018 wird dem Rechnungsprüfungsamt der Stadt zur örtlichen Prüfung zugeleitet (Art. 103 Abs. 1 GO)."
+        ]
+      }
+    },
+    {
+      "number": "6",
+      "title": "Jahresrechnung 2018 der Allgemeinen Unterrichtsstiftung",
+      "reference": "VL-117/2019",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "1. Jahresabschluss 2018:",
+          "Die Jahresrechnung 2018 der Allg. Unterrichtsstiftung schließt wie folgt ab (Anlage 1):",
+          "Haushaltsplan 2018 Rechnungsergebnis 2018 Verwaltungshaushalt E/A 280,00 52,32 Vermögenshaushalt E/A 280,00 48,22 Gesamthaushalt 560,00 100,54",
+          "Im Jahr 2016 lief die Sonderzinsvereinbarung der Spareinlage aus. Eine neue Sonderzinsvereinbarung wurde noch nicht abgeschlossen, da durch die anhaltende Niedrigzinsphase die Anlageangebote durchweg unrentabel sind. Zusammen mit der Sparkasse Ansbach wird derzeit geprüft, ob andere Anlageformen in Frage kommen, die wirtschaftlicher sind. Aus diesem Grund konnten an Zinseinnahmen lediglich 4,10 € erzielt werden (Ansatz 0 €). An Ausschüttungen war nichts eingeplant und es wurde auch nichts ausgeschüttet. Für die Verwaltung der Stiftung fielen Kosten i.H.v. 52,32 € an. Diese mussten mit Mitteln der freien Rücklage ausgeglichen werden.",
+          "Das Gesamtvermögen (Kapitalvermögen) der Allg. Unterrichtstiftung beträgt zum 31.12.2018 EUR 40.860,94 (siehe Anlage 2).",
+          "Seit der 2017 vorgenommenen Ausschüttung ist die Verwendungsrücklage aufgebraucht. Der Bestand der freien Rücklage zum Erhalt des Grundstockvermögens ist 2018 real gesunken.",
+          "2. Nachweis der Mittelverwendung:",
+          "Aus dem Gebot, das Grundstockvermögen in seinem (realen) Wert zu erhalten, ergibt sich bei Kapitalvermögen die Forderung, die allgemeine Inflation auszugleichen. Unter Beachtung der steuerrechtlichen Vorgaben ist dies nur im Rahmen der Bildung einer sog. freien Rücklage möglich. Dieser darf jährlich höchstens ein Drittel des Überschusses zugeführt werden (§ 62 Abs. 1 Nr. 3 AO). Der Kommunale Prüfungsverband empfiehlt, diese Vorgabe -soweit möglich- in voller Höhe auszuschöpfen. Dies dient als Nachweis zum Erhalt des Grundstockvermögens.",
+          "Im Rechnungsjahr 2018 wird diese Vorgabe nicht erreicht (siehe Anlage 3). Zum Ausgleich des Verwaltungshaushaltes musste ein Betrag von 48,22 € der freien Rücklage entnommen werden. Gem. Art. 62 Abs. 1 Nr. 3 AO kann die Aufstockung der freien Rücklage soweit der Höchstbetrag nicht ausgeschöpft ist, in den folgenden zwei Jahren nachgeholt werden."
+        ],
+        "costs": [
+          "Siehe Anlagen."
+        ],
+        "decision": [
+          "1. Die Vermögensübersicht der Allgemeinen Unterrichtsstiftung zum Stand 31.12.2018 wird zur Kenntnis genommen.",
+          "2. Der in der Vermögensübersicht der Allgemeinen Unterrichtsstiftung zum Stand 31.12.2018 aufgeführten Rücklagenbildung wird zugestimmt.",
+          "3. Das Ergebnis der Jahresrechnung 2018 der Allgemeinen Unterrichtstiftung wird zur Kenntnis genommen. Die Jahresrechnung 2018 wird dem Rechnungsprüfungsamt der Stadt zur örtlichen Prüfung zugeleitet (Art.103 Abs. GO)."
+        ]
+      }
+    },
+    {
+      "number": "7",
+      "title": "Jahresrechnung 2018 der Dorndorff- und von Winterbachstiftung",
+      "reference": "VL-118/2019",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "1. Jahresabschluss 2018:",
+          "Die Jahresrechnung 2018 der Dorndorff- und von Winterbachstiftung schließt wie folgt ab (Anlage 1):",
+          "Haushaltsplan 2018 Rechnungsergebnis 2018 Verwaltungshaushalt E/A 2.600 2.650,10 Vermögenshaushalt E/A 450 1.833,57 Gesamthaushalt 3.050 4.483,67",
+          "Im Jahr 2016 lief die Sonderzinsvereinbarung der Spareinlage aus. Eine neue Sonderzinsvereinbarung wurde noch nicht abgeschlossen, da durch die anhaltende Niedrigzinsphase die Anlageangebote durchweg unrentabel sind. Derzeit prüft die Kämmerei zusammen mit der Sparkasse Ansbach ob andere Anlageformen in Frage kommen, die wirtschaftlicher sind. Aus diesem Grund konnten an Zinseinnahmen lediglich 26,10 € erzielt werden (Ansatz 0 €). An Pachteinnahmen fielen 2.624 € (Ansatz 2.600 €) an.",
+          "Die Haus- und Grundstückslasten sowie sonstige Betriebskosten beliefen sich auf 90,75 €. An Ausschüttungen waren 900 € eingeplant, wovon 440 € satzungsgemäß an Rothenburger Schüler zu ausbildungs- und erziehungsfördernden Maßnahmen ausgeschüttet wurden. Für die Verwaltung der Stiftung fielen Kosten i.H.v. 285,78 € an.",
+          "Der Überschuss des Verwaltungshaushaltes betrug 1.833,57€ (Ansatz 450 €) und wurde über den Vermögenshaushalt den Rücklagen zugeführt.",
+          "Das Kapitalvermögen der Allg. Unterrichtstiftung beträgt zum 31.12.2018 EUR 263.104,66 (Anlage 2).",
+          "Der Grundstücksbestand ist aus der Anlage 4 ersichtlich. In 2018 erfolgte kein Grundstücksverkehr.",
+          "2. Nachweis der Mittelverwendung:",
+          "Aus dem Gebot, das Grundstockvermögen in seinem (realen) Wert zu erhalten, ergibt sich bei Kapitalvermögen die Forderung, die allgemeine Inflation auszugleichen. Unter Beachtung der steuerrechtlichen Vorgaben ist dies nur im Rahmen der Bildung einer sog. freien Rücklage möglich. Dieser darf jährlich höchstens ein Drittel des Überschusses zugeführt werden (§ 62 Abs. 1 Nr. 3 AO). Der BKPV empfiehlt, diese Vorgabe -soweit möglich- in voller Höhe auszuschöpfen. Dies dient als Nachweis zum Erhalt des Grundstockvermögens.",
+          "Im Rechnungsjahr 2018 wird diese Vorgabe erreicht (siehe Anlage 4). Die Zuführung in die freie Rücklage beträgt 757,86 € und in die Verwendungsrücklage 1.075,71 €."
+        ],
+        "costs": [
+          "Siehe Anlagen."
+        ],
+        "decision": [
+          "1. Die Rücklagenübersicht und die Übersicht Grundstücksbestand der Dorndorff- und von Winterbachstiftung zum Stand 31.12.2018 wird zur Kenntnis genommen.",
+          "2. Der in der Rücklagenübersicht der Dorndoff- und von Winterbachstiftung zum Stand 31.12.2018 aufgeführten Rücklagenbildung wird zugestimmt.",
+          "3. Das Ergebnis der Jahresrechnung 2018 der Dorndorff- und von Winterbachstiftung wird zur Kenntnis genommen. Die Jahresrechnung 2018 wird dem Rechnungsprüfungsamt der Stadt zur örtlichen Prüfung zugeleitet (Art.103 Abs. GO)."
+        ]
+      }
+    },
+    {
+      "number": "8",
+      "title": "Jahresrechnung 2018 der Allgemeinen Wohlfahrtsstiftung",
+      "reference": "VL-119/2019",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "1. Jahresabschluss 2018:",
+          "Die Jahresrechnung 2018 der Allg. Wohlfahrtsstiftung schließt wie folgt ab (Anlage 1):",
+          "Haushaltsplan 2018 in € Rechnungsergebnis 2018 in € Verwaltungshaushalt E/A 200 54,01 Vermögenshaushalt E/A 200 48,35 Gesamthaushalt 400 102,36",
+          "Im Jahr 2016 lief die Sonderzinsvereinbarung der Spareinlage aus. Eine neue Sonderzinsvereinbarung wurde noch nicht abgeschlossen, da durch die anhaltende Niedrigzinsphase die Anlageangebote durchweg unrentabel sind. Derzeit prüft die Kämmerei zusammen mit der Sparkasse Ansbach ob andere Anlageformen in Frage kommen, die wirtschaftlicher sind. Aus diesem Grund konnten an Zinseinnahmen lediglich 5,66 € erzielt werden (Ansatz 0 €). An Ausschüttungen waren 50 € eingeplant, die jedoch nicht ausgeschüttet wurden. Für die Verwaltung der Stiftung fielen Kosten i.H.v. 54,01 € an. Diese mussten mit Mittel i.H.v. 48.,35 € aus der freien Rücklage ausgeglichen werden.",
+          "Das Gesamtvermögen (Kapitalvermögen) der Allg. Unterrichtstiftung beträgt zum 31.12.2018 EUR 56.663,03 (siehe Anlage 2).",
+          "Der Bestand der freien Rücklage zum Erhalt des Grundstockvermögens ist 2018 real gesunken.",
+          "2. Nachweis der Mittelverwendung:",
+          "Aus dem Gebot, das Grundstockvermögen in seinem (realen) Wert zu erhalten, ergibt sich bei Kapitalvermögen die Forderung, die allgemeine Inflation auszugleichen. Unter Beachtung der steuerrechtlichen Vorgaben ist dies nur im Rahmen der Bildung einer sog. freien Rücklage möglich. Dieser darf jährlich höchstens ein Drittel des Überschusses zugeführt werden (§ 62 Abs. 1 Nr. 3 AO). Der Kommunale Prüfungsverband empfiehlt, diese Vorgabe -soweit möglich- in voller Höhe auszuschöpfen. Dies dient als Nachweis zum Erhalt des Grundstockvermögens.",
+          "Im Rechnungsjahr 2018 wird diese Vorgabe nicht erreicht (siehe Anlage 3). Zum Ausgleich des Verwaltungshaushaltes musste ein Betrag von 48,35 € der freien Rücklage entnommen werden. Gem. Art. 62 Abs. 1 Nr. 3 AO kann die Aufstockung der freien Rücklage soweit der Höchstbetrag nicht ausgeschöpft ist, in den folgenden zwei Jahren nachgeholt werden."
+        ],
+        "costs": [
+          "Siehe Anlagen."
+        ],
+        "decision": [
+          "1. Die Vermögensübersicht der Allgemeinen Wohlfahrtsstiftung zum Stand 31.12.2018 wird zur Kenntnis genommen.",
+          "2. Der in der Vermögensübersicht der Allgemeinen Wohlfahrtsstiftung zum Stand 31.12.2018 aufgeführten Rücklagenbildung wird zugestimmt.",
+          "3. Das Ergebnis der Jahresrechnung 2018 der Allgemeinen Wohlfahrtsstiftung wird zur Kenntnis genommen. Die Jahresrechnung 2018 wird dem Rechnungsprüfungsamt der Stadt zur örtlichen Prüfung zugeleitet (Art.103 Abs. GO)."
+        ]
+      }
+    },
+    {
+      "number": "9",
+      "title": "Zuschuss für eine Veranstaltung der Grundschule aus Mitteln der Dorndorff- und von-Winterbachstiftung",
+      "reference": "VL-148/2019",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Im Rahmen der offenen Ganztagesbetreuung an der Toppler-Grundschule Rothenburg soll am 18.07.2019 eine Abschlussveranstaltung inkl. Stadtführung und Übernachtung für die 4. Klassen stattfinden. Hierzu wird um einen Zuschuss zu den Kosten für die Stadtführung gebeten (lt. Auskunft RTS 75,-- €)."
+        ],
+        "costs": [
+          "Mittel stehen bei der HhSt. 0.8811.7180 zur Verfügung."
+        ],
+        "decision": [
+          "Der Stadtrat beschließt, der Jugendhilfe Creglingen für die Stadtführung am 18.07.2019 aus Mitteln Dorndorff- und von Winterbach-Stiftung einen Zuschuss in Höhe von 75 EUR zu gewähren."
+        ]
+      }
+    },
+    {
+      "number": "10",
+      "title": "Zuschuss für Schullandaufenthalte der Grundschule aus Mitteln der Dorndoff- und von Winterbach-Stiftung",
+      "reference": "VL-139/2019",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Die Schülerinnen und Schüler der Klassen 3c und 3d waren am 14./15.05.2019 im Tierpark Bad Mergentheim. Der Schullandaufenthalt kostete pro Kind 85,-- €. Der Elternbeirat der Schule übernimmt ca. 1/3 der Kosten.",
+          "Zwei der Kinder aus diesen Klassen benötigen eine finanzielle Unterstützung und bitten um einen Zuschuss von jeweils 28,50 €.",
+          "Von den Eltern der Schüler und der Schulleitung wurden entsprechende Anträge an die Stadt gestellt.",
+          "Die Verwaltung schlägt vor, die Kinder aus Mitteln der Dorndorff- und von Winterbach-Stiftung zu unterstützen."
+        ],
+        "costs": [
+          "Zuschuss zusammen 57,-- €. Haushaltsmittel stehen bei der HhSt. 05/0.8811.7180 zur Verfügung."
+        ],
+        "decision": [
+          "Der Stadtrat beschließt, den am 14. und 15.05. 2019 erfolgten Schullandaufenthalt zweier Kinder mit jeweils 28,50 € aus Mitteln der Dorndorff- und von Winterbach-Stiftung zu unterstützen."
+        ]
+      }
+    },
+    {
+      "number": "11",
+      "title": "Zuschussantrag Kunst u. Kultur Korn für 2019",
+      "reference": "VL-149/2019",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Mit Schreiben vom 05.06.2019, welches den Damen und Herren des Stadtrates vorliegt, stellt Herr Peter Korn den Antrag auf Erhöhung des Zuschusses für die Kulturreihe Kunst Kultur Korn auf 12.000 €. Im Rahmen der Haushaltsberatungen zum Haushalt 2019 wurden vom Stadtrat zum Ausgleich des Defizites 5.000 € gewährt. Begründet wird der Antrag mit gestiegenen Kosten und dem hohen Defizit der Veranstaltungsreihe.",
+          "Aus Sicht der Verwaltung sind die von Herrn Korn vorgebrachten Gründe zur Anhebung des Zuschusses plausibel dargelegt. Die Verwaltung schlägt daher vor, dem Antrag stattzugeben."
+        ],
+        "costs": [
+          "Haushaltsmittel in Höhe von 5.000 € sind bei der HhSt. 0.3000.7180 eingeplant. Bei Stattgabe des Antrags würde dies zu überplanmäßige Ausgaben i.H.v. voraussichtlich 7.000 € führen."
+        ],
+        "decision": [
+          "Der Zuschuss der Stadt für die Veranstaltungsreihe Kunst und Kultur Korn für das Jahr 2019 wird auf 1.000 € je durchgeführter Veranstaltung festgelegt. Die überplanmäßige Ausgabe bei HhSt. 0.3000.7180 wird genehmigt. Deckung erfolgt nach Maßgabe der Stadtkämmerei."
+        ]
+      }
+    },
+    {
+      "number": "12",
+      "title": "Haushaltsüberschreitung bei HhSt. 0.7191.5010 WC-Anlagen",
+      "reference": "VL-154/2019",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Siehe Anlage."
+        ],
+        "costs": [
+          "Siehe Anlage."
+        ],
+        "decision": [
+          "Die überplanmäßige Ausgabe bei HhSt. 0.7191.5010 in Höhe von 22.000 € wird genehmigt. Deckung erfolgt durch Ausgabeneinsparung bei HhSt. 0.7191.5000."
+        ]
+      }
+    },
+    {
+      "number": "13",
+      "title": "Vergaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "13.1",
+      "title": "Sanierung Burggasse - Tief- und Straßenbauarbeiten",
+      "reference": "VL-156/2019",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Tiefbau Technik",
+        "background": [
+          "Die Fa. Schmelzer Bau GmbH, Wolframs-Eschenbach, erhielt am 18.03.2016 den Auftrag für die Tief- und Straßenbauarbeiten in der Burggasse. Die Auftragssumme beträgt 552.260,96 €. Weiterhin ist das Nachtragsangebot Nr. 1 vom 27.10.2017 in Höhe von 11.545,38 € beauftragt.",
+          "Die ursprünglich vorgesehene Bauzeit bis Juni 2017 konnte aus verschiedenen Gründen nicht eingehalten werden. Durch den mit den Pflasterarbeiten beauftragten Nachunternehmer der Fa. Schmelzer werden Mehrkosten aufgrund gestiegener Lohnkosten geltend gemacht.",
+          "Die Fa. Schmelzer macht mit dem Nachtragsangebot 2 vom 17.06.2019 die Mehrkosten für die Nachunternehmerleistungen und die gestiegenen",
+          "Materialkosten bei den betreffenden Pflasterpositionen geltend.",
+          "Die geprüfte Summe beläuft sich auf 24.517,99 €.",
+          "Durch die archäologische Baubegleitung sind zusätzliche Aufwendungen für die Freilegung der Befunde und durch die Behinderung bei den Kanal- und Straßenbauarbeiten entstanden. Nach Kostenstand vom 17.06.2019 belaufen sich diese auf 117.997,90 €. Erwartet werden nach grober Abschätzung weitere 15.000,00 €.",
+          "Durch Massenmehrungen, insbesondere bei Erdarbeiten, Hausanschlussleitungen, Betonabbruch, Leitungskreuzungen mit vorhandenen Strom- und Fernmeldeleitungen und Regieleistungen entstehen zusätzliche Kosten.",
+          "Diese belaufen sich nach derzeitigem Kenntnisstand auf 90.000,00 €.",
+          "Summe 247.515,89 €",
+          "Es ist deshalb notwendig, den Auftrag der Fa. Schmelzer Bau GmbH um (gerundet) 250.000,00 € zu erweitern."
+        ],
+        "costs": [
+          "Mittel stehen bei den HHSt.",
+          "1.6331.9511 - Sanierung Burggasse – Heringsbronnengäßchen 1.7037.9535 - Kanal Burggasse – Heringsbronnengäßchen 1.7037.9536 - Kanal Burggasse – Heringsbronnengäßchen Hausanschlüsse zur Verfügung."
+        ],
+        "decision": [
+          "Das Nachtragsangebot Nr. 2 der Fa. Schmelzer Bau GmbH, Wolframs-Eschenbach, vom 17.06.2019 wird genehmigt und der Auftragserweiterung in Höhe von 250.000,00 € (einschl. Nachtragsangebot 2) zugestimmt."
+        ]
+      }
+    },
+    {
+      "number": "13.2",
+      "title": "Kindergarten Heckenacker, Anton-Hoffmann-Str. 10, Rothenburg ob der Tauber – Errichtung und Vermietung einer Containeranlage",
+      "reference": "MI-40/2019",
+      "proposal": {
+        "kind": "Dringlichkeitsentscheidung",
+        "department": "Zentrale Vergabestelle",
+        "background": [
+          "Mit Beschluss vom 11.04.19 hat der Stadtrat der Schaffung zusätzlicher Krippenplätze zur Deckung des aktuellen Bedarfs zugestimmt. Die evang.-luth. Kirchengemeinde St. Jakob, die Träger des Kindergartens Heckenacker ist, hat der Übernahme der Trägerschaft für eine Krippengruppe in einer provisorischen Containeranlage am Kindergarten Heckenacker zugestimmt. Mittelfristig soll in den nächsten Jahren der dortige Kindergarten mit einem Neubau erweitert werden. Die jetzt zu errichtende Interimslösung besteht aus insgesamt 7 Containern inklusive eines Sanitärcontainers für eine Krippengruppe mit 12 Kindern (0-3 Jahren) und soll zum 01.10.19 in Betrieb gehen.",
+          "1. Verfahren:",
+          "Die Arbeiten wurden auf Grundlage der Vergabe- und Vertragsordnung für Bauleistungen (VOB/A) i. V. m. der Bekanntmachung des Bayerischen Staatsministeriums des Innern und für Integration über die Vergabe von Aufträgen im kommunalen Bereich vom 31. Juli 2018, die durch Bekanntmachung vom 27. Februar 2019 geändert worden ist, beschränkt ausgeschrieben.",
+          "2. Anzahl der Bieter:",
+          "Von den neun von der Zentralen Vergabestelle zur Angebotsabgabe aufgeforderten geeigneten Unternehmen beteiligten sich am Eröffnungstermin zwei Bieter.",
+          "3. Vergabevorschlag des Architektur-/Ingenieurbüros:",
+          "Es wurde kein Büro beauftragt. Die Prüfung und Wertung der eingegangenen Angebote erfolgte von der Zentralen Vergabestelle in enger Abstimmung mit dem Stadtbauamt.",
+          "4. Vergabevorschlag der Zentralen Vergabestelle:",
+          "Die eingereichten Angebote der Bieter wurden auf Einhaltung der gestellten Anforderungen, insbesondere in rechnerischer, technischer und wirtschaftlicher Hinsicht geprüft. Die Zentrale Vergabestelle schlägt nach Prüfung der Zuschlags- und Eignungskriterien vor, der bestbietenden Fa. FAGSI Vertriebs- und Vermietungs- GmbH, [Anschrift im Original] den Auftrag auf der Grundlage des Angebotes vom 03.06.2019 zu erteilen. Die Auftragssumme beträgt 140.638,96 € brutto.",
+          "5. Vergabe:",
+          "Mit den Arbeiten muss zeitnah begonnen werden um den o g. Termin einhalten zu können. Herr Oberbürgermeister Hartl hat deshalb am 07.06.2019 eine Dringlichkeitsentscheidung gem. Art. 37 Abs. 3 GO über die Vergabe zur Errichtung und Vermietung einer Containeranlage an die Fa. FAGSI Vertriebs- und Vermietungs- GmbH, Bergkirchen getroffen. Diese Vorgehensweise ist nicht förderschädlich und wurde mit der Regierung von Mittelfranken abgestimmt."
+        ],
+        "costs": [
+          "Haushaltsmittel stehen wie folgt zur Verfügung:",
+          "Für Herrichten des Grundstücks und das Aufstellen der Container sowie Miete sind im Haushalt 2019 62.400,00 € eingeplant. Für das Jahr 2019 werden voraussichtlich 125.000,00 € bei Auftragserteilung kassenwirksam. Somit werden die Ansätze um rd. 62.600,00 € überschritten.",
+          "Deckungsvorschlag: Mehreinnahmen bei der Grundsteuer B."
+        ],
+        "decision": []
+      }
+    },
+    {
+      "number": "14",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "15",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

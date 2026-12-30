@@ -1,0 +1,70 @@
+{
+  "meeting": {
+    "committee": "finanz",
+    "date": "2018-12-06",
+    "time": "19:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2018-11-29",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils am 11.10.2018",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Genehmigung einer Haushaltsüberschreitung 2017",
+      "reference": "VL-308/2018",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Heizungskostenabrechnungen für die Mehrzweckhalle aus dem Jahr 2016, die im Haushaltsjahr 2016 hätten angewiesen werden müssen, wurden erst im Haushaltsjahr 2017 angewiesen (sh. Anlage)."
+        ],
+        "costs": [
+          "Überplanmäßige Ausgaben i.H.v. 29.575,70 € bei den Heizungskosten für die Mehrzweckhalle. Deckung erfolgt durch Mehreinnahmen im selben UA."
+        ],
+        "decision": [
+          "Die überplanmäßige Ausgabe bei HhSt. 0.7620.5420 (Heizungskosten Mehrzweckhalle) in Höhe von 29.575,50 € wird genehmigt. Deckung erfolgt durch Mehreinnahmen bei 0.7620.1558 (Umsatzsteuerrückvergütung)."
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "title": "Gewährung von Zuschüssen an Sportvereine für den Kinder- und Jugendsport in landkreiseigenen Sportstätten im Jahr 2018",
+      "reference": "VL-279/2018",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Schul- und Sportverwaltung",
+        "background": [
+          "Für die Nutzung der Sporthallen des Landreises Ansbach verlangt dieser von den jeweiligen Vereinen eine entsprechende Nutzungsgebühr. Für den abgehaltenen Kinder- und Jugendsport in landkreiseigenen Sportstätten wurde bisher den örtlichen Vereinen von der Stadt Rothenburg o.d.T. ein Zuschuss gewährt. An Kosten sind angefallen:",
+          "Verein Gesamtkosten davon für Kinder- und Jugendsport",
+          "TSV 2000 Rothenburg e.V. 30.788,70 € 16.774,70 € Franken Knights e.V. 0,00 € 0,00 €",
+          "Es wird vorgeschlagen, die bisherige Regelung wieder anzuwenden und den o. g. Vereinen den Kostenanteil für den Kinder- und Jugendsport als Zuschuss zu gewähren. Da von den Franken Knights derzeit keine Landkreishalle belegt ist, fällt hier kein Zuschuss an."
+        ],
+        "costs": [
+          "Im Haushalt 2018 sind bei der Haushaltsstelle 0.5500.7093 Zuschüsse an Sportvereine i. H. v. insgesamt 44.184,00 € eingeplant. Die hierin vorgesehenen Mittel für den Kinder- und Jugendsport in den Sporthallen des Landkreises Ansbach sind ausreichend."
+        ],
+        "decision": [
+          "Für den Kinder- und Jugendsport in landkreiseigenen Sportstätten werden von der Stadt Rothenburg o.d.T. im Jahr 2018 als Zuschuss gewährt:",
+          "TSV 2000 Rothenburg o.d.T. e.V. 16.774,70 €"
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "5",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

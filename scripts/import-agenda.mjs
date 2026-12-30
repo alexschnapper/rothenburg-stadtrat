@@ -145,7 +145,11 @@ export function toParagraphs(rawLines) {
     blocks.flatMap((block) =>
       isTable(block.join(" ")) ? [REMOVED_TABLE] : block
     )
-  ).map((text) => text.replace(/^- /, "– "));
+  )
+    .map((text) =>
+      // Trennlinien unter Tabellen hängen sonst am Absatz davor.
+      text.replace(/^- /, "– ").replace(/(\S) _{10,}/g, "$1")
+    );
 }
 
 // Drei Zahlen oder Währungen hintereinander stammen aus Spalten.
@@ -228,10 +232,12 @@ function parseItems(lines) {
   const items = [];
 
   for (const line of lines.slice(start + 1)) {
-    // Bei "1.1.1.Umwandlung" fehlt manchmal der Abstand.
+    // Bei "1.1.1.Umwandlung" fehlt manchmal der Abstand. Bei "11.10Umbau"
+    // rutscht der Punkt an den Anfang der nächsten Zeile.
     const match = line.text.match(
-      /^(?:(\d+)\.\s+|(\d+(?:\.\d+)+)\.\s*)(\S.*)$/
+      /^(?:(\d+)\.\s+|(\d+(?:\.\d+)+)(?:\.\s*|(?=\p{Lu})))(\S.*)$/u
     );
+    const isShifted = /^\. \S/.test(line.text);
     // Eingerückt gehört "1." oder ein Datum zum Titel davor, außer es ist
     // ein Unterpunkt wie "1.1" nach "1".
     const isIndented = items.length > 0 && line.x > items[0].x + 10;
@@ -248,9 +254,12 @@ function parseItems(lines) {
         reference,
         isBroken: line.isBroken
       });
-    } else if (items.length > 0 && line.x > items.at(-1).x + 10) {
+    } else if (
+      items.length > 0 &&
+      (isShifted || line.x > items.at(-1).x + 10)
+    ) {
       const item = items.at(-1);
-      let { text } = line;
+      let text = line.text.replace(/^\. /, "");
 
       // "VL-119/2011 1." und "Ergänzung" stehen in der rechten Spalte
       // untereinander.
@@ -353,7 +362,10 @@ function parseProposal(lines, agendaItems) {
 
   const titleStart = findTitleStart(
     lines,
-    agendaItems.find((item) => item.reference === reference)?.title
+    (
+      agendaItems.find((item) => item.reference === reference) ??
+      agendaItems.find((item) => item.number === number)
+    )?.title
   );
 
   return {
@@ -402,7 +414,11 @@ export function parseAgenda(pages, sourceUrl, pastMeetings = []) {
     );
   });
 
-  const committee = committeeOf(fieldValue(cover, "Gremium:") ?? "");
+  // Nennt die erste Zeile nur eine Ortsbesichtigung, steht das Gremium in der
+  // Zeile "b) Sitzung des …".
+  const committee =
+    committeeOf(fieldValue(cover, "Gremium:") ?? "") ??
+    committeeOf(fieldValue(cover, "b) ") ?? "");
   const date = germanDate(fieldValue(cover, "Sitzungsdatum:"));
   // Vor der Sitzung kann eine Ortsbesichtigung mit eigener Uhrzeit stehen.
   const time = (
@@ -438,12 +454,23 @@ export function parseAgenda(pages, sourceUrl, pastMeetings = []) {
     );
     // Manche Tagesordnung wurde nach dem Export der Vorlagen umnummeriert.
     // Dann zählt die Vorlagennummer, sofern sie nur einmal vorkommt.
+    // Manche Tagesordnung nennt "VL-13/2017", obwohl dem Paket schon
+    // "VL-13/2017 1. Ergänzung" oder unter demselben Titel eine ganz andere
+    // Vorlagennummer beiliegt.
     const match =
       candidates.find(({ number }) => number === item.number) ??
-      (candidates.length === 1 ? candidates[0] : undefined);
+      (candidates.length === 1 ? candidates[0] : undefined) ??
+      proposals.find(
+        ({ number, reference, title }) =>
+          item.reference &&
+          number === item.number &&
+          (reference.startsWith(`${item.reference} `) ||
+            withoutSpaces(title) === withoutSpaces(item.title))
+      );
 
     return {
       ...item,
+      reference: match?.reference ?? item.reference,
       title: match?.title || item.title,
       proposal: match?.proposal ?? null
     };

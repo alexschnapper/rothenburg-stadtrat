@@ -1,0 +1,71 @@
+{
+  "meeting": {
+    "committee": "finanz",
+    "date": "2017-12-07",
+    "time": "18:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2017-11-30",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 21.09.17.",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "BayKiBiG; Fortführungsanträge der Arbeiterwohlfahrt Bezirksverband Ober- und Mittelfranken und des Kath. Pfarramts St. Johannis auf Erhöhung des Gewichtungsfaktors für die integrative Einrichtung im Kinderhort Topplerweg 15a und Kindergarten an der Erlbacher Straße ab 01.01.2018",
+      "reference": "VL-200/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Mit Schreiben vom 12.10. und 09.10.2017 stellen die Arbeiterwohlfahrt, Bezirksverband Ober- und Mittelfranken e.V., und das Kath. Pfarramt St. Johannis als Träger des Kinderhortes bzw. des Kindergartens an der Erlbacherstraße , Anträge auf Verlängerung für den Bewilligungszeitraum bis 31.12.2018. Die Voraussetzungen für die Erfüllung einer integrativen Einrichtung sind in beiden Einrichtungen nach wie vor gegeben.",
+          "Nachdem die formalen Voraussetzungen für die Gewährung weiterhin vorliegen und auch weiterhin ein Bedarf an der Integration behinderter oder von Behinderung bedrohter Kinder gegeben ist, schlägt die Verwaltung vor, den erhöhten Gewichtungsfaktor bis zum 31.12.2018 zu gewähren."
+        ],
+        "costs": [
+          "Von den derzeit betreuten 16 Kindern in den integrativen Einrichtungen (Stand 10/2017) sind 12 Kinder aus Rothenburg. Der Anteil am Kostenaufwand für die zusätzliche Betreuungskraft beträgt für die Stadt ca. 26.000 €. Der Kostenanteil kann sich bei Änderung der Anzahl der betreuten Kinder erhöhen oder vermindern. Im Abrechnungszeitraum 2016 betrug der Kostenanteil für 16 Kinder aus Rothenburg rd. 27.900 €."
+        ],
+        "decision": [
+          "Der Ferienausschuss beschließt, der Arbeiterwohlfahrt, Bezirksverband Ober- und Mittelfranken e.V., Nürnberg, sowie der Kath. Kirchengemeinde St. Johannis zur Betreuung behinderter oder von Behinderung bedrohter Kinder mit Wohnsitz in Rothenburg o.d.T. in den integrativen Einrichtungen im Kinderhort in Rothenburg o.d.T., Topplerweg 15a, bzw. im Kindergarten an der Erlbacher Straße, zur Deckung des erhöhten Personalaufwandes gem. der Empfehlung des Bayer. Sozialministeriums und der Kommunalen Spitzenverbände den Gewichtungsfaktor 4,5 + X weiterhin bis zum 31.12.2018 zu gewähren."
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "title": "Gewährung von Zuschüssen an Sportvereine für den Kinder- und Jugendsport in landkreiseigenen Sportstätten im Jahr 2017",
+      "reference": "VL-354/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Schul- und Sportverwaltung",
+        "background": [
+          "Für die Nutzung der Sporthallen des Landreises Ansbach verlangt dieser von den jeweiligen Vereinen eine entsprechende Nutzungsgebühr. Für den abgehaltenen Kinder- und Jugendsport in landkreiseigenen Sportstätten wurde bisher den örtlichen Vereinen von der Stadt Rothenburg o.d.T. ein Zuschuss gewährt. An Kosten sind angefallen:",
+          "Verein Gesamtkosten davon für Kinder- und Jugendsport",
+          "TSV 2000 Rothenburg e.V. 36.825,00 € 17.212,50 € Franken Knights e.V. 480,00 € 480,00 €",
+          "Es wird vorgeschlagen, die bisherige Regelung wieder anzuwenden und den o. g. Vereinen den Kostenanteil für den Kinder- und Jugendsport als Zuschuss zu gewähren."
+        ],
+        "costs": [
+          "Im Haushalt 2017 sind bei der Haushaltsstelle 0.5500.7093 Zuschüsse an Sportvereine i. H. v. insgesamt 44.184,00 € eingeplant. Die hierin vorgesehenen Mittel für den Kinder- und Jugendsport in den Sporthallen des Landkreises Ansbach sind ausreichend."
+        ],
+        "decision": [
+          "Für den Kinder- und Jugendsport in landkreiseigenen Sportstätten werden von der Stadt Rothenburg o.d.T. im Jahr 2017 als Zuschuss gewährt:",
+          "TSV 2000 Rothenburg o.d.T. e.V. 17.212,50 € Franken Knights e.V. 480,00 €"
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "5",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

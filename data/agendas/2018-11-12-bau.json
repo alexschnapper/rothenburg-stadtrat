@@ -1,0 +1,176 @@
+{
+  "meeting": {
+    "committee": "bau",
+    "date": "2018-11-12",
+    "time": "18:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2018-11-06",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 20.09.2018",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 08.10.2018",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "3",
+      "title": "Bauausschuss mit Baubeirat",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "3.1",
+      "title": "Burggasse - Zwischenbericht über Erkenntnisse aus den archäologischen Grabungen in der Baustelle",
+      "reference": "MI-84/2018",
+      "proposal": {
+        "kind": "Mitteilungsvorlage",
+        "department": "Hochbau Technik",
+        "background": [
+          "Frau Wilhelm-Kazmann vom beauftragten Büro für Ausgrabungen und Dokumentationen Heyse GmbH & Co. KG, Schwarzach, berichtet in der Sitzung über Grabungsergebnisse in der Burggasse."
+        ],
+        "costs": [],
+        "decision": []
+      }
+    },
+    {
+      "number": "3.2",
+      "title": "Rödergasse 12, Erweiterung der bestehenden Schank- und Speisewirtschaft",
+      "reference": "VL-273/2018",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Vorhaben:",
+          "Im EG des Anwesens Rödergasse 12 soll die bestehende Schank- und Speisewirtschaft um 15,95 m² vergrößert werden. Zusätzlich wird im rückwärtigen Bereich eine Küche mit der entsprechenden Lüftungstechnik eingebaut.",
+          "Bauplanungsrecht:",
+          "Die vorgesehene Nutzungserweiterung ist in dem Mischgebiet im EG nach den Festsetzungen des Bebauungsplans Nr. XII B - Äußere Altstadt – ausnahmsweise zulässig.",
+          "Bauordnungsrecht:",
+          "Aufgrund der geringen Sitzplatzanzahl kann das Vorhaben im vereinfachten Baugenehmigungsverfahren geprüft werden. Die Stellungnahmen der Fachstellen werden eingeholt. Notwendige zusätzliche Stellplätze werden abgelöst."
+        ],
+        "costs": [],
+        "decision": [
+          "Das gemeindliche Einvernehmen zur Erweiterung der bestehenden Schank- und Speisewirtschaft wird erteilt."
+        ]
+      }
+    },
+    {
+      "number": "3.3",
+      "title": "Nachqualifizierung der Denkmalliste, Bekanntgabe der Ergebnisse",
+      "reference": "VL-277/2018",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Ende Februar 2018 hat durch das Bayer. Landesamt für Denkmalpflege eine Besichtigung der in der Anlage aufgeführten Objekte stattgefunden.",
+          "Im Ergebnis ist festzuhalten, dass für das Anwesen auf Seite 1 der Listeneintrag präzisiert wurde.",
+          "Auf Seite 2 – 8 sind die Gebäude / Objekte aufgeführt, welche neu in die Denkmalliste aufgenommen werden. Hierzu liegt auch das Einverständnis des Stadtheimatpflegers und des Stadtbauamtes vor.",
+          "Auf den Seiten 9 – 12 sind zwei Gebäude dargestellt, welche nach Ansicht des Bayer. Landesamtes für Denkmalpflege nicht in die Liste aufgenommen werden sollen.",
+          "Nach Ansicht des Stadtheimatpflegers sowie des Stadtbauamtes sollten die beiden Anwesen aber als Einzelbaudenkmäler nachgetragen werden. Die Begründungen hierzu sind auf Seite 10 bzw. Seite 12 dargestellt.",
+          "Die Gebäude auf den Seiten 13 – 18 werden nicht nachgetragen und hiermit besteht seitens des Stadtheimatpflegers und des Stadtbauamtes auch Einverständnis.",
+          "Ab der Seite 19 sind historische Grenzsteine aufgelistet, welche so allesamt in die Denkmalliste aufgenommen werden sollen."
+        ],
+        "costs": [],
+        "decision": [
+          "Das Ergebnis der Nachqualifikation wird zur Kenntnis genommen und zur weiteren Beratung in die Fraktionen verwiesen.",
+          "Die abschließende Behandlung erfolgt in der Stadtratssitzung am 31.01.2019."
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Bauausschuss mit Umweltbeirat",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "4.1",
+      "title": "Pflegemaßnahmen und Entbuschung rund um den Burggarten",
+      "reference": "MI-86/2018",
+      "proposal": {
+        "kind": "Mitteilungsvorlage",
+        "department": "Hochbau Technik",
+        "background": [
+          "In den kommenden zwei Jahren sollen Pflegemaßnahmen rund um den Burggarten durchgeführt werden, wie in beiliegendem Plan dargestellt.",
+          "Herr Federschmidt, Naturschutzfachreferent beim Landratsamt Ansbach teilte mit, dass der Umsetzung der Maßnahmen, welche vor Ort bereits mit ihm abgestimmt wurden, aus naturschutzfachlicher und –rechtlicher Sicht nichts entgegensteht.",
+          "Mit Herrn Horbaschek vom B.U.N.D. und den Herren Kühnle und Scholl von der Gebietsbetreuerstelle des Landschaftspflegeverbandes wurde ebenfalls bereits Kontakt aufgenommen. Herr Horbaschek war mit der Maßnahme einverstanden, muss jedoch noch die restlichen Mitglieder informieren."
+        ],
+        "costs": [],
+        "decision": []
+      }
+    },
+    {
+      "number": "5",
+      "title": "Bauausschuss",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "5.1",
+      "title": "Südosttangente - Kreisverkehr Ansbacher Straße",
+      "reference": "VL-283/2018",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Technik",
+        "background": [
+          "Für die Gestaltung der Fläche innerhalb der Fahrbahn des Kreisverkehrs Ansbacher Straße wird folgende Anordnung der Bepflanzung etc. (siehe Anlage) vorgeschlagen:",
+          "– Einbau des Rothenburger Stadtwappens mit farbigen Steinen (aus Richtung Autobahn),",
+          "– Anpflanzung verschiedener Weinrebsorten in mäandernder Form, angelehnt an die Tauber,",
+          "– Ansaat von Wildblumenmischungen um die Weinreben und das Stadtwappen,",
+          "– stilisiertes „R“ mit Muschelkalkblocksteinen eingefasst, Fläche mit Rasen oder Muschelkalksteinen angelegt."
+        ],
+        "costs": [
+          "Mittel stehen im Rahmen der Gesamtmaßnahme zur Verfügung."
+        ],
+        "decision": [
+          "Der vorgeschlagenen Gestaltung des Kreisverkehrs gemäß beigefügtem Plan wird zugestimmt."
+        ]
+      }
+    },
+    {
+      "number": "5.2",
+      "title": "Spendensteine Stadtmauer",
+      "reference": "MI-69/2018",
+      "proposal": {
+        "kind": "Mitteilungsvorlage",
+        "department": "Hochbau Technik",
+        "background": [
+          "Anfang der 50er Jahre haben sich verschiedene Honoratioren der Stadt zusammengefunden um Geld für den Wiederaufbau der zerstörten Altstadt zu sammeln.",
+          "Den Vorsitz führte der damalige Verkehrsdirektor Strebe. Den Arbeitskreis an sich gibt es in dieser Form nicht mehr. Die Kämmerer der Stadt haben praktisch den Vorsitz „geerbt“.",
+          "Die Einnahmen werden nicht über den Haushalt der Stadt abgewickelt, sondern über ein Verwahrkonto. Einmal jährlich legt der Kämmerer Rechenschaft gegenüber dem Oberbürgermeister und dem Rechnungsprüfungsamt ab. Seit Jahrzehnten wird die Spendenaktion schon nicht mehr aktiv beworben. Dies möchte Herr Dr. Christöphler jetzt aber ändern und arbeitet an einem Konzept zur Vermarktung.",
+          "Die Spendeneinnahmen in den letzten Jahren betrugen",
+          "2015 14.314 € (11 Spender)",
+          "2016 19.015 € (12 Spender)",
+          "2017 21.264 € (17 Spender) bis August 2018 21.370 € (15 Spender).",
+          "Der Arbeitskreis hat die Stadt wie folgt unterstützt:",
+          "2015 20.000 €",
+          "2016 20.000 €",
+          "2017 15.000 €",
+          "2018 30.000 €.",
+          "Die Beträge wurden für den Erhalt der historischen Altstadt verwendet. Je nach den durchgeführten Maßnahmen unter Denkmalpflege, historische Bauten (0.3650.etc.) für den Unterhalt von Gebäuden (Mauern und Türmen). Aber auch für Brunnensanierungen, wie z.B. den Plönleinbrunnen."
+        ],
+        "costs": [],
+        "decision": []
+      }
+    },
+    {
+      "number": "6",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "7",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

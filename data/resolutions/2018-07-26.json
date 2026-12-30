@@ -1,0 +1,52 @@
+{
+  "1": [
+    {
+      "text": [
+        "Die Niederschrift der Sitzung des öffentlichen Teils vom 28.06.2018 wird genehmigt."
+      ],
+      "result": [
+        "Einstimmig"
+      ]
+    }
+  ],
+  "4": [
+    {
+      "text": [
+        "Der Stadtrat beschließt die Aufstellung des Bebauungsplanes XXX „Am Himmelweiher“ gemäß der Sachverhaltsdarstellung und des beiliegenden Lageplans. Der Aufstellungsbeschluss ist gemäß § 2 Abs. 1 BauGB öffentlich bekannt zu machen."
+      ],
+      "result": [
+        "Einstimmig"
+      ]
+    }
+  ],
+  "6": [
+    {
+      "text": [
+        "Der Stadtrat beschließt, das Reichsstadtmuseum im Jahr 2019 in RothenburgMuseum umzubenennen."
+      ],
+      "result": [
+        "18 Ja-Stimmen, 3 Gegenstimmen"
+      ]
+    }
+  ],
+  "9": [
+    {
+      "text": [
+        "Der Stadtrat beschließt, die Mehrweckhalle in „Haneda-Halle“ umzubenennen."
+      ],
+      "result": [
+        "5 Ja-Stimmen, 16 Gegenstimmen"
+      ]
+    }
+  ],
+  "8.3": [
+    {
+      "text": [
+        "Der Auftrag für Baumeisterarbeiten an der Müllumladestation, An der Gothsteige 10, Rothenburg ob der Tauber wird der Fa. Sindel Hochbau GmbH, Dombühl erteilt. Auftragsgrundlage ist das Angebot vom 21.06.2018. Die Auftragssumme beträgt brutto 245.436,07 €."
+      ],
+      "result": [
+        "Einstimmig"
+      ]
+    }
+  ]
+}

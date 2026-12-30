@@ -1,0 +1,452 @@
+{
+  "meeting": {
+    "committee": "council",
+    "date": "2017-10-26",
+    "time": "18:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2017-10-20",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 28.09.2017",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Aufwendungs- und Kostenersatz für Feuerwehreinsätze; Änderung der Satzung über Aufwendungs- und Kostenersatz für Einsätze und andere Leistungen der freiwilligen Feuerwehr Rothenburg ob der Tauber mit dem dazugehörigen Verzeichnis der Pauschalsätze",
+      "reference": "VL-306/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Straßenverkehrsamt / Verkehrsüberwachung",
+        "background": [
+          "Die Finanzierung der Feuerwehr obliegt der Gemeinde als Pflichtaufgabe im eigenen Wirkungskreis, wobei der Freistaat Bayern insbesondere zur Anschaffung von Geräten und zum Bau von Feuerwehrgerätehäusern Zuschüsse gewährt.",
+          "Als weitere Einnahmequelle hat der bayerische Gesetzgeber mit dem Art. 28 Bayerisches Feuerwehrgesetz für die Kommunen die Möglichkeit geschaffen, für bestimmte Feuerwehreinsätze (z.B. Hilfe bei Autounfällen, Beseitigung von Ölspuren, Absicherung von Unfallstellen, Abtragen von verseuchtem Erdreich, Falschalarmierungen, usw.) einen Kostenersatz zu verlangen. Zur Abrechnungsvereinfachung wurde den Gemeinden gestattet, per Satzung Pauschalsätze festzulegen. Die Stadt Rothenburg ob der Tauber hat von dieser Möglichkeit durch die Satzung über Aufwendungs- und Kostenersatz und andere Leistungen der freiwilligen Feuerwehr Rothenburg ob der Tauber Gebrauch gemacht.",
+          "Mit einer Änderung des Bayerischen Feuerwehrgesetzes wurden die Kostenerstattungstatbestände für Leistungen der gemeindlichen Feuerwehren erweitert und zugleich das Verfahren der Kostenkalkulation vereinfacht. Auf der Grundlage dieses Änderungsgesetzes haben der Bayerische Städtetag, der Bayerische Gemeindetag, der Landesfeuerwehrverband Bayern e.V. und der Bayerische Kommunale Prüfungsverband in einem Arbeitskreis Pauschalsätze erarbeitet, um den Gemeinden damit einen Orientierungsrahmen für die Berechnungen und Festsetzungen von Pauschalsätzen an die Hand zu geben.",
+          "Grundlage für die Berechnungen der Strecken- und Ausrückestundenkosten sind die Anschaffungskosten des jeweiligen Fahrzeuges abzüglich gewährter Zuschüsse, die Nutzungsdauer und die Betriebskosten.",
+          "Durch die örtliche Rechnungsprüfung 2012 – Sonderprüfung Einnahmen Freiwillige Feuerwehr Rothenburg ob der Tauber, wurde die oben genannte Satzung von 2005 überprüft. Die Prüfung ergab, dass die dort aufgeführten Kostenersätze kontrolliert und ggf. neu kalkuliert werden sollten. Da dies im Jahr 2014 das letzte Mal durchgeführt wurde, wurden diese Kostenersätze durch das Ordnungsamt neu berechnet.",
+          "Für die Neukalkulation wurden die Jahre 2014 – 2016 in Betracht gezogen."
+        ],
+        "costs": [
+          "Mehrausgaben für die Stadt entstehen nicht."
+        ],
+        "decision": [
+          "Der Stadtrat beschließt die Satzung über Aufwendungs- und Kostenersatz für Einsätze und andere Leistungen der freiwilligen Feuerwehr Rothenburg ob der Tauber mit dem dazugehörigen Verzeichnis der Pauschalsätze (siehe Anlage)"
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "title": "Benutzungsordnung für das Einbringen von Fäkalschlamm in die Kläranlage",
+      "reference": "VL-316/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Die Entsorgung des Abwassers aus Hauskläranlagen sowie die Reinigung von Reststoffen aus Chemietoiletten erfolgte bisher auf Grund einer Verwaltungsanweisung aus den 70er Jahren. Im Hinblick auf die Neuregelung der Steuerpflicht für die öffentliche Hand wird vorgeschlagen, hierfür eine rechtliche Grundlage zu schaffen in der u.a. eine Bestimmung enthalten ist für eine mögliche Umsatzsteuerpflicht der erhobenen Entgelte."
+        ],
+        "costs": [
+          "Geringe Mehreinnahmen, da für die Anlieferung aus Chemietoiletten wegen des höheren Reinigungsaufwandes ein eigener Gebührentatbestand getroffen wurde."
+        ],
+        "decision": [
+          "Der beigefügten Benutzungsordnung für die Kläranlage der Stadt Rothenburg ob der Tauber zur Direktannahme von Fäkalschlamm wird zugestimmt."
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Beteiligungsbericht der Stadt Rothenburg o.d.T. für 2017",
+      "reference": "MI-62/2017",
+      "proposal": {
+        "kind": "Mitteilungsvorlage",
+        "department": "OB/RD Vorzimmer OB und RD",
+        "background": [
+          "Gem. Art. 94 Abs. 3 GO hat die Stadt jährlich einen Bericht über die Beteiligungen an Unternehmen in einer Rechtsform des Privatrechts zu erstellen, an denen sie mit mindestens 5 v.H. der Gesellschaftsanteile beteiligt ist.",
+          "Erfasst von der Verpflichtung einen Beteiligungsrecht zu erstellen sind dabei unmittelbare und mittelbare Beteiligungen im vorgenannten Umfang.",
+          "Die Stadt Rothenburg war bis Ende 2016 an 2 Gesellschaften mit beschränkter Haftung mit mehr als 5 v.H. unmittelbar und an 2 weiteren Gesellschaften mittelbar beteiligt.",
+          "Bei der HSW Windpark Groß Niendorf GmbH & Co. KG verfügt die Stadt über eine mittelbare Beteiligung. Die Stadtwerke Rothenburg o.d.T. GmbH sind an der Gesellschaft zu 9,987 % beteiligt.",
+          "Bei der HSW Solarparks Taubertal GmbH verfügt die Stadt über eine mittelbare Beteiligung. Die Stadtwerke Rothenburg o.d.T. GmbH sind an der Gesellschaft zu 10,7 % beteiligt.",
+          "Zudem sind die Stadtwerke Rothenburg o.d.T. GmbH seit 20.07.2017 zu 100 % an der SWR Energie . Service . Bau GmbH beteiligt.",
+          "Die KSV –die regionale Klärschlammverwertungsgesellschaft mbH, an der die Stadt mit 10 v.H. (= 200.000 €) der Einlagesumme beteiligt war, ist insolvent und wurde Anfang 2013 von einem Investor übernommen.",
+          "Die Stadtwerke Rothenburg o.d.T. GmbH ist eine einhundertprozentige Tochtergesellschaft der Stadt Rothenburg.",
+          "Auf den beiliegenden Beteiligungsbericht wird verwiesen."
+        ],
+        "costs": [
+          "Entfällt."
+        ],
+        "decision": []
+      }
+    },
+    {
+      "number": "5",
+      "title": "Feststellung und Entlastung der Jahresrechnung 2015",
+      "reference": "VL-247/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Rechnungsprüfungsamt",
+        "background": [
+          "Der vom Rechnungsprüfungsamt ausgefertigte Schlussbericht über die örtliche Prüfung der Jahresrechnung 2015 der Stadt, der Hospitalstiftung zum Heiligen Geist, der Allgemeinen Unterrichtsstiftung, der Allgemeinen Wohlfahrtstiftung und der Dorndorff- und von Winterbach Stiftung wurden vom Rechnungsprüfungsausschuss in der Sitzung vom 24.10.2017 umfassend behandelt.",
+          "Das örtliche Prüfungsverfahren für das Jahr 2015 kann damit als durchgeführt betrachtet werden.",
+          "Der Rechnungsprüfungsausschuss hat in seiner Sitzung vom 24.10.2017 dem Stadtrat vorgeschlagen folgenden Beschluss zu fassen:",
+          "„Die Jahresrechnungen der Stadt, der Hospitalstiftung zum Heiligen Geist, der Allgemeinen Unterrichtsstiftung, der Allgemeinen Wohlfahrtsstiftung und der Dorndorff- und von Winterbach-Stiftung für das Jahr 2015 wurden vom Rechnungsprüfungsamt und dem Rechnungsprüfungsausschuss nach Maßgabe des Art. 103 GO geprüft.",
+          "Soweit Beanstandungen zu treffen waren, werden die Dienststellen zur Abwicklung bzw. zur künftigen Beachtung aufgefordert.",
+          "Hindernisse für die Feststellung der Jahresrechnung und Entlastung des Oberbürgermeisters liegen nicht vor.",
+          "Der Rechnungsprüfungsausschuss empfiehlt deshalb dem Stadtrat, die Ergebnisse der Jahresrechnung 2015 der Stadt Rothenburg ob der Tauber und der von ihr verwalteten Stiftungen nach Art. 102 Abs. 3 GO festzustellen und dem Oberbürgermeister die Entlastung zu erteilen.",
+          "Feststellungs- und Entlastungsbeschlüsse bis einschließlich der Jahresrechnung 2014 liegen vor.“",
+          "Der Empfehlungsbeschluss des Rechnungsprüfungsausschusses ist daher im Stadtrat zu behandeln."
+        ],
+        "costs": [
+          "siehe Schlussbericht über die örtliche Prüfung der Jahresrechnung 2015 der Stadt Rothenburg ob der Tauber und der von ihr verwalteten Stiftungen vom 08.09.2017"
+        ],
+        "decision": [
+          "Die Jahresrechnung 2015 der Stadt, der Hospitalstiftung zum Heiligen Geist, der Allgemeinen Unterrichtsstiftung, der Allgemeinen Wohlfahrtsstiftung und der Dorndorff- und von Winterbach Stiftung werden mit den in den Haushaltsrechnungen ausgewiesenen und mit dem im Schlussbericht des Rechnungsprüfungsamtes vom 08.09.2017 bestätigten Ergebnissen nach Art. 102 Abs. 3 GO festgestellt.",
+          "Dem Oberbürgermeister wird bezüglich der Jahresrechnungen 2015 die Entlastung erteilt."
+        ]
+      }
+    },
+    {
+      "number": "6",
+      "title": "Errichtung von Urnengrabfeldern im städtischen Friedhof",
+      "reference": "VL-314/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Im städtischen Friedhof existieren Grabstätten mit historischen Grabsteinen, die sich im Unterhalt der Stadt befinden. Um diese Grabstätten wieder einer Nutzung zuzuführen, wurde bei einer Ortsbesichtigung des Stadtrats am 22. Juni 2017 die Errichtung von Urnengrabfeldern vorgestellt.",
+          "Hierdurch könnte beispielsweise ein bisheriges Fünffachgrab in 18 Urnengräber mit 36 möglichen Urnenbeisetzungen umgewandelt werden.",
+          "Da aktuell Interesse an einer Beisetzung in einem Urnengrabfeld im Alten Friedhof besteht, ist ein Grundsatzbeschluss zu fassen. Der Interessent wäre nach eigener Aussage bereit, die Errichtung des Urnengrabfeldes mit einer Spende finanziell zu unterstützen.",
+          "Aufgrund der neuen Grabstättenart sind sowohl Änderungen in der Friedhofssatzung als auch in der Friedhofsgebührensatzung notwendig. Die Satzungen werden vss. in der Stadtratssitzung im November zur Beschlussfassung vorgelegt."
+        ],
+        "costs": [
+          "Errichtung eines Urnengrabfeldes, Kosten in Höhe von ca. 18.000 EUR, davon kassenwirksam im Jahr 2017 ca. 10.000 EUR."
+        ],
+        "decision": [
+          "Die Errichtung von Urnengrabfeldern im städtischen Friedhof wird genehmigt.",
+          "Die außerplanmäßige Ausgabe im Haushaltsjahr 2017 in Höhe von ca. 10.000 EUR wird durch Mehreinnahmen bei Spenden gedeckt."
+        ]
+      }
+    },
+    {
+      "number": "7",
+      "title": "Bebauung Flst.Nr. 2306/3 (Erlbacher Straße, neben ehem. Aldi) Architektenleistungen",
+      "reference": "VL-275/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Technik",
+        "background": [
+          "1. Verfahren:",
+          "Für die Architektenleistungen wurden auf der Grundlage der Honorarordnung für Architekten und Ingenieure (HOAI) Angebote eingeholt.",
+          "2. Anzahl der Bieter:",
+          "Von den vom Stadtbauamt zur Angebotsabgabe aufgeforderten Architektur- und Ingenieurbüros gaben vier Büros Angebote ab.",
+          "3. Vergabevorschlag:",
+          "Nach Wertung und Prüfung der Angebote durch das Stadtbauamt wird vorgeschlagen, den Auftrag an das Büro Jechnerer Architekten + Stadtplaner, Herrieden, zu erteilen. Auftragsgrundlage ist das Angebot von 23.08.2017; die zu erwartende Honorarsumme beträgt ca. EUR 163.366,89 (alle Leistungsphasen)."
+        ],
+        "costs": [
+          "Bei HhSt. 1.6203.9510 – Entwicklung neue Wohnbauflächen - sind noch Mittel in Höhe von EUR 6.600,-- vorhanden. Für die Leistungsphasen 1 bis 3 (EUR 39.208,06) wären überplanmäßig noch ca. EUR 32.608,06 bereitzustellen. Deckung kann über HhSt. 1.6316.9511 - Sanierung Gehwege und Stützmauern Riviera/Weinsteige (wird heuer nicht mehr ausgeführt) - erfolgen.",
+          "Die restlichen Mittel sind in den Haushalt 2018 einzuplanen."
+        ],
+        "decision": [
+          "Der Auftrag über die Architektenleistungen für die Bebauung des Flurstückes Nr. 2306/3, Rothenburg ob der Tauber, wird an das Büro Jechnerer Architekten + Stadtplaner, Herrieden, erteilt. Auftragsgrundlage ist das Angebot vom 23.08.2017. Einzelheiten sind in einem Architektenvertrag zu regeln.",
+          "Die 2017 benötigten überplanmäßigen Haushaltsmittel in Höhe von ca. EUR 32.608,06 sind bereitzustellen. Mit der vorgeschlagenen Deckung durch Einsparung bei HhSt. 1.6316.9511 besteht Einverständnis.",
+          "Die restlichen Mittel sind in den Haushalt 2018 einzuplanen."
+        ]
+      }
+    },
+    {
+      "number": "8",
+      "title": "Fairtrade-Stadt",
+      "reference": "VL-318/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "OB/RD Vorzimmer OB und RD",
+        "background": [
+          "Mit Schreiben vom 14. August 2017 beantragt das Energiewendebündnis Rothenburg, dass die Stadt Rothenburg ob der Tauber ihr grundsätzliches Interesse bekundet, den Titel „Fairtrade-Stadt“ anzustreben und die entsprechenden Schritte in die Wege zu leiten (siehe Anlage).",
+          "Die Stadtverwaltung unterstützt diesen Antrag. Sollte dem Beschlussvorschlag zugestimmt werden, ist als nächster Schritt die Bildung der Steuerungsgruppe vorgesehen."
+        ],
+        "costs": [
+          "Evtl. geringe Mehrkosten durch den Ausschank fairgehandelter Produkte."
+        ],
+        "decision": [
+          "Dem Antrag des Energiewendebündnis Rothenburg o. d. T. vom 14. August 2017 wird zugestimmt."
+        ]
+      }
+    },
+    {
+      "number": "9",
+      "title": "Beitritt zur weltweiten Kampagne \"Städte für das Leben - Städte gegen die Todesstrafe“",
+      "reference": "VL-325/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "OB/RD Vorzimmer OB und RD",
+        "background": [
+          "Mit dem als Anlage beigefügten Schreiben beantragt die Gemeinschaft Sant'Egidio den Beitritt der Stadt Rothenburg ob der Tauber zur Kampagne \"Städte für das Leben - Städte gegen die Todesstrafe“.",
+          "Die Verwaltung schlägt vor, der Kampagne beizutreten. Die zu bestimmten Anlässen erbetene besondere Beleuchtung von Gebäuden oder besonderen Bauwerken kann zum Beispiel am Herterichbrunnen erfolgen.",
+          "Der Beitritt zur Kampagne ist mit keinen weiteren Kosten verbunden."
+        ],
+        "costs": [
+          "siehe oben"
+        ],
+        "decision": [
+          "Die Stadt Rothenburg ob der Tauber unterstützt die Kampagne „Städte für das Leben - Städte gegen die Todesstrafe“. Der 30. November wird zum städtischen „Tag für das Leben - Tag gegen die Todesstrafe“ bzw. „Cities for Life - Cities against the Death Penalty“ erklärt.",
+          "Die Stadtverwaltung bemüht sich im Rahmen der eigenen Kompetenzen und im Bereich der Eigenverantwortlichkeit Raum für Informationen und Sensibilisierung zu schaffen, um die Gründe für die Ablehnung der Todesstrafe darzulegen und über den Fortschritt der weltweiten Kampagne zu ihrer Abschaffung zu informieren"
+        ]
+      }
+    },
+    {
+      "number": "10",
+      "title": "Vergaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "10.1",
+      "title": "Sanierung verschiedener städt. Mietwohnungen, Rothenburg ob der Tauber - BA III - Sanitär- und Heizungsinstallationsarbeiten",
+      "reference": "VL-330/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "1. Verfahren:",
+          "Die Arbeiten wurden auf der Grundlage der Vergabe- und Vertragsordnung für Bauleistungen (VOB) beschränkt ausgeschrieben.",
+          "2. Anzahl der Bieter:",
+          "Von den vom Stadtbauamt zur Angebotsabgabe aufgeforderten Firmen beteiligten sich an der Submission fünf Bieter.",
+          "3. Vergabevorschlag Architekturbüro:",
+          "Das Büro Liebberger & Schwarz, Bad Windsheim, schlägt nach Prüfung und Wertung der eingereichten Angebote vor, der Fa. GSH Heizungsbau GmbH, Ansbach, den Auftrag auf der Grundlage des Angebotes vom 17.10.2017 zu erteilen.",
+          "4. Vergabevorschlag Stadtbauamt:",
+          "Nach Prüfung aller Kriterien schließt sich das Stadtbauamt dem Vergabevorschlag des Architekturbüros an."
+        ],
+        "costs": [
+          "Mittel stehen im Rahmen der Gesamtbaumaßnahme zur Verfügung.",
+          "Kostenschätzung: EUR 88.774,00; Auftragssumme: EUR 132.593,17; Mehrkosten:",
+          "EUR 43.819,17.",
+          "Die Mehrkosten begründen sich neben der guten Auftragslage der Firmen u.a. auf Mehraufwand für die Gasthermen (Brennwerttechnik) samt Verrohrung (zum Teil über Dach)."
+        ],
+        "decision": [
+          "Der Auftrag für die Sanitär- und Heizungsinstallationsarbeiten bei der Sanierung der städt. Mietwohnungen in Rothenburg ob der Tauber - BA III wird der Fa. GSH Heizungsbau GmbH, Ansbach, erteilt. Auftragsgrundlage ist das Angebot vom 17.10.2017; die Auftragssumme beträgt EUR 132.593,17."
+        ]
+      }
+    },
+    {
+      "number": "10.2",
+      "title": "Rathaus - Rathausturm, Marktplatz 1, Rothenburg ob der Tauber - Malerarbeiten",
+      "reference": "VL-331/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Wird als Tischvorlage aufgelegt!",
+          "1. Verfahren",
+          "Für die Arbeiten im Rathausturm, im Treppenturm an der Ostseite und Boden des 3. Obergeschosses wurden Angebote im Rahmen einer freihändigen Vergabe eingeholt.",
+          "2. Anzahl der Bieter:",
+          "Von den vom Stadtbauamt zur Angebotsabgabe aufgeforderten Firmen beteiligten sich Bieter.",
+          "3. Vergabevorschlag:",
+          "Das Stadtbauamt schlägt nach Wertung und Prüfung der eingereichten Angebote vor, der Fa. , den Auftrag auf der Grundlage des Angebotes vom zu erteilen."
+        ],
+        "costs": [
+          "Mittel stehen im Haushalt zur Verfügung.",
+          "Kostenschätzung: EUR 40.000,00; Auftragssumme: EUR ; Mehrkosten/Minderkosten: EUR ."
+        ],
+        "decision": [
+          "Der Auftrag für die Malerarbeiten im Rathaus, Marktplatz 1, Rothenburg ob der Tauber wird der Fa. , erteilt. Auftragsgrundlage ist das Angebot vom ; die Auftragssumme beträgt EUR ."
+        ]
+      }
+    },
+    {
+      "number": "10.3",
+      "title": "Hosp. Gebäude Spitalgasse 48, Rothenburg ob der Tauber; Umbau zum Schülerwohnheim – Schreinerarbeiten historische Innentüren, Nachtrag 2 (Massenmehrungen)",
+      "reference": "VL-326/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Technik",
+        "background": [
+          "Die Fa. Schreiner Lösch, Kist, erhielt am 04.10.2016 den Auftrag über o.g. Arbeiten mit einer Auftragssumme in Höhe von EUR 132.746,21 Der erste Nachtrag (u.a. Spritzschutzrückwände WC EG) von EUR 9.845,65 wurde bereits genehmigt (2 % Nachlass jeweils bereits berücksichtigt).",
+          "Die Fa. Lösch hat am 26.09.2017 in weiteres Nachtragsangebot über EUR 30.609,14 vorgelegt. Es beinhaltet vorwiegend Massenmehrungen wie die Sanierung des Tores zum Kellerabgang, Sanierung von Wandschränken, Kellerluken, Dichtungsleisten, Deckleisten für schiefe Türstöcke, Abnehmen alter Farbschichten etc..",
+          "Das Nachtragsangebot wurde vom beauftragten Architekturbüro fachlich und rechnerisch geprüft, die Preise sind angemessen.",
+          "Das Stadtbauamt schließt sich nach Prüfung aller Kriterien dem Vorschlag des Architekturbüros über die Genehmigung des Nachtrages an."
+        ],
+        "costs": [
+          "Mittel stehen im Rahmen der Gesamtbaumaßnahme zur Verfügung.",
+          "Die Mehrkosten sind in der aktuellen Kostenprognose bereits berücksichtigt. Die Gesamtkostenprognose ändert bzw. erhöht sich nicht."
+        ],
+        "decision": [
+          "Der Nachtrag 2 für Schreinerarbeiten hist. Innentüren beim Umbau des hosp. Gebäudes Spitalgasse 48 zum Schülerwohnheim wird genehmigt. Grundlage ist das Nachtragsangebot 2 vom 26.09.2017; die Auftragssumme beträgt EUR 30.609,14 (2 % Nachlass ohne Bedingung bereits berücksichtigt)."
+        ]
+      }
+    },
+    {
+      "number": "10.4",
+      "title": "Generalsanierung und Erweiterung der Luitpoldschule-Grundschule Rothenburg o.d.T., Topplerschulhaus, Topplerweg 15, Rothenburg ob der Tauber - Innenputzarbeiten Altbau – Überschreitung der Auftragssumme (Massenmehrungen)",
+      "reference": "VL-336/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Die Fa. Pevak, Nordenberg, erhielt am 20.01.2016 den Auftrag für die Innenputzarbeiten bei o.g. Baumaßnahme mit einer Auftragssumme von EUR 42.409,93. Nachträge (u.a. für Brandschutzputz der Decken über dem Erdgeschoss,",
+          "Spachteln von Innenwandflächen, Innendämmung von Gauben und Aufbringen von Innenputz anstelle Einleisten der neuen Fenster, für Schließen von Decken und Wänden nach brandschutztechnischer Ertüchtigung von Leitungsdurchführungen und Übernahme von Trockenbauarbeiten aus dem Gewerk Trockenbau sind bereits genehmigt in Höhe von EUR 38.302,61.",
+          "Die Gesamtauftragssumme beträgt somit EUR 80.712,54. Von der Fa. Pevak wurde die Schlussrechnung vorgelegt in Höhe von EUR 115.351,89. Überschreitung somit EUR 34.639,34.",
+          "Begründung:",
+          "Mit der vorliegenden Schlussrechnung wurde ein komplettes, alle Positionen umfassendes Aufmaß vorgelegt. Es handelt sich im Wesentlichen um folgende, deutliche Massenmehrungen:",
+          "Putzschichten abschlagen: + ca. EUR 3.000,- netto",
+          "In den Klassenzimmern waren viele lockere Putzstellen bzw. Reste von Ölfarbanstrichen, die entfernt werden mussten. 187 m² statt 60 m².",
+          "Sanier- und Dämmputz: + ca. EUR 4.000,- netto",
+          "In den erdberührenden Räumen (Kelleraußenwände im EG) mussten mehr Flächen mit Dämm- und Sanierputz verputzt werden, weil der vorhandene Putz locker/ schadhaft war.",
+          "Beiputz Kleinflächen, u.a.: + ca. EUR 5.000,- netto",
+          "Es waren viel mehr Kleinflächen mit Putz auszubessern als im Leistungsverzeichnis vorgesehen. 663 statt 60 Stück",
+          "Außerdem mussten alle Wandsockelzonen im Bereich der Sockelleisten ausgebessert werden.",
+          "Stundenlohnarbeiten: + ca. EUR 15.000,- netto",
+          "Wie bei einer Altbausanierung üblich, waren zahlreiche Ausbesserungs-, Anpass- und Kleinarbeiten erforderlich, die nicht anders abgerechnet werden können, sowie nachträgliche Arbeiten, die wegen des Bauablaufs nicht früher ausgeführt werden konnten. Im Leistungsverzeichnis hierfür vorgesehen waren nur 75 Stunden, benötigt wurden jedoch ca. 420 Stunden zuzüglich Material.",
+          "Das beauftragte Architekturbüro teilt nach Prüfung mit, dass die Mehrkosten der Fa. Pevak im vollen Umfang gerechtfertigt sind."
+        ],
+        "costs": [
+          "Mittel stehen im Rahmen der Gesamtbaumaßnahme zur Verfügung."
+        ],
+        "decision": [
+          "Der Überschreitung der Auftragssumme durch Massenmehrungen bei der Generalsanierung und Erweiterung der Luitpold-Grundschule Rothenburg o.d.T., Topplerschulhaus, beim Gewerk Innenputzarbeiten im Altbau in Höhe von brutto EUR 34.639,34 wird zugestimmt."
+        ]
+      }
+    },
+    {
+      "number": "10.5",
+      "title": "Umbau der Luitpoldschule zum Studienzentrum Rothenburg ob der Tauber, Hornburgweg 26 - Schlosserarbeiten Treppenturm",
+      "reference": "VL-239/2017 2. Ergänzung",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "1. Verfahren:",
+          "Die Metall- und Schlosserarbeiten waren im Juli 2017 beschränkt ausgeschrieben worden. Die Ausschreibung musste aufgehoben werden, da von zwei eingegangenen Angeboten keines einen angemessenen Preis aufgewiesen hat.",
+          "Die Schlosserarbeiten für den Treppenturm wurden im September 2017 auf der Grundlage der Vergabe- und Vertragsordnung für Bauleistungen (VOB) öffentlich ausgeschrieben.",
+          "2. Anzahl der Bieter:",
+          "Von den Firmen, die Angebotsunterlagen angefordert hatten, beteiligten sich an der Submission zehn Bieter.",
+          "3. Vergabevorschlag Architektur- Ingenieurbüro:",
+          "Das Büro Grellmann Kriebel Teichmann, Architekten BDA Diplomingenieure, Würzburg, schlägt nach Prüfung und Wertung der eingereichten Angebote vor, der Fa. Grötzner Stahl-Metallbau GmbH, Lehrberg, den Auftrag auf der Grundlage des Angebotes vom 14.09.2017 zu erteilen.",
+          "4. Vergabevorschlag Stadtbauamt:",
+          "Nach Prüfung aller Kriterien schließt sich das Stadtbauamt dem Vergabevorschlag des Architekturbüros an."
+        ],
+        "costs": [
+          "Mittel stehen im Rahmen der Gesamtbaumaßnahme zur Verfügung.",
+          "Kostenschätzung: EUR 65.000,00; Auftragssumme: EUR 88.322,42; Mehrkosten: EUR 23.322,42."
+        ],
+        "decision": [
+          "Der Auftrag für die Schlosserarbeiten Treppenturm beim Umbau der Luitpoldschule zum Studienzentrum Rothenburg ob der Tauber wird der Fa. Grötzner Stahl-Metallbau GmbH, Lehrberg, erteilt. Auftragsgrundlage ist das Angebot vom 14.09.2017; die Auftragssumme beträgt EUR 91.054,04 ./. 3 % Nachlass ohne Bedingung."
+        ]
+      }
+    },
+    {
+      "number": "10.6",
+      "title": "Umbau der Luitpoldschule zum Studienzentrum Rothenburg ob der Tauber, Hornburgweg 26 - Putzarbeiten innen",
+      "reference": "VL-332/2017 1. Ergänzung",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "1. Verfahren:",
+          "Die Arbeiten wurden auf der Grundlage der Vergabe- und Vertragsordnung für Bauleistungen (VOB) beschränkt ausgeschrieben.",
+          "2. Anzahl der Bieter:",
+          "Von den vom Stadtbauamt zur Angebotsabgabe aufgeforderten Firmen beteiligten sich an der Submission fünf Bieter.",
+          "3. Vergabevorschlag Architektur- Ingenieurbüro:",
+          "Das Büro Grellmann Kriebel Teichmann, Architekten BDA Diplomingenieure, Würzburg, schlägt nach Prüfung und Wertung der eingereichten Angebote vor, der Fa. Pevak Putz und Stuck GmbH, Nordenberg, den Auftrag auf der Grundlage des Angebotes vom 20.10.2017 zu erteilen.",
+          "4. Vergabevorschlag Stadtbauamt:",
+          "Nach Prüfung aller Kriterien schließt sich das Stadtbauamt dem Vergabevorschlag des Architekturbüros an."
+        ],
+        "costs": [
+          "Mittel stehen im Rahmen der Gesamtbaumaßnahme zur Verfügung.",
+          "Kostenschätzung: EUR 124.950,00; Auftragssumme: EUR 144.636,77 ; Mehrkosten: EUR 19.686,77."
+        ],
+        "decision": [
+          "Der Auftrag für die Putzarbeiten innen beim Umbau der Luitpoldschule zum Studienzentrum Rothenburg ob der Tauber wird der Fa. Pevak Putz und Stuck GmbH, Nordenberg, erteilt. Auftragsgrundlage ist das Angebot vom 20.10.2017; die Auftragssumme beträgt EUR 144.636,77."
+        ]
+      }
+    },
+    {
+      "number": "10.7",
+      "title": "Umbau der Luitpoldschule zum Studienzentrum Rothenburg ob der Tauber, Hornburgweg 26 - Malerarbeiten innen",
+      "reference": "VL-333/2017 1. Ergänzung",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "1. Verfahren:",
+          "Die Arbeiten wurden auf der Grundlage der Vergabe- und Vertragsordnung für Bauleistungen (VOB) beschränkt ausgeschrieben.",
+          "2. Anzahl der Bieter:",
+          "Von den vom Stadtbauamt zur Angebotsabgabe aufgeforderten Firmen beteiligten sich an der Submission sechs Bieter.",
+          "3. Vergabevorschlag Architektur- Ingenieurbüro:",
+          "Das Büro Grellmann Kriebel Teichmann, Architekten BDA Diplomingenieure, Würzburg, schlägt nach Prüfung und Wertung der eingereichten Angebote vor, der Fa. Bauereiss GmbH, Rothenburg ob der Tauber, den Auftrag auf der Grundlage des Angebotes vom 23.10.2017 zu erteilen.",
+          "4. Vergabevorschlag Stadtbauamt:",
+          "Nach Prüfung aller Kriterien schließt sich das Stadtbauamt dem Vergabevorschlag des Architekturbüros an."
+        ],
+        "costs": [
+          "Mittel stehen im Rahmen der Gesamtbaumaßnahme zur Verfügung.",
+          "Kostenschätzung: EUR 71.400,00; Auftragssumme: EUR 134.148,14; Mehrkosten: EUR 62.748,14."
+        ],
+        "decision": [
+          "Der Auftrag für die Malerarbeiten innen beim Umbau der Luitpoldschule zum Studienzentrum Rothenburg ob der Tauber wird der Fa. Bauereiss GmbH, Rothenburg ob der Tauber, erteilt. Auftragsgrundlage ist das Angebot vom 23.10.2017; die Auftragssumme beträgt",
+          "EUR 134.148,14."
+        ]
+      }
+    },
+    {
+      "number": "10.8",
+      "title": "Südosttangente und Sanierung Staatsstraße",
+      "reference": "VL-309/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Tiefbau Technik",
+        "background": [
+          "1. Verfahren:",
+          "Die Arbeiten wurden auf der Grundlage der Vergabe- und Vertragsordnung für Bauleistungen (VOB) öffentlich ausgeschrieben.",
+          "2. Anzahl der Bieter:",
+          "Von den Firmen, die Angebotsunterlagen angefordert hatten, beteiligten sich an der Submission sieben Bieter.",
+          "3. Vergabevorschlag Ingenieurbüro:",
+          "Das Ingenieurbüro Gauff, Nürnberg, schlägt nach Prüfung und Wertung der eingereichten Angebote vor, der Fa. Wolff & Müller, Waldenburg, auf der Grundlage des Angebotes vom 13.09.2017 den Auftrag zu erteilen.",
+          "4. Vergabevorschlag Stadtbauamt:",
+          "Nach Prüfung aller Kriterien schließt sich das Stadtbauamt dem Vergabevorschlag des Ingenieurbüros an.",
+          "Im Zuge des Baues der Südosttangente beabsichtigt das Staatliche Bauamt die Staatsstraße von der Autobahn bis zum Krankenhaus mit einer neuen Asphaltdecke zu versehen. Die Arbeiten wurden gemeinsam ausgeschrieben. Der Kostenanteil für die Deckenerneuerung wird vom Freistaat Bayern, vertreten durch das Staatliche Bauamt Ansbach, übernommen. Einzelheiten sind in einer noch abzuschließenden Vereinbarung zu regeln."
+        ],
+        "costs": [
+          "Die Kostenanteile an der Vergabesumme stellen sich wie folgt dar:",
+          "– 1.6311.9513 - Innerörtliche Entlastungsstraße € 4.242.345,36",
+          "– 1.6311.9513 - Sanierung Staatsstraße € 245.059,43",
+          "Folgende Haushaltsmittel sind im Haushalt vorgesehen:",
+          "– 1.6311.9513 - Innerörtliche Entlastungsstraße € 500.000 (2017) Verpflichtungsermächtigungen HJ 2018 – 2020: € 4.900.000",
+          "Kostenberechnung € 4.990.000,00; Auftragssumme: € 4.487.404,79; Minderkosten: € 502.595,60"
+        ],
+        "decision": [
+          "Der Auftrag für den Bau der Südosttangente und die Sanierung der Staatsstraße wird der Fa. Wolff & Müller, Waldenburg, erteilt. Auftragsgrundlage ist das Angebot vom 13.09.2017; die Auftragssumme beträgt € 4.487.404,79 (Anteil Stadt)."
+        ]
+      }
+    },
+    {
+      "number": "10.9",
+      "title": "Grünanlagen Heckenacker Nord; Wege-, Gehwege- und Parkplatzbau",
+      "reference": "VL-324/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Tiefbau Technik",
+        "background": [
+          "Mit dem Wege-, Gehwege- und Parkplatzbau im Baugebiet Heckenacker Nord wurde die Fa. Hauf & Hauf, Colmberg, mit Schreiben vom 20.06.2017 über 77.183,29 € beauftragt. In diesem Zuge wurde noch ein Angebot eingeholt für den Einbau von 8 Schikanen im Reichardsrother Weg. Diese sind erforderlich, um die Vorgaben für eine Verkehrsberuhigung zu erfüllen. Die Fa. Hauf & Hauf hat hierfür ein Nachtragsangebot in Höhe 32.410,84 € abgegeben. Nach Wertung und Prüfung des Angebotes wird vorgeschlagen, der Fa. Hauf & Hauf, Colmberg, den Auftrag auf der Grundlage des Nachtragsangebotes vom 02.10.2017 zu erteilten. Witterungsbedingt müssen die Arbeiten sofort begonnen werden, deshalb erfolgt die Vergabe im Stadtrat."
+        ],
+        "costs": [
+          "Mittel stehen bei der HhSt. 1.6313.9510 zur Verfügung."
+        ],
+        "decision": [
+          "Das Nachtragsangebot Nr. 17509 der Fa. Hauf & Hauf, Colmberg, vom 02.10.2017 in Höhe von 32.410,84 € zum Einbau von 8 Schikanen zur Verkehrsberuhigung im Reichardsrother Weg wird genehmigt."
+        ]
+      }
+    },
+    {
+      "number": "11",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "12",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

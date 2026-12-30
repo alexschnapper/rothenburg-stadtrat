@@ -1,0 +1,52 @@
+{
+  "1": [
+    {
+      "text": [
+        "Die Niederschrift der Sitzung des öffentlichen Teils vom 30.11.2017 wird genehmigt."
+      ],
+      "result": [
+        "Einstimmig"
+      ]
+    }
+  ],
+  "2": [
+    {
+      "text": [
+        "Der Stadtrat beschließt die beiliegende Satzung für den Gemeinschaftsbeirat und den Familien-, Senioren-, Inklusions-, Migrations- und Jugendbeirat."
+      ],
+      "result": [
+        "Einstimmig"
+      ]
+    }
+  ],
+  "3": [
+    {
+      "text": [
+        "Die bisherige Regelung wird beibehalten. Die Einzelbeiräte erhalten ein jährliches Budget von 1.000 Euro."
+      ],
+      "result": [
+        "Einstimmig"
+      ]
+    }
+  ],
+  "10": [
+    {
+      "text": [
+        "Der Stadtrat genehmigt die Haushaltsüberschreitung in Höhe von 42.000 € bei der HhSt. 0.6751.6329. Deckung durch Mehreinnahmen bei HhSt. 0.7201.1123."
+      ],
+      "result": [
+        "Einstimmig"
+      ]
+    }
+  ],
+  "12": [
+    {
+      "text": [
+        "Die Haushaltsmittel in Höhe von 120.000,-- € werden bei der Haushaltsstelle 1.6300.9357 – Neues Schmalspurfahrzeug - eingeplant und im Vorgriff auf den Haushalt 2018 freigegeben."
+      ],
+      "result": [
+        "Einstimmig"
+      ]
+    }
+  ]
+}

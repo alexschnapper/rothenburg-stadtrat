@@ -1,0 +1,125 @@
+{
+  "meeting": {
+    "committee": "council",
+    "date": "2018-01-25",
+    "time": "19:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2018-01-18",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 21.12.2017",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Kläranlage – Gehobene Erlaubnis zum Einleiten von Abwasser aus der Kläranlage in die Tauber",
+      "reference": "VL-15/2018",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Tiefbau Technik",
+        "background": [
+          "Die Gehobene Erlaubnis für die Einleitung des Abwassers aus der Kläranlage in die Tauber endet am 31.12.2018. Für die Erteilung einer neuen Erlaubnis für die übliche Dauer von 20 Jahren sind entsprechende Antragsunterlagen beim Landratsamt Ansbach einzureichen. Zur Einhaltung der Anforderungen aus der Mischwasserbehandlung und zur Erhöhung der Betriebssicherheit bei Spitzenbelastung (Großveranstaltungen) sind entsprechende Ausbaumaßnahmen erforderlich. Nach Fertigstellung ist eine 2-straßige Anlage vorhanden, sodass bei Betriebsstörungen und ausfallbedingten Außerbetriebnahmen immer eine „Straße“ zur ordnungsgemäßen Reinigung des Abwassers zur Verfügung steht. Die Umsetzung ist in den Jahren 2019 bis 2021 vorgesehen.",
+          "Ein Vertreter des mit der Planung beauftragten Ingenieurbüros wird die Maßnahmen in einem Sachvortrag vorstellen. Ferner steht ein Vertreter vom Wasserwirtschaftsamt Ansbach für Fragen zur Verfügung."
+        ],
+        "costs": [
+          "Nach der Kostenberechnung zur Entwurfsplanung der b-a-u Ingenieurgesellschaft, Puchheim, vom 08.01.2018, belaufen sich die Gesamtkosten der Ausbaumaßnahme auf 2.140.000,-- €."
+        ],
+        "decision": [
+          "Die erforderlichen Ausbaumaßnahmen werden zur Kenntnis genommen. Die Antragsunterlagen (Entwurfsplanung) der b-a-u Ingenieurgesellschaft, Puchheim, vom 08.01.2018 werden beim Landratsamt Ansbach eingereicht."
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "title": "Änderung der Parkgebührenverordnung",
+      "reference": "VL-1/2018",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Einwohnermeldeamt",
+        "background": [
+          "Die Stadt Rothenburg ob der Tauber ist ab dem 01. Januar 2017 für alle Einnahmen aus Parkgebühren auf den Großparkplätzen umsatzsteuerpflichtig. Um dies auszugleichen und gleichzeitig das Preisverhältnis zwischen den Großparkplätzen außerhalb der Altstadt und den Parkplätzen innerhalb der Stadtmauer zu wahren, ist eine Erhöhung der Preise auf allen Parkplätzen inner- und außerhalb der Stadt um ca. 10% erforderlich. Die Gebühren für Parkdauerkarten müssen ebenfalls entsprechend angepasst werden. Ermäßigungen für Parkdauerkarten waren bisher nur für Schüler vorgesehen. Durch die Eröffnung des neuen Campus Rothenburg sollten nun auch Studenten berücksichtigt werden.",
+          "Die Gebühren für Besucherkarten waren bisher nicht durch Verordnung sondern durch Stadtratsbeschluss (VL 269 /2015) geregelt. Bei diesen Gebühren handelt es sich jedoch auch um Parkgebühren. Eine Aufnahme in die Verordnung ist erforderlich. Die bisherige Gebühr für Tagesbesucherkarten außerhalb soll von 3,00 € auf 5,00 € angehoben werden. Für Tagesbesucherkarten innerhalb wird die Gebühr von 7,00 € auf 10,00 € angepasst. Die Gebühr für Wochenbesucherkarten außerhalb wird von 15,00 Euro auf 25,00 Euro angehoben."
+        ],
+        "costs": [
+          "Mehrausgaben durch Umsatzsteuerpflicht. Diese sollen durch die Mehreinnahmen bei Parkgebühren ausgeglichen werden."
+        ],
+        "decision": [
+          "Der Stadtrat beschließt die Verordnung über die Erhebung von Parkgebühren in der Stadt Rothenburg ob der Tauber (Parkgebührenverordnung) vom 25.01.2018."
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Vollzug des § 14 des Ladenschlussgesetzes (LadSchlG); Erlass einer Verordnung, die die Öffnung von Verkaufsstellen an Sonn- und Feiertagen anlässlich von Märkten, Messen oder ähnlichen Veranstaltungen im Jahr 2018 regelt",
+      "reference": "VL-24/2018",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Gewerbeamt",
+        "background": [
+          "Um den Rothenburger Geschäften an jährlich 4 Sonn- und Feiertagen die Möglichkeit zu geben, zu öffnen, ist es erforderlich eine Verordnung nach § 14 Abs. 1 LadSchlG zu erlassen. Beansprucht wird diese Regelung an den Sonn- und Feiertagen der Stadtmosphäre, des Volksfestes, am 1. Sonntag der Herbstmesse und an Allerheiligen.",
+          "Nach Punkt 5 der Bekanntmachung des StMAS vom 10. November 2004 zu Rechtsverordnungen nach § 14 LadSchlG (Az. I2/3693/1/04) wurden mit Schreiben vom 06.11.2017 die örtlichen Evang. und Kath. Kirchen, die Industrie- und Handelskammer Nürnberg für Mittelfranken, die Handwerkskammer für Mittelfranken, der Handelsverband Bayern e.V. Bezirk Mittelfranken, die Vereinte Dienstleistungs-Gewerkschaft Bezirk Mittelfranken, der Deutsche Gewerkschaftsbund Region Mittelfranken, die Gewerkschaft Nahrung-Genuss-Gaststätten, das IHK-Gremium Rothenburg o.d.T. sowie das Landratsamt Ansbach angehört.",
+          "Der Deutsche Gewerkschaftsbund Region Mittelfranken hat mit Schreiben vom 14.11.2017 von seinem Anhörungsrecht Gebrauch gemacht und die Vorlage einer Prognose verlangt. Diese wurde mit Schreiben vom 22.12.2017 vorgelegt. Darin wurden auch die besonderen Sachgründe für die Sonntagsöffnung dargelegt, und die prägende Wirkung der Anlassveranstaltungen ausgeführt. Mit Mail vom 15.01.2018 des DGB wurde noch angeregt, dass die Sonntagsöffnungszeiten nur für einen definierten räumlichen Bereich und bezüglich bestimmter Waren erlaubt werden sollen. Dem wurde durch die Einschränkung auf den Hauptort von Rothenburg und durch den Ausschluss von Lebensmitteldiscountern und Vollsortimentern Rechnung getragen."
+        ],
+        "costs": [
+          "keine"
+        ],
+        "decision": [
+          "Die beiliegende Verordnung in Vollzug des § 14 des Ladenschlussgesetzes wird beschlossen."
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "title": "Bau-, Umwelt-, Liegenschafts- und Stadtentwicklungsausschuss - Neubestellung von Frau Ariane Koziollek als Werbebeirat und Vertreterin Frau Sabine Käß",
+      "reference": "VL-21/2018",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "OB/RD Vorzimmer OB und RD",
+        "background": [
+          "Es wird auf die Vorlage VL-401/2017 Bezug genommen, mit welcher Herr [Name im Original] als Werbebeirat im Bauausschuss abberufen wurde.",
+          "Von Seiten des Stadtmarketing Rothenburg ob der Tauber e.V. wird gemäß Vorstandsbeschluss als seine Nachfolgerin Frau Ariane Koziollek vorgeschlagen und als ihre Vertreterin Frau Sabine Käß."
+        ],
+        "costs": [],
+        "decision": [
+          "Frau Ariane Koziollek wird in den Werbebeirat des Bau-, Umwelt-, Liegenschafts- und Stadtentwicklungsausschusses berufen. Im Verhinderungsfall wird Frau Sabine Käß als Vertreterin bestellt."
+        ]
+      }
+    },
+    {
+      "number": "6",
+      "title": "Genehmigung einer Auslandsdienstreise nach Susdal 12.- 19.02.2018",
+      "reference": "VL-3/2018",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Rothenburg Tourismus Service",
+        "background": [
+          "Vom 12.02.-19.02.2018 führt der Verein für Städtepartnerschaften und internationale Begegnungen e.V. wieder eine Spendenaktion zu Gunsten bedürftiger Menschen in unserer russischen Partnerstadt Susdal durch.",
+          "Frau Doris Gröner, Mitarbeiterin im RTS und Sachbearbeiterin für das Referat Städtepartnerschaften, begleitet die Gruppe und wird vor Ort die anfallenden Tätigkeiten in Zusammenarbeit mit dem Partnerschaftsvereinsvorsitzenden Herr Kurt Förster unterstützen.",
+          "Insbesondere dient diese Reise auch für die Vorbesprechung und Planung gemeinsam mit der Stadtverwaltung Susdal, der Bürgermeisterin Frau Mayorova sowie dem Partnerschaftskomitee Susdal und Herrn Kurt Förster i. V. von Herrn OB Hartl für das kommende 30-jährige Jubiläum, welches im August 2018 in Susdal und im September zu den Reichsstadtfesttagen 07.-09-09. 2018 in Rothenburg ob der Tauber gefeiert wird."
+        ],
+        "costs": [
+          "Die Reisekosten belaufen sich auf ca. 235,00 € und die Unterbringung erfolgt in einer privaten Gastfamilie."
+        ],
+        "decision": [
+          "Der Stadtrat beschließt die Auslandsdienstreise von Frau Gröner nach Susdal zu genehmigen."
+        ]
+      }
+    },
+    {
+      "number": "7",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "8",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

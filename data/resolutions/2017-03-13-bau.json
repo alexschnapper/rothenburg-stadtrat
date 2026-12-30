@@ -1,0 +1,62 @@
+{
+  "1": [
+    {
+      "text": [
+        "Die Niederschrift der Sitzung des öffentlichen Teils vom 13.02.2017 wird genehmigt."
+      ],
+      "result": [
+        "Einstimmig"
+      ]
+    }
+  ],
+  "2.1": [
+    {
+      "text": [
+        "Stadtrat Schmid stellt den Antrag, dass dieser Tagesordnungspunkt vertagt wird und ein Ortstermin vor Entscheid stattfinden soll."
+      ],
+      "result": [
+        "4 Ja-Stimmen, 6 Gegenstimmen"
+      ]
+    },
+    {
+      "text": [
+        "Das gemeindliche Einvernehmen zur Errichtung eines Anbaus sowie zum Umbau des Wohnhauses wird erteilt.",
+        "Die genaue Größe des Anbaus ist mit dem Stadtbauamt festzulegen."
+      ],
+      "result": [
+        "Abgesetzt",
+        "Tagesordnungspunkt wurde vertagt."
+      ]
+    }
+  ],
+  "2.3": [
+    {
+      "text": [
+        "Beim Einbau eines mechanischen Pollers in der Hafengasse kommt das Produkt der Fa. CAME GmbH, Korntal-Münchingen, zur Ausführung."
+      ],
+      "result": [
+        "9 Ja-Stimmen, 1 Gegenstimme"
+      ]
+    }
+  ],
+  "4.1": [
+    {
+      "text": [
+        "Der Auftrag für die Natursteinarbeiten am Verwaltungsgebäude Güner Markt 1, Rothenburg ob der Tauber, wird der Fa. Herzig GmbH, Rot am See erteilt. Auftragsgrundlage ist das Angebot vom 02.03.2017; die Auftragssumme beträgt EUR 49.598,32 ./. 7 % Nachlass ohne Bedingung."
+      ],
+      "result": [
+        "Einstimmig"
+      ]
+    }
+  ],
+  "4.3": [
+    {
+      "text": [
+        "Die Nachtragsaufträge Nr. 6 und Nr. 7 für die Sanitärarbeiten beim Neubau der Mehrzweckhalle, Friedrich-Hörner-Weg 11, werden genehmigt. Auftragsgrundlage sind die Nachtragsangebote Nr. 6 vom 30.01.2017 und Nr. 7 vom 20.02.2017 in Höhe von zusammen EUR 1.483,69 (Nr. 6 EUR 1.313,76; Nr. 7 EUR 169,93)."
+      ],
+      "result": [
+        "Einstimmig"
+      ]
+    }
+  ]
+}

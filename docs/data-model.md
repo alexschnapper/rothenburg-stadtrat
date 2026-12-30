@@ -376,9 +376,10 @@ Haushaltsplänen. Die Datei ist versioniert.
 Haushalte vor 2019, von Hand aus den Sitzungsunterlagen übernommen. Sie stehen
 getrennt von `budget.json`, weil es keine Aufteilung nach Aufgabenbereichen gibt.
 
-2017 und 2018 sind noch nicht eingepflegt: Dort sind `plan`, `tradeTaxRate`,
-`adopted`, `result` und `debt` `null`, und die Seite zeigt Platzhalter. Eingetragene
-Zahlen erscheinen von selbst, nur der Hinweis in `haushalt.html` ist anzupassen.
+Für 2018 fehlen Ergebnis und Schulden: `result` und `debt` sind `null`, und die
+Seite zeigt Platzhalter. Eingetragene Zahlen erscheinen von selbst, nur der
+Hinweis in `haushalt.html` ist anzupassen. Dort steht auch der Plan 2019 als
+Text, weil 2019 schon mit seinem Ergebnis in `budget.json` vorkommt.
 
 | Feld | Beschreibung |
 |---|---|
@@ -390,7 +391,7 @@ Zahlen erscheinen von selbst, nur der Hinweis in `haushalt.html` ist anzupassen.
 | `debt` | tatsächliche Schulden am 31.12. ohne offene Kreditermächtigungen, sonst `null` |
 
 Dass die Haushalte 2011 bis 2015 verabschiedet wurden, steht jeweils in der
-Jahresrechnung, für 2016 im Beschlusstext. Die Ergebnisse ab 2012 und der
+Jahresrechnung, ab 2016 im Beschlusstext. Die Ergebnisse ab 2012 und der
 Nachtrag 2013 stehen nur in PDF-Anlagen, nicht in `data/agendas/`. In der
 Jahresrechnung 2014 passt die Plansumme (42.937.739 €) nicht zu ihren Teilen
 (zusammen 42.393.739 €); übernommen sind die Teile.

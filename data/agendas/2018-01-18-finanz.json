@@ -1,0 +1,52 @@
+{
+  "meeting": {
+    "committee": "finanz",
+    "date": "2018-01-18",
+    "time": "19:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2018-01-11",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 07.12.2017",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Städtebauförderung für Hofbronnengasse 7-9; Abbruch Rückgebäude Hofbronnengasse 9 und Neugestaltung von Außenanlagen",
+      "reference": "VL-2/2018",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Die neuen Eigentümer des Anwesens Hofbronnengasse 7-9 (ehem. Hotel Bären) möchten sanieren und im Vorfeld das Rückgebäude abbrechen sowie Außenanlagen herrichten. Hierzu wurde eine Anfrage an die Stadt gestellt, ob eine Förderung im Rahmen der Städtebauförderung möglich wäre.",
+          "Seitens der Regierung wurde bereits die Förderfähigkeit bejaht und dem Maßnahmenbeginn zugestimmt. In einem weiteren Schritt ist der Zuwendungsantrag zu stellen. Die Verwaltung unterstützt den Antrag aus städtebaulicher Sicht und schlägt vor, die Maßnahme seitens der Stadt zu fördern."
+        ],
+        "costs": [
+          "Voraussichtliche Kosten: ca. 199.000 €",
+          "Voraussichtliche förderfähige Kosten: ca. 62.000 € davon Anteil StBauF ca. 37.000 €",
+          "Anteil Stadt ca. 25.000 € (Haushaltsmittel stehen in Form von Haushaltsausgaberesten bei der HhSt. 1.3650.9880 zur Verfügung)."
+        ],
+        "decision": [
+          "Der Abbruch des Rückgebäudes und die Neugestaltung der Außenanlagen Hofbronnengasse 9 werden seitens der Stadt nach den Bestimmungen des BauGB/Städtebauförderungsprogramms gefördert. Die Höhe der Förderung durch die Stadt richtet sich nach den von der Regierung von Mittelfranken anerkannten förderfähigen Kosten.",
+          "Zur Finanzierung werden Fördermittel in Höhe von 60% der förderfähigen Kosten in Anspruch genommen."
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "4",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

@@ -112,10 +112,81 @@ test("ordnet umnummerierte Punkte über die Vorlage zu", () => {
   expect(
     findItem(items, { number: "5", reference: "VL-7/2026", title: "" }).number
   ).toBe("3");
+  // Eine Ergänzung zählt nur beim selben Punkt.
+  expect(
+    findItem(items, {
+      number: "3",
+      reference: "VL-7/2026 1. Ergänzung",
+      title: ""
+    }).number
+  ).toBe("3");
+  expect(
+    findItem(items, {
+      number: "5",
+      reference: "VL-7/2026 1. Ergänzung",
+      title: ""
+    })
+  ).toBeUndefined();
   // Ohne Vorlage müssen Nummer und Titel passen.
   expect(
     findItem(items, { number: "1", reference: null, title: "Anfragen" })
   ).toBeUndefined();
+});
+
+test("nimmt getrennte Titelsilben nicht in den Beschluss auf", () => {
+  const { votes } = parseResolution(
+    pages([line("Der Bericht wird beschlossen.")], {
+      title: [line("3. VL-7/2026 Neue Gebühren für den Rathaus-"), line("turm", 99)]
+    }),
+    agendas
+  );
+
+  expect(votes[0].text).toEqual(["Der Bericht wird beschlossen."]);
+});
+
+test("lehnt leere Vordrucke ab", () => {
+  expect(() =>
+    parseResolution(pages([line("Abstimmungsergebnis:")]), agendas)
+  ).toThrow("weder Beschluss noch Ergebnis");
+});
+
+test("erkennt „Ohne Abstimmung“ zwischen zwei Beschlüssen", () => {
+  const { votes } = parseResolution(
+    pages([
+      line("Vorschlag."),
+      line("Abstimmungsergebnis:"),
+      line("Ohne Abstimmung"),
+      line("Neuer Beschluss."),
+      line("Abstimmungsergebnis: Einstimmig")
+    ]),
+    agendas
+  );
+
+  expect(votes).toEqual([
+    { text: ["Vorschlag."], result: ["Ohne Abstimmung"] },
+    { text: ["Neuer Beschluss."], result: ["Einstimmig"] }
+  ]);
+});
+
+test("liest Punktnummern, die an die Vorlagennummer stoßen", () => {
+  const { number, votes } = parseResolution(
+    pages([line("Der Auftrag wird erteilt.")], {
+      title: [
+        line("11.10VL-9/2026 Umbau der Schule zum Studien-"),
+        line(". zentrum")
+      ]
+    }),
+    {
+      "2026-10-29": {
+        items: [
+          { number: "11.10", title: "Umbau der Schule zum Studienzentrum", reference: "VL-9/2026" }
+        ]
+      }
+    }
+  );
+
+  expect(number).toBe("11.10");
+  expect(votes[0].text).toEqual(["Der Auftrag wird erteilt."]);
 });
 
 test.each([

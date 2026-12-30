@@ -1,0 +1,210 @@
+{
+  "meeting": {
+    "committee": "council",
+    "date": "2019-02-28",
+    "time": "19:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2019-02-21",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 31.01.2019",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Einführung einer Sicherheitswacht",
+      "reference": "VL-33/2019",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Straßenverkehrsamt / Verkehrsüberwachung",
+        "background": [
+          "In der letzten Sitzung des Stadtrates am 31.01.2019 informierte die Polizei über die Einrichtung einer Bayerischen Sicherheitswacht in Rothenburg (s. MI-1/2019). Vorgeschlagen wurde, dafür 8-10 Personen ehrenamtlich jeweils 10-15 Stunden pro Monat zu beschäftigen. Die Kosten des gesamten Programms trägt der Freistaat Bayern. Die Sicherheitswacht stellt ein Bindeglied zwischen Polizei und Bevölkerung dar und erhöht das subjektive Sicherheitsgefühl in der Gemeinde. Es werden dadurch keine Polizeibeamte ersetzt oder Planstellen reduziert, sondern es handelt sich um eine Ergänzung der Polizeiarbeit.",
+          "Um auch in Rothenburg eine Sicherheitswacht im dargestellten Umfang einzurichten, ist ein förmlicher Beschluss des Stadtrates erforderlich."
+        ],
+        "costs": [],
+        "decision": [
+          "Der Stadtrat stimmt der Einrichtung einer Sicherheitswacht in Rothenburg durch die Polizei zu."
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "title": "Satzung zur Änderung der Satzung über die Vermeidung, Wiederverwertung, Verwertung und das Einsammeln und Befördern von Abfällen in der Stadt Rothenburg ob der Tauber (Abfallwirtschaftssatzung - AWS)",
+      "reference": "VL-306/2018 2. Ergänzung",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Tiefbau Verwaltung",
+        "background": [
+          "In der Sitzung am 29.11.2018 hat der Stadtrat beschlossen, Grüngutsammelplätze im Stadtgebiet Rothenburg ob der Tauber beizubehalten.",
+          "Nach Abstimmung mit dem Landratsamt Ansbach, Fachkundige Stelle für Wasserrecht, sind die Grüngutsammelplätze mit einem wasserundurchlässigen Bodenbelag auszustatten, da es sich beim Grüngut im Sinne der Wassergesetze und insbesondere der Anlagenverordnung AwSV um allgemein wassergefährdende Stoffe handelt.",
+          "Ferner muss jeder Grüngutsammelplatz mit jeweils zwei wasserundurchlässigen Containern bestückt werden.",
+          "Durch die räumliche Nähe der Grüngutsammelplätze Nr. 6 Friedrich-Hörner-Weg und Nr. 7 P 1 Spitaltorparkplatz kann aus Sicht der Verwaltung auf den Grüngutsammelplatz Nr. 7 verzichtet werden, da er nur ganz wenig frequentiert wird.",
+          "Um Ordnungswidrigkeiten besser, als in der Vergangenheit ahnden zu können, werden folgende Änderungen der Abfallwirtschaftssatzung (AWS) vorgeschlagen:",
+          "Außerdem sollen Hinweisschildern mit den Benutzungsbedingungen an den jeweiligen Grüngutsammelplätzen angebracht werden.",
+          "§ 4 Abs. 1 wird um Nr. 12 ergänzt:",
+          "12. Abfälle, die außerhalb der Stadt Rothenburg ob der Tauber angefallen sind, dürfen auf den Abfallentsorgungsanlagen der Stadt nicht angeliefert werden.",
+          "§ 11 Abs. 1 wird nach sonstigen Sammeleinrichtungen….eingefügt:",
+          "(Wertstoffhof, Grüngutsammelplätze) § 11 Abs. 2 Buchstabe l) wird geändert:",
+          "l) pflanzliche Abfälle (Gartenabfälle, Rasen-, Baum- und Strauchschnitt, soweit der Abfallbesitzer die Abfälle nicht selbst verwertet (Eigenkompostierung) oder über die Biotonne entsorgt.",
+          "§ 12 Abs. 3 wird geändert:",
+          "Grüngut im Sinne des § 11 Abs. 2 Nr. 1 Buchstabe l) ist an den städtischen Grüngutablagerungsplätzen abzugeben. Die Standorte werden von der Stadt bekannt gegeben. Für die geordnete Abfallentsorgung von Grüngutabfällen gilt die als Anlage 4 beigefügte Benutzungsordnung für die Grüngutsammelplätze die Bestandteil dieser Satzung ist.",
+          "§ 17 Abs. 1 wird um die Sätze 4 und 5 ergänzt:",
+          "In Benutzungsordnungen können für die einzelnen Anlagen auch die jeweils zugelassenen Abfallarten und Höchstmengen festgelegt werden. Die Stadt kann im Übrigen die Anlieferungen durch Anordnung für den Einzelfall abweichend von Satz 1 und 2 regeln.",
+          "§ 21 Abs. 1 wird um Nr. 7 ergänzt:",
+          "7. entgegen § 4 Abs. 1 Satz 1 Nr. 9 Abfälle, die außerhalb der Stadt angefallen sind, auf einer Abfallentsorgungsanlage der Stadt anliefert oder ablagert oder eine solche Anlieferung oder Ablagerung veranlasst.",
+          "Die Abfallwirtschaftssatzung wird ergänzt:",
+          "Anlage 4 - Benutzungsordnung für die Grüngutsammelplätze der Stadt Rothenburg ob der Tauber"
+        ],
+        "costs": [
+          "Von den vorhandenen 13 Grüngutsammelplätzen müssen 9 ertüchtigt werden. Dafür betragen laut Tiefbauamt-Technik die geschätzten Kosten ca. 120.000,-- €. Ebenso wird davon ausgegangen, dass ca. 12 wasserdichte Container angeschafft werden müssen. Die Kosten dafür betragen geschätzt 30.000,-- €. Zusätzlich werden für die erforderliche Beschilderung der Grüngutsammelplätze noch ca. 5.000,-- € benötigt.",
+          "Für die erforderliche Ertüchtigung der Grüngutsammelplätze sind somit im Haushalt 2019 Mittel in Höhe von ca. 155.000,-- € bereit zu stellen.",
+          "Die jährlichen laufenden Kosten für die Grüngutbeseitigung betrugen laut dem Sonderprüfungsbericht des Rechnungsprüfungsamtes im Jahr 2017 320.000,-- €.",
+          "Bei den jährlichen laufenden Kosten für die Übernahme und Verwertung des Grünguts ist ab 01.01.2019 durch die Ausschreibung eine Erhöhung von ca. 64 % (bisher 27,94 €/Tonne – neu 45,75 €/Tonne) eingetreten.",
+          "Ferner fallen die Kosten für die Abfuhr des Grünguts von den Sammelplätzen durch den Bauhof i.H.v. 72.000,-- € (im Jahr 2017) und von einer externen Firma in Höhe von 21.000,-- € (im Jahr 2017) an.",
+          "Momentan fehlt noch der Überblick, wie sich die Kosten entwickeln werden. Es müssen erst Erfahrungen gesammelt werden. Die Verwaltung wird prüfen, ob durch die Änderungen Einsparungen erzielt werden können."
+        ],
+        "decision": [
+          "Der Stadtrat beschließt die beigefügte Satzung zur Änderung der Satzung über die Vermeidung, Wiederverwertung, Verwertung und das Einsammeln und Befördern von Abfällen in der Stadt Rothenburg ob der Tauber. Die Änderungssatzung tritt zum 01. April 2019 in Kraft."
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Zuwendung aus Mitteln der Dorndorff- und von-Winterbach-Stiftung an die Rothenburger Förderschule für das Projekt Musik AG",
+      "reference": "VL-37/2019",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Der Elternbeirat des Förderzentrums Rothenburg ist an die Stadt mit der Bitte herangetreten, das Projekt Musik AG im Förderzentrum zu unterstützen. Der Elternbeirat erhält hierfür vom Landkreis keine finanziellen Mittel und ist auf Spenden und Zuschüsse angewiesen.",
+          "Seit November 2018 hat der Elternbeirat jeweils Dienstagnachmittag in der 7. und 8. Stunde eine Musik-AG mit einem externen Musiklehrer organisiert. Von Seiten der Schule ist eine solche Maßnahme nicht möglich, wird jedoch vom Lehrerkollegium sehr befürwortet und unterstützt. Des Weiteren sind noch weitere AGs geplant, wie z.B. Theater AG und ein Selbstverteidigungskurs.",
+          "Seitens der Verwaltung wird vorgeschlagen, das Projekt Musik AG mit einer Zuwendung aus Mitteln der Dorndorff- und von Winterbach-Stiftung zu unterstützen."
+        ],
+        "costs": [
+          "Vorgeschlagen wird ein Betrag von 500 € aus den Mitteln der Verwendungsrücklage der Stiftung."
+        ],
+        "decision": [
+          "Der Landkreis Ansbach erhält aus Mitteln der Dorndorff- und vonWinterbach-Stiftung eine Zuwendung in Höhe von 500 EUR. Die Mittel sind zweckgebunden für das Projekt Musik AG des Elternbeirats am Förderzentrum in Rothenburg ob der Tauber."
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "title": "Verwaltungsgebäude Rathaus, Marktplatz 1, Rothenburg ob der Tauber - Einbau eines Aufzuges – Sachstand, Kostenberechnung, Entscheidung über Durchführung der Maßnahme",
+      "reference": "VL-31/2019",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Der Bauausschuss hat in seiner Sitzung am 16.04.2018 (VL-105/2018) beschlossen, dass die Planungen für den Einbau eines Innenaufzuges im Rathaus fortgeführt werden sollen und nach Vorlage der Entwurfspläne und der Kostenberechnung über die Durchführung der Maßnahme erneut entschieden wird.",
+          "Die Kostenberechnung für die Baumaßnahme (Entwurfspläne sind beigefügt), beläuft sich insgesamt auf ca. EUR 580.000,-- (siehe Anlage).",
+          "Die archäologische Untersuchung des Baugrundes im Gewölbe ist weitestgehend abgeschlossen.",
+          "Damit das Rathaus nicht jahrelang Baustelle ist, sollte der Einbau des Aufzuges zusammen mit den beiden anderen Sanierungsmaßnahmen, Decke Kaisersaal und Treppenturm, durchgeführt werden. Bei Baubeginn nach Pfingsten 2019 erfolgt die Fertigstellung 2020.",
+          "Damit im Juni 2019 mit der Baumaßnahme begonnen werden kann, müssen die die Ausschreibungen zeitnah erfolgen."
+        ],
+        "costs": [
+          "Im Haushalt 2019 sind incl. Planung EUR 200.000,-- eingeplant; für 2020 EUR 225.000,--; ergibt insgesamt EUR 425.000,--.",
+          "Es fehlen ca. EUR 155.000,--, die für 2020 noch zusätzlich eingeplant werden müssen."
+        ],
+        "decision": [
+          "In das Rathaus, Marktplatz 1, soll ein Innenaufzug eingebaut werden.",
+          "Die erforderlichen Mittel sind in den Haushalt 2019 und 2020 aufzunehmen. Die Verwaltung wird ermächtigt, die notwendigen Ausschreibungen bereits jetzt vorzunehmen."
+        ]
+      }
+    },
+    {
+      "number": "6",
+      "title": "Tourismusmesse „FreeTime“ in Danzig, Polen vom 06. -07.04.2019",
+      "reference": "VL-32/2019",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Rothenburg Tourismus Service",
+        "background": [
+          "Im Zuge des Auslandsmarketings soll ein Vertreter des Rothenburg Tourismus Service an der Tourismusmesse „Free Time“ in Danzig, Polen vom 06. bis 07. April 2019 teilnehmen. Rothenburg ob der Tauber präsentiert sich zusammen mit dem Tourismusverband Romantisches Franken am Stand des Bezirks Mittelfranken. Weitere Teilnehmer sind das Fränkische Freilandmuseum Bad Windsheim; die Mittelfränkische Bocksbeutelstraße und das Fränkische Seenland.",
+          "Deutschland ist das europäische Reiseziel Nr. 1 der Polen (Quelle: Deutsche Zentrale für Tourismus). Die Deutsche Zentrale für Tourismus sieht Polen in einer Prognose für das Jahr 2030 als einen der Top 10-Quellmärkte für das Deutschland-Incoming.",
+          "Im Jahr 2018 konnten in Rothenburg ob der Tauber 3.600 Übernachtungen aus Polen verzeichnet werden. Das ist von der Basis her zwar gering, aber mit einer Steigerung in den Ankünften von 24,6 % ein durchaus ausbaufähiger europäischer Nahmarkt.",
+          "Terminübersicht:",
+          "Hinfahrt mit dem Bus des Bezirks Mittelfranken am 04.04.2019",
+          "Standaufbau am 05.04.2019, Messe 06.-07.04.2019",
+          "Rückfahrt mit dem Bus des Bezirks Mittelfranken 08.04.2019"
+        ],
+        "costs": [
+          "Der Bezirk Mittelfranken übernimmt sowohl die Kosten für den Transfer als auch die Standgebühren und die Gebühren für einen Dolmetscher vor Ort.",
+          "Hotelübernachtungen belaufen sich auf ca. 280,00 EUR"
+        ],
+        "decision": [
+          "Der Stadtrat beschließt die Teilnahme des Rothenburg Tourismus Service an der „Free Time“ in Danzig. Die Dienstreise wird genehmigt."
+        ]
+      }
+    },
+    {
+      "number": "7",
+      "title": "Deutsche Reisewoche in Südkorea und Japan vom 03. - 07.06.2019",
+      "reference": "VL-34/2019",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Rothenburg Tourismus Service",
+        "background": [
+          "Ein Vertreter des Rothenburg Tourismus Service soll an der Deutschen Reisewoche der Deutschen Zentrale für Tourismus in Seoul, Tokyo und Osaka vom 03.-07.06.2019 teilnehmen (Reisezeitraum 02. – 08.06.2019).",
+          "Die Deutsche Reisewoche ist die bedeutendste Präsentations- und Absatzförderungsplattform für die deutsche Tourismusbranche in den Märkten Japan und Südkorea. Sie bietet Möglichkeiten zur Kontaktaufnahme zu neuen Partnern der Reisebranche und der Presse und zur Vertiefung bestehender Kontakte in den Märkten.",
+          "Japan ist traditionell ein sehr starker Quellmarkt für Rothenburg ob der Tauber. Nach starken Rückgängen der Gäste aus Japan in den Jahren 2014 – 2016 (-21 %, -18 % und -43,6 % in den Ankünften), haben sich die Übernachtungszahlen im Jahr 2018 wieder stabilisiert (40.872 Übernachtungen im Jahr 2018). Während sich andere deutsche Städte aus dem Markt zurückgezogen haben, hat sich die Strategie, weiterhin Präsenz zu zeigen, deutlich (+ 45,5 % in den Ankünften) ausgezahlt.",
+          "Für Rothenburg ob der Tauber ist Japan und Südkorea zusammengenommen der zweitstärkste Auslandsmarkt (47.123 ÜN im Jahr 2018)."
+        ],
+        "costs": [
+          "Die Kosten belaufen sich auf ca. 6.000 € inkl. Workshop Gebühr, Flug und Übernachtung."
+        ],
+        "decision": [
+          "Der Stadtrat beschließt die Teilnahme des RTS an der Deutschen Reisewoche Seoul, Tokyo und Osaka. Die Dienstreise wird genehmigt."
+        ]
+      }
+    },
+    {
+      "number": "8",
+      "title": "Vergaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "8.1",
+      "title": "Mischwasserbehandlung Stadt Rothenburg ob der Tauber RÜB 2 bis 6 – Einbau von Lamellentauchwänden",
+      "reference": "VL-36/2019",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Zentrale Vergabestelle",
+        "background": [
+          "Gemäß dem Bescheid des Landratsamtes Ansbach vom 13.07.2015 für die Mischwasserbehandlung sind die Beckenüberläufe der Regenüberlaufbecken 2 bis 6 mit Tauchwänden auszustatten.",
+          "1. Verfahren:",
+          "Die Arbeiten wurden auf der Grundlage der Vergabe- und Vertragsordnung für Bauleistungen (VOB/A) i. V. m. der Bekanntmachung des Bayerischen Staatsministeriums des Innern und für Integration über die Vergabe von Aufträgen im kommunalen Bereich vom 31. Juli 2018, beschränkt ausgeschrieben.",
+          "2. Anzahl der Bieter:",
+          "Von den fünf von der Zentralen Vergabestelle zur Angebotsabgabe aufgeforderten geeigneten Unternehmen beteiligten sich am Eröffnungstermin zwei Bieter.",
+          "3. Vergabevorschlag des Ingenieurbüros:",
+          "Das Büro b-a-u Ingenieurgesellschaft mbH, Puchheim schlägt nach Prüfung und Wertung der eingereichten Angebote vor, der bestbietenden Fa. bgu Umweltschutzanlagen GmbH, [Anschrift im Original] den Auftrag auf der Grundlage des Angebotes vom 01.02.2019 zu erteilen.",
+          "4. Vergabevorschlag der Zentralen Vergabestelle:",
+          "Nach Prüfung aller Zuschlags- und Eignungskriterien schließt sich die Zentrale Vergabestelle dem Vergabevorschlag des Ingenieurbüros an."
+        ],
+        "costs": [
+          "Mittel stehen im Haushalt zur Verfügung. Kostenschätzung: brutto 110.874,00 €; Auftragssumme: brutto 133.909,51 €; Mehrkosten: brutto 23.035,51 €. Die Angebotssumme der Fa. bgu Umweltschutzanlagen GmbH, Bretzfeld liegt damit über den Ansätzen der Kostenschätzung. Die höheren Einheitspreise sind der aktuellen Marktsituation und außergewöhnlich guten Auftragslage geschuldet und deswegen derzeit als marktüblich anzusehen. Nach derzeitigem Kenntnisstand ist die Maßnahme förderfähig. Die Auftragserteilung wird nach Bindefristverlängerung bis zur Vorlage des Zuwendungsbescheides zurückgestellt."
+        ],
+        "decision": [
+          "Der Auftrag für den Einbau von Lamellentauchwänden in den RÜB 2 bis 6 zur Mischwasserbehandlung Stadt Rothenburg ob der Tauber wird der Fa. bgu Umweltschutzanlagen GmbH, [Anschrift im Original] erteilt. Auftragsgrundlage ist das Angebot vom 01.02.2019; die Auftragssumme beträgt brutto 133.909,51 €."
+        ]
+      }
+    },
+    {
+      "number": "9",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "10",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

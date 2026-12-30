@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "text": [
+        "Die Niederschrift der Sitzung des öffentlichen Teils vom 15.01.2018 wird genehmigt."
+      ],
+      "result": [
+        "Einstimmig"
+      ]
+    }
+  ],
+  "4.1": [
+    {
+      "text": [
+        "Das gemeindliche Einvernehmen wird erteilt."
+      ],
+      "result": [
+        "Einstimmig"
+      ]
+    }
+  ],
+  "5.1": [
+    {
+      "text": [
+        "Die Auftragsüberschreitung durch Massenmehrungen bei den Rohbauarbeiten im Zuge des Neubaus einer Kindertagesstätte, Herterichweg 21, wird genehmigt."
+      ],
+      "result": [
+        "Einstimmig"
+      ]
+    }
+  ]
+}

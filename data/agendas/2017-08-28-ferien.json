@@ -1,0 +1,195 @@
+{
+  "meeting": {
+    "committee": "ferien",
+    "date": "2017-08-28",
+    "time": "19:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2017-08-22",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Fortschreibung der Bedarfsplanung für Plätze in Kindertageseinrichtungen in Rothenburg o.d.T.",
+      "reference": "VL-245/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Mit Beschluss vom 24.07.2008 wurden vom Stadtrat alle damals vorhandenen Kindergartenplätze in Rothenburg als bedarfsnotwendig anerkannt. Zuletzt wurden mit Beschluss vom 19.12.2013 durch den Stadtrat insbesondere die Bedarfsanerkennungen für die neue Einrichtungen am Herterichweg ausgesprochen. Die Bedarfsplanung soll nunmehr fortgeschrieben werden. Das Platzangebot erfolgt ausschließlich durch freigemeinnützige Träger.",
+          "Die Planung umfasst alle Plätze in Kindertageseinrichtungen (Krippen, Kindergärten, Häuser f. Kinder und Horte) und Tagespflege. Das bedeutet, dass andere (z.B. schulische Angebote) nicht oder nur indirekt vom Bedarfsplan erfasst werden.",
+          "1. Bestandsermittlung",
+          "Die Zusammenstellung der vorhandenen bzw. belegten Plätze erfolgt anhand des EDV-Auswertungstools KiBiG-Web. Im Rahmen der Altersöffnung und/oder des Platzsplittings ist es möglich, dass die tatsächliche Belegung von den durch die Betriebserlaubnis anerkannten Plätzen abweicht.",
+          "Kindertageseinrichtung Platzzahl",
+          "Plätze für Kinder unter 3 Jahren:",
+          "Evang.Kindergarten Alter Stadtgraben (davon 1 Kinderkrippe) 27 Montessori-Kindergarten Rappelkiste davon 1 Kinderkrippe) 12 Kath.Kindergarten St. Johannis 8 AWO Kinderhort Topplerweg (davon 1 Kinderkrippe) 12 AWO Kindergarten Herterichweg (davon 2 Kinderkrippen) 24 Gesamtplätze 83",
+          "Plätze für Kinder ab 3 Jahren bis zur Einschulung Evang.Kindergarten Alter Stadtgtaben 44 Evang.Kindergarten Heckenacker 81 Montessori-Kindergarten Rappelkiste 45 Kath.Kindergarten St. Johannis 79 AWO Kindergarten Herterichweg 26 Gesamtplätze 275",
+          "Plätze für Schulkindbetreuung:",
+          "AWO Kinderhort 58 Montessori-Kindergarten Rappelkiste 6",
+          "Gesamtplätze: 64",
+          "Tagespflegeplätze: 12",
+          "Betreuungsplätze insgesamt: 434",
+          "2. Bedarfsermittlung",
+          "Wichtigste Grundlage für die Bedarfsermittlung sind die Bevölkerungsdaten und das bisherige Nachfrageverhalten.",
+          "Insgesamt leben derzeit rd. 1.300 Kinder bis 14 Jahren in Rothenburg. Nachfolgende Tabelle stellt die Einwohnerzahlen nach Altersstufen dar.",
+          "[Tabelle im Original]",
+          "Tendenziell steigen die Kinderzahlen nach einem leichten Rückgang wieder an. Diese Tendenz geht einher mit den ebenfalls steigenden Einwohnerzahlen Rothenburgs in den letzten Jahren.",
+          "Im Herbst 2016 wurde von der Kämmerei eine Elternbefragung aller Kinder im Alter zwischen 0 und 14 Jahren durchgeführt. Die Beteiligungsquote lag leider nur bei 16%. Das Ergebnis wurde im Hauptausschuss im Dezember 2016 vorgestellt. Die Umfrage hat u.a. gezeigt –und dies deckt sich mit den praktischen Erfahrungen der Kämmerei in den letzten 12 Monaten-, dass Eltern Betreuungsplätze suchen und in den meisten Einrichtungen auf sog. Wartelisten gesetzt werden. Diese umfassten im April 2017 rd. 23 Kinder.",
+          "Die durch die Betriebserlaubnisse ausgewiesenen Plätze in den Betreuungseinrichtungen stellen die maximale Anzahl von Kindern dar, die sich gleichzeitig in den Einrichtungen aufhalten dürfen. Die Praxis zeigt, dass die meisten Eltern nach wie vor der Vormittagsbetreuung (meist bis 14 Uhr) den Vorzug geben, so dass vormittags die Plätze teilweise nicht ausreichen, während nachmittags teilweise Plätze zur Verfügung stünden.",
+          "Hinzu kommt, dass die Stadt derzeit rd. 23 Kinder mit Wohnsitz in auswärtigen Kindergärten untergebracht hat, im Gegenzug aber 44 Plätze von auswärtigen Kindern in den Kindertagesstätten in Rothenburg belegt werden. Einen Einfluss auf die Belegung der Plätze hat die Stadt dabei nicht, da mit keinem der Träger eine entsprechende Regelung im Rahmen einer Betriebsübernahmevereinbarung besteht.",
+          "3. Bedarfsfeststellung:",
+          "Für Kinder zwischen 1 und 6 Jahren besteht ein Rechtsanspruch auf eine Betreuung.",
+          "Da vereinzelt Kinder nicht vermittelt werden konnten, besteht die Gefahr, dass aufgrund des bestehenden Rechtsanspruchs auf einen Betreuungsplatz gegen die Stadt geklagt werden könnte. Bei den uns bekannten Klageverfahren hat sich gezeigt, dass die Gerichte überwiegend elternfreundlich entscheiden.",
+          "Die Anzahl der Kinder in den o.a. Geburtsjahrgängen hat sich im Vergleich zu vorherigen Bedarfsplanungen erhöht. Gründe hierfür sind u.a. die Flüchtlingssituation sowie der Zuzug von Familien.",
+          "Geplant ist zudem, ein weiteres Wohnbaugebiet in Rothenburg auszuweisen, was dafür spricht, weiteren Zuzug generieren zu können.",
+          "Die Verwaltung schlägt daher vor, den Bedarf für eine weitere Regelgruppe für Kinder von 3 bis 6 Jahren im Kindergarten am Herterichweg sowie eine weitere Krippengruppe im Zuge der Generalsanierung des Montessori-Kindergartens Rappelkiste als bedarfsnotwendig anzuerkennen.",
+          "Laut Mitteilung des Bayer. Städtetages vom 20.07.17 liegt ein Entwurf einer Richtlinie zur Förderung von Investitionen im Rahmen des Investitionsprogramms „Kinderbetreuungsfinanzierung 2017 bis 2020“ vor. Diese soll demnächst veröffentlicht werden und rückwirkend zum 01.01.17 in Kraft treten. Nachdem der Stadtkämmerei bereits die Antragsunterlagen für den Förderantrag auf Erweiterung des Kindergartens am Herterischweg vorliegen, sollte der Antrag bei der Regierung zeitnah gestellt werden um nach Bewilligung bzw. Zustimmung zum vorzeitigen Maßnahmenbeginn möglicherweise noch im letzten Quartal 2017 in die Ausschreibung gehen zu können. Die Bedarfsanerkennung ist dem Förderantrag vorzulegen."
+        ],
+        "costs": [
+          "Kosten der Erweiterung um eine Regelgruppe am Kindergarten Herterichweg ca. 750.000 €; Haushaltsmittel sind eingeplant. Förderung durch den Freistaat Bayern. Höhe ist noch nicht bekannt. Die Kosten der Generalsanierung (Neubau) des Montessori-Kindergartens sind noch nicht bekannt."
+        ],
+        "decision": [
+          "Die Regelgruppe mit 25 Plätzen für Kinder zwischen 3 und 6 Jahren im Kindergarten am Herterichweg (Erweiterung) sowie eine weitere Krippengruppe mit 12 Plätzen, welche im Zuge der Generalsanierung des Montessori-Kindergartens Rappelkiste angedacht ist, werden als bedarfsnotwendig im Sinne Art. 7 BayKiBiG anerkannt."
+        ]
+      }
+    },
+    {
+      "number": "2",
+      "title": "Industriegebiet Ansbacher Straße - archäologische Voruntersuchung, Mittelbereitstellung",
+      "reference": "VL-258/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Technik",
+        "background": [
+          "In einem Teilbereich der geplanten Entlastungsstraße und des Industriegebietes wurden Bodendenkmäler entdeckt. Es ist deshalb notwendig, entsprechende Vorerkundungen durch Schürfen bzw. Oberbodenabtrag in Abstimmung mit dem Bayer. Landesamt für Denkmalpflege vorzunehmen.",
+          "Die Aufträge hierfür wurden dem Büro für Ausgrabungen und Dokumentationen Heyse, Schwarzach, erteilt."
+        ],
+        "costs": [
+          "Die genauen Kosten für die Grabungsfirma und den Bagger sind derzeit noch nicht abschätzbar.",
+          "Mittel für die archäologischen Voruntersuchungen im Bereich der Südosttangente stehen bei HhSt. 1.6311.9513 – innerörtliche Entlastungsstraße zur Verfügung.",
+          "Für die archäologischen Voruntersuchungen auf dem Gelände des Industriegebietes sind außerplanmäßig Mittel bei der neu zu bildenden HhSt. 1.7910.9410 in Höhe von ca. EUR 50.000,- bereitzustellen. Deckung kann durch im laufenden Haushaltsjahr nicht benötigte Mittel der HhSt. 1.7910.9510 (Gewerbegebiet Ansbacher Straße – innere Erschließung) erfolgen."
+        ],
+        "decision": [
+          "Die für archäologische Voruntersuchungen beim Industriegebiet Ansbacher Straße benötigten Haushaltsmittel in Höhe von ca. EUR 50.000,-- sind bei HhSt. 1.7910.9410 bereitzustellen. Mit der vorgeschlagenen Deckung durch Minderausgaben bei HhSt. 1.7910.9510 besteht Einverständnis."
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "title": "Sanierung Wanderwege an der Riviera",
+      "reference": "MI-49/2017",
+      "proposal": {
+        "kind": "Mitteilungsvorlage",
+        "department": "Tiefbau Technik",
+        "background": [
+          "Die Sanierung der Wanderwege an der Riviera, vom Kobolzeller Tor bis zum Kalkturm, wurde beschränkt ausgeschrieben. Das Submissionsergebnis liegt 79 % über der Kostenberechnung und ist somit unwirtschaftlich. Außerdem liegt derzeit eine Ablehnung der Städtebauförderung von der Regierung von Mittelfranken vor. Die Ausschreibung wurde deshalb aufgehoben und wird im Winter 2017/2018 wiederholt. Die Verwaltung bemüht sich zudem, doch noch eine Förderzusage zu erhalten."
+        ],
+        "costs": [],
+        "decision": []
+      }
+    },
+    {
+      "number": "4",
+      "title": "Vergaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "4.1",
+      "title": "Verwaltungsgebäude Grüner Markt 1, Rothenburg ob der Tauber, Energetische Sanierung Dach, Fassade, teilweise Beleuchtung und Fenstererneuerung - Fensterbauarbeiten, Nachtrag 2",
+      "reference": "VL-252/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Technik",
+        "background": [
+          "Die Fa. Schreinerei Karl, Dinkelsbühl, erhielt am 15.02.2017 den Auftrag über o.g. Arbeiten mit einer Auftragssumme von EUR 112.434,77 Die Kostenberechnungssumme beträgt EUR 154.360,--.",
+          "Das erste Nachtragsangebot für ein neues Rundbogenfenster (anstelle",
+          "Reparatur des bestehenden) und Edelstahl-Beschläge in Höhe von EUR 19.707,74 wurde bereits genehmigt.",
+          "Von der Fa. Karl wurde am 07.08.2017 ein zweites Nachtragsangebot für teilweise tiefere Fensterbänke und Kantenriegel zur Arretierung für die Standflügel der Fenster u.a. vorgelegt. Es beläuft sich auf EUR 3.484,32 Das Nachtragsangebot wurde vom beauftragten Architekturbüro Ammon & Vogt, Creglingen, wirtschaftlich, fachtechnisch und rechnerisch geprüft; die Preise sind angemessen. Das Stadtbauamt schließt sich nach Prüfung aller Kriterien dem Vorschlag des Architekturbüros über die Vergabe des Nachtrages an."
+        ],
+        "costs": [
+          "Mittel stehen im Rahmen der Gesamtbaumaßnahme zur Verfügung."
+        ],
+        "decision": [
+          "Der Nachtragsauftrag für breitere Fensterbänke, Nachrüsten Kantenriegel u.a. im Zuge der Fensterbauarbeiten im Verwaltungsgebäude Grüner Markt 1 wird der Fa. Schreinerei Karl, Dinkelsbühl, erteilt. Auftragsgrundlage ist das Nachtragsangebot vom 07.08.2017; die Auftragssumme beträgt EUR 3.484,32."
+        ]
+      }
+    },
+    {
+      "number": "4.2",
+      "title": "Generalsanierung und Erweiterung der Luitpold-Grundschule Rothenburg o.d.T., Topplerschulhaus, Topplerweg 15, Rothenburg ob der Tauber - Elektrotechnik, Nachtrag 29",
+      "reference": "VL-253/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Technik",
+        "background": [
+          "Die Fa. Hornung Elektrotechnik GmbH, Rothenburg ob der Tauber, erhielt am 30.06.2014 den Auftrag über o.g. Arbeiten mit einer Auftragssumme von EUR 562.352,17. Nachträge (u.a. neuer Hauptverteiler, Leitungsverlegung für Whiteboards, Brandschutzabschottungen und -schalter, Sonnenschutzsteuerung, Mehrmengen Leitung für Jalousien und Verdunklung, Leitungs- und Leuchtentypänderungen, eine zusätzliche Brandmelde-Unterzentrale und weitere Rauchmelder) sind bereits genehmigt in Höhe von EUR 81.103,41 Das vorliegende Nachtragsangebot Nr. 29 vom 08.06.2017 über EUR 1.344,06 enthält u.a. eine zusätzlich erforderliche Ringraumdichtung, zwei Parallelsteuergeräte für Jalousiemotoren, vier Leuchten und einen Baustromverteiler für die Trocknung eines Wasserschadens.",
+          "Der Nachtrag wurde vom beauftragten Planungsbüro für Gebäude- und Elektrotechnik GmbH, Alfred Fetzer, Rot am See, fachlich und rechnerisch geprüft. Das Stadtbauamt schließt sich nach Prüfung aller Kriterien dem Vorschlag des Planungsbüros über die Ausführung des Nachtrages an."
+        ],
+        "costs": [
+          "Mittel stehen im Rahmen der Gesamtbaumaßnahme zur Verfügung."
+        ],
+        "decision": [
+          "Der Nachtrag Nr. 29 über zusätzliche Elektroarbeiten bei der Generalsanierung und Erweiterung der Luitpold-Grundschule Rothenburg o.d.T., Topplerschulhaus, Topplerweg 15 der Fa. Hornung Elektrotechnik GmbH, Rothenburg ob der Tauber, wird genehmigt. Grundlage ist das Nachtragsangebot vom 08.06.2017; die Auftragssumme beträgt EUR 1.344,06."
+        ]
+      }
+    },
+    {
+      "number": "4.3",
+      "title": "Generalsanierung und Erweiterung der Luitpold-Grundschule Rothenburg o.d.T., Topplerschulhaus, Topplerweg 15, Rothenburg ob der Tauber – Malerarbeiten Altbau, Massenmehrungen",
+      "reference": "VL-254/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Technik",
+        "background": [
+          "Die Fa. Heinrich Schmid GmbH & Co. KG, Crailsheim, erhielt am 18.04.2016 den Auftrag über o.g. Arbeiten mit einer Auftragssumme von EUR 55.358,98. Nachträge (u.a. zusätzliche Untergrundvorbereitung, Raumgerüste, Fenster-Anschlussfugen, erhöhter Aufwand beim Anstrich im Nottreppenhaus) sind bereits genehmigt in Höhe von EUR 5.967,26 Das vorliegende Nachtragsangebot Nr. 5 vom 11.05.2017 über EUR 21.323,61 enthält u.a. Massenmehrungen vor allem beim Ausbessern vorhandener Putzflächen. Dieses wurde deutlich aufwändiger als zum Zeitpunkt der Ausschreibung ersichtlich.",
+          "Der Nachtrag wurde vom beauftragten Architekturbüro fachlich und rechnerisch geprüft. Das Stadtbauamt schließt sich nach Prüfung aller Kriterien dem Vorschlag des Architekturbüros über die Ausführung des Nachtrages an."
+        ],
+        "costs": [
+          "Mittel stehen im Rahmen der Gesamtbaumaßnahme zur Verfügung."
+        ],
+        "decision": [
+          "Der Nachtrag 5 für Massenmehrungen bei den Malerarbeiten im Rahmen der Generalsanierung und Erneuerung der Luitpold-Grundschule Rothenburg o.d.T., Topplerschulhaus, der Fa. Heinrich Schmid GmbH & Co.KG, Crailsheim, wird genehmigt. Grundlage ist das Nachtragsangebot vom 11.05.2017; die Auftragssumme beträgt EUR 21.323,61."
+        ]
+      }
+    },
+    {
+      "number": "4.4",
+      "title": "Umbau Luitpoldschule zum Studienzentrum Rothenburg ob der Tauber, Hornburgweg 26 - Förderanlage - Personenaufzug",
+      "reference": "VL-257/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "1. Verfahren:",
+          "Die Arbeiten werden auf der Grundlage der Vergabe- und Vertragsordnung für Bauleistungen (VOB), nach einer erfolglosen beschränkten Ausschreibung, freihändig vergeben.",
+          "2. Anzahl Bieter:",
+          "Von den vom Stadtbauamt zur Angebotsabgabe aufgeforderten Firmen beteiligten sich an der Submission zwei Bieter.",
+          "3. Vergabevorschlag Ingenieurbüro:",
+          "Das Ingenieurbüro Reinhart, Engert, Albert, Würzburg, schlägt nach Wertung und Prüfung der eingereichten Angebote vor, der Fa. BAS Aufzugsservice GmbH, Heusenstamm, den Auftrag auf der Grundlage des Angebotes vom 31.07.2017 zu erteilen.",
+          "4. Vergabevorschlag Stadtbauamt:",
+          "Nach Prüfung aller Kriterien schließt sich das Stadtbauamt dem Vergabevorschlag des Ingenieurbüros an."
+        ],
+        "costs": [
+          "Mittel stehen im Rahmen der Gesamtbaumaßnahme zur Verfügung.",
+          "Kostenschätzung: EUR 92.820,00; Auftragssumme: EUR 145.095,51; Mehrkosten: EUR 52.275,51"
+        ],
+        "decision": [
+          "Der Auftrag für den Personenaufzug beim Umbau der Luitpoldschule zum Studienzentrum, Rothenburg ob der Tauber, Hornburgweg 26, wird der Fa. BAS Aufzugsservice GmbH, Heusenstamm, erteilt. Auftragsgrundlage ist das Angebot vom 31.07.2017; die Auftragssumme beträgt EUR 145.095,51."
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "6",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

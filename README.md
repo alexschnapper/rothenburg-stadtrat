@@ -80,7 +80,7 @@ fehlt er noch; die Seite weist dann darauf hin.
 ### Haushalt
 
 - Startseite mit aktuellem Stand, allen Jahren (vor 2021 nur Eckwerte) und der Entwicklung über die Jahre: Steuern, Umlage, Personal, Investitionen, Schulden und Rücklage
-- ältere Haushalte von 2011 bis 2016 mit Plan, Ergebnis und Beschlüssen; 2017 und 2018 haben Platzhalter, bis Unterlagen vorliegen
+- ältere Haushalte von 2011 bis 2018 mit Plan, Ergebnis und Beschlüssen; das Ergebnis 2018 hat einen Platzhalter, bis Unterlagen vorliegen
 - Kosten je Einwohner im Jahr und am Tag, geplante und tatsächliche Gewerbesteuer
 - Investitionen nach Plan und Ergebnis, für 2021 bis 2025 auch je Vorhaben
 - eigene Seiten für die Jahre 2021 bis 2027 mit Entwurf, Plan und Ergebnis, soweit vorhanden, und Inhaltsverzeichnis

@@ -1,0 +1,70 @@
+{
+  "meeting": {
+    "committee": "finanz",
+    "date": "2018-06-07",
+    "time": "19:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2018-05-30",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 18.01.2018",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Fortführung der Ferienbetreuung an der Grundschule Rothenburg 2019",
+      "reference": "VL-95/2018",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "An der Toppler-Grundschule Rothenburg wurde erstmals 2016 in den Sommerferien eine Ferienbetreuung angeboten. Im vergangenen Jahr wurde die Ferienbetreuung auf die Oster-, Pfingst- und Sommerferien ausgeweitet.",
+          "An der Ferienbetreuung in den Osterferien nahmen heuer im Schnitt 13 Kinder pro Tag teil, wovon 9 Kinder die ganze Woche (4 Tage) gebucht hatten. Für die Ferienbetreuung in den Pfingstferien gibt es 17 Anmeldungen und für die Sommerferien gibt es 14 Vormerkungen pro Tag. Damit wird das Angebot ggü. den Vorjahren deutlich besser angenommen.",
+          "Da viele Eltern frühzeitig ihre Urlaubsplanung vorbereiten, sollte bereits jetzt eine Entscheidung herbeigeführt werden, ob die Stadt dieses Angebot auch 2019 weiterführt. Die Festlegung der Termin soll durch die Verwaltung in Absprache mit der Schulleitung der Toppler-Grundschule und der Jugendhilfe Creglingen e.V. erfolgen, die auch 2019 wiederum mit der Durchführung der Ferienbetreuung beauftragt werden soll."
+        ],
+        "costs": [
+          "Bei einer Länge der Ferienbetreuung wie in 2018 (Osterferien 4 Tage, Pfingstferien 4 Tage und Sommerferien 20 Tage) belaufen sich die Kosten auf ca. 20 Tsd. €. Mittel in dieser Höhe stehen bei der HhSt. 0.2110.7180 zur Verfügung."
+        ],
+        "decision": [
+          "Der Hauptausschuss stimmt einer Fortführung der Ferienbetreuung im Kalenderjahr 2019 zu. Mit der Durchführung der Ferienbetreuung durch die Jugendhilfe Creglingen e.V. besteht Einverständnis. Die genauen Termine stimmt die Verwaltung mit der Jugendhilfe Creglingen e.V. und der Schulleitung der Toppler-Grundschule noch ab."
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "title": "Verteilung von Zuschüssen an Sportvereine für die Jugendarbeit 2018",
+      "reference": "VL-85/2018",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Schul- und Sportverwaltung",
+        "background": [
+          "Aufgrund der Meldungen der Sportvereine wird die Verteilung der Zuschüsse für jugendliche Mitglieder wie folgt vorgeschlagen:",
+          "[Tabelle im Original]",
+          "Die Restsumme von 1.793,00 EUR wird nach der Anzahl der jeweiligen Mitglieder auf die anderen Vereine verteilt (4,53 EUR/Jugendlicher)."
+        ],
+        "costs": [
+          "Im Haushalt 2018 sind bei der Haushaltsstelle 0.5500.7093 für die Zuschüsse an Sportvereine insgesamt 44.184,00 EUR eingeplant. Davon sind 5.500,00 EUR als Zuschüsse für die Jugendarbeit vorgesehen."
+        ],
+        "decision": [
+          "Der Verteilung der Zuschüsse an Sportvereine für die Jugendarbeit mit einem Gesamtbetrag von 5.500,00 EUR wird zugestimmt. Die Verteilung erfolgt nach der Verwaltungsvorlage."
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "5",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

@@ -1,0 +1,212 @@
+{
+  "meeting": {
+    "committee": "council",
+    "date": "2019-03-14",
+    "time": "19:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2019-03-06",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 14.02.2019",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Haushaltsberatung Teil 2",
+      "reference": "VL-35/2019",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Beratungsfolge:",
+          "a) Beantwortung offener Fragen aus der 1. Beratung",
+          "b) 3. Fortschreibung zum Entwurf 2019",
+          "c) Anträge zum Haushalt der Stadt",
+          "d) Vermögenshaushalt der Stadt (graue Seiten ab S. 344) und Bauhaushalt (rosa Seiten ab S. 73)",
+          "e) Haushaltsentwürfe der Hosp.Stiftung z.Hl. Geist (graue Seiten von S. 52 bis 96)",
+          "f) Haushaltsentwürfe der sonstigen Stiftungen (beginnend mit Allg. Unterrichtsstiftung ab S. 8)",
+          "g) Stellenplan der Stadt (lila Seiten ab S. 37)",
+          "Zu c) Einzelanträge zum Haushalt 2019:",
+          "1. Stadtratsfraktion der SPD:",
+          "Es wurden keine Anträge gestellt.",
+          "2. Stadtratsfraktion der CSU:",
+          "a) Renovierung der öffentlichen WC-Anlage in der Klingentorbastei.",
+          "Anm. der Verwaltung: Mit der Sanierung wurde bereits begonnen.",
+          "b) Erarbeitung einer lokalen Entwicklungsstrategie der Fischereilichen Lokalen Aktionsgruppe „Karpfenland Romantisches Franken“ für den Lindleinsee. Für ein evtl. notwendiges Gutachten hierzu wird beantragt 5.000 € in den Haushalt einzustellen.",
+          "Anm. der Verwaltung: Haushaltsmittel sind noch nicht eingeplant.",
+          "3. Stadtratsfraktion der FRV:",
+          "Anschaffung von drei neuen Parkscheinautomaten für den P1 und den P5 um die Bedienbarkeit zu verbessern.",
+          "Anm. der Verwaltung: Haushaltsmittel sind noch nicht eingeplant.",
+          "4. Stadtratsfraktion der UR:",
+          "Es wurden keine haushaltswirksamen Anträge gestellt.",
+          "5. Stadtratsfraktion der Grünen:",
+          "Es wurden keine Anträge gestellt.",
+          "6. Kulturforum Rothenburg o.d.T. e.V./Topplertheater Rothenburg:",
+          "a) Es wird beantragt, wie in den Vorjahren 3.000 € für geplante Kulturveranstaltungen zu gewähren.",
+          "Anm. der Verwaltung: Bei der HhSt. 0.3000.7090 sind 3.000 € eingeplant.",
+          "b) Es wird beantragt, den bisherigen Defizitausgleich von 28.000 € zu gewähren. Anm. der Verwaltung: Bei der HhSt. 0.3310.7090 sind 28.000 € als Defizitausgleich im eingeplant.",
+          "7. EJSA Rothenburg gGmbH:",
+          "Es wird beantragt, wie in den vergangenen Jahren, einen Zuschuss in Höhe von 14.000 € zur Fortführung der präventiven Maßnahmen der Jugendsozialarbeit zu gewähren. Anm. der Verwaltung: Bei der HhSt. 0.4987.7888 ist hierfür ein Ansatz gebildet.",
+          "8. Stadtmarketing Rothenburg e.V.:",
+          "Es werden folgende Zuschüsse beantragt.",
+          "a) für die Veranstaltung „Stadtmosphäre“ 4.000 €",
+          "b) für weitere Einzelveranstaltungen 6.200 €",
+          "c) ein Personalkostenzuschuss für das Citymanagement i.H.v. 41.250 €",
+          "Anm. der Verwaltung: zu a) ein Ansatz bei HhSt. 0.7300.7180 ist gebildet zu b) ein Ansatz bei HhSt. 0.7911.7099 ist gebildet zu c) ist noch nicht im Haushalt veranschlagt.",
+          "9. Kunst Kultur Korn:",
+          "Es wird beantragt, einen Zuschuss von 20.000 € für die Veranstaltungsreihe Kunst Kultur Korn zu gewähren.",
+          "Anm. der Verwaltung: Ein Ansatz i.H.v. 5.000 € (wie in den Vorjahren) ist bei der HhSt. 0.3000.7180 gebildet.",
+          "10. racesolution.de Sebastian Vorherr:",
+          "Es wird beantragt, wie im Vorjahr, einen Zuschuss von 5.000 € zur Durchführung des Rothenburger Lichterlaufes/Rothenburger Schulcups zu gewähren.",
+          "Anm. der Verwaltung: Im vergangenem Jahr wurde ein Zuschuss von 3.000 € für die Laufveranstaltung gewährt. Haushaltsmittel sind noch nicht eingeplant.",
+          "11. Verkehrsverein Rothenburg e.V.:",
+          "Es wird beantragt wie in den Vorjahren ein Zuschuss von 2.500 € zu gewähren.",
+          "Anm. der Verwaltung: Mittel sind bei der HhSt. 0.7901.7099 eingeplant.",
+          "12. Blaues Kreuz Ortsverein Rothenburg e.V.:",
+          "Es wird ein Zuschuss in Höhe von 500 € beantragt.",
+          "Anm. der Verwaltung: Mittel sind bei der HhSt. 0.5400.7096 eingeplant.",
+          "13. Freunde der FFW Rothenburg e.V.:",
+          "Es wird beantragt, einen Zuschuss von 1.500 € für die Arbeit des Vereins, insbesondere für Jugendarbeit zu gewähren.",
+          "Anm. der Verwaltung: Mittel sind noch nicht eingeplant.",
+          "14. Kath. Pfarramt St. Johannis:",
+          "Es werden Zuschüsse zu folgenden Maßnahmen im Kindergarten St. Johannis beantragt:",
+          "a) Bau einer barrierefreien Zufahrt und die behindertengerechte Neugestaltung des Eingangsbereichs mit Kosten von ca. 90.000 €.",
+          "b) Nachbesserung von 3 Spieleemporen mit ca. 21.000 €.",
+          "c) Erneuerung der Zaunanlage an der NW-Seite mit Kosten von ca. 28.000 €",
+          "Anm. der Verwaltung: In der Vergangenheit wurden die beantragten Baumaßnahmen seitens der Kirche in der Regel erst zeitversetzt durchgeführt. Ob die jetzt beantragten Maßnahmen, die bereits im letzten Jahr beantragt wurden, in 2019 tatsächlich kassenwirksam werden ist daher fraglich. Die Verwaltung schlägt vor, hierüber jeweils Einzelbeschlüsse zu fassen, wenn die Maßnahmen tatsächlich anstehen.",
+          "15. Evang.-Luth. Kirchengemeinde St. Peter und Paul Detwang:",
+          "Beantragt wird eine Unterstützung für den Friedhof Detwang.",
+          "Anm. der Verwaltung: Der Friedhof Detwang ist ein kirchlicher Friedhof auf dem noch Beisetzungen stattfinden. Nach Kenntnis der Verwaltung werden hier deutlich niedrigere Gebühren erhoben, als auf dem städt. Friedhof. Es sollten daher erst weitere Nachweise eingeholt werden und seitens der Kirche ein konkreter Betrag benannt werden.",
+          "16. Evang.-Luth. Pfarramt St. Jakob:",
+          "Es wird beantragt",
+          "a) ein Zuschuss zur Brandschutzertüchtigung des Gemeindezentrums Jakobsschulhaus mit voraussichtlichen Kosten von ca. 190.000 €.",
+          "b) Erneuerung der Beleuchtung in der St.-Jakobs-Kirche mit voraussichtlichen Kosten von 146.000 €",
+          "c) Verschiedene Anschaffungen im Kindergarten Heckenacker mit voraussichtlichen Kosten von 4.650 €",
+          "Anm. der Verwaltung: wie unter Punkt 14.",
+          "17. Pfarramt Hl. Geist:",
+          "a) Frischwasserzuleitung in die Sakristei",
+          "b) Einrichtung einer Toilette an der Hl. Geist-Kirche.",
+          "Anm. der Verwaltung: Es besteht für die Kirchgänger die Möglichkeit der Mitnutzung der Toilettenanlage im Gebäude der Spitalgasse 48 (barrierefrei)",
+          "18. Verschiedene Träger der Kindertageseinrichtungen:",
+          "Zuschuss zur Finanzierung von Praktikantinnen/Praktikanten.",
+          "Anm. der Verwaltung: Mit Beschluss vom 15.12.11 hat der Stadtrat die Deckelung der Zuschüsse für Kindergartenpraktikantinnen auf jährlich 10.000 € beschlossen. Ein Ansatz in dieser Höhe ist im Entwurf bei der HhSt. 0.4641.7064 eingeplant. Die Verteilung erfolgt verwaltungsseitig.",
+          "19. Kirchenkantorin Jasmin Neubauer:",
+          "a) Beantragt werden, wie in den Vorjahren, Zuschüsse zu verschiedenen kirchenmusikalischen Veranstaltungen. Insgesamt 8.000 €.",
+          "Anm. der Verwaltung: Eingeplant sind 2.000 € bei der HhSt. 0.3320.7180 für Zuschuss Konzert nach Wahl, 900 € bei der HhSt. 0.7391.6317 für Adventschoräle und Orgelmusik und 4.500 € bei HhSt. 0.3320.7090 für Kirchenkonzert.",
+          "b) Zuschuss von 35.000 € für die Reinigung der Kirchenorgel St. Jakob mit Gesamtkosten von ca. 300.000 €. Die Umsetzung soll in 2021 erfolgen.",
+          "Anm. der Verwaltung: wird zurückgestellt für Haushalt 2021.",
+          "20. Zeidlerverein Rothenburg e.V.:",
+          "Beantrag wird die jährlich Förderung von 50 € sowie für den Bau eines Lehrbienenstandes mit Kosten von rd. 2.200 € ein einmaliger Zuschuss von 400 €. Anm.d.Verwaltung: Bei der HhSt. 0.3410.7090 ist der jährliche Zuschuss bereits eingeplant. Es wird vorgeschlagen, die 400 € einmalig zu gewähren.",
+          "21. Kneippverein Rothenburg e.V.:",
+          "Beantragt wird ein Zuschuss zu den Kosten von rd. 500 € für die Anschaffung einer Motor-Pumpe zur Bewässerung.",
+          "Anm. der Verwaltung: Haushaltsmittel sind nicht eingeplant. Es wird vorgeschlagen, einen Zuschuss von 250 € zu gewähren.",
+          "22. Rothenburger Projektschmiede e.V.:",
+          "Beantragt wird ein Zuschuss von 5.000 € zur Deckung der Lohnkosten von ehemals langzeitarbeitslosen Menschen.",
+          "Anm. der Verwaltung: Haushaltsmittel sind noch nicht eingeplant. Bis 2015 erhielt die Projektschmiede einen städt. Zuschuss von 5.000 €. Dieser wurde dann wegen des Umzugs 2016 bis 2018 erhöht. Die Verwaltung schlägt vor, für 2019 den Zuschuss von 5.000 € zu gewähren.",
+          "23. Hist. Festspiel „Der Meistertrunk“ e.V.",
+          "Beantragt wird ein Zuschuss von 27.000 € für die Pfingstfestspiele und 15.000 € für den Heereszug.",
+          "Anm. der Verwaltung: Bei der HhSt. 0.3000.7090 sind 10.000 € für den Heereszug und 27.000 € für die Pfingstfestspiele eingeplant. Des Weiteren sind als Vereinszuschuss 500 € bei der HhSt. 0.3000.7090 und 17.100 € an Verrechnungen für die Überlassung verschiedener Räume bei 0.3000.7091 veranschlagt. Die vorgelegten Kosten rechtfertigen aus Sicht der Verwaltung keine Erhöhung.",
+          "24. Hospizverein Rothenburg o.d.T. e.V.:",
+          "Beantragt wird ein Zuschuss in Höhe von 2.000 € für die Arbeit des Vereins.",
+          "Anm. der Verwaltung: Mittel i.H.v. 2.000 € sind bei HhSt. 0.4700.7090 eingeplant.",
+          "25. Rothenburger Hans-Sachs-Spiele;",
+          "Beantragt wird den bisher gewährten Zuschuss von 1.000 € auf 2.000 € zu erhöhen. (Strom- und Gaskosten beliefen sich im Jahr 2017 auf 1.183 €).",
+          "Anm. der Verwaltung: Im Entwurf ist ein Zuschuss von 1.000 € bei HhSt. 0.3000.7090 sowie eine Mietwertverrechnung i.H.v. 595 € bei HhSt. 0.3000.7091 eingeplant.",
+          "26. Diakonisches Werk Ansbach e.V.:",
+          "Beantragt wird ein Zuschuss von 4.500 € für die Kosten der Beratungsstelle in Rothenburg.",
+          "Anm. der Verwaltung: In der Vergangenheit hat die Stadt 4.500 € gewährt. Haushaltsmittel sind bei der HhSt. 0.4700.7060 eingeplant.",
+          "27. Bayer. Rotes Kreuz Bereitschaft Rothenburg:",
+          "Beantragt wird ein Zuschuss für die Anschaffung eines Mannschaftstransportwagen (22.000 €), eines Notfallbeatmungsgerätes (20.000 €) und eines EKG-Monitorgerätes (18.000 €).",
+          "Anm. der Verwaltung: Haushaltsmittel sind nicht eingeplant.",
+          "28. Arbeitsgemeinschaft TCM e.V.:",
+          "Es liegt kein Antrag vor. Beschluss vom 21.12.2017 über die Gewährung eines Zuschusses i.H.v. 20.000 €.",
+          "Anm. der Verwaltung: Haushaltsmittel sind bei der HhSt. 0.7901.7090 eingeplant.",
+          "29. Fotoclub Rothenburg o.d.T. e.V.:",
+          "Für die Neuanschaffung von IT-Gegenständen mit Gesamtkosten von ca. 4.900 € wird ein Zuschuss beantragt.",
+          "Anm. der Verwaltung: Der Fotoclub erhält jährlich einen Zuschuss von 150 € (HhSt. 0.3000.7090) sowie kostenlos Räume in der Kirchgasse 2 zur Verfügung gestellt. Für den jetzt beantragten Zuschuss sind noch keine Haushaltsmittel eingeplant.",
+          "30. Freunde des Spielmannszuges:",
+          "Für das Patenschaftstreffen 2019 wird ein Zuschuss von 3.000 € beantragt.",
+          "Anm. der Verwaltung: Bei HhSt. 0.3000.7090 ist ein Ansatz von 2.000 € eingeplant.",
+          "31. Weltladen Rothenburg o.d.T.:",
+          "Beantragt wird ein Zuschuss von 500 € für die Erneuerung der Lichtanlage (Kosten ca. 3.175 €).",
+          "Anm. der Verwaltung: Es sind noch keine Haushaltsmittel eingeplant.",
+          "32. Wholehearted Events:",
+          "Es wird um einen Zuschuss gebeten für das Klangtalfestival i.H.v. 1.500 €.",
+          "Anm. der Verwaltung: Haushaltsmittel sind noch nicht eingeplant.",
+          "33. Blaue Seiten S. 5-11:",
+          "In den blauen Seiten sind weitere Zuschüsse, Verrechnungen und Mitgliedsbeiträge genannt, die im Haushalt bereits in mit Ansätzen hinterlegt sind."
+        ],
+        "costs": [
+          "Soweit Änderungen in den Planansätzen des Entwurfes durch die heutige Beschlussfassung notwendig werden, müssen diese noch in den endgültigen Haushalt eingearbeitet werden. Als Deckungsvorschlag wird eine verringerte Zuführung zum Vermögenshaushalt vorgeschlagen."
+        ],
+        "decision": [
+          "1. Den Einzelanträgen der Ziffern 1-32 der Vorlage wird wie folgt zugestimmt:…….",
+          "2. Den sonstigen Zuschüssen und Verrechnungen in den blauen Seiten (Ziffer 33 der Vorlage) wird zugestimmt."
+        ]
+      }
+    },
+    {
+      "number": "2.1",
+      "title": "Änderungen im Stellenplan 2019",
+      "reference": "VL-40/2019",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Personalamt",
+        "background": [
+          "Für den Stellenplan 2019 werden folgende Änderungen vorgeschlagen:",
+          "A) Beschäftigte – Schaffung von neuen TVöD-Stellen:",
+          "[Tabelle im Original]",
+          "B) Beschäftigte – zeitliche Anhebung von bereits vorhandenen TVöD-Stellen:",
+          "[Tabelle im Original]"
+        ],
+        "costs": [
+          "1: Brutto jährlich ca. 20.000 €, AG-Aufwand ca. 26.000 €",
+          "2: Brutto jährlich ca. 5.000 €, AG-Aufwand ca. 7.000 €, aber auch höhere Gebühreneinnahmen"
+        ],
+        "decision": [
+          "In den Stellenplan 2019 werden die in der Verwaltungsvorlage unter Nummer 1 und 2 genannten Änderungen aufgenommen."
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "title": "Verwaltungsgebäude Rathaus, Marktplatz 1, Rothenburg ob der Tauber - Einbau eines Aufzuges – Sachstand, Kostenberechnung, Entscheidung über Durchführung der Maßnahme",
+      "reference": "VL-31/2019 1. Ergänzung",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Der Bauausschuss hat in seiner Sitzung am 16.04.2018 (VL-105/2018) beschlossen, dass die Planungen für den Einbau eines Innenaufzuges im Rathaus fortgeführt werden sollen und nach Vorlage der Entwurfspläne und der Kostenberechnung über die Durchführung der Maßnahme erneut entschieden wird.",
+          "Die Kostenberechnung für die Baumaßnahme (Entwurfspläne sind beigefügt), beläuft sich insgesamt auf ca. EUR 580.000,-- (siehe Anlage).",
+          "Die archäologische Untersuchung des Baugrundes im Gewölbe ist weitestgehend abgeschlossen.",
+          "Damit das Rathaus nicht jahrelang Baustelle ist, sollte der Einbau des Aufzuges zusammen mit den beiden anderen Sanierungsmaßnahmen, Decke Kaisersaal und Treppenturm, durchgeführt werden. Bei Baubeginn nach Pfingsten 2019 erfolgt die Fertigstellung 2020.",
+          "Damit im Juni 2019 mit der Baumaßnahme begonnen werden kann, müssen die die Ausschreibungen zeitnah erfolgen."
+        ],
+        "costs": [
+          "Im Haushalt 2019 sind incl. Planung EUR 200.000,-- eingeplant; für 2020 EUR 225.000,--; ergibt insgesamt EUR 425.000,--.",
+          "Es fehlen ca. EUR 155.000,--, die für 2020 noch zusätzlich eingeplant werden müssen."
+        ],
+        "decision": [
+          "In das Rathaus, Marktplatz 1, soll ein Innenaufzug eingebaut werden.",
+          "Die erforderlichen Mittel sind in den Haushalt 2019 und 2020 aufzunehmen. Die Verwaltung wird ermächtigt, die notwendigen Ausschreibungen bereits jetzt vorzunehmen."
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "5",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

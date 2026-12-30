@@ -1,0 +1,34 @@
+{
+  "1": [
+    {
+      "text": [
+        "Die Niederschrift der Sitzung des öffentlichen Teils vom 25.01.2018 wird genehmigt."
+      ],
+      "result": [
+        "Einstimmig"
+      ]
+    }
+  ],
+  "4": [
+    {
+      "text": [
+        "Der beigefügten Vereinbarung über die Änderung der Errichtungsurkunde der „Kultur- und Jugendstiftung Rothenburg o.d.Tauber“ wird zugestimmt.",
+        "Der Passus betreffend die vorgenannten Mitglieder der Sparkasse (Ziffer 3 und 4) soll wie folgt geändert werden in:",
+        "„zwei von der Sparkasse Ansbach zu benennende Mitglieder, wobei mindestens einer seinen Wohnsitz in Rothenburg oder dem Altlandkreis Rothenburg haben muss.“"
+      ],
+      "result": [
+        "15 Ja-Stimmen, 8 Gegenstimmen"
+      ]
+    },
+    {
+      "text": [
+        "Beschlussvorschlag mit Ergänzung somit angenommen.",
+        "Mindestens eine dieser Personen soll eine Leitende Position in der Sparkasse haben."
+      ],
+      "result": [
+        "9 Ja-Stimmen, 14 Gegenstimmen",
+        "Der Antrag ist abgelehnt."
+      ]
+    }
+  ]
+}

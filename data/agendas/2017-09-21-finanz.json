@@ -1,0 +1,63 @@
+{
+  "meeting": {
+    "committee": "finanz",
+    "date": "2017-09-21",
+    "time": "19:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2017-09-12",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 23.03.2017",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Gewährung von Zuschüssen an Sportvereine im Jahr 2017",
+      "reference": "VL-268/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Schul- und Sportverwaltung",
+        "background": [
+          "Von den örtlichen Sportvereinen wurden die Bescheide des Landratsamtes Ansbach über die pauschale Sportbetriebsförderung des Freistaates Bayern für das Jahr 2017 vorgelegt. Vom Bayerischen Staatsministerium für Unterricht und Kultus wurde hierfür ein Zuwendungsbetrag von 0,278 € je Mitgliedereinheit festgesetzt, max. allerdings 20 % über dem Zuschuss des Vorjahres, der vom Landratsamt Ansbach an die Vereine ausbezahlt wurde.",
+          "Wie in den Vorjahren auch, wird vorgeschlagen, die im Haushalt 2017 als städtischer Zuschuss dafür vorgesehenen Mittel auf Grundlage der vom Landratsamt Ansbach festgestellten Mitgliedereinheiten zu verteilen.",
+          "Die Reha-Vital-Sport-Gemeinschaft wird über den Landesbehindertenplan abgerechnet und kann deshalb (wie in den Vorjahren) keinen Bescheid des Landratsamtes vorlegen. Um eine gerechte Verteilung der Zuschüsse zu erlangen, wird vorgeschlagen, die Reha-Vital-Sport-Gemeinschaft ebenfalls anhand der fiktiven Mitgliedereinheiten zu bezuschussen. Die für die Berechnung der Mitgliedereinheiten maßgebende Anzahl der Mitglieder und der vorhandenen Übungsleiterlizenzen wurden uns hierfür vorgelegt.",
+          "Bemessungsgrundlage",
+          "Verein Mitgliedereinheiten 01.01.2017",
+          "TSV 2000 35.404 Franken Knights 4.287 Tennisclub 6.125 Reha-Vital-Sport-Gemeinschaft 6.980 Reit- und Fahrverein 3.738 Gesamtmitgliedereinheiten 56.534",
+          "Die im Haushalt zur Verfügung stehende Summe in Höhe von 5.700,- € wird auf die einzelnen Mitgliedereinheiten aufgeteilt, was 0,1008 € pro Mitgliedereinheit betragen würde und als städtischer Zuschuss vorgeschlagen wird. Dies würde folgende (gerundeten) Beträge ergeben:",
+          "Verein Zuschuss Stadt Zuschuss Stadt Differenz zum 2016 2017 Vorjahr",
+          "TSV 2000 3.566,00 € 3.569,00 € + 3,00 €",
+          "Franken Knights 458,00 € 432,00 € - 26,00 €",
+          "Tennisclub 569,00 € 618,00 € + 49,00 €",
+          "Reha-Vital-Sport- 726,00 € 704,00 € - 22,00 € Gemeinschaft",
+          "Reit- und Fahrverein 381,00 € 377,00 € - 4,00 €",
+          "Gesamt 5.700,00 € 5.700,00 € -,- €",
+          "Da die vorhandenen Restmülltonnen in der Valentin-Ickelsamer-Mittelschule für die Sportveranstaltungen in der Großsporthalle Bleiche nicht ausreichend sind, ist für die Sportvereine eine zusätzliche Restmülltonne mit 240 Liter bei den Stadtwerken angemeldet. Die Kosten hierfür betragen jährlich 684,- €. Es wird vorgeschlagen, diese Kosten (wie im Vorjahr) zusätzlich als Zuschuss zu übernehmen."
+        ],
+        "costs": [
+          "Die unter HhSt. 0.5500.7093 zur Verfügung stehenden Haushaltsmittel sind ausreichend."
+        ],
+        "decision": [
+          "Für die von den Sportvereinen für das Jahr 2017 nachgewiesenen Mitgliedereinheiten wird ein Zuschuss der Stadt Rothenburg ob der Tauber mit einem Gesamtbetrag von 5.700 € gewährt. Die Verteilung erfolgt nach der Verwaltungsvorlage.",
+          "Zusätzlich werden für den Vereinssport in der Großsporthalle Bleiche die Kosten der weiteren Restmülltonne für das Jahr 2017 in Höhe von 684,00 € von der Stadt Rothenburg o.d.T. als Zuschuss gewährt."
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "4",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

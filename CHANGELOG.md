@@ -9,7 +9,7 @@ Die Versionsnummern folgen [Semantic Versioning](https://semver.org/lang/de/).
 
 ### Added
 
-- Haushalt: Pläne 2011 bis 2016 und Ergebnisse 2011 bis 2015 aus den Sitzungsunterlagen, dazu Kredite, Schulden, Hebesatz der Gewerbesteuer und Links zu den Beschlüssen; 2017 und 2018 stehen als „noch nicht eingepflegt“
+- Haushalt: Pläne 2011 bis 2018 und Ergebnisse 2011 bis 2017 aus den Sitzungsunterlagen, dazu Kredite, Schulden, Hebesatz der Gewerbesteuer und Links zu den Beschlüssen; das Ergebnis 2018 steht als „noch nicht eingepflegt“
 - Sicherheit: Der Browser lädt nur noch Inhalte dieser Website (Content Security Policy)
 - Haushalt: Kacheln für die früheren Jahre 2011 bis 2020 mit den vorhandenen Eckwerten und Hinweis, was noch fehlt
 - Übersicht: Suchfeld für Tagesordnungen und Beschlüsse, dazu Links zu den Themen im Stadtrat und zur Karte der Vorhaben
@@ -23,7 +23,8 @@ Die Versionsnummern folgen [Semantic Versioning](https://semver.org/lang/de/).
 - 43 Tagesordnungen aus 2014 und 2015: 28 vom Stadtrat, 15 von Ausschüssen, mit Schlagwörtern und Fraktionsanträgen
 - 43 Tagesordnungen aus 2025 und 2026: 22 vom Stadtrat, 21 von Ausschüssen; alle Stadtratssitzungen seit Januar 2025 sind damit eingepflegt
 - 15 Tagesordnungen aus 2016: zwölf vom Stadtrat, drei von Ausschüssen
-- gefasste Beschlüsse und Abstimmungsergebnisse zu 204 Tagesordnungspunkten aus 63 Sitzungen, neben dem Vorschlag der Verwaltung; fehlt ein Ergebnis, steht das dabei
+- 71 Tagesordnungen von Januar 2017 bis Juli 2019: 37 vom Stadtrat, 34 von Ausschüssen, mit Schlagwörtern und Fraktionsanträgen
+- gefasste Beschlüsse und Abstimmungsergebnisse zu 431 Tagesordnungspunkten aus 133 Sitzungen, neben dem Vorschlag der Verwaltung; fehlt ein Ergebnis, steht das dabei
 - Vorhaben im Haushalt und Tagesordnungspunkte sind verknüpft: 78 Punkte aus 2025 und 2026 führen zum passenden Vorhaben und zurück
 - Suche findet auch gefasste Beschlüsse und nennt das Ergebnis der Abstimmung; als Filter gibt es „Mit Gegenstimmen“ und „Anders als vorgeschlagen“
 - Sitzungen: Themen im Stadtrat zeigt je Jahr, wie viele Tagesordnungspunkte zu welchem Schlagwort gehören, mit Links zu den Punkten
@@ -52,6 +53,8 @@ Die Versionsnummern folgen [Semantic Versioning](https://semver.org/lang/de/).
 
 ### Fixed
 
+- Tagesordnung vom 30.07.2015 endet nicht mehr bei Punkt 15.9: Die Punkte 15.10 bis 19 sind ergänzt
+- Import liest Punktnummern ab „11.10“, Sitzungen mit Ortsbesichtigung und Vorlagen, die als Ergänzung beiliegen
 - Haushalt: Links zu einem Abschnitt, zum Beispiel zu den Begriffen, springen auch beim ersten Laden an die richtige Stelle
 - Haushalt: Überschriften und Einleitung nennen nicht mehr „seit 2019“, weil es auch ältere Eckwerte gibt; bei den Diagrammen steht der Zeitraum weiterhin
 - Haushalt: Ergebnisse heißen nicht mehr „ausgegeben“, weil sie auch Geld enthalten können, das für später zurückgelegt ist

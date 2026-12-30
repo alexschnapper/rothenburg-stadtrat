@@ -1,0 +1,200 @@
+{
+  "meeting": {
+    "committee": "bau",
+    "date": "2017-09-18",
+    "time": "18:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2017-09-12",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 10.07.2017.",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Bauausschuss",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2.1",
+      "title": "Erweiterung eines Einfamilienhauses, Erlbacher Straße 57",
+      "reference": "VL-260/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Der Antragsteller plant die Erweiterung eines Einfamilienhauses im Bereich des Dachgeschosses auf dem Grundstück Erlbacher Straße 57.",
+          "Bauplanungsrecht:",
+          "Das Vorhaben befindet sich im unbeplanten Innenbereich nach § 34 BauGB. Hinsichtlich Art und Maß der baulichen Nutzung, der Bauweise und der überbaubaren Grundstücksfläche fügt sich das Vorhaben in die nähere Umgebung ein.",
+          "Die Erweiterung der Wohnfläche im Dachgeschoss soll mit einem Flachdach ausgeführt werden, welches sich aufgrund der Bauart nicht in die umliegende Bebauung einfügt.",
+          "Im gesamten Straßenzug der Erlbacher Straße (Hausnummer 37 – 69) bzw. Schnizleinstraße und Teuschleinstraße ist eine nahezu einheitliche Bebauung mit steilen Satteldächern vorzufinden. Die durch die ehemalige „Arbeitersiedlung“ geprägte einheitliche Dachgestaltung ist von städtebaulicher Bedeutung.",
+          "Bauordnungsrecht:",
+          "Bauordnungsrechtliche Gesichtspunkte werden im vereinfachten Baugenehmigungsverfahren (Art. 59 BayBO) nicht geprüft."
+        ],
+        "costs": [],
+        "decision": [
+          "Das gemeindliche Einvernehmen zum o. g. Vorhaben wird aus städtebaulichen Gründen verweigert. Das Flachdach fügt sich aufgrund der gegebenen Bauweise nicht in die Umgebung ein."
+        ]
+      }
+    },
+    {
+      "number": "2.2",
+      "title": "Erweiterung der Außenbestuhlung am Anwesen Galgengasse 13 auf das Anwesen Galgengasse 11",
+      "reference": "VL-256/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Einwohnermeldeamt",
+        "background": [
+          "Am 22.05.2017 wurde ein Antrag zur Erweiterung der Außenbestuhlungsfläche auf das Nachbaranwesen Galgengasse 11 gestellt. Der Eigentümer und der Mieter des Anwesens haben schriftlich zugestimmt. Seitens Polizei, Feuerwehr und Straßenverkehrsamt würden keine Einwände bestehen. Es erfolgt auch keine Inanspruchnahme von erforderlichen barrierefreien Flächen.",
+          "In der Stadtratssitzung am 25.01.2007 (VL 5/2007) hat der Stadtrat folgendes beschlossen: Die Außenbewirtschaftung wird grundsätzlich auf die Breite der jeweiligen Gebäudefront begrenzt. Ausnahmen hiervon sind allenfalls zulässig, wenn die jeweiligen Nachbarn zustimmen."
+        ],
+        "costs": [
+          "Ca. 350€"
+        ],
+        "decision": [
+          "Der Erweiterung der Außenbestuhlungsfläche auf den Bereich des Nachbaranwesens Galgengasse 11 wird zugestimmt."
+        ]
+      }
+    },
+    {
+      "number": "2.3",
+      "title": "Generalsanierung Topplerturnhalle, Topplerweg 17",
+      "reference": "VL-262/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Der Landkreis Ansbach plant die Generalsanierung der Topplerturnhalle im Topplerweg 17. Bauplanungsrecht:",
+          "Das Vorhaben befindet sich gem. § 30 BauGB im qualifizierten Bebauungsplan III A der Stadt Rothenburg und ist bauplanungsrechtlich zulässig.",
+          "Bauordnungsrecht:",
+          "Es handelt sich um einen Sonderbau. Die Generalsanierung löst keinen zusätzlichen Stellplatzbedarf aus. Die Abstandsflächen werden nicht verändert. Der Brandschutznachweis ist beigefügt. Vom Brandschutz werden folgende Abweichungen gemäß Art 63 Abs. 1 BayBO beantragt:",
+          "1. Einordnung in Gebäudeklasse 5 (Art. 2 Abs. 3 BayBO), Bewertung im Brandschutznachweis als Gebäudeklasse 3",
+          "Begründung/Kompensation:",
+          "Aufgrund der organisatorischen und technischen Zusammenhänge mit dem best. Schulgebäude (Größe und Höhe) wird die Turnhalle in Gebäudeklasse 5 eingewertet. Aufgrund der baulichen und brandschutztechnischen Selbständigkeit wird bei der Bewertung materiellen Anforderungen auf die Gebäudeklasse 3 zurückgegangen.",
+          "2. Öffnungen in Brandwänden unzulässig, Art. 28 Abs. 8 BayBO",
+          "Öffnungen in Brandwand: Verglasungen ohne Feuerwiderstandsfähigkeit",
+          "Begründung/Kompensation:",
+          "Bestehende Verglasung zur Belichtung des Flurs notwendig; Bestehende Brandmeldeanlage des Schulgebäudes wird auf die Turnhalle erweitert; Personenrettung vorrangig; Im Brandfall wird im Schulgebäude und in der Turnhalle frühzeitige Detektierung und Alarmierung sichergestellt.",
+          "Nachbargrundstücke gehören der Stadt Rothenburg."
+        ],
+        "costs": [],
+        "decision": [
+          "Das gemeindliche Einvernehmen wird erteilt."
+        ]
+      }
+    },
+    {
+      "number": "2.4",
+      "title": "An der Landhege 27, Antrag auf Befreiung - Errichtung einer Dachterrasse",
+      "reference": "VL-278/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Vorhaben:",
+          "Auf dem Flachdach des Mehrfamilienwohnhauses soll eine Dachterrasse errichtet werden.",
+          "Die Umwehrung der Dachterrasse soll mit einem Glasgeländer erfolgen.",
+          "Bauplanungsrecht:",
+          "Der Bebauungsplan sieht für den Bereich ein begrüntes Flachdach vor. Das bereits erteilte Zugeständnis der Stadt für den umlaufenden Kiesstreifen auf dem Flachdach ist eigentlich schon eine Abweichung von dieser Festsetzung und hätte einer gesonderten Befreiung bedurft.",
+          "Die jetzt zusätzlich entstehende befestigte Fläche der Dachterrasse auf dem begrünten Flachdach bedarf einer gesonderten Befreiung.",
+          "Von dem Geländer und der Dachterrasse als solches gehen Wirkungen wie von einem Gebäude aus, so dass hier in einem Teilbereich ein zusätzliches Geschoss entsteht, welches nach den Festsetzungen des Bebauungsplans nicht zulässig ist und hierfür dann noch eine weitere Befreiung notwendig wäre.",
+          "Seitens des Stadtbauamtes kann beiden Befreiungen aus städtebaulichen Gründen nicht zugestimmt werden.",
+          "Der vom Antragsteller vorgetragenen Begründung zur Erteilung der Befreiungen kann nicht gefolgt werden. Es liegt keine unbillige Härte vor, wenn die Genehmigung zur Errichtung einer weiteren Freifläche versagt wird. Eine Würdigung der vorgetragenen Begründung erfolgt mündlich in der Sitzung."
+        ],
+        "costs": [],
+        "decision": [
+          "Das gemeindliche Einvernehmen zur Erteilung von zwei Befreiungen von den Festsetzungen des Bebauungsplans XIII – Tektur 5 wird versagt."
+        ]
+      }
+    },
+    {
+      "number": "2.5",
+      "title": "Bauvoranfrage - Neubau eines Einfamilienhauses, Schnepfendorf 7 (Flur-Nr. 838)",
+      "reference": "VL-266/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Der Antragsteller plant die Errichtung eines Einfamilienhauses auf dem Grundstück Flur-Nr. 838 der Gemarkung Leuzenbronn (Schnepfendorf).",
+          "Bauplanungsrecht:",
+          "Das o. g. Grundstück grenzt an den Außenbereich. Südlich von dem Grundstück ist schon eine Bebauung vorhanden. Daher könnte diese neue Baufläche der Ortsabrundung nach Westen dienen.",
+          "Das Vorhaben würde sich nach Art und Maß der baulichen Nutzung, der Bauweise und der überbaubaren Grundstücksfläche in die Umgebung einfügen. Die Erschließung ist gesichert.",
+          "Aus städtebaulicher Sicht kann der Voranfrage zugestimmt werden."
+        ],
+        "costs": [],
+        "decision": [
+          "Auf der Grundlage der eingereichten Unterlagen kann das gemeindliche Einvernehmen zur Bebauung des Grundstückes Fl.Nr. 838 – Gemarkung Leuzenbronn in Aussicht gestellt werden."
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "title": "Vergaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "3.1",
+      "title": "Hosp. Gebäude Spitalgasse 48, Rothenburg ob der Tauber; Umbau zum Schülerwohnheim – Natursteinarbeiten innen – Nachtrag 3, Massenmehrungen",
+      "reference": "VL-280/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Technik",
+        "background": [
+          "Die Fa. Herbst, Dinkelsbühl, erhielt am 21.03.2016 den Auftrag für die Natursteinarbeiten innen bei o.g. Baumaßnahme mit einer Auftragssumme von EUR 66.072,47. Der erste Nachtrag für Mehrmengen beim Austausch defekter Altergänzungen bei den Fenstern über EUR 14.337,12 wurde bereits genehmigt.",
+          "Genehmigt ist auch der zweite Nachtrag über EUR 28.751,17 welcher sich nach Abnahme der alten, losen Farb- und Putzschichten von Fenster- und Türgewänden ergab. Hier wurden mehr verdeckte Schäden sichtbar als vermutet bzw. ausgeschrieben. Dies ebenso nach Ausbau der alten Fenster an den Innengewänden der Fenster.",
+          "Nach Baufortschritt und Erfordernis ergaben sich wie in der v.g. Begründung zu Nachtrag 2 aufgeführt, weitere Massenmehrungen. Von der Fa. Herbst liegt darüber das Nachtragsangebot Nr. 3 vom 28.07.2017 über EUR 11.257,01 vor.",
+          "Das Nachtragsangebot wurde vom beauftragten Architekturbüro Grellmann Kriebel Teichmann, Würzburg, fachlich und rechnerisch geprüft. Das Stadtbauamt schließt sich nach Prüfung aller Kriterien dem Vorschlag des Architekturbüros über die Vergabe des Nachtrages an die Fa. Herbst an. Auftragsgrundlage ist das v.g. Angebot."
+        ],
+        "costs": [
+          "Mittel stehen im Rahmen der Gesamtbaumaßnahme zur Verfügung.",
+          "Die Nachträge sind in der aktuellen Kostenkontrolle / Kostenfortschreibung bereits berücksichtigt. Die Gesamtkostenprognose ändert, bzw. erhöht sich dadurch nicht."
+        ],
+        "decision": [
+          "Der Nachtragsauftrag für die Massenmehrungen bei Rissesicherung, Festigung, Vernadelung, Ergänzung von Schadstellen etc. beim Umbau des hosp. Gebäudes Spitalgasse 48 zum Schülerwohnheim an die Fa. Herbst, Dinkelsbühl, wird genehmigt. Auftragsgrundlage ist das Nachtragsangebot vom 28.07.2017; die Auftragssumme beträgt EUR 11.257,01."
+        ]
+      }
+    },
+    {
+      "number": "3.2",
+      "title": "Verwaltungsgebäude Grüner Markt 1, Rothenburg ob der Tauber, Energetische Sanierung Dach, Fassade, teilweise Beleuchtung und Fenstererneuerung- Natursteinarbeiten, Nachtrag 4",
+      "reference": "VL-277/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Die Fa. Herzig GmbH, Rot am See, erhielt am 16.03.2017 den Auftrag über o. g. Arbeiten mit einer Auftragssumme von EUR 49.598,32 ./. 7 % Nachlass o.B. ergibt EUR 46.126,44",
+          "Die Nachträge 1 bis 3 wurden bereits genehmigt EUR 37.756,07",
+          "Sie beinhalten u.a. die Reinigung der Natursteingewände, das abschnittweise",
+          "Einhausen des Gerüstes und zusätzliche Abklebe-/ Abdichtungsarbeiten und Massenmehrungen bei den Positionen Ausbau von Fremdkörpern und defekten Altantragungen.",
+          "Von der Fa. Herzig wurde am 06.09.2017 das Nachtragsangebot Nr. 4",
+          "In Höhe von EUR 14.666,43 vorgelegt. Im Zuge der restauratorischen Bearbeitung der Fenster- und Portalumrahmungen hat sich gezeigt, dass die Natursteinbauteile mit mehrschichtigen Farbsystemen dick überstrichen waren, so dass sich der genaue Umfang der defekten Mörtelstellen, bzw. der notwendigen neuen Ergänzungen mit Steinersatzmassen vor der Partikelstrahlreinigung nicht erkennen ließ. Nach der Reinigung zeigte sich ein wesentlich schlechterer Allgemeinzustand der Natursteinteile als angenommen. Vor allen Dingen wiesen die Gewände sehr viele verrostete Einbauteile auf und die Anzahl der zu erneuernden Fensterbänke erhöhte sich. Die vorgesehenen Reparaturmaßnahmen hätten an dieser Stelle keine langfristige Lösung dargestellt.",
+          "Das Nachtragsangebot wurde vom beauftragten Architekturbüro Ammon & Vogt, Creglingen, wirtschaftlich, fachtechnisch und rechnerisch geprüft; die Preise sind angemessen. Das Stadtbauamt schließt sich nach Prüfung aller Kriterien dem Vorschlag des Architekturbüros über die Vergabe des Nachtrags an."
+        ],
+        "costs": [
+          "Mittel stehen im Rahmen der Gesamtbaumaßnahme zur Verfügung. Die Nachträge sind in der aktuellen Kostenkontrolle / Kostenfortschreibung bereits berücksichtigt. Die Gesamtkostenprognose ändert, bzw. erhöht sich dadurch nicht."
+        ],
+        "decision": [
+          "Der Nachtrag Nr. 4 in Höhe von EUR 14.666,43 der Fa. Herzig GmbH, Rot am See, für die Natursteinarbeiten am Verwaltungsgebäude Grüner Markt 1 wird auf der Grundlage des Angebotes vom 06.09.2017 genehmigt."
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "5",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

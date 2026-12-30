@@ -1,0 +1,356 @@
+{
+  "meeting": {
+    "committee": "council",
+    "date": "2018-07-26",
+    "time": "19:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2018-07-19",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 28.06.2018",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Landtags- und Bezirkswahlen am 14.10.2018 Erfrischungsgeld für Wahlhelfer",
+      "reference": "VL-198/2018",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Einwohnermeldeamt",
+        "background": [
+          "Für die Durchführung der Landtags- und Bezirkswahlen am 14.10.2018 werden für die Besetzung der Wahlvorstände ca. 102 Wahlhelfer benötigt. Die Mitglieder der Wahlvorstände üben diese Tätigkeit ehrenamtlich aus, mit der Folge, dass für diese Tätigkeit kein Entgelt geleistet wird. Es soll deshalb ein Erfrischungsgeld in Höhe von 40€ gewährt werden. Das Erfrischungsgeld wird gemäß Art. 17 Abs. 1 und 2 LWG in dieser Höhe vom Freistaat Bayern an die Stadt Rothenburg ob der Tauber erstattet."
+        ],
+        "costs": [
+          "Mittel stehen bei Haushaltsstelle 0.0521.6329 zur Verfügung"
+        ],
+        "decision": [
+          "Bei den Landtags- und Bezirkswahlen wird den Wahlhelfern ein Erfrischungsgeld in Höhe von 40€ gewährt."
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "title": "Halbjahresbericht 2018",
+      "reference": "MI-56/2018",
+      "proposal": {
+        "kind": "Mitteilungsvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Die Haushaltssatzung der Stadt wurde am 04.05.2018 ausgefertigt und am 12.05.2018 bekannt gemacht. Neben den im Haushaltsplan 2018 enthaltenen Planansätzen wurden außerdem Haushaltsreste aus 2017 und den Vorjahren auf das Jahr 2018 übertragen, so dass sich das Gesamtvolumen an Ausgaben und Einnahmen erhöht.",
+          "A) Die Gesamtausgabeermächtigung des Haushaltes setzt sich demnach wie folgt zusammen:",
+          "Ausgabenseite:",
+          "Verw.haushalt Verw.haushalt Verm.haushalt Verm.haushalt Planausgaben in € Reste in € Planausgaben in Reste in € €",
+          "[Tabelle im Original]",
+          "Einnahmenseite:",
+          "Verw.haushalt Verw.haushalt Verm.haushalt Verm.haushalt Planeinnahmen in € Reste in € Planeinnahmen in Reste in € €",
+          "[Tabelle im Original]",
+          "Der Einnahmeüberschuss des Verwaltungshaushaltes im ersten Halbjahr 2017 beträgt rd. 3,9 Mio. €. Im Vergleich zum ersten Halbjahr 2017 (5,6 Mio. €) fällt der Einnahmeüberschuss deutlich geringer aus. Hier wirkt sich vor allem aus, dass das Gewerbesteueraufkommen rund 0,8 Mio. € unter dem Ansatz liegt (siehe unten B). Im Vergleichszeitraum 2017 lag das Gewerbesteuersoll rd. 1 Mio. EUR über dem Ansatz (7,9 Mio. €) und ging dann in der zweiten Jahreshälfte zurück auf rd. 8,4 Mio. €, lag damit aber immer noch über dem geplanten Ansatz.",
+          "B) Entwicklung des Anordnungssoll bei den wichtigsten Einnahmearten im Verwaltungshaushalt:",
+          "[Tabelle im Original]",
+          "C) Entwicklung der Ausgaben des Verwaltungsaushalts",
+          "[Tabelle im Original]",
+          "Die Ausgaben des Verwaltungshaushaltes liegen bisher innerhalb der Planansätze. Noch nicht absehbar ist, wie die Notsicherung der Kaisersaaldecke den Haushalt zusätzlich belasten wird. Nachdem die Ausgabenseite des Verwaltungshaushaltes im Rahmen der Haushaltsaufstellung gekürzt wurde, sind hier -im Gegensatz zu den Vorjahren- keine größeren Einsparungen mehr zu erwarten. Bleibt es bei den geringeren Gewerbesteuereinnahmen, wird es bei der Gewerbesteuerumlage zu einer Einsparung von ca. 200 Tsd. € kommen. Ob die Zuführung an den Vermögenshaushalt in der eingeplanten Höhe erreicht wird bleibt unter den gegebenen Umständen fraglich.",
+          "D) Stand der größeren Investitionsmaßnahmen:",
+          "Hochschulcampus im Luitpoldschulgebäude (HhSt. 1.3122.9400 alt; HhSt. 1.3100.9400 neu) Die Umbaumaßnahme ist fast fertiggestellt. Es sind noch Restarbeiten im Gebäude notwendig. Die Fassade wird in ca. 3 Wochen fertiggestellt. Übergabe der Räumlichkeiten an die FH zur Möblierung u. weiteren Einrichtung ist am 25.07. erfolgt. Endgültige Nutzungsübergabe vss. Mitte September. Einweihungsfeier ist für den Oktober 2018 geplant. Bis dahin sollen auch die Außenanlagen und Parkplätze fertig sein. Die derzeitige Kostenprognose liegt bei rd. 4.148.000 €: Die Maßnahme wurde bei der Bayer. Landesstiftung (beantragte Fördersumme 208.000 €, bewilligte Fördersumme 195.000 €) und bei der StBau-Förderung (beantrage Fördersumme 184.000 €, Bewilligung steht noch aus) angemeldet.",
+          "Erweiterung Kindertageseinrichtung (HhSt. 1.4641.9400/9490) am Herterichweg",
+          "Momentan ist die Rohbaufirma vor Ort. Fertigstellung der Rohbauarbeiten sind für die 35. KW geplant. Termin für die Fertigstellung vss. März 2019. Derzeit liegt die Kostenberechnung bei ca. 792.000 €. Seitens der Regierung von Mittelfranken wurde eine Förderung von 412.000 € in Aussicht gestellt.",
+          "Innerörtliche Entlastungsstraße (Südosttangente) und Erschließung Industriegebiet",
+          "Die Baumaßnahme ist zu ca. 50% fertiggestellt. Kostenstand lt. Sachbuch (einschl. Grunderwerb) bei ca. 4,4 Mio. €.",
+          "Neugestaltung Burggasse BA II und Heringsbronnengäßchen (HhSt. 1.6331.9511 u. 1.7037.9535/.9536)",
+          "Die Maßnahme ist zu ca. 60% fertiggestellt. Der Termin zur endgültigen Fertigstellung wird sich wegen der aufwändigen archäologischen Untersuchungen auf vss. Frühjahr 2019 verzögern. Für die Maßnahme wurden Städtebaufördermittel in Höhe von voraussichtlich 258.000 € bewilligt bei Gesamtkosten von voraussichtlich 969.000 € (nur Straßenbau).",
+          "Haltestellenverlegung Topplerweg/Bensenstraße auf P 1 (HhSt. 1.6335.9511)",
+          "Die Aufträge zur Durchführung der Maßnahme (vss. Gesamtkosten 305.000 €) wurden erteilt. Es ist vorgesehen, die Maßnahme in 2018 durchzuführen. Die Förderung aus Mitteln des GVFG und des ÖPNV beträgt 145.100 €.",
+          "Errichtung einer neuen Heizung in der Kläranlage (HhSt. 1.7000.9401/9631/9690)",
+          "Das alte Gebäude ist zwischenzeitlich abgerissen. Ab der 30. KW soll mit dem Neubau begonnen werden. Wegen der Umplanung von Heizöl auf Gas hat sich hier eine Verzögerung ergeben.",
+          "Breitbandausbau (HhSt. 1.7610.9680-9682)",
+          "Bayer. Förderprogramm: Ausbau der NetCom ist abgeschlossen. Kosten rd. 828.000 €. Fördersumme ca. 745.000 €.",
+          "Deutsches Förderprogramm: Masterplan der Fa. TKT ist fertig. Kosten ca. 25.000 € (Förderung zu 100%).",
+          "Programm Höfebonus: Beratungsauftrag ist vergeben; Abrechnung vss. erst in 2019; Kosten ca. 4.200 € (keine Förderung).",
+          "Leerrohr-Mitverlegung: zukünftige Mitverlegung der Leerrohre muss aufgrund des Masterplanes noch intern abgestimmt werden.",
+          "Neubau Mehrzweckhalle (HhSt. 1.7620.9400 u.a.)",
+          "Alle Gewerke und Planungsleistungen sind abgerechnet. Der Verwendungsnachweis ggü. der Regierung von Mittelfranken kann vss. bis Ende der 31. KW abgegeben werden. Zwischengelagerter Erdaushub am Industriegebiet muss noch abgefahren und endgelagert werden. Kosten hierfür vss. 70.000 €.",
+          "Wohnungsmodernisierungen (HhSt. 1.8801.9400)",
+          "Das Projekt wurde in drei Bauabschnitte aufgeteilt. Von 17 Wohnungen sind 13 fertig. Komplette Fertigstellung ist für Sept./Okt. 2018 geplant. Geschätzte Gesamtkosten rd. 1.270.000 €. Förderung durch einen Zuschuss i.H.v. rd. 380.000 € und ein zinsvergünstigtes Darlehen i.H.v. rd. 760.000 €. Aktuell sind rd. 854.000 € abgerechnet. Die voraussichtlich Endabrechnungssumme wird bei ca. 1,37 Mio. € liegen.",
+          "E) Kassenbestand",
+          "Zum Ende des zweiten Quartals gab es einen Liquiditätsengpass. Bedingt durch Rückzahlungen bei der Gewerbesteuer und hohe Auszahlungen im Bereich des Bauamtes musste kurzfristig ein Kassenkredit in Anspruch genommen werden. Mit der Aufnahme eines Darlehens Anfang Juli wurde dieser Engpass wieder bereinigt."
+        ],
+        "costs": [
+          "Entfällt."
+        ],
+        "decision": []
+      }
+    },
+    {
+      "number": "4",
+      "title": "Bauleitplanung der Stadt Rothenburg ob der Tauber; Aufstellungsbeschluss für den Bebauungsplan Nr. XXX \"Am Himmelweiher\"",
+      "reference": "VL-199/2018",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Die Stadt Rothenburg ob der Tauber benötigt dringend neue Wohnbauflächen. Der Druck auf den Wohnungsmarkt und die Nachfragen nach Einfamilienhausgrundstücken nimmt in den letzten Jahren immens zu. Sowohl günstiger Wohnraum für einkommensschwächere Familien, Alleinerziehende, Studenten, Zeitarbeiter usw. als auch höherwertige Wohnungen mit Tiefgarage und Barrierefreiheit durch Aufzugsanlagen sind stark nachgefragt.",
+          "Die Baugebiete der Stadt wie Heckenacker Nord und Mitte, sowie Philosophenweg Ost und West sind größtenteils bebaut oder die noch freien Grundstücke für Interessenten reserviert. Da es derzeit auch eine große Nachfrage nach Gewerbe- und Industriegrundstücke gibt und mit der kommenden Neuansiedlung eines kunststoffverarbeitenden Betriebes auch mit weiterem Zuzug zu rechnen ist, steigt der Bedarf stetig an.",
+          "Im Osten des Stadtgebietes, zwischen der Schweinsdorfer Straße und der Würzburger Straße gelegen, konnte die Stadt Grundstücke von ca. 10 ha Fläche erwerben. Davon sind ca. 5 ha Wohnbaufläche, ca. 3,6 ha Grünfläche und ca. 1,5 ha öffentliche Verkehrsfläche. Diese Flächen sind bereits im Flächennutzungsplan der Stadt Rothenburg ob der Tauber als Wohnbauflächen dargestellt. Durch die im Norden gelegenen Einkaufsmärkte gibt es sogar ein mittleres Nahversorgungszentrum.",
+          "Ein erster Entwurf des Stadtbauamtes sieht nun für das Gebiet die Überplanung mit einem allgemeinen Wohngebiet vor. Es sollen Wohnbauflächen für Einfamilien- und Doppelhäuser entstehen, aber auch verdichteter Wohnungsbau mit teilweise Sozialbindung realisiert werden können.",
+          "Außerdem soll eine Fläche für einen Kindergarten vorgehalten werden.",
+          "Die Verkehrserschließung soll größtenteils an bereits vorhandene Straßen im Westen (Stettiner Straße, Wiesenstraße) erfolgen. Die internen Erschließungsstraßen sollen nicht als Durchfahrtsstraßen, sondern als verkehrsberuhigte Spielstraßen ausgebildet werden.",
+          "Im Osten wird der bestehende Feldweg als Verbindung von der Würzburger Straße mit Einkaufszentrum zur Schweinsdorfer Straße hin ausgebaut und dient damit auch der Entlastung der Innenstadt. Die Energieversorgung ist evtl. durch ein an der Schweinsdorfer Straße liegendes Blockheizkraftwerk realisierbar.",
+          "Der Gesamtbereich soll durch einen großzügigen Grünstreifen mittig im Baugebiet unterteilt werden. Diese Grünfläche dient dem Kaltluftabfluss von Ost nach West und soll als hochwertiges Naherholungsgebiet das Baugebiet aufwerten, aber auch der Gesamtbevölkerung dienen. Da das Gelände zu dieser Fläche hin abfällt, bietet sich die Anlage eines Sees an. Dieser „Himmelweiher“ wird lediglich durch Regenwasser aus dem gesamten Baugebiet gespeist und dient auch als Retentionsbecken und ist somit ökologisch sinnvoll. Der neue See wird nicht trocken fallen und ist somit eine große Bereicherung für das gesamte Gebiet. Im Osten schließt sich dann ein weiterer Grünzug an, der ebenfalls als Naherholungsbereich gestaltet werden soll. Hier setzt sich auch der Wasserlauf fort und wird nochmals über ein Retentionsbecken geführt.",
+          "Der Bebauungsplan wird vom Stadtbauamt erarbeitet, das Verfahren soll 2019 abgeschlossen werden. Frühestens im Jahr 2020 könnte mit dem Bau der Infrastruktur begonnen werden, so dass 2021 die ersten Grundstücke bebaubar wären.",
+          "Der Bebauungsplan soll im regulären Verfahren nach § 1 ff BauGB aufgestellt werden und erhält die Bezeichnung Nr. XXX „Am Himmelweiher“. Der Geltungsbereich des Bebauungsplanes „Am Himmelweiher“ befindet sich westlich des Flurweges „Am breiten Weg“, nördlich der Schweinsdorfer Straße, östlich der Wohnbebauung Wiesenstraße/Ulmenweg und südlich des Sondergebietes für Einzelhandel (Norma/Rewe) und ergibt sich im Übrigen aus dem beiliegenden Lageplan. Er umfasst folgende Flur-Nrn. der Gemarkung Rothenburg ob der Tauber:",
+          "2623, 2624, 2625, 2619/2, 2751, 2752, 2754, 2758 und Teilflächen der Flur-Nrn. 2625/1, 2620 und 2753."
+        ],
+        "costs": [],
+        "decision": [
+          "Der Stadtrat beschließt die Aufstellung des Bebauungsplanes XXX „Am Himmelweiher“ gemäß der Sachverhaltsdarstellung und des beiliegenden Lageplans. Der Aufstellungsbeschluss ist gemäß § 2 Abs. 1 BauGB öffentlich bekannt zu machen."
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "title": "Mehrzweckhalle, Friedrich-Hörner-Weg 11, Strom- und Wasserkosten - Haushaltsüberschreitung",
+      "reference": "VL-210/2018",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Zentrales Immobilienmanagement",
+        "background": [
+          "Strom-, Wasser- und Entsorgungskosten der Mehrzweckhalle fallen höher aus, als bei der Haushaltsplanung angenommen, zusätzlich wurden einige Monate aus 2017 im Haushaltsjahr 2018 gebucht."
+        ],
+        "costs": [
+          "Siehe Anlage."
+        ],
+        "decision": [
+          "Die überplanmäßigen Ausgaben bei HhSt. 0.7620.5440 (Mehrzweckhalle, Strom, Gas u.ä.) werden genehmigt. Deckung erfolgt durch Ausgabeeinsparungen bei HhSt. 0.7911.6329 (sonst.Förderung der Wirtschaft, sonst.Betriebsaufwand) und bei HhSt. 0.3100.5433 (Fremdreinigung Campus)."
+        ]
+      }
+    },
+    {
+      "number": "6",
+      "title": "Neupositionierung des Reichsstadtmuseums als RothenburgMuseum",
+      "reference": "VL-171/2018 1. Ergänzung",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Rothenburg Tourismus Service",
+        "background": [
+          "Dr. Christöphler erläutert den Ansatz einer gleichermaßen zukunftsfähigen wie nachhaltigen Neukonzeption des Reichsstadtmuseums. Die Neukonzeption fokussiert auf vier Kernbereiche:",
+          "– Verstärkte Einbeziehung der Geschichte des 19. und 20. Jahrhunderts und damit verbunden Steigerung der Identifikation der Einheimischen mit dem Museum",
+          "– Entwicklung eines Rundgangs „Das Wichtigste in 30 Minuten“ als attraktives „cash cow“- Produkt für Gäste",
+          "– Mehr „Augmented Reality“-Angebote im Zuge der alles umfassenden Digitalisierung",
+          "– Verbessertes Marketing durch eindeutige Namensgebung und Positionierung als RothenburgMuseum",
+          "Angesichts der defizitären Lage kann als Alternative zur Neukonzeption nur ein Rückbau als Museumseinrichtung in Betracht gezogen werden."
+        ],
+        "costs": [
+          "ca. 40.000 €, davon ist die Hälfte förderfähig durch die Landesstelle für die nichtstaatlichen Museen in Bayern"
+        ],
+        "decision": [
+          "Der Stadtrat beschließt, das Reichsstadtmuseum im Jahr 2019 in RothenburgMuseum umzubenennen."
+        ]
+      }
+    },
+    {
+      "number": "7",
+      "title": "Bevollmächtigung des Vertreters der Stadt zur Beschlussfassung in der Gesellschafterversammlung der Stadtwerke Rothenburg ob der Tauber GmbH: 1. Feststellung des Jahresabschlusses 2017 2. Verwendung des Jahresüberschusses 2017 3. Entlastung des Aufsichtsrates",
+      "reference": "VL-200/2018",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "OB/RD Vorzimmer OB und RD",
+        "background": [
+          "Der Aufsichtsrat der Stadtwerke Rothenburg ob der Tauber GmbH hat in der Sitzung am 26.06.2018 den durch die Wirtschaftsprüfungsgesellschaft Rödl & Partner, Nürnberg erstellten Jahresabschluss und den Prüfbericht für das Wirtschaftsjahr 2017 geprüft. Der uneingeschränkte Bestätigungsvermerk wurde durch die Wirtschaftsprüfungsgesellschaft am 18.05.2018 erteilt.",
+          "Der Aufsichtsrat hat beschlossen, der Gesellschafterversammlung der Stadtwerke Rothenburg GmbH zu empfehlen, den vorgelegten und geprüften Jahresabschluss 2017 festzustellen, sowie die Gewinnverwendung zu beschließen und dem Aufsichtsrat die Entlastung zu erteilen.",
+          "Der Jahresabschluss und der Geschäftsbericht 2017 liegt zur Einsichtnahme für die Mitglieder des Stadtrats im SD-Net bereit.",
+          "Der Jahresüberschuss liegt bei 938.510,68 €."
+        ],
+        "costs": [
+          "Gewinnabführung an die Stadt Rothenburg ob der Tauber in Höhe von 235.000,00 € vor Steuern. (= 25 % des Jahresüberschusses, siehe Beschluss Stadtrat vom 25.07.2013 VL-239/2013)"
+        ],
+        "decision": [
+          "Der Vertreter der Stadt wird beauftragt und bevollmächtigt, in einer einzuberufenden Gesellschafterversammlung der Stadtwerke Rothenburg GmbH nachfolgende Beschlüsse zu fassen:",
+          "1. Den geprüften Jahresabschluss der Stadtwerke Rothenburg o.d.T. GmbH zum 31.12.2017 wie folgt festzustellen:",
+          "a) Bilanzsumme 31.492.588,77 €",
+          "b) Jahresüberschuss 938.510,68 €",
+          "2. Aus dem Jahresüberschuss in Höhe von 938.510,68 € werden 25 %, das ergibt aufgerundet auf volle T€ einen Betrag von 235.000,00 €, an die Gesellschafterin Stadt Rothenburg ob der Tauber ausgeschüttet. Der restliche Teil des Jahresüberschusses in Höhe von 703.510,68 € wird in die Gewinnrücklage eingestellt.",
+          "3. Dem Aufsichtsrat wird für das Geschäftsjahr 2017 die Entlastung erteilt."
+        ]
+      }
+    },
+    {
+      "number": "8",
+      "title": "Vergaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "8.1",
+      "title": "Rathaus, Marktplatz 1, Rothenburg ob der Tauber - Zimmererarbeiten",
+      "reference": "VL-202/2018 1. Ergänzung",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Technik",
+        "background": [
+          "Am 14.03.2018 sind im Kaisersaal große Putzstücke von der westlichen Wand zum Feuerkessel abgestürzt. Es wurde sofort ein Arbeitsgerüst aufgebaut um die Ursache zu ergründen. Nachdem weitere Putzflächen mechanisch entfernt wurden, zeigte sich, dass die Mauerlatte komplett zerstört ist. Eine bei einem Institut für Holzqualität und Holzschäden in Hamburg in Auftrag gegebene Untersuchung des Holzstaubes ergab Moderfäulepilze, Braunfäuleerreger, Hinweise auf Kellerschwamm, Insektenfraß, Schimmel und Blaufäule.",
+          "Das hier gegebene Schadenpotential hat es unumgänglich gemacht die Traufseite West des Alten Rathauses zu öffnen, um Klarheit über den Grad der Zerstörung zu erhalten.",
+          "Nachdem die Traufe jetzt offen und entschuttet ist, stellt sich die Lage wie folgt dar:",
+          "25 der Balkenköpfe der Kaisersaaldecke müssen zimmermannsmäßig erneuert werden. Da für diese Arbeiten der Kaisersaal gesperrt werden muss und auch weitestgehend innen eingerüstet wird, werden im Zuge der Deckenarbeiten auch die Wände des Kaisersaals überarbeitet und frisch gestrichen. Auch die Fenster werden saniert.",
+          "Die Zimmererarbeiten müssen schnellstmöglich starten, die Sanierungsarbeiten im Kaisersaal können im Winter 2018/2019 gemacht werden.",
+          "1. Verfahren:",
+          "Auf Grund der Dringlichkeit der Leistung wird eine Freihändige Vergabe nach § 3 a Abs. 4 Satz 1 Nr. 2 VOB/A als zulässig erachtet.",
+          "Eine beschränkte Ausschreibung würde einige Wochen in Anspruch nehmen und es ist bei der derzeitigen Marktlage fraglich, ob überhaupt weitere Zimmererfirmen Angebote abgeben würden. Bei weiteren Verzögerungen wäre die Durchführung des „Reiterlesmarktes“ evtl. nicht mehr möglich.",
+          "2. Anzahl der Bieter:",
+          "Von den vom Stadtbauamt zur Angebotsabgabe aufgeforderten Firmen gaben zwei Bieter ein Angebot ab.",
+          "3. Vergabevorschlag:",
+          "Das Stadtbauamt schlägt nach Wertung und Prüfung der eingereichten Angebote vor, der Fa. Lederer-Zimmerei GmbH, Flachslanden, den Auftrag für die Zimmererarbeiten am Rathausdach und der Decke des Kaisersaals auf der Grundlage des Angebotes vom 13.07.2018 zu erteilen."
+        ],
+        "costs": [
+          "Mittel sind im Haushalt 2018 (HhSt. 0.3650.5000 lfd. Unterhalt Rathaus, Schäferskirche, Fleischhaus, Blasiuskapelle – noch verfügbar am 16.07.2018 EUR 17.978,44) für diese Maßnahme nicht eingeplant.",
+          "Erforderlich werden für Statik ca. EUR 10.000,-- Gerüstbauarbeiten (außen) ca. EUR 8.000,-- für das Gerüst im Kaisersaal (für Malerarbeiten) ca. EUR 10.000,-- für die Maler- und Putzarbeiten im Kaisersaal, ca. EUR 25.000,-- für Regiearbeiten ( z.B. Schutt entfernen) ca. EUR 15.000,-- für Zimmererarbeiten, ca. EUR 70.000,-- für Restaurator, ca. EUR 10.000,-- für Fenster, ca. EUR 10.000,-- Gesamtsumme ca. EUR 158.000,--"
+        ],
+        "decision": [
+          "Der Auftrag für die Zimmererarbeiten am Rathausdach und der Decke des Kaisersaals wird der Fa. Lederer-Zimmerei GmbH, Flachslanden, erteilt. Auftragsgrundlage ist das Angebot vom 13.07.2018; die Auftragssumme beträgt EUR 60.749,33.",
+          "Die erforderlichen überplanmäßigen Haushaltsmittel werden genehmigt. Deckung erfolgt durch Ausgabeeinsparung durch eine geringere Zuführung vom Verwaltungshaushalt zum Vermögenshaushalt."
+        ]
+      }
+    },
+    {
+      "number": "8.2",
+      "title": "Kläranlage, Creglinger Str. 1 a, Rothenburg ob der Tauber - Austausch Zulaufförderschnecken",
+      "reference": "VL-193/2018",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Zentrale Vergabestelle",
+        "background": [
+          "1. Verfahren:",
+          "Die Arbeiten wurden auf der Grundlage der Vergabe- und Vertragsordnung für Bauleistungen (VOB/A) i. V. m. der Bekanntmachung des Bayerischen Staatsministeriums des Innern über die Vergabe von Aufträgen im kommunalen Bereich vom 14.10.2005; zuletzt geändert durch Bekanntmachung vom 07.12.2016, beschränkt ausgeschrieben.",
+          "2. Anzahl der Bieter:",
+          "Von den drei von der Zentralen Vergabestelle zur Angebotsabgabe aufgeforderten Firmen beteiligte sich am Eröffnungstermin ein Bieter.",
+          "3. Vergabevorschlag des Ingenieurbüros:",
+          "Das Büro b-a-u Ingenieurgesellschaft mbH, Puchheim schlägt nach Prüfung und Wertung des eingereichten Angebotes vor, der Fa. Kuhn GmbH, [Anschrift im Original] den Auftrag auf der Grundlage des Angebotes vom 21.06.2018 zu erteilen.",
+          "4. Vergabevorschlag der Zentralen Vergabestelle:",
+          "Nach Prüfung aller Zuschlags- und Eignungskriterien schließt sich die Zentrale Vergabestelle dem Vergabevorschlag des Ingenieurbüros an."
+        ],
+        "costs": [
+          "Mittel stehen im Haushalt zur Verfügung. Kostenschätzung: brutto 115.600,00 €; Auftragssumme: brutto 105.704,53 €; Minderkosten: brutto 9.895,47 €."
+        ],
+        "decision": [
+          "Der Auftrag für den Austausch der Zulaufförderschnecken in der Kläranlage, Creglinger Str. 1a, Rothenburg ob der Tauber wird der Fa. Kuhn GmbH, Höpfingen erteilt. Auftragsgrundlage ist das Angebot vom 21.06.2018; die Auftragssumme beträgt brutto 105.704,53 €."
+        ]
+      }
+    },
+    {
+      "number": "8.3",
+      "title": "Müllumladestation, An der Gothsteige 10, Rothenburg ob der Tauber - Baumeisterarbeiten",
+      "reference": "VL-197/2018",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Zentrale Vergabestelle",
+        "background": [
+          "1. Verfahren:",
+          "Die Arbeiten wurden auf der Grundlage der Vergabe- und Vertragsordnung für Bauleistungen (VOB/A) i. V. m. der Bekanntmachung des Bayerischen Staatsministeriums des Innern über die Vergabe von Aufträgen im kommunalen Bereich vom 14.10.2005; zuletzt geändert durch Bekanntmachung vom 07.12.2016, beschränkt ausgeschrieben.",
+          "2. Anzahl der Bieter:",
+          "Von den zehn von der Zentralen Vergabestelle zur Angebotsabgabe aufgeforderten Firmen beteiligten sich am Eröffnungstermin acht Bieter.",
+          "3. Vergabevorschlag Architektur- Ingenieurbüro:",
+          "Es wurde kein Ingenieurbüro beauftragt. Die Prüfung und Wertung der Angebote erfolgte von der Zentralen Vergabestelle in enger Zusammenarbeit mit dem Tiefbauamt.",
+          "4. Vergabevorschlag der Zentralen Vergabestelle:",
+          "Es wurden keine Nebenangebote eingereicht. Ein Preisnachlass wurde von keinem Unternehmen gewährt. Die formale und rechnerische Prüfung der Angebote erfolgte durch die Zentrale Vergabestelle. Die eingereichten Angebote sind vollständig. Die geforderten Bietereinträge wurden ausgefüllt. Es liegen keine Ausschlussgründe gegen die Bieter vor. Die fachtechnische Prüfung erfolgte durch das Tiefbauamt. Das wirtschaftlichste Angebot wurde von der Fa. Sindel Hochbau GmbH, [Anschrift im Original] abgegeben.",
+          "Die Zentrale Vergabestelle schlägt nach Prüfung und Wertung der eingereichten Angebote vor, der Fa. Sindel Hochbau GmbH, Dombühl den Auftrag auf der Grundlage des Angebotes vom 21.06.2018 zu erteilen."
+        ],
+        "costs": [
+          "Mittel stehen im Haushalt zur Verfügung. Kostenschätzung: brutto 219.000,00 €; Auftragssumme: brutto 245.436,07 €; Mehrkosten: brutto 26.436,07 €. Die Angebotssumme der Fa. Sindel Hochbau GmbH, Dombühl liegt über den Ansätzen der Kostenschätzung. Die höheren Einheitspreise sind der aktuellen Marktsituation geschuldet und deswegen derzeit als marktüblich anzusehen."
+        ],
+        "decision": [
+          "Der Auftrag für Baumeisterarbeiten an der Müllumladestation, An der Gothsteige 10, Rothenburg ob der Tauber wird der Fa. Sindel Hochbau GmbH, Dombühl erteilt. Auftragsgrundlage ist das Angebot vom 21.06.2018. Die Auftragssumme beträgt brutto 245.436,07 €."
+        ]
+      }
+    },
+    {
+      "number": "8.4",
+      "title": "Rekultivierung Deponie Blinksteige",
+      "reference": "MI-57/2018",
+      "proposal": {
+        "kind": "Dringlichkeitsentscheidung",
+        "department": "Tiefbau Technik",
+        "background": [
+          "Der Auftrag für die Rekultivierung der Deponie Blinksteige (1. Bauabschnitt – östliche Fläche) wurde am 30.04.2018 an die Fa. Semmer GmbH, Insingen, erteilt. Der Leistungsumfang hatte eine Fläche von ca. 12.500 m² mit einer Auftragssumme von 284.758,80 €.",
+          "Aus der Baumaßnahme Entlastungsstraße kamen ca. 10.000 m³ Erdmaterial, welches bei der Ausschreibung nicht berücksichtigt war. Im Lauf der Maßnahme erhielten wir vom WWA Ansbach 3264 m³ zusätzliches geeignetes Erdmaterial, welches wir für die Rekultivierungsmaßnahme sehr gut gebrauchen konnten. Somit kommen 13.264 m³ Erdmaterial dazu, was eine Kostenerhöhung von ca. 110.000,00 € verursacht.",
+          "Es ist noch Erdmaterial übrig. Zusätzlich muss kurzfristig ca. 7.500 m³ Erdmaterial vom Grundstück Teknor Germany GmbH, das von der Baumaßnahme Mehrzweckhalle dort zwischengelagert wurde, abgefahren werden.",
+          "Die Fa. Semmer wird voraussichtlich am Dienstag, 17.07.2018, mit dem 1. Bauabschnitt fertig und die Baumaschinen abziehen. Das Angebot der Fa. Semmer war 16 % günstiger als das des zweitplatzierten Bieters. Bei einer neuen Ausschreibung ist bei der momentanen Auftragslage der Baufirmen nicht mit einem günstigeren Angebot zu rechnen. Um das noch vorhandene Erdmaterial kostengünstig einbauen zu können, wäre eine Auftragserweiterung um nochmals ca. 60.000,00 € nötig.",
+          "Aus den vorgenannten Gründen (die Fa. Semmer kann das günstige Angebot für die Auftragserweiterung nur aufrecht erhalten, wenn die Durchführung der Maßnahme sofort im Anschluss an den 1. Bauabschnitt erfolgt) wurde durch Herrn Oberbürgermeister Hartl am 16.07.2018 für die Massenmehrung zum Auftrag an die Fa. Semmer vom 30.04.2018, die Auftragserweiterung für den Einbau des noch vorhanden Erdmaterials in Höhe von ca. 60.000,00 € sowie für die Haushaltsüberschreitung bei HhSt. 1.7201.9660 um 120.000,00 € eine Dringlichkeitsentscheidung gem. Art. 37 Abs. 3 GO getroffen."
+        ],
+        "costs": [
+          "Bei HhSt. 1.7201.9660 waren HhReste in Höhe von 415.000,00 € vorhanden. Über die HhSt. sind die Kosten der Fa. Semmer (395.000,00 €), des Ing. Büros Spotka (20.000,00 €), des Ing. Büros Härtfelder (35.000,00 €) und Aufwendungen für diverse Vorarbeiten abzuwickeln. Zusammen mit der Auftragserweiterung werden noch HhMittel in Höhe von ca. 120.000,00 € benötigt.",
+          "Deckung für die HhÜberschreitung kann durch Mehreinnahmen bei HhSt. 1.7201.3450 (Abfallbeseitigung, Verkauf von beweglichen Sachen) und bei HhSt. 1.7610.3613 (Breitbandförderung) erfolgen."
+        ],
+        "decision": []
+      }
+    },
+    {
+      "number": "8.5",
+      "title": "Errichtung von Wartehäusern, Busbahnhof Am Friedrich-Hörner-Weg, Rothenburg ob der Tauber - Schlosserarbeiten",
+      "reference": "VL-194/2018",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Zentrale Vergabestelle",
+        "background": [
+          "1. Verfahren:",
+          "Die Arbeiten wurden auf der Grundlage der Vergabe- und Vertragsordnung für Bauleistungen (VOB/A) i. V. m. der Bekanntmachung des Bayerischen Staatsministeriums des Innern über die Vergabe von Aufträgen im kommunalen Bereich vom 14.10.2005; zuletzt geändert durch Bekanntmachung vom 07.12.2016, beschränkt ausgeschrieben.",
+          "2. Anzahl der Bieter:",
+          "Von den sieben von der Zentralen Vergabestelle zur Angebotsabgabe aufgeforderten Firmen beteiligten sich am Eröffnungstermin zwei Bieter.",
+          "3. Vergabevorschlag des Ingenieurbüros:",
+          "Das Büro Planungsschmiede Braun, Würzburg schlägt nach Prüfung und Wertung der eingereichten Angebote vor, der Fa. Team Tejbrant Stadtmobilar GmbH, [Anschrift im Original] den Auftrag auf der Grundlage des Angebotes vom 02.07.2018 zu erteilen.",
+          "4. Vergabevorschlag der Zentralen Vergabestelle:",
+          "Nach Prüfung aller Zuschlags- und Eignungskriterien schließt sich die Zentrale Vergabestelle dem Vergabevorschlag des Ingenieurbüros an."
+        ],
+        "costs": [
+          "Mittel stehen im Haushalt zur Verfügung. Kostenschätzung: brutto 50.000,00 €; Auftragssumme: brutto 49.734,67 €; Minderkosten: brutto 265,33 €."
+        ],
+        "decision": [
+          "Der Auftrag für die Schlosserarbeiten zur Errichtung von Wartehäusern, Busbahnhof Am Friedrich-Hörner-Weg, Rothenburg ob der Tauber wird der Fa. Team Tejbrant Stadtmobilar GmbH, Teltow, erteilt. Auftragsgrundlage ist das Angebot vom 02.07.2018; die Auftragssumme beträgt brutto 49.734,67 €."
+        ]
+      }
+    },
+    {
+      "number": "9",
+      "title": "Namensgebung für die Mehrzweckhalle",
+      "reference": "VL-173/2018 1. Ergänzung",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Rothenburg Tourismus Service",
+        "background": [
+          "Die Beratungen zur Namensgebung der neuen Mehrzweckhalle endeten im Frühjahr 2017 ergebnislos. Nachdem nun etwas Zeit verstrichen ist und bevor sich der Name „Mehrweckhalle“ oder „MZH“ verfestigt – bspw. auf den Stelen des dringend zu renovierenden Fußgängerleitsystems, soll an dieser Stelle ein nochmaliger Anlauf unternommen werden.",
+          "Aus nachstehenden Gründen erachtet die Dienststelle V die Namensgebung Haneda-Halle für Rothenburg odT als erfolgversprechend:",
+          "– In den letzten Jahren legt Rothenburg ob der Tauber ja gesteigerten Wert auf die Wahrnehmung als internationaler Wirtschaftsstandort. Die Namensgebung unterstreicht die Internationalität und vertieft die Bindung des Managements des viertgrößten Verkehrsflughafens der Welt (über 85 Mio. Passagiere p.a.) an Rothenburg ob der Tauber. (Zum Vergleich Flughafen Frankfurt/Main liegt auf Platz 14 der weltgrößten Flughäfen, Basis 2017.)",
+          "– Für die Wahrnehmung Rothenburgs als Industrie- und Gewerbestandort ist die Bindung an ein wirtschaftlich derart erfolgreiches und international wahrgenommenes Wirtschaftsunternehmen ein positiver Imagetransfer. (Es handelt sich um keinen touristisch motivierbaren Imagetransfer, sondern primär um einen, der internationale Geschäftsreisende adressiert.)",
+          "– Seit 2005 bestehen enge Beziehungen zwischen dem Flughafen Haneda und Rothenburg ob der Tauber. Die Kernaussage des Unternehmensleitbilds von Haneda entstammt Rothenburgs Spitaltor: „PAX INTRANTIBUS – SALUS EXEUNTIBUS“. Diese Botschaft aus Rothenburg odT ziert das Terminal 2 des Flughafens in zweifacher Form, einmal an der Außenwand des Terminalgebäudes und einmal in einem der Aufgangstürme über der Rolltreppe im Hauptgebäude, jeweils mit entsprechendem Hinweis auf Rothenburg odT.",
+          "– Die räumliche Nähe der Mehrweckhalle zum Spitaltor begünstigt die Namensgebung. Diese lässt sich mit der Prominenz des Segensspruches auch der einheimischen Bevölkerung besser vermitteln.",
+          "– Präsident Isao Takashiro zieht sich zunehmend aus dem aktiven Geschäft zurück, d.h. mit seinem Ausscheiden werden sich die Bindungen von Haneda in Richtung Rothenburg sicherlich lockern, wenn nicht gar lösen. Die Namensgebung dient der nachhaltigen Verstetigung der Partnerschaft zwischen Haneda und Rothenburg odT.",
+          "– Rothenburg odT braucht Geld. Die Namensgebung wird von japanischer Seite als Ehre wahrgenommen werden und Haneda wird sich in Hinblick auf Zuwendungen / Spenden mit Sicherheit dauerhaft erkenntlich zeigen.",
+          "– Die bevorstehenden Effekte der Olympiade 2020 in Tokyo werden Haneda noch zusätzlich in den Fokus der Wahrnehmung rücken. Derzeit wird eine zusätzliche Start- und Landebahn gebaut, um die erwartbaren Steigerungen an Flugverkehr und Passagierzahlen bewältigen zu können. Warum in diese gesteigerte Aufmerksamkeit nicht auch Rothenburg odT einrücken? Und: Die Olympischen Spiele stellen ja auch einen Bezug zur überwiegend sportlichen Nutzung der Mehrzweckhalle her.",
+          "– Traditionell pflegt Rothenburg odT auf vielen Ebenen enge Beziehungen zu Japan. Und: Die Japaner stehen Deutschland sehr positiv gegenüber.",
+          "– „Mehrzweckhalle“ oder „MZH“ sind reine Funktionsbegriffe ohne emotionalen Anker. Mit der Haneda-Halle lässt sich ein für Rothenburg odT positives, die Wirtschaftsförderung begünstigendes Story Telling fortführen.",
+          "– Die Alliteration Haneda und Halle wirkt phonetisch begünstigend. Haneda ist einfach auszusprechen und einfach zu schreiben."
+        ],
+        "costs": [
+          "Keine"
+        ],
+        "decision": [
+          "Der Stadtrat beschließt, die Mehrweckhalle in „Haneda-Halle“ umzubenennen."
+        ]
+      }
+    },
+    {
+      "number": "10",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "11",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "meeting": {
+    "committee": "council",
+    "date": "2017-01-26",
+    "time": "19:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2017-01-19",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 22.12.2016",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Vergaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2.1",
+      "title": "Umbau der Luitpoldschule zum Studienzentrum Rothenburg ob der Tauber, Hornburgweg 26 - Gerüstbauarbeiten",
+      "reference": "VL-9/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Von den vom Stadtbauamt im Rahmen einer beschränkten Ausschreibung zur Angebotsabgabe aufgeforderten Firmen beteiligten sich an der Submission acht Bieter. Das Architekturbüro Grellmann Kriebel Teichmann, Würzburg, schlägt nach Prüfung und Wertung der eingereichten Angebote vor, der Fa. AU Gerüstbau GmbH, Nürnberg den Auftrag auf der Grundlage des Angebotes vom 31.12.2016 zu erteilen. Nach Prüfung aller Kriterien schließt sich das Stadtbauamt dem Vorschlag des Architekturbüros an."
+        ],
+        "costs": [
+          "Mittel stehen im Rahmen der Gesamtbaumaßnahme zur Verfügung.",
+          "Kostenschätzung: EUR 62.700,21; Auftragssumme: EUR 63.198,41; Mehrkosten: EUR 498,20."
+        ],
+        "decision": [
+          "Der Auftrag für die Gerüstbauarbeiten beim Umbau der Luitpoldschule zum Studienzentrum Rothenburg ob der Tauber, Hornburgweg 26, wird der Fa. AU Gerüstbau GmbH, Nürnberg, erteilt. Auftragsgrundlage ist das Angebot vom 31.12.2016; die Auftragssumme beträgt EUR 64.488,17 ./. 2 % Nachlass ohne Bedingung."
+        ]
+      }
+    },
+    {
+      "number": "2.2",
+      "title": "Umbau der Luitpoldschule zum Studienzentrum Rothenburg ob der Tauber, Hornburgweg 26 - Rohbauarbeiten",
+      "reference": "VL-13/2017 1. Ergänzung",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Von den vom Stadtbauamt im Rahmen einer beschränkten Ausschreibung zur Angebotsabgabe aufgeforderten Firmen beteiligten sich an der Submission sechs Bieter. Das Architekturbüro Grellmann Kriebel Teichmann, Würzburg, schlägt nach Prüfung und Wertung der eingereichten Angebote vor, der Fa. Endres, Ergersheim, den Auftrag auf der Grundlage des Angebotes vom 14.01.2017 zu erteilen. Nach Prüfung aller Kriterien schließt sich das Stadtbauamt dem Vergabevorschlag des Architekturbüros an."
+        ],
+        "costs": [
+          "Mittel stehen im Rahmen der Gesamtbaumaßnahme zur Verfügung.",
+          "Kostenschätzung: EUR 206.710,14; Auftragssumme: EUR 210.761,79; Mehrkosten: EUR 4.051,65."
+        ],
+        "decision": [
+          "Der Auftrag für die Rohbauarbeiten für den Umbau der Luitpoldschule zum Studienzentrum Rothenburg ob der Tauber, Hornburgweg 26, wird der Fa. Endres, Ergersheim, erteilt. Auftragsgrundlage ist das Angebot vom 14.01.2017; die Auftragssumme beträgt EUR 210.761,79."
+        ]
+      }
+    },
+    {
+      "number": "2.3",
+      "title": "Kläranlage - Erneuerung Heizungsanlage, Planungsleistung",
+      "reference": "VL-316/2016",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Tiefbau Technik",
+        "background": [
+          "Die bestehende Heizungsanlage in der Kläranlage ist aufgrund des Alters äußerst störanfällig. Die einzelnen Komponenten sind im Wesentlichen aus den Baujahren 1997 bis 2001. Ferner ist die Regelungstechnik für die Heizung nicht an die übergeordnete Gebäudeleittechnik angebunden. Eine Anbindung mit der vorhandenen Technik ist auch nicht möglich, da die hierfür erforderlichen Bauteile aufgrund des Alters nicht mehr erhältlich sind. Zur Gewährleistung der Betriebssicherheit ist die Erneuerung der Anlage mit Anbindung an die Gebäudeleittechnik erforderlich.",
+          "Die derzeitige Heizungsanlage befindet sich im Keller des Betriebsgebäudes. Der vorhandene Zweistoffbrenner für Klärgas und Heizöl bereitet betriebliche Probleme mit erheblichem Wartungsaufwand. Vom Fachplaner wird deshalb vorgeschlagen, getrennte Brenner für Klärgas und Heizöl einzubauen. Aus Platzgründen ist dies im Keller jedoch nicht möglich. Ferner ist es sinnvoll, im Keller keine Betriebseinrichtungen mit Heizöl zu betreiben. Bei einer evtl. Überflutung bei Hochwasser lässt sich dadurch zumindest ein möglicher Ölschaden vermeiden.",
+          "Es ist deshalb vorgesehen, das bestehende und sanierungsbedürftige Nebengebäude (Baujahr 1970), in dem sich derzeit die Elektrowerkstatt und der Heizöltank befinden, abzubrechen und durch ein neues, größeres Gebäude (Kostenschätzung 160.000,-- €), in dem zusätzlich die Heizungsanlage eingebaut wird, zu ersetzen.",
+          "Für die Planung der Heizungsanlage und der Mess-, Steuer- und Regelungstechnik ist es erforderlich, ein Ingenieurbüro zu beauftragen. Von den zur Angebotsabgabe aufgeforderten 3 Ingenieurbüros haben 2 ein Honorarangebot vorgelegt. Das Büro Bautz, Ansbach, hat nach Wertung das wirtschaftlichste Angebot abgegeben. Auf Grundlage der Kostenberechnung in Höhe von 310.000,-- € beläuft sich die voraussichtliche Honorarsumme für die erforderlichen Leistungen auf 74.051,24 €. Einzelheiten sind in einem Ingenieurvertrag zu regeln."
+        ],
+        "costs": [
+          "Im Haushalt 2016 waren bei der HhSt. 1.7000.9631 für die Erneuerung der Kläranlagenheizung 120.000 € eingeplant.",
+          "Davon sollen im Rahmen der Rechnungslegung 2016 € 80.000 übertragen und anschließend auf die HhSt. 1.7000.9690 Planungsleistungen Heizung Kläranlage umgebucht werden. Damit kann der vorgesehene Ansatz 2017 in Höhe von 10.000 € bei dieser Haushaltsstelle entfallen. Dies wird in der 1. Fortschreibung zum Haushalt 2017 berücksichtigt."
+        ],
+        "decision": [
+          "Das Ingenieurbüro Bautz, Ansbach, wird mit der Planung, Ausschreibung und Objektüberwachung für die Erneuerung der Heizungsanlage und der Mess-, Steuer- und Regelungstechnik beauftragt. Die voraussichtliche Honorarsumme auf Grundlage der Kostenberechnung beläuft sich auf 74.051,24 €. Einzelheiten sind in einem Ingenieurvertrag auf Grundlage der HOAI zu regeln.",
+          "Der Übertragung der Haushaltsmittel des Jahres 2016 bei HhSt. 1.7000.9631 i.H.von 80.000 € sowie der Umbuchung dieser Haushaltsreste auf die HhSt. 1.7000.9690 wird zugestimmt."
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "4",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

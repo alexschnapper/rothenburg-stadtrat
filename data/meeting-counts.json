@@ -300,7 +300,7 @@
     "resolutions": 0
   },
   "2015-07-30": {
-    "items": 23,
+    "items": 29,
     "resolutions": 0
   },
   "2015-08-27-ferien": {
@@ -398,6 +398,290 @@
   "2016-12-22": {
     "items": 14,
     "resolutions": 1
+  },
+  "2017-01-19-kultur": {
+    "items": 7,
+    "resolutions": 2
+  },
+  "2017-01-26": {
+    "items": 6,
+    "resolutions": 4
+  },
+  "2017-02-09-finanz": {
+    "items": 3,
+    "resolutions": 1
+  },
+  "2017-02-13-bau": {
+    "items": 18,
+    "resolutions": 6
+  },
+  "2017-02-16": {
+    "items": 9,
+    "resolutions": 6
+  },
+  "2017-02-23": {
+    "items": 9,
+    "resolutions": 4
+  },
+  "2017-03-13-bau": {
+    "items": 13,
+    "resolutions": 5
+  },
+  "2017-03-16": {
+    "items": 8,
+    "resolutions": 4
+  },
+  "2017-03-23-finanz": {
+    "items": 3,
+    "resolutions": 1
+  },
+  "2017-03-30": {
+    "items": 10,
+    "resolutions": 2
+  },
+  "2017-04-03-bau": {
+    "items": 14,
+    "resolutions": 2
+  },
+  "2017-04-27": {
+    "items": 23,
+    "resolutions": 6
+  },
+  "2017-05-04-kultur": {
+    "items": 7,
+    "resolutions": 3
+  },
+  "2017-05-08-bau": {
+    "items": 12,
+    "resolutions": 3
+  },
+  "2017-05-18": {
+    "items": 11,
+    "resolutions": 4
+  },
+  "2017-06-19-bau": {
+    "items": 10,
+    "resolutions": 2
+  },
+  "2017-06-22": {
+    "items": 10,
+    "resolutions": 4
+  },
+  "2017-07-10-bau": {
+    "items": 17,
+    "resolutions": 7
+  },
+  "2017-07-20": {
+    "items": 3,
+    "resolutions": 1
+  },
+  "2017-07-27": {
+    "items": 21,
+    "resolutions": 7
+  },
+  "2017-08-28-ferien": {
+    "items": 9,
+    "resolutions": 3
+  },
+  "2017-09-18-bau": {
+    "items": 10,
+    "resolutions": 2
+  },
+  "2017-09-21-finanz": {
+    "items": 4,
+    "resolutions": 2
+  },
+  "2017-09-28": {
+    "items": 16,
+    "resolutions": 7
+  },
+  "2017-10-05-kultur": {
+    "items": 7,
+    "resolutions": 2
+  },
+  "2017-10-09-bau": {
+    "items": 14,
+    "resolutions": 4
+  },
+  "2017-10-26": {
+    "items": 20,
+    "resolutions": 6
+  },
+  "2017-11-30": {
+    "items": 14,
+    "resolutions": 5
+  },
+  "2017-12-07-finanz": {
+    "items": 5,
+    "resolutions": 2
+  },
+  "2017-12-11-bau": {
+    "items": 15,
+    "resolutions": 2
+  },
+  "2017-12-21": {
+    "items": 21,
+    "resolutions": 5
+  },
+  "2018-01-15-bau": {
+    "items": 12,
+    "resolutions": 2
+  },
+  "2018-01-18-finanz": {
+    "items": 4,
+    "resolutions": 1
+  },
+  "2018-01-25": {
+    "items": 8,
+    "resolutions": 3
+  },
+  "2018-02-08": {
+    "items": 6,
+    "resolutions": 3
+  },
+  "2018-02-19-bau": {
+    "items": 12,
+    "resolutions": 3
+  },
+  "2018-02-22": {
+    "items": 6,
+    "resolutions": 2
+  },
+  "2018-03-12": {
+    "items": 7,
+    "resolutions": 3
+  },
+  "2018-03-15": {
+    "items": 8,
+    "resolutions": 2
+  },
+  "2018-03-22": {
+    "items": 7,
+    "resolutions": 2
+  },
+  "2018-04-16-bau": {
+    "items": 25,
+    "resolutions": 2
+  },
+  "2018-04-26": {
+    "items": 17,
+    "resolutions": 8
+  },
+  "2018-05-14-bau": {
+    "items": 9,
+    "resolutions": 2
+  },
+  "2018-05-17": {
+    "items": 12,
+    "resolutions": 4
+  },
+  "2018-06-07-finanz": {
+    "items": 5,
+    "resolutions": 1
+  },
+  "2018-06-28": {
+    "items": 11,
+    "resolutions": 3
+  },
+  "2018-07-05-kultur": {
+    "items": 6,
+    "resolutions": 2
+  },
+  "2018-07-09-bau": {
+    "items": 9,
+    "resolutions": 2
+  },
+  "2018-07-26": {
+    "items": 15,
+    "resolutions": 5
+  },
+  "2018-08-30-ferien": {
+    "items": 8,
+    "resolutions": 3
+  },
+  "2018-09-20-bau": {
+    "items": 14,
+    "resolutions": 2
+  },
+  "2018-09-27": {
+    "items": 9,
+    "resolutions": 5
+  },
+  "2018-10-08-bau": {
+    "items": 10,
+    "resolutions": 0
+  },
+  "2018-10-11-finanz": {
+    "items": 4,
+    "resolutions": 2
+  },
+  "2018-10-25": {
+    "items": 10,
+    "resolutions": 4
+  },
+  "2018-11-12-bau": {
+    "items": 10,
+    "resolutions": 4
+  },
+  "2018-11-29": {
+    "items": 14,
+    "resolutions": 6
+  },
+  "2018-12-06-finanz": {
+    "items": 5,
+    "resolutions": 2
+  },
+  "2018-12-10-bau": {
+    "items": 8,
+    "resolutions": 1
+  },
+  "2018-12-20": {
+    "items": 12,
+    "resolutions": 5
+  },
+  "2019-01-31": {
+    "items": 14,
+    "resolutions": 4
+  },
+  "2019-02-11-bau": {
+    "items": 5,
+    "resolutions": 2
+  },
+  "2019-02-14": {
+    "items": 5,
+    "resolutions": 1
+  },
+  "2019-02-28": {
+    "items": 10,
+    "resolutions": 4
+  },
+  "2019-03-14": {
+    "items": 6,
+    "resolutions": 3
+  },
+  "2019-03-28": {
+    "items": 15,
+    "resolutions": 3
+  },
+  "2019-04-08-finanz": {
+    "items": 4,
+    "resolutions": 2
+  },
+  "2019-04-11": {
+    "items": 28,
+    "resolutions": 4
+  },
+  "2019-05-23": {
+    "items": 13,
+    "resolutions": 3
+  },
+  "2019-06-27": {
+    "items": 16,
+    "resolutions": 1
+  },
+  "2019-07-25": {
+    "items": 8,
+    "resolutions": 2
   },
   "2025-01-16": {
     "items": 8,

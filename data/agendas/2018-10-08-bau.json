@@ -1,0 +1,210 @@
+{
+  "meeting": {
+    "committee": "bau",
+    "date": "2018-10-08",
+    "time": "18:30",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2018-10-02",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Bauausschuss mit Werbebeirat",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "1.1",
+      "title": "Aufstellung von 2 Bekleidungspuppen am Anwesen Marktplatz 3",
+      "reference": "VL-249/2018",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Einwohnermeldeamt",
+        "background": [
+          "Am 17.09.2018 wurde ein Antrag auf Aufstellung von 2 Bekleidungspuppen inklusive eines Podestes vor dem Ladengeschäft Marktplatz 3, 91541 Rothenburg ob der Tauber gestellt. Das Podest soll die Standfestigkeit der Puppen gewährleisten. Im Ladengeschäft wird die Bekleidung der Puppen zum Verkauf angeboten. Das Grundmaß der Puppen beträgt 0,50m x 0,50m (Podest 0,75m x 0,75m). Die Gesamthöhe mit Podest beträgt 1,80m. Die Verwaltungsrichtlinie vom 16.05.2013 lässt nur 1 Figur je Ladengeschäft zu. Es ist abzuwägen, ob man eine Ausnahme zulässt. Der Antragsteller möchte keine klassische Warenpräsentation aufstellen."
+        ],
+        "costs": [
+          "€ 60,00"
+        ],
+        "decision": [
+          "Die Aufstellung von 2 Bekleidungspuppen wird erlaubt."
+        ]
+      }
+    },
+    {
+      "number": "2",
+      "title": "Bauausschuss",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2.1",
+      "title": "Entwässerungssatzung der Stadt Rothenburg ob der Tauber, Rückstauschutz",
+      "reference": "MI-76/2018",
+      "proposal": {
+        "kind": "Mitteilungsvorlage",
+        "department": "Hochbau Technik",
+        "background": [
+          "Anhand einer Präsentation wird über Möglichkeiten für den privaten Rückstauschutz informiert."
+        ],
+        "costs": [],
+        "decision": []
+      }
+    },
+    {
+      "number": "2.2",
+      "title": "Karl-Rahn-Weg 11, Antrag auf Befreiung - Neubau eines Einfamilienwohnhauses mit Garage",
+      "reference": "VL-226/2018 1. Ergänzung",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Mit Bescheid vom 27.12.2017 wurde das o. g. Vorhaben genehmigt. Die in den Eingabeplänen eingezeichnete Baugrenze und deren Abstand von 5 m zur nördlichen Grundstücksgrenze stimmt nicht mit der im Bebauungsplan Nr. XVII „Philosophenweg“ festgesetzten Baugrenze von 7 m überein.",
+          "Sämtliche Nachbarn stimmten dieser Planabweichung mit Erteilung der Unterschrift auf den Eingabeplänen zu. Im Rahmen des jetzigen Verfahrens wurde von einzelnen Anwohnern signalisiert, ihre erteilte Nachbarunterschrift zu widerrufen.",
+          "Eine Befreiung von den Baugrenzen wurde damals nicht beantragt. Aufgrund der Nachfrage eines angrenzenden Grundstückseigentümers, die im Bebauungsplan festgesetzten Baugrenzen mit den Abständen des mittlerweile im Rohbau fertiggestellten Vorhabens zu überprüfen, wurde die von den Festsetzungen des Bebauungsplanes abweichende Bauausführung festgestellt. Zwischenzeitlich wurde ein Antrag auf Befreiung von den Baugrenzen gestellt.",
+          "Bauplanungsrecht:",
+          "Das Hauptgebäude wurde um insgesamt 12,60 m² außerhalb der festgesetzten Baugrenze errichtet. Durch die im Bebauungsplan schräg verlaufende Baugrenze befindet sich das Wohngebäude an der nordwestlichen Ecke mit 2 m außerhalb dieser Baugrenze. An der nordöstlichen Ecke befindet sich das Gebäude innerhalb der Baugrenze.",
+          "Es ist formell eine Befreiung von den festgesetzten Baugrenzen des Bebauungsplanes Nr. XVII „Philosophenweg“ erforderlich. Einer Befreiung kann nach § 31 Abs. 2 BauGB zugestimmt werden, wenn die Grundzüge der Planung nicht berührt sind, das Bauvorhaben bzw. die Befreiung städtebaulich vertretbar und die Abweichung unter Würdigung der nachbarlichen Interessen mit den öffentlichen Belange vereinbar ist.",
+          "Die Grundzüge der Planung werden durch das Vorhaben nicht berührt, da der Gebietscharakter des Baugebiets erhalten bleibt. Die Festsetzung von Baugrenzen ist grundsätzlich ein städtebauliches Instrument, das eine gewisse „Einheitlichkeit“ hinsichtlich der Anordnung von Haupt- und Nebengebäuden sicherstellen soll. Durch die Verschiebung des Hauptgebäudes nach Norden ist zwar eine Unregelmäßigkeit hinsichtlich der Anordnung der Gebäude in der nördlichen Baureihe des Karl-Rahn-Weges erkennbar, jedoch stellt der aktuelle Standort des Gebäudes keine maßgebende Veränderung dar, die die beabsichtigte städtebauliche „Einheitlichkeit“ gefährden könnte. Damit ist die geringe Überschreitung der Baugrenze städtebaulich vertretbar.",
+          "Die Festsetzungen von Baugrenzen sind grundsätzlich nicht nachbarschützend, da aus den Festsetzungen des Bebauungsplanes, der Begründung oder anderen Vorgängen des Verfahrens nicht mit einer hinreichenden Deutlichkeit ein Planungswille der Stadt Rothenburg ob der Tauber erkennbar ist, dass die Festsetzung von Baugrenzen explizit nachbarschützend sind.",
+          "Die nach Art. 6 BayBO erforderliche Abstandsfläche zur nördlichen Grenze von 3 m wurden zweifelsohne eingehalten (tatsächlicher Abstand 5 m). Es ist auch nicht erkennbar, dass von dem näheren Heranrücken des Hauptgebäudes eine „erdrückende“ oder „abriegelnde“ Wirkung auf das nördliche Grundstück ausgeht, da das betroffene Baugrundstück Karl-Rahn-Weg 11 um ca. 1,60 m tiefer liegt als das nördliche Gebäude.",
+          "Die angrenzenden Nachbarn wurden durch den Bauherrn am Verfahren beteiligt. Zusätzlich fand am 26.09.2018 ein persönliches Gespräch mit den Beteiligten des Verfahrens statt. Die Eigentümer der angrenzenden Grundstücke haben dem o. g. Antrag bis auf den östlich liegenden Nachbarn nicht zugestimmt. Es wurden vereinzelt Argumente der beteiligten Nachbarn vorgetragen. Diese werden im pflichtgemäßen Ermessen in die Entscheidung mit einbezogen und entsprechend gewürdigt."
+        ],
+        "costs": [],
+        "decision": [
+          "Das Einvernehmen zur beantragten Befreiung von den Festsetzungen des Bebauungsplanes Nr. XVII „Philosophenweg“ hinsichtlich der Überschreitung der Baugrenze wird erteilt."
+        ]
+      }
+    },
+    {
+      "number": "2.3",
+      "title": "Kantstraße 7, Sanierung und Modernisierung Wohnhaus, Anbau Wintergarten, Einbau von Dachgauben und Neubau einer Garage",
+      "reference": "VL-251/2018",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Die Antragsteller planen den Anbau eines Wintergartens, den Einbau zweier Dachgauben sowie den Neubau einer Garage.",
+          "Bauplanungsrecht:",
+          "Das o. g. Vorhaben befindet sich im Geltungsbereich des Bebauungsplanes XVII „Philosophenweg“ und bedarf einer Befreiung von den Festsetzungen hinsichtlich der Dachgestaltung, da die Dachgauben mit einem flachgeneigten Dach (DN 5°) ausgebildet werden um eine zeitgemäße und zweckmäßige Wohnnutzung im Dachgeschoss zu ermöglichen. Anderweitige Befreiungen wurden nicht beantragt. Die Erschließung ist gesichert.",
+          "Bauordnungsrecht:",
+          "Die Abstandsflächen wurden offensichtlich eingehalten werden, jedoch muss noch ein berichtigter Abstandsflächenplan vorgelegt werden. Durch das o. g. Vorhaben entsteht kein erhöhter Bedarf an Stellplätzen. Die Nachbarn haben dem Bauantrag zugestimmt."
+        ],
+        "costs": [],
+        "decision": [
+          "Das gemeindliche Einvernehmen zum Anbau eines Wintergartens, den Einbau zweier Dachgauben sowie den Neubau einer Garage, sowie die erforderliche Befreiung hinsichtlich der Dachgestaltung der Dachgauben wird erteilt."
+        ]
+      }
+    },
+    {
+      "number": "2.4",
+      "title": "Darstellung der Kosten des Umbaus der Luitpoldschule zum Studienzentrum Rothenburg ob der Tauber, Hornburgweg 26 durch den Architekten",
+      "reference": "MI-77/2018",
+      "proposal": {
+        "kind": "Mitteilungsvorlage",
+        "department": "Hochbau Technik",
+        "background": [
+          "Herr Architekt Teichmann vom beauftragten Architekturbüro Grellmann Kriebel Teichmann, Würzburg, stellt in der Sitzung die Kostenentwicklung bei o.g. Baumaßnahme dar."
+        ],
+        "costs": [],
+        "decision": []
+      }
+    },
+    {
+      "number": "3",
+      "title": "Vergaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "3.1",
+      "title": "Umbau der Luitpoldschule zum Studienzentrum Rothenburg ob der Tauber, Hornburgweg 26 - Natursteinarbeiten, Massenmehrungen",
+      "reference": "VL-236/2018",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Technik",
+        "background": [
+          "Die Fa. Reinhold Herbst GmbH & Co. KG, Dinkelsbühl, erhielt am 17.03.2018 den Auftrag über o.g. Bauleistung mit einer Auftragssumme von EUR 37.443,17. Die Nachtragsangebote 1 bis 3 wurden bereits genehmigt (VL 67/2018) EUR 41.657,66. Von der Fa. Herbst liegt nun die Schlussrechnung mit rund EUR 107.000,-- vor.",
+          "Das ergibt eine Massenmehrung in Höhe von rund EUR 28.000,00 brutto.",
+          "Die Firma Herbst hat diese Massenmehrung nicht, wie vertraglich vereinbart, angekündigt.",
+          "Als Begründung schreibt die Firma Herbst:",
+          "„Die Massen einzelner Positionen weichen gegenüber der ersten Kartierung ab.",
+          "Da die erste Kartierung vor Oberflächenreinigung und Krustenreduktion stattfand, konnten offensichtlich nicht alle Schadensbilder erkannt werden.“",
+          "Bei all dem Baustress und dem engen Zeitplan hat Herr Herbst leider kein Zwischenaufmaß/Abschlag gemacht.",
+          "Dies gesteht Herr Herbst ein und kommt mit Einsparvorschlägen, die er gleich in der Schlussrechnung umgesetzt hat, entgegen.",
+          "Folgendes schreibt er zur Schlussrechnung, die sonst noch höher ausgefallen wäre:",
+          "„In unserer Schlussrechnung haben wir zur Kostenreduktion folgendes eingearbeitet:",
+          "a. Keine Mindestmengenregel nach VOB, Teil C, 5.4.3 bei Abrechnung nach Längenmaß (Längen < 1m werden mit 1m abgerechnet)",
+          "b. Aufgrund fehlender LV-Positionen rechnen wir den Restaurator/Meister als Facharbeiter ab.",
+          "c. Steinfestigung: aufgrund fehlender Positionen rechnen wir Einzelgrößen über 1000 cm² mit der größten vorhandenen Position (bis 1000 cm²) ab.",
+          "d. Nivellieren: aufgrund fehlender Positionen rechnen wir Einzelgrößen über 1000 cm² mit der größten vorhandenen Position (bis 1000 cm“) ab.",
+          "e. Ergänzung, profiliert: aufgrund fehlender Positionen rechnen wir Einzelgrößen über 800 cm² mit der größten vorhandenen Position (bis 800 cm²) ab.",
+          "f. Ergänzungen, unprofiliert: aufgrund fehlender Positionen rechnen wir Einzelgrößen über 800 cm² mit der größten vorhandenen Position (bis 800 cm²) ab.",
+          "Wir hoffen, mit unserem Entgegenkommen und der daraus resultierenden Kosteneinsparung, ein für alle Beteiligten annehmbares Ergebnis erzielt zu haben“",
+          "Ebenfalls in der Massenmehrung enthalten ist die Natursteinreinigung des Treppenhauses (welches erst später hinzukam – wurde mündlich vor Ort mit allen Beteiligten beschlossen) sowie das Verschließen der Gerüstankerlöcher die im Naturstein durch den Gerüstbauer gemacht wurden.",
+          "Die Schlussrechnung wurde vom beauftragten Architekturbüro fachlich und rechnerisch geprüft, die Preise sind angemessen.",
+          "Das Stadtbauamt schließt sich nach Prüfung aller Kriterien dem Vorschlag des Architekturbüros über die Genehmigung der Massenmehrungen an."
+        ],
+        "costs": [
+          "Mittel stehen momentan im Rahmen der Gesamtbaumaßnahme zur Verfügung."
+        ],
+        "decision": [
+          "Die Überschreitung der Auftragssumme im Gewerk Natursteinarbeiten beim Umbau der Luitpoldschule zum Studienzentrum Rothenburg ob der Tauber um ca. EUR 28.000,--wird genehmigt."
+        ]
+      }
+    },
+    {
+      "number": "3.2",
+      "title": "Umbau der Luitpoldschule zum Studienzentrum Rothenburg ob der Tauber, Hornburgweg 26 - Rohbauarbeiten, Nachtrag 17",
+      "reference": "MI-59/2018",
+      "proposal": {
+        "kind": "Dringlichkeitsentscheidung",
+        "department": "Hochbau Technik",
+        "background": [
+          "Die Fa. Endres GmbH, Ergersheim erhielt am 17.02.2017 den Auftrag über o.g. Bauleistung mit einer Auftragssumme von EUR 210.761,79 Die Nachträge 2 bis 16 in Höhe von insgesamt EUR 51.876,05 wurden bereits genehmigt.",
+          "Von der Fa. Endres liegt nun das Nachtragsangebot 17 über EUR 12.378,38 vom 03.08.2018 vor.",
+          "Es beinhaltet das Herstellen der Verbindung der Außenstele zum Gebäude durch Aufgraben, Kernbohrung, Leerrohr, Fundament, Pflasteraus- und –einbau (ca. EUR 5.200,--), sowie Massenmehrungen in verschiedenen Abbruchpositionen (ca. EUR 7.200,--).",
+          "Das Nachtragsangebot wurde vom beauftragten Architekturbüro Grellmann, Kriebel, Teichmann wirtschaftlich, fachtechnisch und rechnerisch geprüft; die Preise sind angemessen. Das Stadtbauamt schließt sich nach Prüfung aller Kriterien dem Vorschlag des Architekturbüros über die Vergabe des Nachtrages an.",
+          "Um den Gesamt-Fertigstellungstermin Anfang Oktober 2018 einhalten zu können, mussten die Arbeiten sofort begonnen werden.",
+          "Die Vergabe des Nachtrages hat Herr Bürgermeister Förster deshalb am 23.08.2018 mittels Dringlichkeitsentscheidung gem. Art. 37 Abs. 3 GO genehmigt."
+        ],
+        "costs": [
+          "Mittel stehen momentan im Rahmen der Gesamtbaumaßnahme zur Verfügung."
+        ],
+        "decision": []
+      }
+    },
+    {
+      "number": "3.3",
+      "title": "Umbau der Luitpoldschule zum Studienzentrum Rothenburg ob der Tauber, Hornburgweg 26 - Fensterbauarbeiten, Nachtrag 9",
+      "reference": "MI-67/2018",
+      "proposal": {
+        "kind": "Dringlichkeitsentscheidung",
+        "department": "Hochbau Technik",
+        "background": [
+          "Die Fa. Reitz GmbH, Eltmann erhielt am 28.04.2017 den Auftrag über o.g. Bauleistung mit einer Auftragssumme von EUR 275.479,05. Die Nachträge 1 bis 8 in Höhe von insgesamt EUR 18.332,85 wurden bereits genehmigt.",
+          "Von der Fa. Reitz liegt nun das Nachtragsangebot Nr. 9, vom 06.07.2018, vor. Es beinhaltet Deckleisten in Rundform. Ausgeschrieben waren nur gerade Fensterleisten. Bei den Rundbogenfenstern werden gebogene Leisten benötigt. Es beläuft sich auf EUR 2.314,85.",
+          "Das Nachtragsangebot wurde vom beauftragten Architekturbüro Grellmann, Kriebel, Teichmann wirtschaftlich, fachtechnisch und rechnerisch geprüft; die Preise sind angemessen. Das Stadtbauamt schließt sich nach Prüfung aller Kriterien dem Vorschlag des Architekturbüros über die Vergabe des Nachtrages an.",
+          "Da die Fa. Reitz die Arbeiten am 24.07.2018 abschließen wollte und für evtl. Restarbeiten maximal noch die laufende 30. KW vor Ort ist, hat Herrn Oberbürgermeister Hartl am 24.07.2018 den Nachtrag 9 im Wege einer Dringlichkeitsentscheidung gem. Art. 37 Abs. 3 GO genehmigt."
+        ],
+        "costs": [
+          "Mittel stehen im Rahmen der Gesamtbaumaßnahme zur Verfügung."
+        ],
+        "decision": []
+      }
+    },
+    {
+      "number": "4",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "5",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

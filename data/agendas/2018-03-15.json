@@ -1,0 +1,189 @@
+{
+  "meeting": {
+    "committee": "council",
+    "date": "2018-03-15",
+    "time": "19:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2018-03-08",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 08.02.2018",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Haushaltsberatung Teil 2",
+      "reference": "BV-4/2018",
+      "proposal": {
+        "kind": "Beratungsvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Beratungsfolge:",
+          "a) Beantwortung offener Anfragen aus der 1. Beratung",
+          "b) Vermögenshaushalt der Stadt (graue Seiten ab S. 340) und Bauhaushalt (rosa Seiten ab S. 67) f) Haushaltsentwürfe der Hosp.Stiftung z.Hl. Geist (graue Seiten ab S. 46) g) Haushaltsentwürfe der sonstigen Stiftungen h) Stellenplan der Stadt (lila Seiten ab S. 89)."
+        ],
+        "costs": [],
+        "decision": []
+      }
+    },
+    {
+      "number": "2.1",
+      "title": "Änderungen im Stellenplan 2018",
+      "reference": "VL-56/2018",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Personalamt",
+        "background": [
+          "Für den Stellenplan 2018 werden folgende Änderungen vorgeschlagen:",
+          "A) Beamte / Beschäftigte – Umwandlung von Stellen:",
+          "Nr. UA von nach Bemerkungen",
+          "1 6000 A 11 EG 10 Gleichwertige Umwandlung einer Beamten- in Bauverwaltung 1 VK 0,5 VK eine TVöD-Tarifbeschäftigtenstelle mit Reduzierung auf 0,5 VK (Vollzeitkraft)",
+          "B) Beschäftigte – Schaffung von neuen TVöD-Stellen:",
+          "[Tabelle im Original]",
+          "C) Beschäftigte – Befristete Verlängerung von bereits vorhandenen (befristeten) TVöD-Stellen:",
+          "[Tabelle im Original]",
+          "D) Beschäftigte – Anhebung von bereits vorhandenen TVöD-Stellen:",
+          "[Tabelle im Original]"
+        ],
+        "costs": [
+          "1: Verschiebung Beamte/Beschäftigte im Wesentlichen kostenneutral. Reduzierung der Arbeitszeit ohne finanzielle Auswirkung, da Stelle bereits entsprechend in Teilzeit besetzt 2: Brutto jährlich ca. 23.000 €, AG-Aufwand ca. 30.000 €",
+          "3: Brutto jährlich ca. 19.000 €, AG-Aufwand ca. 25.000 €",
+          "4: Brutto jährlich ca. 21.000 €, AG-Aufwand ca. 28.000 € - staatl. Förderung 90 %",
+          "5: Erhöhung brutto jährlich ca. 10.000 €, AG-Aufwand ca. 13.000 €",
+          "6: Aufwand jährlich ca. 25.000 €",
+          "7: Keine Erhöhung (wg. Verrechnung mit Besitzstandszulagen)",
+          "8: Erhöhung für beide Stellen insg. brutto mtl. ca. 180 €, AG-Aufwand ca. 230 €",
+          "9: Erhöhung brutto mtl. ca. 90 €, AG-Aufwand ca. 120 €",
+          "10: Erhöhung für 1,5 VK insg. brutto mtl. ca. 330 €, AG-Aufwand ca. 430 €",
+          "11: Erhöhung brutto mtl. ca. 30 €, AG-Aufwand ca. 40 €",
+          "12: Keine Erhöhung (wg. Verrechnung mit Besitzstandszulagen)",
+          "13: Erhöhung brutto mtl. ca. 60 €, AG-Aufwand ca. 80 €",
+          "14: Erhöhung brutto mtl. ca. 110 €, AG-Aufwand ca. 140 €",
+          "15: Erhöhung brutto mtl. ca. 230 €, AG-Aufwand ca. 300 €",
+          "16: Erhöhung für 4,12 VK insg. brutto mtl. ca. 130 €, AG-Aufwand ca. 170 €",
+          "17: Erhöhung brutto mtl. ca. 60 €, AG-Aufwand ca. 80 €",
+          "18: Erhöhung brutto mtl. ca. 60 €, AG-Aufwand ca. 80 €",
+          "19: Keine Erhöhung (wg. Verrechnung mit Besitzstandszulagen)",
+          "20: Erhöhung für beide Stellen insg. brutto mtl. ca. 340 €, AG-Aufwand ca. 440 €",
+          "21: Erhöhung brutto mtl. ca. 300 €, AG-Aufwand ca. 390 €",
+          "22: Erhöhung brutto mtl. ca. 80 €, AG-Aufwand ca. 100 €",
+          "23: Erhöhung brutto mtl. ca. 110 €, AG-Aufwand ca. 140 €",
+          "24: Erhöhung für beide Stellen insg. brutto mtl. ca. 180 €, AG-Aufwand ca. 230 €",
+          "25: Erhöhung brutto mtl. ca. 300 €, AG-Aufwand ca. 390 €",
+          "26: Erhöhung brutto mtl. ca. 210 €, AG-Aufwand ca. 280 €"
+        ],
+        "decision": [
+          "In den Stellenplan 2018 werden die in der Verwaltungsvorlage unter Nummer 1 bis 26 genannten Änderungen aufgenommen."
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "title": "Bauleitplanung Bebauungsplan Nr. XIX Industriegebiet \"Ansbacher Straße\" und 9. Tektur Flächennutzungsplan 1. Behandlung der Ergebnisse der Beteiligung der Öffentlichkeit, sowie der Behörden und sonstigen Träger öffentlicher Belange und der Nachbargemeinden 2. Billigungs- und Auslegungsbeschluss zur erneuten öffentlichen Auslegung und Beteiligung der Öffentlichkeit, der Behörden und sonstigen Träger öffentlicher Belange sowie der Nachbargemeinden.",
+      "reference": "VL-54/2018",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Die Beteiligung der Öffentlichkeit, sowie der Behörden und sonstigen Träger öffentlicher Belange und der Nachbargemeinden wurde durch öffentliche Auslegung der Planunterlagen mit Planungsstand vom 27.07.2017 im Zeitraum vom 08.08.2017 bis zum 22.09.2017 durchgeführt.",
+          "In der Zwischenzeit wurden Sondierungen von vorhandenen Bodendenkmälern durchgeführt. In diesem Zusammenhang wurden auch weitergehende Verdachtsflächen untersucht. Zudem wurde das wasserrechtliche Verfahren eingeleitet. Die eingegangenen Stellungnahmen wurden geprüft und mit den Fachbehörden abgestimmt.",
+          "Dies hat zur Aufnahme von einigen Festsetzungen, Hinweisen und Ergänzungen in den Bebauungsplanentwurf und der Begründung geführt. Im Rahmen der weiteren Planung hat sich auch eine Änderung des Geltungsbereiches ergeben. Das Grundstück Flur-Nr. 195/8 der Gemarkung Neusitz wurde aus dem Geltungsbereich des o. g. Bebauungsplanes herausgenommen. Der räumliche Geltungsbereich des geplanten Industriegebietes beinhaltet die Grundstück mit den Flurnummern 2427, 2450, 2453, 2454/1, 2421, 2423 sowie die Teilflächen der Grundstücke mit den Flurnummern 2422, 2424, 2425, 2426, 2427/1, 2448, 2449, 2451, 2452 und 2454 der Gemarkung Rothenburg ob der Tauber.",
+          "Die Festsetzung der Art der baulichen Nutzung wurde entsprechend der Stellungnahme der Regierung von Mittelfranken angepasst. Ferner wurde ein eigenständiger Umweltbericht für den Flächennutzungsplan für die öffentliche Auslegung erstellt.",
+          "Das geplante Regenrückhaltebecken und die bestehende Winterdienstumfahrung der Autobahndirektion Nordbayern auf der Gemarkung Neusitz wurden nachrichtlich dargestellt.",
+          "Die detaillierten Ergebnisse der Öffentlichkeits- und Behördenbeteiligung können zusammen mit den Abwägungsvorschlägen des Stadtbauamtes der beiliegenden Aufstellung „Abwägung Stellungnahmen TöB und Öffentlichkeit“ vom 15.03.2018 entnommen werden.",
+          "Auf dieser Grundlage wurden auch die vorliegenden Planunterlagen mit Planungsstand vom 15.03.2018 überarbeitet. Die erneute Beteiligung der Öffentlichkeit, die Beteiligung der Behörden und sonstigen Träger öffentlicher Belange, sowie der Nachbargemeinden kann auf dieser Planungsgrundlage durchgeführt werden.",
+          "Hierfür müssen die vorgelegten Entwürfe zur Aufstellung des o. g. Bebauungsplans bzw. Flächennutzungsplanes vom Stadtrat gebilligt und zur Auslegung für die Dauer eines Monats beschlossen werden.",
+          "Es werden folgende Unterlagen ausgelegt:",
+          "– Lageplan Bebauungsplan XIX – Industriegebiet „Ansbacher Straße“",
+          "– Planentwurf Bebauungsplan XIX Industriegebiet „Ansbacher Straße“ mit Textteil (Planungsstand: 15.03.2018)",
+          "– Begründung zum Bebauungsplan Industriegebiet XIX „Ansbacher Straße“ mit angepassten Umweltbericht mit Aussagen zum Bestand und den Auswirkungen der Planung auf die Schutzgüter Boden, Klima/Luft, Wasser, Flora/Fauna, Mensch/Gesundheit, Landschaftsbild/Erholung und Kultur- und Sachgüter, sowie den Wechselwirkungen zwischen den Schutzgütern, eine Entwicklungsprognose bei Durchführung und bei Nichtdurchführung der Planung und zu den geplanten Ausgleichs- und Minimierungsmaßnahmen. (Planungsstand: 15.03.2018)",
+          "– Planentwurf der 9. Tektur des Flächennutzungsplanes mit Textteil (Planungsstand 15.03.2018)",
+          "– Begründung zur 9. Tektur des Flächennutzungsplanes mit Umweltbericht (Planungsstand: 15.03.2018)",
+          "– Abwägungen Stellungnahmen Träger öffentlicher Belange, Behörden und Öffentlichkeit vom 15.03.2018",
+          "– TA Lärm",
+          "– Schallschutztechnisches Gutachten zum Bebauungsplan XIX Industriegebiet „Ansbacher Straße“ (Planungsstand: 12.07.2017) und DIN-Norm 45691 (Geräuschkontingentierung) und DIN ISO 9613 (Akustik - Dämpfung des Schalls bei der Ausbreitung im Freien)",
+          "– gutachterliche Stellungnahme durch das Ingenieurbüro PB-Consult zu den verkehrstechnischen Auswirkungen auf die umliegenden Gemeinden vom 28.06.2017.",
+          "– Stellungnahme der unteren Naturschutzbehörde zum Thema grünordnerische Maßnahmen, Bewertung spezielle artenschutzrechtliche Prüfung, CEF-Maßnahmen und Ökoflächenkataster",
+          "– Stellungnahmen des Wasserwirtschaftsamtes Ansbach zum Thema Ableitung und Versickerung des Niederschlagwassers",
+          "– Stellungnahmen des Bayerischen Bauernverbandes zum Thema Erschließung des landwirtschaftlichen Verkehrs und dem Nachweis von Ausgleichsflächen auf landwirtschaftlich genutzten Grundstücken",
+          "– Stellungnahmen der unteren Immissionsschutzbehörde zum Thema Geräuschkontingentierung",
+          "– Werbeanlagensatzung der Stadt Rothenburg ob der Tauber vom 05.04.2011"
+        ],
+        "costs": [],
+        "decision": [
+          "1. Die im Rahmen der Beteiligung der Öffentlichkeit und der betroffenen Behörden und sonstigen Träger öffentlicher Belange, sowie der Nachbargemeinden, eingegangenen Stellungnahmen werden im Sinne der Abwägungsvorschläge des Stadtbauamtes (siehe beiliegende Aufstellung „Abwägung Stellungnahmen TöB und Öffentlichkeit“ vom 15.03.2018) gewertet und dementsprechend berücksichtigt oder unberücksichtigt gelassen.",
+          "2. Die vorliegenden Entwürfe zum Bebauungsplan XIX Industriegebiet „Ansbacher Straße“ und der 9. Tektur des Flächennutzungsplanes mit Planungsstand vom 15.03.2018 werden gebilligt. Die Beteiligung der Öffentlichkeit nach § 3 Abs. 2 BauGB und der Behörden und sonstigen Träger öffentlicher Belange, sowie der Nachbargemeinden nach § 4 Abs. 2 und § 2 Abs. 2 BauGB, sind auf dieser Grundlage durchzuführen."
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Vergaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "4.1",
+      "title": "Umbau der Luitpoldschule zum Studienzentrum Rothenburg ob der Tauber, Hornburgweg 26 – Natursteinarbeiten, Nachtrag 3",
+      "reference": "VL-67/2018",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Technik",
+        "background": [
+          "Die Fa. Reinhold Herbst GmbH & Co KG, Dinkelsbühl, erhielt am 17.03.2017 den Auftrag über o.g. Arbeiten mit einer Auftragssumme von EUR 37.443,17. Die Nachtragsangebote 1 und 2 wurden bereits genehmigt EUR 38.064,76. Die Fa. Herbst hat am 27.02.2018 das Nachtragsangebot 3 in Höhe von EUR 3.592,90 vorgelegt.",
+          "In der Ausschreibung waren einige Leistungen für das Natursteintreppenhaus nicht enthalten, da auf umfangreiche Voruntersuchungen vor Beginn der Umbaumaßnahme auf Grund der Dringlichkeit verzichtet worden war. Nach Abbau der Schutzmaßnahmen (Natursteinbauteile waren zu Beginn der Baumaßnahme beplankt worden) zeigte sich, dass an Sandsteinbauteilen Farbreduktionen notwendig sind. Geschädigte Fugenverfüllungen sind restauratorisch zu überarbeiten und Risse im Sturz am Haupteingang mit Gewindestahl zu sichern.",
+          "Das Nachtragsangebot wurde vom beauftragten Architekturbüro fachlich und rechnerisch geprüft, die Preise sind angemessen.",
+          "Das Stadtbauamt schließt sich nach Prüfung aller Kriterien dem Vorschlag des Architekturbüros über die Vergabe des Nachtrages an."
+        ],
+        "costs": [
+          "Mittel stehen im Rahmen der Gesamtbaumaßnahme zur Verfügung."
+        ],
+        "decision": [
+          "Der Nachtragsauftrag 3 für die Natursteinarbeiten beim Umbau der Luitpoldschule zum Studienzentrum Rothenburg ob der Tauber wird an die Fa. Reinhold Herbst GmbH & Co KG, Dinkelsbühl, erteilt. Auftragsgrundlage ist das Nachtragsangebot vom 27.02.2018 in Höhe von EUR 3.592,90."
+        ]
+      }
+    },
+    {
+      "number": "4.2",
+      "title": "Umbau der Luitpoldschule zum Studienzentrum Rothenburg ob der Tauber, Hornburgweg 26 - Schreinerarbeiten - Einbaumöbel",
+      "reference": "VL-64/2018",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Wird als Tischvorlage aufgelegt!",
+          "1. Verfahren:",
+          "Die Arbeiten wurden auf der Grundlage der Vergabe- und Vertragsordnung für Bauleistungen (VOB) beschränkt ausgeschrieben.",
+          "2. Anzahl der Bieter:",
+          "Von den vom Stadtbauamt zur Angebotsabgabe aufgeforderten Firmen beteiligten sich an der Submission …. Bieter.",
+          "3. Vergabevorschlag Architektur-Ingenieurbüro:",
+          "Das Büro Grellmann Kriebel Teichmann, Architekten BDA Diplomingenieure, Würzburg, schlägt nach Prüfung und Wertung der eingereichten Angebote vor, der Fa. den Auftrag auf der Grundlage des Angebotes vom …………. zu erteilen.",
+          "4. Vergabevorschlag Stadtbauamt:",
+          "Nach Prüfung aller Kriterien schließt sich das Stadtbauamt dem Vergabevorschlag des Architekturbüros an."
+        ],
+        "costs": [
+          "Mittel stehen im Rahmen der Gesamtbaumaßnahme zur Verfügung. Kostenschätzung: EUR 67.675,30; Auftragssumme: EUR ; Mehr-/Minderkosten: EUR"
+        ],
+        "decision": [
+          "Der Auftrag für die Schreinerarbeiten – Einbaumöbel – beim Umbau der Luitpoldschule zum Studienzentrum Rothenburg ob der Tauber wird der Fa……………erteilt. Auftragsgrundlage ist das Angebot vom…………; die Auftragssumme beträgt EUR"
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "6",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

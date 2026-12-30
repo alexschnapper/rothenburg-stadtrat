@@ -1,0 +1,196 @@
+{
+  "meeting": {
+    "committee": "council",
+    "date": "2018-10-25",
+    "time": "19:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2018-10-19",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 27.09.2018.",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Breitbandförderprogramm des Bundes: Ergebnisse der vergebenen Beratungsleistung mit Vorstellung Breitband-Masterplan",
+      "reference": "MI-83/2018",
+      "proposal": {
+        "kind": "Mitteilungsvorlage",
+        "department": "WiFö Wirtschaftsförderung",
+        "background": [
+          "Zielsetzung ist flächendeckend schnelles Internet in Rothenburg ob der Tauber.",
+          "Um die sogenannten weißen Flecken mit unzureichender Internetanbindung (<30 Mbit/s) aufzuzeigen und weitere Ausbaumaßnahmen einleiten zu können, sind detaillierte und exakte Angaben zu den jeweiligen Haushalten notwendig. Im Rahmen einer Analyse wurde dies adressengenau untersucht und zusammengeführt.",
+          "Mit Beschluss VL-323/2017 vom 7.12.2017 wurde der Auftrag für die Beratungs- und Planungsleistung Gigabitgesellschaft im Rahmen des deutschen Breitbandförderprogramms an die TKT teleconsult vergeben. Die Kosten der Beratungsleistung i.H.v. 30.565,16 Euro sind zu 100% durch Fördermittel aus dem Breitbandförderprogramm des Bundes gedeckt.",
+          "Die ermittelten Ergebnisse der Firma TKT teleconsult sind in dem Breitband-Masterplan zusammengeführt. Der Masterplan dient als Grundlage für das Erreichen einer flächendeckenden Glasfaserversorgung über das Mitverlegen von FTTB/H-Leerrohrinfrastruktur bei Baumaßnahmen.",
+          "Vorstellung und Präsentation der Untersuchungsergebnisse und des Masterplans durch Herrn Benjamin Hoffeins der Firma TKT teleconsult."
+        ],
+        "costs": [],
+        "decision": []
+      }
+    },
+    {
+      "number": "3",
+      "title": "Bebauungsplan Nr. XXXII \"Sondergebiet Montessorischule\" Billigungs- und Auslegungsbeschluss zur öffentlichen Auslegung nach § 3 Abs. 2 BauGB und zur Beteiligung der Behörden und sonstigen Träger öffentlicher Belange, sowie der Nachbargemeinden nach § 4 Abs. 2 und § 2 Abs. 2 BauGB",
+      "reference": "VL-261/2018",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Das Projekt „Sondergebiet Montessorischule“ wird vom Antragsteller anhand einer Präsentation vorgestellt.",
+          "Der Neubau der Montessorischule soll auf einem unbebauten Grundstück östlich des Schulzentrums an der „Dinkelsbühler Straße“ realisiert werden. Die angestrebte Schülerzahl beträgt ca. 200 Schüler (bisher 164 Schüler). Für die Primar- und Sekundarstufe werden insgesamt ca. 10 Klassenräume benötigt. Die übrigen Räume setzen sich aus der für den Schulbetrieb erforderlichen Fachräumen zusammen.",
+          "Der Gebäudeentwurf sieht eine zwei- bis dreigeschossige Bebauung vor, die Erschließung erfolgt von der „Dinkelsbühler Straße“. Der Neubau der Grund- und Mittelschule mit integriertem Hort soll nahe der östlichen Grundstückgrenze orientiert entstehen, um später im zweiten Bauabschnitt an der Westfassade die Einfeld-Sporthalle zu erweitern.",
+          "In weiteren Bauabschnitten ist die Erweiterung der Schule durch einen Anbau im Norden für den FOS-Zweig sowie ein 2. Obergeschoss durch die Aufstockung des Verwaltungsbaus möglich. Eine dritte Erweiterbarkeit bietet das eingeschossige, freistehende Nebengebäude an der Südfassade des Gebäudekomplexes.",
+          "Der Grundgedanke des Entwurfs ist die Verbindung des Hauptgebäudes (Verwaltungs- und Fachräume) mit dem Klassentrakt und dem angegliederten Hort. Als Zentrum dieser unterschiedlichen Gebäudeteile dient das Forum, das somit zum Herzstück der Schule wird.",
+          "Die vorliegenden Unterlagen zur Aufstellung des o. g. Bebauungsplans im beschleunigten Verfahren nach§ 13 a BauGB müssen vom Stadtrat gebilligt und zur Auslegung für die Dauer eines Monats beschlossen werden.",
+          "Es werden folgende Unterlagen ausgelegt:",
+          "– Planentwurf vorhabenbezogener Bebauungsplan Nr. XXXII „Sondergebiet Montessorischule“ (Planungsstand: 25.10.2018)",
+          "– Begründung zum vorhabenbezogenen Bebauungsplan Nr. XXXII „Sondergebiet Montessorischule“ (Planungsstand: 25.10.2018)",
+          "– Speziell artenschutzrechtliche Prüfung (saP) vom 20.09.2018"
+        ],
+        "costs": [],
+        "decision": [
+          "Der vorliegende Entwurf samt Begründung zum vorhabenbezogenen Bebauungsplan Nr. XXXII „Sondergebiet Montessorischule“ mit Planungsstand vom 25.10.2018 wird gebilligt. Die Beteiligung der Öffentlichkeit nach § 3 Abs. 2 BauGB und der Behörden und sonstigen Träger öffentlicher Belange, sowie der Nachbargemeinden nach § 4 Abs. 2 und § 2 Abs. 2 BauGB ist auf dieser Grundlage durchzuführen."
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Bebauungsplan XIX \"Industriegebiet Ansbacher Straße\" und 9. Tektur des Flächennutzungsplans; 1. Behandlung der Ergebnisse der Beteiligung der Öffentlichkeit, sowie der Behörden und sonstigen Träger öffentlicher Belange und der Nachbargemeinden 2. Feststellungsbeschluss 3. Satzungsbeschluss",
+      "reference": "VL-245/2018",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Die Beteiligung der betroffenen Behörden und sonstiger Träger öffentlicher Belange und der Nachbargemeinden, sowie die Beteiligung der Öffentlichkeit wurde durch öffentliche Auslegung der Planunterlagen im Zeitraum vom 04.04.2018 bis 07.05.2018 durchgeführt.",
+          "Es wurden lediglich redaktionelle Änderungen in den Entwurf eingearbeitet.",
+          "Die detaillierten Ergebnisse der Öffentlichkeits- und Behördenbeteiligung können zusammen mit den Abwägungsvorschlägen des Stadtbauamts der beiliegenden Aufstellung „Abwägung Stellungnahmen TöB und Öffentlichkeit“ vom 25.10.2018“ entnommen werden.",
+          "Bei den grün markierten Textpassagen handelt es sich um die eingegangenen Stellungnahmen mit dem begründeten Abwägungsergebnis.",
+          "Somit kann der Feststellungsbeschluss für den Flächennutzungsplan Tektur 9 und der Satzungsbeschluss für den Bebauungsplan Nr. XIX „Industriegebiet Ansbacher Straße “ gefasst werden. Die 9. Tektur des Flächennutzungsplans ist mit Begründung der Regierung von Mittelfranken zur Genehmigung vorzulegen."
+        ],
+        "costs": [],
+        "decision": [
+          "1. Die im Rahmen der Beteiligung der Öffentlichkeit und der betroffenen Behörden und sonstigen Träger öffentlicher Belange, sowie der Nachbargemeinden, eingegangenen Stellungnahmen werden im Sinne der Abwägungsvorschläge des Stadtbauamtes (siehe beiliegende Aufstellung „Abwägung Stellungnahmen TöB und Öffentlichkeit“ vom 25.10.2018) gewertet und dementsprechend berücksichtigt oder unberücksichtigt gelassen.",
+          "2. Die Tektur 9 des Flächennutzungsplans wird mit Begründung in der Planfassung vom 15.03.2018 festgestellt und beschlossen. Die Tektur 9 des Flächennutzungsplans ist mit Begründung der Regierung von Mittelfranken nach § 6 BauGB zur Genehmigung vorzulegen.",
+          "3. Der Bebauungsplan XIX „Industriegebiet Ansbacher Straße“ wird in der Planfassung vom 16.10.2018 gem. § 10 BauGB als Satzung beschlossen. Der Bebauungsplan XIX „Industriegebiet Ansbacher Straße“ ist durch den Oberbürgermeister nach Genehmigung der Tektur 9 des Flächennutzungsplans auszufertigen und ortsüblich bekannt zu machen"
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "title": "Bevollmächtigung des Vertreters der Stadt zur Beschlussfassung in der Gesellschafterversammlung der Stadtwerke Rothenburg ob der Tauber GmbH: 1. Feststellung des Jahresabschlusses 2017 2. Verwendung des Jahresüberschusses 2017 3. Entlastung des Aufsichtsrates",
+      "reference": "VL-200/2018 2. Ergänzung",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "OB/RD Vorzimmer OB und RD",
+        "background": [
+          "Der Aufsichtsrat der Stadtwerke Rothenburg ob der Tauber GmbH hat in der Sitzung am 26.06.2018 den durch die Wirtschaftsprüfungsgesellschaft Rödl & Partner, Nürnberg erstellten Jahresabschluss und den Prüfbericht für das Wirtschaftsjahr 2017 geprüft. Der uneingeschränkte Bestätigungsvermerk wurde durch die Wirtschaftsprüfungsgesellschaft am 18.05.2018 erteilt.",
+          "In der Sitzung des Stadtrates vom 26.07.2018 wurden die Feststellung des Jahresabschlusses 2017 und die Verwendung des Jahresüberschusses 2017 bereits einstimmig gefasst. Über die Entlastung des Aufsichtsrates (Nr. 3) konnte nicht abgestimmt werden, da das Gremium hierfür nicht beschlussfähig war.",
+          "In der folgenden Stadtratssitzung am 27.09.2018 war das Gremium zu diesem Punkt erneut nicht beschlussfähig, sodass der Tagesordnungspunkt wieder abgesetzt werden musste.",
+          "Es wird vorgeschlagen, dem Aufsichtsrat für das Geschäftsjahr 2017 die Entlastung zu erteilen."
+        ],
+        "costs": [],
+        "decision": [
+          "Der Vertreter der Stadt wird beauftragt und bevollmächtigt, in einer einzuberufenden Gesellschafterversammlung der Stadtwerke Rothenburg GmbH nachfolgenden Beschluss zu fassen:",
+          "Dem Aufsichtsrat wird für das Geschäftsjahr 2017 die Entlastung erteilt."
+        ]
+      }
+    },
+    {
+      "number": "6",
+      "title": "Feststellung und Entlastung der Jahresrechnung 2016",
+      "reference": "VL-184/2018",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Rechnungsprüfungsamt",
+        "background": [
+          "Der vom Rechnungsprüfungsamt ausgefertigte Schlussbericht über die örtliche Prüfung der Jahresrechnung 2016 der Stadt, der Hospitalstiftung zum Heiligen Geist, der Allgemeinen Unterrichtsstiftung, der Allgemeinen Wohlfahrtstiftung und der Dorndorff- und von Winterbach Stiftung wurden vom Rechnungsprüfungsausschuss in der Sitzung vom 25.09.2018 umfassend behandelt.",
+          "Das örtliche Prüfungsverfahren für das Jahr 2016 kann damit als durchgeführt betrachtet werden.",
+          "Der Rechnungsprüfungsausschuss hat in seiner Sitzung vom 25.09.2018 dem Stadtrat vorgeschlagen folgenden Beschluss zu fassen:",
+          "„Die Jahresrechnungen der Stadt, der Hospitalstiftung zum Heiligen Geist, der Allgemeinen Unterrichtsstiftung, der Allgemeinen Wohlfahrtsstiftung und der Dorndorff- und von Winterbach-Stiftung für das Jahr 2016 wurden vom Rechnungsprüfungsamt und dem Rechnungsprüfungsausschuss nach Maßgabe des Art. 103 GO geprüft.",
+          "Soweit Beanstandungen zu treffen waren, werden die Dienststellen zur Abwicklung bzw. zur künftigen Beachtung aufgefordert.",
+          "Hindernisse für die Feststellung der Jahresrechnung und Entlastung des Oberbürgermeisters liegen nicht vor.",
+          "Der Rechnungsprüfungsausschuss empfiehlt deshalb dem Stadtrat, die Ergebnisse der Jahresrechnung 2016 der Stadt Rothenburg ob der Tauber und der von ihr verwalteten Stiftungen nach Art. 102 Abs. 3 GO festzustellen und dem Oberbürgermeister die Entlastung zu erteilen.",
+          "Feststellungs- und Entlastungsbeschlüsse bis einschließlich der Jahresrechnung 2015 liegen vor.“",
+          "Der Empfehlungsbeschluss des Rechnungsprüfungsausschusses ist daher im Stadtrat zu behandeln."
+        ],
+        "costs": [
+          "siehe Schlussbericht über die örtliche Prüfung der Jahresrechnung 2016 der Stadt Rothenburg ob der Tauber und der von ihr verwalteten Stiftungen vom 05.09.2018"
+        ],
+        "decision": [
+          "Die Jahresrechnung 2016 der Stadt, der Hospitalstiftung zum Heiligen Geist, der Allgemeinen Unterrichtsstiftung, der Allgemeinen Wohlfahrtsstiftung und der Dorndorff- und von Winterbach Stiftung werden mit den in den Haushaltsrechnungen ausgewiesenen und mit dem im Schlussbericht des Rechnungsprüfungsamtes vom 05.09.2018 bestätigten Ergebnissen nach Art. 102 Abs. 3 GO festgestellt.",
+          "Dem Oberbürgermeister wird bezüglich der Jahresrechnungen 2016 die Entlastung erteilt."
+        ]
+      }
+    },
+    {
+      "number": "7",
+      "title": "Industriegebiet Ansbacher Straße",
+      "reference": "VL-240/2018",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Tiefbau Technik",
+        "background": [
+          "Die Fa. Wolff & Müller GmbH & Co. KG, Waldenburg, erhielt am 22.12.2017 den Auftrag für die Kanalbauarbeiten im Industriegebiet Ansbacher Straße. Die Leistung wurde zusammen mit der Verkabelung der 20-KV Leitung ausgeschrieben. Mit Beschluss des Stadtrates vom 17.05.2018 (siehe Vorlage 137/2018) wurde der Auftrag um 250.000,-- € erweitert.",
+          "Nach Mitteilung durch das Büro Härtfelder vom 11.09.2018 stellt sich die Kostensituation wie folgt dar: anteilige Auftragssumme nach Auftrag vom 22.12.2017 € 445.691,22 Auftragserweiterung € 250.000,00 genehmigte Nachträge (siehe Vorlage 180/2018) € 78.228,66 Regenrückhaltebecken und Regenklärbecken am Lichtengrasweg (im Auftrag Straßenbau Südosttangente enthalten) € 626.080,12 voraussichtliche Gesamtbaukosten ohne Baunebenkosten € 1.400.000,00"
+        ],
+        "costs": [
+          "Voraussichtliche Gesamtbaukosten (ohne Baunebenkosten) € 1.400.000,00 bereits an Fa. Wolff & Müller ausbezahlt € 820.000,00 noch erforderliche Mittel bei HhSt. 1.7041.9535 € 580.000,00 im Jahr 2018 € 500.000,00 im Jahr 2019 € 80.000,00",
+          "Derzeit stehen nur noch Restmittel in Höhe von € 429,85 zur Verfügung."
+        ],
+        "decision": [
+          "Die überplanmäßige Ausgabe in Höhe von € 500.000,00 wird gedeckt durch Minderausgaben bei folgenden Haushaltsstellen",
+          "1.6316.9511 Sanierung Gehwege und Stützmauern Riviera/Weinsteige € 150.000,00 1.6339.9510 Anlage eines barrierefreien Weges im Spitalhof vom Seniorenheim zur Reichsstadthalle € 30.000,00 1.7029.9530 Philosophenweg Hausanschlüsse privat € 10.000,00 1.7029.9536 Philosophenweg Hausanschlüsse öffentlich € 90.000,00 1.7029.9590 Philosophenweg Hausanschlüsse öffentlich Planung € 20.000,00 1.7031.9535 Kanalsanierung Philosophenweg Ost € 115.000,00 1.7037.9535 Burggasse / Heringsbronnengäßchen € 40.000,00 und Reste bei der Haushaltsstelle",
+          "1.6344.9510 Pfäffleinsgäßchen € 45.859,53"
+        ]
+      }
+    },
+    {
+      "number": "8",
+      "title": "Vergaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "8.1",
+      "title": "Ausbau der Weinsteige, Rothenburg ob der Tauber – Straßenbauarbeiten",
+      "reference": "VL-257/2018",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Zentrale Vergabestelle",
+        "background": [
+          "Im April 2018 wurde entlang der schadhaften Ufermauer an der Tauber auf Höhe des Anwesens Weinsteige 8 als Sofortsicherungsmaßnahme im Auftrag des Freistaates Bayern, vertreten durch das Wasserwirtschaftsamt Ansbach eine Gabionenwand errichtet. Dabei wurde die Straße beschädigt. Als Straßenbaulastträger ist die Stadt Rothenburg ob der Tauber unterhaltspflichtig.",
+          "1. Verfahren:",
+          "Die Arbeiten wurden auf der Grundlage der Vergabe- und Vertragsordnung für Bauleistungen (VOB/A) i. V. m. der Bekanntmachung des Bayerischen Staatsministeriums des Innern und für Integration über die Vergabe von Aufträgen im kommunalen Bereich vom 31.07.2018, in Kraft getreten am 02.09.2018, beschränkt ausgeschrieben.",
+          "2. Anzahl der Bieter:",
+          "Von den insgesamt fünf von der Zentralen Vergabestelle zur Angebotsabgabe aufgeforderten präqualifizierten Firmen beteiligten sich am Eröffnungstermin zwei Bieter.",
+          "3. Vergabevorschlag des Ingenieurbüros:",
+          "Das Ingenieurbüro Willi Heller, Herrieden schlägt nach Prüfung und Wertung der eingereichten Angebote vor, der Fa. Ernst Hähnlein Bau GmbH, [Anschrift im Original] den Auftrag auf der Grundlage des Angebotes vom 12.10.2018 zu erteilen.",
+          "4. Vergabevorschlag der Zentralen Vergabestelle:",
+          "Nach Prüfung aller Zuschlags- und Eignungskriterien schließt sich die Zentrale Vergabestelle dem Vergabevorschlag des Ingenieurbüros an."
+        ],
+        "costs": [
+          "Mittel stehen im Haushalt zur Verfügung. Kostenschätzung: brutto 47.569,37 €; Auftragssumme: brutto 70.782,49 €; Mehrkosten: brutto 23.213,12 €. Die Angebotssumme der Fa. Ernst Hähnlein Bau GmbH, Feuchtwangen liegt damit über den Ansätzen der Kostenschätzung. Die höheren Einheitspreise sind der aktuellen Marktsituation und außergewöhnlich guten Auftragslage geschuldet und deswegen derzeit als marktüblich anzusehen. Als Schadensverursacher beteiligt sich das Wasserwirtschaftsamt Ansbach an den Kosten mit insgesamt 24.359,30 €."
+        ],
+        "decision": [
+          "Der Auftrag für die Straßenbauarbeiten zum Ausbau der Weinsteige, Rothenburg ob der Tauber wird der Fa. Ernst Hähnlein Bau GmbH, [Anschrift im Original] erteilt. Auftragsgrundlage ist das Angebot vom 12.10.2018. Die Auftragssumme beträgt brutto 70.782,49 €."
+        ]
+      }
+    },
+    {
+      "number": "9",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "10",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "1": [
+    {
+      "text": [
+        "Die Niederschrift der Sitzung des öffentlichen Teils vom 21.12.2017 wird genehmigt."
+      ],
+      "result": [
+        "Einstimmig"
+      ]
+    }
+  ],
+  "3": [
+    {
+      "text": [
+        "Antrag:",
+        "Der Stadtrat beschließt die Verordnung über die Erhebung von Parkgebühren in der Stadt Rothenburg ob der Tauber (Parkgebührenverordnung) vom 25.01.2018 mit folgenden Änderungen in § 5 Abs. 2.:",
+        "Die Gebühren für Besucherkarten betragen:",
+        "a. Tagesbesucherkarten innerhalb der Altstadt 8,00 Euro",
+        "b. Tagesbesucherkarten außerhalb der Altstadt 3,50 Euro",
+        "c. Wochenbesucherkarten außerhalb der Altstadt 18,00 Euro."
+      ],
+      "result": [
+        "6 Ja-Stimmen, 17 Gegenstimmen",
+        "Antrag abgelehnt."
+      ]
+    },
+    {
+      "text": [
+        "Beschlussvorschlag:",
+        "Der Stadtrat beschließt die Verordnung über die Erhebung von Parkgebühren in der Stadt Rothenburg ob der Tauber (Parkgebührenverordnung) vom 25.01.2018."
+      ],
+      "result": [
+        "18 Ja-Stimmen, 5 Gegenstimmen"
+      ]
+    }
+  ],
+  "4": [
+    {
+      "text": [
+        "Die beiliegende Verordnung in Vollzug des § 14 des Ladenschlussgesetzes wird beschlossen."
+      ],
+      "result": [
+        "Einstimmig"
+      ]
+    }
+  ]
+}

@@ -45,11 +45,11 @@ test.describe("Haushaltsseite", () => {
 
     await expect(tiles).toHaveCount(10);
     await expect(tiles.first()).toContainText("2020");
-    await expect(tiles.filter({ hasText: "2016" })).toContainText(
+    await expect(tiles.filter({ hasText: "2018" })).toContainText(
       "Ergebnis fehlt noch"
     );
-    await expect(tiles.filter({ hasText: "2018" })).toContainText(
-      "Noch keine Daten"
+    await expect(tiles.filter({ hasText: "2016" })).toContainText(
+      "Ergebnis"
     );
     await expect(tiles.getByRole("link")).toHaveCount(0);
 
@@ -123,22 +123,22 @@ test.describe("Haushaltsseite", () => {
     await expect(section).toContainText("noch nicht eingepflegt");
     await expect(section.locator(".chart-block")).toHaveCount(2);
     await expect(section.locator(".chart-readout").first()).toHaveText(
-      "2015: Plan 32,38\u00a0Mio.\u00a0€ · Ergebnis 31,29\u00a0Mio.\u00a0€"
+      "2017: Plan 35,62\u00a0Mio.\u00a0€ · Ergebnis 36,54\u00a0Mio.\u00a0€"
     );
-    await section.locator(".chart-group").nth(6).click();
+    await section.locator(".chart-group").nth(7).click();
     await expect(section.locator(".chart-readout").first()).toHaveText(
-      "2017: Plan noch nicht eingepflegt · Ergebnis noch nicht eingepflegt"
+      "2018: Plan 36,42\u00a0Mio.\u00a0€ · Ergebnis noch nicht eingepflegt"
     );
 
     await section.locator(".budget-values > summary").nth(1).click();
-    await expect(section.getByRole("row", { name: /^2016/ })).toContainText(
+    await expect(section.getByRole("row", { name: /^2018/ })).toContainText(
       "fehlt noch"
     );
 
     const decisions = section.locator("#budgetHistoryDecisions > li");
     await expect(decisions).toHaveCount(8);
     await expect(decisions.last()).toHaveText(
-      "Haushalt 2018: noch nicht eingepflegt."
+      "Haushalt 2018: verabschiedet am 22.03.2018. Ergebnis: noch nicht eingepflegt."
     );
     await decisions
       .filter({ hasText: "Haushalt 2014" })

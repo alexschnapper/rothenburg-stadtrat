@@ -1,0 +1,256 @@
+{
+  "meeting": {
+    "committee": "bau",
+    "date": "2018-02-19",
+    "time": "18:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2018-02-12",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 15.01.2018",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Bauausschuss mit Werbebeirat",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2.1",
+      "title": "Galgengasse 12 - Errichtung von Werbeanlagen",
+      "reference": "VL-46/2018",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Der Antragsteller plant eine Fassadenbeschriftung sowie zwei vertikal angebrachte Werbetafeln – die aufgrund der dreieckigen Form nach „außen“ stehen - an der Fassade des Anwesens Galgengasse 12 anzubringen.",
+          "Bauplanungsrecht:",
+          "Die beantragten Werbeflächen sind im Geltungsbereich des Bebauungsplanes Nr. XII B Äußere Altstadt zulässig.",
+          "Bauordnungsrecht:",
+          "Die vertikal angebrachten Werbetafeln „Kaffeerösterei“ und „coffee to go“ sind gem. § 5 Abs. 4 der Altstadtwerbeanlagensatzung nicht zulässig, da die max. zulässige Größe von 50 x 70 cm überschritten wird und es mehr als eine Werbetafel ist, die außerhalb der Verkaufsstelle auf die zu verkaufenden Produkte hinweist. Durch die zwei vertikal angebrachten „außenstehenden“ Werbetafeln wirkt das Fassadenbild zudem sehr unruhig und stellt dadurch eine störende Häufung dar. (Art. 8 BayBO). Genehmigte Vergleichsfälle sind nicht bekannt.",
+          "Gem. § 6 der Altstadtwerbeanlagensatzung sind bei Fassadenbeschriftung etwaige Bilder, Symbole oder Logos unzulässig. In der Vergangenheit sind von dieser Festsetzung bereits Abweichungen erteilt worden (z. B. Kappellenplatz 7). Hier wurde jedoch das Logo auf die Schriftgröße der Fassadenbeschriftung begrenzt. Ferner ist der Schriftzug mit zwei verschiedenen Schriftarten ausgestaltet. Auch hier wurden bereits Abweichungen erteilt."
+        ],
+        "costs": [],
+        "decision": [
+          "1. Der Bauausschuss erteilt die Abweichung von § 6 der Altstadtwerbeanlagenwerbung hinsichtlich der unterschiedlichen Schriftart und des Logos, sofern das Logo auf die Größe des Schriftzuges begrenzt wird.",
+          "2. Die Abweichung von § 5 Abs. 4 der Altstadtwerbeanlagensatzung hinsichtlich der vertikal angebrachten „außenstehenden“ Werbetafeln wird nicht erteilt."
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "title": "Bauausschuss mit Baubeirat",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "3.1",
+      "title": "Außenbewirtschaftung / Straßenmöblierung - ALTSTADT - Regeln für die Gestaltung - Verwaltungsrichtlinie",
+      "reference": "VL-53/2018",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Technik",
+        "background": [
+          "Im Februar 2007 wurden vom Stadtrat in Hinblick auf die Außenbewirtschaftungsflächen die Sondernutzungssatzung ergänzende Gestaltungsrichtlinien beschlossen. Da nicht mehr ganz zeitgemäß wurden diese im März 2013 und im Mai 2015 für Tische, Stühle und die Abgrenzung hinsichtlich Ausführung und Material überarbeitet.",
+          "Nun liegt eine Anfrage vor, ob für Sitzfläche und Rückenlehne der Stühle auch Kunststoff-Gewebe zugelassen werden kann.",
+          "Da der Handel derzeit auch Kunststoff-Gewebe in ansprechender Ausführung anbietet, wird vorgeschlagen, die Verwaltungsrichtlinie hinsichtlich des Materials für Sitzfläche, Rückenlehne, Armlehnen einschl. evtl. Seitenbekleidung der Stühle um Kunststoff-Gewebe zu ergänzen."
+        ],
+        "costs": [],
+        "decision": [
+          "Der Bauausschuss empfiehlt dem Stadtrat folgenden Beschluss zu fassen:",
+          "In der Verwaltungsrichtlinie Außenbewirtschaftung / Straßenmöblierung – ALTSTADT - Regeln für die Gestaltung wird die Materialaufzählung in b) gestalterische Richtlinien Ziffer 1) Satz 4",
+          "Stühle: Sitzfläche, Rückenlehne, Armlehnen, einschl. evtl. Seitenbekleidung:",
+          "Naturholz",
+          "Metall – nicht glänzend",
+          "Naturkorbgeflecht",
+          "Korbgeflecht-Imitation ergänzt um Kunststoff-Gewebe mittlere bis gedeckte Farbtöne – nicht glänzend."
+        ]
+      }
+    },
+    {
+      "number": "3.2",
+      "title": "Klostergasse 7, Einbau von Dachgauben, Glasbiberschwanzziegeln und Anbau eines Balkons",
+      "reference": "VL-375/2017 1. Ergänzung",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Vorhaben:",
+          "In die westliche Dachfläche des Anwesens Klostergasse 7 sollen zusätzliche Dachgauben eingebaut werden. In die östliche Dachfläche sollen Teilflächen mit Biberschwanzziegeln aus Glas gedeckt werden. An die nördliche Giebelseite soll ein Balkon im Bereich des Dachgeschosses angebaut werden.",
+          "Bauplanungsrecht:",
+          "Die Vorhaben entsprechen den Bestimmungen des Bebauungsplans Nr. XII A - Innere Altstadt - .",
+          "Bauordnungsrecht:",
+          "Für die Dachgauben und die Biberschwanzziegel aus Glas wurde bereits das Einvernehmen in der Sitzung am 11.12.2017 erteilt.",
+          "Nach § 9 der Baugestaltungssatzung sind Balkone zur Straßenseite nicht zulässig.",
+          "Bei dem Klostergarten handelt es sich zwar um keine Straßenseite, jedoch wirkt der aufgeständerte Balkon als modernes Element störend in den Klostergarten hinein.",
+          "Daher wurde der Balkonanbau in der Sitzung des Bauausschusses am 11.12.2017 zurückgestellt.",
+          "Vom Antragsteller wurde nun ein geänderter Plan vorgelegt. Hierbei wird auf die Aufständerung verzichtet, die vorgesehene Breite des Balkons wird reduziert.",
+          "Das Bayer. Landesamt für Denkmalpflege und der Stadtheimatpfleger lehnen auch diese Ausführungsart ab.",
+          "Seitens des Stadtbauamtes wird vorgeschlagen, den Balkonanbau in der vorgesehenen Form zuzustimmen, da die Eingriffe in das Baudenkmal nicht so gravierend sind sowie das äußere Erscheinungsbild nicht erheblich beeinträchtigt wird. Aus städtebaulicher Sicht könnte man dem Balkonanbau in der stark reduzierten Form zustimmen.",
+          "Zusätzlich soll noch in die Fassade neben der Balkontüre ein weiteres Fenster eingebaut werden. Dem sollte nicht zugestimmt werden, da durch Balkontüre schon ein Eingriff in das Fachwerk erfolgt und aus Sicht des Stadtbauamtes dann keine weiteren Eingriffe vorgenommen werden sollten."
+        ],
+        "costs": [],
+        "decision": [
+          "Das gemeindliche Einvernehmen zum Anbau eines Balkons wird erteilt. Die notwendige Abweichung von § 9 der Baugestaltungssatzung wird erteilt. Das östlich der Balkontüre vorgesehene neue Fenster muss entfallen."
+        ]
+      }
+    },
+    {
+      "number": "3.3",
+      "title": "Millergasse 1, Nutzungsänderung - Einbau von Wohnungen",
+      "reference": "VL-30/2018",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Vorhaben:",
+          "In das ehemalige Bürogebäude sollen insg. sechs Wohneinheiten eingebaut werden. Durch die Errichtung von Dachgauben kann auch das Dachgeschoß sinnvoll ausgebaut werden.",
+          "Bauplanungsrecht:",
+          "Das Vorhaben ist im Geltungsbereich des Bebauungsplans Nr. XII B - Äußere Altstadt - allgemein zulässig.",
+          "Bauordnungsrecht:",
+          "Insgesamt sind für die vorgesehene Nutzung acht Stellplätze erforderlich. Auf dem eigenen Grundstück werden zwei Stellplätze nachgewiesen. Sechs Stellplätze sollen abgelöst werden.",
+          "Bei nachträglicher Schaffung von Wohnraum sollte man die Ablösung zulassen."
+        ],
+        "costs": [],
+        "decision": [
+          "Das gemeindliche Einvernehmen zur Nutzungsänderung - Einbau von Wohnungen wird erteilt. Die notwendigen Stellplätze können abgelöst werden."
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Bauausschuss",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "4.1",
+      "title": "Verbundklinikum Landkreis Ansbach, Klinik Rothenburg ob der Tauber, Errichtung eines Hubschrauberlandeplatzes",
+      "reference": "VL-48/2018",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Vorhaben:",
+          "Der Antragsteller plant die Errichtung eines Hubschrauberlandeplatzes auf dem Klinikgelände. Der Landeplatz soll im nordwestlichen Bereich des Grundstücks nördlich des Patientengartens angelegt werden. Vordringlich geht es dem Antragsteller im Augenblick um die Fällung verschiedener Gehölze am geplanten Standort und um die Befreiung von einer Festsetzung aus dem Bebauungsplan Nr. X.",
+          "Bauplanungsrecht:",
+          "Bauplanungsrechtlich richtet sich das Vorhaben nach § 34 BauGB. Die betreffende Fläche ist im Flächennutzungsplan als „Gemeinbedarfsfläche mit Durchgrünung“ ausgewiesen. Im westlich angrenzenden Gewerbegebiet (Bebauungsplan Nr. X) ist in Nord-Südrichtung die Festsetzung einer Baumreihe als Pflanzgebot vorgesehen. Der Begründung des Bebauungsplans lässt sich in Bezug auf das Pflanzgebot nicht entnehmen welchen Nutzen dies haben soll. Das Krankenhaus wurde durch Festzungen von Lärmpegeln vor Lärm und Emissionen aus dem Gewerbegebiet geschützt. Die Baumreihe wurde bisher nicht gesetzt.",
+          "Bauordnungsrecht:",
+          "Bauordnungsrechtliche Gesichtspunkte werden im vereinfachten Verfahren nicht geprüft."
+        ],
+        "costs": [],
+        "decision": [
+          "Das gemeindliche Einvernehmen wird erteilt."
+        ]
+      }
+    },
+    {
+      "number": "4.2",
+      "title": "Karl-Rahn-Weg 10, Errichtung eines Einfamilienwohnhauses - Antrag auf Befreiung",
+      "reference": "VL-38/2018",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Vorhaben:",
+          "Eines der letzten freien Grundstücke im Plangebiet Philosophenweg West soll mit einem Einfamilienwohnhaus bebaut werden. Hinsichtlich der Höheneinordnung dieses Gebäudes trifft der Bebauungsplan genaue Festsetzungen.",
+          "Aufgrund der Lage des Baugrundstückes an dem öffentlichen Weg, welcher bereits sehr hoch in dem Gelände angelegt wurde, würde das Gebäude zum größten Teil im Grundstück versinken und zu dem östlich gelegenen Fußweg gäbe es eine erhebliche Böschung.",
+          "Bauplanungsrecht:",
+          "Vom Bauherrn wurde aufgrund des Sachverhaltes ein Antrag auf Erhöhung der Erdgeschoßfußbodenhöhe um 1,00 m beantragt. Diesem Antrag haben sämtliche Grundstücksnachbarn zugestimmt. Bei einem Ortstermin mit dem Stadtbauamt wurde festgelegt, dass einer Befreiung für eine Erhöhung um max. 0,60 m zugestimmt werden kann. Beim westlich angrenzenden Grundstücksnachbarn wurde auch eine Befreiung hinsichtlich der Höheneinordnung erteilt.",
+          "Bauordnungsrecht:",
+          "Bauordnungsrechtliche Gesichtspunkte werden im vereinfachten Genehmigungsverfahren nicht geprüft."
+        ],
+        "costs": [],
+        "decision": [
+          "Das gemeindliche Einvernehmen zur beantragten Befreiung hinsichtlich der Höheneinordnung des Wohnhauses mit Garage wird erteilt."
+        ]
+      }
+    },
+    {
+      "number": "4.3",
+      "title": "Reichardsrother Weg 10, Errichtung eines Mehrfamilienwohnhauses",
+      "reference": "VL-50/2018",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Vorhaben:",
+          "Auf dem Grundstück Reichardsrother Weg soll ein Mehrfamilienwohnhaus mit insg. 10 Wohneinheiten entstehen.",
+          "Bauplanungsrecht:",
+          "Die im Bebauungsplan festgelegten Baugrenzen werden nach Süden hin überschritten, dafür aber im Norden unterschritten. Somit findet hier ein Ausgleich auf dem Grundstück selbst statt. Eine notwendige Befreiung ist städtebaulich vertretbar.",
+          "Nach den Festsetzungen des Bebauungsplans müssten die Stellplätze in einer Tiefgarage nachgewiesen werden. Aufgrund der entstehenden hohen Baukosten (anstehender Felsen) hat man auch schon bei anderen Mehrfamilienwohnhäusern im Reichardsrother Weg hiervon befreit.",
+          "Bauordnungsrecht:",
+          "Insgesamt sind 19 Stellplätze auf dem eigenen Grundstück nachzuweisen. Vom Bauherrn wird hier beantragt, nur 17 Stellplätze zu errichten und zwei Stellplätze abzulösen. Dies ist denkbar, da auf der öffentlichen Verkehrsfläche zusätzliche Stellplätze ausgewiesen werden.",
+          "Entlang der nördlichen Grundstücksgrenze sind zwei Carports mit einer Gesamtlänge der Grenzbebauung von 15 m vorgesehen. Hier wäre eine Abweichung von den Abstandsflächenvorschriften der BayBO denkbar, da eigentlich an einer Grundstücksgrenze max. eine Grenzbebauung mit neun Metern vorhanden sein darf. Im Norden an das Baugrundstück grenzt lediglich ein Grünzug an."
+        ],
+        "costs": [],
+        "decision": [
+          "Das gemeindliche Einvernehmen zur Errichtung eines Mehrfamilienwohnhauses wird mit den notwendigen Befreiungen / Abweichungen erteilt."
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "title": "Vergaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "5.1",
+      "title": "Neubau einer Kindertagesstätte, Herterichweg 21, Rothenburg ob der Tauber - Rohbauarbeiten - Massenmehrungen",
+      "reference": "VL-51/2018",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Technik",
+        "background": [
+          "Die Fa. Moll GmbH, Rothenburg ob der Tauber am 07.05.2014 den Auftrag für die Rohbauarbeiten bei o.g. Baumaßnahme mit einer Auftragssumme von EUR 422.123,68 ./. 2 % Nachlass erhalten.",
+          "Die Nachtragsangebote Nr. 1 bis 4 EUR 11.058,13 wurden bereits genehmigt. Gesamtauftragssumme einschl. Nachträge EUR 433.181,81",
+          "Die Schlussrechnungssumme beträgt EUR 460.045,93 Abweichung von der Auftragssumme EUR 26.864,12 Die Auftragsüberschreitung entstand laut Begründung des Architekturbüros durch Massenmehrungen u.a. bei der Baustellenzufahrt auf Grund des Bedarfs an größeren Lagerflächen für die Holzbaufirma und die Fensterbaufirma. Außerdem Mehrmengen bei Bodenaustausch und Zulage für Vorsiebmaterial infolge Angaben des Bodengutachters nach Lastplattendruckversuchen etc..",
+          "Es wird gebeten, die Auftragsüberschreitung zu genehmigen."
+        ],
+        "costs": [
+          "Mittel stehen im Rahmen der Gesamtbaumaßnahme (Haushaltsreste) zur Verfügung."
+        ],
+        "decision": [
+          "Die Auftragsüberschreitung durch Massenmehrungen bei den Rohbauarbeiten im Zuge des Neubaus einer Kindertagesstätte, Herterichweg 21, wird genehmigt."
+        ]
+      }
+    },
+    {
+      "number": "5.2",
+      "title": "Südosttangente - Umverlegung von Leitungen der Stadtwerke Rothenburg o.d.Tbr. GmbH",
+      "reference": "VL-36/2018",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Tiefbau Technik",
+        "background": [
+          "Im Zuge des Baus der Entlastungsstraße sind für den Kreisverkehr Ansbacher Straße die Wasserleitung und für den Kreisverkehr Erlbacher Straße die Wasser-, Gas- und Stromleitungen umzulegen. Nach der Konzessionsregelung mit den Stadtwerken für die Folgekosten vom 06.04.2006 mit der Ergänzungsvereinbarung vom 01.10.2012 hat die Stadt 50 % der Kosten zu tragen.",
+          "Nach den Angeboten der Stadtwerke Rothenburg o.d.Tbr. GmbH beläuft sich der geschätzte Aufwand beim Kreisverkehr Ansbacher Straße auf 17.800,-- € (Angebot vom 24.01.2018) und beim Kreisverkehr Erlbacher Straße auf 67.000,-- € (Angebot vom 06.02.2018)."
+        ],
+        "costs": [
+          "Mittel stehen bei der HhSt. 1.6311.9513 - Innerörtliche Entlastungsstraße - zur Verfügung."
+        ],
+        "decision": [
+          "Die Stadtwerke Rothenburg o.d.Tbr. GmbH werden mit der Umverlegung der Wasser-, Gas- und Stromleitungen im Zuge des Baus der Entlastungsstraße beauftragt. Auftragsgrundlage sind die Angebote vom 24.01.2018 und vom 06.02.2018."
+        ]
+      }
+    },
+    {
+      "number": "6",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "7",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

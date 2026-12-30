@@ -1,0 +1,43 @@
+{
+  "1": [
+    {
+      "text": [
+        "Die Niederschrift der Sitzung des öffentlichen Teils vom 16.02.2017 wird genehmigt."
+      ],
+      "result": [
+        "Einstimmig"
+      ]
+    }
+  ],
+  "2": [
+    {
+      "text": [
+        "Die Niederschrift der Sitzung des öffentlichen Teils vom 23.02.2017 wird genehmigt."
+      ],
+      "result": [
+        "Einstimmig"
+      ]
+    }
+  ],
+  "3": [
+    {
+      "text": [
+        "1. Den Einzelanträgen der Ziffern 1-25 der Vorlage wird wie folgt zugestimmt:",
+        "2. Den sonstigen Zuschüssen und Verrechnungen in den blauen Seiten (Ziffer 26 der Vorlage) wird zugestimmt."
+      ],
+      "result": [
+        "Siehe einzelne Diskussionspunkte"
+      ]
+    }
+  ],
+  "4.1": [
+    {
+      "text": [
+        "Der Auftrag für die Fensterbauarbeiten am Verwaltungsgebäude Grüner Markt 1, Rothenburg ob der Tauber wird der Fa. Schreinerei Karl, Dinkelsbühl, erteilt. Auftragsgrundlage ist das Angebot vom 15.02.2017; die Auftragssumme beträgt EUR 112.434,77."
+      ],
+      "result": [
+        "Einstimmig"
+      ]
+    }
+  ]
+}

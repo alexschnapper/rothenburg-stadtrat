@@ -1,0 +1,551 @@
+{
+  "meeting": {
+    "committee": "council",
+    "date": "2017-12-21",
+    "time": "19:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2017-12-14",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 30.11.2017",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Evaluierung der Satzung für den Gemeinschaftsbeirat und den Familien,- Senioren-, Inklusions-, Migrations- und Jugendbeirat",
+      "reference": "VL-387/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Amt für soziale Angelegenheiten",
+        "background": [
+          "Die Gründungsversammlungen der Einzelbeiräte fanden im Januar 2016 statt.",
+          "Mit Beschluss des Stadtrates vom 18.02.2016 wurden die Mitglieder der Einzelbeiräte und des Gemeinschaftsbeirates bestellt. Am 23.02.2016 erfolgte die Gründungsversammlung des Gemeinschaftsbeirates. Die Legislaturperiode der Beiräte beträgt zwei Jahre.",
+          "Mit den Beiratsmitgliedern wurde vereinbart, die Satzung auf Praktikabilität zu prüfen und am Ende der Amtszeit eine Evaluierung anzusetzen. Dazu konnten alle Beiräte Vorschläge einbringen.",
+          "Am 23.11.2017 wurden bei einem Treffen mit den Beiratsvorsitzenden die einzelnen Eingaben erörtert und Lösungen für eine mögliche Satzungsänderung vorgeschlagen.",
+          "Auf Grundlage der Anregung der Beiräte wurde die Satzung überarbeitet.",
+          "Folgende Änderungsvorschläge wurden diskutiert und teilweise eingearbeitet:",
+          "1.",
+          "Regelungen zur Bestellung, zum Vorstand und zur Einberufung zu den Sitzungen, die für alle Beiräte gleichermaßen gelten, wurden „vor die Klammer“ gezogen (s. B. O.Allgemeines). Bislang waren diese Regelungen bei jedem Beirat nochmals gesondert aufgeführt.",
+          "2.",
+          "Streichung der Vorstandsfunktionen Schriftführer/in und Kassierer/in beim Gemeinschaftsbeirat (§ 5 Abs. 1).",
+          "3.",
+          "Um eine angemessene Repräsentationsfunktion und die Arbeitsfähigkeit der Beiräte sicherzustellen, sollte eine Mindestanzahl und eine Höchstanzahl der Mitglieder dieses Gremiums mit in die Satzung aufgenommen werden. Festlegung einer Mindestanzahl von sieben und einer Höchstanzahl von 18 Personen für die Einzelbeiräte.",
+          "4.",
+          "Möglichkeit der Aussetzung einer Mitgliedschaft für einen bestimmten Zeitraum auf Antrag eines Beiratsmitglieds (§ 7 Abs. 4). Zudem wurde die Möglichkeit eines Ausschlusses bei fehlender Wahrnehmung der Beiratstätigkeit mit aufgenommen (§ 7 Abs. 5).",
+          "5.",
+          "Die Bestellung eines festen Schriftführers als Vorstandsmitglied ist fakultativ (§ 8 Abs. 1).",
+          "6.",
+          "Zur Erhaltung der Beschlussfähigkeit der Gremien wurde aufgenommen, dass Beiratsmitglieder, deren Mitgliedschaft auf Antrag ausgesetzt ist, bei der Berechnung des Quorums der Beschlussfähigkeit nicht mitzuzählen sind (§ 9 Abs. 2).",
+          "7.",
+          "Protokollerstellung (§ 9 Abs. 3)",
+          "8.",
+          "Von den Beiräten wurde angeregt, dass nicht nur lediglich die Vorsitzenden und sein/e Stellvertreter/in in den Gemeinschaftsbeirat entsendet werden können, sondern auch andere Beiratsmitglieder. Dies zur Entlastung der ehrenamtlich Tätigen. In Konsequenz und in Anlehnung an die Vertretungsregelung in den städtischen Ausschüssen wird jetzt die Möglichkeit geschaffen, feste weitere Stellvertreter aus den Beiräten zu benennen, die dann ebenfalls durch den Stadtrat bestellt werden (§§ 10, 12, 15, 18, 21 jeweils Abs. 2 S. 2).",
+          "9.",
+          "Das bislang enthaltene Verbot für städtische Beschäftigte, sich in den Beiräten zu engagieren wird aufgehoben.",
+          "10.",
+          "Die Struktur beim Jugendbeirat soll in Hinblick auf die Wahl der Beiratsmitglieder angeglichen werden. Die Beiratsmitglieder sollen ebenfalls aus einer Wahlversammlung heraus bestimmt und dann durch den Stadtrat bestellt werden. Die bislang enthaltene verpflichtende Aufnahme von Vertretern aus den Schulen wird gestrichen (§ 22 a) ).",
+          "11.",
+          "Vom Familienbeirat wurde der Wunsch geäußert, auch Mitglieder in den Beirat bestellen zu können, die nicht aus der Stadt Rothenburg, sondern aus Umlandgemeinden stammen. Dieser Vorschlag wurde in Hinblick auf die erforderliche Begrenzung auf Gemeindeangehörige nicht aufgenommen. Zudem ist darauf hinzuweisen, dass im Familienbeirat auch Elternvertreter oder Vertreter von Verbänden, Vereinen und Gruppierungen vertreten sein können, die nicht in Rothenburg wohnhaft sein müssen. Allerdings ist es erforderlich, dass der Verband oder Verein seinen Sitz bzw. sein Tätigkeitsfeld in Rothenburg ob der Tauber hat."
+        ],
+        "costs": [
+          "ohne"
+        ],
+        "decision": [
+          "Der Stadtrat beschließt die beiliegende Satzung für den Gemeinschaftsbeirat und den Familien-, Senioren-, Inklusions-, Migrations- und Jugendbeirat."
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "title": "Erhöhung des jährlichen Budgets für Einzelbeiräte",
+      "reference": "VL-361/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Einwohnermeldeamt",
+        "background": [
+          "Der Gemeinschaftsbeirat wünscht eine Erhöhung des jährlichen Budgets der Einzelbeiräte von 1.000,00 EURO auf 2.000,00 EURO. Diese Gelder können bisher von den Beiräten frei von einem Bankkonto verbraucht werden. Die Zahlungsvorgänge werden in einem Kassenbuch dokumentiert und einmal jährlich durch die Kasse und die Rechnungsprüfung kontrolliert.",
+          "Die bisherige Handhabung ist eine sehr großzügige. Eine Erhöhung der Beträge sollte aus kassenrechtlicher Sicht nicht durchgeführt werden. Die Beiräte sind keine Wirtschafter im haushaltsrechtlichen Sinne. Die gemeinsame Entscheidung im Gemeinschaftsbeirat und danach die Auszahlung durch den Wirtschafter sollte Vorrang haben."
+        ],
+        "costs": [
+          "ohne"
+        ],
+        "decision": [
+          "Die bisherige Regelung wird beibehalten. Die Einzelbeiräte erhalten ein jährliches Budget von 1.000 Euro."
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Ferienbetreuung der Stadt Rothenburg ob der Tauber",
+      "reference": "VL-383/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Der bisher vom Stadtrat festgelegte Elternbeitrag für die Ferienbetreuung beträgt pro Kind 10 € täglich. Für Eltern mit geringerem Einkommen, die im Besitz eines Rothenburgpasses sind, wird kein Elternbeitrag erhoben und die Aufwendungen für die Verpflegung übernommen.",
+          "Es hat sich gezeigt, dass die Höhe des Elternbeitrags insbesondere wenn mehrere Kinder vorhanden sind oder ein Elternteil alleinerziehend ist, Eltern davon abhält, ihre Kinder zur Ferienbetreuung anzumelden.",
+          "Die Verwaltung schlägt daher vor, für diesen Personenkreis eine Sonderregelung zu schaffen. Für Geschwisterkinder wird der Elternbeitrag auf 5 € für jedes weitere Kind ermäßigt. Für Kinder eines alleinerziehenden Elternteils wird der Elternbeitrag ebenfalls auf 5 € pro Kind ermäßigt."
+        ],
+        "costs": [
+          "Die Kosten für die Betreuung pro Tag (einschl. Verpflegung für den ganzen Tag) betragen 17,45 € pro Kind. Wenn nur ein Mittagessen gewünscht wird werden hierfür 13,50 € pro Tag berechnet. Da keine Zahlen über angemeldete Geschwisterkinder bzw. Alleinerziehende vorliegen, kann über den zusätzlich von der Stadt aufzubringenden Kostenanteil noch keine Aussage getroffen werden."
+        ],
+        "decision": [
+          "Der Eigenanteil der Eltern wird für Geschwisterkinder, die die Ferienbetreuung in Anspruch nehmen und für Kinder eines alleinerziehenden Elternteils auf 5 € pro Kind und Tag ermäßigt."
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "title": "Haushaltsvorlage 2018 der Stadt Rothenburg ob der Tauber und der von ihr verwalteten rechtsfähigen Stiftungen",
+      "reference": "BV-11/2017",
+      "proposal": {
+        "kind": "Beratungsvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Hinweise:",
+          "Der Ordner, der in der Sitzung aufgelegt wird, enthält die von der AKDB ausgedruckten Haushaltspläne für die Stadt und die von der Stadt verwalteten rechtsfähigen Stiftung (jeweils Gesamtplan, Haushaltsquerschnitt, Einzelpläne, Finanzplan usw. lt. vorangestelltem Inhaltsverzeichnis).",
+          "In der Anlage zu den Haushaltsplanentwürfen befinden sich u.a. die Erläuterungen zum Investitionsprogramm, die Stellenpläne und der Bauhaushalt. Zur besseren Übersicht wurden die einzelnen Anlagen teilweise wieder auf farbiges Papier gedruckt (siehe im Einzelnen das Inhaltsverzeichnis zum Anlagenband). Mit der Umstellung des Finanzwesens ist es nunmehr auch möglich, die Haushalte (einschl. Anlagen) als pdf-Datei zur Verfügung zu stellen.",
+          "Weitere Erläuterungen erfolgen mündlich in den Haushaltsberatungen am 25.01. und 08.02.2018."
+        ],
+        "costs": [],
+        "decision": []
+      }
+    },
+    {
+      "number": "6",
+      "title": "Jahresrechnungen 2016 der Hospitalstiftung z.Hl. Geist",
+      "reference": "VL-390/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Jahresrechnung 2016 der Hospitalstiftung z.Hl. Geist",
+          "Vorbemerkungen:",
+          "Der Stadtrat hat die Haushaltspläne und die Haushaltssatzung der Hospitalstiftung z.Hl. Geist, sowie der sonstigen von der Stadt verwalteten rechtsfähigen Stiftungen für das Haushaltsjahr 2016 in der Sitzung am 17.03.2016 verabschiedet. Die rechtsaufsichtliche Stellungnahme und Genehmigung erfolgte mit Schreiben des LRA Ansbach vom 14.04.2016. Die Haushaltssatzung wurde am 25.04.2016 ausgefertigt und im Mitteilungsblatt der Stadt Rothenburg Nr. 22 am 29.04.2016 bekannt gemacht.",
+          "Die Jahresrechnung 2016 der Hospitalstiftung z.Hl. Geist schließt wie folgt ab:",
+          "Haushaltsplan 2016 Rechnungsergebnis 2016 Verwaltungshaushalt 553.737 474.916,45 Vermögenshaushalt 1.940.650 1.369.634,14 Gesamthaushalt 2.494.387 1.844.550,59",
+          "Neben den Planansätzen standen im Verwaltungshaushalt noch Haushaltsausgabereste in Höhe von 59.000 € sowie im Vermögenshaushalt von 2.511.152,59 € zur Verfügung.",
+          "A) Verwaltungshaushalt:",
+          "Wie bereits im Jahr 2015 konnte auch 2016 im Verwaltungshaushalt wiederum ein Überschuss erzielt werden. Dieser betrug 47.722,82 € (Haushaltsansatz: 19.943 €). Somit hat sich das rechnerische Ergebnis im Jahr 2016 ggü. dem planerischen Ergebnis deutlich verbessert. Das Ergebnis des Verwaltungshaushalts setzt sich wie folgt zusammen:",
+          "Mindereinnahmen von effektiv EUR - 78.097,35 Ausgabeneinsparungen von EUR +133.456,65 effektiv ./. neue HAR EUR -56.000,00 + Abgänge auf HAR aus Vorjah- EUR +1.363,87 ren ./. Abgänge bei KER aus Vorjah- EUR -723,20 ren + Zuf.z. Vermögenshaushalt EUR +47.722,82 Summe EUR 47.722,82",
+          "Erläuterungen:",
+          "Mehreinnahmen sind zu verzeichnen bei",
+          "0.8551.1710 Zuweisungen v. Land +19.961,48 €",
+          "0.8801.1554 Ersätze von Versicherungen + 3.700,35 € 0.8891.1451 Pachten + 9.682,42 €",
+          "Sonstige HhSt. (unter 2.500 €) + 7.382,15 € + 40.726,40 €",
+          "Einahmeausfälle sind zu verzeichnen bei",
+          "0.8551.1311 Holzverkauf -112.935,08 €",
+          "Sonstige HhSt. (unter 2.500 €) - 5.888,67 € -118.823,75 €",
+          "mithin Mindereinnahmen von effektiv - 78.097,35 €",
+          "Mehrausgaben sind zu verzeichnen bei",
+          "0.9161.8600 Zuführung z. Verm.haushalt + 27.779,82 €",
+          "Sonstige HhSt. (unter 2.500 €) + 1.717,34 € + 29.497,16 €",
+          "Ausgabeneinsparungen sind zu verzeichnen bei",
+          "0.8551.4… Personalkosten - 19.925,49 €",
+          "0.8551.6320 Holzrückungskosten - 23.536,24 €",
+          "0.8801.5000 Bauunterhalt Wohnungen - 40.000,00 €",
+          "0.8801.5091 Bauunterhalt sonst.Geb- - 8.289,26 €",
+          "0.8801.5200 Verw.u.Zweckausstattung - 8.970,82 €",
+          "0.8801.5420 Heizkosten - 15.000,00 €",
+          "0.8801.5440 Strom, Gas - 7.190,07 €",
+          "0.8891.5000 Bauunterhalt Schandhof - 6.633,33 €",
+          "0.9121.8050 Zinsen f. Darlehen - 21.150,00 €",
+          "Sonstige HhSt. (unter 2.500 €) - 12.258,63 € -162.953,84 €",
+          "mithin Minderausgaben von effektiv -133.456,68 €",
+          "Im Bereich des Forsthaushaltes gab es hohe Einnahmeausfälle beim Holzverkauf. Dies liegt insbesondere darin begründet, dass der tatsächliche Einschlag unter dem geplanten Einschlag lag weil aus den Beständen regelmäßig weniger Holz angefallen ist als in der Forsteinrichtung veranschlagt und damit geplant war.",
+          "Das positive Ergebnis des Verwaltungshaushaltes wurde maßgeblich beeinflusst. von Ausgabeneinsparungen insbesondere im Bereich des Bauunterhaltes, bei den Personalausgaben des Forstes sowie den Einsparungen bei den Darlehenszinsen, da die Kreditaufnahme erst Ende des Rechnungsjahres erfolgte.",
+          "B) Vermögenshaushalt:",
+          "Planansätze waren vorgesehen für Anschaffungen im Forst (17.650 €), Energiesparmaßnahmen bei den Wohnungen (5.000 €), Umbau Spitalgasse 48 (1.838.000 €) und Tilgungsleistungen (80.000 €). An Einnahmen waren eingeplant Erlöse aus dem Verkauf von unbebauten Grundstücken (117.000 €), Zuschüsse für die Sanierung Spitalgasse 48 von zusammen 617.000 €, eine Darlehensaufnahme in Höhe von 1.100.000 € und eine Zuführung aus dem Verwaltungshausalt (19.943 €) sowie eine Rücklagenentnahme von 86.707 €.",
+          "Das Ergebnis des Vermögenshaushaltes setzt sich wie folgt zusammen:",
+          "Mindereinnahmen EUR -1.560.412,86 Minderausgaben EUR +1.725.503,65 ./. neue HAR EUR -1.499.476,00 + neue HER EUR +1.689.397,00 + Abgänge auf HAR EUR +344.988,21 ./. Abgänge auf HER EUR -700.000,00 +Zuf.an d. allg. Rücklage EUR +194.993,48 Summe EUR 194.993,48",
+          "Erläuterungen:",
+          "Mehreinnahmen sind zu verzeichnen bei",
+          "1.8811.3401 Verkauf v. Grundstücken + .96.968,00 € 1.8811.3510 Beiträge + 4.236,32 €",
+          "1.9161.3000 Zuf.vom Verwaltungshaushalt + 27.779,82 € + 128.984,14 €",
+          "Einnahmeausfälle sind zu verzeichnen bei",
+          "1.8807.36.. Inv.Zuschüsse Spitalgasse 48 - 589.397,00 €",
+          "1.9121.3756 Kreditaufnahme -1.100.000,00 € - 1.689.397,00 €",
+          "mithin Mindereinnahmen von effektiv -1.560.412,86 €",
+          "Mehrausgaben sind zu verzeichnen bei",
+          "1.9.101.9100 Zuf.an Rücklage + 194.993,48 €",
+          "Sonstige (unter 2.500 €) + 65,39 € + 195.058,87 €",
+          "Ausgabeneinsparungen sind zu verzeichnen bei",
+          "1.8551.9350 Forst; Erw.v.bewegl. Sachen - 2.370,00 € 1.8551.9580 Waldlehrpfad - 15.000,00 €",
+          "1.8801.9400 Energiesparmaßnahmen - 5.000,00 €",
+          "1.8807.9400 Spitalgasse 48 Umbau -1.800.000,00 €",
+          "1.8807.9630 Spitalgasse 48, Betriebsanlagen - 35.000,00 €",
+          "1.8807.9690 Spitalgasse 48 Nebenkosten - 3.000,00 €",
+          "1.8811.9328 Erschließungsbeiträge - 5.192,52 € 1.9121.9756 Tilgungen - 55.000,00 € -1.920.562,52 €",
+          "mithin Minderausgaben von effektiv -1.725.503,65 €",
+          "Die den Umbau Spitalgasse 48 betreffenden Mindereinnahmen bzw. Minderausgaben wurden vollständig als Haushaltsreste übertragen. Ebenso die im Haushaltsjahr 2016 nicht aufgenommene Kreditermächtigung. Somit resultiert das positive Ergebnis des Vermögenshaushaltes insbesondere auf der Zuführung vom Verwaltungshaushalt und der damit verbunden nicht notwendigen Zuführung an den Verwaltungshaushalt sowie den nicht kassenwirksam gewordenen Tilgungsleistungen.",
+          "C) Haushaltseinnahmereste",
+          "Vermögenshaushalt",
+          "HER übertragen aus Haushaltsjahr 2015 +2.900.000,00 € ./. Anordnungen auf HER aus Vorjahren +2.200.000,00 € ./. Abgänge auf HER aus Vorjahren - 700.000,00 € + neue HER zum Übertrag nach 2017 +1.689.397,00 €",
+          "D) Haushaltsausgabereste",
+          "1. Abwicklung der Haushaltsausgabereste aus Vorjahren:",
+          "a) im Verwaltungshaushalt",
+          "HAR übertragen aus Haushaltsjahr 2015 + 59.000,00 € ./. Anordnungen auf HAR aus 2015 - 57.636,13 € ./. Abgänge auf HAR aus 2015 - 1.363,87 € = Übertrag nach Haushaltsjahr 2017 0,00 €",
+          "b) im Vermögenshaushalt",
+          "HAR übertragen aus Haushaltsjahr 2015 +2.479.255,70 € + HAR aus Vorjahren + 31.896,89 € ./. Anordnungen auf HAR -2.143.664,38 € ./. Abgänge auf HAR - 344.988,21 €",
+          "= HAR aus Vorjahren, die 2017 noch zur Verfügung stehen + 22.500,00 €",
+          "2. Haushaltsausgabereste aus 2016 (Rechnungsjahr) zum Übertrag nach 2017 wurden",
+          "a) im Verwaltungshaushalt in Höhe von 56.000,00 € und",
+          "b) im Vermögenshaushalt in Höhe von 1.499.476,00 € gebildet.",
+          "E) Gesamthaushalt",
+          "Unter Berücksichtigung des Überschusses des Verwaltungshaushaltes und des Ergebnisses im Vermögenshaushalt weist das Ergebnis des Gesamthaushaltes ein Plus von 194.993,48 € aus, das der allgemeinen Rücklage zugeführt werden kann.",
+          "F) Haushaltsüberschreitungen",
+          "Alle über- oder außerplanmäßig angefallenen Ausgaben konnten durch entsprechende Ausgabeeinsparungen oder Mehreinnahmen gedeckt werden und sind genehmigt.",
+          "G) Kassen- und Haushaltsreste",
+          "Die Höhe der Kassen bzw. Haushaltsreste, die in das Jahr 2017 übertragen werden, sind der beiliegenden Auswertung der AKDB zu entnehmen.",
+          "H) Unerledigte Verwahr- und Vorschussgelder",
+          "Unerledigte Vorschussgelder liegen in Höhe 3,83 € aus Vorvorjahren noch vor. Die Abwicklung soll 2017 erfolgen. Der Stand der unerledigten Verwahrgelder beträgt 891.586,46 €. Darin enthalten die allg. Rücklage zum Stand 31.12.2016 mit 867.249,94 €.",
+          "I) Schulden",
+          "Am 30.11.2016 wurde ein Darlehen in Höhe von 2.000.000 € aus der Kreditermächtigung des Rechnungsjahres 2015 aufgenommen. Das Darlehen wird mit 0,81 v.H. verzinst. Der Zinssatz ist bis 30.12.2031 festgeschrieben. Zins und Tilgung waren erstmals zum 30.12.2016 fällig. Die im Rechnungsjahr 2016 veranschlagte Kreditaufnahme in Höhe von 1.100.000 € wurde in das Haushaltsjahr 2017 geschoben.",
+          "J) Allgemeine Rücklage",
+          "Der Bestand der allgemeinen Rücklage zum 01.01.2016 betrug 758.963,46 €. Die planmäßig vorgesehene Entnahme 2016 in Höhe von 86.707,00 € wurde im Mai durchgeführt. Auf Grund des Rechnungsergebnisses 2016 konnte der allg. Rücklage wiederum ein Betrag von 194.993,48 € zugeführt werden. Der Bestand der allgemeinen Rücklage zum 31.12.2016 beträgt somit 867.249,94 €.",
+          "K) Kassenlage",
+          "Die Kassenlage der Hospitalstiftung war ganzjährig gesichert. Nicht benötigte Gelder wurden - soweit möglich- zinsgünstig angelegt. Kassenkredite mussten nicht in Anspruch genommen werden.",
+          "L) Sonstige rechtsfähige Stiftungen",
+          "Allgemeine Unterrichtsstiftung: siehe gesonderte Vorlage",
+          "Dorndorff- und von Winterbachstiftung: siehe gesonderte Vorlage",
+          "Allgemeine Wohlfahrtsstiftung: siehe gesonderte Vorlage",
+          "Hinweis:",
+          "In den überörtlichen Prüfungsberichten des Bayer. Kommunalen Prüfungsverbandes für die Jahre 2004 bis 2008 und 2009 bis 2012 wurde –wie bei allen anderen von der Stadt verwalteten Stiftungen- festgestellt, dass der Erhalt des Grundstockvermögens wegen einer fehlenden Differenzierung bei der allg. Rücklage (Grundstockvermögen, freie Rücklage, Verwendungsrücklage, ggf. Instandhaltungsrücklage) nicht bestätigt werden kann. Für die kleineren Stiftungen ist diese Differenzierung in Absprache mit den jeweiligen Stiftungsaufsichten (Regierung von Mittelfranken und LRA Ansbach) bereits erfolgt. Bei der Hospitalstiftung steht die Bewertung des Anlagevermögens noch aus. Bislang erfolgte eine (externe) Bewertung nur für den Waldbesitz."
+        ],
+        "costs": [
+          "Entfällt."
+        ],
+        "decision": [
+          "Das Ergebnis der Jahresrechnung 2016 der Hospitalstiftung z.Hl. Geist Rothenburg o.d.T. wird zur Kenntnis genommen. Die Jahresrechnung 2016 wird dem Rechnungsprüfungsamt der Stadt zur örtlichen Prüfung zugeleitet (Art. 103 Abs. 1 GO)."
+        ]
+      }
+    },
+    {
+      "number": "7",
+      "title": "Jahresrechnung 2016 der Allgemeinen Unterrichtsstiftung",
+      "reference": "VL-388/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "1. Jahresabschluss 2016:",
+          "Die Jahresrechnung 2016 der Allg. Unterrichtsstiftung schließt wie folgt ab:",
+          "Haushaltsplan 2016 Rechnungsergebnis 2016 Verwaltungshaushalt E/A 450,00 433,22 Vermögenshaushalt E/A 150,00 93,05",
+          "An Zinseinnahmen konnten 433,22 vereinnahmt werden (Ansatz 450 €). An Ausschüttungen waren 300 € eingeplant, die satzungsgemäß an die Jahrgangsbesten der Realschule und des Gymnasiums ausgeschüttet wurden. Für die Verwaltung der Stiftung fielen Kosten i.H.v. 40,17 € an.",
+          "Der Überschuss des Verwaltungshaushaltes fiel mit einem Betrag von 93,05 € um 56,95 € geringer aus als geplant. Diese Mittel wurden der Rücklage zugeführt. Das Gesamtvermögen (Kapitalvermögen) der Allg. Unterrichtstiftung beträgt zum 31.12.2016 EUR 41.047,21 (siehe Anlage 2). Das Vermögen ist festverzinslich angelegt.",
+          "2. Nachweis der Mittelverwendung:",
+          "Aus dem Gebot, das Grundstockvermögen in seinem (realen) Wert zu erhalten, ergibt sich bei Kapitalvermögen die Forderung, die allgemeine Inflation auszugleichen. Unter Beachtung der steuerrechtlichen Vorgaben ist dies nur im Rahmen der Bildung einer sog. freien Rücklage möglich. Dieser darf jährlich höchstens ein Drittel des Überschusses zugeführt werden (§ 62 Abs. 1 Nr. 3 AO). Der Kommunale Prüfungsverband empfiehlt, diese Vorgabe -soweit möglich- in voller Höhe auszuschöpfen. Dies dient als Nachweis zum Erhalt des Grundstockvermögens.",
+          "Im Rechnungsjahr 2016 wird diese Vorgabe nicht ganz erreicht (siehe Anlage 1). Die Zuführung in die freie Rücklage beträgt 93,05 €. Gem. Art. 62 Abs. 1 Nr. 3 AO kann die Aufstockung der freien Rücklage soweit der Höchstbetrag nicht ausgeschöpft ist, in den folgenden zwei Jahren nachgeholt werden."
+        ],
+        "costs": [
+          "Siehe Anlagen."
+        ],
+        "decision": [
+          "1. Die Vermögensübersicht der Allgemeinen Unterrichtsstiftung zum Stand 31.12.2016 wird zur Kenntnis genommen.",
+          "2. Der in der Vermögensübersicht der Allgemeinen Unterrichtsstiftung zum Stand 31.12.2016 aufgeführten Rücklagenbildung wird zugestimmt.",
+          "3. Das Ergebnis der Jahresrechnung 2016 der Allgemeinen Unterrichtstiftung wird zur Kenntnis genommen. Die Jahresrechnung 2016 wird dem Rechnungsprüfungsamt der Stadt zur örtlichen Prüfung zugeleitet (Art.103 Abs. GO)."
+        ]
+      }
+    },
+    {
+      "number": "8",
+      "title": "Jahresrechnung 2016 der Allgemeinen Wohlfahrtsstiftung",
+      "reference": "VL-389/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "1. Jahresabschluss 2016:",
+          "Die Jahresrechnung 2016 der Allg. Wohlfahrtsstiftung schließt wie folgt ab:",
+          "Haushaltsplan 2016 in € Rechnungsergebnis 2016 in € Verwaltungshaushalt E/A 600,00 947,78 Vermögenshaushalt E/A 200,00 506,58",
+          "An Zinsen konnten 597,78 € vereinnahmt werden (Ansatz 600 €). An Ausschüttungen waren 1.100 € eingeplant. Hiervon wurden satzungsgemäß 750 € ausgeschüttet. Hierfür wurden 350 € aus der Verwendungsrücklage genommen. Für die Verwaltung der Stiftung fielen 41,20 € Kosten an. Der Überschuss des Verwaltungshaushaltes fiel mit einem Betrag von 156,58 € um 43,42 € geringer aus als geplant. Diese Mittel wurden der Rücklage zugeführt. Das Gesamtvermögen (Kapitalvermögen) der Allg. Wohlfahrtsstiftung beträgt zum 31.12.2016 EUR 57.040,88 EUR (siehe Anlage 2). Das Vermögen ist festverzinslich angelegt.",
+          "2. Nachweis der Mittelverwendung:",
+          "Aus dem Gebot, das Grundstockvermögen in seinem (realen) Wert zu erhalten, ergibt sich bei Kapitalvermögen die Forderung, die allgemeine Inflation auszugleichen. Unter Beachtung der steuerrechtlichen Vorgaben ist dies nur im Rahmen der Bildung einer sog. freien Rücklage möglich. Dieser darf jährlich höchstens ein Drittel des Überschusses zugeführt werden (§ 62 Abs. 1 Nr. 3 AO). Der Bayer. Kommunale Prüfungsverband empfiehlt, diese Vorgabe -soweit möglichin voller Höhe auszuschöpfen. Dies dient als Nachweis zum Erhalt des Grundstockvermögens.",
+          "Im Rechnungsjahr 2016 wird diese Vorgabe nicht vollständig erfüllt (siehe Anlage 1). Die Zuführung in die freie Rücklage beträgt 156,58 €. Gem. Art. 62 Abs. 1 Nr. 3 AO kann die Aufstockung der freien Rücklage soweit der Höchstbetrag nicht ausgeschöpft ist, in den folgenden zwei Jahren nachgeholt werden."
+        ],
+        "costs": [
+          "Siehe Anlagen."
+        ],
+        "decision": [
+          "1. Die Vermögensübersicht der Allgemeinen Wohlfahrtsstiftung zum Stand 31.12.2016 wird zur Kenntnis genommen.",
+          "2. Der in der Vermögensübersicht der Allgemeinen Wohlfahrtsstiftung zum Stand 31.12.2016 aufgeführten Rücklagenbildung wird zugestimmt.",
+          "4. Das Ergebnis der Jahresrechnung 2016 der Allgemeinen Wohlfahrtsstiftung wird zur Kenntnis genommen. Die Jahresrechnung 2016 wird dem Rechnungsprüfungsamt der Stadt zur örtlichen Prüfung zugeleitet (Art.103 Abs. GO)."
+        ]
+      }
+    },
+    {
+      "number": "9",
+      "title": "Jahresrechnung 2016 der Dorndorff- und von Winterbachstiftung",
+      "reference": "VL-391/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "1. Jahresabschluss 2016:",
+          "Die Jahresrechnung 2016 der Dorndorff- und von Winterbachstiftung schließt wie folgt ab:",
+          "Haushaltsplan 2016 Rechnungsergebnis 2016 Verwaltungshaushalt E/A 4.000,00 4.306,86 Vermögenshaushalt E/A 1.100,00 1.441,58",
+          "Die Zinseinnahmen konnten mit einem Ergebnis von 1.362,91 € den Ansatz von 1.400 € nicht ganz erreichen. An Pachteinnahmen fielen 2.624 € (Ansatz 2.600 €) an, an Stundungszinsen 12,58 €. Die Haus- und Grundstückslasten sowie sonstige Betriebskosten beliefen sich auf 143,84 €. Die Verwaltungskostenerstattung an die Stadt betrug 452,61 € (Ansatz 600 €). An Ausschüttungen waren 2.250 € eingeplant. Hiervon wurde satzungsgemäß 2.576 € ausgeschüttet. Hierfür war eine Entnahme aus der Rücklage erforderlich.",
+          "Der Überschuss des Verwaltungshaushaltes betrug 1.134,41 € (Ansatz 1.100 €) und wurde über den Vermögenshaushalt den Rücklagen zugeführt.",
+          "Das Kapitalvermögen der Allg. Unterrichtstiftung beträgt zum 31.12.2016 EUR 259.782,13 (siehe Anlage 2). Das Kapitalvermögen ist festverzinslich angelegt.",
+          "Der Grundstücksbestand ist aus der Anlage 3 ersichtlich. In 2016 erfolgte kein Grundstücksverkehr.",
+          "2. Nachweis der Mittelverwendung:",
+          "Aus dem Gebot, das Grundstockvermögen in seinem (realen) Wert zu erhalten, ergibt sich bei Kapitalvermögen die Forderung, die allgemeine Inflation auszugleichen. Unter Beachtung der steuerrechtlichen Vorgaben ist dies nur im Rahmen der Bildung einer sog. freien Rücklage möglich. Dieser darf jährlich höchstens ein Drittel des Überschusses zugeführt werden (§ 62 Abs. 1 Nr. 3 AO). Der BKPV empfiehlt, diese Vorgabe -soweit möglich- in voller Höhe auszuschöpfen. Dies dient als Nachweis zum Erhalt des Grundstockvermögens.",
+          "Im Rechnungsjahr 2016 wird diese Vorgabe erreicht (siehe Anlage 1). Die Zuführung in die freie Rücklage beträgt 1.134,41. €. Zur Ausschüttung wurden 307,17 € aus der Verwendungsrücklage entnommen. Der Stand der Rücklagen ist aus Anlage 2 ersichtlich."
+        ],
+        "costs": [
+          "Siehe Anlagen."
+        ],
+        "decision": [
+          "1. Die Rücklagenübersicht und die Übersicht Grundstücksbestand der Dorndorff- und von Winterbachstiftung zum Stand 31.12.2016 wird zur Kenntnis genommen.",
+          "2. Der in der Rücklagenübersicht der Dorndoff- und von Winterbachstiftung zum Stand 31.12.2016 aufgeführten Rücklagenbildung wird zugestimmt.",
+          "3. Das Ergebnis der Jahresrechnung 2016 der Dorndorff- und von Winterbachstiftung wird zur Kenntnis genommen. Die Jahresrechnung 2016 wird dem Rechnungsprüfungsamt der Stadt zur örtlichen Prüfung zugeleitet (Art.103 Abs. GO)."
+        ]
+      }
+    },
+    {
+      "number": "10",
+      "title": "Haushaltsüberschreitung 2017",
+      "reference": "VL-399/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Siehe Anlage."
+        ],
+        "costs": [
+          "Siehe Anlage."
+        ],
+        "decision": [
+          "Der Stadtrat genehmigt die Haushaltsüberschreitung in Höhe von 42.000 € bei der HhSt. 0.6751.6329. Deckung durch Mehreinnahmen bei HhSt. 0.7201.1123."
+        ]
+      }
+    },
+    {
+      "number": "11",
+      "title": "Antrag des Kulturforums Rothenburg o.d.T. e. V. auf Teilerlass der noch nicht erstatteten Personalkosten und des städtischen Personal- und Sachaufwandes für das Topplertheater in der Spielsaison 2017",
+      "reference": "VL-392/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Personalamt",
+        "background": [
+          "In der Sitzung des Kultur- und Tourismusausschusses am 05.10.2017 hat die Theaterleitung über den Verlauf der 10-jährigen-Jubiläumsspielsaison 2017 des Topplertheaters berichtet.",
+          "Die Stadt hat hierfür Personal- und Sachkosten sowie vorfinanzierte Personalausgaben (v. a. Gehälter an Schauspieler/innen) von insgesamt 86.190,22 € verauslagt. Vom Kulturforum Rothenburg o.d.T. e. V. wurden bereits 45.000 € erstattet.",
+          "Im Rahmen der Haushaltsberatungen zum Haushalt 2017 hat der Stadtrat der Einplanung eines Zuschusses für das Topplertheater in Höhe von 28.000 € zugestimmt.",
+          "In Anbetracht der finanziellen Entwicklung der Jubiläumssaison hat das Kulturforum Rothenburg o.d.T. e. V. beantragt, in diesem Jahr den städtischen Defizitausgleich von bisher 28.000 € noch um einen Jubiläums-Zuschuss von 5.000 € zu erhöhen. Das Kulturforum Rothenburg o.d.T. e. V. bittet zudem die dann noch ausstehenden 8.190,22 € erst im Laufe des Jahres 2018 begleichen zu dürfen.",
+          "Im Hinblick auf die hohe kulturelle Bedeutung des Topplertheaters und der damit verbunden positiven Auswirkungen für die Stadt, wird vorgeschlagen dem Antrag zu entsprechen und dem Kulturforum e. V. damit eine unvorbelastete neue Spielsaison zu ermöglichen."
+        ],
+        "costs": [
+          "Haushaltsmittel stehen unter HHst. 0.9000.0616 i. H. v. 28.000 € zur Verfügung. Die zusätzlich benötigten Mittel von 5.000 € könnten über Hhst. 0.9000.0030 gedeckt werden."
+        ],
+        "decision": [
+          "Die für das Topplertheater in der Spielsaison 2017 erbrachten städt. Personal- und Sachkosten und die noch nicht erstatteten (von der Stadt vorfinanzierten) Personalkosten werden dem Kulturforum Rothenburg o.d.T. e. V. i. H. v. 33.000,- € erlassen. Die überplanmäßige Haushaltsüberschreitung i. H. v. 5.000,- € wird genehmigt. Der verbleibende Restbetrag von 8.190,22 € ist dem Kulturforum Rothenburg o.d.T. e. V. im Jahr 2018 in Rechnung zu stellen."
+        ]
+      }
+    },
+    {
+      "number": "12",
+      "title": "Anschaffung Schmalspurfahrzeug",
+      "reference": "VL-386/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Tiefbau Technik",
+        "background": [
+          "Die Stadt hat ein sehr enges und teilweise schwierig zu befahrendes Straßen- und Wegenetz. Daher ist der Bauhof auf den Einsatz von Schmalspurfahrzeugen beim Unterhalt und der Pflege dieser Bereiche zwingend angewiesen.",
+          "Eines dieser Fahrzeuge ist stark reparaturbedürftig, da das Führerhaus aufgrund Materialermüdung getauscht werden müsste. Nach Rücksprache mit dem Hersteller hat sich herausgestellt, dass aktuell keine Ersatzteile geliefert werden können, da sämtliche Verträge mit Zulieferfirmen aufgekündigt wurden. Daraufhin wurde seitens des Bauhofs versucht, bei den bekannten Vertriebspartnern an Ersatzteile zu kommen. Diese haben mitgeteilt, dass jegliche Zusammenarbeit mit der Fa. Ladog beendet wurde. Aufgrund fehlender Ersatzteile ist eine Reparatur nicht mehr möglich. Zwischenzeitlich ist das Fahrzeug aufgrund eines Motorschadens nicht mehr fahrbereit.",
+          "Vom Bauamt wird deshalb die Anschaffung eines neuen, den Anforderungen entsprechenden Schmalspurfahrzeuges vorgeschlagen. Da die Lieferzeit ca. 9 Monate ab Auftragseingang beträgt, ist der Auftrag spätestens im Februar 2018 zu erteilen, da dieses Fahrzeug dringend als Ersatzfahrzeug für den Winterdienst benötigt wird."
+        ],
+        "costs": [
+          "Die erforderlichen Mittel in Höhe von 120.000,-- € sind bei der Haushaltsstelle 1.6300.9357 – Neues Schmalspulfahrzeug - im Haushalt 2018 einzuplanen."
+        ],
+        "decision": [
+          "Die Haushaltsmittel in Höhe von 120.000,-- € werden bei der Haushaltsstelle 1.6300.9357 – Neues Schmalspurfahrzeug - eingeplant und im Vorgriff auf den Haushalt 2018 freigegeben."
+        ]
+      }
+    },
+    {
+      "number": "13",
+      "title": "Zuschüsse zu den Nutzungskosten an Sportvereine für die Dreifachturnhalle des Schulverbandes Valentin-Ickelsamer-Mittelschule",
+      "reference": "VL-376/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Schul- und Sportverwaltung",
+        "background": [
+          "Der TSV 2000, die Franken Knights und der Modellflugclub erhalten jährlich einen Zuschuss zu den in Rechnung gestellten Kosten für die Nutzung der Dreifachturnhalle des Schulverbandes Valentin-Ickelsamer-Mittelschule. Insgesamt stehen hierfür 9.100,00 € zur Verfügung.",
+          "Für das Haushaltsjahr 2017 wurden",
+          "dem TSV 2000 Rothenburg o.d.T. 18.577,50 € (Vorjahr: 23.193,00 €) den Franken Knights Rothenburg o.d.T. 1.395,00 € (Vorjahr: 2.034,00 €) dem Modellflugclub 261,00 € (Vorjahr: 324,00 €)",
+          "für die Benutzung der Dreifachturnhalle des Schulverbandes Valentin-Ickelsamer-Mittelschule in Rechnung gestellt.",
+          "Wie im letzten Jahr vom Stadtrat beschlossen, erfolgt die Verteilung des Höchstzuschusses von insgesamt 9.100,00 € auch in diesem Jahr prozentual. Folgende Zuschüsse errechnen sich für die Vereine:",
+          "TSV 2000 Rothenburg o.d.T. 8.342,00 € Franken Knights Rothenburg o.d.T. 627,00 € Modellflugclub Rothenburg o.d.T. 118,00 €",
+          "Die Summen entsprechen ca. 45 % der jeweils entstandenen Hallenkosten."
+        ],
+        "costs": [
+          "Im Haushalt 2017 sind bei der Haushaltsstelle 0.5500.7093 für die Zuschüsse an Sportvereine insgesamt 44.184,00 € eingeplant. Davon sind 9.100,00 € als Höchstzuschuss für die Nutzung der Sporthalle des Schulverbandes Valentin-Ickelsamer-Mittelschule für den TSV 2000, die Franken Knights und den Modellflugclub vorgesehen."
+        ],
+        "decision": [
+          "Als Zuschuss zu den Nutzungskosten der Dreifachturnhalle des Schulverbandes Valentin-Ickelsamer-Mittelschule werden für das Jahr 2017 gewährt:",
+          "TSV 2000 Rothenburg o.d.T. 8.342,00 € Franken Knights Rothenburg o.d.T. 627,00 € Modellflugclub Rothenburg o.d.T. 118,00 €"
+        ]
+      }
+    },
+    {
+      "number": "14",
+      "title": "London-Reise für das Thema \"Picturesque\" und Besuch der Germany Travel Show, Zeitraum 30.01. - 03.02.2018",
+      "reference": "VL-367/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Rothenburg Tourismus Service",
+        "background": [
+          "Ein Vertreter des Rothenburg Tourismus Service, Herr Dr. Jörg Christöphler, soll an der Germany Travel Show (GTS) vom 31.01. – 02.02.2018 teilnehmen. Rothenburg wird zusammen mit Käthe Wohlfahrt KG vertreten sein. Bei der von der Deutschen Zentrale für Tourismus veranstalteten GTS treffen Produkt Manager und Einkäufer der wichtigsten Reiseveranstalter mit Interesse an der Destination Deutschland auf die Angebote der deutschen Anbieter.",
+          "Erwartete Besucherzahl: ca. 120 Trade Besucher und ca. 70 Journalisten.",
+          "2016 lag Großbritannien im innereuropäischen Vergleich bezogen auf Übernachtungen in Rothenburg ob der Tauber auf Platz 3 (hinter den Niederlanden und Italien: Gesamtposition unter den TOP TEN=7). Am 30.01.2018 und 03.02.2018 wird Herr Dr. Christöphler mit David Davidson und Richard Webber vom Hampstead Garden Suburb zusammentreffen und deren Beiträge zum Themenjahr „Picturesque“ 2020/2021 im Detail zu besprechen."
+        ],
+        "costs": [
+          "Die Kosten belaufen sich voraussichtlich auf 2.700 € Anschließerkosten und ca. 1.000 € Reisekosten. Gesamtkosten: ca. 3.700 €."
+        ],
+        "decision": [
+          "Der Stadtrat beschließt die Reise des RTS nach London zwecks Teilnahme an der Germany Travel Show und zwecks weiterer Ausarbeitung des Themenjahrs „Picturesque“."
+        ]
+      }
+    },
+    {
+      "number": "15",
+      "title": "Bau-, Umwelt-, Liegenschafts- und Stadtentwicklungsausschuss – Abberufung von Herrn [Name im Original] als Werbebeirat und Neubestellung von Frau Sabine Käß",
+      "reference": "VL-401/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "OB/RD Vorzimmer OB und RD",
+        "background": [
+          "Der Stadtrat hat in der Sitzung am 24.07.2014 die Schaffung von Beiräten für den Bauausschuss und den Kultur- und Tourismusausschuss für die Stadtratsperiode 2014-2020 beschlossen.",
+          "Mit Beschluss VL-229/2014 vom 25.09.2014 wurde Herr [Name im Original] auf Vorschlag des Stadtmarketings zum Werbebeirat bestellt.",
+          "Herr [Name im Original] hat nun gebeten, ihn aus familiären Gründen von diesem Amt zu entbinden. Seitens des vorschlagsberechtigten Stadtmarketing wurde die 1. Vorsitzende Frau Sabine Käß als Nachrückerin benannt."
+        ],
+        "costs": [],
+        "decision": [
+          "1. Herr [Name im Original] wird von seinem Amt als Werbebeirat im Bau-, Umwelt-, Liegenschafts- und Stadtentwicklungsausschuss abberufen.",
+          "2. Frau Sabine Käß wird in den Werbebeirat des Bau-, Umwelt-, Liegenschafts- und Stadtentwicklungsausschuss berufen."
+        ]
+      }
+    },
+    {
+      "number": "16",
+      "title": "Vergaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "16.1",
+      "title": "Umbau der Luitpoldschule zum Studienzentrum Rothenburg ob der Tauber, Hornburgweg 26 - Schreinerarbeiten - Sideboard u. a.",
+      "reference": "VL-393/2017 1. Ergänzung",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "1. Verfahren:",
+          "Die Arbeiten wurden auf der Grundlage der Vergabe- und Vertragsordnung für Bauleistungen (VOB) öffentlich ausgeschrieben.",
+          "2. Anzahl der Bieter:",
+          "Von den Firmen die Angebotsunterlagen angefordert hatten, beteiligten sich an der Submission 17 Bieter.",
+          "3. Vergabevorschlag Architektur- Ingenieurbüro:",
+          "Das Büro Grellmann Kriebel Teichmann, Architekten BDA Diplomingenieure, Würzburg, schlägt nach Prüfung und Wertung der eingereichten Angebote vor, der Fa. Alender Innenausbau-Systeme, Zell am Harmersbach, den Auftrag auf der Grundlage des Angebotes vom 05.12.2017 zu erteilen.",
+          "4. Vergabevorschlag Stadtbauamt:",
+          "Nach Prüfung aller Kriterien schließt sich das Stadtbauamt dem Vergabevorschlag des Architekturbüros an."
+        ],
+        "costs": [
+          "Mittel stehen im Rahmen der Gesamtbaumaßnahme zur Verfügung. Kostenschätzung: EUR 190.364,30; Auftragssumme: EUR 169.114,47; Minderkosten: EUR 21.249,83."
+        ],
+        "decision": [
+          "Der Auftrag für die Schreinerarbeiten - Sideboard u. a., beim Umbau der Luitpoldschule zum Studienzentrum Rothenburg ob der Tauber wird der Fa. Alender Innenausbau-Systeme, Zell am Harmersbach, erteilt. Auftragsgrundlage ist das Angebot vom 05.12.2017; die Auftragssumme beträgt EUR 169.114,47."
+        ]
+      }
+    },
+    {
+      "number": "16.2",
+      "title": "Umbau der Luitpoldschule zum Studienzentrum Rothenburg ob der Tauber, Hornburgweg 26 - Schreinerarbeiten - Türen und Brandschutztüren",
+      "reference": "VL-396/2017 1. Ergänzung",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "1. Verfahren:",
+          "Die Arbeiten wurden auf der Grundlage der Vergabe- und Vertragsordnung für Bauleistungen (VOB) beschränkt ausgeschrieben.",
+          "2. Anzahl der Bieter:",
+          "Von den vom Stadtbauamt zur Angebotsabgabe aufgeforderten Firmen beteiligten sich an der Submission vier Bieter.",
+          "3. Vergabevorschlag Architektur- Ingenieurbüro:",
+          "Das Büro Grellmann Kriebel Teichmann, Architekten BDA Diplomingenieure, Würzburg, schlägt nach Prüfung und Wertung der eingereichten Angebote vor, der Schreinerei Norbert Schlesinger, Aurach, den Auftrag auf der Grundlage des Angebotes vom 12.12.2017 zu erteilen.",
+          "4. Vergabevorschlag Stadtbauamt:",
+          "Nach Prüfung aller Kriterien schließt sich das Stadtbauamt dem Vergabevorschlag des Architekturbüros an."
+        ],
+        "costs": [
+          "Mittel stehen im Rahmen der Gesamtbaumaßnahme zur Verfügung. Kostenschätzung EUR 88.345,60; Auftragssumme: EUR 69.466,26; Minderkosten: EUR 18.879,34."
+        ],
+        "decision": [
+          "Der Auftrag für die Schreinerarbeiten, Türen und Brandschutztüren, beim Umbau der Luitpoldschule zum Studienzentrum Rothenburg ob der Tauber wird der Schreinerei Norbert Schlesinger, Aurach, erteilt. Auftragsgrundlage ist das Angebot vom 12.12.2017; die Auftragssumme beträgt EUR 69.466,26."
+        ]
+      }
+    },
+    {
+      "number": "16.3",
+      "title": "Südosttangente - Ingenieurleistungen",
+      "reference": "VL-366/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Tiefbau Technik",
+        "background": [
+          "Mit den Ingenieurleistungen für die Planung der Entlastungsstraße wurde das Büro H.P. Gauff Ingenieure GmbH & Co. KG, Nürnberg, mit Ingenieurvertrag vom 16./23.02.2015 beauftragt. Die Auftragssumme beläuft sich auf 306.000,00 €. Die Nachträge 1 bis 5 für Änderungen im Verlauf der Planung,",
+          "Verschiebung der Trasse in Richtung Westen, Deckenerneuerung der Staatsstraße und Planung der Straßenbeleuchtung wurden bereits genehmigt 246.768,45 €.",
+          "Bei Abschluss des Ingenieurvertrages auf Grundlage der HOAI 2013 wurden die anrechenbaren Kosten (im Wesentlichen sind dies die Nettobaukosten) auf Grundlage der Kostenschätzung der Vorplanung der Entlastungsstraße angesetzt. Nach der Schätzung vom Oktober 2014 des mit der Vorplanung beauftragten Ingenieurbüros Härtfelder (nur Teilleistung beauftragt und somit auch nur eine überschlägige Kostenschätzung) belaufen sich diese auf 1.870.000,-- €. Nach der nun vorliegenden Kostenberechnung vom 19.06.2017 auf Basis der Entwurfsplanung der Entlastungsstraße ergeben sich anrechenbare Kosten in Höhe von 3.054.356,29 € und somit einhergehend führt dies auch zur Erhöhung des Honorars.",
+          "Das Büro Gauff hat für die Anpassung des Honorars für alle Leistungsphasen einschl. der örtlichen Bauüberwachung das Nachtragsangebot Nr. 7 vom 08.12.2017 vorgelegt. Es beläuft sich auf 84.483,67 €."
+        ],
+        "costs": [
+          "Mittel stehen bei der Haushaltstelle 1.6311.9513 - Innerörtliche Entlastungsstraße - zur Verfügung."
+        ],
+        "decision": [
+          "Das Nachtragsangebot Nr. 7 des Büros H.P. Gauff Ingenieure GmbH & Co. KG, Nürnberg, vom 08.12.2017 in Höhe von 84.483,67 € wird genehmigt."
+        ]
+      }
+    },
+    {
+      "number": "16.4",
+      "title": "Industriegebiet Ansbacher Straße - Kanalbauarbeiten sowie Erdarbeiten für Erdverkabelung 20-KV Leitung",
+      "reference": "VL-384/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Tiefbau Technik",
+        "background": [
+          "1. Verfahren:",
+          "Die Arbeiten wurden auf der Grundlage der Vergabe- und Vertragsordnung für Bauleistungen (VOB) öffentlich ausgeschrieben.",
+          "2. Anzahl Bieter:",
+          "Von den Firmen, die Angebotsunterlagen angefordert hatten, beteiligten sich an der Submission zwölf Bieter.",
+          "3. Vergabevorschlag Ingenieurbüro:",
+          "Das Ingenieurbüro Härtfelder, Feuchtwangen, schlägt nach Wertung und Prüfung der eingegangenen Angebote vor, der Fa. Wolff & Müller GmbH, Waldenburg, den Auftrag auf der Grundlage des Angebotes vom 20.11.2017 zu erteilen.",
+          "4. Vergabevorschlag Stadtbauamt:",
+          "Nach Prüfung aller Kriterien schließt sich das Stadtbauamt dem Vergabevorschlag des Ingenieurbüros an."
+        ],
+        "costs": [
+          "Mittel stehen bei den Haushaltsstellen",
+          "– 1.7041.9535 - Kanal Gewerbegebiet Ansbacher Straße vorhanden € 78.000,-- Entwurf 2018 € 450.000,--",
+          "– 1.7910.9630 - Gewerbegebiet Verkabelung 20-KV vorhanden € 29.000,-- Entwurf 2018 € 370.000,-- zur Verfügung.",
+          "Kostenberechnung: € 690.000,--; Auftragssumme: € 547.981,67; Minderkosten: € 142.018,33."
+        ],
+        "decision": [
+          "Der Auftrag für die Kanalbauarbeiten sowie Erdarbeiten für Erdverkabelung der 20-KV Leitung bei der Erschließung des Industriegebietes Ansbacher Straße wird der Fa. Wolff & Müller GmbH, Waldenburg, erteilt. Auftragsgrundlage ist das Angebot vom 20.11.2017; die Auftragssumme beträgt 547.981,67 €."
+        ]
+      }
+    },
+    {
+      "number": "17",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "18",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

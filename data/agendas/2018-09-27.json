@@ -1,0 +1,138 @@
+{
+  "meeting": {
+    "committee": "council",
+    "date": "2018-09-27",
+    "time": "19:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2018-09-20",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 26.07.2018",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 30.08.2018",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "3",
+      "title": "Bauleitplanung der Stadt Rothenburg ob der Tauber; Aufstellungsbeschluss für den Bebauungsplan Nr. XXXI - Gewerbegebiet Nord",
+      "reference": "VL-227/2018 1. Ergänzung",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Die Stadt Rothenburg ob der Tauber hat einige Anfragen von kleinen bis mittelständischen Gewerbebetrieben die in Rothenburg ihren Betrieb erweitern bzw. neu ansiedeln möchten. Nachdem Flächen für einen großen Industriebetrieb im Industriegebiet „Ansbacher Straße“ geschaffen wurden, ist es sinnvoll bebaubare Flächen für kleine bis mittelständische Unternehmen auszuweisen.",
+          "Der erforderliche Bebauungsplan soll von verschiedenen Fachbüros in Zusammenarbeit mit dem Stadtbauamt im regulären Verfahren nach §§ 1 ff. BauGB erarbeitet werden und erhält die Bezeichnung Nr. XXXI „Gewerbegebiet Nord“. Der Geltungsbereich des Bebauungsplanes befindet sich nördlich des „Sondergebietes Nord „ (Norma/Rewe), östlich der Würzburger Straße (St 2419), südlich der Ackerfläche Flur-Nr. 2636 (Lage: Lehmgrube) und westlich Ackerflächen 2641 und 2642 (Lage: Lehmgrube) und ergibt sich im Übrigen aus dem beiliegenden Lageplan. Der Bebauungsplan umfasst die Flur-Nr. 2365 der Gemarkung Rothenburg ob der Tauber."
+        ],
+        "costs": [],
+        "decision": [
+          "Der Stadtrat beschließt die Aufstellung des Bebauungsplanes XXXI „Gewerbegebiet Nord“ gemäß der Sachverhaltsdarstellung und des beiliegenden Lageplans. Der Aufstellungsbeschluss ist gemäß § 2 Abs. 1 BauGB öffentlich bekannt zu machen."
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Bauleitplanung der Stadt Rothenburg ob der Tauber; Aufstellungsbeschluss für den Bebauungsplan Nr. XXXII \"Sondergebiet Montessorischule\"",
+      "reference": "VL-244/2018",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Der Antragsteller beabsichtigt ein neues Schulgebäude für die Jahrgangsstufen 1 – 10 für ca. 200 Schüler (aktuell 164 Schüler) zu errichten. Derzeit befinden sich die verschiedenen Jahrgangsstufen in zwei Gebäuden an unterschiedlichen Standorten. Durch die Zentralisierung der Schule in einem Gebäude kann ausreichend Lern- und Lebensraum für die Schülerinnen und Schüler geschaffen werden.",
+          "Der Neubau der Schule soll auf einem unbebauten Grundstück östlich des Schulzentrums an der Dinkelsbühler Straße realisiert werden. Der Gebäudeentwurf sieht eine zwei – bis dreigeschossige Bebauung vor, die Erschließung erfolgt von der Dinkelsbühler Straße.",
+          "Der Bebauungsplan soll im beschleunigten Verfahren nach § 13 a BauGB als Bebauungsplan der Innenentwicklung ohne Durchführung einer Umweltprüfung nach § 2 Abs. 4 BauGB aufgestellt werden und erhält die Bezeichnung Nr. XXXII „Sondergebiet Montessorischule“.",
+          "Die Voraussetzungen des § 13 a Abs. 1 Nr. 1 BauGB sind erfüllt, da die zulässige Grundfläche nach § 19 Abs. 2 BauNVO weniger als 20.000 m² beträgt. Gleichzeitig handelt es sich um einen vorhabenbezogenen Bebauungsplan (§12 BauGB), dem ein städtebaulicher Vertrag zugrunde gelegt wird.",
+          "Der Geltungsbereich des Bebauungsplanes XXXII „Sondergebiet Montessorischule“ befindet sich östlich des Reichsstadtgymnasiums (Dinkelsbühler Straße 5), nördlich und westlich der Dinkelsbühler Straße und südlich der ehemaligen Bahnlinie Rothenburg-Gebsattel. Im Übrigen ergibt sich der Geltungsbereich aus dem beiliegenden Lageplan. Er umfasst folgende Flur-Nrn. der Gemarkung Rothenburg ob der Tauber:",
+          "Teilfläche der Flur-Nr. 2217/2 und 2232/11.",
+          "Im Geltungsbereich des o. g. Bebauungsplanes wird ein Sondergebiet mit der Zweckbestimmung Schule festgesetzt."
+        ],
+        "costs": [],
+        "decision": [
+          "Der Stadtrat beschließt die Aufstellung des Bebauungsplanes XXXII „Sondergebiet Montessorischule“ gemäß der Sachverhaltsdarstellung und des beiliegenden Lageplans. Der Aufstellungsbeschluss ist gemäß § 2 Abs. 1 BauGB öffentlich bekannt zu machen."
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "title": "Bevollmächtigung des Vertreters der Stadt zur Beschlussfassung in der Gesellschafterversammlung der Stadtwerke Rothenburg ob der Tauber GmbH: 1. Feststellung des Jahresabschlusses 2017 2. Verwendung des Jahresüberschusses 2017 3. Entlastung des Aufsichtsrates",
+      "reference": "VL-200/2018 1. Ergänzung",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "OB/RD Vorzimmer OB und RD",
+        "background": [
+          "Der Aufsichtsrat der Stadtwerke Rothenburg ob der Tauber GmbH hat in der Sitzung am 26.06.2018 den durch die Wirtschaftsprüfungsgesellschaft Rödl & Partner, Nürnberg erstellten Jahresabschluss und den Prüfbericht für das Wirtschaftsjahr 2017 geprüft. Der uneingeschränkte Bestätigungsvermerk wurde durch die Wirtschaftsprüfungsgesellschaft am 18.05.2018 erteilt.",
+          "In der Sitzung des Stadtrates vom 26.07.2018 wurden die Feststellung des Jahresabschlusses 2017 und die Verwendung des Jahresüberschusses 2017 bereits einstimmig gefasst. Über die Entlastung des Aufsichtsrates (Nr. 3) konnte nicht abgestimmt werden, da das Gremium hierfür nicht beschlussfähig war.",
+          "Es wird vorgeschlagen, dem Aufsichtsrat für das Geschäftsjahr 2017 die Entlastung zu erteilen."
+        ],
+        "costs": [],
+        "decision": [
+          "Der Vertreter der Stadt wird beauftragt und bevollmächtigt, in einer einzuberufenden Gesellschafterversammlung der Stadtwerke Rothenburg GmbH nachfolgenden Beschluss zu fassen:",
+          "Dem Aufsichtsrat wird für das Geschäftsjahr 2017 die Entlastung erteilt."
+        ]
+      }
+    },
+    {
+      "number": "6",
+      "title": "Möglichkeit einer saisonalen Schließung des Reichsstadtmuseums",
+      "reference": "VL-159/2018 1. Ergänzung",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Rechnungsprüfungsamt",
+        "background": [
+          "Es wird auf die Sachdarstellung in der VL-265/ 2017 und in der VL-265/2017 1. Ergänzung im Stadtrat sowie auf den Bericht zur Unterabschnittsprüfung des Reichsstadtmuseums vom 11.05.2017 (VL-144/2017) verwiesen.",
+          "Die gewünschten Zahlen von Januar 2018 bis März 2018 liegen nun vor und werden zur Kenntnis gegeben.",
+          "Der Kultur- und Tourismusausschuss hat in seiner Sitzung am 05.07.2018 einstimmig folgenden Empfehlungsbeschluss gefasst:",
+          "„Der Kultur- und Tourismusausschuss empfiehlt dem Stadtrat, eine saisonale Schließung des Reichsstadtmuseums in den Monaten Januar bis einschließlich März 2019 versuchsweise vorzunehmen.",
+          "Die hierdurch erzielten echten Einsparungen werden dem Reichstadtmuseum für die in Vorlage VL-171/2018 dargestellte Neukonzeption des Reichstadtmuseums als RothenburgMuseum zur Verfügung gestellt.“",
+          "Der Empfehlungsbeschluss ist daher im Stadtrat zu behandeln."
+        ],
+        "costs": [
+          "siehe Bericht zur Unterabschnittsprüfung des Reichsstadtmuseums vom 11.05.2017 sowie aktualisierte Anlagen"
+        ],
+        "decision": [
+          "Der Stadtrat beschließt, eine saisonale Schließung des Reichsstadtmuseums in den Monaten Januar bis einschließlich März 2019 versuchsweise vorzunehmen.",
+          "Die hierdurch erzielten echten Einsparungen werden dem Reichstadtmuseum für die in Vorlage VL-171/2018 dargestellte Neukonzeption des Reichstadtmuseums als RothenburgMuseum zur Verfügung gestellt."
+        ]
+      }
+    },
+    {
+      "number": "7",
+      "title": "Genehmigung einer Auslandsdienstreise für Herrn Oberbürgermeister Hartl",
+      "reference": "VL-221/2018",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "OB/RD Vorzimmer OB und RD",
+        "background": [
+          "Herr Oberbürgermeister Hartl ist Vorsitzender der Fränkischen Gesellschaft zur Förderung der Deutsch-Chinesischen Zusammenarbeit (FGZ). Im Zeitraum vom 16.11. – 25.11.2018 findet eine Delegationsreise nach Jingjang, Shanghai, Peking, Shenzhen und Hong Kong statt.",
+          "Teilnehmer sind u.a. Vertreter des Landkreises Ansbach (stv. Landrat Unger), der Tourismus- und Wirtschaftsförderung der Stadt Ansbach, Hoteliers und Gastronomen der Region.",
+          "Ziel der Reise ist es chinesische Individualreisende für unsere Region zu interessieren. Dazu finden Gespräche mit Reiseveranstaltern und Vertretern der Deutschen Zentrale für Tourismus (DZT) statt. In Hongkong ist in Verbindung mit der DZT eine Informationsveranstaltung für gezielt ausgesuchten Reiseveranstaltern geplant."
+        ],
+        "costs": [
+          "Kosten von ca. 3.500 €"
+        ],
+        "decision": [
+          "Die Dienstreise für Herrn Oberbürgermeister Hartl im Zeitraum vom 16.11. – 25.11.2018 wird genehmigt."
+        ]
+      }
+    },
+    {
+      "number": "8",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "9",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "meeting": {
+    "committee": "kultur",
+    "date": "2018-07-05",
+    "time": "19:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2018-06-28",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 09.04.2018",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Wirtschaftsfaktor Tourismus in Rothenburg ob der Tauber",
+      "reference": "MI-51/2018",
+      "proposal": {
+        "kind": "Mitteilungsvorlage",
+        "department": "Rothenburg Tourismus Service",
+        "background": [
+          "Dass Tourismus ein für Rothenburg ob der Tauber prägender Wirtschaftszweig ist, darf unbestritten sein. Oftmals strittig ist, welche ökonomische Bedeutung dem Tourismus zugerechnet werden darf. Gerade die verschiedenen Wertschöpfungsstufen und Umwegrentabilitäten der Tourismuswirtschaft sind nicht immer klar benannt.",
+          "Nachdem die letzte Wertschöpfungsstudie inzwischen sechs Jahre zurückliegt, ist seitens des Deutschen Wirtschaftswissenschaftlichen Instituts für Fremdenverkehr e.V. (dwif) an der Universität München dieses Jahr im Auftrag des RTS eine Neuberechnung auf der Basis von Datenmaterial des Jahres 2017 in Auftrag gegeben worden.",
+          "Herr Moritz Sporer c/o dwif wird die Vorgehensweise und die Ergebnisse der Studie vorstellen."
+        ],
+        "costs": [
+          "3.500 € (netto) für die an den Tourismusverband Franken e.V: angekoppelte Wertschöpfungsstudie"
+        ],
+        "decision": []
+      }
+    },
+    {
+      "number": "3",
+      "title": "Neupositionierung des Reichsstadtmuseums als RothenburgMuseum",
+      "reference": "VL-171/2018",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Rothenburg Tourismus Service",
+        "background": [
+          "Im mündlichen und visuell unterstützen Sachvortrag erläutert Dr. Möhring seinen Ansatz einer gleichermaßen zukunftsfähigen wie nachhaltigen Neukonzeption des Reichsstadtmuseums. Die Neukonzeption fokussiert auf vier Kernbereiche:",
+          "– Verstärkte Einbeziehung der Geschichte des 19. und 20. Jahrhunderts und damit verbunden Steigerung der Identifikation der Einheimischen mit dem Museum",
+          "– Entwicklung eines Rundgangs „Das Wichtigste in 30 Minuten“ als attraktives „cash cow“- Produkt für Gäste",
+          "– Mehr „Augmented Reality“-Angebote im Zuge der alles umfassenden Digitalisierung",
+          "– Verbessertes Marketing durch eindeutige Namensgebung und Positionierung als RothenburgMuseum",
+          "Angesichts der defizitären Lage kann als Alternative zur Neukonzeption nur ein Rückbau als Museumseinrichtung in Betracht gezogen werden."
+        ],
+        "costs": [
+          "ca. 40.000 €, davon ist die Hälfte förderfähig durch die Landesstelle für die nichtstaatlichen Museen in Bayern"
+        ],
+        "decision": [
+          "Der Kultur- und Tourismusausschuss empfiehlt dem Stadtrat, das Reichsstadtmuseum zum Jahreswechsel 2018/2019 in RothenburgMuseum umzubenennen."
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Zwischenresümée Qualitätsorientierung für Rothenburgs Tourismus",
+      "reference": "MI-54/2018",
+      "proposal": {
+        "kind": "Mitteilungsvorlage",
+        "department": "Rothenburg Tourismus Service",
+        "background": [
+          "Seit 2011 wird seitens des Rothenburg Tourismus Service dezidiert eine Qualitätsstrategie für Rothenburgs Tourismuswirtschaft verfolgt. Beispiele dafür sind nicht allein direkt wie indirekt geförderte Marketingplattformen wie Genießen ob der Tauber und Handmade in Rothenburg, sondern auch errungene Qualitätszertifikate wie z.B. „Wein.Schöner.Land“, „100 Genussorte Bayern“, „Sightcity“ und andere mehr. Im mündlichen Sachvortrag erläutert Dr. Christöphler kurz die Bedeutung einer nachhaltigen Qualitätsorientierung angesichts der Wettbewerbssituation Rothenburgs im heutigen Destinationsmarketing."
+        ],
+        "costs": [
+          "keine"
+        ],
+        "decision": []
+      }
+    },
+    {
+      "number": "5",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "6",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

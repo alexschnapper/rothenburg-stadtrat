@@ -1,0 +1,43 @@
+{
+  "1": [
+    {
+      "text": [
+        "Die Niederschrift der Sitzung des öffentlichen Teils vom 20.09.2018 wird genehmigt."
+      ],
+      "result": [
+        "Einstimmig"
+      ]
+    }
+  ],
+  "2": [
+    {
+      "text": [
+        "Die Niederschrift der Sitzung des öffentlichen Teils vom 08.10.2018 wird genehmigt."
+      ],
+      "result": [
+        "Einstimmig"
+      ]
+    }
+  ],
+  "3.3": [
+    {
+      "text": [
+        "Das Ergebnis der Nachqualifikation wird zur Kenntnis genommen und zur weiteren Beratung in die Fraktionen verwiesen.",
+        "Die abschließende Behandlung erfolgt in der Stadtratssitzung am 31.01.2019."
+      ],
+      "result": [
+        "Einstimmig"
+      ]
+    }
+  ],
+  "5.1": [
+    {
+      "text": [
+        "Der vorgeschlagenen Gestaltung des Kreisverkehrs gemäß beigefügtem Plan wird zugestimmt."
+      ],
+      "result": [
+        "Einstimmig"
+      ]
+    }
+  ]
+}

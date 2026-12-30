@@ -1,0 +1,267 @@
+{
+  "meeting": {
+    "committee": "council",
+    "date": "2017-03-30",
+    "time": "19:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2017-03-23",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Mitgliederveränderung im Migrationsbeirat",
+      "reference": "VL-94/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Amt für soziale Angelegenheiten",
+        "background": [
+          "Folgende Mitglieder des Migrationsbeirates beantragen ihren Austritt:",
+          "Frau Petra Jüttner , Frau Zlatka Demirova, Frau Kristina Milosevic, Frau Güldere Güngör und Frau Daniela Gluhak.",
+          "Der Migrationsbeirat verzichtet auf Nachfolger für die zurückgetretenen Mitglieder."
+        ],
+        "costs": [
+          "ohne"
+        ],
+        "decision": [
+          "Der Stadtrat beruft Frau Petra Jüttner, Frau Zlatka Demirova, Frau Kristina Milosevic, Frau Güldere Güngör und Frau Daniela Gluhak als Mitglieder des Migrationsbeirates ab."
+        ]
+      }
+    },
+    {
+      "number": "2",
+      "title": "Mitgliederveränderung im Jugendbeirat und im Gemeinschaftsbeirat",
+      "reference": "VL-93/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Amt für soziale Angelegenheiten",
+        "background": [
+          "Herr [Name im Original] beantragt den Austritt aus dem Jugendbeirat. Sein Sitz und die Funktion als Schriftführer im Gemeinschaftsbeirat entfallen damit.",
+          "Herr [Name im Original] wird mit mehrheitlichem Beschluss des Jugendbeirates als Vertreter in den Gemeinschaftsbeirat gewählt."
+        ],
+        "costs": [
+          "ohne"
+        ],
+        "decision": [
+          "Der Stadtrat beruft Herrn [Name im Original] aus dem Jugendbeirat und aus dem Gemeinschaftsbeirat ab.",
+          "Herr [Name im Original] wird als Mitglied in den Gemeinschaftsbeirat bestellt."
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "title": "Mitgliederveränderung im Inklusionsbeirat und im Gemeinschaftsbeirat",
+      "reference": "VL-88/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Amt für soziale Angelegenheiten",
+        "background": [
+          "Herr Herbert Holzinger beantragt den Austritt aus dem Inklusionsbeirat und aus dem Gemeinschaftsbeirat. Sein Vorsitz sowohl im Inklusionsbeirat als auch im Gemeinschaftsbeirat entfällt damit."
+        ],
+        "costs": [
+          "ohne"
+        ],
+        "decision": [
+          "Der Stadtrat beruft Herrn Herbert Holzinger aus dem Inklusionsbeirat und aus dem Gemeinschaftsbeirat ab."
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Erhöhung der Eintrittsgebühren für den Rathausturm",
+      "reference": "VL-92/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Mit jährlich über 60.000 Besuchern gehört der Rathausturm zu den besucherstarken Einrichtungen der Stadt.",
+          "Die Eintrittsgebühren für Erwachsene wurden letztmals 2008 von 1 € auf 2 € erhöht. Im Jahr 2009 wurde ein Gruppentarif eingeführt und 2011 der ermäßigte Eintrittspreis für schwerbehinderte Besucher. Seit 2013 ist die Stadt Akzeptanzpartner der Bayer. Ehrenamtskarte. Die Vergünstigung für die Inhaber beträgt 50% auf den regulären Eintrittspreis.",
+          "Derzeit gelten folgende Eintrittspreise:",
+          "– Erwachsene 2,00 EUR",
+          "– Kinder unter 14 Jahren 0,50 EUR",
+          "– Gruppen ab 10 Personen 1,50 EUR",
+          "– Schwerbehinderte 1,50 EUR.",
+          "Es wird vorgeschlagen, die Eintrittsgebühren jeweils um 0,50 EUR anzuheben."
+        ],
+        "costs": [
+          "Mehreinnahmen von ca. 35.000 EUR jährlich."
+        ],
+        "decision": [
+          "Für den Rathausturm gelten ab 01.05.2017 folgende neuen Eintrittspreise: Erwachsene 2,50 €",
+          "Kinder unter 14 Jahren 1,00 €",
+          "Gruppen ab 10 Personen 2,00 €",
+          "Schwerbehinderte Personen 2,00 €."
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "title": "Haushaltsverabschiedung 2017",
+      "reference": "VL-96/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Die Haushaltsplanentwürfe samt Anlagen der Stadt Rothenburg ob der Tauber, der Hospitalstiftung z.Hl. Geist und der weiteren von der Stadt verwalteten rechtsfähigen Stiftungen für das Jahr 2017 wurden in den Sitzungen am 16.02. und 16.03.2017 vom Stadtrat beraten. Die erste bis dritte Fortschreibung sowie Änderungen, die sich im Rahmen der Beratungen ergeben haben bzw. beschlossen wurden, sind in den nunmehr zu beschließenden endgültigen Haushaltsplan nebst Anlagen eingearbeitet.",
+          "Nachfolgend die Haushaltssatzungen der Stadt Rothenburg ob der Tauber, der Hospitalstiftung z.Hl. Geist und der weiteren rechtsfähigen Stiftungen für das Haushaltsjahr 2017:",
+          "1. Haushaltssatzung der Stadt Rothenburg ob der Tauber",
+          "Der Stadtrat erlässt folgende Haushaltssatzung der Stadt Rothenburg ob der Tauber unter Zustimmung zu den Haushaltsvollzugsvorschriften für das Haushaltsjahr 2017:",
+          "Haushaltssatzung der Stadt Rothenburg ob der Tauber (Landkreis Ansbach) für das Haushaltsjahr 2017",
+          "Auf Grund der Art. 63 ff. der Gemeindeordnung für den Freistaat Bayern (GO) erlässt die Stadt Rothenburg ob der Tauber folgende Haushaltssatzung:",
+          "§ 1",
+          "Der als Anlage beigefügte Haushaltsplan für das Haushaltsjahr 2017 wird hiermit festgesetzt; er schließt",
+          "im Verwaltungshaushalt in den Einnahmen und Ausgaben mit 35.624.243 EUR und im Vermögenshaushalt in den Einnahmen und Ausgaben mit 14.714.977 EUR",
+          "ab.",
+          "§ 2",
+          "Der Gesamtbetrag der Kreditaufnahme für Investitionen und Investitionsförderungsmaßnahmen wird auf 6.737.636 EUR festgesetzt.",
+          "§ 3",
+          "Der Gesamtbetrag der Verpflichtungsermächtigungen im Vermögenshaushalt wird auf 5.550.000 EUR festgesetzt.",
+          "§ 4",
+          "Die Steuersätze (Hebesätze) für nachstehende Gemeindesteuern werden wie folgt festgesetzt:",
+          "1. Grundsteuern",
+          "a) für die land- und forstwirtschaftlichen Betriebe (A) 340 v.H.",
+          "b) für die übrigen Grundstücke (B) 350 v.H.",
+          "2. Gewerbesteuer 380 v.H.",
+          "§ 5",
+          "Der Höchstbetrag der Kassenkredite zur rechtzeitigen Leistung von Ausgaben nach dem Haushaltsplan wird auf 750.000 EUR festgesetzt.",
+          "§ 6",
+          "Diese Haushaltssatzung tritt am 01. Januar 2017 in Kraft.",
+          "Rothenburg ob der Tauber,",
+          "Stadt Rothenburg ob der Tauber",
+          "Hartl",
+          "Oberbürgermeister",
+          "2. Finanzplan der Stadt Rothenburg ob der Tauber (Art. 70 GO, § 24 KommHV)",
+          "Der Finanzplan der Stadt Rothenburg ob der Tauber und der diesem zu Grunde liegende Investitionsplan für die Jahre 2016 bis 2020 werden mit folgenden Abschlusssummen genehmigt:",
+          "2016 10.310.562 EUR",
+          "2017 14.714.977 EUR",
+          "2018 9.660.321 EUR",
+          "2019 11.132.631 EUR",
+          "2020 7.318.191 EUR.",
+          "3. Haushaltssatzung der Hospitalstiftung z.Hl. Geist Rothenburg ob der Tauber und der weiteren von der Stadt verwalteten rechtsfähigen Stiftungen:",
+          "Haushaltssatzung für die von der Stadt Rothenburg ob der Tauber verwalteten rechtsfähigen Stiftungen für das Haushaltsjahr 2017",
+          "Auf Grund des Art. 20 Abs. 3 des Bayer. Stiftungsgesetzes (BayStG) in Verbindung mit Art. 63 ff. der Bayer. Gemeindeordnung (GO) erlässt die Stadt Rothenburg ob der Tauber folgende Haushaltssatzung:",
+          "§ 1",
+          "Die als Anlage beigefügten Haushaltspläne für das Haushaltsjahr 2017 werden hiermit festgesetzt; sie schließen",
+          "in den Einnahmen und Ausgaben",
+          "im Verwaltungshaushalt für die Hospitalstiftung zum Hl. Geist 593.927 EUR Allgemeine Unterrichtsstiftung 170 EUR Allgemeine Wohlfahrtsstiftung 525 EUR Dorndorff- und von Winterbachstiftung 3.000 EUR",
+          "und im Vermögenshaushalt für die Hospitalstiftung zum Hl. Geist 2.242.750 EUR Allgemeine Unterrichtsstiftung 120 EUR Allgemeine Wohlfahrtsstiftung 475 EUR Dorndorff- und von Winterbachstiftung 800 EUR.",
+          "§ 2",
+          "Kreditaufnahmen für Investitionen und Investitionsförderungsmaßnahmen sind nicht vorgesehen.",
+          "§ 3",
+          "Verpflichtungsermächtigungen im Vermögenshaushalt der Stiftungen werden nicht festgesetzt.",
+          "§ 4",
+          "Der Höchstbetrag der Kassenkredite zur rechtzeigen Leistung von Ausgaben nach dem Haushaltsplan der Hospitalstiftung zum Hl. Geist wird auf 75.000 EUR festgesetzt.",
+          "§ 5",
+          "Für den Vollzug der Haushaltspläne der Stiftungen gelten die Geschäftsordnung des Stadtrates und die Vollzugsvorschriften zum Haushalt der Stadt Rothenburg ob der Tauber sinngemäß.",
+          "§ 6",
+          "Diese Haushaltssatzung tritt am 01. Januar 2017 in Kraft.",
+          "Rothenburg ob der Tauber,",
+          "Stadt Rothenburg ob der Tauber",
+          "Hartl",
+          "Oberbürgermeister",
+          "4. Finanzplan der Hospitalstiftung zum Hl. Geist Rothenburg ob der Tauber (Art. 70 GO, § 24 KommHV)",
+          "Der Finanzplan der Hospitalstiftung und der diesem zu Grunde liegende Investitionsplan für die Jahre 2016 bis 2020 werden mit folgenden Abschlusssummen genehmigt:",
+          "2016 1.940.650 EUR",
+          "2017 2.242.750 EUR",
+          "2018 770.963 EUR",
+          "2019 590.000 EUR",
+          "2020 210.000 EUR."
+        ],
+        "costs": [
+          "Entfällt."
+        ],
+        "decision": [
+          "Zu 1: Der Stadtrat stimmt der Haushaltssatzung, dem Haushaltsplan und den Haushaltsvollzugsvorschriften der Stadt Rothenburg ob der Tauber für das Haushaltsjahr 2017 zu.",
+          "Zu 2: Der Stadtrat stimmt dem Finanz- und Investitionsplan der Stadt Rothenburg ob der Tauber für die Finanzplanungsjahre 2016 bis 2020 zu.",
+          "Zu 3: Der Stadtrat stimmt der Haushaltssatzung und den Haushaltsplänen für die Hospitalstiftung zum Hl. Geist Rothenburg ob der Tauber und der übrigen von der Stadt Rothenburg ob der Tauber verwalteten rechtsfähigen Stiftungen für das Haushaltsjahr 2017 zu.",
+          "Zu 4: Der Stadtrat stimmt dem Finanz- und Investitionsplan der Hospitalstiftung zum Hl. Geist Rothenburg ob der Tauber für die Finanzplanungsjahre 2016 bis 2020 zu."
+        ]
+      }
+    },
+    {
+      "number": "6",
+      "title": "Ferienbetreuung an der Grundschule Rothenburg durch die Jugendhilfe Creglingen e.V.",
+      "reference": "VL-98/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Bereits im letzten Jahr wurde auf Beschluss des Stadtrates vom 02.06.2016 (VL-174/2016) für Schüler/innen der Grundschule in den Sommerferien eine Ferienbetreuung angeboten. Es ist geplant, dieses Angebot im laufenden Jahr fortzusetzen und auszubauen. Vorgesehen ist eine Ferienbetreuung in den Oster- und Pfingstferien (jeweils 1 Woche bzw. 4 Tage) und im Sommer (3-4 Wochen nach Bedarf).",
+          "Die Jugendhilfe Creglingen e.V., die bereits an der Grundschule im Rahmen der Ganztagesbetreuung tätig ist, hat sich bereit erklärt die Ferienbetreuung zu übernehmen. Mit der Jugendhilfe Creglingen wurden in der Vergangenheit gute Erfahrungen gemacht.",
+          "Die Kosten würden bei einer Ganztagesgruppe (5 bis 18 Kinder mit 1 Erzieher/in und 1 pädagogischen Erg.Kraft einschließlich Verpflegung und sonstiger Sachosten) pro Tag 740,34 € zzgl. einer einmaligen Verwaltungskostenpauschale von 150 € betragen. In Summe würden somit für die Oster- und Pfingstferien jeweils ca. 3.111 € und für die Sommerferien bei 3 Wochen ca. 11.255 € und bei 4 Wochen ca. 14.956 € anfallen.",
+          "Als Eigenanteil der Eltern wird wie im letzten Jahr ein Beitrag von 10 € / Tag zzgl .der Kosten für die Verpflegung vorgeschlagen. Bei einer Auslastung mit 18 Kindern würde dies die Kosten in den Oster- und Pfingstferien um ca. 1.256 € verringern und in den Sommerferien um ca. 4.711 € (3 Wochen) bzw. ca. 6.282 € (4 Wochen).",
+          "Um die Situation für berufstätige Eltern während der Oster-, Pfingst- und Sommerferien 2017 zu verbessern, wird vorgeschlagen, wiederum eine Ferienbetreuung beschränkt auf maximal 18 Kinder aus Rothenburg in der Grundschule anzubieten, und damit die Jugendhilfe Creglingen e.V. zu beauftragen."
+        ],
+        "costs": [
+          "Bei der HhSt. 0.2100.7180 sind 10.000 € eingeplant. Bei einer Vollauslastung (18 Kinder) würden sich unter Berücksichtigung der Elternanteile somit für die Stadt Kosten von ca. 10.254 € (Oster-/Pfingstferien und 3 Wochen Sommerferien) bzw. 12.384 € (Oster-/Pfingstferien und 4 Wochen Sommerferien) ergeben."
+        ],
+        "decision": [
+          "Die Ferienbetreuung an der Grundschule soll 2017 in den Oster- und Pfingstferien jeweils 1 Woche (4 Tage) und in den Sommerferien bedarfsorientiert 3-4 Wochen (15 bzw. 20 Tage) für maximal 18 Kinder angeboten werden. Mit der Durchführung wird die Jugendhilfe Creglingen e.V. beauftragt. Der Eigenanteil der Eltern wird auf 10 € / Tag zzgl. der Aufwendungen für die Verpflegung festgesetzt."
+        ]
+      }
+    },
+    {
+      "number": "7",
+      "title": "Archivraum in der Mehrzweckhalle - Anschaffung einer Fahrregalanlage",
+      "reference": "VL-102/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Technik",
+        "background": [
+          "In den Haushalt 2017 sind Mittel für o.g. Anschaffung in Höhe von EUR 40.000,-- eingeplant. Der Archivraum ist für die Gesamtverwaltung vorgesehen.",
+          "Auf Grund der Baumaßnahme im Verwaltungsgebäude Grüner Markt 1 – Brandschutzertüchtigungen im Flurbereich und damit verbundener Abbau der Aktenschränke – sowie akuter Platzmangel ist die Anschaffung der Regale dringend erforderlich, da umfangreiches Aktenmaterial umgelagert werden muss."
+        ],
+        "costs": [
+          "Mittel in Höhe von EUR 40.000,-- sind im Haushalt 2017 eingeplant."
+        ],
+        "decision": [
+          "Die notwendigen Haushaltsmittel für die Anschaffung einer Regalanlage für den Archivraum in der Mehrzweckhalle werden im Vorgriff auf den Haushalt 2017 freigegeben."
+        ]
+      }
+    },
+    {
+      "number": "8",
+      "title": "Vergaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "8.1",
+      "title": "Umbau der Luitpoldschule zum Studienzentrum Rothenburg ob der Tauber, Hornburgweg 26 - Fensterbauarbeiten",
+      "reference": "VL-101/2017",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Technik",
+        "background": [
+          "Wird als Tischvorlage aufgelegt!",
+          "1. Verfahren:",
+          "Die Arbeiten wurden auf der Grundlage der Vergabe- und Vertragsordnung für Bauleistungen (VOB) öffentlich ausgeschrieben.",
+          "2. Anzahl Bieter:",
+          "Von den Firmen die Angebotsunterlagen angefordert hatten, beteiligten sich an der Submission …….. Bieter.",
+          "3. Vergabevorschlag Architektur- Ingenieurbüro:",
+          "Das Büro Grellmann Kriebel Teichmann, Architekten BDA Diplomingenieure, Würzburg, schlägt nach Prüfung und Wertung der eingereichten Angebote vor, der Fa. ………… den Auftrag auf der Grundlage des Angebotes vom …… zu erteilen.",
+          "4. Vergabevorschlag Stadtbauamt:",
+          "Nach Prüfung aller Kriterien schließt sich das Stadtbauamt dem Vergabevorschlag des Architekturbüros an."
+        ],
+        "costs": [
+          "Mittel stehen im Rahmen der Gesamtbaumaßnahme zur Verfügung. Kostenschätzung EUR 200.291,30;"
+        ],
+        "decision": [
+          "Der Auftrag für die Fensterbauarbeiten beim Umbau der Luitpoldschule zum Studienzentrum Rothenburg ob der Tauber wird der Fa. ………. erteilt. Auftragsgrundlage ist das Angebot vom ……; die Auftragssumme beträgt EUR …….."
+        ]
+      }
+    },
+    {
+      "number": "9",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "10",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}
