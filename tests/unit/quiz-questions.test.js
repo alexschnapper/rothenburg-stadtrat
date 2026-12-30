@@ -90,12 +90,13 @@ test("neben dem richtigen Betrag gibt es noch einen Punkt", () => {
 
 // Schlägt der Test fehl, braucht das Bild zum Teilen auch einen neuen QR-Code.
 test("das Bild zum Teilen nennt die aktuelle Adresse", () => {
-  const { QUIZ_URL, QUIZ_CODE } = runInNewContext(
-    `${read("assets/js/quiz-share.js")}; ({ QUIZ_URL, QUIZ_CODE });`,
+  const { QUIZ_URL, QUIZ_CODE, QUIZ_ICON } = runInNewContext(
+    `${read("assets/js/quiz-share.js")}; ({ QUIZ_URL, QUIZ_CODE, QUIZ_ICON });`,
     {}
   );
 
   expect(QUIZ_URL).toBe(`${SITE_URL}quiz.html`);
+  expect(read("assets/images/icon-quiz.svg")).toContain(`d="${QUIZ_ICON}"`);
   expect(QUIZ_CODE).toHaveLength(33);
   expect(QUIZ_CODE.every((row) => /^[01]{33}$/.test(row))).toBe(true);
 });

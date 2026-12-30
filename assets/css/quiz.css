@@ -80,16 +80,44 @@
   color: var(--ink);
 }
 
+.quiz-countdown-track,
 .quiz-countdown-bar {
   display: block;
-  height: 6px;
-  margin-top: 4px;
-  background: var(--wood-light);
-  border-radius: 3px;
+  height: 10px;
+  border-radius: var(--radius-pill);
+}
+
+.quiz-countdown-track {
+  margin-top: 6px;
+  overflow: hidden;
+  background: var(--surface-wood);
+}
+
+/* Schiebt sich nach links hinaus, so bleibt das Ende immer rund. */
+.quiz-countdown-bar {
+  background: var(--wood);
+  transform: translateX(calc((var(--rest, 1) - 1) * 100%));
 }
 
 .quiz-countdown.is-ending .quiz-countdown-bar {
   background: var(--ink);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .quiz-countdown-bar {
+    transition: background-color 1.2s ease;
+    animation: quiz-countdown linear both;
+  }
+}
+
+@keyframes quiz-countdown {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-100%);
+  }
 }
 
 /* Zeitstrahl */
@@ -204,6 +232,10 @@
   font-weight: 750;
 }
 
+.budget-page .quiz-comfort {
+  margin: -8px 0 14px;
+}
+
 .quiz-solution {
   margin: 0;
   padding-left: 1.6em;
@@ -230,6 +262,14 @@
 
 .quiz-share h3 {
   margin: 0 0 8px;
+}
+
+.budget-page .quiz-share-text {
+  padding: 12px 14px;
+  overflow-wrap: anywhere;
+  background: var(--surface-soft);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
 }
 
 .quiz-share-image {

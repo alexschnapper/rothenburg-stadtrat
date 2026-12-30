@@ -11,6 +11,7 @@ const CHEER_DURATION = 2600;
 const QUIZ_SECONDS = 60;
 // Ab hier wird die Restzeit hervorgehoben und einmal angesagt.
 const QUIZ_WARNING = 10;
+const QUIZ_COMFORT = "Nichts ist verloren: Du hast an Wissen gewonnen.";
 
 const quizState = {
   data: null,
@@ -84,13 +85,15 @@ function createCountdown(onEnd) {
   const end = Date.now() + QUIZ_SECONDS * 1000;
   const text = createElement("span");
   const bar = createElement("span", "quiz-countdown-bar");
-  const countdown = createElement("div", "quiz-countdown", text, bar);
+  const track = createElement("span", "quiz-countdown-track", bar);
+  const countdown = createElement("div", "quiz-countdown", text, track);
   let isWarned = false;
   const update = () => {
     const seconds = Math.max(Math.ceil((end - Date.now()) / 1000), 0);
 
     text.textContent = `Noch ${seconds} ${seconds === 1 ? "Sekunde" : "Sekunden"}`;
-    bar.style.width = `${(seconds / QUIZ_SECONDS) * 100}%`;
+    // Nur bei weniger Bewegung sichtbar, sonst läuft die Animation im CSS.
+    bar.style.setProperty("--rest", seconds / QUIZ_SECONDS);
 
     if (seconds <= QUIZ_WARNING && !isWarned) {
       isWarned = true;
@@ -104,6 +107,7 @@ function createCountdown(onEnd) {
     }
   };
 
+  bar.style.animationDuration = `${QUIZ_SECONDS}s`;
   countdown.setAttribute("role", "timer");
   stopCountdown();
   countdownTimer = setInterval(update, 250);
@@ -160,10 +164,11 @@ function finishQuestion(points, text, solution) {
   quizState.points.push(points);
   document.getElementById("quizAnswer").replaceChildren(
     createElement("p", "quiz-verdict", text),
+    points === 0 ? createElement("p", "quiz-comfort", QUIZ_COMFORT) : "",
     solution,
     createElement("div", "quiz-actions", next)
   );
-  setQuizStatus(text);
+  setQuizStatus(points === 0 ? `${text} ${QUIZ_COMFORT}` : text);
   next.focus({ preventScroll: true });
   next.scrollIntoView({ block: "nearest" });
 
@@ -406,6 +411,9 @@ function showResult() {
       "",
       `${sumPoints()} von ${questions.length * QUIZ_POINTS} Punkten`
     ),
+    ...(sumPoints() === 0
+      ? [createElement("p", "quiz-comfort", QUIZ_COMFORT)]
+      : []),
     createElement("p", "", "Zum Nachlesen:"),
     createElement(
       "ol",

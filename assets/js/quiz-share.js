@@ -7,6 +7,10 @@ const SHARE_HEIGHT = 1350;
 const SHARE_FONT = 'Inter, "Helvetica Neue", Arial, sans-serif';
 // Ab zwei Dritteln der Punkte steht der Ausruf im Bild.
 const SHARE_CHEER = 2 / 3;
+// Dasselbe Zeichen wie in assets/images/icon-quiz.svg
+const QUIZ_ICON =
+  "M18 12h64a8 8 0 0 1 8 8v44a8 8 0 0 1-8 8H52L32 90V72H18a8 8 0 0 1-8-8V20" +
+  "a8 8 0 0 1 8-8zM38 34c0-7 5-11 12-11s12 4 12 11c0 8-12 8-12 16M50 60.5v.1";
 const QUIZ_URL =
   "https://alexschnapper.github.io/rothenburg-stadtrat/quiz.html";
 /*
@@ -63,6 +67,18 @@ function drawQuizCode(context, left, top, size) {
   );
 }
 
+function drawQuizIcon(context, left, top, size) {
+  context.save();
+  context.translate(left, top);
+  context.scale(size / 100, size / 100);
+  context.lineWidth = 7;
+  context.lineCap = "round";
+  context.lineJoin = "round";
+  context.strokeStyle = "#9c653d";
+  context.stroke(new Path2D(QUIZ_ICON));
+  context.restore();
+}
+
 function createShareImage(points, questionPoints, game) {
   const canvas = createElement("canvas", "quiz-share-image");
   const context = canvas.getContext("2d");
@@ -96,10 +112,11 @@ function createShareImage(points, questionPoints, game) {
   context.fillRect(0, SHARE_HEIGHT - 20, SHARE_WIDTH, 20);
 
   context.textAlign = "center";
-  write("Quiz zu Stadtrat und Haushalt", middle, 118, 42, "#7c5a1a");
-  write("Rothenburg ob der Tauber", middle, 190, 64, "#24211e", 800);
-  write(String(points), middle, 446, 260, "#24211e", 800);
-  write(`von ${maximum} Punkten`, middle, 524, 56, "#24211e");
+  drawQuizIcon(context, middle - 52, 36, 104);
+  write("Quiz zu Stadtrat und Haushalt", middle, 190, 42, "#7c5a1a");
+  write("Rothenburg ob der Tauber", middle, 260, 64, "#24211e", 800);
+  write(String(points), middle, 480, 230, "#24211e", 800);
+  write(`von ${maximum} Punkten`, middle, 550, 52, "#24211e");
 
   // Punkte je Frage, die Zahl steht immer dabei
   const size = 88;
@@ -112,13 +129,13 @@ function createShareImage(points, questionPoints, game) {
     const x = start + index * (size + gap);
 
     box(
-      x, 580, size, size, 20,
+      x, 586, size, size, 20,
       isFull ? "#9c653d" : value > 0 ? "#f0e2d3" : "#ffffff",
       "#9c653d"
     );
-    write(String(value), x + size / 2, 641, 48, isFull ? "#ffffff" : "#24211e");
+    write(String(value), x + size / 2, 647, 48, isFull ? "#ffffff" : "#24211e");
   });
-  write(`${game}, Punkte je Frage`, middle, 718, 32, "#5f5b55", 400);
+  write(`${game}, Punkte je Frage`, middle, 720, 32, "#5f5b55", 400);
 
   if (points / maximum >= SHARE_CHEER) {
     box(middle - 270, 752, 540, 84, 42, "#ffe9a8", "#24211e");
@@ -127,7 +144,7 @@ function createShareImage(points, questionPoints, game) {
 
   // Der weiße Rand um den Code muss mindestens vier Module breit bleiben.
   box(70, 872, 940, 380, 32, "#ffffff", "#ded7ca");
-  drawQuizCode(context, 118, 914, 297);
+  drawQuizCode(context, 134, 930, 264);
   context.textAlign = "left";
   write("Und wie gut", 480, 970, 58, "#24211e", 800);
   write("kennst du dich aus?", 480, 1036, 50, "#24211e", 800);
@@ -155,6 +172,22 @@ function createShareArea(points, questionPoints, game) {
   const heading = createElement("h3", "", "Ergebnis teilen");
   const actions = createElement("div", "quiz-actions");
   const status = createElement("p", "quiz-share-status");
+  const message =
+    `Ich habe ${points} von ${questionPoints.length * QUIZ_POINTS} Punkten im Quiz ` +
+    `zu Rothenburg ob der Tauber. Spiel mit: ${QUIZ_URL}`;
+  const text = createElement("p", "quiz-share-text", message);
+  const copyText = async () => {
+    status.textContent = "";
+
+    try {
+      await navigator.clipboard.writeText(message);
+      status.textContent = "Text kopiert.";
+    } catch {
+      getSelection().selectAllChildren(text);
+      status.textContent =
+        "Kopieren hat nicht geklappt. Der Text ist markiert, du kannst ihn selbst kopieren.";
+    }
+  };
 
   status.setAttribute("role", "status");
   heading.id = "quizShareTitle";
@@ -169,12 +202,14 @@ function createShareArea(points, questionPoints, game) {
         "",
         "Das Bild enthält nur Punkte, Spiel und QR-Code. Es entsteht auf deinem Gerät."
       ),
+      text,
       actions,
       status
     ),
     canvas
   );
 
+  actions.append(createQuizButton("Text kopieren", copyText));
   canvas.toBlob((blob) => {
     if (!blob) {
       status.textContent = "Das Bild konnte nicht erstellt werden.";
@@ -182,12 +217,7 @@ function createShareArea(points, questionPoints, game) {
     }
 
     const file = new File([blob], "rothenburg-quiz.png", { type: blob.type });
-    const shared = {
-      files: [file],
-      text:
-        `${points} von ${questionPoints.length * QUIZ_POINTS} Punkten im Quiz ` +
-        `zu Rothenburg ob der Tauber. Spiel mit: ${QUIZ_URL}`
-    };
+    const shared = { files: [file], text: message };
 
     // Öffnet auf Smartphones die Auswahl mit WhatsApp, Signal und anderen.
     if (navigator.canShare?.(shared)) {

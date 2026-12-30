@@ -1834,6 +1834,7 @@ dl div[hidden] {
 
 /* Titel und Dachzeile stehen mittig neben dem Symbol. */
 .section-icon + h2,
+.section-icon + h3,
 .section-icon + .eyebrow {
   display: flex;
   align-items: center;

@@ -43,6 +43,7 @@ test.describe("Quiz", () => {
     const cheer = page.locator("#quizCheer");
     await expect(cheer).toHaveText("Es lebe Rothenburg!");
     await expect(cheer).toBeVisible();
+    await expect(page.locator(".quiz-comfort")).toHaveCount(0);
     await expect(page.locator(".quiz-verdict")).toHaveText(
       "Alles richtig. 3 von 3 Punkten."
     );
@@ -93,8 +94,26 @@ test.describe("Quiz", () => {
     await expect(countdown).toBeVisible();
     await page.clock.runFor(61000);
     await expect(verdict).toHaveText("Die Zeit ist um. 0 von 3 Punkten.");
+    await expect(page.locator(".quiz-comfort")).toHaveText(/^Nichts ist verloren/);
+    await expect(page.locator("#quizStatus")).toContainText("Nichts ist verloren");
     await expect(page.locator(".quiz-bars li")).toHaveCount(1);
   });
+
+  for (const [reducedMotion, name] of [
+    ["no-preference", "quiz-countdown"],
+    ["reduce", "none"]
+  ]) {
+    test(`Balken des Countdowns bei Bewegung "${reducedMotion}"`, async ({ page }) => {
+      await page.emulateMedia({ reducedMotion });
+      await start(page, "Schätzrunde");
+      const bar = page.locator(".quiz-countdown-bar");
+      const left = () => bar.evaluate((element) => element.getBoundingClientRect().left);
+
+      await expect(bar).toHaveCSS("animation-name", name);
+      const first = await left();
+      await expect.poll(left).toBeLessThan(first);
+    });
+  }
 
   test("lässt sich ohne Countdown spielen", async ({ page }) => {
     await page.clock.install();
@@ -129,6 +148,20 @@ test.describe("Quiz", () => {
     await expect(page.locator(".quiz-solution > li")).toHaveCount(6);
 
     await expect(page.getByRole("img", { name: /^Bild zum Teilen: \d+ von 18/ })).toBeVisible();
+    // Die Zwischenablage ist nicht in jedem Testbrowser erlaubt.
+    await page.evaluate(() => {
+      window.copied = [];
+      Object.defineProperty(navigator, "clipboard", {
+        configurable: true,
+        value: { writeText: async (text) => window.copied.push(text) }
+      });
+    });
+    await page.getByRole("button", { name: "Text kopieren" }).click();
+    await expect(page.locator(".quiz-share-status")).toHaveText("Text kopiert.");
+    const text = await page.locator(".quiz-share-text").textContent();
+    expect(text).toMatch(/^Ich habe \d+ von 18 Punkten .+ https:\/\/\S+\/quiz\.html$/);
+    expect(await page.evaluate(() => window.copied)).toEqual([text]);
+
     const download = page.waitForEvent("download");
     await page.getByRole("button", { name: "Bild herunterladen" }).click();
     expect((await download).suggestedFilename()).toBe("rothenburg-quiz.png");
