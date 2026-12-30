@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta
+    http-equiv="Content-Security-Policy"
+    content="default-src 'none'; script-src 'self'; style-src 'self'; style-src-attr 'unsafe-inline'; img-src 'self'; connect-src 'self'; form-action 'self'; base-uri 'none'"
+  >
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1"
+  >
+
+  <meta
+    name="description"
+    content="Fünf Fragen dazu, wofür die Stadt Rothenburg ob der Tauber Geld eingeplant hat"
+  >
+
+  <title>
+    Quiz – Stadtrat Rothenburg
+  </title>
+
+  <!-- Vorschau: erzeugt von scripts/site-layout.mjs -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="de_DE">
+  <meta property="og:site_name" content="Stadtrat Rothenburg ob der Tauber">
+  <meta property="og:title" content="Quiz – Stadtrat Rothenburg">
+  <meta property="og:description" content="Fünf Fragen dazu, wofür die Stadt Rothenburg ob der Tauber Geld eingeplant hat">
+  <meta property="og:url" content="https://alexschnapper.github.io/rothenburg-stadtrat/quiz.html">
+  <meta property="og:image" content="https://alexschnapper.github.io/rothenburg-stadtrat/assets/images/share-card-1.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Stadtrat Rothenburg ob der Tauber: Sitzplan, Sitzungen, Haushalt. Freiwilliges Projekt, kein offizielles Angebot der Stadt.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-32.png">
+  <link rel="apple-touch-icon" href="assets/images/favicon-180.png">
+  <!-- Ende Vorschau -->
+
+  <link
+    rel="stylesheet"
+    href="assets/css/tokens.css"
+  >
+  <link
+    rel="stylesheet"
+    href="assets/css/seatmap.css"
+  >
+  <link
+    rel="stylesheet"
+    href="assets/css/budget.css"
+  >
+  <link
+    rel="stylesheet"
+    href="assets/css/quiz.css"
+  >
+</head>
+
+<!--
+  Füllt assets/js/quiz.js. Die Texte beziehen sich auf den Entwurf 2027
+  und müssen mit einem neuen Haushalt geprüft werden.
+-->
+<body>
+  <!-- Kopf: erzeugt von scripts/site-layout.mjs -->
+  <a class="skip-link" href="#inhalt">Zum Inhalt springen</a>
+
+  <header class="site-header">
+    <nav aria-label="Hauptnavigation">
+      <ul role="list">
+        <li><a href="index.html">Übersicht</a></li>
+        <li><a href="sitzplan.html">Sitzplan</a></li>
+        <li><a href="sitzungen.html">Sitzungen</a></li>
+        <li><a href="haushalt.html" aria-current="true">Haushalt</a></li>
+      </ul>
+    </nav>
+  </header>
+  <!-- Ende Kopf -->
+
+  <main id="inhalt" class="page-shell budget-page" tabindex="-1">
+    <header class="intro">
+      <p><a href="vorhabenkarte.html">Zurück zur Karte der Vorhaben</a></p>
+      <p class="eyebrow">Haushalt 2027, Entwurf</p>
+      <h1>Quiz</h1>
+      <p class="lead">
+        Fünf Fragen dazu, wofür die Stadt Rothenburg ob der Tauber von 2027 bis
+        2030 Geld eingeplant hat.
+      </p>
+    </header>
+
+    <noscript>
+      <p class="budget-notice">Für das Quiz wird JavaScript benötigt.</p>
+    </noscript>
+    <p id="quizError" class="budget-notice" role="alert" hidden>
+      <strong>Das Quiz ist gerade nicht verfügbar.</strong>
+      Bitte lade die Seite neu oder versuche es später noch einmal.
+    </p>
+
+    <div id="quizContent" hidden>
+      <section class="budget-card" aria-label="Fragen">
+        <div id="quiz" class="quiz"></div>
+        <p id="quizStatus" class="quiz-status" role="status"></p>
+      </section>
+      <p>
+        Die Beträge stammen aus dem Entwurf 2027, der Stadtrat kann ihn noch
+        ändern. Deine Antworten werden nicht gespeichert.
+      </p>
+    </div>
+  </main>
+
+  <!-- Fußzeile: erzeugt von scripts/site-layout.mjs -->
+  <footer class="site-footer">
+    <div class="footer-notice">
+      <p>Freiwilliges Civic-Tech-Projekt – kein offizielles Angebot der Stadt Rothenburg ob der Tauber.</p>
+      <p>Grundlage sind öffentlich zugängliche Unterlagen (u. a. PDFs), die heruntergeladen, eingelesen und für die Ansicht aufbereitet werden. Je nach Stand und Format einzelner Dokumente kann es Lücken oder Abweichungen geben; maßgeblich sind immer die Originale der Stadt. Alle Angaben ohne Gewähr.</p>
+      <p class="build-information">
+        <span>Version</span>
+        <span id="appVersion">v0.6.0</span>
+
+        <span id="buildDetails" hidden>
+          <span aria-hidden="true">·</span>
+          <span>Build</span>
+          <span id="appBuildNumber"></span>
+          <span aria-hidden="true">·</span>
+          <span>Stand</span>
+          <span id="appBuildDate"></span>
+        </span>
+
+        <span id="localBuildHint">
+          <span aria-hidden="true">·</span>
+          <span>Lokale Entwicklung</span>
+        </span>
+      </p>
+    </div>
+
+    <div class="footer-links">
+      <a href="neuigkeiten.html">Neuigkeiten</a>
+      <a href="barrierefreiheit.html">Barrierefreiheit</a>
+      <a href="https://github.com/alexschnapper/rothenburg-stadtrat" target="_blank" rel="noopener noreferrer">Projekt auf GitHub</a>
+    </div>
+  </footer>
+  <!-- Ende Fußzeile -->
+
+  <script
+    src="assets/js/site.js"
+    defer
+  ></script>
+  <script
+    src="assets/js/budget-common.js"
+    defer
+  ></script>
+  <script
+    src="assets/js/project-sites.js"
+    defer
+  ></script>
+  <script
+    src="assets/js/quiz.js"
+    defer
+  ></script>
+</body>
+</html>

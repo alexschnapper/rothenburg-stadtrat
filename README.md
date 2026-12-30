@@ -139,6 +139,7 @@ sitzungen.html              nächster Termin und Tagesordnung
 haushalt.html               Haushalt der Stadt in Zahlen und Diagrammen
 haushalt/                   Seiten je Haushaltsjahr, automatisch erzeugt
 vorhabenkarte.html          Karte und Liste der geplanten Investitionen
+quiz.html                   Quiz zu den geplanten Ausgaben
 neuigkeiten.html            Was dazugekommen ist, nach Tagen
 neuigkeiten.xml             dasselbe als RSS-Feed, automatisch erzeugt
 barrierefreiheit.html       Informationen zur Barrierefreiheit

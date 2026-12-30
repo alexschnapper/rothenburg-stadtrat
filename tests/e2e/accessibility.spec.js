@@ -77,6 +77,13 @@ test.describe("Automatische Prüfung auf Barrieren", () => {
     await expectNoViolations(page);
   });
 
+  test("Quiz mit beantworteter Frage", async ({ page }) => {
+    await page.goto("/quiz.html");
+    await page.getByRole("button", { name: "Los geht’s" }).click();
+    await page.locator(".quiz-options button").first().click();
+    await expectNoViolations(page);
+  });
+
   test("Haushalt 2018 mit Eckwerten", async ({ page }) => {
     await page.goto("/haushalt/2018.html");
     await expectNoViolations(page);

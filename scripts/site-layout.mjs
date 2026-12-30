@@ -38,7 +38,8 @@ export const PAGES = [
   ...SECTIONS.map(([page]) => page),
   "barrierefreiheit.html",
   "neuigkeiten.html",
-  "vorhabenkarte.html"
+  "vorhabenkarte.html",
+  "quiz.html"
 ];
 
 /*
@@ -125,7 +126,10 @@ function insertShareTags(html, path) {
 }
 
 // Unterseiten im Hauptverzeichnis und der Bereich, zu dem sie gehören
-const PARENT_SECTIONS = { "vorhabenkarte.html": "haushalt.html" };
+const PARENT_SECTIONS = {
+  "vorhabenkarte.html": "haushalt.html",
+  "quiz.html": "haushalt.html"
+};
 
 /*
  * "page" ist die Seite selbst, "section" der Bereich, zu dem eine Unterseite
