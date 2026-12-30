@@ -91,7 +91,6 @@
     "empty": "Für diese Auswahl sind keine Sitzungen bekannt.",
     "summaryCommittees": "{count} von {total} Ausschusssitzungen seit {since} sind eingepflegt.",
     "yearLabel": "Jahr",
-    "monthGroup": "Monat wählen",
     "previousMonth": "Vorheriger Monat mit Sitzungen",
     "nextMonth": "Nächster Monat mit Sitzungen",
     "oneMeeting": "1 Sitzung",

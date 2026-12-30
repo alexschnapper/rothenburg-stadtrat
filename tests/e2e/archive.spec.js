@@ -57,10 +57,10 @@ async function open(
 }
 
 const yearToggle = (page) => page.locator("#archiveYear .year-picker-toggle");
-const month = (page, name) =>
-  page
-    .getByRole("group", { name: "Monat wählen" })
-    .getByRole("button", { name });
+const previousMonth = (page) =>
+  page.getByRole("button", { name: "Vorheriger Monat mit Sitzungen" });
+const nextMonth = (page) =>
+  page.getByRole("button", { name: "Nächster Monat mit Sitzungen" });
 
 async function pickYear(page, year) {
   await yearToggle(page).click();
@@ -104,7 +104,7 @@ test.describe("Vergangene Sitzungen", () => {
       })
     ).toHaveAttribute("href", /2026-12-17$/);
 
-    await month(page, "Nov 1 Sitzung").click();
+    await previousMonth(page).click();
     await expect(items).toContainText("12 Punkte · 10 mit Beschlusstext");
 
     // Ohne Beschlusstexte steht nur die Zahl der Punkte.
@@ -148,10 +148,9 @@ test.describe("Vergangene Sitzungen", () => {
   test("blättert zu Monaten mit Sitzungen", async ({ page }) => {
     await open(page);
 
-    const previous = page.getByRole("button", { name: "Vorheriger Monat" });
-    const next = page.getByRole("button", { name: "Nächster Monat" });
+    const previous = previousMonth(page);
+    const next = nextMonth(page);
     await expect(next).toBeDisabled();
-    await expect(month(page, "Okt – Sitzungen")).toBeDisabled();
 
     for (const name of ["November 2026", "März 2025", "Februar 2025"]) {
       await previous.click();
@@ -171,9 +170,9 @@ test.describe("Vergangene Sitzungen", () => {
     await expect(page.locator("#agendaEmpty")).toBeHidden();
 
     await pickYear(page, "2025");
-    await month(page, "Feb").click();
+    await previousMonth(page).click();
     await expect(page.getByText("Verabschiedung Haushalt")).toBeVisible();
-    await month(page, "März").click();
+    await nextMonth(page).click();
     await page.getByRole("link", { name: "27. März 2025, Stadtrat", exact: true }).click();
 
     await expect(page).toHaveURL(/\?sitzung=2025-03-27#agenda$/);
@@ -286,7 +285,7 @@ test.describe("Vergangene Sitzungen", () => {
       "Alle Gremien", "Stadtrat", "Bauausschuss", "Kulturausschuss"
     ]);
     await expect(chip("Alle Gremien")).toHaveAttribute("aria-pressed", "true");
-    await month(page, "Nov").click();
+    await previousMonth(page).click();
     await expect(items).toHaveCount(2);
 
     // 2026 gibt es keinen Kulturausschuss: Das passende Jahr geht auf.
@@ -354,7 +353,7 @@ test.describe("Vergangene Sitzungen", () => {
     expect(panel.x + panel.width).toBeLessThanOrEqual(320);
     await page.keyboard.press("Escape");
 
-    for (const day of await page.locator(".calendar-day, .calendar-month").all()) {
+    for (const day of await page.locator(".calendar-day, .calendar-arrow").all()) {
       expect((await day.boundingBox()).height).toBeGreaterThanOrEqual(44);
     }
 

@@ -1350,7 +1350,6 @@ dl div[hidden] {
 }
 
 .year-picker-year[aria-pressed="true"],
-.calendar-month[aria-pressed="true"],
 .calendar-day[aria-pressed="true"] {
   color: var(--on-dark);
   background: var(--ink);
@@ -1359,7 +1358,6 @@ dl div[hidden] {
 
 .year-picker button:focus-visible,
 .calendar-arrow:focus-visible,
-.calendar-month:focus-visible,
 .calendar-day:focus-visible {
   outline: 3px solid var(--focus);
   outline-offset: 2px;
@@ -1381,47 +1379,7 @@ dl div[hidden] {
   flex-wrap: wrap;
   gap: 4px 16px;
   align-items: center;
-  margin-top: 20px;
-}
-
-.calendar-months {
-  display: grid;
-  grid-template-columns: repeat(12, minmax(0, 1fr));
-  gap: 6px;
-  margin: 12px 0 20px;
-}
-
-.calendar-month {
-  position: relative;
-  display: grid;
-  justify-items: center;
-  min-height: 52px;
-  padding: 6px 2px;
-  font: inherit;
-  font-weight: 750;
-  line-height: 1.3;
-  color: var(--ink);
-  cursor: pointer;
-  background: var(--surface);
-  border: 1px solid var(--line);
-  border-radius: var(--radius-sm);
-}
-
-.calendar-month:not(:disabled, [aria-pressed="true"]):hover {
-  background: var(--surface-hover);
-}
-
-.calendar-month:disabled {
-  font-weight: 400;
-  color: var(--muted);
-  cursor: default;
-  background: none;
-  border-color: transparent;
-}
-
-.calendar-month-count {
-  font-size: var(--text-sm);
-  font-weight: 400;
+  margin: 20px 0 12px;
 }
 
 .calendar-layout {
@@ -1546,10 +1504,6 @@ dl div[hidden] {
 }
 
 @media (max-width: 760px) {
-  .calendar-months {
-    grid-template-columns: repeat(6, minmax(0, 1fr));
-  }
-
   .calendar-layout {
     grid-template-columns: minmax(0, 1fr);
     gap: 8px;
@@ -2420,8 +2374,7 @@ code {
 
   .archive-chip[aria-pressed="true"],
   .year-picker-year[aria-pressed="true"],
-  .calendar-month[aria-pressed="true"],
-  .calendar-day[aria-pressed="true"] {
+    .calendar-day[aria-pressed="true"] {
     color: HighlightText;
     forced-color-adjust: none;
     background: Highlight;

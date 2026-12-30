@@ -93,7 +93,7 @@ test.describe("Automatische Prüfung auf Barrieren", () => {
     await page.goto("/sitzungen.html");
     await page.locator("#archiveYear .year-picker-toggle").click();
     await expect(page.locator("#archiveYearPanel")).toBeVisible();
-    // Das offene Feld verdeckt kurz die Monate darunter.
+    // Das offene Feld verdeckt kurz den Kalender darunter.
     await expectNoViolations(page, "#archiveYear");
   });
 
@@ -170,9 +170,10 @@ test.describe("Kontrastmodus", () => {
       .not.toBe(
         await css(".site-header a:not([aria-current])", "borderBottomColor")
       );
-    expect(await css('.calendar-month[aria-pressed="true"]', "backgroundColor"))
+    await page.locator("#archiveYear .year-picker-toggle").click();
+    expect(await css('.year-picker-year[aria-pressed="true"]', "backgroundColor"))
       .not.toBe(
-        await css('.calendar-month[aria-pressed="false"]', "backgroundColor")
+        await css('.year-picker-year[aria-pressed="false"]', "backgroundColor")
       );
   });
 });

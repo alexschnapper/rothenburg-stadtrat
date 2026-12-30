@@ -291,36 +291,6 @@ function createCalendarTable(month, meetings, ids, selectedDate, onSelect) {
   );
 }
 
-// Zwölf Knöpfe mit der Zahl der Sitzungen, Monate ohne Sitzung sind gesperrt.
-function createMonthButtons(year, month, meetings, onSelect) {
-  return Array.from({ length: 12 }, (_, index) => {
-    const value = `${year}-${String(index + 1).padStart(2, "0")}`;
-    const count = meetings.filter((meeting) => monthOf(meeting) === value).length;
-    const name = formatMonth(value, { month: "long" });
-    const button = createElement(
-      "button",
-      "calendar-month",
-      // "März", "Juni" und "Juli" bleiben ganz.
-      createElement("span", "", name.length <= 4 ? name : name.slice(0, 3)),
-      " ",
-      createElement("span", "calendar-month-count", count > 0 ? String(count) : "–"),
-      " ",
-      createElement(
-        "span",
-        "visually-hidden",
-        meetingTotal(count).replace(/^\d+ /, "")
-      )
-    );
-
-    button.type = "button";
-    button.disabled = count === 0;
-    button.setAttribute("aria-pressed", String(value === month));
-    button.addEventListener("click", () => onSelect(value));
-
-    return button;
-  });
-}
-
 // Angeboten wird nur, was in der Liste vorkommt, der Stadtrat zuerst.
 function usedCommittees(meetings) {
   const committees = [...new Set(meetings.map(({ committee }) => committee))];
@@ -512,12 +482,6 @@ function setupArchive(history, calendar, ids, shownId, counts) {
       inYear.length > 0
         ? describeArchiveYear(year, inYear, ids)
         : uiText("archive.empty", "Für diese Auswahl sind keine Sitzungen bekannt.");
-    element("archiveMonths").replaceChildren(
-      ...createMonthButtons(year, month, inYear, (value) => {
-        showMonth(value);
-        element("archiveMonths").children[Number(value.slice(5)) - 1].focus();
-      })
-    );
     element("archiveMonth").textContent = formatMonth(month);
     element("archivePrevious").disabled = !neighborMonth(-1);
     element("archiveNext").disabled = !neighborMonth(1);

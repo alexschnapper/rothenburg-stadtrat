@@ -182,7 +182,6 @@ describe("UI-Texte", () => {
       "archive.year",
       "archive.yearIncomplete",
       "archive.yearLabel",
-      "archive.monthGroup",
       "archive.previousMonth",
       "archive.nextMonth",
       "archive.oneMeeting",
