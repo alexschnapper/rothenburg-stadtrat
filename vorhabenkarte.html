@@ -115,13 +115,7 @@
         <div class="map-layout">
           <div>
             <div id="projectMap"></div>
-            <div class="map-tour">
-              <div id="tourButtons" class="map-tour-buttons"></div>
-              <p>
-                <label id="tourText" for="tourProgress"></label>
-                <progress id="tourProgress" value="0"></progress>
-              </p>
-            </div>
+            <div id="tourButtons" class="map-tour"></div>
             <div id="mapLegend"></div>
           </div>
           <div id="placeDetails" class="place-details"></div>
@@ -131,16 +125,6 @@
           Kartendaten:
           <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">© OpenStreetMap-Mitwirkende, ODbL</a>
         </p>
-      </section>
-
-      <section class="budget-card" aria-labelledby="quizTitle">
-        <h2 id="quizTitle">Schätz mal</h2>
-        <p>
-          Fünf Fragen zu den geplanten Ausgaben von 2027 bis 2030. Deine
-          Antworten werden nicht gespeichert.
-        </p>
-        <div id="projectQuiz" class="project-quiz"></div>
-        <p id="quizStatus" class="quiz-status" role="status"></p>
       </section>
 
       <section class="budget-card" aria-labelledby="chartsTitle">
@@ -256,10 +240,6 @@
   ></script>
   <script
     src="assets/js/budget-common.js"
-    defer
-  ></script>
-  <script
-    src="assets/js/project-quiz.js"
     defer
   ></script>
   <script

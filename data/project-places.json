@@ -12,7 +12,8 @@
       "osm": [
         "way/1018268687"
       ],
-      "search": "Himmelweiher"
+      "search": "Himmelweiher",
+      "icon": "crane"
     },
     {
       "id": "reichsstadthalle",
@@ -45,7 +46,8 @@
       "osm": [
         "way/195577498"
       ],
-      "search": "Rödertor"
+      "search": "Rödertor",
+      "icon": "gate"
     },
     {
       "id": "grundschule",
@@ -178,7 +180,8 @@
       "osm": [
         "way/25211626"
       ],
-      "search": "Brücke Nördlinger"
+      "search": "Brücke Nördlinger",
+      "icon": "bridge"
     },
     {
       "id": "kreuzung-bahnhofstrasse",
@@ -272,7 +275,8 @@
         "way/25026816",
         "way/25069565"
       ],
-      "search": "Friedhof"
+      "search": "Friedhof",
+      "icon": "cemetery"
     },
     {
       "id": "kreuzung-bettenfeld-schnepfendorf",
@@ -352,7 +356,8 @@
       "osm": [
         "way/27511592"
       ],
-      "search": "Klingentor"
+      "search": "Klingentor",
+      "icon": "gate"
     },
     {
       "id": "bauschuttdeponie",

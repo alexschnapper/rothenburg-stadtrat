@@ -112,11 +112,11 @@ function describePeriod() {
 }
 
 // Der Bereich mit den höchsten Ausgaben bestimmt Farbe und Piktogramm.
-// Bücherei und Musikschule haben in der Kultur ein eigenes Zeichen.
+// Manche Orte haben in ihrem Bereich ein eigenes Zeichen.
 function siteCategory({ projects, icon }) {
   const category = mapState.category ?? categoryOf(projects[0]);
 
-  return icon && category.id === "culture"
+  return PLACE_ICONS[icon]?.category === category.id
     ? { ...category, icon: PLACE_ICONS[icon].icon }
     : category;
 }
@@ -167,16 +167,6 @@ function updateMap() {
       `${active.length} ${active.length === 1 ? "Ort" : "Orten"}.`
     : `${projects.size} Vorhaben an ${active.length} Orten, zusammen ` +
       `${formatMillions(total, 1)} von ${mapState.years[0]} bis ${mapState.years.at(-1)}.`;
-
-  const progress = document.getElementById("tourProgress");
-  const count = mapState.found.size;
-
-  progress.max = mapState.sites.length;
-  progress.value = count;
-  document.getElementById("tourText").textContent =
-    count === mapState.sites.length
-      ? `Alle ${count} Orte angesehen`
-      : `Schon angesehen: ${count} von ${mapState.sites.length} Orten`;
 }
 
 // Piktogramme und Namen der Bereiche, zu denen die Vorhaben gehören
@@ -188,7 +178,8 @@ function createCategoryList({ projects, icon }) {
       createElement(
         "span",
         "place-category",
-        icon && category.id === "culture" && createCategoryIcon(PLACE_ICONS[icon]),
+        PLACE_ICONS[icon]?.category === category.id &&
+          createCategoryIcon(PLACE_ICONS[icon]),
         createCategoryIcon(category),
         category.name
       )
@@ -521,11 +512,19 @@ function createLegend() {
         "Bereiche",
         [...categoryButtons.keys()].filter(Boolean).flatMap((category) => [
           createItem(createCategoryIcon(category), category.name),
-          ...(category.id === "culture"
-            ? Object.values(PLACE_ICONS).map((entry) =>
-                createItem(createCategoryIcon(entry), `${entry.name} (Kultur)`)
-              )
-            : [])
+          ...Object.values(PLACE_ICONS)
+            .filter((entry) => entry.category === category.id)
+            .map((entry) => {
+              const item = createItem(
+                createCategoryIcon(entry),
+                entry.name,
+                createElement("span", "visually-hidden", ` (${category.name})`)
+              );
+
+              item.className = "map-legend-place";
+
+              return item;
+            })
         ])
       ),
       createList("Zeichen", [
@@ -835,7 +834,6 @@ function renderProjectMap(investments, places, map, items) {
   setupControls();
   renderSites(sites, city);
   renderCharts(planned, years);
-  setupQuiz(sites, years, showOnMap);
 
   document.getElementById("unlocatedSummary").textContent =
     `${unlocated.length} Vorhaben mit zusammen ` +

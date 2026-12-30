@@ -77,13 +77,39 @@ const CATEGORIES = [
 const PLACE_ICONS = {
   book: {
     name: "Bücherei",
+    category: "culture",
     className: "slice-area-3",
     icon: "M12 6.5C10 5 7 4.5 3.5 5v13c3.5-.5 6.5 0 8.5 1.5 2-1.5 5-2 8.5-1.5V5C17 4.5 14 5 12 6.5zM12 6.5v13"
   },
   music: {
     name: "Musikschule",
+    category: "culture",
     className: "slice-area-3",
     icon: "M9 17.5v-12l10-2v12M9 17.5a2.7 2.7 0 1 1-5.4 0 2.7 2.7 0 0 1 5.4 0zM19 15.5a2.7 2.7 0 1 1-5.4 0 2.7 2.7 0 0 1 5.4 0z"
+  },
+  gate: {
+    name: "Stadttor",
+    category: "streets",
+    className: "slice-area-6",
+    icon: "M5 21V4h3v2.8h2.5V4h3v2.8H16V4h3v17zM9 21v-5.5a3 3 0 0 1 6 0V21"
+  },
+  crane: {
+    name: "Baugebiet",
+    category: "streets",
+    className: "slice-area-6",
+    icon: "M4.5 21h7M8 21V3M3 7.5h18M8 3l11 4.5M8 3 3.5 7.5M18 7.5v4M15.5 11.5h5v4.5h-5z"
+  },
+  bridge: {
+    name: "Geh- und Radwegbrücke",
+    category: "streets",
+    className: "slice-area-6",
+    icon: "M12.5 4a1.3 1.3 0 1 0 0-2.6 1.3 1.3 0 0 0 0 2.6zM12.3 6.3 11.5 10l2.7 1.8.6 3.2M11.5 10l-2.3 5M9 9l3.3-2.7L15.5 9M1.5 17.5h21M4 22c.5-2.8 2.3-4.5 4-4.5s3.5 1.7 4 4.5c.5-2.8 2.3-4.5 4-4.5s3.5 1.7 4 4.5"
+  },
+  cemetery: {
+    name: "Friedhof",
+    category: "facilities",
+    className: "slice-area-7",
+    icon: "M6 20.5V10a6 6 0 0 1 12 0v10.5M3 20.5h18M12 7.5v8.5M9 10.8h6"
   }
 };
 

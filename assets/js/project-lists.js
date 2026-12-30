@@ -76,37 +76,45 @@ function setupEntryViews(container, { title, entries, restName, list }) {
     ["Ring", [ring]],
     ...(list ? [["Liste", [list]]] : [])
   ]);
-  const sorting = createViewSwitch(
-    title,
-    [
-      ["Höchste zuerst", []],
-      ["Niedrigste zuerst", []]
-    ],
-    "Sortierung"
+  // Ein Knopf, der die Reihenfolge nennt und beim Anklicken umdreht
+  const sortButton = createElement("button", "archive-chip sort-button");
+  const sorting = createElement(
+    "div",
+    "view-switch",
+    createElement("span", "view-switch-label", "Sortierung"),
+    sortButton
   );
   let isAscending = false;
+  const showOrder = () => {
+    sortButton.textContent = isAscending
+      ? "Niedrigste zuerst"
+      : "Höchste zuerst";
+    sortButton.classList.toggle("is-ascending", isAscending);
+  };
 
-  sorting.group.querySelectorAll("button").forEach((button, index) =>
-    button.addEventListener("click", () => {
-      if (isAscending === (index === 1)) {
-        return;
-      }
+  sortButton.type = "button";
+  sortButton.addEventListener("click", () => {
+    isAscending = !isAscending;
+    showOrder();
 
-      isAscending = !isAscending;
-
-      for (const element of [bars, list].filter(Boolean)) {
-        element.append(...[...element.children].reverse());
-        // Die Nummer bleibt der Platz nach Höhe der Ausgaben.
-        element.reversed = isAscending;
-      }
-    })
-  );
+    for (const element of [bars, list].filter(Boolean)) {
+      element.append(...[...element.children].reverse());
+      // Die Nummer bleibt der Platz nach Höhe der Ausgaben.
+      element.reversed = isAscending;
+    }
+  });
+  sorting.setAttribute("role", "group");
+  sorting.setAttribute("aria-label", `Sortierung: ${title}`);
   // Im Ring gibt es keine Reihenfolge zum Umdrehen.
   group.addEventListener("click", () => {
-    sorting.group.hidden = !ring.hidden;
+    sorting.hidden = !ring.hidden;
   });
   bars.setAttribute("role", "list");
-  container.prepend(group, sorting.group, bars, ring);
+  container.prepend(
+    createElement("div", "entry-views", group, sorting),
+    bars,
+    ring
+  );
   select("Balken");
-  sorting.select("Höchste zuerst");
+  showOrder();
 }

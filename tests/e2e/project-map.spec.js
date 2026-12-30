@@ -162,7 +162,8 @@ test.describe("Karte der Vorhaben", () => {
 
     await expect(names).toHaveCount(26);
     await expect(names.first()).toHaveText("Baugebiet Am Himmelweiher");
-    await sorting.getByRole("button", { name: "Niedrigste zuerst" }).click();
+    await sorting.getByRole("button", { name: "Höchste zuerst" }).click();
+    await expect(sorting.getByRole("button")).toHaveText("Niedrigste zuerst");
     await expect(names.last()).toHaveText("Baugebiet Am Himmelweiher");
     await views.locator(".entry-bars summary").last().click();
     await expect(
@@ -172,7 +173,7 @@ test.describe("Karte der Vorhaben", () => {
     // Die Sortierung gilt auch für die Liste.
     await views.getByRole("button", { name: "Liste" }).click();
     await expect(views.locator(".place-list h3").last()).toContainText("Himmelweiher");
-    await sorting.getByRole("button", { name: "Höchste zuerst" }).click();
+    await sorting.getByRole("button", { name: "Niedrigste zuerst" }).click();
     await expect(views.locator(".place-list h3").first()).toContainText("Himmelweiher");
 
     await views.getByRole("button", { name: "Ring" }).click();
@@ -201,7 +202,7 @@ test.describe("Karte der Vorhaben", () => {
       await legend.locator("summary").click();
     }
 
-    for (const text of ["Abwasser", "Musikschule (Kultur)", "gewählter Ort", "Stadtmauer"]) {
+    for (const text of ["Abwasser", "Musikschule (Kultur)", "Stadttor (Straßen und Bauen)", "Friedhof (Einrichtungen)", "gewählter Ort", "Stadtmauer"]) {
       await expect(legend).toContainText(text);
     }
   });
@@ -260,7 +261,7 @@ test.describe("Karte der Vorhaben", () => {
     await expect(page.getByRole("button", { name: "Abspielen" })).toBeVisible();
   });
 
-  test("führt durch die Orte und zählt sie", async ({ page }) => {
+  test("führt durch die Orte", async ({ page }) => {
     await open(page);
     const details = page.locator("#placeDetails h3").first();
 
@@ -269,7 +270,7 @@ test.describe("Karte der Vorhaben", () => {
     await page.getByRole("button", { name: "Vorheriger Ort" }).click();
     await expect(details).toContainText("Bauschuttdeponie");
     await page.getByRole("button", { name: "Zufälliger Ort" }).click();
-    await expect(page.locator("#tourText")).toHaveText("Schon angesehen: 3 von 26 Orten");
+    await expect(page.locator(".map-marker.is-found")).not.toHaveCount(0);
     await expect(page).toHaveURL(/#ort=/);
   });
 
@@ -290,24 +291,6 @@ test.describe("Karte der Vorhaben", () => {
     const count = (await search.textContent()).match(/(\d+) Punkte/)[1];
     await search.click();
     await expect(page.locator("#searchStatus")).toContainText(`${count} `);
-  });
-
-  test("stellt fünf Schätzfragen", async ({ page }) => {
-    await open(page);
-    const quiz = page.locator("#projectQuiz");
-
-    await quiz.getByRole("button", { name: "Los geht’s" }).click();
-    for (let round = 1; round <= 5; round += 1) {
-      await expect(quiz).toContainText(`Frage ${round} von 5`);
-      await quiz.locator(".quiz-options button").first().click();
-      await expect(quiz.locator(".is-correct")).toHaveCount(1);
-      await expect(page.locator("#quizStatus")).toHaveText(
-        /^(Richtig|Leider nicht)\. .*€/
-      );
-      await page.keyboard.press("Enter");
-    }
-    await expect(quiz.getByRole("heading")).toHaveText(/^[0-5] von 5 richtig$/);
-    await expect(quiz.getByRole("button", { name: "Neue Runde" })).toBeVisible();
   });
 
   test("zeigt die Karte auch ohne die Liste der Tagesordnungspunkte", async ({

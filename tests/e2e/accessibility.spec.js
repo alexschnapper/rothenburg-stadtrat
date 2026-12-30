@@ -74,8 +74,6 @@ test.describe("Automatische Prüfung auf Barrieren", () => {
     await page.goto("/vorhabenkarte.html");
     await page.locator(".map-marker").first().click();
     await expect(page.locator("#placeDetails h3").first()).toBeVisible();
-    await page.getByRole("button", { name: "Los geht’s" }).click();
-    await page.locator(".quiz-options button").first().click();
     await expectNoViolations(page);
   });
 
