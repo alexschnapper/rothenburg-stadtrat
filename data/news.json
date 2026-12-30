@@ -1,0 +1,114 @@
+[
+  {
+    "date": "2026-12-30",
+    "area": "sessions",
+    "title": "71 Tagesordnungen von Januar 2017 bis Juli 2019",
+    "text": "37 vom Stadtrat und 34 von Ausschüssen, dazu 227 Beschlusstexte mit Abstimmungsergebnis. In der Tagesordnung vom 30.07.2015 sind die Punkte 15.10 bis 19 ergänzt.",
+    "href": "sitzungen.html#archive"
+  },
+  {
+    "date": "2026-12-30",
+    "area": "budget",
+    "title": "Haushalte 2017 und 2018",
+    "text": "Pläne für beide Jahre, dazu Ergebnis und Schulden für 2016 und 2017. Das Ergebnis 2018 ist noch nicht eingepflegt.",
+    "href": "haushalt.html#budgetHistory"
+  },
+  {
+    "date": "2026-12-30",
+    "area": "website",
+    "title": "Neue Seite „Neuigkeiten“",
+    "text": "Diese Seite zeigt ab jetzt, was dazugekommen ist. Die neuesten Einträge stehen auch auf der Übersicht.",
+    "href": "neuigkeiten.html"
+  },
+  {
+    "date": "2026-12-29",
+    "area": "sessions",
+    "title": "147 Tagesordnungen aus 2011 bis 2016, 2025 und 2026",
+    "text": "Alle Stadtratssitzungen von Januar 2025 bis Dezember 2026 sind damit eingepflegt. Zu 204 Punkten gibt es auch den Beschlusstext.",
+    "href": "sitzungen.html#archive"
+  },
+  {
+    "date": "2026-12-29",
+    "area": "sessions",
+    "title": "Suche in Tagesordnungen und Beschlüssen",
+    "text": "Suche nach Text und grenze die Treffer ein, zum Beispiel nach Schlagwort, Fraktionsantrag, Gremium oder Jahr.",
+    "href": "sitzungen.html#search"
+  },
+  {
+    "date": "2026-12-29",
+    "area": "sessions",
+    "title": "Themen im Stadtrat",
+    "text": "Wie oft sich der Stadtrat in welchem Jahr mit welchem Thema befasst, mit Links zu den Punkten.",
+    "href": "sitzungen.html#topics"
+  },
+  {
+    "date": "2026-12-29",
+    "area": "budget",
+    "title": "Karte der Vorhaben",
+    "text": "31 geplante Investitionen an 26 Orten mit Beträgen von 2027 bis 2030.",
+    "href": "vorhabenkarte.html"
+  },
+  {
+    "date": "2026-12-29",
+    "area": "budget",
+    "title": "Entwicklung über die Jahre",
+    "text": "Diagramme zu Steuern, Personal, Investitionen und Schulden, Kosten je Einwohner und Eckwerte der Haushalte 2011 bis 2016.",
+    "href": "haushalt.html"
+  },
+  {
+    "date": "2026-12-29",
+    "area": "budget",
+    "title": "Zuschüsse bis 2030",
+    "text": "Wer welche Vorhaben fördert, nach Geldgeber und Vorhaben. Dazu, was sich gegenüber der früheren Planung geändert hat.",
+    "href": "haushalt/2027.html"
+  },
+  {
+    "date": "2026-12-29",
+    "area": "website",
+    "title": "Neue Übersicht",
+    "text": "Die Startseite zeigt Fraktionen, die nächste Sitzung und die Summe des Haushalts. Der Sitzplan hat eine eigene Seite.",
+    "href": "index.html"
+  },
+  {
+    "date": "2026-12-28",
+    "area": "sessions",
+    "title": "Nächste Sitzung und Tagesordnung",
+    "text": "Termin der nächsten Stadtratssitzung und die erste lesbare Tagesordnung, vom 26.11.2026.",
+    "href": "sitzungen.html?sitzung=2026-11-26#agenda"
+  },
+  {
+    "date": "2026-12-28",
+    "area": "budget",
+    "title": "Haushalte 2021 bis 2027",
+    "text": "Ein Überblick und eine Seite für jedes Jahr mit Aufgabenbereichen, Einrichtungen und den größten Investitionen.",
+    "href": "haushalt.html"
+  },
+  {
+    "date": "2026-12-28",
+    "area": "seatmap",
+    "title": "Mitglieder der Fraktionen",
+    "text": "Der Sitzplan nennt zu jeder Fraktion alle Mitglieder und lässt sich über große Knöpfe bedienen.",
+    "href": "sitzplan.html"
+  },
+  {
+    "date": "2026-12-28",
+    "area": "website",
+    "title": "Informationen zur Barrierefreiheit",
+    "text": "Wie du die Seiten mit Tastatur und Screenreader bedienst und wo es noch Barrieren gibt.",
+    "href": "barrierefreiheit.html"
+  },
+  {
+    "date": "2026-08-04",
+    "area": "seatmap",
+    "title": "Sitzplan mit Fraktionsbereichen",
+    "text": "Der Plan zeigt die Bereiche der Fraktionen statt einzelner Sitze.",
+    "href": "sitzplan.html"
+  },
+  {
+    "date": "2026-08-01",
+    "area": "website",
+    "title": "Start des Projekts",
+    "text": "Die erste Fassung war ein Sitzplan des Stadtrats.",
+    "href": "sitzplan.html"
+  }
+]

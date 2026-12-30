@@ -34,7 +34,17 @@
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Stadtrat Rothenburg ob der Tauber: Sitzplan, Sitzungen, Haushalt. Freiwilliges Projekt, kein offizielles Angebot der Stadt.">
   <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-32.png">
+  <link rel="apple-touch-icon" href="assets/images/favicon-180.png">
   <!-- Ende Vorschau -->
+
+  <link
+    rel="alternate"
+    type="application/rss+xml"
+    title="Neuigkeiten – Stadtrat Rothenburg"
+    href="neuigkeiten.xml"
+  >
 
   <link
     rel="stylesheet"
@@ -63,20 +73,38 @@
   <!-- Ende Kopf -->
 
   <main id="inhalt" class="page-shell" tabindex="-1">
-    <header class="intro">
-      <p class="eyebrow">Unabhängiges Projekt</p>
-      <h1>Stadtrat Rothenburg&nbsp;– direkt durchstöbern</h1>
-      <p class="lead">
-        Wer sitzt im Gremium, was steht auf der Tagesordnung und wo geht das
-        Geld hin? Statt erst lange PDF-Pakete herunterzuladen und
-        durchzublättern, findest du die öffentlichen Infos hier schneller und
-        durchsuchbar.
-      </p>
-    </header>
+    <div class="page-top">
+      <header class="intro">
+        <p class="eyebrow">Unabhängiges Projekt</p>
+        <h1>Stadtrat Rothenburg&nbsp;– direkt durchstöbern</h1>
+        <p class="lead">
+          Wer sitzt im Gremium, was steht auf der Tagesordnung und wo geht das
+          Geld hin? Statt erst lange PDF-Pakete herunterzuladen und
+          durchzublättern, findest du die öffentlichen Infos hier schneller und
+          durchsuchbar.
+        </p>
+      </header>
+
+      <!-- Füllt assets/js/news.js aus data/news.json -->
+      <section
+        id="overviewNews"
+        class="next-meeting"
+        aria-labelledby="overviewNewsTitle"
+        hidden
+      >
+        <div class="next-meeting-head">
+          <h2 id="overviewNewsTitle">Neuigkeiten</h2>
+          <p id="overviewNewsDate" class="next-meeting-countdown"></p>
+        </div>
+        <ul id="overviewNewsList" class="overview-news" role="list"></ul>
+        <a class="next-meeting-link" href="neuigkeiten.html">Alle Neuigkeiten</a>
+      </section>
+    </div>
 
     <!-- Die leeren Bereiche füllt assets/js/overview.js -->
     <ul class="overview-grid" role="list">
       <li class="overview-card">
+        <img class="section-icon" src="assets/images/icon-seatmap.svg" alt="" width="44" height="44">
         <h2><a href="sitzplan.html">Sitzplan</a></h2>
         <p>
           Wer sitzt im Stadtrat – Fraktionen, Stadtspitze und Verwaltung im
@@ -85,6 +113,7 @@
         <div id="overviewSeatmap" class="overview-data" hidden></div>
       </li>
       <li class="overview-card">
+        <img class="section-icon" src="assets/images/icon-sessions.svg" alt="" width="44" height="44">
         <h2><a href="sitzungen.html">Sitzungen</a></h2>
         <p>
           Termine, Tagesordnungen und Beschlussvorschläge direkt zum
@@ -93,6 +122,7 @@
         <div id="overviewMeeting" class="overview-data" hidden></div>
       </li>
       <li class="overview-card">
+        <img class="section-icon" src="assets/images/icon-budget.svg" alt="" width="44" height="44">
         <h2><a href="haushalt.html">Haushalt</a></h2>
         <p>
           Einnahmen, Ausgaben, Investitionen und Einrichtungen zum
@@ -174,6 +204,7 @@
     </div>
 
     <div class="footer-links">
+      <a href="neuigkeiten.html">Neuigkeiten</a>
       <a href="barrierefreiheit.html">Barrierefreiheit</a>
       <a href="https://github.com/alexschnapper/rothenburg-stadtrat" target="_blank" rel="noopener noreferrer">Projekt auf GitHub</a>
     </div>
@@ -190,6 +221,10 @@
   ></script>
   <script
     src="assets/js/overview.js"
+    defer
+  ></script>
+  <script
+    src="assets/js/news.js"
     defer
   ></script>
 </body>

@@ -396,6 +396,22 @@ Nachtrag 2013 stehen nur in PDF-Anlagen, nicht in `data/agendas/`. In der
 Jahresrechnung 2014 passt die Plansumme (42.937.739 €) nicht zu ihren Teilen
 (zusammen 42.393.739 €); übernommen sind die Teile.
 
+## news.json
+
+Neuigkeiten für alle, die die Seite nutzen, von Hand gepflegt, das Neueste
+zuerst. Technische Änderungen stehen nur im Changelog.
+
+| Feld | Beschreibung |
+|---|---|
+| `date` | Tag, an dem etwas hier dazugekommen ist |
+| `area` | `sessions`, `budget`, `seatmap` oder `website` |
+| `title`, `text` | Überschrift und ein bis drei kurze Sätze |
+| `href` | Seite dieser Website, auch mit `?sitzung=` und Abschnitt |
+
+`npm run generate:pages` erzeugt daraus den RSS-Feed `neuigkeiten.xml`. Datum und
+Titel sind dort die Kennung: Ein geänderter Titel erscheint im Feedreader als
+neuer Eintrag.
+
 ## investments.json
 
 Vorhaben aus dem Investitionsprogramm jedes Haushaltsplans, vom selben Import

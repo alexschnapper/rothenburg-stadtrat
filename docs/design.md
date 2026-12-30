@@ -22,6 +22,10 @@ feste Schriftgrößen in `rem`.
 - **Zeichnungen:** Saalplan, Monitor und Karte haben eigene Farben, die nur dort
   vorkommen. Ihre Schriftgrößen in `px` beziehen sich auf die Zeichnung und
   nicht auf den Bildschirm.
+- **Symbole:** `assets/images/icon-*.svg` stammen aus dem Vorschaubild
+  (`docs/share-card.html`). Sie sind Schmuck neben dem Text und haben ein leeres
+  `alt`. `favicon.svg` ist eine vereinfachte, gefüllte Fassung, damit sie im
+  Browser-Tab erkennbar bleibt; bei Änderungen auch die beiden PNG erneuern.
 - **Diagramme:** Linien und Balken haben eigene Farben und kleine Rundungen von
   4 px.
 - **Fraktionsfarben** stehen in `data/factions.json`.

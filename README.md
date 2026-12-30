@@ -97,6 +97,7 @@ fehlt er noch; die Seite weist dann darauf hin.
 
 ### Überall
 
+- Neuigkeiten: was dazugekommen ist, nach Tagen, auch als RSS-Feed
 - Bedienung per Maus, Touch und Tastatur
 - Semantik für Screenreader, siehe
   [Barrierefreiheit](https://alexschnapper.github.io/rothenburg-stadtrat/barrierefreiheit.html)
@@ -136,9 +137,11 @@ sitzungen.html              nächster Termin und Tagesordnung
 haushalt.html               Haushalt der Stadt in Zahlen und Diagrammen
 haushalt/                   Seiten je Haushaltsjahr, automatisch erzeugt
 vorhabenkarte.html          Karte und Liste der geplanten Investitionen
+neuigkeiten.html            Was dazugekommen ist, nach Tagen
+neuigkeiten.xml             dasselbe als RSS-Feed, automatisch erzeugt
 barrierefreiheit.html       Informationen zur Barrierefreiheit
 assets/
-├── images/                 Vorschaubild beim Teilen
+├── images/                 Vorschaubild beim Teilen, Symbole der Bereiche und des Browser-Tabs
 ├── css/                    tokens.css (Farben, Größen), seatmap.css (gemeinsam), budget.css (Haushalt)
 └── js/                     site.js (gemeinsam), overview.js (Übersicht), seatmap.js (Plan),
                             sessions.js, meetings.js, agenda.js, archive.js, topics.js
@@ -164,6 +167,7 @@ data/
 ├── project-places.json     Orte der Vorhaben, von Hand zugeordnet
 ├── project-map.json        Grundkarte aus OpenStreetMap, erzeugt
 ├── facilities.json         Einrichtungen, aus den Haushaltsplänen erzeugt
+├── news.json               Neuigkeiten, von Hand
 └── ui-texts.json           Texte der Oberfläche
 docs/                       Konzepte und Datenmodell
 scripts/                    Importe, Datenprüfung, Seitenerzeugung und lokaler Server

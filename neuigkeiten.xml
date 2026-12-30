@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Erzeugt von scripts/generate-news-feed.mjs, nicht von Hand ändern -->
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Neuigkeiten – Stadtrat Rothenburg</title>
+    <link>https://alexschnapper.github.io/rothenburg-stadtrat/neuigkeiten.html</link>
+    <description>Was auf der Website zum Stadtrat Rothenburg ob der Tauber dazugekommen ist. Freiwilliges Projekt, kein offizielles Angebot der Stadt.</description>
+    <language>de</language>
+    <lastBuildDate>Wed, 30 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <atom:link href="https://alexschnapper.github.io/rothenburg-stadtrat/neuigkeiten.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>71 Tagesordnungen von Januar 2017 bis Juli 2019</title>
+      <link>https://alexschnapper.github.io/rothenburg-stadtrat/sitzungen.html#archive</link>
+      <guid isPermaLink="false">2026-12-30: 71 Tagesordnungen von Januar 2017 bis Juli 2019</guid>
+      <pubDate>Wed, 30 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Sitzungen</category>
+      <description>37 vom Stadtrat und 34 von Ausschüssen, dazu 227 Beschlusstexte mit Abstimmungsergebnis. In der Tagesordnung vom 30.07.2015 sind die Punkte 15.10 bis 19 ergänzt.</description>
+    </item>
+    <item>
+      <title>Haushalte 2017 und 2018</title>
+      <link>https://alexschnapper.github.io/rothenburg-stadtrat/haushalt.html#budgetHistory</link>
+      <guid isPermaLink="false">2026-12-30: Haushalte 2017 und 2018</guid>
+      <pubDate>Wed, 30 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Haushalt</category>
+      <description>Pläne für beide Jahre, dazu Ergebnis und Schulden für 2016 und 2017. Das Ergebnis 2018 ist noch nicht eingepflegt.</description>
+    </item>
+    <item>
+      <title>Neue Seite „Neuigkeiten“</title>
+      <link>https://alexschnapper.github.io/rothenburg-stadtrat/neuigkeiten.html</link>
+      <guid isPermaLink="false">2026-12-30: Neue Seite „Neuigkeiten“</guid>
+      <pubDate>Wed, 30 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Website</category>
+      <description>Diese Seite zeigt ab jetzt, was dazugekommen ist. Die neuesten Einträge stehen auch auf der Übersicht.</description>
+    </item>
+    <item>
+      <title>147 Tagesordnungen aus 2011 bis 2016, 2025 und 2026</title>
+      <link>https://alexschnapper.github.io/rothenburg-stadtrat/sitzungen.html#archive</link>
+      <guid isPermaLink="false">2026-12-29: 147 Tagesordnungen aus 2011 bis 2016, 2025 und 2026</guid>
+      <pubDate>Tue, 29 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Sitzungen</category>
+      <description>Alle Stadtratssitzungen von Januar 2025 bis Dezember 2026 sind damit eingepflegt. Zu 204 Punkten gibt es auch den Beschlusstext.</description>
+    </item>
+    <item>
+      <title>Suche in Tagesordnungen und Beschlüssen</title>
+      <link>https://alexschnapper.github.io/rothenburg-stadtrat/sitzungen.html#search</link>
+      <guid isPermaLink="false">2026-12-29: Suche in Tagesordnungen und Beschlüssen</guid>
+      <pubDate>Tue, 29 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Sitzungen</category>
+      <description>Suche nach Text und grenze die Treffer ein, zum Beispiel nach Schlagwort, Fraktionsantrag, Gremium oder Jahr.</description>
+    </item>
+    <item>
+      <title>Themen im Stadtrat</title>
+      <link>https://alexschnapper.github.io/rothenburg-stadtrat/sitzungen.html#topics</link>
+      <guid isPermaLink="false">2026-12-29: Themen im Stadtrat</guid>
+      <pubDate>Tue, 29 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Sitzungen</category>
+      <description>Wie oft sich der Stadtrat in welchem Jahr mit welchem Thema befasst, mit Links zu den Punkten.</description>
+    </item>
+    <item>
+      <title>Karte der Vorhaben</title>
+      <link>https://alexschnapper.github.io/rothenburg-stadtrat/vorhabenkarte.html</link>
+      <guid isPermaLink="false">2026-12-29: Karte der Vorhaben</guid>
+      <pubDate>Tue, 29 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Haushalt</category>
+      <description>31 geplante Investitionen an 26 Orten mit Beträgen von 2027 bis 2030.</description>
+    </item>
+    <item>
+      <title>Entwicklung über die Jahre</title>
+      <link>https://alexschnapper.github.io/rothenburg-stadtrat/haushalt.html</link>
+      <guid isPermaLink="false">2026-12-29: Entwicklung über die Jahre</guid>
+      <pubDate>Tue, 29 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Haushalt</category>
+      <description>Diagramme zu Steuern, Personal, Investitionen und Schulden, Kosten je Einwohner und Eckwerte der Haushalte 2011 bis 2016.</description>
+    </item>
+    <item>
+      <title>Zuschüsse bis 2030</title>
+      <link>https://alexschnapper.github.io/rothenburg-stadtrat/haushalt/2027.html</link>
+      <guid isPermaLink="false">2026-12-29: Zuschüsse bis 2030</guid>
+      <pubDate>Tue, 29 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Haushalt</category>
+      <description>Wer welche Vorhaben fördert, nach Geldgeber und Vorhaben. Dazu, was sich gegenüber der früheren Planung geändert hat.</description>
+    </item>
+    <item>
+      <title>Neue Übersicht</title>
+      <link>https://alexschnapper.github.io/rothenburg-stadtrat/index.html</link>
+      <guid isPermaLink="false">2026-12-29: Neue Übersicht</guid>
+      <pubDate>Tue, 29 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Website</category>
+      <description>Die Startseite zeigt Fraktionen, die nächste Sitzung und die Summe des Haushalts. Der Sitzplan hat eine eigene Seite.</description>
+    </item>
+    <item>
+      <title>Nächste Sitzung und Tagesordnung</title>
+      <link>https://alexschnapper.github.io/rothenburg-stadtrat/sitzungen.html?sitzung=2026-11-26#agenda</link>
+      <guid isPermaLink="false">2026-12-28: Nächste Sitzung und Tagesordnung</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Sitzungen</category>
+      <description>Termin der nächsten Stadtratssitzung und die erste lesbare Tagesordnung, vom 26.11.2026.</description>
+    </item>
+    <item>
+      <title>Haushalte 2021 bis 2027</title>
+      <link>https://alexschnapper.github.io/rothenburg-stadtrat/haushalt.html</link>
+      <guid isPermaLink="false">2026-12-28: Haushalte 2021 bis 2027</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Haushalt</category>
+      <description>Ein Überblick und eine Seite für jedes Jahr mit Aufgabenbereichen, Einrichtungen und den größten Investitionen.</description>
+    </item>
+    <item>
+      <title>Mitglieder der Fraktionen</title>
+      <link>https://alexschnapper.github.io/rothenburg-stadtrat/sitzplan.html</link>
+      <guid isPermaLink="false">2026-12-28: Mitglieder der Fraktionen</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Sitzplan</category>
+      <description>Der Sitzplan nennt zu jeder Fraktion alle Mitglieder und lässt sich über große Knöpfe bedienen.</description>
+    </item>
+    <item>
+      <title>Informationen zur Barrierefreiheit</title>
+      <link>https://alexschnapper.github.io/rothenburg-stadtrat/barrierefreiheit.html</link>
+      <guid isPermaLink="false">2026-12-28: Informationen zur Barrierefreiheit</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Website</category>
+      <description>Wie du die Seiten mit Tastatur und Screenreader bedienst und wo es noch Barrieren gibt.</description>
+    </item>
+    <item>
+      <title>Sitzplan mit Fraktionsbereichen</title>
+      <link>https://alexschnapper.github.io/rothenburg-stadtrat/sitzplan.html</link>
+      <guid isPermaLink="false">2026-08-04: Sitzplan mit Fraktionsbereichen</guid>
+      <pubDate>Tue, 04 Aug 2026 12:00:00 GMT</pubDate>
+      <category>Sitzplan</category>
+      <description>Der Plan zeigt die Bereiche der Fraktionen statt einzelner Sitze.</description>
+    </item>
+    <item>
+      <title>Start des Projekts</title>
+      <link>https://alexschnapper.github.io/rothenburg-stadtrat/sitzplan.html</link>
+      <guid isPermaLink="false">2026-08-01: Start des Projekts</guid>
+      <pubDate>Sat, 01 Aug 2026 12:00:00 GMT</pubDate>
+      <category>Website</category>
+      <description>Die erste Fassung war ein Sitzplan des Stadtrats.</description>
+    </item>
+  </channel>
+</rss>

@@ -13,6 +13,7 @@ const PAGES = [
   "/haushalt.html",
   "/haushalt/2025.html",
   "/vorhabenkarte.html",
+  "/neuigkeiten.html",
   "/barrierefreiheit.html"
 ];
 
@@ -44,7 +45,7 @@ test.describe("Navigation", () => {
     const page = await context.newPage();
 
     await page.goto("/");
-    await page.getByRole("main").getByRole("link", { name: "Sitzungen" }).click();
+    await page.getByRole("main").getByRole("link", { name: "Sitzungen", exact: true }).click();
     await expect(page).toHaveURL(/\/sitzungen\.html$/);
     await expect(
       page.locator("noscript .sessions-empty")
