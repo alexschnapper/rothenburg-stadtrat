@@ -25,7 +25,8 @@ const VIEW_ICONS = {
 };
 
 function createViewButton(name) {
-  const icon = createSvgElement(
+  // Zeiträume haben kein Bild.
+  const icon = VIEW_ICONS[name] && createSvgElement(
     "svg",
     { class: "view-icon", viewBox: "0 0 16 16", "aria-hidden": "true", focusable: "false" },
     ...VIEW_ICONS[name]().map(([shape, attributes]) =>
@@ -267,7 +268,7 @@ function createRingChart(slices, format) {
  * Umschalter wie "Balken | Ring". "views" enthält je Darstellung den Namen und
  * die Elemente, die nur dort zu sehen sind.
  */
-function createViewSwitch(title, views) {
+function createViewSwitch(title, views, label = "Darstellung") {
   const buttons = views.map(([name]) => createViewButton(name));
   const select = (selected) =>
     views.forEach(([name, elements], index) => {
@@ -280,7 +281,7 @@ function createViewSwitch(title, views) {
   const group = createElement(
     "div",
     "view-switch",
-    createElement("span", "view-switch-label", "Darstellung"),
+    createElement("span", "view-switch-label", label),
     ...buttons
   );
 
@@ -288,7 +289,7 @@ function createViewSwitch(title, views) {
     buttons[index].addEventListener("click", () => select(name))
   );
   group.setAttribute("role", "group");
-  group.setAttribute("aria-label", `Darstellung: ${title}`);
+  group.setAttribute("aria-label", `${label}: ${title}`);
 
   return { group, select };
 }

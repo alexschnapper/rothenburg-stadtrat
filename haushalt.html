@@ -51,6 +51,10 @@
     rel="stylesheet"
     href="assets/css/budget.css"
   >
+  <link
+    rel="stylesheet"
+    href="assets/css/ring-chart.css"
+  >
 </head>
 
 <!--
@@ -240,8 +244,12 @@
           <span>2018</span>
         </li>
         <li>
-          <strong>Schulden am Jahresende</strong>
-          <span>2011, 2018 bis 2021</span>
+          <strong>Schulden und Rücklage am Jahresende</strong>
+          <span>2018, 2019</span>
+        </li>
+        <li>
+          <strong>Kreisumlage</strong>
+          <span>2011 bis 2018</span>
         </li>
         <li>
           <strong>Plan nach Aufgabenbereichen</strong>
@@ -281,7 +289,8 @@
         <p>
           Jeder Haushaltsplan nennt auch das Ergebnis von zwei Jahren davor und
           eine Vorausschau auf die drei Jahre danach. Aus den Plänen 2021 bis
-          2027 ergibt sich so der Zeitraum 2019 bis 2030.
+          2027 ergibt sich so der Zeitraum 2019 bis 2030. Die Jahre davor
+          stammen aus Jahresrechnungen und anderen Sitzungsunterlagen.
         </p>
         <div id="budgetFigures"></div>
 
@@ -291,7 +300,7 @@
           Geld enthalten, das erst später ausgegeben wird
           (<a href="#termsTitle">Haushaltsreste</a>).
         </p>
-        <div id="budgetTrends" class="budget-charts"></div>
+        <div id="budgetTrends"></div>
       </section>
 
       <section class="budget-card" aria-labelledby="perResidentTitle">
@@ -302,7 +311,8 @@
           Zuschüsse und andere Einnahmen der Aufgabenbereiche. Den Rest decken
           allgemeine Mittel, vor allem Steuern. Investitionen und Kreisumlage
           sind nicht enthalten. Es ist ein Durchschnitt, keine Rechnung für
-          einzelne Personen.
+          einzelne Personen. Für 2021 gilt die Einwohnerzahl vom 30.06., sonst
+          die aus dem Vorbericht zum Haushalt 2027.
         </p>
         <div id="budgetPerResident"></div>
       </section>
@@ -310,10 +320,12 @@
       <section class="budget-card" aria-labelledby="debtTitle">
         <h2 id="debtTitle">Schulden und Rücklage</h2>
         <p>
-          Stand jeweils am 31.12. laut Vorbericht zum Haushalt 2027, für 2026
-          und 2027 voraussichtlich. Ältere Werte fehlen dort.
+          Stand jeweils am 31.12., für 2026 und 2027 voraussichtlich. Die Werte
+          stammen aus den Vorberichten zu den Haushalten 2022, 2023 und 2027
+          und bis 2017 aus den Jahresrechnungen. 2018 und 2019 sind noch nicht
+          eingepflegt.
         </p>
-        <div id="budgetDebt" class="budget-charts"></div>
+        <div id="budgetDebt"></div>
       </section>
 
       <section class="budget-card" aria-labelledby="tradeTaxTitle">
@@ -365,7 +377,7 @@
         </p>
         <p>
           <strong>Einige Zahlen sind noch nicht eingepflegt:</strong> die
-          Schulden 2011 und 2018 und das Ergebnis 2018. Sie folgen, sobald die
+          Schulden, die Rücklage und das Ergebnis 2018. Sie folgen, sobald die
           Unterlagen vorliegen. Eine Aufteilung nach Aufgaben gibt es für die
           Zeit vor 2019 hier nicht.
         </p>
@@ -378,7 +390,7 @@
         </p>
         <div id="budgetHistoryCharts" class="budget-charts"></div>
 
-        <h3>Kredite, Schulden und Gewerbesteuer</h3>
+        <h3>Kredite, Schulden, Rücklage und Gewerbesteuer</h3>
         <p>
           Der Hebesatz bestimmt, wie viel Gewerbesteuer Betriebe zahlen. Er
           stieg 2012 von 340 auf 380&nbsp;Prozent. Geplante Kredite nahm die
@@ -513,6 +525,10 @@
 
   <script
     src="assets/js/site.js"
+    defer
+  ></script>
+  <script
+    src="assets/js/ring-chart.js"
     defer
   ></script>
   <script

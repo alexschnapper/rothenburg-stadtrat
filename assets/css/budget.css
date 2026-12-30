@@ -559,7 +559,7 @@
   gap: 24px 36px;
 }
 
-#budgetDebt {
+#budgetDebt .budget-charts:not(:has(.is-long)) {
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
 }
 
@@ -586,10 +586,54 @@
   font-weight: 750;
 }
 
+.chart-area {
+  --chart-height: 190px;
+
+  position: relative;
+  margin: 6px 0 6px 38px;
+}
+
 .chart-plot {
   position: relative;
-  height: 190px;
-  margin: 14px 0 30px 38px;
+  height: var(--chart-height);
+  margin: 8px 0 24px;
+}
+
+.chart-axis {
+  position: absolute;
+  top: 8px;
+  right: 100%;
+  height: var(--chart-height);
+}
+
+.chart-axis > span {
+  position: absolute;
+  right: 6px;
+  margin-bottom: -0.7em;
+  font-size: var(--text-xs);
+  line-height: 1.4;
+  color: var(--text-soft);
+}
+
+.chart-scroll {
+  display: flow-root;
+}
+
+.chart-scroll.is-long {
+  overflow: auto hidden;
+}
+
+.is-long .chart-plot {
+  min-width: calc(var(--chart-years) * 22px);
+}
+
+/* Zwei Ziffern reichen, wenn viele Jahre nebeneinander stehen. */
+.is-long .chart-year > span {
+  display: none;
+}
+
+.chart-wide .is-long .chart-year > span {
+  display: inline;
 }
 
 .chart-line {
@@ -597,15 +641,6 @@
   right: 0;
   left: 0;
   border-top: 1px solid var(--line);
-}
-
-.chart-line > span {
-  position: absolute;
-  top: -0.75em;
-  right: calc(100% + 6px);
-  font-size: var(--text-xs);
-  line-height: 1.4;
-  color: var(--text-soft);
 }
 
 .chart-groups {
@@ -655,10 +690,22 @@
   color: var(--ink);
 }
 
+/* Lücken sind auch ohne den feinen Rand von der Finanzplanung zu unterscheiden. */
+.bar-missing::after {
+  display: grid;
+  place-items: center;
+  height: 100%;
+  font-size: var(--text-xs);
+  font-weight: 800;
+  line-height: 1;
+  color: var(--text-soft);
+  content: "?" / "";
+}
+
 /* Linien: Farbe und Form unterscheiden die Größen */
 
-.chart-wide .chart-plot {
-  height: 260px;
+.chart-wide .chart-area {
+  --chart-height: 260px;
 }
 
 .chart-lines {
@@ -840,7 +887,8 @@
     content: attr(data-label) / "";
   }
 
-  .chart-year > span {
+  .chart-year > span,
+  .chart-wide .is-long .chart-year > span {
     display: none;
   }
 }

@@ -9,6 +9,8 @@ Die Versionsnummern folgen [Semantic Versioning](https://semver.org/lang/de/).
 
 ### Added
 
+- Haushalt: „Entwicklung über die Jahre“, „Schulden und Rücklage“ und die Gewerbesteuer lassen sich mit „Alle Jahre ab 2011“ erweitern; Lücken bleiben als „noch nicht eingepflegt“ sichtbar
+- Haushalt: Gewerbesteuer, Personal, Schlüsselzuweisung und Investitionen von 2011 bis 2017, Rücklage bis 2017, Schulden 2011, 2020 und 2021 und Kosten je Einwohner für 2021, auch auf den Jahresseiten vor 2019
 - Sitzungen: Themen im Stadtrat auch als Ring und als Wort-Wolke, mit Jahresauswahl zum Blättern
 - Sitzungen: Monatskalender für vergangene Sitzungen mit Auswahl von Jahr, Monat und Tag; die Suche nutzt dieselbe Jahresauswahl
 - Seite „Neuigkeiten“: was bei Sitzungen, Haushalt, Sitzplan und Website dazugekommen ist, nach Tagen sortiert; die neuesten drei Einträge stehen oben auf der Übersicht

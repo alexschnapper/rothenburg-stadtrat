@@ -221,18 +221,30 @@ function validateFactionMotions(motions, agendas, factions) {
 }
 
 // Ältere Haushalte: jede Zahl braucht eine Sitzung als Quelle.
-function validateBudgetHistory({ years }, agendas, budget) {
+function validateBudgetHistory({ years, yearEnds }, agendas, budget) {
   const file = "budget-history.json";
   const errors = [];
   const isAmount = (value) => Number.isFinite(value) && value >= 0;
 
   years.forEach((entry, index) => {
-    const { year, plan, result, debt, tradeTaxRate, adopted, changes } = entry;
+    const {
+      year,
+      plan,
+      result,
+      debt,
+      reserves,
+      figures,
+      tradeTaxRate,
+      adopted,
+      changes
+    } = entry;
+    const known = Object.values(figures).filter(Boolean);
     // Noch nicht eingepflegte Jahre haben null statt Zahlen.
     const amounts = [
       ...(plan ? [plan.operating, plan.capital, plan.loans, tradeTaxRate] : []),
       ...(result ? [result.operating, result.capital] : []),
-      ...(debt === null ? [] : [debt])
+      ...[debt, reserves, ...known.flatMap((figure) => [figure.plan, figure.result])]
+        .filter((value) => value !== null)
     ];
 
     if (index > 0 && year !== years[index - 1].year + 1) {
@@ -251,12 +263,26 @@ function validateBudgetHistory({ years }, agendas, budget) {
       errors.push(`${file}: ${year}: ungültiger Betrag`);
     }
 
+    if (!known.every(({ meeting, page }) => isDate(meeting) && page > 0)) {
+      errors.push(`${file}: ${year}: Kennzahl ohne Sitzung oder Seite`);
+    }
+
     for (const { meeting, item } of [adopted, ...changes, result].filter(Boolean)) {
       if (!agendas[meeting]?.items.some(({ number }) => number === item)) {
         errors.push(`${file}: ${year}: ${meeting}, Punkt ${item} gibt es nicht`);
       }
     }
   });
+
+  for (const { year, debt, reserves, residents } of yearEnds) {
+    if (
+      ![debt, reserves].every(isAmount) ||
+      !(residents === null || residents > 0) ||
+      [...years, ...budget.yearEnds].some((entry) => entry.year === year)
+    ) {
+      errors.push(`${file}: Jahresende ${year} ist ungültig oder doppelt`);
+    }
+  }
 
   return errors;
 }

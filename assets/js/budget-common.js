@@ -82,6 +82,8 @@ function niceMaximum(value) {
     .find((step) => step >= value);
 }
 
+const LONG_CHART_YEARS = 12;
+
 const MILLIONS = {
   unit: "Ausgaben in Mio. Euro",
   divisor: 1e6,
@@ -100,6 +102,7 @@ function createYearChart(title, groups, initialYear, { values, scale, describe, 
   const position = (value) => ((value - minimum) / range) * 100;
   const readout = createElement("p", "chart-readout");
   const plot = createElement("div", "chart-plot");
+  const axis = createElement("div", "chart-axis");
 
   const select = (group, element) => {
     plot.querySelector(".is-active")?.classList.remove("is-active");
@@ -122,13 +125,19 @@ function createYearChart(title, groups, initialYear, { values, scale, describe, 
       : Number.isInteger(step / scale.divisor) ? 0 : 1;
 
   for (const value of lines) {
-    const line = createElement(
+    const line = createElement("span", "chart-line");
+    const label = createElement(
       "span",
-      "chart-line",
-      createElement("span", "", formatNumber(value / scale.divisor, value ? digits : 0))
+      "",
+      formatNumber(value / scale.divisor, value ? digits : 0)
     );
-    line.style.bottom = `${position(value)}%`;
+
+    for (const element of [line, label]) {
+      element.style.bottom = `${position(value)}%`;
+    }
+
     plot.append(line);
+    axis.append(label);
   }
 
   const elements = groups.map((group) => {
@@ -156,8 +165,35 @@ function createYearChart(title, groups, initialYear, { values, scale, describe, 
   plot.append(createElement("div", "chart-groups", ...elements));
   draw({ plot, elements, position });
 
+  // Viele Jahre brauchen auf schmalen Seiten mehr Platz: Dann lässt sich nur
+  // das Diagramm verschieben, die Achse bleibt stehen. Die neuesten Jahre sind
+  // zuerst zu sehen.
+  const scroll = createElement("div", "chart-scroll", plot);
+  const hint = createElement(
+    "p",
+    "chart-unit",
+    "Verschiebe das Diagramm seitlich, um alle Jahre zu sehen."
+  );
+
+  hint.hidden = true;
+
+  if (groups.length > LONG_CHART_YEARS) {
+    scroll.classList.add("is-long");
+    scroll.style.setProperty("--chart-years", String(groups.length));
+    new ResizeObserver(() => {
+      scroll.scrollLeft = scroll.scrollWidth;
+      hint.hidden = scroll.scrollWidth <= scroll.clientWidth;
+    }).observe(scroll);
+  }
+
   // Die Tabelle darunter enthält dieselben Werte für Screenreader.
-  const chart = createElement("div", "chart", readout, plot);
+  const chart = createElement(
+    "div",
+    "chart",
+    readout,
+    createElement("div", "chart-area", axis, scroll),
+    hint
+  );
   chart.setAttribute("aria-hidden", "true");
 
   return createElement(
@@ -213,15 +249,22 @@ function createColumnChart(title, groups, initialYear, scale = MILLIONS) {
 /*
  * Linien mehrerer Größen über die Jahre. Jede hat eine eigene Farbe und Form.
  * Was noch kein Ergebnis ist, erscheint gestrichelt und mit hohlem Zeichen.
+ * Der Wert null steht für eine Zahl, die noch nicht eingepflegt ist.
  */
 function createLineChart(title, points, series, initialYear, scale = MILLIONS) {
   return createYearChart(title, points, initialYear, {
-    values: points.flatMap(({ values }) => values),
+    values: points.flatMap(({ values }) => values.map((value) => value ?? 0)),
     scale,
     describe: ({ year, kind, values }) =>
       `${year} (${KIND_LABELS[kind]}): ` +
       series
-        .map((label, index) => `${label} ${scale.format(values[index])}`)
+        .map(
+          (label, index) =>
+            `${label} ` +
+            (values[index] === null
+              ? "noch nicht eingepflegt"
+              : scale.format(values[index]))
+        )
         .join(" · "),
     draw: ({ plot, position }) => {
       const x = (index) => ((index + 0.5) / points.length) * 100;
@@ -234,6 +277,10 @@ function createLineChart(title, points, series, initialYear, scale = MILLIONS) {
 
       series.forEach((_, line) => {
         points.forEach(({ kind, values }, index) => {
+          if (values[line] === null) {
+            return;
+          }
+
           const y = position(values[line]);
           const isPlanned = kind !== "result";
           const marker = createElement(
@@ -245,7 +292,8 @@ function createLineChart(title, points, series, initialYear, scale = MILLIONS) {
           marker.style.bottom = `${y}%`;
           markers.push(marker);
 
-          if (index > 0) {
+          // Über eine Lücke führt keine Linie.
+          if (index > 0 && points[index - 1].values[line] !== null) {
             svg.append(
               createSvgElement("line", {
                 x1: x(index - 1),
@@ -273,7 +321,7 @@ function createLineLegend(series) {
 
       return createElement("li", "", marker, label);
     }),
-    createElement("li", "", "gestrichelt: noch kein Ergebnis")
+    createElement("li", "", "gestrichelt: Plan oder Entwurf, noch kein Ergebnis")
   );
   legend.setAttribute("role", "list");
 
@@ -699,7 +747,7 @@ async function loadBudget(render) {
       )
     );
 
-    render(budget, investments, facilities);
+    await render(budget, investments, facilities);
     document.getElementById("budgetContent").hidden = false;
     // Beim Laden war der Abschnitt aus der Adresse noch ausgeblendet.
     document.getElementById(location.hash.slice(1))?.scrollIntoView();

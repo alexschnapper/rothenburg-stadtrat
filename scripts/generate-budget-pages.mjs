@@ -209,14 +209,18 @@ function missingData(budget, history) {
       ]
     ],
     [
-      "Schulden am Jahresende",
+      "Schulden und Rücklage am Jahresende",
       [
-        ...older.filter(({ debt }) => debt === null),
+        ...older.filter(({ debt, reserves }) => debt === null || reserves === null),
         ...detailed.filter(
-          (year) => !budget.yearEnds.some((entry) => entry.year === year)
+          (year) =>
+            ![...budget.yearEnds, ...history.yearEnds].some(
+              (entry) => entry.year === year
+            )
         )
       ]
     ],
+    ["Kreisumlage", older],
     ["Plan nach Aufgabenbereichen", detailed.filter((year) => !has(year, "plan"))],
     ["Aufgabenbereiche, Einrichtungen und Investitionen", older]
   ]
@@ -593,9 +597,70 @@ ${cells
             </tr>`;
 }
 
+// Die Rollen bleiben so auch in der Smartphone-Ansicht erhalten.
+const historyTable = (labelId, heading, rows) => `      <table
+        class="budget-table budget-changes"
+        role="table"
+        aria-labelledby="${labelId}"
+      >
+        <thead role="rowgroup">
+          <tr role="row">
+            <th scope="col" role="columnheader">${heading}</th>
+            <th scope="col" role="columnheader">Plan</th>
+            <th scope="col" role="columnheader">Ergebnis</th>
+            <th scope="col" role="columnheader">Unterschied</th>
+          </tr>
+        </thead>
+        <tbody role="rowgroup">
+${rows.join("\n")}
+        </tbody>
+      </table>`;
+
+const ROUNDED_NOTES = {
+  2013: "ist im Original gerundet",
+  2017: "enthält im Original einen Tippfehler"
+};
+
+const HISTORY_FIGURES = [
+  ["tradeTax", "Gewerbesteuer", "Einnahme"],
+  ["stateGrants", "Schlüsselzuweisung vom Freistaat", "Einnahme"],
+  ["personnel", "Personal", "Ausgabe"],
+  ["investments", "Investitionen", "Ausgabe"]
+];
+
+function figureRows(figures) {
+  const known = HISTORY_FIGURES.filter(([id]) => figures[id]);
+  const maximum = Math.max(
+    ...known.flatMap(([id]) => [figures[id].plan, figures[id].result ?? 0])
+  );
+
+  return known.map(([id, label, note]) =>
+    historyRow(label, note, figures[id].plan, figures[id].result, maximum)
+  );
+}
+
+// "Aus den Sitzungsunterlagen vom 31.01.2019 (PDF-Seiten 22, 23 und 24)."
+function historySources(figures) {
+  const pages = {};
+
+  for (const { meeting, page } of Object.values(figures).filter(Boolean)) {
+    (pages[meeting] ??= new Set()).add(page);
+  }
+
+  const sources = Object.entries(pages)
+    .sort(([first], [second]) => first.localeCompare(second))
+    .map(([meeting, numbers]) => {
+      const list = [...numbers].sort((first, second) => first - second);
+
+      return `${germanDate(meeting)} (PDF-${list.length > 1 ? "Seiten" : "Seite"} ${list.join(", ")})`;
+    });
+
+  return `Aus den Sitzungsunterlagen vom ${sources.join(" und vom ")}.`;
+}
+
 // Vor 2019 gibt es nur Eckwerte. Diese Seiten kommen ohne eigenes Skript aus.
 function createHistoryPage(budget, history, year) {
-  const { plan, result, debt, tradeTaxRate, adopted, changes } =
+  const { plan, result, debt, reserves, figures, tradeTaxRate, adopted, changes } =
     historyEntry(history, year);
   const sum = (values) => values && values.operating + values.capital;
   const maximum = Math.max(sum(plan), sum(result) ?? 0);
@@ -605,6 +670,11 @@ function createHistoryPage(budget, history, year) {
       "Schulden am 31.12.",
       debt === null ? "fehlt noch" : formatEuro(debt),
       "ohne genehmigte und noch nicht genutzte Kredite"
+    ],
+    [
+      "Allgemeine Rücklage am 31.12.",
+      reserves === null ? "fehlt noch" : formatEuro(reserves),
+      "das Ersparte der Stadt"
     ],
     ["Hebesatz der Gewerbesteuer", `${tradeTaxRate}&nbsp;%`, "bestimmt, wie viel Gewerbesteuer Betriebe zahlen"]
   ];
@@ -635,32 +705,28 @@ function createHistoryPage(budget, history, year) {
             : ""
         }
       </ul>
-      <!-- Die Rollen bleiben so auch in der Smartphone-Ansicht erhalten -->
-      <table
-        class="budget-table budget-changes"
-        role="table"
-        aria-labelledby="overviewTitle"
-      >
-        <thead role="rowgroup">
-          <tr role="row">
-            <th scope="col" role="columnheader">Ausgaben</th>
-            <th scope="col" role="columnheader">Plan</th>
-            <th scope="col" role="columnheader">Ergebnis</th>
-            <th scope="col" role="columnheader">Unterschied</th>
-          </tr>
-        </thead>
-        <tbody role="rowgroup">
-${[
+${historyTable("overviewTitle", "Ausgaben", [
   historyRow("Gesamthaushalt", "beide Teile zusammen", sum(plan), sum(result), maximum),
   historyRow("Verwaltungshaushalt", "laufender Betrieb", plan.operating, result?.operating ?? null, maximum),
   historyRow("Vermögenshaushalt", "vor allem Investitionen", plan.capital, result?.capital ?? null, maximum)
-].join("\n")}
-        </tbody>
-      </table>
+])}
+    </section>
+
+    <section class="budget-card" aria-labelledby="figuresTitle">
+      <h2 id="figuresTitle">Steuern, Personal und Investitionen</h2>
+      <p>
+        ${historySources(figures)} Investitionen sind die Summe der Ausgaben für
+        Käufe, Bau und Zuschüsse.${
+          figures.tradeTax.rounded
+            ? ` Das Ergebnis der Gewerbesteuer ${ROUNDED_NOTES[year]}, hier steht es auf Tausend Euro.`
+            : ""
+        }
+      </p>
+${historyTable("figuresTitle", "Angabe", figureRows(figures))}
     </section>
 
     <section class="budget-card" aria-labelledby="debtTitle">
-      <h2 id="debtTitle">Kredite, Schulden und Gewerbesteuer</h2>
+      <h2 id="debtTitle">Kredite, Schulden und Rücklage</h2>
       <dl class="budget-totals">
 ${details
   .map(
@@ -695,7 +761,7 @@ ${[...decisions.map((item) => `          <li>${item}</li>`), YEAR_NOTES[year]].f
     notice: `<strong>Hier gibt es nur Eckwerte.</strong>
       Sie stammen aus den Sitzungsunterlagen des Stadtrats. Der Haushaltsplan
       liegt hier nicht vor, deshalb fehlen Aufgabenbereiche, Einrichtungen und
-      Investitionen.${result ? "" : " Auch das Ergebnis ist noch nicht eingepflegt."}`,
+      einzelne Vorhaben.${result ? "" : " Auch das Ergebnis ist noch nicht eingepflegt."}`,
     content,
     scripts: []
   });

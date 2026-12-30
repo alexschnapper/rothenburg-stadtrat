@@ -106,7 +106,7 @@
       <strong>Hier gibt es nur Eckwerte.</strong>
       Sie stammen aus den Sitzungsunterlagen des Stadtrats. Der Haushaltsplan
       liegt hier nicht vor, deshalb fehlen Aufgabenbereiche, Einrichtungen und
-      Investitionen.
+      einzelne Vorhaben.
     </p>
 
     <section class="budget-card" aria-labelledby="overviewTitle">
@@ -120,7 +120,6 @@
         <li><span class="budget-swatch bar-plan" aria-hidden="true"></span>Plan</li>
         <li><span class="budget-swatch bar-result" aria-hidden="true"></span>Ergebnis</li>
       </ul>
-      <!-- Die Rollen bleiben so auch in der Smartphone-Ansicht erhalten -->
       <table
         class="budget-table budget-changes"
         role="table"
@@ -157,8 +156,56 @@
       </table>
     </section>
 
+    <section class="budget-card" aria-labelledby="figuresTitle">
+      <h2 id="figuresTitle">Steuern, Personal und Investitionen</h2>
+      <p>
+        Aus den Sitzungsunterlagen vom 30.07.2015 (PDF-Seiten 26, 27) und vom 22.10.2015 (PDF-Seiten 37, 40). Investitionen sind die Summe der Ausgaben für
+        Käufe, Bau und Zuschüsse.
+      </p>
+      <table
+        class="budget-table budget-changes"
+        role="table"
+        aria-labelledby="figuresTitle"
+      >
+        <thead role="rowgroup">
+          <tr role="row">
+            <th scope="col" role="columnheader">Angabe</th>
+            <th scope="col" role="columnheader">Plan</th>
+            <th scope="col" role="columnheader">Ergebnis</th>
+            <th scope="col" role="columnheader">Unterschied</th>
+          </tr>
+        </thead>
+        <tbody role="rowgroup">
+            <tr role="row">
+              <th scope="row" role="rowheader">Gewerbesteuer<small>Einnahme</small><span class="history-bars" aria-hidden="true"><span class="plan-result-bar bar-plan" style="width: 81.4%"></span><span class="plan-result-bar bar-result" style="width: 94.5%"></span></span></th>
+              <td role="cell" data-label="Plan">7.000.000&nbsp;€</td>
+              <td role="cell" data-label="Ergebnis">8.125.355&nbsp;€</td>
+              <td role="cell" data-label="Unterschied">+1.125.355&nbsp;€</td>
+            </tr>
+            <tr role="row">
+              <th scope="row" role="rowheader">Schlüsselzuweisung vom Freistaat<small>Einnahme</small><span class="history-bars" aria-hidden="true"><span class="plan-result-bar bar-plan" style="width: 0.0%"></span><span class="plan-result-bar bar-result" style="width: 0.0%"></span></span></th>
+              <td role="cell" data-label="Plan">0&nbsp;€</td>
+              <td role="cell" data-label="Ergebnis">0&nbsp;€</td>
+              <td role="cell" data-label="Unterschied">0&nbsp;€</td>
+            </tr>
+            <tr role="row">
+              <th scope="row" role="rowheader">Personal<small>Ausgabe</small><span class="history-bars" aria-hidden="true"><span class="plan-result-bar bar-plan" style="width: 100.0%"></span><span class="plan-result-bar bar-result" style="width: 95.5%"></span></span></th>
+              <td role="cell" data-label="Plan">8.599.196&nbsp;€</td>
+              <td role="cell" data-label="Ergebnis">8.211.357&nbsp;€</td>
+              <td role="cell" data-label="Unterschied">−387.839&nbsp;€</td>
+            </tr>
+            <tr role="row">
+              <th scope="row" role="rowheader">Investitionen<small>Ausgabe</small><span class="history-bars" aria-hidden="true"><span class="plan-result-bar bar-plan" style="width: 91.9%"></span><span class="plan-result-bar bar-result" style="width: 58.4%"></span></span></th>
+              <td role="cell" data-label="Plan">7.904.800&nbsp;€</td>
+              <td role="cell" data-label="Ergebnis">5.020.900&nbsp;€</td>
+              <td role="cell" data-label="Unterschied">−2.883.900&nbsp;€</td>
+            </tr>
+        </tbody>
+      </table>
+    </section>
+
     <section class="budget-card" aria-labelledby="debtTitle">
-      <h2 id="debtTitle">Kredite, Schulden und Gewerbesteuer</h2>
+      <h2 id="debtTitle">Kredite, Schulden und Rücklage</h2>
       <dl class="budget-totals">
         <div>
           <dt>Geplante neue Kredite</dt>
@@ -169,6 +216,11 @@
           <dt>Schulden am 31.12.</dt>
           <dd class="budget-total">11.019.406&nbsp;€</dd>
           <dd>ohne genehmigte und noch nicht genutzte Kredite</dd>
+        </div>
+        <div>
+          <dt>Allgemeine Rücklage am 31.12.</dt>
+          <dd class="budget-total">400.915&nbsp;€</dd>
+          <dd>das Ersparte der Stadt</dd>
         </div>
         <div>
           <dt>Hebesatz der Gewerbesteuer</dt>
