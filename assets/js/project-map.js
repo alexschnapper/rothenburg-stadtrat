@@ -178,8 +178,9 @@ function createCategoryList({ projects, icon }) {
       createElement(
         "span",
         "place-category",
-        PLACE_ICONS[icon]?.category === category.id &&
-          createCategoryIcon(PLACE_ICONS[icon]),
+        ...(PLACE_ICONS[icon]?.category === category.id
+          ? [createCategoryIcon(PLACE_ICONS[icon])]
+          : []),
         createCategoryIcon(category),
         category.name
       )
