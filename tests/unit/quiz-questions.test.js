@@ -88,6 +88,17 @@ test("neben dem richtigen Betrag gibt es noch einen Punkt", () => {
   expect(quiz.scoreChoice(0, 2)).toBe(0);
 });
 
+test("der Dateiname des Bildes enthält Datum und Uhrzeit", () => {
+  const shareFileName = runInNewContext(
+    `${read("assets/js/quiz-share.js")}; shareFileName;`,
+    {}
+  );
+
+  expect(shareFileName(new Date(2027, 0, 5, 9, 7))).toBe(
+    "rothenburg-quiz-2027-01-05-0907.png"
+  );
+});
+
 // Schlägt der Test fehl, braucht das Bild zum Teilen auch einen neuen QR-Code.
 test("das Bild zum Teilen nennt die aktuelle Adresse", () => {
   const { QUIZ_URL, QUIZ_CODE, QUIZ_ICON } = runInNewContext(

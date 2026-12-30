@@ -97,6 +97,13 @@ test.describe("Übersicht", () => {
     }
   });
 
+  test("führt unter der Einleitung zum Quiz", async ({ page }) => {
+    await page.goto("/");
+    await page.getByRole("link", { name: /^Entdecke spielerisch im Quiz/ }).click();
+    await expect(page).toHaveURL(/\/quiz\.html$/);
+    await expect(page.getByRole("heading", { level: 1 })).toHaveText("Quiz");
+  });
+
   test("bleibt ohne Daten als Einstieg nutzbar", async ({ page }) => {
     await page.route("**/data/*.json", (route) =>
       route.fulfill({ status: 500 })

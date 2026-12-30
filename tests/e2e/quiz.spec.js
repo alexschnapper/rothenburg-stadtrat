@@ -164,7 +164,9 @@ test.describe("Quiz", () => {
 
     const download = page.waitForEvent("download");
     await page.getByRole("button", { name: "Bild herunterladen" }).click();
-    expect((await download).suggestedFilename()).toBe("rothenburg-quiz.png");
+    expect((await download).suggestedFilename()).toMatch(
+      /^rothenburg-quiz-\d{4}-\d{2}-\d{2}-\d{4}\.png$/
+    );
 
     await page.getByRole("button", { name: "Neue Runde" }).click();
     await expect(heading).toContainText("Frage 1 von 6");

@@ -166,6 +166,18 @@ function createShareImage(points, questionPoints, game) {
   return canvas;
 }
 
+// "rothenburg-quiz-2026-12-30-1542.png", Datum und Uhrzeit des Geräts
+function shareFileName(date) {
+  const pad = (value) => String(value).padStart(2, "0");
+  const day = [
+    date.getFullYear(),
+    pad(date.getMonth() + 1),
+    pad(date.getDate())
+  ].join("-");
+
+  return `rothenburg-quiz-${day}-${pad(date.getHours())}${pad(date.getMinutes())}.png`;
+}
+
 function createShareArea(points, questionPoints, game) {
   const canvas = createShareImage(points, questionPoints, game);
   const area = createElement("section", "quiz-share");
@@ -216,7 +228,7 @@ function createShareArea(points, questionPoints, game) {
       return;
     }
 
-    const file = new File([blob], "rothenburg-quiz.png", { type: blob.type });
+    const file = new File([blob], shareFileName(new Date()), { type: blob.type });
     const shared = { files: [file], text: message };
 
     // Öffnet auf Smartphones die Auswahl mit WhatsApp, Signal und anderen.
