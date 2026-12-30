@@ -14,7 +14,9 @@ Die Versionsnummern folgen [Semantic Versioning](https://semver.org/lang/de/).
 - Neuigkeiten lassen sich als RSS-Feed abonnieren
 - Haushalt: Pläne 2011 bis 2018 und Ergebnisse 2011 bis 2017 aus den Sitzungsunterlagen, dazu Kredite, Schulden, Hebesatz der Gewerbesteuer und Links zu den Beschlüssen; das Ergebnis 2018 steht als „noch nicht eingepflegt“
 - Sicherheit: Der Browser lädt nur noch Inhalte dieser Website (Content Security Policy)
-- Haushalt: Kacheln für die früheren Jahre 2011 bis 2020 mit den vorhandenen Eckwerten und Hinweis, was noch fehlt
+- Haushalt: eigene Seiten auch für 2011 bis 2020, für 2019 und 2020 mit Aufgabenbereichen, Einrichtungen und Investitionen, davor mit Eckwerten und Beschlüssen; „Was noch fehlt“ nennt die Lücken
+- Haushalt: Anteile lassen sich als Balken oder Ring anzeigen, mit Prozent und Euro beim Überfahren und Einzelheiten nach einem Klick auf Ring oder Legende; bei negativen Beträgen gibt es nur Balken
+- Haushalt: Vermögenshaushalt nach Aufgabenbereichen, Zuschüsse je Geldgeber mit den einzelnen Vorhaben und Prozentangaben bei Ausgaben und Zuschüssen
 - Übersicht: Suchfeld für Tagesordnungen und Beschlüsse, dazu Links zu den Themen im Stadtrat und zur Karte der Vorhaben
 - Beim Teilen eines Links zeigen Messenger und soziale Netzwerke Vorschaubild, Titel und Beschreibung der Seite
 - Haushalt: Inhaltsverzeichnis „Auf dieser Seite“ auf den Jahresseiten

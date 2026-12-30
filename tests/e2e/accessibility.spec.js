@@ -72,7 +72,12 @@ test.describe("Automatische Prüfung auf Barrieren", () => {
     await expectNoViolations(page);
   });
 
-  for (const year of [2021, 2025, 2027]) {
+  test("Haushalt 2018 mit Eckwerten", async ({ page }) => {
+    await page.goto("/haushalt/2018.html");
+    await expectNoViolations(page);
+  });
+
+  for (const year of [2019, 2021, 2025, 2027]) {
     test(`Haushalt ${year} mit geöffnetem Bereich`, async ({ page }) => {
       await page.goto(`/haushalt/${year}.html`);
       await page.locator(".area > summary").first().click();
@@ -86,6 +91,15 @@ test.describe("Automatische Prüfung auf Barrieren", () => {
   test("Neuigkeiten", async ({ page }) => {
     await page.goto("/neuigkeiten.html");
     await expect(page.locator(".news-list").first()).toBeVisible();
+    await expectNoViolations(page);
+  });
+
+  test("Haushalt als Ring mit Details", async ({ page }) => {
+    await page.goto("/haushalt/2027.html");
+    await expect(page.locator("#budgetContent")).toBeVisible();
+    await page.getByRole("button", { name: "Ring" }).first().click();
+    await page.locator(".ring-button").first().click();
+    await expect(page.locator(".ring-detail").first()).toBeVisible();
     await expectNoViolations(page);
   });
 

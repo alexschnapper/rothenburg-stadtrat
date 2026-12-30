@@ -26,7 +26,8 @@ feste Schriftgrößen in `rem`.
   (`docs/share-card.html`). Sie sind Schmuck neben dem Text und haben ein leeres
   `alt`. `favicon.svg` ist eine vereinfachte, gefüllte Fassung, damit sie im
   Browser-Tab erkennbar bleibt; bei Änderungen auch die beiden PNG erneuern.
-- **Diagramme:** Linien und Balken haben eigene Farben und kleine Rundungen von
-  4 px.
+- **Diagramme:** Linien, Balken und Ringe haben eigene Farben, Balken kleine
+  Rundungen von 4 px. Teile eines Rings tragen Nummern, die auch in der Legende
+  stehen. Nachbarn müssen sich auch bei Farbfehlsichtigkeit unterscheiden.
 - **Fraktionsfarben** stehen in `data/factions.json`.
 - **Überschriften**, die mit der Fensterbreite wachsen, verwenden `clamp()`.

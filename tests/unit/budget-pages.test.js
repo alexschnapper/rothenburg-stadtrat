@@ -2,13 +2,15 @@ import { readdirSync, readFileSync } from "node:fs";
 import { expect, test } from "vitest";
 import {
   createYearPage,
-  insertYearList
+  insertYearList,
+  pageYears
 } from "../../scripts/generate-budget-pages.mjs";
 
 const read = (path) => readFileSync(path, "utf8");
 const budget = JSON.parse(read("data/budget.json"));
 const history = JSON.parse(read("data/budget-history.json"));
-const years = budget.documents.map(({ year }) => year);
+const years = pageYears(budget, history);
+const detailed = years.filter((year) => year >= 2019);
 
 // Schlägt der Test fehl: npm run generate:pages
 test("die Jahresseiten passen zu Daten und Vorlage", () => {
@@ -17,7 +19,7 @@ test("die Jahresseiten passen zu Daten und Vorlage", () => {
   );
 
   for (const year of years) {
-    expect(read(`haushalt/${year}.html`)).toBe(createYearPage(budget, year));
+    expect(read(`haushalt/${year}.html`)).toBe(createYearPage(budget, history, year));
   }
 
   const overview = read("haushalt.html");
@@ -25,8 +27,8 @@ test("die Jahresseiten passen zu Daten und Vorlage", () => {
 });
 
 test("das Inhaltsverzeichnis nennt alle Abschnitte in ihrer Reihenfolge", () => {
-  for (const year of years) {
-    const page = createYearPage(budget, year);
+  for (const year of detailed) {
+    const page = createYearPage(budget, history, year);
     const links = [...page.matchAll(/<li><a href="#([^"]+)">([^<]+)</g)];
     const sections = [...page.matchAll(/<h2 id="([^"]+)">/g)]
       .map(([, id]) => id)
@@ -40,38 +42,49 @@ test("das Inhaltsverzeichnis nennt alle Abschnitte in ihrer Reihenfolge", () => 
 
 test("nur der aktuelle Haushalt ist als Entwurf gekennzeichnet", () => {
   for (const year of years) {
-    expect(createYearPage(budget, year).includes("Das ist ein Entwurf")).toBe(
+    expect(createYearPage(budget, history, year).includes("Das ist ein Entwurf")).toBe(
       year === budget.year
     );
   }
 });
 
-test("frühere Jahre passen sich den Daten an", () => {
-  const tiles = (years) =>
+test("jedes Jahr mit Zahlen hat eine Seite", () => {
+  expect(years[0]).toBe(2011);
+  expect(years).toHaveLength(budget.year - 2011 + 1);
+});
+
+test("Seiten vor 2019 nennen Lücken und die Quelle", () => {
+  const page = (year) =>
+    createYearPage(budget, history, year).replaceAll("&nbsp;", " ");
+
+  expect(page(2018)).toContain("Auch das Ergebnis ist noch nicht eingepflegt");
+  expect(page(2018).match(/fehlt noch/g)).toHaveLength(4);
+  expect(page(2017)).toContain("36.543.722 €");
+  expect(page(2017)).toContain("+919.479 €");
+  expect(page(2017)).toContain("?sitzung=2019-01-31#top-5");
+  expect(page(2017)).not.toContain("budget-year.js");
+});
+
+test("die Liste der Lücken passt sich den Daten an", () => {
+  const missing = (years) =>
     [
       ...insertYearList(read("haushalt.html"), budget, { years })
-        .match(/<ul class="earlier-years"[\s\S]*?<\/ul>/)[0]
-        .matchAll(/<li[\s\S]*?<\/li>/g)
-    ].map(([tile]) =>
-      tile
-        .replace(/<[^>]+>/g, " ")
-        .replaceAll("&nbsp;", " ")
-        .replace(/\s+/g, " ")
-        .trim()
-    );
+        .match(/<ul class="missing-data"[\s\S]*?<\/ul>/)[0]
+        .matchAll(/<strong>(.*?)<\/strong>\s*<span>(.*?)<\/span>/g)
+    ].map(([, label, list]) => `${label}: ${list}`);
   const plan = { operating: 30000000, capital: 5000000 };
 
   expect(
-    tiles([
-      { year: 2016, plan: null, result: null },
-      { year: 2017, plan, result: { operating: 31000000, capital: 5100000 } },
-      { year: 2018, plan, result: null }
+    missing([
+      { year: 2016, plan: null, result: null, debt: null },
+      { year: 2017, plan, result: plan, debt: 1 },
+      { year: 2018, plan, result: null, debt: null }
     ])
   ).toEqual([
-    "2020 46,8 Mio. € Ergebnis",
-    "2019 49,2 Mio. € Ergebnis",
-    "2018 35,0 Mio. € Plan, Ergebnis fehlt noch",
-    "2017 36,1 Mio. € Ergebnis",
-    "2016 Noch keine Daten"
+    "Haushalt: 2016",
+    "Ergebnis: 2018",
+    "Schulden am Jahresende: 2016, 2018 bis 2021",
+    "Plan nach Aufgabenbereichen: 2019",
+    "Aufgabenbereiche, Einrichtungen und Investitionen: 2016 bis 2018"
   ]);
 });

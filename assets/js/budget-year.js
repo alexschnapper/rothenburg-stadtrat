@@ -122,8 +122,31 @@ function createCouncilLink(id) {
   return [createElement("p", "project-council", link)];
 }
 
-function createProject(project, columns, year, maximum) {
-  const { id, name, expenses, income, page } = project;
+// Verlauf und Posten eines Vorhabens, in der Balkenliste und neben dem Ring
+function createProjectContent(project, columns, year) {
+  const { id, name, page } = project;
+
+  return [
+    createKindLegend(columns.map(({ kind }) => kind)),
+    createColumnChart(
+      "Ausgaben je Jahr",
+      columns.map(({ year: columnYear, kind }, column) => ({
+        year: columnYear,
+        columns: [{ kind, value: project.spending[column] }]
+      })),
+      year
+    ),
+    createTable(
+      `${name}: Beträge in Euro, PDF-Seite ${page}`,
+      ["Posten", ...columns.map(({ year: columnYear, kind }) => `${columnYear} (${KIND_LABELS[kind]})`)],
+      projectRows(project)
+    ),
+    ...createCouncilLink(id)
+  ];
+}
+
+function createProject(project, columns, year, maximum, total) {
+  const { name, expenses, income } = project;
 
   return createElement(
     "li",
@@ -136,26 +159,13 @@ function createProject(project, columns, year, maximum) {
         income,
         expenses,
         maximum,
+        mainText: expensesWithShare(expenses, total),
         incomeText: describeGrants(income)
       }),
       createElement(
         "div",
         "area-content",
-        createKindLegend(columns.map(({ kind }) => kind)),
-        createColumnChart(
-          "Ausgaben je Jahr",
-          columns.map(({ year: columnYear, kind }, column) => ({
-            year: columnYear,
-            columns: [{ kind, value: project.spending[column] }]
-          })),
-          year
-        ),
-        createTable(
-          `${name}: Beträge in Euro, PDF-Seite ${page}`,
-          ["Posten", ...columns.map(({ year: columnYear, kind }) => `${columnYear} (${KIND_LABELS[kind]})`)],
-          projectRows(project)
-        ),
-        ...createCouncilLink(id)
+        ...createProjectContent(project, columns, year)
       )
     )
   );
@@ -164,21 +174,53 @@ function createProject(project, columns, year, maximum) {
 // Spalten eines Haushaltsplans, vom vorletzten Jahr bis zur Finanzplanung
 const PROJECT_KINDS = ["result", "plan", "draft", "forecast", "forecast", "forecast"];
 
-function renderProjects(listId, restId, projects, { year, documentYear, caption }) {
+const RING_PROJECT_COUNT = 5;
+
+function renderProjects(listId, restId, projects, { year, documentYear, caption, title }) {
   const columns = PROJECT_KINDS.map((kind, index) => ({
     kind,
     year: documentYear - 2 + index
   }));
   const largest = projects.slice(0, INVESTMENT_COUNT);
+  const list = document.getElementById(listId);
   const remaining = document.getElementById(restId);
+  const total = projects.every(({ expenses }) => expenses >= 0)
+    ? sumExpenses(projects)
+    : undefined;
+  const createItem = (project) =>
+    createProject(project, columns, year, largest[0].expenses, total);
 
-  document.getElementById(listId).append(
-    ...largest.map((project) =>
-      createProject(project, columns, year, largest[0].expenses)
-    )
-  );
+  list.append(...largest.map(createItem));
   remaining.textContent = describeRemaining(projects);
   remaining.after(createProjectTable(caption, projects, documentYear));
+  addRingView(list, title, {
+    values: projects.map(({ expenses }) => expenses),
+    createSlices: () => {
+      const rest = projects.slice(RING_PROJECT_COUNT);
+
+      return [
+        ...projects.slice(0, RING_PROJECT_COUNT).map((project, index) => ({
+          name: project.name,
+          value: project.expenses,
+          className: `slice-${index}`,
+          createContent: () => createProjectContent(project, columns, year)
+        })),
+        createRestSlice(
+          `Übrige ${rest.length} Vorhaben`,
+          "",
+          sumExpenses(rest),
+          () => projects.slice(RING_PROJECT_COUNT, INVESTMENT_COUNT).map(createItem),
+          createElement(
+            "p",
+            "ring-note",
+            "Hier stehen die nächstgrößeren. Alle nennt die Tabelle unter dem Diagramm."
+          )
+        )
+      ];
+    },
+    note: `100 Prozent sind die Ausgaben aller ${projects.length} Vorhaben.`,
+    barsOnly: [remaining]
+  });
 }
 
 function renderYearInvestments(investments, { year, kind }) {
@@ -189,7 +231,8 @@ function renderYearInvestments(investments, { year, kind }) {
     {
       year,
       documentYear: year + DOCUMENT_OFFSETS[kind],
-      caption: `Alle Vorhaben ${year}: Beträge in Euro`
+      caption: `Alle Vorhaben ${year}: Beträge in Euro`,
+      title: "Die größten Investitionen"
     }
   );
 }
@@ -203,7 +246,8 @@ function renderOutlook({ documents }, year) {
     {
       year,
       documentYear: year,
-      caption: `Alle Vorhaben ${year} bis ${year + 3}: Beträge in Euro`
+      caption: `Alle Vorhaben ${year} bis ${year + 3}: Beträge in Euro`,
+      title: "Ausblick"
     }
   );
 }
@@ -290,7 +334,97 @@ function createAreaHistory(area, timeline, year) {
   ];
 }
 
-function createYearArea(area, entries, timeline, maximum) {
+const expensesWithShare = (value, total) =>
+  `Ausgaben ${formatMillions(value)}` +
+  (total ? ` (${formatShare(value, total)})` : "");
+
+/*
+ * Reihenfolge und Farbe gehören fest zum Bereich, damit er in jedem Ring gleich
+ * aussieht. Die Farben sind so gewählt, dass sich Nachbarn unterscheiden.
+ */
+const RING_ORDER = [7, 4, 0, 6, 2, 3, 8, 1, 5];
+const RING_AREA_COUNT = 4;
+
+// Die größten Bereiche einzeln, der Rest zusammen: Er wäre sonst zu schmal.
+function createAreaSlices(areas, createContent, createItem) {
+  const sorted = sortedAreas(areas).filter((area) => areas[area] > 0);
+  const largest = sorted.slice(0, RING_AREA_COUNT);
+  const rest = sorted.slice(RING_AREA_COUNT);
+
+  return [
+    ...RING_ORDER.filter((area) => largest.includes(area)).map((area) => ({
+      name: AREAS[area][0],
+      value: areas[area],
+      className: `slice-area-${area}`,
+      createContent: () => createContent(area)
+    })),
+    createRestSlice(
+      `Übrige ${rest.length} Bereiche`,
+      rest.map((area) => AREAS[area][0]).join(" · "),
+      rest.reduce((sum, area) => sum + areas[area], 0),
+      () => rest.map(createItem)
+    )
+  ];
+}
+
+// Vermögenshaushalt je Aufgabe. Negative Beträge bekommen keinen Balken.
+function renderInvestmentAreas(entries, timeline) {
+  const { income, expenses } = entries.at(-1).capital;
+  const { areas } = expenses;
+  const sorted = sortedAreas(areas);
+  const list = document.getElementById("budgetInvestmentAreas");
+  // Mit negativen Beträgen ergeben Anteile kein Ganzes.
+  const total = sorted.every((area) => areas[area] >= 0)
+    ? sorted.reduce((sum, area) => sum + areas[area], 0)
+    : undefined;
+  const createContent = (area) => createAreaContent(area, entries, timeline);
+  const createItem = (area) =>
+    createElement(
+      "li",
+      "",
+      createElement(
+        "details",
+        "area",
+        createAreaSummary({
+          name: AREAS[area][0],
+          income: income.areas[area],
+          expenses: areas[area],
+          maximum: areas[area] > 0 ? areas[sorted[0]] : undefined,
+          mainText: expensesWithShare(areas[area], total)
+        }),
+        createElement("div", "area-content", ...createContent(area))
+      )
+    );
+
+  list.append(...sorted.map(createItem));
+  addRingView(list, "Vermögenshaushalt nach Aufgaben", {
+    values: sorted.map((area) => areas[area]),
+    createSlices: () => createAreaSlices(areas, createContent, createItem),
+    note: "100 Prozent sind die Ausgaben im Vermögenshaushalt ohne Allgemeine Finanzwirtschaft."
+  });
+}
+
+// Beträge und Verlauf eines Bereichs, in der Balkenliste und neben dem Ring
+function createAreaContent(area, entries, timeline) {
+  return [
+    createTable(
+      `${AREAS[area][0]}: Beträge in Euro`,
+      ["Angabe", ...entries.map(({ kind }) => KIND_LABELS[kind])],
+      [
+        ["Betrieb: Einnahmen", "operating", "income"],
+        ["Betrieb: Ausgaben", "operating", "expenses"],
+        ["Vermögen: Einnahmen", "capital", "income"],
+        ["Vermögen: Ausgaben", "capital", "expenses"]
+      ].map(([label, part, side]) => [
+        label,
+        ...entries.map((entry) => formatNumber(entry[part][side].areas[area]))
+      ])
+    ),
+    ...createAreaHistory(area, timeline, entries.at(-1).year)
+  ];
+}
+
+function createYearArea(area, entries, timeline, maximum, total) {
   const [name, examples] = AREAS[area];
   const { operating } = entries.at(-1);
   const income = operating.income.areas[area];
@@ -302,24 +436,18 @@ function createYearArea(area, entries, timeline, maximum) {
     createElement(
       "details",
       "area",
-      createAreaSummary({ name, examples, income, expenses, maximum }),
+      createAreaSummary({
+        name,
+        examples,
+        income,
+        expenses,
+        maximum,
+        mainText: expensesWithShare(expenses, total)
+      }),
       createElement(
         "div",
         "area-content",
-        createTable(
-          `${name}: Beträge in Euro`,
-          ["Angabe", ...entries.map(({ kind }) => KIND_LABELS[kind])],
-          [
-            ["Betrieb: Einnahmen", "operating", "income"],
-            ["Betrieb: Ausgaben", "operating", "expenses"],
-            ["Vermögen: Einnahmen", "capital", "income"],
-            ["Vermögen: Ausgaben", "capital", "expenses"]
-          ].map(([label, part, side]) => [
-            label,
-            ...entries.map((entry) => formatNumber(entry[part][side].areas[area]))
-          ])
-        ),
-        ...createAreaHistory(area, timeline, entries.at(-1).year)
+        ...createAreaContent(area, entries, timeline)
       )
     )
   );
@@ -328,14 +456,22 @@ function createYearArea(area, entries, timeline, maximum) {
 function renderYearAreas(entries, timeline) {
   const { areas } = entries.at(-1).operating.expenses;
   const sorted = sortedAreas(areas);
+  const total = sorted.reduce((sum, area) => sum + areas[area], 0);
+  const list = document.getElementById("budgetAreas");
+  const createItem = (area) =>
+    createYearArea(area, entries, timeline, areas[sorted[0]], total);
 
-  document
-    .getElementById("budgetAreas")
-    .append(
-      ...sorted.map((area) =>
-        createYearArea(area, entries, timeline, areas[sorted[0]])
-      )
-    );
+  list.append(...sorted.map(createItem));
+  addRingView(list, "Laufender Betrieb nach Aufgaben", {
+    values: sorted.map((area) => areas[area]),
+    createSlices: () =>
+      createAreaSlices(
+        areas,
+        (area) => createAreaContent(area, entries, timeline),
+        createItem
+      ),
+    note: "100 Prozent sind die Ausgaben im laufenden Betrieb ohne Allgemeine Finanzwirtschaft."
+  });
   document
     .getElementById("budgetFinance")
     .append(createYearArea(FINANCE_AREA, entries, timeline));
@@ -431,7 +567,10 @@ function renderBudgetYear(budget, investments, facilities) {
 
   renderTotals(latest);
   renderComparisonTable(entries, investments);
-  renderYearAreas(entries, createTimeline(budget));
+  const timeline = createTimeline(budget);
+
+  renderYearAreas(entries, timeline);
+  renderInvestmentAreas(entries, timeline);
 
   const residents = budget.yearEnds.find(
     (entry) => entry.year === year
