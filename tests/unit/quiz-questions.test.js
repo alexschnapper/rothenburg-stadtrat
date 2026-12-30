@@ -11,7 +11,7 @@ const quiz = runInNewContext(
   `${["budget-common", "project-sites", "quiz-questions"]
     .map((name) => read(`assets/js/${name}.js`))
     .join("\n")}
-  ({ groupProjects, createEstimates, createRound, scoreTimeline, scoreEstimate, findExtreme, formatAmountInput, readAmountInput });`,
+  ({ groupProjects, createEstimates, createRound, scoreTimeline, scoreChoice, createChoices });`,
   {}
 );
 const { sites, years } = quiz.groupProjects(
@@ -63,36 +63,29 @@ test("der Zeitstrahl zählt richtig geordnete Paare", () => {
   expect(quiz.scoreTimeline([d, c, b, a])).toBe(0);
 });
 
-test("die Schätzung zählt nach Abweichung", () => {
-  for (const [guess, points] of [
-    [100, 3], [110, 3], [90, 3], [111, 2], [75, 2], [126, 1], [50, 1], [151, 0], [1, 0]
-  ]) {
-    expect(quiz.scoreEstimate(guess, 100), String(guess)).toBe(points);
+test("drei gerundete Beträge, einer davon richtig", () => {
+  const places = new Set();
+
+  for (let round = 0; round < 500; round += 1) {
+    for (const amount of [10000, 40000, 268814.88, 9870000]) {
+      const { choices, correct } = quiz.createChoices(amount);
+      const [low, middle, high] = choices;
+
+      places.add(correct);
+      expect(Math.abs(choices[correct] / amount - 1)).toBeLessThan(0.05);
+      expect(middle / low).toBeGreaterThan(1.4);
+      expect(high / middle).toBeGreaterThan(1.4);
+    }
   }
+
+  expect(places.size).toBe(3);
 });
 
-test("das Eingabefeld behält nur Ziffern", () => {
-  for (const [text, shown, amount] of [
-    ["300000", "300.000", 300000],
-    ["300.0001", "3.000.001", 3000001],
-    ["300 000 €", "300.000", 300000],
-    ["1.234.567,89 Euro", "1.234.567", 1234567],
-    ["12abc-+*3", "123", 123],
-    ["007", "7", 7],
-    ["12345678901", "123.456.789", 123456789],
-    ["viel", "", 0],
-    ["", "", 0]
-  ]) {
-    expect(quiz.formatAmountInput(text), text).toBe(shown);
-    expect(quiz.readAmountInput(shown), text).toBe(amount);
-  }
-});
-
-test("erkennt nur extreme Abweichungen", () => {
-  expect(quiz.findExtreme(500, 100)).toBe("too-high");
-  expect(quiz.findExtreme(499, 100)).toBeNull();
-  expect(quiz.findExtreme(21, 100)).toBeNull();
-  expect(quiz.findExtreme(20, 100)).toBe("too-low");
+test("neben dem richtigen Betrag gibt es noch einen Punkt", () => {
+  expect(quiz.scoreChoice(1, 1)).toBe(3);
+  expect(quiz.scoreChoice(0, 1)).toBe(1);
+  expect(quiz.scoreChoice(2, 1)).toBe(1);
+  expect(quiz.scoreChoice(0, 2)).toBe(0);
 });
 
 // Schlägt der Test fehl, braucht das Bild zum Teilen auch einen neuen QR-Code.

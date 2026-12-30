@@ -54,42 +54,56 @@ test.describe("Quiz", () => {
     await expect(page.locator(".quiz-verdict")).toBeVisible();
   });
 
-  test("Schätzrunde prüft die Eingabe und zeigt die Quelle", async ({ page }) => {
+  test("Schätzrunde bietet drei Beträge und zeigt die Quelle", async ({ page }) => {
     await start(page, "Schätzrunde");
-    const input = page.getByLabel("Deine Schätzung in Euro");
-    const submit = page.getByRole("button", { name: "Schätzung prüfen" });
+    const choices = page.locator(".quiz-choices button");
 
-    // Öffnet auf Smartphones das Zahlenfeld.
-    await expect(input).toHaveAttribute("inputmode", "numeric");
-    await input.pressSequentially("viel-€,");
-    await expect(input).toHaveValue("");
-    await submit.click();
-    await expect(page.locator("#quizEstimateError")).toContainText("Bitte gib einen Betrag");
-    await expect(input).toBeFocused();
-
-    await input.pressSequentially("30a0.0b00");
-    await expect(input).toHaveValue("300.000");
-    // Eine Ziffer in der Mitte ändern, der Cursor springt nicht ans Ende.
-    await input.evaluate((element) => element.setSelectionRange(1, 1));
-    await input.pressSequentially("12");
-    await expect(input).toHaveValue("31.200.000");
-
-    // Extrem daneben: einmal ein Hinweis neben der Frage, dann zählt es.
-    const hint = page.locator("#quiz h2 .quiz-extreme");
-    await input.fill("999999999");
-    await submit.click();
-    await expect(hint).toHaveText(/^\(999\.999\.999\s€ ist viel zu hoch, .+\)$/);
-    await expect(input).toBeFocused();
-    await page.keyboard.type("1");
-    await expect(input).toHaveValue("1");
-    await submit.click();
-    await expect(hint).toHaveCount(0);
-    await expect(page.locator(".quiz-verdict")).toHaveText(/zu niedrig\. 0 von 3 Punkten\./);
-    await expect(page.locator("#quizCheer")).toBeHidden();
+    await expect(choices).toHaveText([/^rund .+€$/, /^rund .+€$/, /^rund .+€$/]);
+    // Alle Antworten sind ohne Scrollen zu sehen.
+    await expect(choices.last()).toBeInViewport({ ratio: 1 });
+    await choices.first().click();
+    await expect(choices).toHaveCount(0);
+    await expect(page.locator(".quiz-countdown")).toHaveCount(0);
+    await expect(page.locator(".quiz-verdict")).toHaveText(
+      /^(Richtig\. 3|Knapp daneben\. 1|Leider nicht\. 0) von 3 Punkten\.$/
+    );
     await expect(page.locator("#quizAnswer a")).toHaveAttribute(
       "href",
       /^(haushalt\/\d{4}\.html#facilitiesTitle|vorhabenkarte\.html#ort=.+)$/
     );
+  });
+
+  test("nach 60 Sekunden folgt die Auflösung", async ({ page }) => {
+    await page.clock.install();
+    await start(page, "Gemischt");
+    const countdown = page.getByRole("timer");
+    const verdict = page.locator(".quiz-verdict");
+
+    // Zeitstrahl: es zählt die Reihenfolge, wie sie ist.
+    await expect(countdown).toContainText(/Noch (60|59) Sekunden/);
+    await page.clock.runFor(51000);
+    await expect(page.locator("#quizStatus")).toHaveText(/^Noch \d+ Sekunden$/);
+    await expect(verdict).toHaveCount(0);
+    await page.clock.runFor(10000);
+    await expect(verdict).toHaveText(/^Die Zeit ist um\. .+ von 3 Punkten\.$/);
+    await expect(countdown).toHaveCount(0);
+
+    // Schätzen: ohne Antwort keine Punkte
+    await page.getByRole("button", { name: "Nächste Frage" }).click();
+    await expect(countdown).toBeVisible();
+    await page.clock.runFor(61000);
+    await expect(verdict).toHaveText("Die Zeit ist um. 0 von 3 Punkten.");
+    await expect(page.locator(".quiz-bars li")).toHaveCount(1);
+  });
+
+  test("lässt sich ohne Countdown spielen", async ({ page }) => {
+    await page.clock.install();
+    await page.goto("/quiz.html");
+    await page.getByRole("checkbox", { name: /Mit Countdown/ }).uncheck();
+    await page.getByRole("button", { name: /^Schätzrunde/ }).click();
+    await expect(page.getByRole("timer")).toHaveCount(0);
+    await page.clock.runFor(120000);
+    await expect(page.locator(".quiz-choices button")).toHaveCount(3);
   });
 
   test("gemischte Runde bis zum Ergebnis", async ({ page }) => {
@@ -103,12 +117,7 @@ test.describe("Quiz", () => {
       if (round % 2 === 1) {
         await page.getByRole("button", { name: "Reihenfolge prüfen" }).click();
       } else {
-        await page.getByLabel("Deine Schätzung in Euro").fill("300.000");
-        await page.keyboard.press("Enter");
-        // Bei einem Hinweis zählt erst der zweite Versuch.
-        if (await page.locator(".quiz-extreme").count()) {
-          await page.keyboard.press("Enter");
-        }
+        await page.locator(".quiz-choices button").first().click();
       }
 
       await page

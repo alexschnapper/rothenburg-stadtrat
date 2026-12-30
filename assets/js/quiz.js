@@ -8,15 +8,20 @@ const QUIZ_MODES = [
   ["estimate", "Schätzrunde", "Beträge aus dem Haushalt schätzen"]
 ];
 const CHEER_DURATION = 2600;
+const QUIZ_SECONDS = 60;
+// Ab hier wird die Restzeit hervorgehoben und einmal angesagt.
+const QUIZ_WARNING = 10;
 
 const quizState = {
   data: null,
   mode: "mixed",
+  isTimed: true,
   questions: [],
   index: 0,
   points: []
 };
 let cheerTimer = 0;
+let countdownTimer = 0;
 
 const sumPoints = () =>
   quizState.points.reduce((sum, points) => sum + points, 0);
@@ -72,6 +77,47 @@ function hideCheer() {
 }
 
 /*
+ * Zählt die Sekunden je Frage herunter. Maßgeblich ist die Uhr, weil Browser
+ * Zeitgeber im Hintergrund bremsen.
+ */
+function createCountdown(onEnd) {
+  const end = Date.now() + QUIZ_SECONDS * 1000;
+  const text = createElement("span");
+  const bar = createElement("span", "quiz-countdown-bar");
+  const countdown = createElement("div", "quiz-countdown", text, bar);
+  let isWarned = false;
+  const update = () => {
+    const seconds = Math.max(Math.ceil((end - Date.now()) / 1000), 0);
+
+    text.textContent = `Noch ${seconds} ${seconds === 1 ? "Sekunde" : "Sekunden"}`;
+    bar.style.width = `${(seconds / QUIZ_SECONDS) * 100}%`;
+
+    if (seconds <= QUIZ_WARNING && !isWarned) {
+      isWarned = true;
+      countdown.classList.add("is-ending");
+      setQuizStatus(text.textContent);
+    }
+
+    if (seconds === 0) {
+      stopCountdown();
+      onEnd();
+    }
+  };
+
+  countdown.setAttribute("role", "timer");
+  stopCountdown();
+  countdownTimer = setInterval(update, 250);
+  update();
+
+  return countdown;
+}
+
+function stopCountdown() {
+  clearInterval(countdownTimer);
+  document.querySelector(".quiz-countdown")?.remove();
+}
+
+/*
  * Tauscht den Inhalt aus. Der Fokus geht auf die Überschrift, sonst ginge er
  * mit dem alten Knopf verloren.
  */
@@ -79,12 +125,20 @@ function showQuiz(heading, ...content) {
   const container = document.getElementById("quiz");
 
   hideCheer();
+  stopCountdown();
   setQuizStatus("");
   heading.tabIndex = -1;
   container.replaceChildren(heading, ...content);
   heading.focus({ preventScroll: true });
+  revealQuiz();
+}
 
-  if (container.getBoundingClientRect().top < 0) {
+// Holt die ganze Frage ins Bild, auf Smartphones verdeckt sie sonst der Kopf.
+function revealQuiz() {
+  const container = document.getElementById("quiz");
+  const { top, bottom } = container.getBoundingClientRect();
+
+  if (top < 0 || bottom > innerHeight) {
     container.scrollIntoView();
   }
 }
@@ -102,6 +156,7 @@ function finishQuestion(points, text, solution) {
     }
   );
 
+  stopCountdown();
   quizState.points.push(points);
   document.getElementById("quizAnswer").replaceChildren(
     createElement("p", "quiz-verdict", text),
@@ -213,25 +268,28 @@ function createTimelineAnswer({ items, answer }) {
     "",
     createElement("p", "quiz-hint", "Älteste zuerst, verschieben mit den Pfeilen."),
     list,
-    createQuizButton("Reihenfolge prüfen", () => {
-      const points = scoreTimeline(order);
-
-      area.remove();
-      finishQuestion(
-        points,
-        `${points === QUIZ_POINTS ? "Alles richtig." : "Nicht ganz."} ${describePoints(points)}`,
-        createTimelineSolution(answer, order)
-      );
-    })
+    createQuizButton("Reihenfolge prüfen", () => finish())
   );
+  // Nach Ablauf der Zeit zählt die Reihenfolge, wie sie gerade ist.
+  const finish = (isTimeUp = false) => {
+    const points = scoreTimeline(order);
 
-  return area;
+    area.remove();
+    finishQuestion(
+      points,
+      `${isTimeUp ? "Die Zeit ist um. " : ""}` +
+        `${points === QUIZ_POINTS ? "Alles richtig." : "Nicht ganz."} ${describePoints(points)}`,
+      createTimelineSolution(answer, order)
+    );
+  };
+
+  return { area, finish };
 }
 
 /* Schätzrunde */
 
 function createEstimateSolution({ amount, source, href }, guess) {
-  const maximum = Math.max(amount, guess);
+  const maximum = Math.max(amount, guess ?? 0);
   const createBar = (name, value, className) => {
     const bar = createElement("span", `quiz-bar ${className}`);
 
@@ -250,7 +308,7 @@ function createEstimateSolution({ amount, source, href }, guess) {
     "ul",
     "quiz-bars",
     createBar("Tatsächlich", amount, ""),
-    createBar("Deine Schätzung", guess, "is-guess")
+    guess === null ? null : createBar("Deine Antwort", guess, "is-guess")
   );
 
   bars.setAttribute("role", "list");
@@ -264,109 +322,42 @@ function createEstimateSolution({ amount, source, href }, guess) {
 }
 
 function createEstimateAnswer(question) {
-  const { amount, comparison } = question;
-  const input = createElement("input");
-  let isHinted = false;
-  const label = createElement("label", "", "Deine Schätzung in Euro");
-  const error = createElement("p", "quiz-error");
-  const submit = createElement("button", "archive-chip", "Schätzung prüfen");
-  const form = createElement(
-    "form",
-    "quiz-estimate",
+  const { choices, correct, comparison } = question;
+  const area = createElement("div");
+  const finish = (chosen = null) => {
+    const points = chosen === null ? 0 : scoreChoice(chosen, correct);
+    const verdict =
+      chosen === null
+        ? "Die Zeit ist um."
+        : ["Leider nicht.", "Knapp daneben.", "", "Richtig."][points];
+
+    area.remove();
+    finishQuestion(
+      points,
+      `${verdict} ${describePoints(points)}`,
+      createEstimateSolution(
+        question,
+        chosen === null ? null : choices[chosen]
+      )
+    );
+  };
+
+  area.append(
     createElement(
       "p",
       "quiz-hint",
       `Zum Vergleich: ${comparison.name}, ${formatEuro(comparison.amount)}`
     ),
-    label,
-    createElement("div", "quiz-field", input, submit),
-    error
+    createElement(
+      "div",
+      "quiz-choices",
+      ...choices.map((amount, index) =>
+        createQuizButton(`rund ${formatEuro(amount)}`, () => finish(index))
+      )
+    )
   );
 
-  input.id = "quizEstimate";
-  input.type = "text";
-  // Öffnet auf Smartphones das Zahlenfeld, "pattern" für ältere iPhones.
-  input.inputMode = "numeric";
-  input.pattern = "[0-9.]*";
-  input.enterKeyHint = "done";
-  input.autocomplete = "off";
-  label.htmlFor = input.id;
-  error.id = "quizEstimateError";
-  error.setAttribute("role", "alert");
-  submit.type = "submit";
-  form.noValidate = true;
-
-  // Nur Ziffern, mit Tausenderpunkten. Der Cursor bleibt hinter seiner Ziffer.
-  input.addEventListener("input", () => {
-    const behind = input.value
-      .slice(input.selectionEnd)
-      .replace(/\D/g, "").length;
-
-    input.value = formatAmountInput(input.value);
-
-    let position = input.value.length;
-
-    for (let count = 0; count < behind && position > 0; position -= 1) {
-      count += input.value[position - 1] === "." ? 0 : 1;
-    }
-
-    input.setSelectionRange(position, position);
-    error.textContent = "";
-    input.removeAttribute("aria-invalid");
-    input.removeAttribute("aria-describedby");
-  });
-  form.addEventListener("submit", (event) => {
-    event.preventDefault();
-
-    const guess = readAmountInput(input.value);
-
-    if (!guess) {
-      error.textContent =
-        "Bitte gib einen Betrag in Euro ein, nur Ziffern.";
-      input.setAttribute("aria-invalid", "true");
-      input.setAttribute("aria-describedby", error.id);
-      input.focus();
-      return;
-    }
-
-    const extreme = findExtreme(guess, amount);
-
-    // Einmal je Frage, danach zählt die Schätzung.
-    if (extreme && !isHinted) {
-      const hint =
-        `(${formatEuro(guess)} ist viel zu ` +
-        `${extreme === "too-high" ? "hoch" : "niedrig"}, versuche es noch einmal)`;
-
-      isHinted = true;
-      document
-        .querySelector("#quiz h2")
-        .append(" ", createElement("span", "quiz-extreme", hint));
-      setQuizStatus(hint);
-      input.focus();
-      input.select();
-      return;
-    }
-
-    const points = scoreEstimate(guess, amount);
-    const change = Math.abs(guess - amount) / amount;
-    const distance =
-      guess === amount
-        ? "Genau getroffen."
-        : change > 1
-          ? `Mehr als doppelt so viel wie die ${formatEuro(amount)}.`
-          : `${formatNumber(Math.max(change * 100, 1))}\u00a0% ` +
-            `${guess > amount ? "zu hoch" : "zu niedrig"}.`;
-
-    document.querySelector(".quiz-extreme")?.remove();
-    form.remove();
-    finishQuestion(
-      points,
-      `${distance} ${describePoints(points)}`,
-      createEstimateSolution(question, guess)
-    );
-  });
-
-  return form;
+  return { area, finish: () => finish() };
 }
 
 /* Ablauf */
@@ -375,9 +366,12 @@ function showQuestion() {
   const { index, questions } = quizState;
   const question = questions[index];
   const isTimeline = question.type === "timeline";
-  const answer = createElement("div");
+  const solution = createElement("div");
+  const { area, finish } = isTimeline
+    ? createTimelineAnswer(question)
+    : createEstimateAnswer(question);
 
-  answer.id = "quizAnswer";
+  solution.id = "quizAnswer";
   showQuiz(
     createElement(
       "h2",
@@ -393,9 +387,14 @@ function showQuestion() {
         ? "Was stand zuerst auf der Tagesordnung?"
         : `${question.name}: ${question.text}`
     ),
-    isTimeline ? createTimelineAnswer(question) : createEstimateAnswer(question),
-    answer
+    area,
+    solution
   );
+
+  if (quizState.isTimed) {
+    area.before(createCountdown(() => finish(true)));
+    revealQuiz();
+  }
 }
 
 function showResult() {
@@ -469,12 +468,25 @@ function showStart(isFirst = false) {
     })
   );
 
+  const checkbox = createElement("input");
+  const timing = createElement(
+    "label",
+    "quiz-timing",
+    checkbox,
+    ` Mit Countdown, ${QUIZ_SECONDS} Sekunden je Frage`
+  );
+
+  checkbox.type = "checkbox";
+  checkbox.checked = quizState.isTimed;
+  checkbox.addEventListener("change", () => {
+    quizState.isTimed = checkbox.checked;
+  });
   modes.setAttribute("role", "list");
 
   if (isFirst) {
-    document.getElementById("quiz").replaceChildren(heading, modes);
+    document.getElementById("quiz").replaceChildren(heading, timing, modes);
   } else {
-    showQuiz(heading, modes);
+    showQuiz(heading, timing, modes);
   }
 }
 

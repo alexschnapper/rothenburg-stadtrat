@@ -7,13 +7,8 @@ const QUIZ_POINTS = 3;
 const TIMELINE_LENGTH = 4;
 // Kleinere Beträge wären reines Raten.
 const ESTIMATE_MINIMUM = 10000;
-// Größte Abweichung für drei, zwei und einen Punkt
-const ESTIMATE_LIMITS = [0.1, 0.25, 0.5];
-
-// Ab dem Fünffachen oder unter einem Fünftel gibt es einmal einen Hinweis.
-const EXTREME_FACTOR = 5;
-// Höchstens 999.999.999 €
-const AMOUNT_DIGITS = 9;
+// Abstand zwischen zwei Beträgen zur Auswahl, als Faktor
+const CHOICE_RATIO = { minimum: 1.6, maximum: 2.2 };
 
 const shuffle = (values) =>
   values
@@ -106,44 +101,38 @@ function createEstimateQuestions(groups, count) {
     return {
       type: "estimate",
       ...entry,
+      ...createChoices(entry.amount),
       // Aus dem Rest, damit kein Vergleich eine andere Frage verrät.
       comparison: group[group.length - 1 - Math.floor(index / shuffled.length)]
     };
   });
 }
 
-function scoreEstimate(guess, amount) {
-  const limit = ESTIMATE_LIMITS.findIndex(
-    (value) => Math.abs(guess - amount) <= amount * value
-  );
+// Auf zwei Stellen, damit genaue Beträge die Lösung nicht verraten.
+function roundAmount(value) {
+  const step = 10 ** (Math.floor(Math.log10(value)) - 1);
 
-  return limit < 0 ? 0 : QUIZ_POINTS - limit;
+  return Math.round(value / step) * step;
 }
 
-// "too-high" oder "too-low", wenn die Größenordnung nicht stimmt, sonst null
-function findExtreme(guess, amount) {
-  if (guess >= amount * EXTREME_FACTOR) {
-    return "too-high";
-  }
+// Drei Beträge der Größe nach, der richtige steht an zufälliger Stelle.
+function createChoices(amount) {
+  const { minimum, maximum } = CHOICE_RATIO;
+  const ratio = minimum + Math.random() * (maximum - minimum);
+  const correct = Math.floor(Math.random() * 3);
 
-  return guess <= amount / EXTREME_FACTOR ? "too-low" : null;
+  return {
+    correct,
+    choices: [0, 1, 2].map((index) =>
+      roundAmount(amount * ratio ** (index - correct))
+    )
+  };
 }
 
-/*
- * Lässt nur Ziffern übrig und setzt Tausenderpunkte. Eingefügte Cent wie in
- * "300.000,50 €" entfallen, statt den Betrag zu verhundertfachen.
- */
-function formatAmountInput(text) {
-  const digits = text
-    .replace(/,\d{1,2}\D*$/, "")
-    .replace(/\D/g, "")
-    .replace(/^0+/, "")
-    .slice(0, AMOUNT_DIGITS);
-
-  return digits.replace(/\B(?=(\d{3})+$)/g, ".");
+// Direkt neben dem richtigen Betrag gibt es noch einen Punkt.
+function scoreChoice(chosen, correct) {
+  return [QUIZ_POINTS, 1, 0][Math.abs(chosen - correct)];
 }
-
-const readAmountInput = (text) => Number(text.replaceAll(".", ""));
 
 /* Runde */
 

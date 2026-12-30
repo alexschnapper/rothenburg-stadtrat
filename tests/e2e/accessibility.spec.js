@@ -88,12 +88,7 @@ test.describe("Automatische Prüfung auf Barrieren", () => {
       if (round % 2 === 1) {
         await page.getByRole("button", { name: "Reihenfolge prüfen" }).click();
       } else {
-        await page.getByLabel("Deine Schätzung in Euro").fill("300000");
-        await page.keyboard.press("Enter");
-        // Bei einem Hinweis zählt erst der zweite Versuch.
-        if (await page.locator(".quiz-extreme").count()) {
-          await page.keyboard.press("Enter");
-        }
+        await page.locator(".quiz-choices button").first().click();
       }
 
       if (round <= 2) {

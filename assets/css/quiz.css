@@ -1,5 +1,9 @@
 /* Quiz: Auswahl, Fragen, Auflösung und Ergebnis */
 
+.quiz {
+  scroll-margin-top: 16px;
+}
+
 .quiz h2 {
   margin: 0 0 12px;
 }
@@ -45,6 +49,47 @@
 .quiz-modes strong {
   display: block;
   font-size: var(--text-lg);
+}
+
+.quiz-timing {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  min-height: 44px;
+  margin-bottom: 8px;
+}
+
+.quiz-timing input {
+  flex: none;
+  width: 22px;
+  height: 22px;
+  margin: 0;
+  accent-color: var(--wood);
+}
+
+/* Countdown: Text und Balken zeigen dasselbe */
+
+.quiz-countdown {
+  margin-bottom: 14px;
+  font-variant-numeric: tabular-nums;
+  color: var(--text-soft);
+}
+
+.quiz-countdown.is-ending {
+  font-weight: 750;
+  color: var(--ink);
+}
+
+.quiz-countdown-bar {
+  display: block;
+  height: 6px;
+  margin-top: 4px;
+  background: var(--wood-light);
+  border-radius: 3px;
+}
+
+.quiz-countdown.is-ending .quiz-countdown-bar {
+  background: var(--ink);
 }
 
 /* Zeitstrahl */
@@ -106,38 +151,15 @@
 
 /* Schätzrunde */
 
-.quiz-estimate label {
-  display: block;
-  margin-bottom: 6px;
-  font-weight: 750;
+.quiz-choices {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 180px), 1fr));
+  gap: 10px;
 }
 
-.quiz-field {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-}
-
-.quiz-field input {
-  width: 12em;
-  min-width: 0;
-  min-height: 44px;
-  padding: 8px 12px;
-  font: inherit;
-  color: var(--ink);
-  background: var(--surface);
-  border: 1px solid var(--control-line);
-  border-radius: var(--radius-sm);
-}
-
-.quiz-extreme {
-  font-size: var(--text-base);
-  color: var(--eyebrow);
-}
-
-.budget-page .quiz-error {
-  min-height: 1.6em;
-  margin: 8px 0 0;
+.quiz-choices .archive-chip {
+  min-height: 60px;
+  font-size: var(--text-lg);
   font-weight: 750;
 }
 
@@ -165,6 +187,13 @@
 .quiz-bar.is-guess {
   background: var(--surface);
   border-style: dashed;
+}
+
+/* Beim Antippen bliebe sonst eine Antwort wie vorausgewählt hervorgehoben. */
+@media (hover: none) {
+  .quiz-choices .archive-chip:hover {
+    background: var(--surface);
+  }
 }
 
 /* Auflösung */
@@ -282,7 +311,8 @@
 }
 
 @media (forced-colors: active) {
-  .quiz-bar {
+  .quiz-bar,
+  .quiz-countdown-bar {
     forced-color-adjust: none;
   }
 }
