@@ -59,15 +59,31 @@ test.describe("Quiz", () => {
     const input = page.getByLabel("Deine Schätzung in Euro");
     const submit = page.getByRole("button", { name: "Schätzung prüfen" });
 
-    await input.fill("viel");
+    // Öffnet auf Smartphones das Zahlenfeld.
+    await expect(input).toHaveAttribute("inputmode", "numeric");
+    await input.pressSequentially("viel-€,");
+    await expect(input).toHaveValue("");
     await submit.click();
-    await expect(page.locator("#quizEstimateError")).toContainText("Bitte gib einen Betrag ein");
+    await expect(page.locator("#quizEstimateError")).toContainText("Bitte gib einen Betrag");
     await expect(input).toBeFocused();
 
-    await input.fill("0,3 Mio");
-    await expect(page.locator(".quiz-preview")).toHaveText(/Gelesen als 300\.000\s€/);
-    await input.fill("1");
+    await input.pressSequentially("30a0.0b00");
+    await expect(input).toHaveValue("300.000");
+    // Eine Ziffer in der Mitte ändern, der Cursor springt nicht ans Ende.
+    await input.evaluate((element) => element.setSelectionRange(1, 1));
+    await input.pressSequentially("12");
+    await expect(input).toHaveValue("31.200.000");
+
+    // Extrem daneben: einmal ein Hinweis neben der Frage, dann zählt es.
+    const hint = page.locator("#quiz h2 .quiz-extreme");
+    await input.fill("999999999");
     await submit.click();
+    await expect(hint).toHaveText(/^\(999\.999\.999\s€ ist viel zu hoch, .+\)$/);
+    await expect(input).toBeFocused();
+    await page.keyboard.type("1");
+    await expect(input).toHaveValue("1");
+    await submit.click();
+    await expect(hint).toHaveCount(0);
     await expect(page.locator(".quiz-verdict")).toHaveText(/zu niedrig\. 0 von 3 Punkten\./);
     await expect(page.locator("#quizCheer")).toBeHidden();
     await expect(page.locator("#quizAnswer a")).toHaveAttribute(
@@ -89,6 +105,10 @@ test.describe("Quiz", () => {
       } else {
         await page.getByLabel("Deine Schätzung in Euro").fill("300.000");
         await page.keyboard.press("Enter");
+        // Bei einem Hinweis zählt erst der zweite Versuch.
+        if (await page.locator(".quiz-extreme").count()) {
+          await page.keyboard.press("Enter");
+        }
       }
 
       await page

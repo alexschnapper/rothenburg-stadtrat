@@ -10,6 +10,11 @@ const ESTIMATE_MINIMUM = 10000;
 // Größte Abweichung für drei, zwei und einen Punkt
 const ESTIMATE_LIMITS = [0.1, 0.25, 0.5];
 
+// Ab dem Fünffachen oder unter einem Fünftel gibt es einmal einen Hinweis.
+const EXTREME_FACTOR = 5;
+// Höchstens 999.999.999 €
+const AMOUNT_DIGITS = 9;
+
 const shuffle = (values) =>
   values
     .map((value) => [Math.random(), value])
@@ -115,35 +120,30 @@ function scoreEstimate(guess, amount) {
   return limit < 0 ? 0 : QUIZ_POINTS - limit;
 }
 
-// Liest "300000", "300.000 €" und "0,3 Mio."; sonst null.
-function parseAmount(text) {
-  const match = text
-    .toLowerCase()
-    .replace(/\s|€|euro/g, "")
-    .match(/^([\d.,]+)(mio|millionen|million|tsd|tausend)?\.?$/);
-
-  if (!match) {
-    return null;
+// "too-high" oder "too-low", wenn die Größenordnung nicht stimmt, sonst null
+function findExtreme(guess, amount) {
+  if (guess >= amount * EXTREME_FACTOR) {
+    return "too-high";
   }
 
-  const [, digits, unit] = match;
-  const isGrouped = /^\d{1,3}(\.\d{3})+(,\d+)?$/.test(digits);
-  const isDecimal = unit && /^\d+\.\d+$/.test(digits);
-
-  if (!isGrouped && !isDecimal && !/^\d+(,\d+)?$/.test(digits)) {
-    return null;
-  }
-
-  const number = Number(
-    isDecimal && !isGrouped
-      ? digits
-      : digits.replaceAll(".", "").replace(",", ".")
-  );
-  const amount =
-    number * (unit ? (unit.startsWith("m") ? 1e6 : 1e3) : 1);
-
-  return amount > 0 ? Math.round(amount) : null;
+  return guess <= amount / EXTREME_FACTOR ? "too-low" : null;
 }
+
+/*
+ * Lässt nur Ziffern übrig und setzt Tausenderpunkte. Eingefügte Cent wie in
+ * "300.000,50 €" entfallen, statt den Betrag zu verhundertfachen.
+ */
+function formatAmountInput(text) {
+  const digits = text
+    .replace(/,\d{1,2}\D*$/, "")
+    .replace(/\D/g, "")
+    .replace(/^0+/, "")
+    .slice(0, AMOUNT_DIGITS);
+
+  return digits.replace(/\B(?=(\d{3})+$)/g, ".");
+}
+
+const readAmountInput = (text) => Number(text.replaceAll(".", ""));
 
 /* Runde */
 

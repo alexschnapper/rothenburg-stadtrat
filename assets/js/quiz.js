@@ -266,8 +266,8 @@ function createEstimateSolution({ amount, source, href }, guess) {
 function createEstimateAnswer(question) {
   const { amount, comparison } = question;
   const input = createElement("input");
+  let isHinted = false;
   const label = createElement("label", "", "Deine Schätzung in Euro");
-  const preview = createElement("p", "quiz-preview");
   const error = createElement("p", "quiz-error");
   const submit = createElement("button", "archive-chip", "Schätzung prüfen");
   const form = createElement(
@@ -280,13 +280,15 @@ function createEstimateAnswer(question) {
     ),
     label,
     createElement("div", "quiz-field", input, submit),
-    preview,
     error
   );
 
   input.id = "quizEstimate";
   input.type = "text";
+  // Öffnet auf Smartphones das Zahlenfeld, "pattern" für ältere iPhones.
   input.inputMode = "numeric";
+  input.pattern = "[0-9.]*";
+  input.enterKeyHint = "done";
   input.autocomplete = "off";
   label.htmlFor = input.id;
   error.id = "quizEstimateError";
@@ -294,11 +296,21 @@ function createEstimateAnswer(question) {
   submit.type = "submit";
   form.noValidate = true;
 
-  // Hilft beim Zählen der Nullen.
+  // Nur Ziffern, mit Tausenderpunkten. Der Cursor bleibt hinter seiner Ziffer.
   input.addEventListener("input", () => {
-    const value = parseAmount(input.value);
+    const behind = input.value
+      .slice(input.selectionEnd)
+      .replace(/\D/g, "").length;
 
-    preview.textContent = value ? `Gelesen als ${formatEuro(value)}` : "";
+    input.value = formatAmountInput(input.value);
+
+    let position = input.value.length;
+
+    for (let count = 0; count < behind && position > 0; position -= 1) {
+      count += input.value[position - 1] === "." ? 0 : 1;
+    }
+
+    input.setSelectionRange(position, position);
     error.textContent = "";
     input.removeAttribute("aria-invalid");
     input.removeAttribute("aria-describedby");
@@ -306,14 +318,32 @@ function createEstimateAnswer(question) {
   form.addEventListener("submit", (event) => {
     event.preventDefault();
 
-    const guess = parseAmount(input.value);
+    const guess = readAmountInput(input.value);
 
     if (!guess) {
       error.textContent =
-        "Bitte gib einen Betrag ein, zum Beispiel 300.000 oder 0,3 Mio.";
+        "Bitte gib einen Betrag in Euro ein, nur Ziffern.";
       input.setAttribute("aria-invalid", "true");
       input.setAttribute("aria-describedby", error.id);
       input.focus();
+      return;
+    }
+
+    const extreme = findExtreme(guess, amount);
+
+    // Einmal je Frage, danach zählt die Schätzung.
+    if (extreme && !isHinted) {
+      const hint =
+        `(${formatEuro(guess)} ist viel zu ` +
+        `${extreme === "too-high" ? "hoch" : "niedrig"}, versuche es noch einmal)`;
+
+      isHinted = true;
+      document
+        .querySelector("#quiz h2")
+        .append(" ", createElement("span", "quiz-extreme", hint));
+      setQuizStatus(hint);
+      input.focus();
+      input.select();
       return;
     }
 
@@ -327,6 +357,7 @@ function createEstimateAnswer(question) {
           : `${formatNumber(Math.max(change * 100, 1))}\u00a0% ` +
             `${guess > amount ? "zu hoch" : "zu niedrig"}.`;
 
+    document.querySelector(".quiz-extreme")?.remove();
     form.remove();
     finishQuestion(
       points,

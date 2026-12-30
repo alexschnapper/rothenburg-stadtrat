@@ -11,7 +11,7 @@ const quiz = runInNewContext(
   `${["budget-common", "project-sites", "quiz-questions"]
     .map((name) => read(`assets/js/${name}.js`))
     .join("\n")}
-  ({ groupProjects, createEstimates, createRound, scoreTimeline, scoreEstimate, parseAmount });`,
+  ({ groupProjects, createEstimates, createRound, scoreTimeline, scoreEstimate, findExtreme, formatAmountInput, readAmountInput });`,
   {}
 );
 const { sites, years } = quiz.groupProjects(
@@ -71,25 +71,28 @@ test("die Schätzung zählt nach Abweichung", () => {
   }
 });
 
-test("liest übliche Schreibweisen für Beträge", () => {
-  for (const [text, amount] of [
-    ["300000", 300000],
-    ["300.000", 300000],
-    ["300 000 €", 300000],
-    ["1.234.567,89 Euro", 1234568],
-    ["0,3 Mio.", 300000],
-    ["0.3 Mio", 300000],
-    ["2 Millionen", 2000000],
-    ["300 Tsd.", 300000],
-    ["", null],
-    ["0", null],
-    ["-5", null],
-    ["viel", null],
-    ["3.5", null],
-    ["1.00.000", null]
+test("das Eingabefeld behält nur Ziffern", () => {
+  for (const [text, shown, amount] of [
+    ["300000", "300.000", 300000],
+    ["300.0001", "3.000.001", 3000001],
+    ["300 000 €", "300.000", 300000],
+    ["1.234.567,89 Euro", "1.234.567", 1234567],
+    ["12abc-+*3", "123", 123],
+    ["007", "7", 7],
+    ["12345678901", "123.456.789", 123456789],
+    ["viel", "", 0],
+    ["", "", 0]
   ]) {
-    expect(quiz.parseAmount(text), text).toBe(amount);
+    expect(quiz.formatAmountInput(text), text).toBe(shown);
+    expect(quiz.readAmountInput(shown), text).toBe(amount);
   }
+});
+
+test("erkennt nur extreme Abweichungen", () => {
+  expect(quiz.findExtreme(500, 100)).toBe("too-high");
+  expect(quiz.findExtreme(499, 100)).toBeNull();
+  expect(quiz.findExtreme(21, 100)).toBeNull();
+  expect(quiz.findExtreme(20, 100)).toBe("too-low");
 });
 
 // Schlägt der Test fehl, braucht das Bild zum Teilen auch einen neuen QR-Code.

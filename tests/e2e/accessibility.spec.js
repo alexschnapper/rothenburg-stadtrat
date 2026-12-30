@@ -90,6 +90,10 @@ test.describe("Automatische Prüfung auf Barrieren", () => {
       } else {
         await page.getByLabel("Deine Schätzung in Euro").fill("300000");
         await page.keyboard.press("Enter");
+        // Bei einem Hinweis zählt erst der zweite Versuch.
+        if (await page.locator(".quiz-extreme").count()) {
+          await page.keyboard.press("Enter");
+        }
       }
 
       if (round <= 2) {
