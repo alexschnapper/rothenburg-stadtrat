@@ -159,7 +159,7 @@ test.describe("Quiz", () => {
     await page.getByRole("button", { name: "Text kopieren" }).click();
     await expect(page.locator(".quiz-share-status")).toHaveText("Text kopiert.");
     const text = await page.locator(".quiz-share-text").textContent();
-    expect(text).toMatch(/^Ich habe \d+ von 18 Punkten .+ https:\/\/\S+\/quiz\.html$/);
+    expect(text).toMatch(/^Ich habe \d+ von 18 Punkten .+ https:\/\/quiz\.rothenburg\.digital\/$/);
     expect(await page.evaluate(() => window.copied)).toEqual([text]);
 
     const download = page.waitForEvent("download");

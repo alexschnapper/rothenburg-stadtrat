@@ -1,7 +1,6 @@
 import { readFileSync } from "node:fs";
 import { runInNewContext } from "node:vm";
 import { expect, test } from "vitest";
-import { SITE_URL } from "../../scripts/site-layout.mjs";
 
 const read = (path) => readFileSync(path, "utf8");
 const json = (name) => JSON.parse(read(`data/${name}.json`));
@@ -106,8 +105,8 @@ test("das Bild zum Teilen nennt die aktuelle Adresse", () => {
     {}
   );
 
-  expect(QUIZ_URL).toBe(`${SITE_URL}quiz.html`);
+  expect(QUIZ_URL).toBe("https://quiz.rothenburg.digital/");
   expect(read("assets/images/icon-quiz.svg")).toContain(`d="${QUIZ_ICON}"`);
-  expect(QUIZ_CODE).toHaveLength(33);
-  expect(QUIZ_CODE.every((row) => /^[01]{33}$/.test(row))).toBe(true);
+  expect(QUIZ_CODE).toHaveLength(29);
+  expect(QUIZ_CODE.every((row) => /^[01]{29}$/.test(row))).toBe(true);
 });
