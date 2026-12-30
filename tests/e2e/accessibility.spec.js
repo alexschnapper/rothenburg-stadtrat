@@ -61,6 +61,7 @@ test.describe("Automatische Prüfung auf Barrieren", () => {
 
   test("Haushaltsseite mit geöffneter Tabelle", async ({ page }) => {
     await page.goto("/haushalt.html");
+    await expect(page.locator("#budgetContent")).toBeVisible();
     await page.locator(".budget-values > summary").first().click();
     await expect(page.locator(".budget-table").first()).toBeVisible();
     await expectNoViolations(page);
