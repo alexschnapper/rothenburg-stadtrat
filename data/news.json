@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-12-30",
+    "area": "website",
+    "title": "Quiz zu Stadtrat und Haushalt",
+    "text": "Ordne echte Tagesordnungspunkte nach Datum oder schätze Beträge aus dem Haushalt. Jede Auflösung führt zur Quelle, dein Ergebnis kannst du als Bild teilen.",
+    "href": "quiz.html"
+  },
+  {
+    "date": "2026-12-30",
     "area": "budget",
     "title": "Karte der Vorhaben zum Entdecken",
     "text": "Spiele die Jahre bis 2030 ab, filtere nach Bereichen und sieh dir zu jedem Ort Ausgaben und passende Tagesordnungen an.",

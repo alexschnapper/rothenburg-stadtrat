@@ -23,7 +23,8 @@ feste Schriftgrößen in `rem`.
   vorkommen. Ihre Schriftgrößen in `px` beziehen sich auf die Zeichnung und
   nicht auf den Bildschirm.
 - **Symbole:** `assets/images/icon-*.svg` stammen aus dem Vorschaubild
-  (`docs/share-card.html`). Sie sind Schmuck neben dem Text und haben ein leeres
+  (`docs/share-card.html`), nur `icon-quiz.svg` ist später im selben Stil mit
+  Claude Opus 5.6 erzeugt und frei nach CC0. Sie sind Schmuck neben dem Text und haben ein leeres
   `alt`. `favicon.svg` ist eine vereinfachte, gefüllte Fassung, damit sie im
   Browser-Tab erkennbar bleibt; bei Änderungen auch die beiden PNG erneuern.
 - **Diagramme:** Linien, Balken und Ringe haben eigene Farben, Balken kleine

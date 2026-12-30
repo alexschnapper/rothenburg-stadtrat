@@ -38,7 +38,8 @@ export const PAGES = [
   ...SECTIONS.map(([page]) => page),
   "barrierefreiheit.html",
   "neuigkeiten.html",
-  "vorhabenkarte.html"
+  "vorhabenkarte.html",
+  "quiz.html"
 ];
 
 /*

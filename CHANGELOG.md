@@ -9,6 +9,7 @@ Die Versionsnummern folgen [Semantic Versioning](https://semver.org/lang/de/).
 
 ### Added
 
+- Quiz auf einer eigenen Seite: Tagesordnungspunkte nach Datum ordnen und Beträge aus dem Haushalt schätzen, mit Punkten, Links zu den Quellen und einem Bild samt QR-Code oder kurzem Text zum Teilen
 - Karte der Vorhaben: eine gemeinsame Karte mit Zoom statt zweier Ausschnitte, Piktogramme je Bereich und für einzelne Orte (CC0), Legende, Orte als Balken, Ring oder Liste mit wählbarer Sortierung, Kreise in der Größe der Ausgaben, einzelne Jahre zum Abspielen, Filter nach Bereich und Rundgang durch alle Orte
 - Karte der Vorhaben: Verlauf von 2025 bis 2030 je Ort, passende Tagesordnungspunkte auf dieser Website und ein Ring mit allen Bereichen; `#ort=<Ort>` öffnet einen Ort direkt
 - Haushalt: „Entwicklung über die Jahre“, „Schulden und Rücklage“ und die Gewerbesteuer lassen sich mit „Alle Jahre ab 2011“ erweitern; Lücken bleiben als „noch nicht eingepflegt“ sichtbar

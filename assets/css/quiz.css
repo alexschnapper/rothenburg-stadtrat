@@ -1,0 +1,358 @@
+/* Quiz: Auswahl, Fragen, Auflösung und Ergebnis */
+
+.quiz {
+  scroll-margin-top: 16px;
+}
+
+.quiz h2 {
+  margin: 0 0 12px;
+}
+
+.quiz h2 small,
+.quiz-solution small {
+  display: block;
+  font-size: var(--text-md);
+  font-weight: 400;
+  color: var(--text-soft);
+}
+
+.budget-page .quiz-hint {
+  margin: 0 0 12px;
+  color: var(--text-soft);
+}
+
+.quiz-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+/* Auswahl des Spiels */
+
+.quiz-modes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr));
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.quiz-modes .archive-chip {
+  width: 100%;
+  height: 100%;
+  padding: 16px;
+  text-align: left;
+}
+
+.quiz-modes strong {
+  display: block;
+  font-size: var(--text-lg);
+}
+
+.quiz-timing {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  min-height: 44px;
+  margin-bottom: 8px;
+}
+
+.quiz-timing input {
+  flex: none;
+  width: 22px;
+  height: 22px;
+  margin: 0;
+  accent-color: var(--wood);
+}
+
+/* Countdown: Text und Balken zeigen dasselbe */
+
+.quiz-countdown {
+  margin-bottom: 14px;
+  font-variant-numeric: tabular-nums;
+  color: var(--text-soft);
+}
+
+.quiz-countdown.is-ending {
+  font-weight: 750;
+  color: var(--ink);
+}
+
+.quiz-countdown-track,
+.quiz-countdown-bar {
+  display: block;
+  height: 10px;
+  border-radius: var(--radius-pill);
+}
+
+.quiz-countdown-track {
+  margin-top: 6px;
+  overflow: hidden;
+  background: var(--surface-wood);
+}
+
+/* Schiebt sich nach links hinaus, so bleibt das Ende immer rund. */
+.quiz-countdown-bar {
+  background: var(--wood);
+  transform: translateX(calc((var(--rest, 1) - 1) * 100%));
+}
+
+.quiz-countdown.is-ending .quiz-countdown-bar {
+  background: var(--ink);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .quiz-countdown-bar {
+    transition: background-color 1.2s ease;
+    animation: quiz-countdown linear both;
+  }
+}
+
+@keyframes quiz-countdown {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-100%);
+  }
+}
+
+/* Zeitstrahl */
+
+.quiz-order {
+  margin: 0 0 16px;
+  padding: 0;
+  list-style: none;
+  counter-reset: place;
+}
+
+.quiz-order li {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  padding: 10px 12px;
+  margin-bottom: 8px;
+  background: var(--surface-soft);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  counter-increment: place;
+}
+
+.quiz-order li::before {
+  flex: none;
+  width: 1.4em;
+  font-weight: 750;
+  content: counter(place) ".";
+}
+
+.quiz-order-title {
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
+  hyphens: auto;
+}
+
+.quiz-move {
+  flex: none;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  font-weight: 750;
+}
+
+.quiz-move::before {
+  content: "↑" / "";
+}
+
+.quiz-move.is-down::before {
+  content: "↓" / "";
+}
+
+.quiz-move[aria-disabled="true"] {
+  color: var(--control-line);
+  cursor: default;
+  border-style: dashed;
+}
+
+/* Schätzrunde */
+
+.quiz-choices {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 180px), 1fr));
+  gap: 10px;
+}
+
+.quiz-choices .archive-chip {
+  min-height: 60px;
+  font-size: var(--text-lg);
+  font-weight: 750;
+}
+
+.quiz-bars {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.quiz-bars li {
+  margin-bottom: 12px;
+}
+
+.quiz-bar {
+  display: block;
+  box-sizing: border-box;
+  min-width: 3px;
+  height: 18px;
+  margin-top: 4px;
+  background: var(--wood);
+  border: 2px solid var(--wood);
+  border-radius: 0 4px 4px 0;
+}
+
+.quiz-bar.is-guess {
+  background: var(--surface);
+  border-style: dashed;
+}
+
+/* Beim Antippen bliebe sonst eine Antwort wie vorausgewählt hervorgehoben. */
+@media (hover: none) {
+  .quiz-choices .archive-chip:hover {
+    background: var(--surface);
+  }
+}
+
+/* Auflösung */
+
+.budget-page .quiz-verdict {
+  margin: 0 0 14px;
+  font-size: var(--text-lg);
+  font-weight: 750;
+}
+
+.budget-page .quiz-comfort {
+  margin: -8px 0 14px;
+}
+
+.quiz-solution {
+  margin: 0;
+  padding-left: 1.6em;
+}
+
+.quiz-solution li {
+  margin-bottom: 12px;
+}
+
+/* Bild zum Teilen */
+
+.quiz-share {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px 32px;
+  padding-top: 20px;
+  margin-top: 24px;
+  border-top: 1px solid var(--line);
+}
+
+.quiz-share > div {
+  flex: 1 1 260px;
+}
+
+.quiz-share h3 {
+  margin: 0 0 8px;
+}
+
+.budget-page .quiz-share-text {
+  padding: 12px 14px;
+  overflow-wrap: anywhere;
+  background: var(--surface-soft);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+}
+
+.quiz-share-image {
+  width: min(100%, 300px);
+  height: auto;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+}
+
+/* Ausruf bei voller Punktzahl, liegt kurz über der Seite */
+
+.budget-page .quiz-cheer {
+  position: fixed;
+  top: 18%;
+  left: 50%;
+  z-index: 10;
+  width: max-content;
+  max-width: calc(100% - 32px);
+  padding: 16px 28px;
+  margin: 0;
+  font-size: var(--text-2xl);
+  font-weight: 800;
+  color: var(--ink);
+  text-align: center;
+  pointer-events: none;
+  visibility: hidden;
+  background: var(--highlight);
+  border: 2px solid var(--ink);
+  border-radius: var(--radius-lg);
+  opacity: 0;
+  transform: translateX(-50%);
+}
+
+.budget-page .quiz-cheer.is-visible {
+  visibility: visible;
+  opacity: 1;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .budget-page .quiz-cheer.is-visible {
+    animation: quiz-cheer 2.6s ease-out both;
+  }
+}
+
+@keyframes quiz-cheer {
+  0% {
+    opacity: 0;
+    transform: translate(-50%, 12px);
+  }
+
+  12%,
+  80% {
+    opacity: 1;
+    transform: translate(-50%, 0);
+  }
+
+  100% {
+    opacity: 0;
+    transform: translate(-50%, 0);
+  }
+}
+
+/* Pfeile übereinander, damit die Titel Platz haben */
+@media (max-width: 600px) {
+  .quiz-order li {
+    display: grid;
+    grid-template-columns: 1.4em minmax(0, 1fr) 44px;
+    gap: 4px 8px;
+  }
+
+  .quiz-order li::before,
+  .quiz-order-title {
+    grid-row: span 2;
+  }
+
+  .quiz-move {
+    grid-column: 3;
+  }
+}
+
+@media (forced-colors: active) {
+  .quiz-bar,
+  .quiz-countdown-bar {
+    forced-color-adjust: none;
+  }
+}

@@ -77,6 +77,33 @@ test.describe("Automatische Prüfung auf Barrieren", () => {
     await expectNoViolations(page);
   });
 
+  test("Quiz: Auswahl, Frage, Auflösung und Ergebnis", async ({ page }) => {
+    await page.goto("/quiz.html");
+    await expect(page.locator("#quizContent")).toBeVisible();
+    await expectNoViolations(page);
+    await page.getByRole("button", { name: /^Gemischt/ }).click();
+    await expectNoViolations(page);
+
+    for (let round = 1; round <= 6; round += 1) {
+      if (round % 2 === 1) {
+        await page.getByRole("button", { name: "Reihenfolge prüfen" }).click();
+      } else {
+        await page.locator(".quiz-choices button").first().click();
+      }
+
+      if (round <= 2) {
+        await expect(page.locator("#quizCheer")).toBeHidden({ timeout: 6000 });
+        await expectNoViolations(page);
+      }
+
+      await page
+        .getByRole("button", { name: /Nächste Frage|Ergebnis ansehen/ })
+        .click();
+    }
+
+    await expectNoViolations(page);
+  });
+
   test("Haushalt 2018 mit Eckwerten", async ({ page }) => {
     await page.goto("/haushalt/2018.html");
     await expectNoViolations(page);

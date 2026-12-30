@@ -24,6 +24,19 @@ describe("Datenprüfung", () => {
       "Punkt 1 ist mehrfach vorhanden"
     ],
     [
+      "geänderte Titel im Zeitstrahl des Quiz",
+      (data) => { data.quizTimeline[0].title += " 2011"; },
+      "gibt es mit diesem Titel nicht"
+    ],
+    [
+      "Titel im Zeitstrahl, die in mehreren Jahren vorkommen",
+      (data) => {
+        const { title } = data.quizTimeline[0];
+        data.agendas["2026-11-26"].items[1].title = title;
+      },
+      "stand in mehreren Jahren auf der Tagesordnung"
+    ],
+    [
       "Neuigkeiten in falscher Reihenfolge",
       (data) => data.news.reverse(),
       "steht nicht nach Datum sortiert"
