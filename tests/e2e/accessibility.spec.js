@@ -83,6 +83,12 @@ test.describe("Automatische Prüfung auf Barrieren", () => {
     });
   }
 
+  test("Neuigkeiten", async ({ page }) => {
+    await page.goto("/neuigkeiten.html");
+    await expect(page.locator(".news-list").first()).toBeVisible();
+    await expectNoViolations(page);
+  });
+
   test("Übersicht", async ({ page }) => {
     await page.goto("/");
     await expect(page.locator("#overviewSeatmap")).toBeVisible();

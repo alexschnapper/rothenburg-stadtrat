@@ -1,4 +1,4 @@
-import { readdirSync, readFileSync } from "node:fs";
+import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { expect, test } from "vitest";
 import {
   createHeader,
@@ -67,4 +67,14 @@ test("das Vorschaubild hat die angegebene Größe", () => {
   expect(image.readUInt32BE(16)).toBe(1200);
   expect(image.readUInt32BE(20)).toBe(630);
   expect(image.length).toBeLessThan(600_000);
+});
+
+test.each([...PAGES, ...budgetPages])("%s nennt vorhandene Symbole", (page) => {
+  const icons = [...read(page).matchAll(/<link rel="(?:icon|apple-touch-icon)"[^>]*href="([^"]+)"/g)];
+
+  expect(icons).toHaveLength(3);
+
+  for (const [, href] of icons) {
+    expect(existsSync(new URL(href, new URL(page, `file://${process.cwd()}/`)))).toBe(true);
+  }
 });

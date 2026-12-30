@@ -151,6 +151,7 @@
     "buildLabel": "Build",
     "buildDateLabel": "Stand",
     "localBuildHint": "Lokale Entwicklung",
+    "newsLink": "Neuigkeiten",
     "accessibilityLink": "Barrierefreiheit",
     "repositoryLink": "Projekt auf GitHub"
   },

@@ -9,6 +9,9 @@ Die Versionsnummern folgen [Semantic Versioning](https://semver.org/lang/de/).
 
 ### Added
 
+- Seite „Neuigkeiten“: was bei Sitzungen, Haushalt, Sitzplan und Website dazugekommen ist, nach Tagen sortiert; die neuesten drei Einträge stehen oben auf der Übersicht
+- Symbole für Sitzplan, Sitzungen und Haushalt auf der Übersicht und neben den Seitentiteln, dazu ein Symbol im Browser-Tab
+- Neuigkeiten lassen sich als RSS-Feed abonnieren
 - Haushalt: Pläne 2011 bis 2018 und Ergebnisse 2011 bis 2017 aus den Sitzungsunterlagen, dazu Kredite, Schulden, Hebesatz der Gewerbesteuer und Links zu den Beschlüssen; das Ergebnis 2018 steht als „noch nicht eingepflegt“
 - Sicherheit: Der Browser lädt nur noch Inhalte dieser Website (Content Security Policy)
 - Haushalt: Kacheln für die früheren Jahre 2011 bis 2020 mit den vorhandenen Eckwerten und Hinweis, was noch fehlt
@@ -53,6 +56,7 @@ Die Versionsnummern folgen [Semantic Versioning](https://semver.org/lang/de/).
 
 ### Fixed
 
+- Links zu „Vergangene Sitzungen“ springen auch beim ersten Laden an die richtige Stelle
 - Tagesordnung vom 30.07.2015 endet nicht mehr bei Punkt 15.9: Die Punkte 15.10 bis 19 sind ergänzt
 - Import liest Punktnummern ab „11.10“, Sitzungen mit Ortsbesichtigung und Vorlagen, die als Ergänzung beiliegen
 - Haushalt: Links zu einem Abschnitt, zum Beispiel zu den Begriffen, springen auch beim ersten Laden an die richtige Stelle

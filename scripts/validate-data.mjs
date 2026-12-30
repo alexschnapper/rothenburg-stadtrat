@@ -1,4 +1,4 @@
-import { readdirSync, readFileSync } from "node:fs";
+import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { pathToFileURL } from "node:url";
 import { COMMITTEE_IDS, meetingId } from "./committees.mjs";
 import { MAX_TAGS, TAG_IDS, needsTags } from "./tags.mjs";
@@ -68,7 +68,8 @@ const fileNames = {
   budgetHistory: "budget-history.json",
   investments: "investments.json",
   facilities: "facilities.json",
-  projectPlaces: "project-places.json"
+  projectPlaces: "project-places.json",
+  news: "news.json"
 };
 
 const placeholderNames = ["test", "name ergänzen"];
@@ -700,6 +701,38 @@ function validateProjectPlaces({ places, projects }, { documents }) {
   return errors;
 }
 
+const NEWS_AREAS = ["sessions", "budget", "seatmap", "website"];
+
+// Neuigkeiten: das Neueste zuerst, jeder Link führt zu einer Seite hier.
+function validateNews(news, agendas) {
+  const errors = [];
+
+  news.forEach(({ date, area, title, text, href }, index) => {
+    const check = (valid, message) => {
+      if (!valid) {
+        errors.push(`news.json: "${title}": ${message}`);
+      }
+    };
+    const [, page, meeting, target] =
+      /^([\w/-]+\.html)(?:\?sitzung=([\w-]+))?(?:#([\w-]+))?$/.exec(href ?? "") ?? [];
+    const file = page && new URL(`../${page}`, import.meta.url);
+
+    check(isDate(date), "Datum ist ungültig");
+    check(index === 0 || date <= news[index - 1].date, "steht nicht nach Datum sortiert");
+    check(NEWS_AREAS.includes(area), `unbekannter Bereich "${area}"`);
+    check(isText(title) && isText(text), "Titel oder Text fehlt");
+    check(file && existsSync(file), `Seite "${href}" gibt es nicht`);
+    check(!meeting || agendas[meeting], `Sitzung ${meeting} gibt es nicht`);
+    check(
+      !target || (file && existsSync(file) &&
+        readFileSync(file, "utf8").includes(`id="${target}"`)),
+      `Abschnitt "${target}" gibt es nicht`
+    );
+  });
+
+  return errors;
+}
+
 /**
  * Prüft die von der Anwendung geladenen Daten.
  * Fehler machen die Daten ungültig, Warnungen nennen offene Angaben.
@@ -716,7 +749,8 @@ export function validateData(data) {
     ...validateBudget(data.budget),
     ...validateInvestments(data.investments, data.budget),
     ...validateFacilities(data.facilities, data.budget),
-    ...validateProjectPlaces(data.projectPlaces, data.investments)
+    ...validateProjectPlaces(data.projectPlaces, data.investments),
+    ...validateNews(data.news, data.agendas)
   ];
   const warnings = [];
 

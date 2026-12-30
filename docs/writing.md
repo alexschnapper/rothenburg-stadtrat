@@ -54,6 +54,6 @@ Fachwörter aus dem Haushalt werden auf der Seite `haushalt.html` erklärt.
 ## Wo die Texte stehen
 
 Sitzplan und Sitzungen: `data/ui-texts.json`, mit gleichlautendem Ersatz im
-HTML. Startseite, Haushalt und Karte: im HTML, in den Skripten und in
+HTML. Neuigkeiten: `data/news.json`. Startseite, Haushalt und Karte: im HTML, in den Skripten und in
 `scripts/generate-budget-pages.mjs`. Kopf und Fußzeile: `site` und `footer` in
 `data/ui-texts.json`.

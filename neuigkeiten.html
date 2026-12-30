@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta
+    http-equiv="Content-Security-Policy"
+    content="default-src 'none'; script-src 'self'; style-src 'self'; style-src-attr 'unsafe-inline'; img-src 'self'; connect-src 'self'; form-action 'self'; base-uri 'none'"
+  >
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1"
+  >
+
+  <meta
+    name="description"
+    content="Was auf dieser Website zum Stadtrat Rothenburg ob der Tauber neu ist: Sitzungen, Haushalt und neue Funktionen nach Datum"
+  >
+
+  <title>Neuigkeiten – Stadtrat Rothenburg</title>
+
+  <!-- Vorschau: erzeugt von scripts/site-layout.mjs -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="de_DE">
+  <meta property="og:site_name" content="Stadtrat Rothenburg ob der Tauber">
+  <meta property="og:title" content="Neuigkeiten – Stadtrat Rothenburg">
+  <meta property="og:description" content="Was auf dieser Website zum Stadtrat Rothenburg ob der Tauber neu ist: Sitzungen, Haushalt und neue Funktionen nach Datum">
+  <meta property="og:url" content="https://alexschnapper.github.io/rothenburg-stadtrat/neuigkeiten.html">
+  <meta property="og:image" content="https://alexschnapper.github.io/rothenburg-stadtrat/assets/images/share-card-1.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Stadtrat Rothenburg ob der Tauber: Sitzplan, Sitzungen, Haushalt. Freiwilliges Projekt, kein offizielles Angebot der Stadt.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-32.png">
+  <link rel="apple-touch-icon" href="assets/images/favicon-180.png">
+  <!-- Ende Vorschau -->
+
+  <link
+    rel="alternate"
+    type="application/rss+xml"
+    title="Neuigkeiten – Stadtrat Rothenburg"
+    href="neuigkeiten.xml"
+  >
+
+  <link
+    rel="stylesheet"
+    href="assets/css/tokens.css"
+  >
+  <link
+    rel="stylesheet"
+    href="assets/css/seatmap.css"
+  >
+</head>
+
+<body>
+  <!-- Kopf: erzeugt von scripts/site-layout.mjs -->
+  <a class="skip-link" href="#inhalt">Zum Inhalt springen</a>
+
+  <header class="site-header">
+    <nav aria-label="Hauptnavigation">
+      <ul role="list">
+        <li><a href="index.html">Übersicht</a></li>
+        <li><a href="sitzplan.html">Sitzplan</a></li>
+        <li><a href="sitzungen.html">Sitzungen</a></li>
+        <li><a href="haushalt.html">Haushalt</a></li>
+      </ul>
+    </nav>
+  </header>
+  <!-- Ende Kopf -->
+
+  <main id="inhalt" class="page-shell text-page" tabindex="-1">
+    <h1>Neuigkeiten</h1>
+
+    <p class="lead">
+      Was auf dieser Website dazugekommen ist, das Neueste zuerst. Das Datum
+      nennt den Tag, an dem etwas hier eingepflegt wurde, nicht den Tag der
+      Sitzung oder des Beschlusses.
+    </p>
+
+    <p>
+      Du kannst die Neuigkeiten abonnieren: Kopiere die Adresse vom
+      <a href="neuigkeiten.xml">RSS-Feed</a> in einen Feedreader. Er meldet
+      sich, wenn etwas dazukommt. Eine Anmeldung ist nicht nötig.
+    </p>
+
+    <!-- Die Einträge aus data/news.json zeigt assets/js/news.js -->
+    <div id="newsList"></div>
+
+    <noscript>
+      <p>Für die Neuigkeiten wird JavaScript benötigt.</p>
+    </noscript>
+
+    <p id="newsError" role="alert" hidden>
+      Die Neuigkeiten sind gerade nicht verfügbar. Bitte lade die Seite neu
+      oder versuche es später noch einmal.
+    </p>
+
+    <p>
+      Alle technischen Änderungen stehen im
+      <a
+        href="https://github.com/alexschnapper/rothenburg-stadtrat/blob/main/CHANGELOG.md"
+        target="_blank"
+        rel="noopener noreferrer"
+      >Changelog auf GitHub</a>.
+    </p>
+  </main>
+
+  <!-- Fußzeile: erzeugt von scripts/site-layout.mjs -->
+  <footer class="site-footer">
+    <div class="footer-notice">
+      <p>Freiwilliges Civic-Tech-Projekt – kein offizielles Angebot der Stadt Rothenburg ob der Tauber.</p>
+      <p>Grundlage sind öffentlich zugängliche Unterlagen (u. a. PDFs), die heruntergeladen, eingelesen und für die Ansicht aufbereitet werden. Je nach Stand und Format einzelner Dokumente kann es Lücken oder Abweichungen geben; maßgeblich sind immer die Originale der Stadt. Alle Angaben ohne Gewähr.</p>
+      <p class="build-information">
+        <span>Version</span>
+        <span id="appVersion">v0.6.0</span>
+
+        <span id="buildDetails" hidden>
+          <span aria-hidden="true">·</span>
+          <span>Build</span>
+          <span id="appBuildNumber"></span>
+          <span aria-hidden="true">·</span>
+          <span>Stand</span>
+          <span id="appBuildDate"></span>
+        </span>
+
+        <span id="localBuildHint">
+          <span aria-hidden="true">·</span>
+          <span>Lokale Entwicklung</span>
+        </span>
+      </p>
+    </div>
+
+    <div class="footer-links">
+      <a href="neuigkeiten.html" aria-current="page">Neuigkeiten</a>
+      <a href="barrierefreiheit.html">Barrierefreiheit</a>
+      <a href="https://github.com/alexschnapper/rothenburg-stadtrat" target="_blank" rel="noopener noreferrer">Projekt auf GitHub</a>
+    </div>
+  </footer>
+  <!-- Ende Fußzeile -->
+
+  <script
+    src="assets/js/site.js"
+    defer
+  ></script>
+  <script
+    src="assets/js/news.js"
+    defer
+  ></script>
+</body>
+</html>

@@ -13,7 +13,7 @@ async function openYear(page, year) {
 test.describe("Haushaltsseite", () => {
   test("ist von der Übersicht aus erreichbar", async ({ page }) => {
     await page.goto("/");
-    await page.getByRole("main").getByRole("link", { name: "Haushalt" }).click();
+    await page.getByRole("main").getByRole("link", { name: "Haushalt", exact: true }).click();
 
     await expect(page.locator("h1")).toHaveText("Haushalt der Stadt Rothenburg ob der Tauber");
     await expect(page.locator("#budgetContent")).toBeVisible();

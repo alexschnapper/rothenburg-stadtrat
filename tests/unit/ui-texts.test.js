@@ -240,6 +240,7 @@ describe("UI-Texte", () => {
       "footer.buildLabel",
       "footer.buildDateLabel",
       "footer.localBuildHint",
+      "footer.newsLink",
       "footer.accessibilityLink",
       "footer.repositoryLink",
 

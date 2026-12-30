@@ -37,6 +37,7 @@ const SECTIONS = [
 export const PAGES = [
   ...SECTIONS.map(([page]) => page),
   "barrierefreiheit.html",
+  "neuigkeiten.html",
   "vorhabenkarte.html"
 ];
 
@@ -75,10 +76,11 @@ function insertHeadStart(html) {
 }
 
 /*
- * Angaben für die Vorschau in Messengern und sozialen Netzwerken. Titel und
+ * Vorschau in Messengern und sozialen Netzwerken und Symbol der Seite. Titel und
  * Beschreibung sind die der Seite, bereits als HTML geschrieben.
  */
 export function createShareTags({ title, description, path }) {
+  const prefix = "../".repeat(path.split("/").length - 1);
   const properties = [
     ["og:type", "website"],
     ["og:locale", "de_DE"],
@@ -97,7 +99,11 @@ export function createShareTags({ title, description, path }) {
 
   return [
     ...properties,
-    '  <meta name="twitter:card" content="summary_large_image">'
+    '  <meta name="twitter:card" content="summary_large_image">',
+    // Symbol im Browser-Tab, das PNG für Startbildschirme
+    `  <link rel="icon" type="image/svg+xml" href="${prefix}assets/images/favicon.svg">`,
+    `  <link rel="icon" type="image/png" sizes="32x32" href="${prefix}assets/images/favicon-32.png">`,
+    `  <link rel="apple-touch-icon" href="${prefix}assets/images/favicon-180.png">`
   ].join("\n");
 }
 
@@ -149,8 +155,7 @@ ${links}
 }
 
 export function createFooter({ page = null, prefix = "" }) {
-  const current =
-    page === "barrierefreiheit.html" ? ' aria-current="page"' : "";
+  const current = (link) => (page === link ? ' aria-current="page"' : "");
 
   return `  <footer class="site-footer">
     <div class="footer-notice">
@@ -177,7 +182,8 @@ export function createFooter({ page = null, prefix = "" }) {
     </div>
 
     <div class="footer-links">
-      <a href="${prefix}barrierefreiheit.html"${current}>${footer.accessibilityLink}</a>
+      <a href="${prefix}neuigkeiten.html"${current("neuigkeiten.html")}>${footer.newsLink}</a>
+      <a href="${prefix}barrierefreiheit.html"${current("barrierefreiheit.html")}>${footer.accessibilityLink}</a>
       <a href="${REPOSITORY_URL}" target="_blank" rel="noopener noreferrer">${footer.repositoryLink}</a>
     </div>
   </footer>`;

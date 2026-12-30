@@ -7,7 +7,9 @@ test.each(["index.html", "sitzplan.html", "haushalt.html", "haushalt/2025.html"]
   (page) => {
     const html = readFileSync(page, "utf8");
     const result = versionAssets(html, "42");
-    const assets = result.match(/(?:href|src)="[^"]*assets\/[^"]*"/g);
+    const assets = result.match(
+      /(?:href|src)="[^"]*assets\/[^"]*\.(?:css|js)[^"]*"/g
+    );
 
     expect(assets.length).toBeGreaterThan(1);
     expect(assets.every((asset) => asset.endsWith('?v=42"'))).toBe(true);

@@ -1531,6 +1531,74 @@ dl div[hidden] {
   padding-right: 12px;
 }
 
+/* Symbole der Bereiche, wie im Vorschaubild */
+
+.section-icon {
+  float: left;
+  box-sizing: border-box;
+  width: 44px;
+  height: 44px;
+  margin: 0 12px 0 0;
+  padding: 6px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+}
+
+/* Titel und Dachzeile stehen mittig neben dem Symbol. */
+.section-icon + h2,
+.section-icon + .eyebrow {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  margin-bottom: 10px;
+}
+
+/* Neuigkeiten: neueste auf der Übersicht, alle auf eigener Seite */
+
+.overview-news {
+  display: grid;
+  gap: 8px;
+  margin: 10px 0 4px;
+  padding: 0;
+  list-style: none;
+}
+
+.overview-news a {
+  display: block;
+  font-weight: 750;
+  line-height: 1.4;
+  color: var(--link);
+  text-underline-offset: 0.2em;
+}
+
+.news-area {
+  margin: 0;
+  font-size: var(--text-sm);
+  color: var(--text-soft);
+}
+
+.news-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.text-page .news-list li {
+  margin: 0;
+  padding: 14px 0;
+  border-top: 1px solid var(--line);
+}
+
+.news-list h3,
+.news-list p {
+  margin: 0;
+}
+
+.news-list h3 {
+  font-size: var(--text-lg);
+}
+
 .overview-factions {
   display: flex;
   flex-wrap: wrap;

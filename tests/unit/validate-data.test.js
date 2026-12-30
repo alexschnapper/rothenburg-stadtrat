@@ -24,6 +24,21 @@ describe("Datenprüfung", () => {
       "Punkt 1 ist mehrfach vorhanden"
     ],
     [
+      "Neuigkeiten in falscher Reihenfolge",
+      (data) => data.news.reverse(),
+      "steht nicht nach Datum sortiert"
+    ],
+    [
+      "Neuigkeiten mit unbekanntem Abschnitt",
+      (data) => { data.news[0].href = "haushalt.html#fehlt"; },
+      'Abschnitt "fehlt" gibt es nicht'
+    ],
+    [
+      "Neuigkeiten mit fremder Adresse",
+      (data) => { data.news[0].href = "https://example.org/"; },
+      'Seite "https://example.org/" gibt es nicht'
+    ],
+    [
       "unvollständige Vorlagen",
       (data) => delete data.agendas["2026-11-26"].items[1].proposal.decision,
       "Vorlage ist unvollständig"
