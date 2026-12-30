@@ -59,3 +59,38 @@ test("die Summen entsprechen den Gesamthaushalten der Jahresrechnungen", () => {
     [47365174, 45344720]
   ]);
 });
+
+test("Schulden und Rücklage fehlen nur 2018", () => {
+  expect(
+    years
+      .filter(({ debt, reserves }) => debt === null || reserves === null)
+      .map(({ year }) => year)
+  ).toEqual([2018]);
+});
+
+// Kreisumlage und Schlüsselzuweisung sind nur teilweise belegt und fehlen dann.
+test("jede Kennzahl nennt Plan, Sitzung und Seite", () => {
+  for (const { year, figures } of years) {
+    expect(Object.keys(figures)).toEqual([
+      "tradeTax",
+      "personnel",
+      "stateGrants",
+      "investments"
+    ]);
+
+    for (const figure of Object.values(figures).filter(Boolean)) {
+      expect(figure.plan).toBeGreaterThanOrEqual(0);
+      expect(figure.meeting > `${year}-01-01`).toBe(true);
+      expect(figure.page).toBeGreaterThan(0);
+    }
+  }
+});
+
+test("Investitionen sind nie höher als der Vermögenshaushalt", () => {
+  for (const { plan, result, figures } of years) {
+    if (figures.investments) {
+      expect(figures.investments.plan).toBeLessThanOrEqual(plan.capital);
+      expect(figures.investments.result).toBeLessThanOrEqual(result.capital);
+    }
+  }
+});

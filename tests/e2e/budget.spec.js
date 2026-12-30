@@ -88,7 +88,7 @@ test.describe("Haushaltsseite", () => {
       "das sind 3,40\u00a0€ am Tag."
     );
     const residents = page.locator("#budgetPerResident");
-    await expect(residents.locator(".chart-bar")).toHaveCount(6);
+    await expect(residents.locator(".chart-bar")).toHaveCount(7);
     await residents.getByText("Werte als Tabelle").click();
     // 2024 war ein Schaltjahr: 1.058 Euro durch 366 Tage
     await expect(
@@ -120,7 +120,7 @@ test.describe("Haushaltsseite", () => {
 
     const section = page.getByRole("region", { name: /^Ältere Haushalte/ });
     await expect(section).toContainText("noch nicht eingepflegt");
-    await expect(section.locator(".chart-block")).toHaveCount(2);
+    await expect(section.locator(".chart-block")).toHaveCount(3);
     await expect(section.locator(".chart-readout").first()).toHaveText(
       "2017: Plan 35,62\u00a0Mio.\u00a0€ · Ergebnis 36,54\u00a0Mio.\u00a0€"
     );
@@ -129,7 +129,7 @@ test.describe("Haushaltsseite", () => {
       "2018: Plan 36,42\u00a0Mio.\u00a0€ · Ergebnis noch nicht eingepflegt"
     );
 
-    await section.locator(".budget-values > summary").nth(1).click();
+    await section.locator(".budget-values > summary").last().click();
     await expect(section.getByRole("row", { name: /^2018/ })).toContainText(
       "fehlt noch"
     );
@@ -144,6 +144,78 @@ test.describe("Haushaltsseite", () => {
       .getByRole("link", { name: "geändert am 22.05.2014" })
       .click();
     await expect(page.locator('[id="top-14"] details')).toHaveAttribute("open", "");
+  });
+
+  test("zeigt auf Wunsch alle Jahre ab 2011 mit sichtbaren Lücken", async ({
+    page
+  }) => {
+    await open(page);
+
+    const figures = page.locator("#budgetFigures");
+    const all = figures.getByRole("button", { name: "Alle Jahre ab 2011" });
+    await expect(
+      figures.getByRole("button", { name: "Ab 2019" })
+    ).toHaveAttribute("aria-pressed", "true");
+    await all.focus();
+    await page.keyboard.press("Enter");
+    await expect(all).toHaveAttribute("aria-pressed", "true");
+    await expect(all).toBeFocused();
+
+    // 17 Jahre mit drei Größen, die Kreisumlage erst ab 2019
+    await expect(figures.locator(".chart-marker")).toHaveCount(17 * 3 - 8);
+    await expect(figures.locator("line.line-1")).toHaveCount(8);
+    await figures.locator(".chart-group").first().click();
+    await expect(figures.locator(".chart-readout")).toHaveText(
+      "2011 (Ergebnis): Gewerbesteuer 4,80\u00a0Mio.\u00a0€ · " +
+      "Kreisumlage noch nicht eingepflegt · Personal 7,48\u00a0Mio.\u00a0€"
+    );
+    await figures.getByText("Werte als Tabelle").click();
+    await expect(
+      figures.getByRole("row", { name: /^2018 \(Plan\)/ })
+    ).toHaveText("2018 (Plan)8.500.000fehlt noch9.523.433");
+
+    const debt = page.locator("#budgetDebt");
+    await debt.getByRole("button", { name: "Alle Jahre ab 2011" }).click();
+    await expect(debt.locator(".chart-bar.bar-missing")).toHaveCount(4);
+    await debt.getByText("Werte als Tabelle").first().click();
+    await expect(debt.getByRole("row", { name: /^2011/ })).toContainText(
+      "13.228.502"
+    );
+
+    const tax = page.locator("#budgetTradeTax");
+    await tax.getByRole("button", { name: "Alle Jahre ab 2011" }).click();
+    await tax.getByText("Werte als Tabelle").click();
+    await expect(tax.getByRole("row", { name: /^2013/ })).toContainText(
+      "rund 7.035.000"
+    );
+    await expect(tax.getByRole("row", { name: /^2018/ })).toHaveText(
+      "20188.500.000fehlt noch––"
+    );
+
+    await figures.getByRole("button", { name: "Ab 2019" }).click();
+    await expect(figures.locator(".chart-marker")).toHaveCount(27);
+  });
+
+  test("lange Diagramme lassen sich auf schmalen Seiten verschieben", async ({
+    page
+  }) => {
+    await page.setViewportSize({ width: 320, height: 568 });
+    await open(page);
+
+    const figures = page.locator("#budgetFigures");
+    await figures.getByRole("button", { name: "Alle Jahre ab 2011" }).click();
+    await expect(figures.getByText(/^Verschiebe das Diagramm/)).toBeVisible();
+    // Die neuesten Jahre sind zuerst zu sehen, die Seite selbst rollt nicht.
+    await expect
+      .poll(() =>
+        figures.locator(".chart-scroll").evaluate((element) => element.scrollLeft)
+      )
+      .toBeGreaterThan(0);
+    expect(
+      await page.evaluate(
+        () => document.documentElement.scrollWidth <= window.innerWidth
+      )
+    ).toBe(true);
   });
 
   test("zeigt ohne ältere Haushalte den Rest der Seite", async ({ page }) => {
@@ -279,7 +351,7 @@ test.describe("Seiten der Haushaltsjahre", () => {
     // Der Campus hatte früher ein Defizit: Achse auch unter null beschriftet
     await surplus.last().locator("> summary").click();
     await expect(
-      surplus.last().locator(".chart-line").filter({ hasText: "−150" })
+      surplus.last().locator(".chart-axis > span").filter({ hasText: "−150" })
     ).toBeVisible();
   });
 

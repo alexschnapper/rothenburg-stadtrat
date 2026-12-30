@@ -4,9 +4,13 @@
  * Daten null und hier ein Platzhalter.
  */
 const HISTORY_PARTS = [
-  ["operating", "Verwaltungshaushalt"],
-  ["capital", "Vermögenshaushalt"]
+  ["Verwaltungshaushalt", (entry, kind) => entry[kind]?.operating],
+  ["Vermögenshaushalt", (entry, kind) => entry[kind]?.capital],
+  ["Davon Investitionen", (entry, kind) => entry.figures.investments?.[kind]]
 ];
+
+// Fehlt die Datei, entfallen nur die Jahre vor 2019.
+const budgetHistory = loadOptionalJson("data/budget-history.json");
 const HISTORY_MISSING = "noch nicht eingepflegt";
 
 const historyValue = (value) =>
@@ -20,32 +24,37 @@ function createHistoryLink({ meeting, item }, text) {
   return link;
 }
 
-function createHistoryChart(years, part, title) {
+function createHistoryChart(years, title, valueOf) {
+  const rows = years.map((entry) => ({
+    year: entry.year,
+    plan: valueOf(entry, "plan") ?? null,
+    result: valueOf(entry, "result") ?? null
+  }));
   const block = createColumnChart(
     title,
-    years.map(({ year, plan, result }) => ({
+    rows.map(({ year, plan, result }) => ({
       year,
       columns: [
-        { kind: "plan", value: plan?.[part] ?? null },
-        { kind: "result", value: result?.[part] ?? null }
+        { kind: "plan", value: plan },
+        { kind: "result", value: result }
       ]
     })),
-    years.findLast(({ result }) => result).year
+    rows.findLast(({ result }) => result !== null).year
   );
 
   block.append(
     createValueTable(
       `${title} vor 2019: Ausgaben in Euro`,
       ["Jahr", "Plan", "Ergebnis", "Unterschied"],
-      years.map(({ year, plan, result }) => {
-        const difference = plan && result
-          ? Math.round(result[part]) - Math.round(plan[part])
+      rows.map(({ year, plan, result }) => {
+        const difference = plan !== null && result !== null
+          ? Math.round(result) - Math.round(plan)
           : null;
 
         return [
           String(year),
-          historyValue(plan?.[part]),
-          historyValue(result?.[part]),
+          historyValue(plan),
+          historyValue(result),
           (difference > 0 ? "+" : "") + historyValue(difference)
         ];
       })
@@ -105,8 +114,8 @@ function renderBudgetHistory({ years }) {
   document
     .getElementById("budgetHistoryCharts")
     .append(
-      ...HISTORY_PARTS.map(([part, title]) =>
-        createHistoryChart(years, part, title)
+      ...HISTORY_PARTS.map(([title, valueOf]) =>
+        createHistoryChart(years, title, valueOf)
       )
     );
   document
@@ -114,17 +123,19 @@ function renderBudgetHistory({ years }) {
     .before(createKindLegend(["plan", "result", "missing"]));
   document.getElementById("budgetHistoryDetails").append(
     createValueTable(
-      "Geplante neue Kredite und Schulden am 31.12. in Euro, Hebesatz der Gewerbesteuer",
+      "Geplante neue Kredite, Schulden und Rücklage am 31.12. in Euro, Hebesatz der Gewerbesteuer",
       [
         "Jahr",
         "Kredite",
         "Schulden",
+        "Rücklage",
         "Hebesatz"
       ],
-      years.map(({ year, plan, debt, tradeTaxRate }) => [
+      years.map(({ year, plan, debt, reserves, tradeTaxRate }) => [
         String(year),
         historyValue(plan?.loans),
         historyValue(debt),
+        historyValue(reserves),
         tradeTaxRate === null ? "fehlt noch" : `${tradeTaxRate}\u00a0%`
       ])
     )
@@ -132,20 +143,5 @@ function renderBudgetHistory({ years }) {
   document
     .getElementById("budgetHistoryDecisions")
     .append(...years.map(createHistoryEntry));
-
-  const section = document.getElementById("budgetHistory");
-
-  section.hidden = false;
-
-  // Beim Laden war das Ziel noch ausgeblendet.
-  if (location.hash === "#budgetHistory") {
-    section.scrollIntoView();
-  }
+  document.getElementById("budgetHistory").hidden = false;
 }
-
-// Fehlt die Datei, entfällt nur dieser Abschnitt.
-loadJson("data/budget-history.json")
-  .then(renderBudgetHistory)
-  .catch((error) =>
-    console.error("Ältere Haushalte konnten nicht geladen werden:", error)
-  );

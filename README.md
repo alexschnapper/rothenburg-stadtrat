@@ -80,6 +80,7 @@ fehlt er noch; die Seite weist dann darauf hin.
 ### Haushalt
 
 - Startseite mit aktuellem Stand, allen Jahren, einer Liste der Lücken und der Entwicklung über die Jahre: Steuern, Umlage, Personal, Investitionen, Schulden und Rücklage
+- Entwicklung, Schulden, Rücklage und Gewerbesteuer wahlweise ab 2011, Lücken sind gekennzeichnet
 - ältere Haushalte von 2011 bis 2018 mit Plan, Ergebnis und Beschlüssen; das Ergebnis 2018 hat einen Platzhalter, bis Unterlagen vorliegen
 - Kosten je Einwohner im Jahr und am Tag, geplante und tatsächliche Gewerbesteuer
 - Investitionen nach Plan und Ergebnis, für 2020 bis 2025 auch je Vorhaben

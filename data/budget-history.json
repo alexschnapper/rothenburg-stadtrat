@@ -20,7 +20,34 @@
         "item": "3",
         "page": 9
       },
-      "debt": null
+      "debt": 13228502.49,
+      "figures": {
+        "tradeTax": {
+          "plan": 5700000,
+          "result": 4802643,
+          "meeting": "2012-07-26",
+          "page": 10
+        },
+        "personnel": {
+          "plan": 7551169,
+          "result": 7478252,
+          "meeting": "2012-07-26",
+          "page": 10
+        },
+        "stateGrants": {
+          "plan": 553020,
+          "result": null,
+          "meeting": "2011-10-20",
+          "page": 12
+        },
+        "investments": {
+          "plan": 4115166,
+          "result": 3129997,
+          "meeting": "2012-07-26",
+          "page": 12
+        }
+      },
+      "reserves": 1344546.07
     },
     {
       "year": 2012,
@@ -42,7 +69,34 @@
         "item": "7",
         "page": 19
       },
-      "debt": 12224987
+      "debt": 12224987,
+      "figures": {
+        "tradeTax": {
+          "plan": 6000000,
+          "result": 10270967,
+          "meeting": "2013-07-25",
+          "page": 20
+        },
+        "personnel": {
+          "plan": 7713610,
+          "result": 7530062,
+          "meeting": "2013-07-25",
+          "page": 20
+        },
+        "stateGrants": {
+          "plan": 0,
+          "result": null,
+          "meeting": "2013-07-25",
+          "page": 50
+        },
+        "investments": {
+          "plan": 6500815,
+          "result": 5967810,
+          "meeting": "2013-07-25",
+          "page": 22
+        }
+      },
+      "reserves": 1266837.63
     },
     {
       "year": 2013,
@@ -75,7 +129,35 @@
         "item": "4",
         "page": 9
       },
-      "debt": 11222320
+      "debt": 11222320,
+      "figures": {
+        "tradeTax": {
+          "plan": 6950000,
+          "result": 7035000,
+          "rounded": true,
+          "meeting": "2014-07-24",
+          "page": 10
+        },
+        "personnel": {
+          "plan": 7920096,
+          "result": 7594336,
+          "meeting": "2014-07-24",
+          "page": 10
+        },
+        "stateGrants": {
+          "plan": 903000,
+          "result": null,
+          "meeting": "2013-07-25",
+          "page": 50
+        },
+        "investments": {
+          "plan": 12523000,
+          "result": 11212998,
+          "meeting": "2014-07-24",
+          "page": 12
+        }
+      },
+      "reserves": 1700915.27
     },
     {
       "year": 2014,
@@ -103,7 +185,34 @@
         "item": "6",
         "page": 36
       },
-      "debt": 11019406
+      "debt": 11019406,
+      "figures": {
+        "tradeTax": {
+          "plan": 7000000,
+          "result": 8125355,
+          "meeting": "2015-07-30",
+          "page": 26
+        },
+        "personnel": {
+          "plan": 8599196,
+          "result": 8211357.42,
+          "meeting": "2015-10-22",
+          "page": 37
+        },
+        "stateGrants": {
+          "plan": 0,
+          "result": 0,
+          "meeting": "2015-07-30",
+          "page": 27
+        },
+        "investments": {
+          "plan": 7904800,
+          "result": 5020900.12,
+          "meeting": "2015-10-22",
+          "page": 40
+        }
+      },
+      "reserves": 400915.27
     },
     {
       "year": 2015,
@@ -125,7 +234,34 @@
         "item": "5",
         "page": 23
       },
-      "debt": 13461514
+      "debt": 13461514,
+      "figures": {
+        "tradeTax": {
+          "plan": 8000000,
+          "result": 6563836,
+          "meeting": "2016-12-22",
+          "page": 24
+        },
+        "personnel": {
+          "plan": 8828564,
+          "result": 8410740,
+          "meeting": "2016-12-22",
+          "page": 24
+        },
+        "stateGrants": {
+          "plan": 472000,
+          "result": null,
+          "meeting": "2015-07-30",
+          "page": 27
+        },
+        "investments": {
+          "plan": 13438055,
+          "result": 12658772,
+          "meeting": "2016-12-22",
+          "page": 26
+        }
+      },
+      "reserves": 400915
     },
     {
       "year": 2016,
@@ -147,7 +283,34 @@
         "item": "8",
         "page": 11
       },
-      "debt": 15721565
+      "debt": 15721565,
+      "figures": {
+        "tradeTax": {
+          "plan": 7000000,
+          "result": 8162349,
+          "meeting": "2017-09-28",
+          "page": 12
+        },
+        "personnel": {
+          "plan": 8916447,
+          "result": 8471582,
+          "meeting": "2017-09-28",
+          "page": 13
+        },
+        "stateGrants": {
+          "plan": 1248,
+          "result": null,
+          "meeting": "2016-07-28",
+          "page": 7
+        },
+        "investments": {
+          "plan": 8227800,
+          "result": 7693693,
+          "meeting": "2017-09-28",
+          "page": 14
+        }
+      },
+      "reserves": 400915
     },
     {
       "year": 2017,
@@ -169,7 +332,35 @@
         "item": "5",
         "page": 21
       },
-      "debt": 17312406.45
+      "debt": 17312406.45,
+      "figures": {
+        "tradeTax": {
+          "plan": 7900000,
+          "result": 8384000,
+          "rounded": true,
+          "meeting": "2019-01-31",
+          "page": 22
+        },
+        "personnel": {
+          "plan": 9380410,
+          "result": 8812396,
+          "meeting": "2019-01-31",
+          "page": 23
+        },
+        "stateGrants": {
+          "plan": 440000,
+          "result": null,
+          "meeting": "2017-07-27",
+          "page": 176
+        },
+        "investments": {
+          "plan": 11398100,
+          "result": 8716053,
+          "meeting": "2019-01-31",
+          "page": 24
+        }
+      },
+      "reserves": 592142
     },
     {
       "year": 2018,
@@ -185,7 +376,45 @@
       },
       "changes": [],
       "result": null,
-      "debt": null
+      "debt": null,
+      "figures": {
+        "tradeTax": {
+          "plan": 8500000,
+          "result": null,
+          "meeting": "2018-07-26",
+          "page": 5
+        },
+        "personnel": {
+          "plan": 9523433,
+          "result": null,
+          "meeting": "2018-07-26",
+          "page": 6
+        },
+        "stateGrants": {
+          "plan": 196000,
+          "result": null,
+          "meeting": "2018-07-26",
+          "page": 5
+        },
+        "investments": null
+      },
+      "reserves": null
+    }
+  ],
+  "yearEnds": [
+    {
+      "year": 2020,
+      "debt": 22081751,
+      "reserves": 852431,
+      "residents": null,
+      "budget": 2022
+    },
+    {
+      "year": 2021,
+      "debt": 20483146,
+      "reserves": 854686,
+      "residents": 11263,
+      "budget": 2023
     }
   ]
 }

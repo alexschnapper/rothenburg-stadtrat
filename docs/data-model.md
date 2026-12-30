@@ -376,7 +376,7 @@ Haushaltsplänen. Die Datei ist versioniert.
 Haushalte vor 2019, von Hand aus den Sitzungsunterlagen übernommen. Sie stehen
 getrennt von `budget.json`, weil es keine Aufteilung nach Aufgabenbereichen gibt.
 
-Für 2018 fehlen Ergebnis und Schulden: `result` und `debt` sind `null`, und die
+Für 2018 fehlen Ergebnis, Schulden und Rücklage: Die Felder sind `null`, und die
 Seite zeigt Platzhalter. Eingetragene Zahlen erscheinen von selbst, nur der
 Hinweis in `haushalt.html` ist anzupassen. Dort steht auch der Plan 2019 als
 Text, weil 2019 schon mit seinem Ergebnis in `budget.json` vorkommt.
@@ -389,6 +389,18 @@ Text, weil 2019 schon mit seinem Ergebnis in `budget.json` vorkommt.
 | `changes` | spätere Änderungen mit Sitzung, Punkt und Erklärung (`text`) |
 | `result` | bereinigtes Ergebnis laut Jahresrechnung mit Sitzung, Punkt und Seite im Sitzungspaket, sonst `null` |
 | `debt` | tatsächliche Schulden am 31.12. ohne offene Kreditermächtigungen, sonst `null` |
+| `reserves` | allgemeine Rücklage am 31.12., sonst `null` |
+| `figures` | Gewerbesteuer (`tradeTax`), Personal (`personnel`), Schlüsselzuweisung (`stateGrants`) und Investitionen (`investments`) mit `plan`, `result` (oder `null`), Sitzung und PDF-Seite im Sitzungspaket; `null`, wenn nichts belegt ist |
+
+`rounded` steht bei der Gewerbesteuer 2013 (im Original gerundet) und 2017 (im
+Original „8.384.0049 €“). Die Ergebnisse 2011 bis 2013 sind Plan plus genannte
+Abweichung. `investments` ist die Summe der Gruppen 93 bis 96 und 98 der
+Jahresrechnung und nicht ganz gleich abgegrenzt wie das Investitionsprogramm.
+Die Kreisumlage ist vor 2019 nicht sicher belegt und fehlt deshalb.
+
+`yearEnds` ergänzt Schulden, Rücklage und Einwohner (30.06.) für 2020 und 2021
+aus den Vorberichten der Entwürfe 2022 und 2023 (`budget`). Der Vorbericht 2027
+in `budget.json` beginnt erst 2022.
 
 Dass die Haushalte 2011 bis 2015 verabschiedet wurden, steht jeweils in der
 Jahresrechnung, ab 2016 im Beschlusstext. Die Ergebnisse ab 2012 und der

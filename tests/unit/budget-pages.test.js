@@ -58,7 +58,13 @@ test("Seiten vor 2019 nennen Lücken und die Quelle", () => {
     createYearPage(budget, history, year).replaceAll("&nbsp;", " ");
 
   expect(page(2018)).toContain("Auch das Ergebnis ist noch nicht eingepflegt");
-  expect(page(2018).match(/fehlt noch/g)).toHaveLength(4);
+  expect(page(2018).match(/fehlt noch/g)).toHaveLength(8);
+  // Schulden und Rücklage 2018, die Schlüsselzuweisung 2017
+  expect(page(2018)).toContain("9.523.433 €");
+  expect(page(2017).match(/fehlt noch/g)).toHaveLength(1);
+  expect(page(2017)).toContain("31.01.2019 (PDF-Seiten 22, 23, 24)");
+  expect(page(2017)).toContain("enthält im Original einen Tippfehler");
+  expect(page(2016)).not.toContain("Tippfehler");
   expect(page(2017)).toContain("36.543.722 €");
   expect(page(2017)).toContain("+919.479 €");
   expect(page(2017)).toContain("?sitzung=2019-01-31#top-5");
@@ -68,7 +74,7 @@ test("Seiten vor 2019 nennen Lücken und die Quelle", () => {
 test("die Liste der Lücken passt sich den Daten an", () => {
   const missing = (years) =>
     [
-      ...insertYearList(read("haushalt.html"), budget, { years })
+      ...insertYearList(read("haushalt.html"), budget, { years, yearEnds: [{ year: 2020 }] })
         .match(/<ul class="missing-data"[\s\S]*?<\/ul>/)[0]
         .matchAll(/<strong>(.*?)<\/strong>\s*<span>(.*?)<\/span>/g)
     ].map(([, label, list]) => `${label}: ${list}`);
@@ -76,14 +82,15 @@ test("die Liste der Lücken passt sich den Daten an", () => {
 
   expect(
     missing([
-      { year: 2016, plan: null, result: null, debt: null },
-      { year: 2017, plan, result: plan, debt: 1 },
-      { year: 2018, plan, result: null, debt: null }
+      { year: 2016, plan: null, result: null, debt: null, reserves: null },
+      { year: 2017, plan, result: plan, debt: 1, reserves: 1 },
+      { year: 2018, plan, result: null, debt: null, reserves: null }
     ])
   ).toEqual([
     "Haushalt: 2016",
     "Ergebnis: 2018",
-    "Schulden am Jahresende: 2016, 2018 bis 2021",
+    "Schulden und Rücklage am Jahresende: 2016, 2018, 2019, 2021",
+    "Kreisumlage: 2016 bis 2018",
     "Plan nach Aufgabenbereichen: 2019",
     "Aufgabenbereiche, Einrichtungen und Investitionen: 2016 bis 2018"
   ]);
