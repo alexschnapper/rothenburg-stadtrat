@@ -161,6 +161,10 @@ test.describe("Karte der Vorhaben", () => {
     const sorting = views.getByRole("group", { name: "Sortierung: Alle Orte" });
 
     await expect(names).toHaveCount(26);
+    // Leere Angaben dürfen nicht als Text erscheinen.
+    await expect(page.locator("main")).not.toContainText(
+      /\b(false|undefined|null|NaN)\b/
+    );
     await expect(names.first()).toHaveText("Baugebiet Am Himmelweiher");
     await sorting.getByRole("button", { name: "Höchste zuerst" }).click();
     await expect(sorting.getByRole("button")).toHaveText("Niedrigste zuerst");
