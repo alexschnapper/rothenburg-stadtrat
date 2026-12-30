@@ -30,7 +30,7 @@ test.describe("Karte der Vorhaben", () => {
     for (const label of await markers.evaluateAll((elements) =>
       elements.map((element) => element.getAttribute("aria-label"))
     )) {
-      const [, number, name] = label.match(/^(\d+)\. (.+), \d+ Vorhaben, /);
+      const [, number, name] = label.match(/^(\d+)\. (.+), \d+ Vorhaben, 2027 bis 2030: /);
       expect(names[Number(number) - 1]).toBe(name);
     }
   });
@@ -38,8 +38,8 @@ test.describe("Karte der Vorhaben", () => {
   test("lässt sich per Tastatur bedienen", async ({ page }) => {
     await open(page);
     const details = page.locator("#placeDetails");
-    const hall = page.getByRole("button", { name: /Reichsstadthalle/ });
-    const school = page.getByRole("button", { name: /Mittelschule/ });
+    const hall = page.getByRole("button", { name: /^\d+\. Reichsstadthalle/ });
+    const school = page.getByRole("button", { name: /^\d+\. .*Mittelschule/ });
 
     await expect(details).toContainText("Wähle eine Nummer");
     await hall.focus();
@@ -59,8 +59,107 @@ test.describe("Karte der Vorhaben", () => {
 
   test("zeigt die Angaben nach dem Antippen im Bild", async ({ page }) => {
     await open(page);
-    await page.getByRole("button", { name: /Himmelweiher/ }).click();
-    await expect(page.locator("#placeDetails h3")).toBeInViewport();
+    await page.getByRole("button", { name: /^\d+\. .*Himmelweiher/ }).click();
+    await expect(page.locator("#placeDetails h3").first()).toBeInViewport();
+  });
+
+  test("zeigt einzelne Jahre und Bereiche", async ({ page }) => {
+    await open(page);
+    const summary = page.locator("#mapSummary");
+    const radius = () =>
+      page
+        .locator('.map-halo[data-place="himmelweiher"]')
+        .evaluate((element) => Number(element.getAttribute("r")));
+    const all = await radius();
+
+    await page.getByRole("button", { name: "2028", exact: true }).click();
+    await expect(summary).toContainText("2028: ");
+    expect(await radius()).toBeLessThan(all);
+    // Für die Reichsstadthalle sind 2028 nur 420 Euro geplant.
+    await expect(
+      page.getByRole("button", { name: /Reichsstadthalle, .* 2028: 420\s€/ })
+    ).toBeVisible();
+
+    await page.getByRole("button", { name: "Schulen", exact: true }).click();
+    await expect(page.locator(".map-marker:visible")).toHaveCount(2);
+    await expect(summary).toContainText("an 2 Orten");
+
+    await page.getByRole("button", { name: "Alle Bereiche" }).click();
+    await page.getByRole("button", { name: "Alle Jahre" }).click();
+    await expect(summary).toContainText("31 Vorhaben an 26 Orten");
+  });
+
+  test("spielt die Jahre ab und hält an", async ({ page }) => {
+    await open(page);
+    const summary = page.locator("#mapSummary");
+
+    await page.getByRole("button", { name: "Abspielen" }).click();
+    await expect(summary).toContainText("2027: ");
+    await expect(summary).toContainText("2028: ");
+    await page.getByRole("button", { name: "Anhalten" }).click();
+    await expect(page.getByRole("button", { name: "Abspielen" })).toBeVisible();
+  });
+
+  test("führt durch die Orte und zählt sie", async ({ page }) => {
+    await open(page);
+    const details = page.locator("#placeDetails h3").first();
+
+    await page.getByRole("button", { name: "Nächster Ort" }).click();
+    await expect(details).toContainText("1. Baugebiet Am Himmelweiher");
+    await page.getByRole("button", { name: "Vorheriger Ort" }).click();
+    await expect(details).toContainText("26. ");
+    await page.getByRole("button", { name: "Zufälliger Ort" }).click();
+    await expect(page.locator("#tourText")).toHaveText("Entdeckt: 3 von 26 Orten");
+    await expect(page).toHaveURL(/#ort=/);
+  });
+
+  test("öffnet einen Ort über die Adresse und verlinkt Tagesordnungen", async ({
+    page
+  }) => {
+    await page.goto("/vorhabenkarte.html#ort=reichsstadthalle");
+    const details = page.locator("#placeDetails");
+
+    await expect(details.locator("h3").first()).toBeInViewport();
+    await expect(details.locator(".chart-group")).toHaveCount(6);
+    // Alle Links bleiben auf dieser Website.
+    for (const link of await details.getByRole("link").all()) {
+      expect(await link.getAttribute("href")).toMatch(/^sitzungen\.html[?#]/);
+    }
+
+    const search = details.getByRole("link", { name: /^Suche nach/ });
+    const count = (await search.textContent()).match(/(\d+) Punkte/)[1];
+    await search.click();
+    await expect(page.locator("#searchStatus")).toContainText(`${count} `);
+  });
+
+  test("stellt fünf Schätzfragen", async ({ page }) => {
+    await open(page);
+    const quiz = page.locator("#projectQuiz");
+
+    await quiz.getByRole("button", { name: "Los geht’s" }).click();
+    for (let round = 1; round <= 5; round += 1) {
+      await expect(quiz).toContainText(`Frage ${round} von 5`);
+      await quiz.locator(".quiz-options button").first().click();
+      await expect(quiz.locator(".is-correct")).toHaveCount(1);
+      await expect(page.locator("#quizStatus")).toHaveText(
+        /^(Richtig|Leider nicht)\. .*€/
+      );
+      await page.keyboard.press("Enter");
+    }
+    await expect(quiz.getByRole("heading")).toHaveText(/^[0-5] von 5 richtig$/);
+    await expect(quiz.getByRole("button", { name: "Neue Runde" })).toBeVisible();
+  });
+
+  test("zeigt die Karte auch ohne die Liste der Tagesordnungspunkte", async ({
+    page
+  }) => {
+    await page.route("**/data/place-items.json", (route) =>
+      route.fulfill({ status: 404 })
+    );
+    await open(page);
+    await page.getByRole("button", { name: /^\d+\. Reichsstadthalle/ }).click();
+    await expect(page.locator("#placeDetails")).toContainText("2.847.680\u00a0€");
+    await expect(page.locator("#placeDetails").getByRole("link")).toHaveCount(0);
   });
 
   test("lädt nichts von fremden Servern", async ({ page, baseURL }) => {

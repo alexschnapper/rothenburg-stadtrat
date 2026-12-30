@@ -9,6 +9,14 @@
     <lastBuildDate>Wed, 30 Dec 2026 12:00:00 GMT</lastBuildDate>
     <atom:link href="https://alexschnapper.github.io/rothenburg-stadtrat/neuigkeiten.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Karte der Vorhaben zum Entdecken</title>
+      <link>https://alexschnapper.github.io/rothenburg-stadtrat/vorhabenkarte.html</link>
+      <guid isPermaLink="false">2026-12-30: Karte der Vorhaben zum Entdecken</guid>
+      <pubDate>Wed, 30 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Haushalt</category>
+      <description>Spiele die Jahre bis 2030 ab, filtere nach Bereichen und sieh dir zu jedem Ort Ausgaben und passende Tagesordnungen an. Dazu gibt es fünf Schätzfragen.</description>
+    </item>
+    <item>
       <title>Haushalt im Rückblick bis 2011</title>
       <link>https://alexschnapper.github.io/rothenburg-stadtrat/haushalt.html#trendTitle</link>
       <guid isPermaLink="false">2026-12-30: Haushalt im Rückblick bis 2011</guid>

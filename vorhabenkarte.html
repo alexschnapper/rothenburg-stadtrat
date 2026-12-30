@@ -53,6 +53,10 @@
   >
   <link
     rel="stylesheet"
+    href="assets/css/ring-chart.css"
+  >
+  <link
+    rel="stylesheet"
     href="assets/css/project-map.css"
   >
 </head>
@@ -101,17 +105,47 @@
     <div id="budgetContent" hidden>
       <section class="budget-card" aria-labelledby="mapTitle">
         <h2 id="mapTitle">Karte</h2>
-        <p id="mapSummary"></p>
         <p>
-          Die Nummern sind nach Höhe der Ausgaben vergeben. Alle Orte stehen
+          Je größer der Kreis, desto höher die geplanten Ausgaben. Die Nummern
+          zeigen die Reihenfolge nach der Summe aller Jahre. Alle Orte stehen
           auch <a href="#listTitle">in der Liste</a>.
         </p>
+        <div id="mapFilters" class="map-filters"></div>
+        <p id="mapSummary" class="map-summary" role="status"></p>
         <div id="projectMaps" class="project-maps"></div>
-        <div id="placeDetails" class="place-details" aria-live="polite"></div>
+        <div class="map-tour">
+          <div id="tourButtons" class="map-tour-buttons"></div>
+          <p>
+            <label id="tourText" for="tourProgress"></label>
+            <progress id="tourProgress" value="0"></progress>
+          </p>
+        </div>
+        <p id="placeStatus" class="visually-hidden" role="status"></p>
+        <div id="placeDetails" class="place-details"></div>
         <p>
           Kartendaten:
           <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">© OpenStreetMap-Mitwirkende, ODbL</a>
         </p>
+      </section>
+
+      <section class="budget-card" aria-labelledby="quizTitle">
+        <h2 id="quizTitle">Schätz mal</h2>
+        <p>
+          Fünf Fragen zu den geplanten Ausgaben von 2027 bis 2030. Deine
+          Antworten werden nicht gespeichert.
+        </p>
+        <div id="projectQuiz" class="project-quiz"></div>
+        <p id="quizStatus" class="quiz-status" role="status"></p>
+      </section>
+
+      <section class="budget-card" aria-labelledby="chartsTitle">
+        <h2 id="chartsTitle">Alle Vorhaben im Überblick</h2>
+        <p>
+          Alle geplanten Investitionen von 2027 bis 2030, auch die ohne Ort auf
+          der Karte.
+        </p>
+        <div id="projectShares"></div>
+        <div id="projectYears"></div>
       </section>
 
       <section class="budget-card" aria-labelledby="listTitle">
@@ -139,6 +173,11 @@
           <li>
             Ein Punkt zeigt die ungefähre Lage, keine Baugrenze. Bei
             Einrichtungen geht es oft nur um Ausstattung, nicht um einen Bau.
+          </li>
+          <li>
+            Die Links bei den Orten führen zu den Tagesordnungen auf dieser
+            Website. Gesucht wird nach dem Namen des Ortes, deshalb geht es
+            nicht immer um das Vorhaben selbst.
           </li>
           <li>
             Zuschüsse können in einem anderen Jahr eingehen als die Ausgaben.
@@ -190,7 +229,15 @@
     defer
   ></script>
   <script
+    src="assets/js/ring-chart.js"
+    defer
+  ></script>
+  <script
     src="assets/js/budget-common.js"
+    defer
+  ></script>
+  <script
+    src="assets/js/project-quiz.js"
     defer
   ></script>
   <script

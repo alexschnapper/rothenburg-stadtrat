@@ -149,7 +149,7 @@ assets/
                             sessions.js, meetings.js, agenda.js, archive.js, year-picker.js, ring-chart.js, topics.js
                             (Sitzungen),
                             budget-*.js (Haushalt),
-                            project-map.js (Karte der Vorhaben)
+                            project-map.js, project-quiz.js (Karte der Vorhaben)
 data/
 ├── room.json               Raumgeometrie und Fraktionsbereiche
 ├── factions.json           Fraktionen
@@ -164,6 +164,7 @@ data/
 ├── meeting-counts.json     Zahl der Punkte und Beschlusstexte je Sitzung, erzeugt
 ├── past-meetings.json      Vergangene Sitzungen von Stadtrat und Ausschüssen aus dem Kalender der Stadt
 ├── budget.json             Haushaltszahlen, aus den Haushaltsplänen erzeugt
+├── place-items.json        Tagesordnungspunkte zu Orten der Vorhabenkarte, automatisch erzeugt
 ├── budget-history.json     Haushalte vor 2019 aus Sitzungsunterlagen, von Hand
 ├── investments.json        Investitionen, aus den Haushaltsplänen erzeugt
 ├── project-places.json     Orte der Vorhaben, von Hand zugeordnet
@@ -332,7 +333,8 @@ Stand und Termin oben in `haushalt.html`, dazu `COUNCIL_NOTES` und `YEAR_NOTES` 
 `data/project-places.json` nennt die Orte mit Koordinaten und Quelle (`osm`) und
 ordnet ihnen je Haushalt die Nummern der Vorhaben zu. Nur belegte Orte eintragen:
 ohne Beleg bleibt das Vorhaben weg und steht auf der Seite unter „Ohne Ort auf der
-Karte“. `note` erklärt, wenn ein Punkt nur ungefähr stimmt. Bei einem neuen Haushalt
+Karte“. `note` erklärt, wenn ein Punkt nur ungefähr stimmt. `search` ist das Wort,
+mit dem die Seite passende Tagesordnungspunkte findet. Bei einem neuen Haushalt
 alle Zuordnungen prüfen, weil Nummern wiederverwendet werden.
 
 Die Grundkarte `data/project-map.json` erzeugt `scripts/generate-project-map.mjs`,

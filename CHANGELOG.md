@@ -9,6 +9,8 @@ Die Versionsnummern folgen [Semantic Versioning](https://semver.org/lang/de/).
 
 ### Added
 
+- Karte der Vorhaben: Kreise in der Größe der Ausgaben, einzelne Jahre zum Abspielen, Filter nach Bereich, Rundgang durch alle Orte und fünf Schätzfragen
+- Karte der Vorhaben: Verlauf von 2025 bis 2030 je Ort, passende Tagesordnungspunkte auf dieser Website und ein Ring mit allen Bereichen; `#ort=<Ort>` öffnet einen Ort direkt
 - Haushalt: „Entwicklung über die Jahre“, „Schulden und Rücklage“ und die Gewerbesteuer lassen sich mit „Alle Jahre ab 2011“ erweitern; Lücken bleiben als „noch nicht eingepflegt“ sichtbar
 - Haushalt: Gewerbesteuer, Personal, Schlüsselzuweisung und Investitionen von 2011 bis 2017, Rücklage bis 2017, Schulden 2011, 2020 und 2021 und Kosten je Einwohner für 2021, auch auf den Jahresseiten vor 2019
 - Sitzungen: Themen im Stadtrat auch als Ring und als Wort-Wolke, mit Jahresauswahl zum Blättern

@@ -164,6 +164,211 @@
   font-size: var(--text-base);
 }
 
+/* Filter über der Karte */
+
+.map-filters .view-switch {
+  margin-bottom: 10px;
+}
+
+.play-button::before {
+  content: "▶\fe0e  " / "";
+}
+
+.play-button.is-playing::before {
+  content: "❚❚ " / "";
+}
+
+.budget-page .map-summary {
+  margin: 14px 0;
+  font-size: var(--text-lg);
+  font-weight: 750;
+}
+
+/* Die Fläche steht für die Ausgaben. */
+.map-halo {
+  pointer-events: none;
+  fill: rgb(196 100 31 / 26%);
+  stroke: #9c653d;
+  stroke-width: 3;
+}
+
+.map-marker.is-empty .map-disc {
+  stroke-width: 4;
+  stroke-dasharray: 10 8;
+}
+
+.map-check {
+  display: none;
+}
+
+.project-map .is-found .map-check {
+  display: inline;
+  stroke: #1a7a4c;
+  stroke-width: 11;
+  paint-order: stroke;
+}
+
+.project-map .is-filtered {
+  display: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .map-halo {
+    transition: r 700ms ease-out;
+  }
+
+  .map-marker[aria-pressed="true"] .map-disc {
+    animation: map-pop 350ms ease-out;
+  }
+}
+
+@keyframes map-pop {
+  50% {
+    r: 62px;
+  }
+}
+
+/* Entdeckertour */
+
+.map-tour {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 24px;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 16px;
+}
+
+.map-tour-buttons,
+.quiz-options,
+.quiz-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.budget-page .map-tour p {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+  align-items: center;
+  margin: 0;
+}
+
+.map-tour progress {
+  width: 160px;
+  height: 12px;
+  accent-color: #9c653d;
+}
+
+/* Einzelheiten zu einem Ort */
+
+.place-details h3 small {
+  display: block;
+  font-size: var(--text-md);
+  font-weight: 400;
+  color: var(--text-soft);
+}
+
+.place-details h4 {
+  margin: 0;
+}
+
+.place-columns > div:last-child > div {
+  margin-top: 18px;
+}
+
+.budget-page .place-facts {
+  margin: 4px 0 16px;
+}
+
+.place-columns {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr));
+  gap: 24px 36px;
+  align-items: start;
+}
+
+.place-items {
+  margin: 4px 0 8px;
+  padding-left: 20px;
+}
+
+.place-items li {
+  margin-bottom: 8px;
+}
+
+.place-items small {
+  display: block;
+  font-size: var(--text-md);
+  color: var(--text-soft);
+}
+
+.place-bar {
+  display: block;
+  min-width: 3px;
+  height: 10px;
+  margin: 6px 0;
+  background: var(--wood);
+  border-radius: 0 4px 4px 0;
+}
+
+.place-list .archive-chip {
+  margin-top: 10px;
+}
+
+#projectYears {
+  margin-top: 28px;
+}
+
+/* Schätzfragen */
+
+.project-quiz h3 {
+  margin: 0 0 12px;
+}
+
+.project-quiz h3 small {
+  display: block;
+  font-size: var(--text-md);
+  font-weight: 400;
+  color: var(--text-soft);
+}
+
+.quiz-status {
+  min-height: 3.2em;
+  margin: 14px 0;
+  font-weight: 750;
+}
+
+.quiz-status:empty {
+  min-height: 0;
+  margin: 0;
+}
+
+.quiz-options .archive-chip:disabled {
+  color: var(--ink);
+  cursor: default;
+  background: var(--surface);
+}
+
+.quiz-options .archive-chip.is-correct {
+  font-weight: 800;
+  background: var(--surface-wood);
+  border: 2px solid var(--ink);
+}
+
+.quiz-options .archive-chip.is-wrong {
+  border-style: dashed;
+}
+
+.quiz-options .is-correct::before {
+  content: "✓ " / "Richtig: ";
+}
+
+.quiz-options .is-wrong::before {
+  content: "✗ " / "Deine Antwort: ";
+}
+
 @media (max-width: 600px) {
   .project-maps {
     grid-template-columns: minmax(0, 1fr);
@@ -181,6 +386,10 @@
 
   .map-marker text {
     fill: CanvasText;
+  }
+
+  .place-bar {
+    forced-color-adjust: none;
   }
 
   .map-marker[aria-pressed="true"] .map-disc {
