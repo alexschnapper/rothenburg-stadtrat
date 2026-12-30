@@ -7,10 +7,10 @@ const json = (name) => JSON.parse(read(`data/${name}.json`));
 
 // Klassische Skripte ohne Export: gemeinsam ausführen, Funktionen herausgeben
 const quiz = runInNewContext(
-  `${["budget-common", "project-sites", "quiz-questions"]
+  `${["budget-common", "project-sites", "project-map-view", "quiz-questions"]
     .map((name) => read(`assets/js/${name}.js`))
     .join("\n")}
-  ({ groupProjects, createEstimates, createRound, scoreTimeline, scoreChoice, createChoices });`,
+  ({ groupProjects, createEstimates, createRound, scoreTimeline, scoreChoice, createChoices, createLocations, scoreDistance, distanceBetween, describeLocation });`,
   {}
 );
 const { sites, years } = quiz.groupProjects(
@@ -19,15 +19,17 @@ const { sites, years } = quiz.groupProjects(
 );
 const data = {
   timeline: json("quiz-timeline"),
-  estimates: quiz.createEstimates(json("facilities"), sites, years)
+  estimate: quiz.createEstimates(json("facilities"), sites, years),
+  location: quiz.createLocations(sites, years, json("project-map").views[0])
 };
 
 test("jede Runde hat sechs gültige, verschiedene Fragen", () => {
-  for (const mode of ["mixed", "timeline", "estimate"]) {
+  for (const mode of ["mixed", "timeline", "estimate", "location"]) {
     for (let round = 0; round < 200; round += 1) {
       const questions = quiz.createRound(mode, data);
       const estimates = questions.filter(({ type }) => type === "estimate");
       const timelines = questions.filter(({ type }) => type === "timeline");
+      const locations = questions.filter(({ type }) => type === "location");
       const names = estimates.map(({ href, name }) => `${href} ${name}`);
 
       expect(questions).toHaveLength(6);
@@ -41,6 +43,13 @@ test("jede Runde hat sechs gültige, verschiedene Fragen", () => {
         );
       }
 
+      expect(new Set(locations.map(({ name }) => name)).size).toBe(locations.length);
+
+      for (const { name, choices } of locations) {
+        expect(choices.filter((choice) => choice.name === name)).toHaveLength(1);
+        expect(new Set(choices.map(({ location }) => location)).size).toBe(3);
+      }
+
       for (const { items, answer } of timelines) {
         expect(new Set(items.map(({ meeting }) => meeting.slice(0, 4))).size).toBe(4);
         expect(items).not.toEqual(answer);
@@ -48,6 +57,30 @@ test("jede Runde hat sechs gültige, verschiedene Fragen", () => {
       }
     }
   }
+});
+
+test("die gemischte Runde wechselt zwischen allen drei Spielen", () => {
+  expect(quiz.createRound("mixed", data).map(({ type }) => type)).toEqual([
+    "timeline", "estimate", "location", "timeline", "estimate", "location"
+  ]);
+});
+
+test("Lage und Abstand sind richtig beschrieben und bewertet", () => {
+  const roedertor = data.location.find(({ name }) => name === "Rödertor");
+  const klingentor = data.location.find(({ name }) => name === "Klingentor");
+
+  expect(roedertor.location).toBe("rund 350 m östlich vom Marktplatz");
+  expect(klingentor.location).toBe("rund 400 m nordwestlich vom Marktplatz");
+  expect(quiz.describeLocation({ lat: 49.3773, lon: 10.179 })).toBe(
+    "direkt am Marktplatz"
+  );
+  // Ein Tausendstel Breitengrad sind rund 111 Meter.
+  expect(
+    quiz.distanceBetween({ lat: 49.377, lon: 10.18 }, { lat: 49.378, lon: 10.18 })
+  ).toBeCloseTo(111.3, 0);
+  expect([0, 200, 201, 500, 501, 1000, 1001, Infinity].map(quiz.scoreDistance)).toEqual(
+    [3, 3, 2, 2, 1, 1, 0, 0]
+  );
 });
 
 test("der Zeitstrahl zählt richtig geordnete Paare", () => {
@@ -94,7 +127,7 @@ test("der Dateiname des Bildes enthält Datum und Uhrzeit", () => {
   );
 
   expect(shareFileName(new Date(2027, 0, 5, 9, 7))).toBe(
-    "rothenburg-quiz-2027-01-05-0907.png"
+    "quiz.rothenburg.digital-2027-01-05-0907.png"
   );
 });
 

@@ -131,7 +131,7 @@ function createShareImage(points, questionPoints, game) {
     );
     write(String(value), x + size / 2, 647, 48, isFull ? "#ffffff" : "#24211e");
   });
-  write(`${game}, Punkte je Frage`, middle, 720, 32, "#5f5b55", 400);
+  write(`„${game}“, Punkte je Frage`, middle, 720, 32, "#5f5b55", 400);
 
   if (points / maximum >= SHARE_CHEER) {
     box(middle - 270, 752, 540, 84, 42, "#ffe9a8", "#24211e");
@@ -161,7 +161,7 @@ function createShareImage(points, questionPoints, game) {
   return canvas;
 }
 
-// "rothenburg-quiz-2026-12-30-1542.png", Datum und Uhrzeit des Geräts
+// "quiz.rothenburg.digital-2026-12-30-1542.png", Datum und Uhrzeit des Geräts
 function shareFileName(date) {
   const pad = (value) => String(value).padStart(2, "0");
   const day = [
@@ -170,7 +170,7 @@ function shareFileName(date) {
     pad(date.getDate())
   ].join("-");
 
-  return `rothenburg-quiz-${day}-${pad(date.getHours())}${pad(date.getMinutes())}.png`;
+  return `quiz.rothenburg.digital-${day}-${pad(date.getHours())}${pad(date.getMinutes())}.png`;
 }
 
 function createShareArea(points, questionPoints, game) {

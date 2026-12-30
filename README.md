@@ -139,7 +139,7 @@ sitzungen.html              nächster Termin und Tagesordnung
 haushalt.html               Haushalt der Stadt in Zahlen und Diagrammen
 haushalt/                   Seiten je Haushaltsjahr, automatisch erzeugt
 vorhabenkarte.html          Karte und Liste der geplanten Investitionen
-quiz.html                   Quiz zu den geplanten Ausgaben
+quiz.html                   Quiz zu Tagesordnungen, Beträgen und Orten
 neuigkeiten.html            Was dazugekommen ist, nach Tagen
 neuigkeiten.xml             dasselbe als RSS-Feed, automatisch erzeugt
 barrierefreiheit.html       Informationen zur Barrierefreiheit
@@ -427,5 +427,6 @@ Eingebettet wird die Seite mit dem Sitzplan samt Navigation und Fußzeile.
 Ausnahmen: Die Kartendaten stehen unter der
 [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/) von OpenStreetMap. Die
 Piktogramme der Vorhabenkarte (`CATEGORIES` und `PLACE_ICONS` in
-`assets/js/project-map-view.js`) und `assets/images/icon-quiz.svg` sind mit Claude Opus 5.6 von Anthropic erzeugt und
+`assets/js/project-map-view.js`), die des Quiz (`assets/js/quiz-previews.js`) und
+`assets/images/icon-quiz.svg` sind mit Claude Opus 5.6 von Anthropic erzeugt und
 frei nach [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/deed.de).

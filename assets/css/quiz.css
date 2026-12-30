@@ -32,23 +32,147 @@
 
 .quiz-modes {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr));
   gap: 12px;
   margin: 0;
   padding: 0;
   list-style: none;
 }
 
+@media (min-width: 701px) {
+  .quiz-modes {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
 .quiz-modes .archive-chip {
+  display: flex;
+  gap: clamp(12px, 2vw, 20px);
+  align-items: center;
   width: 100%;
   height: 100%;
-  padding: 16px;
+  padding: 12px;
   text-align: left;
 }
 
 .quiz-modes strong {
-  display: block;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  margin-bottom: 4px;
   font-size: var(--text-lg);
+}
+
+.quiz-icon {
+  flex: none;
+  width: 26px;
+  height: 26px;
+  fill: none;
+  stroke: var(--wood);
+  stroke-width: 8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* Vorschau der Spiele, nur Schmuck */
+.quiz-preview {
+  flex: none;
+  width: clamp(104px, 34%, 176px);
+  aspect-ratio: 160 / 110;
+  overflow: hidden;
+  background: var(--surface-soft);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+}
+
+.quiz-preview > svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.quiz-preview .map-river {
+  stroke-width: 4px;
+}
+
+.quiz-preview .map-major {
+  stroke-width: 2.5px;
+}
+
+.quiz-preview .map-minor {
+  stroke-width: 1px;
+}
+
+.quiz-preview .map-wall {
+  stroke-width: 2px;
+}
+
+.quiz-preview-target circle {
+  fill: var(--surface);
+}
+
+.project-map .quiz-preview-target path,
+.quiz-preview-target circle {
+  stroke: var(--ink);
+  stroke-width: 2px;
+  vector-effect: non-scaling-stroke;
+}
+
+.quiz-preview-box {
+  fill: var(--surface);
+  stroke: var(--control-line);
+}
+
+.quiz-preview-dot {
+  fill: var(--wood);
+}
+
+.quiz-preview-line,
+.quiz-preview-arrow {
+  fill: none;
+  stroke: var(--line);
+  stroke-width: 6;
+  stroke-linecap: round;
+}
+
+.quiz-preview-arrow {
+  stroke: var(--ink);
+  stroke-width: 2;
+  stroke-linejoin: round;
+}
+
+.quiz-preview text {
+  font-size: 14px;
+  font-weight: 750;
+  text-anchor: middle;
+  fill: var(--ink);
+}
+
+.quiz-preview-icons {
+  display: flex;
+  gap: 6%;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+}
+
+.quiz-preview-icons .quiz-icon {
+  width: 25%;
+  height: auto;
+}
+
+/* Sehr schmale Geräte: Der Text braucht den Platz. */
+@media (max-width: 360px) {
+  .quiz-preview {
+    display: none;
+  }
+}
+
+/* Einleitung und Hinweise nutzen die ganze Breite. */
+.quiz-intro,
+.quiz-intro .lead,
+.quiz-notes .budget-notes {
+  max-width: none;
 }
 
 .quiz-timing {
@@ -118,6 +242,200 @@
   to {
     transform: translateX(-100%);
   }
+}
+
+/* Wo liegt das? */
+
+.quiz-map-frame {
+  width: min(100%, max(240px, 62vh));
+}
+
+/* In der Auflösung kleiner, damit auch das Ergebnis zu sehen bleibt. */
+@media (max-width: 800px) {
+  #quizAnswer .quiz-map-frame {
+    width: min(100%, max(200px, 40vh));
+  }
+}
+
+.quiz-map-plan {
+  position: relative;
+}
+
+.quiz-map-content {
+  display: contents;
+}
+
+/* Breite Seiten: große Karte links, alles andere rechts daneben */
+@media (min-width: 801px) {
+  .quiz .has-map {
+    display: grid;
+    grid-template-rows: repeat(6, auto) 1fr;
+    grid-template-columns:
+      min(66%, max(340px, 100vh - 190px))
+      minmax(0, 1fr);
+    column-gap: 28px;
+  }
+
+  .quiz .has-map > *,
+  .quiz .has-map .quiz-map-content > * {
+    grid-column: 2;
+  }
+
+  .quiz .has-map .quiz-map-frame {
+    grid-row: 1 / -1;
+    grid-column: 1;
+    width: 100%;
+  }
+}
+
+/* Steht mit etwas Abstand zum Punkt und nie außerhalb der Karte. */
+.quiz-map-label {
+  position: absolute;
+  padding: 2px 8px;
+  font-size: var(--text-sm);
+  font-weight: 750;
+  line-height: 1.4;
+  white-space: nowrap;
+  pointer-events: none;
+  background: var(--surface);
+  border: 1px solid var(--ink);
+  border-radius: var(--radius-pill);
+}
+
+.quiz-map-label.is-above {
+  transform: translate(-50%, calc(-100% - 18px));
+}
+
+.quiz-map-label.is-below {
+  transform: translate(-50%, 18px);
+}
+
+.quiz-map-label.is-above.is-right {
+  transform: translate(-14px, calc(-100% - 18px));
+}
+
+.quiz-map-label.is-below.is-right {
+  transform: translate(-14px, 18px);
+}
+
+.quiz-map-label.is-above.is-left {
+  transform: translate(calc(-100% + 14px), calc(-100% - 18px));
+}
+
+.quiz-map-label.is-below.is-left {
+  transform: translate(calc(-100% + 14px), 18px);
+}
+
+.quiz-map-label.is-beside.is-right {
+  transform: translate(20px, -50%);
+}
+
+.quiz-map-label.is-beside.is-left {
+  transform: translate(calc(-100% - 20px), -50%);
+}
+
+/* Punkte: grün, orange und rot, dazu immer die Zahl */
+.has-3 {
+  --points-color: #2e7d32;
+  --points-text: var(--on-dark);
+}
+
+.has-2 {
+  --points-color: #f59300;
+  --points-text: var(--ink);
+}
+
+.has-1 {
+  --points-color: #c62828;
+  --points-text: var(--on-dark);
+}
+
+.has-0 {
+  --points-color: var(--text-soft);
+  --points-text: var(--on-dark);
+}
+
+.quiz-badge {
+  display: inline-grid;
+  flex: none;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  font-weight: 800;
+  line-height: 1;
+  color: var(--points-text);
+  background: var(--points-color);
+  border-radius: 50%;
+}
+
+.quiz-solution small .quiz-badge {
+  width: 22px;
+  height: 22px;
+  margin-right: 6px;
+  font-size: var(--text-sm);
+}
+
+.quiz-map.is-open {
+  cursor: crosshair;
+  touch-action: manipulation;
+}
+
+.budget-page .quiz-map-source {
+  margin: 4px 0 12px;
+  font-size: var(--text-sm);
+  color: var(--text-soft);
+}
+
+.quiz-mark {
+  pointer-events: none;
+}
+
+.quiz-mark circle {
+  fill: var(--surface);
+  fill-opacity: 0.75;
+  stroke: var(--ink);
+  stroke-width: 2.5px;
+  vector-effect: non-scaling-stroke;
+}
+
+.project-map .quiz-mark path {
+  stroke: var(--ink);
+  stroke-width: 2.5px;
+}
+
+.quiz-mark.is-target circle {
+  fill: var(--ink);
+  fill-opacity: 1;
+}
+
+.project-map .quiz-mark.is-target path {
+  stroke: var(--surface);
+  stroke-width: 3px;
+}
+
+.quiz-mark.is-guess circle {
+  fill: var(--points-color);
+  fill-opacity: 1;
+}
+
+.quiz-mark text {
+  font-size: 34px;
+  font-weight: 800;
+  text-anchor: middle;
+  fill: var(--points-text);
+}
+
+.quiz-map-line {
+  stroke: var(--ink);
+  stroke-width: 2px;
+  stroke-dasharray: 6 5;
+  vector-effect: non-scaling-stroke;
+}
+
+.quiz-actions button:disabled {
+  color: var(--text-soft);
+  cursor: default;
+  border-style: dashed;
 }
 
 /* Zeitstrahl */
@@ -227,6 +545,9 @@
 /* Auflösung */
 
 .budget-page .quiz-verdict {
+  display: flex;
+  gap: 10px;
+  align-items: center;
   margin: 0 0 14px;
   font-size: var(--text-lg);
   font-weight: 750;

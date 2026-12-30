@@ -85,13 +85,20 @@ test.describe("Automatische Prüfung auf Barrieren", () => {
     await expectNoViolations(page);
 
     for (let round = 1; round <= 6; round += 1) {
-      if (round % 2 === 1) {
+      if (round % 3 === 1) {
         await page.getByRole("button", { name: "Reihenfolge prüfen" }).click();
-      } else {
+      } else if (round % 3 === 2) {
         await page.locator(".quiz-choices button").first().click();
+      } else {
+        await expectNoViolations(page);
+        await page.getByRole("button", { name: "Ohne Karte antworten" }).click();
+        await expectNoViolations(page);
+        await page.getByRole("button", { name: "Mit Karte antworten" }).click();
+        await page.locator(".quiz-map").click();
+        await page.getByRole("button", { name: "Antwort prüfen" }).click();
       }
 
-      if (round <= 2) {
+      if (round <= 3) {
         await expect(page.locator("#quizCheer")).toBeHidden({ timeout: 6000 });
         await expectNoViolations(page);
       }

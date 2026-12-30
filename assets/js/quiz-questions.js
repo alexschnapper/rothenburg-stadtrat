@@ -9,6 +9,24 @@ const TIMELINE_LENGTH = 4;
 const ESTIMATE_MINIMUM = 10000;
 // Abstand zwischen zwei Beträgen zur Auswahl, als Faktor
 const CHOICE_RATIO = { minimum: 1.6, maximum: 2.2 };
+// Höchster Abstand in Metern für drei, zwei und einen Punkt
+const LOCATION_LIMITS = [200, 500, 1000];
+// So weit liegen falsche Antworten mindestens vom gesuchten Ort entfernt.
+const LOCATION_SPACING = 600;
+// Der Haushaltsplan nennt keinen der beiden Friedhöfe, die Lage ist unklar.
+const LOCATION_EXCLUDED = ["friedhof"];
+// OpenStreetMap, way/1341760975
+const MARKET_SQUARE = { lat: 49.37721, lon: 10.17901 };
+const DIRECTIONS = [
+  "nördlich",
+  "nordöstlich",
+  "östlich",
+  "südöstlich",
+  "südlich",
+  "südwestlich",
+  "westlich",
+  "nordwestlich"
+];
 
 const shuffle = (values) =>
   values
@@ -134,22 +152,100 @@ function scoreChoice(chosen, correct) {
   return [QUIZ_POINTS, 1, 0][Math.abs(chosen - correct)];
 }
 
+/* Wo liegt das? */
+
+// Meter nach Osten und Norden, für die kurzen Strecken im Stadtgebiet genau
+function offsetBetween(from, to) {
+  const degree = 111320;
+
+  return {
+    east:
+      (to.lon - from.lon) * degree * Math.cos((from.lat * Math.PI) / 180),
+    north: (to.lat - from.lat) * degree
+  };
+}
+
+function distanceBetween(from, to) {
+  const { east, north } = offsetBetween(from, to);
+
+  return Math.hypot(east, north);
+}
+
+function formatDistance(meters) {
+  const rounded = Math.max(Math.round(meters / 50) * 50, 50);
+
+  return rounded < 1000
+    ? `${rounded} m`
+    : `${(rounded / 1000).toLocaleString("de-DE", { maximumFractionDigits: 1 })} km`;
+}
+
+// Beschreibt die Lage auch ohne Karte.
+function describeLocation(place) {
+  const { east, north } = offsetBetween(MARKET_SQUARE, place);
+  const distance = Math.hypot(east, north);
+  const angle = (Math.atan2(east, north) * 180) / Math.PI;
+  const direction = DIRECTIONS[(Math.round(angle / 45) + 8) % 8];
+
+  return distance < 75
+    ? "direkt am Marktplatz"
+    : `rund ${formatDistance(distance)} ${direction} vom Marktplatz`;
+}
+
+// Orte mit geplanten Vorhaben, die auf der Karte des Stadtgebiets liegen
+function createLocations(sites, years, city) {
+  return sites
+    .filter((site) => isInView(city, site) && !LOCATION_EXCLUDED.includes(site.id))
+    .map(({ id, name, lat, lon, total }) => ({
+      name,
+      lat,
+      lon,
+      amount: total,
+      period: `${years[0]} bis ${years.at(-1)}`,
+      location: describeLocation({ lat, lon }),
+      href: `vorhabenkarte.html#ort=${encodeURIComponent(id)}`
+    }));
+}
+
+// Zu jedem Ort drei Lagen zur Auswahl, für alle, die ohne Karte antworten
+function createLocationQuestions(places, count) {
+  return shuffle(places)
+    .slice(0, count)
+    .map((place) => {
+      const choices = [place];
+
+      for (const other of shuffle(places)) {
+        if (
+          choices.length < 3 &&
+          distanceBetween(place, other) >= LOCATION_SPACING &&
+          choices.every(({ location }) => location !== other.location)
+        ) {
+          choices.push(other);
+        }
+      }
+
+      return { type: "location", ...place, choices: shuffle(choices) };
+    });
+}
+
+function scoreDistance(meters) {
+  const index = LOCATION_LIMITS.findIndex((limit) => meters <= limit);
+
+  return index < 0 ? 0 : QUIZ_POINTS - index;
+}
+
 /* Runde */
 
-function createRound(mode, { timeline, estimates }) {
-  if (mode === "timeline") {
-    return createTimelineQuestions(timeline, QUIZ_LENGTH);
-  }
+const QUESTION_CREATORS = {
+  timeline: createTimelineQuestions,
+  estimate: createEstimateQuestions,
+  location: createLocationQuestions
+};
 
-  if (mode === "estimate") {
-    return createEstimateQuestions(estimates, QUIZ_LENGTH);
-  }
+// "data" enthält je Spiel die Einträge, "mixed" wechselt zwischen allen ab.
+function createRound(mode, data) {
+  const types = mode === "mixed" ? Object.keys(QUESTION_CREATORS) : [mode];
+  const count = QUIZ_LENGTH / types.length;
+  const groups = types.map((type) => QUESTION_CREATORS[type](data[type], count));
 
-  const half = QUIZ_LENGTH / 2;
-  const guesses = createEstimateQuestions(estimates, half);
-
-  return createTimelineQuestions(timeline, half).flatMap((question, index) => [
-    question,
-    guesses[index]
-  ]);
+  return groups[0].flatMap((_, index) => groups.map((group) => group[index]));
 }
