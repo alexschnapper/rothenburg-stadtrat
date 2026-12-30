@@ -1,19 +1,25 @@
 /* Karte der Vorhaben, ergänzt budget.css */
 
-.project-maps {
+/* Breite Seiten: Karte links, Einzelheiten rechts daneben */
+.map-layout {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 20px;
+  grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+  gap: 24px;
   align-items: start;
 }
 
-.project-maps figure {
-  margin: 0;
+/* Bleibt im Bild, während rechts die Einzelheiten weiterlaufen. */
+.map-layout > div:first-child {
+  position: sticky;
+  top: 12px;
 }
 
-.project-maps figcaption {
-  margin-bottom: 6px;
-  font-weight: 750;
+.map-layout + p + p {
+  margin-top: 16px;
+}
+
+.map-frame {
+  position: relative;
 }
 
 .project-map {
@@ -31,47 +37,45 @@
   stroke-linejoin: round;
 }
 
-.map-river {
+.project-map path,
+.map-pointer line {
+  vector-effect: non-scaling-stroke;
+}
+
+/* Vergrößert verschiebt der Finger die Karte statt der Seite. */
+.project-map.is-zoomed {
+  touch-action: none;
+  cursor: grab;
+}
+
+.map-ground {
+  fill: var(--surface-soft);
+}
+
+.project-map .map-river {
   stroke: #8fb8d6;
-  stroke-width: 10;
+  stroke-width: 6px;
 }
 
-.map-rail {
+.project-map .map-rail {
   stroke: #77716a;
-  stroke-width: 4;
-  stroke-dasharray: 14 8;
+  stroke-width: 2px;
+  stroke-dasharray: 8 5;
 }
 
-.map-minor {
+.project-map .map-minor {
   stroke: #ddd4c6;
-  stroke-width: 5;
+  stroke-width: 2px;
 }
 
-.map-major {
+.project-map .map-major {
   stroke: #c7b9a4;
-  stroke-width: 9;
+  stroke-width: 4px;
 }
 
-.map-wall {
+.project-map .map-wall {
   stroke: #77716a;
-  stroke-width: 6;
-}
-
-.map-inset {
-  fill: rgb(255 255 255 / 70%);
-  stroke: var(--ink);
-  stroke-width: 4;
-  stroke-dasharray: 16 10;
-}
-
-.project-map text {
-  font-size: 48px;
-  font-weight: 750;
-  text-anchor: middle;
-}
-
-.map-label {
-  fill: var(--ink);
+  stroke-width: 3px;
 }
 
 .map-marker {
@@ -81,7 +85,7 @@
 
 .map-pointer line {
   stroke: var(--ink);
-  stroke-width: 4;
+  stroke-width: 1.5px;
 }
 
 .map-pointer circle {
@@ -89,32 +93,130 @@
 }
 
 .map-disc {
+  fill: var(--slice-color);
+  stroke: var(--surface);
+  stroke-width: 2;
+}
+
+.project-map .map-icon {
+  stroke: #ffffff;
+  stroke-width: 1.8px;
+}
+
+/* Ohne Ausgaben im gewählten Jahr: nur Umriss */
+.map-marker.is-empty .map-disc {
   fill: var(--surface);
-  stroke: var(--ink);
-  stroke-width: 6;
+  stroke: var(--slice-color);
+  stroke-dasharray: 4 3;
 }
 
-.map-marker:hover .map-disc {
-  fill: var(--surface-wood);
+.project-map .is-empty .map-icon {
+  stroke: var(--slice-color);
 }
 
-/* Auswahl: gefüllt und mit weißer Zahl */
+.map-marker:hover .map-disc,
 .map-marker[aria-pressed="true"] .map-disc {
-  fill: var(--ink);
-}
-
-.map-marker[aria-pressed="true"] text {
-  fill: #ffffff;
+  stroke: var(--ink);
+  stroke-width: 4;
 }
 
 .map-marker:focus-visible .map-disc {
   stroke: var(--focus);
-  stroke-width: 16;
+  stroke-width: 5;
+}
+
+/* Piktogramm neben dem Namen des Bereichs */
+.category-icon {
+  flex: none;
+  width: 24px;
+  height: 24px;
+  padding: 3px;
+  background: var(--slice-color);
+  border-radius: 50%;
+}
+
+.category-icon path {
+  fill: none;
+  stroke: #ffffff;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* Namensschild und Zoom liegen über der Karte. */
+.budget-page .map-name {
+  position: absolute;
+  z-index: 2;
+  width: max-content;
+  max-width: min(260px, 80%);
+  margin: 0;
+  padding: 6px 10px;
+  font-size: var(--text-sm);
+  color: var(--on-dark);
+  pointer-events: none;
+  background: var(--ink);
+  border-radius: var(--radius-sm);
+  translate: -50% 0;
+}
+
+.map-name strong {
+  display: block;
+}
+
+.map-zooms {
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  display: grid;
+  gap: 6px;
+}
+
+.map-zoom {
+  width: 44px;
+  height: 44px;
+  font: inherit;
+  font-size: var(--text-xl);
+  font-weight: 750;
+  line-height: 1;
+  color: var(--ink);
+  cursor: pointer;
+  background: var(--surface);
+  border: 1px solid var(--muted);
+  border-radius: var(--radius-sm);
+}
+
+.map-zoom:hover {
+  background: var(--surface-hover);
+}
+
+.map-zoom[aria-disabled="true"] {
+  color: var(--control-line);
+  cursor: default;
+}
+
+.map-zoom:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+}
+
+.place-categories {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 16px;
+}
+
+.budget-page .place-categories {
+  margin: 6px 0;
+}
+
+.place-category {
+  display: inline-flex;
+  gap: 6px;
+  align-items: center;
 }
 
 .place-details {
   min-height: 9em;
-  margin: 16px 0;
   padding: 14px 18px;
   background: var(--surface-soft);
   border-radius: var(--radius-md);
@@ -188,13 +290,9 @@
 .map-halo {
   pointer-events: none;
   fill: rgb(196 100 31 / 26%);
-  stroke: #9c653d;
-  stroke-width: 3;
-}
-
-.map-marker.is-empty .map-disc {
-  stroke-width: 4;
-  stroke-dasharray: 10 8;
+  stroke: var(--wood);
+  stroke-width: 1.5px;
+  vector-effect: non-scaling-stroke;
 }
 
 .map-check {
@@ -204,8 +302,7 @@
 .project-map .is-found .map-check {
   display: inline;
   stroke: #1a7a4c;
-  stroke-width: 11;
-  paint-order: stroke;
+  stroke-width: 3.5px;
 }
 
 .project-map .is-filtered {
@@ -215,16 +312,6 @@
 @media (prefers-reduced-motion: no-preference) {
   .map-halo {
     transition: r 700ms ease-out;
-  }
-
-  .map-marker[aria-pressed="true"] .map-disc {
-    animation: map-pop 350ms ease-out;
-  }
-}
-
-@keyframes map-pop {
-  50% {
-    r: 62px;
   }
 }
 
@@ -369,34 +456,27 @@
   content: "✗ " / "Deine Antwort: ";
 }
 
-@media (max-width: 600px) {
-  .project-maps {
+@media (max-width: 900px) {
+  .map-layout {
     grid-template-columns: minmax(0, 1fr);
+  }
 
-    /* Nutzt den Kartenrand mit, damit die Nummern groß genug bleiben. */
-    margin: 0 -6px;
+  .map-layout > div:first-child {
+    position: static;
+  }
+}
+
+@media (max-width: 600px) {
+  /* Nutzt den Kartenrand mit, damit die Zeichen mehr Platz haben. */
+  .map-frame {
+    margin: 0 -8px;
   }
 }
 
 @media (forced-colors: active) {
-  .map-marker .map-disc {
-    fill: Canvas;
-    stroke: CanvasText;
-  }
-
-  .map-marker text {
-    fill: CanvasText;
-  }
-
+  .project-map,
+  .category-icon,
   .place-bar {
     forced-color-adjust: none;
-  }
-
-  .map-marker[aria-pressed="true"] .map-disc {
-    fill: Highlight;
-  }
-
-  .map-marker[aria-pressed="true"] text {
-    fill: HighlightText;
   }
 }

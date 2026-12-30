@@ -12,10 +12,10 @@ test.describe("Karte der Vorhaben", () => {
     const places = page.locator(".place-list > li");
 
     await expect(places).toHaveCount(26);
-    // Eine Kreuzung liegt außerhalb der beiden Karten.
+    // Eine Kreuzung liegt außerhalb der Karte.
     await expect(markers).toHaveCount(25);
     await expect(
-      places.filter({ hasText: "Liegt außerhalb der beiden Karten." })
+      places.filter({ hasText: "Liegt außerhalb der Karte." })
     ).toHaveCount(1);
     await expect(page.locator("#mapSummary")).toContainText(
       "31 Vorhaben an 26 Orten"
@@ -23,25 +23,24 @@ test.describe("Karte der Vorhaben", () => {
     await expect(places.first()).toContainText("Baugebiet Am Himmelweiher");
     await expect(places.first()).toContainText("6.170.000\u00a0€");
 
-    // Karte und Liste nennen dieselben Nummern und Namen.
+    // Karte und Liste nennen dieselben Orte.
     const names = await page.locator(".place-list h3").evaluateAll((headings) =>
       headings.map((heading) => heading.firstChild.textContent)
     );
     for (const label of await markers.evaluateAll((elements) =>
       elements.map((element) => element.getAttribute("aria-label"))
     )) {
-      const [, number, name] = label.match(/^(\d+)\. (.+), \d+ Vorhaben, 2027 bis 2030: /);
-      expect(names[Number(number) - 1]).toBe(name);
+      expect(names.some((name) => label.startsWith(`${name}, `))).toBe(true);
     }
   });
 
   test("lässt sich per Tastatur bedienen", async ({ page }) => {
     await open(page);
     const details = page.locator("#placeDetails");
-    const hall = page.getByRole("button", { name: /^\d+\. Reichsstadthalle/ });
-    const school = page.getByRole("button", { name: /^\d+\. .*Mittelschule/ });
+    const hall = page.getByRole("button", { name: /^Reichsstadthalle, / });
+    const school = page.getByRole("button", { name: /^Valentin-Ickelsamer-Mittelschule, / });
 
-    await expect(details).toContainText("Wähle eine Nummer");
+    await expect(details).toContainText("Wähle einen Ort");
     await hall.focus();
     await page.keyboard.press("Enter");
     await expect(hall).toHaveAttribute("aria-pressed", "true");
@@ -54,12 +53,12 @@ test.describe("Karte der Vorhaben", () => {
 
     await page.keyboard.press("Escape");
     await expect(school).toHaveAttribute("aria-pressed", "false");
-    await expect(details).toContainText("Wähle eine Nummer");
+    await expect(details).toContainText("Wähle einen Ort");
   });
 
   test("zeigt die Angaben nach dem Antippen im Bild", async ({ page }) => {
     await open(page);
-    await page.getByRole("button", { name: /^\d+\. .*Himmelweiher/ }).click();
+    await page.getByRole("button", { name: /^Baugebiet Am Himmelweiher, / }).click();
     await expect(page.locator("#placeDetails h3").first()).toBeInViewport();
   });
 
@@ -72,6 +71,10 @@ test.describe("Karte der Vorhaben", () => {
         .evaluate((element) => Number(element.getAttribute("r")));
     const all = await radius();
 
+    // Kommende Jahre: Der rechte Pfeil beginnt vorn.
+    await page.getByRole("button", { name: "Nächstes Jahr" }).click();
+    await expect(summary).toContainText("2027: ");
+    await page.getByRole("button", { name: "Jahr: 2027" }).click();
     await page.getByRole("button", { name: "2028", exact: true }).click();
     await expect(summary).toContainText("2028: ");
     expect(await radius()).toBeLessThan(all);
@@ -85,8 +88,63 @@ test.describe("Karte der Vorhaben", () => {
     await expect(summary).toContainText("an 2 Orten");
 
     await page.getByRole("button", { name: "Alle Bereiche" }).click();
-    await page.getByRole("button", { name: "Alle Jahre" }).click();
+    await page.getByRole("button", { name: "Jahr: 2028" }).click();
+    await page.getByRole("button", { name: "Alle Jahre", exact: true }).click();
     await expect(summary).toContainText("31 Vorhaben an 26 Orten");
+  });
+
+  test("nennt den Namen eines angetippten Orts", async ({ page }) => {
+    await open(page);
+    const name = page.locator(".map-name");
+
+    await expect(name).toBeHidden();
+    await page.getByRole("button", { name: /^Reichsstadthalle, / }).click();
+    await expect(name).toContainText("Reichsstadthalle");
+    await page.keyboard.press("Escape");
+    await expect(name).toBeHidden();
+  });
+
+  test("lässt sich vergrößern und verschieben", async ({ page, isMobile }) => {
+    await page.emulateMedia({ reducedMotion: "reduce" });
+    await open(page);
+    const map = page.locator(".project-map");
+    const smaller = page.getByRole("button", { name: "Karte verkleinern" });
+    const box = () => map.getAttribute("viewBox");
+    const whole = await box();
+
+    await expect(smaller).toHaveAttribute("aria-disabled", "true");
+    await page.getByRole("button", { name: "Karte vergrößern" }).click();
+    const zoomed = await box();
+    expect(zoomed).not.toBe(whole);
+
+    if (!isMobile) {
+      await map.scrollIntoViewIfNeeded();
+      const { x, y, width, height } = await map.boundingBox();
+      await page.mouse.move(x + width / 2, y + height / 2);
+      await page.mouse.down();
+      await page.mouse.move(x + width / 2 - 60, y + height / 2 - 40, { steps: 4 });
+      await page.mouse.up();
+      expect(await box()).not.toBe(zoomed);
+      // Verschieben wählt nichts aus.
+      await expect(page.locator("#placeDetails")).toContainText("Wähle einen Ort");
+    }
+
+    // Mit der Tastatur erreichte Orte kommen ins Bild.
+    const outside = page.getByRole("button", { name: /^Bauschuttdeponie/ });
+    await outside.focus();
+    await expect
+      .poll(() =>
+        outside.evaluate((element) => {
+          const frame = element.closest("svg").getBoundingClientRect();
+          const { left, right } = element.getBoundingClientRect();
+
+          return left >= frame.left && right <= frame.right;
+        })
+      )
+      .toBe(true);
+
+    await smaller.click();
+    expect(await box()).toBe(whole);
   });
 
   test("spielt die Jahre ab und hält an", async ({ page }) => {
@@ -105,9 +163,9 @@ test.describe("Karte der Vorhaben", () => {
     const details = page.locator("#placeDetails h3").first();
 
     await page.getByRole("button", { name: "Nächster Ort" }).click();
-    await expect(details).toContainText("1. Baugebiet Am Himmelweiher");
+    await expect(details).toContainText("Baugebiet Am Himmelweiher");
     await page.getByRole("button", { name: "Vorheriger Ort" }).click();
-    await expect(details).toContainText("26. ");
+    await expect(details).toContainText("Bauschuttdeponie");
     await page.getByRole("button", { name: "Zufälliger Ort" }).click();
     await expect(page.locator("#tourText")).toHaveText("Entdeckt: 3 von 26 Orten");
     await expect(page).toHaveURL(/#ort=/);
@@ -157,7 +215,7 @@ test.describe("Karte der Vorhaben", () => {
       route.fulfill({ status: 404 })
     );
     await open(page);
-    await page.getByRole("button", { name: /^\d+\. Reichsstadthalle/ }).click();
+    await page.getByRole("button", { name: /^Reichsstadthalle, / }).click();
     await expect(page.locator("#placeDetails")).toContainText("2.847.680\u00a0€");
     await expect(page.locator("#placeDetails").getByRole("link")).toHaveCount(0);
   });
@@ -196,7 +254,7 @@ test.describe("Karte der Vorhaben", () => {
   });
 
   for (const width of [320, 375, 768, 1200]) {
-    test(`passt bei ${width} Pixeln, ohne verdeckte Nummern`, async ({
+    test(`passt bei ${width} Pixeln, ohne verdeckte Zeichen`, async ({
       page
     }) => {
       await page.setViewportSize({ width, height: 800 });

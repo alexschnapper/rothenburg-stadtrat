@@ -26,14 +26,15 @@ function moveInYearGrid(event, buttons) {
 
 /*
  * Füllt "container". "years" ist aufsteigend sortiert, "allLabel" bietet
- * zusätzlich den Wert "" für alle Jahre an. "onChange" läuft nur nach einer
+ * zusätzlich den Wert "" für alle Jahre an. Das neueste Jahr steht vorn, mit
+ * "isUpcoming" das früheste, zum Beispiel bei einer Planung. "onChange" läuft nur nach einer
  * Auswahl von Hand, nicht nach set().
  */
 function createYearPicker(
   container,
-  { label, years, allLabel = "", hasArrows = true, onChange = () => {} }
+  { label, years, allLabel = "", hasArrows = true, isUpcoming = false, onChange = () => {} }
 ) {
-  const values = [...years].reverse();
+  const values = isUpcoming ? [...years] : [...years].reverse();
   const current = createElement("span", "year-picker-value");
   const toggle = createElement(
     "button",
@@ -79,9 +80,15 @@ function createYearPicker(
         createArrow(1, "›", uiText("yearPicker.next", "Nächstes Jahr"))
       ]
     : [];
-  // Von "Alle Jahre" führt der linke Pfeil zum neuesten Jahr.
-  const neighbor = (step) =>
-    value ? years[years.indexOf(value) + step] : step < 0 ? years.at(-1) : undefined;
+  // Von "Alle Jahre" führt der linke Pfeil zum neuesten Jahr, bei kommenden
+  // Jahren der rechte zum frühesten.
+  const neighbor = (step) => {
+    if (value) {
+      return years[years.indexOf(value) + step];
+    }
+
+    return step === (isUpcoming ? 1 : -1) ? values[1] : undefined;
+  };
 
   const set = (year) => {
     value = values.includes(year) ? year : values[0];

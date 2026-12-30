@@ -87,7 +87,7 @@
       <p class="eyebrow">Haushalt 2027, Entwurf</p>
       <h1>Karte der Vorhaben</h1>
       <p class="lead">
-        Wo die Stadt von 2027 bis 2030 investieren will.
+        Wo die Stadt Rothenburg ob der Tauber von 2027 bis 2030 investieren will.
       </p>
     </header>
 
@@ -106,22 +106,26 @@
       <section class="budget-card" aria-labelledby="mapTitle">
         <h2 id="mapTitle">Karte</h2>
         <p>
-          Je größer der Kreis, desto höher die geplanten Ausgaben. Die Nummern
-          zeigen die Reihenfolge nach der Summe aller Jahre. Alle Orte stehen
+          Je größer der Kreis, desto höher die geplanten Ausgaben. Das
+          Piktogramm zeigt den Bereich mit den höchsten Ausgaben. Alle Orte stehen
           auch <a href="#listTitle">in der Liste</a>.
         </p>
         <div id="mapFilters" class="map-filters"></div>
         <p id="mapSummary" class="map-summary" role="status"></p>
-        <div id="projectMaps" class="project-maps"></div>
-        <div class="map-tour">
-          <div id="tourButtons" class="map-tour-buttons"></div>
-          <p>
-            <label id="tourText" for="tourProgress"></label>
-            <progress id="tourProgress" value="0"></progress>
-          </p>
+        <div class="map-layout">
+          <div>
+            <div id="projectMap"></div>
+            <div class="map-tour">
+              <div id="tourButtons" class="map-tour-buttons"></div>
+              <p>
+                <label id="tourText" for="tourProgress"></label>
+                <progress id="tourProgress" value="0"></progress>
+              </p>
+            </div>
+          </div>
+          <div id="placeDetails" class="place-details"></div>
         </div>
         <p id="placeStatus" class="visually-hidden" role="status"></p>
-        <div id="placeDetails" class="place-details"></div>
         <p>
           Kartendaten:
           <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">© OpenStreetMap-Mitwirkende, ODbL</a>
@@ -238,6 +242,14 @@
   ></script>
   <script
     src="assets/js/project-quiz.js"
+    defer
+  ></script>
+  <script
+    src="assets/js/year-picker.js"
+    defer
+  ></script>
+  <script
+    src="assets/js/project-map-view.js"
     defer
   ></script>
   <script

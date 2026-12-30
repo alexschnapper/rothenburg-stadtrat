@@ -95,7 +95,7 @@ fehlt er noch; die Seite weist dann darauf hin.
 - jedes Diagramm auch als Tabelle
 - Karte der Vorhaben: wo die Stadt von 2027 bis 2030 investieren will, auch als Liste
 
-![Zwei Karten mit nummerierten Orten, daneben die Vorhaben eines Orts](docs/images/project-map.png)
+![Karte mit Piktogrammen für die Orte, daneben die Vorhaben eines Orts](docs/images/project-map.png)
 
 ### Überall
 
@@ -149,7 +149,7 @@ assets/
                             sessions.js, meetings.js, agenda.js, archive.js, year-picker.js, ring-chart.js, topics.js
                             (Sitzungen),
                             budget-*.js (Haushalt),
-                            project-map.js, project-quiz.js (Karte der Vorhaben)
+                            project-map*.js, project-quiz.js (Karte der Vorhaben)
 data/
 ├── room.json               Raumgeometrie und Fraktionsbereiche
 ├── factions.json           Fraktionen
