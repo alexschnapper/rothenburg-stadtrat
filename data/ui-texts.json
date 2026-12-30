@@ -232,7 +232,15 @@
     "limitCommittees": "Ausschüsse sind nicht mitgezählt, weil dort viele Tagesordnungen fehlen. Auch nichtöffentliche Punkte fehlen.",
     "limitMeaning": "Die Zahl der Punkte sagt nichts über Dauer, Bedeutung oder Kosten.",
     "limitBudget": "Ausgaben stehen hier nicht daneben: Die Themen passen nicht genau zu den Aufgabenbereichen im Haushalt.",
-    "budgetLink": "Ausgaben nach Aufgabenbereichen im Haushalt"
+    "budgetLink": "Ausgaben nach Aufgabenbereichen im Haushalt",
+    "onePoint": "1 Punkt",
+    "points": "{count} Punkte",
+    "showPoints": "Diese Punkte ansehen: {count}",
+    "byYear": "Punkte je Jahr",
+    "rest": "Übrige Themen: {count}",
+    "ringTotal": "Schlagwörter",
+    "ringNote": "100 Prozent sind alle vergebenen Schlagwörter: {total}. Das sind mehr als die {items} Punkte, weil viele zwei haben.",
+    "byYearNote": "Für manche Jahre sind weniger Sitzungen eingepflegt, dann sind es auch weniger Punkte."
   },
   "tags": {
     "bauen": "Bauen & Wohnen",

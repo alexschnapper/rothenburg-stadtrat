@@ -1,0 +1,289 @@
+/*
+ * Umschalter und Ring auf den Haushaltsseiten und bei den Themen im Stadtrat.
+ * Skript: assets/js/ring-chart.js
+ */
+
+/* Umschalter und Ring: Nummer und Farbe gehören zusammen */
+
+.view-switch {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  margin: 0 0 14px;
+}
+
+.view-switch-label {
+  margin-right: 4px;
+  font-weight: 750;
+}
+
+.view-button {
+  display: inline-flex;
+  gap: 8px;
+  align-items: center;
+}
+
+/* Der Abstand kommt hier aus "gap". */
+.archive-chip.view-button[aria-pressed="true"]::before {
+  content: "✓" / "";
+}
+
+.view-icon {
+  flex: none;
+  width: 16px;
+  height: 16px;
+  fill: currentcolor;
+}
+
+.ring-overview {
+  display: grid;
+  grid-template-columns: minmax(200px, 320px) minmax(0, 1fr);
+  gap: 24px 36px;
+  align-items: center;
+}
+
+/* Mit Details: links Ring und Legende klein, rechts die Einzelheiten */
+.ring-chart.has-detail {
+  display: grid;
+  grid-template-columns: 290px minmax(0, 1fr);
+  gap: 24px 32px;
+  align-items: start;
+}
+
+.has-detail .ring-overview {
+  grid-template-columns: minmax(0, 1fr);
+  gap: 12px;
+}
+
+.has-detail .ring {
+  max-width: 200px;
+  margin: 0 auto;
+}
+
+.has-detail .ring-button .area-examples {
+  display: none;
+}
+
+.ring {
+  width: 100%;
+}
+
+.slice-0,
+.slice-area-7 {
+  --slice-color: #c4641f;
+}
+
+.slice-1,
+.slice-area-4 {
+  --slice-color: #174f93;
+}
+
+.slice-2,
+.slice-area-0 {
+  --slice-color: #1a9a86;
+}
+
+.slice-3,
+.slice-area-6 {
+  --slice-color: #a8447f;
+}
+
+.slice-4,
+.slice-area-2 {
+  --slice-color: #5b7f12;
+}
+
+.slice-area-3 {
+  --slice-color: #4a6fd8;
+}
+
+.slice-area-8 {
+  --slice-color: #6a4fd0;
+}
+
+.slice-area-1 {
+  --slice-color: #2f7fc1;
+}
+
+.slice-area-5 {
+  --slice-color: #8a6a00;
+}
+
+.slice-rest {
+  --slice-color: #6c6861;
+}
+
+.ring-slice {
+  cursor: pointer;
+  fill: none;
+  stroke: var(--slice-color);
+  stroke-width: 34px;
+}
+
+.ring-slice.is-active {
+  stroke-width: 42px;
+}
+
+.ring-gap {
+  pointer-events: none;
+  stroke: var(--surface);
+  stroke-width: 2px;
+}
+
+.ring text {
+  pointer-events: none;
+  text-anchor: middle;
+}
+
+.ring-number {
+  font-size: 15px;
+  font-weight: 800;
+  fill: var(--on-dark);
+  dominant-baseline: central;
+}
+
+.ring-main {
+  font-size: 24px;
+  font-weight: 800;
+  fill: var(--ink);
+}
+
+.ring-sub {
+  font-size: 13px;
+  fill: var(--text-soft);
+}
+
+.ring-legend {
+  display: grid;
+  gap: 4px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.ring-button {
+  display: flex;
+  gap: 12px;
+  width: 100%;
+  min-height: 44px;
+  padding: 8px 10px;
+  font: inherit;
+  text-align: left;
+  color: var(--ink);
+  cursor: pointer;
+  background: transparent;
+  border: 2px solid transparent;
+  border-radius: var(--radius-sm);
+}
+
+.ring-button:hover {
+  background: var(--surface-hover);
+}
+
+.ring-button:focus-visible,
+.view-button:focus-visible,
+.ring-detail-head .archive-chip:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+}
+
+.ring-button[aria-expanded="true"] {
+  background: var(--surface-soft);
+  border-color: var(--ink);
+}
+
+/* Pfeil wie in der Balkenliste: Hier geht es zu den Einzelheiten. */
+.ring-button::after {
+  flex: none;
+  width: 0.55em;
+  height: 0.55em;
+  margin: 0.45em 0.2em 0 auto;
+  border: solid var(--ink);
+  border-width: 2.5px 2.5px 0 0;
+  content: "";
+  transform: rotate(45deg);
+}
+
+.ring-button .area-name {
+  font-weight: 750;
+  overflow-wrap: anywhere;
+}
+
+.ring-button .area-examples,
+.ring-amount {
+  display: block;
+}
+
+.ring-marker {
+  display: grid;
+  flex: none;
+  place-content: center;
+  width: 26px;
+  height: 26px;
+  font-weight: 800;
+  line-height: 1;
+  color: var(--on-dark);
+  background: var(--slice-color);
+  border-radius: 6px;
+}
+
+.ring-detail {
+  min-width: 0;
+  padding: 16px 20px 20px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  scroll-margin-top: 12px;
+}
+
+.ring-detail-head {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.ring-detail .ring-detail-head h3 {
+  flex: 1 1 200px;
+  margin: 0;
+}
+
+.budget-card .ring-note,
+.topics .ring-note {
+  margin: 14px 0;
+  color: var(--text-soft);
+}
+
+@media (max-width: 900px) {
+  .ring-chart.has-detail {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .ring-overview {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .ring {
+    max-width: 280px;
+    margin: 0 auto;
+  }
+
+  .ring-button {
+    padding: 8px 4px;
+  }
+
+  .ring-detail {
+    padding: 14px 12px;
+  }
+}
+
+@media (forced-colors: active) {
+  .ring,
+  .ring-marker {
+    forced-color-adjust: none;
+  }
+}

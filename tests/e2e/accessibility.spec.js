@@ -97,6 +97,17 @@ test.describe("Automatische Prüfung auf Barrieren", () => {
     await expectNoViolations(page, "#archiveYear");
   });
 
+  test("Themen als Ring und Wolke", async ({ page }) => {
+    await page.goto("/sitzungen.html");
+    const topics = page.locator("#topics");
+
+    await topics.getByRole("button", { name: "Ring" }).click();
+    await topics.locator(".ring-button").first().click();
+    await expectNoViolations(page);
+    await topics.getByRole("button", { name: "Wolke" }).click();
+    await expectNoViolations(page);
+  });
+
   test("Neuigkeiten", async ({ page }) => {
     await page.goto("/neuigkeiten.html");
     await expect(page.locator(".news-list").first()).toBeVisible();

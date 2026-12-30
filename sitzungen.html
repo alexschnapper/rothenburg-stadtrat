@@ -48,6 +48,10 @@
     rel="stylesheet"
     href="assets/css/seatmap.css"
   >
+  <link
+    rel="stylesheet"
+    href="assets/css/ring-chart.css"
+  >
 </head>
 
 <body>
@@ -339,12 +343,13 @@
         Wie viele Tagesordnungspunkte zu einem Thema gehören. Wähle ein Thema,
         um die gezählten Punkte zu sehen.
       </p>
-      <p class="search-field topics-year">
-        <label for="topicsYear" data-ui-text="topics.yearLabel">Zeitraum</label>
-        <select id="topicsYear"></select>
-      </p>
+      <!-- Füllt topics.js über year-picker.js -->
+      <div id="topicsYear"></div>
       <p id="topicsBasis" class="topics-basis" role="status"></p>
+      <!-- Hier setzt topics.js den Umschalter für die Darstellung ein -->
       <ul id="topicsList" class="archive-list topics-list" role="list"></ul>
+      <div id="topicsRing" class="ring-view" hidden></div>
+      <ul id="topicsCloud" class="topics-cloud" role="list" hidden></ul>
       <details class="topics-values">
         <summary data-ui-text="topics.tableTitle">Alle Jahre als Tabelle</summary>
         <div
@@ -488,6 +493,10 @@
   ></script>
   <script
     src="assets/js/archive.js"
+    defer
+  ></script>
+  <script
+    src="assets/js/ring-chart.js"
     defer
   ></script>
   <script

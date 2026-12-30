@@ -71,7 +71,7 @@ Mitgliederliste sagt nichts über den genauen Sitzplatz aus.
 - gefasste Beschlüsse und Abstimmungsergebnisse, soweit der Beschlusstext eingepflegt ist
 - Suche über alle eingepflegten Tagesordnungen und Beschlüsse, einzugrenzen nach Schlagwort, Fraktionsantrag, Ergebnis (Gegenstimmen, anders als vorgeschlagen), Gremium und Jahr
 - vergangene Sitzungen als Monatskalender mit Liste, mit einem Klick nach Gremien gefiltert
-- Themen im Stadtrat: Zahl der Tagesordnungspunkte je Schlagwort und Jahr, ohne Ausschüsse
+- Themen im Stadtrat: Zahl der Tagesordnungspunkte je Schlagwort und Jahr als Balken, Ring oder Wort-Wolke, ohne Ausschüsse
 
 Die Beschlussvorschläge stammen von der Verwaltung. Beschluss und Ergebnis der
 Abstimmung stehen daneben, soweit ein Beschlusstext vorliegt. Bei vielen Punkten
@@ -145,7 +145,7 @@ assets/
 ├── images/                 Vorschaubild beim Teilen, Symbole der Bereiche und des Browser-Tabs
 ├── css/                    tokens.css (Farben, Größen), seatmap.css (gemeinsam), budget.css (Haushalt)
 └── js/                     site.js (gemeinsam), overview.js (Übersicht), seatmap.js (Plan),
-                            sessions.js, meetings.js, agenda.js, archive.js, year-picker.js, topics.js
+                            sessions.js, meetings.js, agenda.js, archive.js, year-picker.js, ring-chart.js, topics.js
                             (Sitzungen),
                             budget-*.js (Haushalt),
                             project-map.js (Karte der Vorhaben)

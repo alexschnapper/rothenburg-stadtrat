@@ -9,6 +9,7 @@ Die Versionsnummern folgen [Semantic Versioning](https://semver.org/lang/de/).
 
 ### Added
 
+- Sitzungen: Themen im Stadtrat auch als Ring und als Wort-Wolke, mit Jahresauswahl zum Blättern
 - Sitzungen: Monatskalender für vergangene Sitzungen mit Auswahl von Jahr, Monat und Tag; die Suche nutzt dieselbe Jahresauswahl
 - Seite „Neuigkeiten“: was bei Sitzungen, Haushalt, Sitzplan und Website dazugekommen ist, nach Tagen sortiert; die neuesten drei Einträge stehen oben auf der Übersicht
 - Symbole für Sitzplan, Sitzungen und Haushalt auf der Übersicht und neben den Seitentiteln, dazu ein Symbol im Browser-Tab

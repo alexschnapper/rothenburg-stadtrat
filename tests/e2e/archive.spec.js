@@ -226,9 +226,12 @@ test.describe("Vergangene Sitzungen", () => {
     await page.locator("#archiveTitle").click();
     await expect(panel).toBeHidden();
 
-    await page.getByRole("button", { name: "Nächstes Jahr" }).click();
+    const next = page
+      .locator("#archiveYear")
+      .getByRole("button", { name: "Nächstes Jahr" });
+    await next.click();
     await expect(toggle).toHaveText("Jahr: 2026");
-    await expect(page.getByRole("button", { name: "Nächstes Jahr" })).toBeDisabled();
+    await expect(next).toBeDisabled();
   });
 
   test("zeigt bei unbekannter Sitzung einen Hinweis", async ({ page }) => {
