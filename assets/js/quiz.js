@@ -3,9 +3,10 @@
  * Gespeichert wird nichts.
  */
 const QUIZ_MODES = [
-  ["mixed", "Gemischt", "Zeitstrahl und Schätzen im Wechsel"],
+  ["location", "Wo liegt das?", "Orte mit geplanten Vorhaben auf der Karte finden"],
   ["timeline", "Zeitstrahl", "Echte Tagesordnungspunkte nach Datum ordnen"],
-  ["estimate", "Schätzrunde", "Beträge aus dem Haushalt schätzen"]
+  ["estimate", "Schätzrunde", "Beträge aus dem Haushalt schätzen"],
+  ["mixed", "Gemischt", "Alle drei Spiele im Wechsel"]
 ];
 const CHEER_DURATION = 2600;
 const QUIZ_SECONDS = 60;
@@ -17,6 +18,8 @@ const quizState = {
   data: null,
   mode: "mixed",
   isTimed: true,
+  // Drei Lagen zur Auswahl statt der Karte
+  isMapless: false,
   questions: [],
   index: 0,
   points: []
@@ -149,7 +152,16 @@ function revealQuiz() {
 
 /* Auflösung */
 
-function finishQuestion(points, text, solution) {
+// Die Zahl steht immer dabei, die Farbe ist nur Zugabe.
+function createPointsBadge(points) {
+  const badge = createElement("span", `quiz-badge has-${points}`, String(points));
+
+  badge.setAttribute("aria-hidden", "true");
+
+  return badge;
+}
+
+function finishQuestion(points, text, ...solution) {
   const { index, questions } = quizState;
   const isLast = index + 1 === questions.length;
   const next = createQuizButton(
@@ -163,9 +175,14 @@ function finishQuestion(points, text, solution) {
   stopCountdown();
   quizState.points.push(points);
   document.getElementById("quizAnswer").replaceChildren(
-    createElement("p", "quiz-verdict", text),
+    createElement(
+      "p",
+      "quiz-verdict",
+      createPointsBadge(points),
+      createElement("span", "", text)
+    ),
     points === 0 ? createElement("p", "quiz-comfort", QUIZ_COMFORT) : "",
-    solution,
+    ...solution,
     createElement("div", "quiz-actions", next)
   );
   setQuizStatus(points === 0 ? `${text} ${QUIZ_COMFORT}` : text);
@@ -365,16 +382,260 @@ function createEstimateAnswer(question) {
   return { area, finish: () => finish() };
 }
 
+/* Wo liegt das? */
+
+const createMapMark = (point, className, ...content) => {
+  const { x, y } = projectPosition(quizState.data.map.city, point);
+
+  return createSvgElement(
+    "g",
+    { class: `quiz-mark ${className}`, transform: `translate(${x} ${y})` },
+    createSvgElement("circle", { r: 26 }),
+    ...content
+  );
+};
+
+/*
+ * Beschriftung eines Punktes, in Prozent der Karte. Am oberen und unteren Rand
+ * steht sie daneben, sonst wäre sie abgeschnitten.
+ */
+function createMapLabel(point, text, isAbove) {
+  const { city } = quizState.data.map;
+  const { x, y } = projectPosition(city, point);
+  const left = (x / MAP_WIDTH) * 100;
+  const top = (y / city.height) * 100;
+  const isBeside = isAbove ? top < 14 : top > 86;
+  const side = left < 50 ? "is-right" : "is-left";
+  const label = createElement(
+    "span",
+    [
+      "quiz-map-label",
+      isBeside ? "is-beside" : isAbove ? "is-above" : "is-below",
+      isBeside || left < 20 || left > 80 ? side : ""
+    ].join(" ").trim(),
+    text
+  );
+
+  label.style.left = `${left}%`;
+  label.style.top = `${top}%`;
+  label.setAttribute("aria-hidden", "true");
+
+  return label;
+}
+
+// Karte ohne Namen, "marks" und "labels" liegen darüber
+function createQuizMap(description, marks = [], labels = []) {
+  const { city, oldTown } = quizState.data.map;
+  const svg = createSvgElement(
+    "svg",
+    {
+      class: "project-map quiz-map",
+      viewBox: `0 0 ${MAP_WIDTH} ${city.height}`,
+      role: "img",
+      "aria-label": description
+    },
+    createBaseMap(city, oldTown),
+    ...marks
+  );
+  const source = createElement("a", "", "© OpenStreetMap-Mitwirkende, ODbL");
+
+  source.href = "https://www.openstreetmap.org/copyright";
+  source.target = "_blank";
+  source.rel = "noopener noreferrer";
+
+  return {
+    svg,
+    figure: createElement(
+      "div",
+      "quiz-map-frame",
+      createElement("div", "quiz-map-plan", svg, ...labels),
+      createElement("p", "quiz-map-source", source)
+    )
+  };
+}
+
+function createLocationSolution(question, guess, points) {
+  const { city } = quizState.data.map;
+  const { name, location, amount, period, href } = question;
+  const marks = [
+    createMapMark(
+      question,
+      "is-target",
+      createSvgElement("path", { d: "M-12 0l8 9 16-18" })
+    )
+  ];
+  const isTargetAbove = !guess || question.lat >= guess.lat;
+  const labels = [createMapLabel(question, "Richtige Lage", isTargetAbove)];
+
+  // Wer ohne Karte richtig wählt, trifft genau den Ort.
+  if (guess && distanceBetween(guess, question) > 0) {
+    const from = projectPosition(city, guess);
+    const to = projectPosition(city, question);
+
+    marks.unshift(
+      createSvgElement("line", {
+        class: "quiz-map-line",
+        x1: from.x,
+        y1: from.y,
+        x2: to.x,
+        y2: to.y
+      })
+    );
+    marks.push(
+      createMapMark(
+        guess,
+        `is-guess has-${points}`,
+        createSvgElement("text", { y: 12 }, String(points))
+      )
+    );
+    labels.push(createMapLabel(guess, "Deine Antwort", !isTargetAbove));
+  }
+
+  return [
+    createElement("p", "quiz-hint", createElement("strong", "", name), `: ${location}`),
+    createQuizMap(
+      `Karte mit der Lage: ${name}, ${location}`,
+      marks,
+      labels
+    ).figure,
+    createElement(
+      "p",
+      "",
+      `Geplant von ${period}: ${formatEuro(amount)}. Quelle: `,
+      createSourceLink("Karte der Vorhaben", href)
+    )
+  ];
+}
+
+function createLocationAnswer(question) {
+  const { city } = quizState.data.map;
+  const area = createElement("div");
+  const content = createElement("div", "quiz-map-content");
+  let guess = null;
+
+  const finish = (isTimeUp = false) => {
+    const distance = guess ? distanceBetween(guess, question) : Infinity;
+    const points = scoreDistance(distance);
+    const verdict = ["Leider zu weit weg.", "Grob richtig.", "Nah dran.", "Richtig."][
+      points
+    ];
+
+    area.remove();
+    finishQuestion(
+      points,
+      [
+        isTimeUp ? "Die Zeit ist um." : "",
+        guess ? verdict : "",
+        // Eine richtige Auswahl liegt genau auf dem Ort.
+        guess && distance > 0
+          ? `Deine Antwort liegt rund ${formatDistance(distance)} entfernt.`
+          : "",
+        describePoints(points)
+      ].filter(Boolean).join(" "),
+      ...createLocationSolution(question, guess, points)
+    );
+    document.getElementById("quizAnswer").classList.add("has-map");
+  };
+
+  const showMap = () => {
+    const check = createQuizButton("Antwort prüfen", () => finish());
+    const { svg, figure } = createQuizMap(
+      "Karte von Rothenburg ob der Tauber ohne Namen, Norden ist oben. " +
+        "Mit der Tastatur wählst du „Ohne Karte antworten“."
+    );
+    let mark = null;
+
+    check.disabled = true;
+    svg.classList.add("is-open");
+    svg.addEventListener("click", ({ clientX, clientY }) => {
+      const { left, top, width, height } = svg.getBoundingClientRect();
+      const [south, west, north, east] = city.bounds;
+
+      guess = {
+        lat: north - ((clientY - top) / height) * (north - south),
+        lon: west + ((clientX - left) / width) * (east - west)
+      };
+      mark?.remove();
+      mark = createMapMark(
+        guess,
+        "is-open",
+        createSvgElement("path", { d: "M-40 0H40M0-40V40" })
+      );
+      svg.append(mark);
+      check.disabled = false;
+    });
+    content.replaceChildren(
+      createElement(
+        "p",
+        "quiz-hint",
+        "Tippe auf die Karte. Blau: Tauber, dunkle Linie: Stadtmauer"
+      ),
+      figure
+    );
+
+    return check;
+  };
+  const showChoices = () => {
+    content.replaceChildren(
+      createElement(
+        "div",
+        "quiz-choices",
+        ...question.choices.map((place) =>
+          createQuizButton(place.location, () => {
+            guess = place;
+            finish();
+          })
+        )
+      )
+    );
+  };
+  const actions = createElement("div", "quiz-actions");
+  const toggle = createQuizButton("", () => {
+    quizState.isMapless = !quizState.isMapless;
+    update();
+    toggle.focus({ preventScroll: true });
+  });
+  const update = () => {
+    guess = null;
+    area.classList.toggle("has-map", !quizState.isMapless);
+    toggle.textContent = quizState.isMapless
+      ? "Mit Karte antworten"
+      : "Ohne Karte antworten";
+
+    const check = quizState.isMapless ? showChoices() : showMap();
+
+    actions.replaceChildren(...(check ? [check] : []), toggle);
+  };
+
+  update();
+  area.append(content, actions);
+
+  return { area, finish };
+}
+
 /* Ablauf */
+
+const QUESTION_VIEWS = {
+  timeline: {
+    getTitle: () => "Was stand zuerst auf der Tagesordnung?",
+    createAnswer: createTimelineAnswer
+  },
+  estimate: {
+    getTitle: ({ name, text }) => `${name}: ${text}`,
+    createAnswer: createEstimateAnswer
+  },
+  location: {
+    getTitle: ({ name }) => `${name}: Wo liegt das?`,
+    createAnswer: createLocationAnswer
+  }
+};
 
 function showQuestion() {
   const { index, questions } = quizState;
   const question = questions[index];
-  const isTimeline = question.type === "timeline";
+  const { getTitle, createAnswer } = QUESTION_VIEWS[question.type];
   const solution = createElement("div");
-  const { area, finish } = isTimeline
-    ? createTimelineAnswer(question)
-    : createEstimateAnswer(question);
+  const { area, finish } = createAnswer(question);
 
   solution.id = "quizAnswer";
   showQuiz(
@@ -388,9 +649,7 @@ function showQuestion() {
           (index > 0 ? `, bisher ${sumPoints()} von ${index * QUIZ_POINTS} Punkten` : "")
       ),
       " ",
-      isTimeline
-        ? "Was stand zuerst auf der Tagesordnung?"
-        : `${question.name}: ${question.text}`
+      getTitle(question)
     ),
     area,
     solution
@@ -429,9 +688,14 @@ function showResult() {
               ])
             : [
                 createSourceLink(question.name, question.href),
-                `: ${formatEuro(question.amount)}`
+                `: ${question.location ?? formatEuro(question.amount)}`
               ]),
-          createElement("small", "", describePoints(points[index]))
+          createElement(
+            "small",
+            "",
+            createPointsBadge(points[index]),
+            describePoints(points[index])
+          )
         )
       )
     ),
@@ -466,11 +730,21 @@ function showStart(isFirst = false) {
     "quiz-modes",
     ...QUIZ_MODES.map(([mode, name, text]) => {
       const button = createQuizButton(
-        createElement("strong", "", name),
+        createPreview(mode, quizState.data.map),
         () => startRound(mode)
       );
+      const title = createElement("strong", "", name);
 
-      button.append(" ", createElement("span", "", text));
+      if (QUIZ_ICONS[mode]) {
+        const icon = createQuizIcon(mode);
+
+        icon.setAttribute("aria-hidden", "true");
+        title.prepend(icon);
+      }
+
+      button.append(
+        createElement("span", "quiz-mode-text", title, " ", text)
+      );
 
       return createElement("li", "", button);
     })
@@ -500,16 +774,24 @@ function showStart(isFirst = false) {
 
 async function initQuiz() {
   try {
-    const [investments, places, facilities, timeline] = await Promise.all(
-      ["investments", "project-places", "facilities", "quiz-timeline"].map(
-        (name) => loadJson(`data/${name}.json`)
-      )
-    );
+    const [investments, places, facilities, timeline, { views }] =
+      await Promise.all(
+        [
+          "investments",
+          "project-places",
+          "facilities",
+          "quiz-timeline",
+          "project-map"
+        ].map((name) => loadJson(`data/${name}.json`))
+      );
+    const [city, oldTown] = views;
     const { sites, years } = groupProjects(investments, places);
 
     quizState.data = {
       timeline,
-      estimates: createEstimates(facilities, sites, years)
+      estimate: createEstimates(facilities, sites, years),
+      location: createLocations(sites, years, city),
+      map: { city, oldTown }
     };
     showStart(true);
     document.getElementById("quizContent").hidden = false;

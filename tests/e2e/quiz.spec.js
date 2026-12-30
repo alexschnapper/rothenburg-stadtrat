@@ -2,6 +2,8 @@ import { readFileSync } from "node:fs";
 import { expect, test } from "@playwright/test";
 
 const timeline = JSON.parse(readFileSync("data/quiz-timeline.json", "utf8"));
+const { places } = JSON.parse(readFileSync("data/project-places.json", "utf8"));
+const [city] = JSON.parse(readFileSync("data/project-map.json", "utf8")).views;
 const meetingOf = (title) =>
   timeline.find((entry) => entry.title === title).meeting;
 
@@ -34,6 +36,26 @@ async function solveTimeline(page) {
 }
 
 test.describe("Quiz", () => {
+  test("Auswahl beginnt mit der Karte und zeigt Vorschauen", async ({ page }) => {
+    await page.goto("/quiz.html");
+    const modes = page.locator(".quiz-modes button");
+
+    await expect(modes.locator("strong")).toHaveText([
+      "Wo liegt das?",
+      "Zeitstrahl",
+      "Schätzrunde",
+      "Gemischt"
+    ]);
+    await expect(modes.locator(".quiz-preview")).toHaveCount(4);
+    await expect(modes.last().locator(".quiz-preview .quiz-icon")).toHaveCount(3);
+    await expect(
+      page.getByRole("button", {
+        name: "Schätzrunde Beträge aus dem Haushalt schätzen",
+        exact: true
+      })
+    ).toBeVisible();
+  });
+
   test("Zeitstrahl mit der Tastatur, volle Punktzahl mit Ausruf", async ({ page }) => {
     await start(page, "Zeitstrahl");
     await expect(page.locator(".quiz-order li")).toHaveCount(4);
@@ -44,7 +66,7 @@ test.describe("Quiz", () => {
     await expect(cheer).toHaveText("Es lebe Rothenburg!");
     await expect(cheer).toBeVisible();
     await expect(page.locator(".quiz-comfort")).toHaveCount(0);
-    await expect(page.locator(".quiz-verdict")).toHaveText(
+    await expect(page.locator(".quiz-verdict > span:last-child")).toHaveText(
       "Alles richtig. 3 von 3 Punkten."
     );
     await expect(page.locator(".quiz-solution a").first()).toHaveAttribute(
@@ -52,7 +74,7 @@ test.describe("Quiz", () => {
       /^sitzungen\.html\?sitzung=.+#top-\d/
     );
     await expect(cheer).toBeHidden({ timeout: 6000 });
-    await expect(page.locator(".quiz-verdict")).toBeVisible();
+    await expect(page.locator(".quiz-verdict > span:last-child")).toBeVisible();
   });
 
   test("Schätzrunde bietet drei Beträge und zeigt die Quelle", async ({ page }) => {
@@ -65,7 +87,7 @@ test.describe("Quiz", () => {
     await choices.first().click();
     await expect(choices).toHaveCount(0);
     await expect(page.locator(".quiz-countdown")).toHaveCount(0);
-    await expect(page.locator(".quiz-verdict")).toHaveText(
+    await expect(page.locator(".quiz-verdict > span:last-child")).toHaveText(
       /^(Richtig\. 3|Knapp daneben\. 1|Leider nicht\. 0) von 3 Punkten\.$/
     );
     await expect(page.locator("#quizAnswer a")).toHaveAttribute(
@@ -74,11 +96,91 @@ test.describe("Quiz", () => {
     );
   });
 
+  test("Wo liegt das: Antwort auf der Karte", async ({ page }) => {
+    await start(page, "Wo liegt das");
+    const map = page.locator(".quiz-map");
+    const check = page.getByRole("button", { name: "Antwort prüfen" });
+    const name = (await page.locator("#quiz h2").textContent())
+      .replace("Frage 1 von 6", "")
+      .replace(": Wo liegt das?", "")
+      .trim();
+    const place = places.find((entry) => entry.name === name);
+    const [south, west, north, east] = city.bounds;
+
+    await expect(check).toBeDisabled();
+    const { width, height } = await map.boundingBox();
+    await map.click({ position: { x: 5, y: 5 } });
+    await expect(page.locator(".quiz-mark")).toHaveCount(1);
+    // Ein zweiter Klick verschiebt den Punkt.
+    await map.click({
+      position: {
+        x: ((place.lon - west) / (east - west)) * width,
+        y: ((north - place.lat) / (north - south)) * height
+      }
+    });
+    await expect(page.locator(".quiz-mark")).toHaveCount(1);
+    await check.click();
+    await expect(page.locator(".quiz-verdict > span:last-child")).toContainText("3 von 3 Punkten.");
+    await expect(page.locator(".quiz-mark.is-target")).toHaveCount(1);
+    await expect(page.locator(".quiz-mark.is-guess")).toHaveText("3");
+    await expect(page.locator(".quiz-map-label")).toHaveText([
+      "Richtige Lage",
+      "Deine Antwort"
+    ]);
+    await expect(page.locator("#quizAnswer")).toContainText("vom Marktplatz");
+    await expect(
+      page.locator("#quizAnswer").getByRole("link", { name: /^Karte der Vorhaben/ })
+    ).toHaveAttribute("href", /^vorhabenkarte\.html#ort=.+$/);
+  });
+
+  test("Wo liegt das: am Desktop ist die Karte groß", async ({ page, isMobile }) => {
+    test.skip(isMobile, "nur Desktop");
+    await page.setViewportSize({ width: 1280, height: 800 });
+    await start(page, "Wo liegt das");
+    const map = page.locator(".quiz-map");
+    const before = await map.boundingBox();
+
+    expect(before.width).toBeGreaterThan(550);
+    await map.click();
+    await page.getByRole("button", { name: "Antwort prüfen" }).click();
+    expect((await map.boundingBox()).width).toBeCloseTo(before.width, 0);
+  });
+
+  test("Wo liegt das: Antwort nur mit der Tastatur", async ({ page }) => {
+    await start(page, "Wo liegt das");
+    await page.getByRole("button", { name: "Ohne Karte antworten" }).focus();
+    await page.keyboard.press("Enter");
+    await expect(page.getByRole("button", { name: "Mit Karte antworten" })).toBeFocused();
+
+    const choices = page.locator(".quiz-choices button");
+    await expect(choices).toHaveText([/Marktplatz$/, /Marktplatz$/, /Marktplatz$/]);
+    await choices.first().focus();
+    await page.keyboard.press("Enter");
+    await expect(page.locator(".quiz-verdict > span:last-child")).toContainText("von 3 Punkten.");
+    // Die Wahl gilt auch für die nächste Frage.
+    await page.keyboard.press("Enter");
+    await expect(choices).toHaveCount(3);
+  });
+
+  test("Wo liegt das: nach Ablauf zählt der gesetzte Punkt", async ({ page }) => {
+    await page.clock.install();
+    await start(page, "Wo liegt das");
+    await page.clock.runFor(61000);
+    await expect(page.locator(".quiz-verdict > span:last-child")).toHaveText(
+      "Die Zeit ist um. 0 von 3 Punkten."
+    );
+    await expect(page.locator(".quiz-mark")).toHaveCount(1);
+    await page.getByRole("button", { name: "Nächste Frage" }).click();
+    await page.locator(".quiz-map").click();
+    await page.clock.runFor(61000);
+    await expect(page.locator(".quiz-verdict > span:last-child")).toContainText("Deine Antwort liegt rund");
+  });
+
   test("nach 60 Sekunden folgt die Auflösung", async ({ page }) => {
     await page.clock.install();
     await start(page, "Gemischt");
     const countdown = page.getByRole("timer");
-    const verdict = page.locator(".quiz-verdict");
+    const verdict = page.locator(".quiz-verdict > span:last-child");
 
     // Zeitstrahl: es zählt die Reihenfolge, wie sie ist.
     await expect(countdown).toContainText(/Noch (60|59) Sekunden/);
@@ -133,10 +235,13 @@ test.describe("Quiz", () => {
       await expect(heading).toContainText(`Frage ${round} von 6`);
       await expect(heading).toBeFocused();
 
-      if (round % 2 === 1) {
+      if (round % 3 === 1) {
         await page.getByRole("button", { name: "Reihenfolge prüfen" }).click();
-      } else {
+      } else if (round % 3 === 2) {
         await page.locator(".quiz-choices button").first().click();
+      } else {
+        await page.locator(".quiz-map").click();
+        await page.getByRole("button", { name: "Antwort prüfen" }).click();
       }
 
       await page
@@ -165,7 +270,7 @@ test.describe("Quiz", () => {
     const download = page.waitForEvent("download");
     await page.getByRole("button", { name: "Bild herunterladen" }).click();
     expect((await download).suggestedFilename()).toMatch(
-      /^rothenburg-quiz-\d{4}-\d{2}-\d{2}-\d{4}\.png$/
+      /^quiz\.rothenburg\.digital-\d{4}-\d{2}-\d{2}-\d{4}\.png$/
     );
 
     await page.getByRole("button", { name: "Neue Runde" }).click();
@@ -175,7 +280,14 @@ test.describe("Quiz", () => {
   for (const width of [320, 375, 768, 1280]) {
     test(`passt bei ${width} Pixeln`, async ({ page }) => {
       await page.setViewportSize({ width, height: 700 });
-      for (const mode of ["Zeitstrahl", "Schätzrunde"]) {
+      await page.goto("/quiz.html");
+      // Kein Text ragt aus den Knöpfen der Auswahl.
+      expect(
+        await page.locator(".quiz-modes button").evaluateAll((buttons) =>
+          buttons.every((button) => button.scrollWidth <= button.clientWidth)
+        )
+      ).toBe(true);
+      for (const mode of ["Zeitstrahl", "Schätzrunde", "Wo liegt das"]) {
         await start(page, mode);
         expect(
           await page.evaluate(() => document.documentElement.scrollWidth)
