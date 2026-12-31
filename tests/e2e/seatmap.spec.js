@@ -1280,6 +1280,45 @@ test.describe("Zurück zur Auswahl", () => {
     await expect(seat).toBeFocused();
   });
 
+  for (const width of [320, 768]) {
+    test(`füllt bei ${width}px auch mit kurzen Angaben die Breite`, async ({
+      page
+    }) => {
+      await page.setViewportSize({ width, height: 800 });
+      await page.goto("/sitzplan.html");
+      await page.locator(".official.guest").first().click();
+
+      const free = await page.locator("#personDetails").evaluate((details) => {
+        const panel = details.parentElement;
+        const style = getComputedStyle(panel);
+
+        return (
+          panel.clientWidth -
+          parseFloat(style.paddingLeft) -
+          parseFloat(style.paddingRight) -
+          details.getBoundingClientRect().width
+        );
+      });
+
+      expect(Math.abs(free)).toBeLessThan(1);
+    });
+  }
+
+  for (const width of [320, 768, 1280]) {
+    test(`zeigt bei ${width}px darüber ausreichend hohe Links`, async ({
+      page
+    }) => {
+      await page.setViewportSize({ width, height: 800 });
+      await page.goto("/sitzplan.html");
+      await page.locator(".legend-button").first().click();
+
+      for (const id of ["#detailMotions", "#detailLink"]) {
+        const box = await page.locator(id).boundingBox();
+        expect(box.height).toBeGreaterThanOrEqual(44);
+      }
+    });
+  }
+
   test("ist auf Desktop ausgeblendet", async ({ page }) => {
     await page.setViewportSize({ width: 1280, height: 800 });
     await page.goto("/sitzplan.html");
