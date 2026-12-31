@@ -10,15 +10,29 @@ const meeting = (type, title, day) => ({
   agendaUrl: null
 });
 
-async function open(page, meetings, now = "2027-01-10T12:00:00Z") {
+async function open(
+  page,
+  meetings,
+  now = "2027-01-10T12:00:00Z",
+  updatedAt = now
+) {
   await page.clock.install({ time: new Date(now) });
   await page.route("**/data/meetings.json", (route) =>
-    route.fulfill({ json: { updatedAt: now, previousCouncil: null, meetings } })
+    route.fulfill({ json: { updatedAt, previousCouncil: null, meetings } })
   );
   await page.goto("/");
 }
 
 test.describe("Übersicht", () => {
+  test("weist auf lange nicht aktualisierte Termine hin", async ({ page }) => {
+    const council = [meeting("council", "Stadtrat", "2027-01-28")];
+
+    await open(page, council, "2027-01-20T12:00:00Z", "2027-01-08T03:17:00Z");
+    await expect(page.locator("#overviewMeeting")).toContainText(
+      "Seit 12 Tagen nicht aktualisiert."
+    );
+  });
+
   test("zeigt aktuelle Angaben aus allen Bereichen", async ({ page }) => {
     await open(page, [
       meeting("other", "Ausschuss für Kultur", "2027-01-18"),

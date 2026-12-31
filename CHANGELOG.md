@@ -10,6 +10,7 @@ Die Versionsnummern folgen [Semantic Versioning](https://semver.org/lang/de/).
 ### Added
 
 - README: zwei Diagramme und eine Liste zeigen, wie aus den Unterlagen der Stadt die Website entsteht; dazu die Zahl der Tests, wofür sie gut sind und was sie nicht abdecken
+- Sitzungen und Übersicht: Hinweis beim nächsten Termin, wenn die Termine seit zehn Tagen oder länger nicht aktualisiert wurden
 - Quiz: neues Spiel „Wo liegt das?“, Orte mit geplanten Vorhaben auf der Karte finden, Punkte nach Abstand; mit drei Lagen zur Auswahl auch ohne Karte spielbar
 - Quiz: Piktogramme und Vorschauen in der Auswahl der Spiele, Punkte je Frage als farbiges Zeichen mit Zahl
 - Quiz auf einer eigenen Seite: Tagesordnungspunkte nach Datum ordnen und Beträge aus dem Haushalt schätzen, mit Punkten, Links zu den Quellen und einem Bild samt QR-Code oder kurzem Text zum Teilen

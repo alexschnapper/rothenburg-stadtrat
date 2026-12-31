@@ -80,6 +80,28 @@ test.describe("Nächste Sitzung", () => {
     });
   }
 
+  test("weist erst bei altem Stand darauf hin", async ({ page }) => {
+    // Abgerufen am 10. Januar: Am 19. ist der Stand neun Tage alt.
+    await open(page, "2027-01-19T22:58:00Z");
+    await expect(page.locator("#nextMeetingUpdated")).toBeVisible();
+    await expect(page.locator("#meetingsStale")).toBeHidden();
+
+    await page.clock.runFor(3 * 60 * 1000);
+
+    await expect(page.locator("#meetingsStale")).toHaveText(
+      "Seit 10 Tagen nicht aktualisiert. Bitte prüfe den Termin im Ratsinformationssystem."
+    );
+    await expect(page.locator("#nextMeetingUpdated")).toContainText(
+      "Stand 10.01.2027"
+    );
+
+    const { violations } = await new AxeBuilder({ page })
+      .include("#nextMeeting")
+      .analyze();
+
+    expect(violations).toEqual([]);
+  });
+
   test("wechselt nach dem Ende von selbst zur nächsten", async ({ page }) => {
     await open(page, "2027-01-28T20:58:00Z");
     await expect(page.locator("#nextMeetingDate")).toContainText("28. Januar");
