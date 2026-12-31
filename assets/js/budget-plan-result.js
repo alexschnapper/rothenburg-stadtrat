@@ -156,6 +156,7 @@ function renderYearPlanResult(investments, year) {
   document.getElementById("budgetPlanResultEqual").textContent =
     `Bei ${equal.length} von ${planned.length} geplanten Vorhaben entspricht ` +
     "das Ergebnis dem Plan auf den Euro.";
+  addBarsOnlyNote(list, "Je Vorhaben stehen Plan und Ergebnis im Vergleich.");
   list.before(createKindLegend(["plan", "result"]));
   list.append(
     ...largest.map((project) => createPlanResultItem(project, maximum))

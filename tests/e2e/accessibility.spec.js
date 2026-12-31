@@ -161,6 +161,14 @@ test.describe("Automatische Prüfung auf Barrieren", () => {
     await expectNoViolations(page);
   });
 
+  test("Haushalt 2018 als Ring mit Details", async ({ page }) => {
+    await page.goto("/haushalt/2018.html");
+    await page.getByRole("button", { name: "Ring" }).first().click();
+    await page.locator(".ring-button").first().click();
+    await expect(page.locator(".ring-detail").first()).toBeVisible();
+    await expectNoViolations(page);
+  });
+
   test("Übersicht", async ({ page }) => {
     await page.goto("/");
     await expect(page.locator("#overviewSeatmap")).toBeVisible();

@@ -345,15 +345,21 @@ const changesTable = (year) => `
         </table>`;
 
 const perResidentSection = `
-      <section class="budget-card" aria-labelledby="perResidentTitle">
-        <h2 id="perResidentTitle">Kosten je Einwohner: <span data-budget-kind></span></h2>
+      <section class="budget-card is-wide-text" aria-labelledby="perResidentTitle">
+        <h2 id="perResidentTitle">Was die Stadt pro Person einsetzt: <span data-budget-kind></span></h2>
         <p id="budgetPerResidentText"></p>
         <p>
-          Ausgaben im laufenden Betrieb minus Einnahmen des Bereichs. Diesen
-          Rest decken allgemeine Mittel, vor allem Steuern. Beträge, die
-          Bereiche untereinander verrechnen, sind enthalten.
+          So viel steckt die Stadt rechnerisch pro Einwohnerin und
+          Einwohner<span id="residentsCount"></span> in
+          ihre Aufgaben: die Ausgaben im laufenden Betrieb minus Einnahmen wie
+          Gebühren und Zuschüsse. Das Geld kommt vor allem aus Steuern. Beträge,
+          die Bereiche untereinander verrechnen, sind enthalten.
         </p>
         <ul id="budgetPerResident" class="budget-areas" role="list"></ul>
+        <p class="chart-source">
+          <a href="../haushalt.html#residentsSource">Woher die Einwohnerzahl
+          stammt</a>
+        </p>
       </section>
 `;
 
@@ -877,7 +883,9 @@ ${[...decisions.map((item) => `          <li>${item}</li>`), YEAR_NOTES[year]].f
       liegt hier nicht vor, deshalb fehlen ${areas ? "" : "Aufgabenbereiche, "}Einrichtungen und
       einzelne Vorhaben.${result ? "" : " Auch das Ergebnis ist noch nicht eingepflegt."}`,
     content,
-    scripts: []
+    scripts: areas
+      ? ["ring-chart.js", "budget-common.js", "budget-history-year.js"]
+      : []
   });
 }
 

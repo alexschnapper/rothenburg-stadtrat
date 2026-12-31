@@ -30,7 +30,7 @@ const KEY_FIGURES = {
   districtLevy: ["Kreisumlage an den Landkreis", "Ausgabe"],
   personnel: ["Personal", "Ausgabe"],
   reserves: ["Allgemeine Rücklage", "voraussichtlich am Jahresende"],
-  debtPerResident: ["Schulden je Einwohner", "voraussichtlich am Jahresende"]
+  debtPerResident: ["Schulden pro Person", "voraussichtlich am Jahresende"]
 };
 
 /* Hilfen */
@@ -51,6 +51,17 @@ function formatNumber(value, digits = 0) {
 const formatEuro = (value) => `${formatNumber(value)}\u00a0€`;
 const formatMillions = (value, digits = 2) =>
   `${formatNumber(value / 1e6, digits)}\u00a0Mio.\u00a0€`;
+/*
+ * Einwohnerzahl mit Stichtag hinter "pro Einwohnerin und Einwohner". Für Plan
+ * und Entwurf rechnet die Stadt mit der Zahl von zwei Jahren davor.
+ */
+function showResidentsCount({ year, kind }, residents) {
+  const countYear = kind === "result" ? year : year - 2;
+
+  document.getElementById("residentsCount").textContent =
+    ` (${formatNumber(residents)} am 31.12.${countYear})`;
+}
+
 const formatBudgetDate = (value) => value.split("-").reverse().join(".");
 
 function formatChange(value) {
@@ -475,23 +486,42 @@ function createRestSlice(name, note, value, createItems, ...after) {
   };
 }
 
+// Regel für alle Haushaltsseiten: Wo ein Ring nicht passt, steht der Grund.
+function addBarsOnlyNote(element, reason) {
+  element.before(createElement("p", "ring-note", `Nur als Balken: ${reason}`));
+}
+
 /*
  * Bietet zu einer Balkenliste auch einen Ring an. Mit negativen Beträgen
  * gibt es kein Ganzes, dann steht dort nur der Grund. "note" erklärt, was
- * zusammen 100 Prozent ergibt, "barsOnly" gehört nur zur Balkenliste.
+ * zusammen 100 Prozent ergibt, "barsOnly" gehört nur zur Balkenliste. "format"
+ * gilt für Beträge, die nicht in Millionen stehen.
  */
-function addRingView(list, title, { values, createSlices, note, barsOnly = [] }) {
+const RING_MILLIONS = {
+  formatValue: (value) => formatMillions(value),
+  formatTotal: (total) => [formatNumber(total / 1e6, 2), "Mio. €"]
+};
+
+function addRingView(
+  list,
+  title,
+  {
+    values,
+    createSlices,
+    note,
+    barsOnly = [],
+    format = RING_MILLIONS,
+    listName = "Balken"
+  }
+) {
   const previous = list.previousElementSibling;
   const legend = previous?.matches(".budget-legend") ? previous : null;
   const first = legend ?? list;
 
   if (values.some((value) => value < 0)) {
-    first.before(
-      createElement(
-        "p",
-        "ring-note",
-        "Nur als Balken: Einzelne Beträge sind im Original negativ. Ein Ring kann das nicht zeigen."
-      )
+    addBarsOnlyNote(
+      first,
+      "Einzelne Beträge sind im Original negativ. Ein Ring kann das nicht zeigen."
     );
     return;
   }
@@ -499,20 +529,17 @@ function addRingView(list, title, { values, createSlices, note, barsOnly = [] })
   const ring = createElement(
     "div",
     "ring-view",
-    createRingChart(createSlices(), {
-      formatValue: (value) => formatMillions(value),
-      formatTotal: (total) => [formatNumber(total / 1e6, 2), "Mio. €"]
-    }),
+    createRingChart(createSlices(), format),
     createElement("p", "ring-note", note)
   );
   const { group, select } = createViewSwitch(title, [
-    ["Balken", [legend, list, ...barsOnly].filter(Boolean)],
+    [listName, [legend, list, ...barsOnly].filter(Boolean)],
     ["Ring", [ring]]
   ]);
 
   first.before(group);
   list.after(ring);
-  select("Balken");
+  select(listName);
 }
 
 function createAreaBar(income, expenses, maximum) {
@@ -573,6 +600,39 @@ function sortedAreas(areas) {
     .sort((first, second) => areas[second] - areas[first]);
 }
 
+const expensesWithShare = (value, total) =>
+  `Ausgaben ${formatMillions(value)}` +
+  (total ? ` (${formatShare(value, total)})` : "");
+
+/*
+ * Reihenfolge und Farbe gehören fest zum Bereich, damit er in jedem Ring gleich
+ * aussieht. Die Farben sind so gewählt, dass sich Nachbarn unterscheiden.
+ */
+const RING_ORDER = [7, 4, 0, 6, 2, 3, 8, 1, 5];
+const RING_AREA_COUNT = 4;
+
+// Die größten Bereiche einzeln, der Rest zusammen: Er wäre sonst zu schmal.
+function createAreaSlices(areas, createContent, createItem) {
+  const sorted = sortedAreas(areas).filter((area) => areas[area] > 0);
+  const largest = sorted.slice(0, RING_AREA_COUNT);
+  const rest = sorted.slice(RING_AREA_COUNT);
+
+  return [
+    ...RING_ORDER.filter((area) => largest.includes(area)).map((area) => ({
+      name: AREAS[area][0],
+      value: areas[area],
+      className: `slice-area-${area}`,
+      createContent: () => createContent(area)
+    })),
+    createRestSlice(
+      `Übrige ${rest.length} Bereiche`,
+      rest.map((area) => AREAS[area][0]).join(" · "),
+      rest.reduce((sum, area) => sum + areas[area], 0),
+      () => rest.map(createItem)
+    )
+  ];
+}
+
 /*
  * Was die neun Aufgabenbereiche nach Abzug ihrer Einnahmen kosten. Den Rest
  * decken allgemeine Mittel aus der Finanzwirtschaft, zum Beispiel Steuern.
@@ -602,6 +662,8 @@ const formatPerDay = (value, year) =>
 
 /* Einrichtungen */
 
+const RING_FACILITY_COUNT = 5;
+
 /*
  * Verteilt Einrichtungen nach dem Saldo eines Jahres auf zwei Listen: was die
  * Stadt trägt und was einen Überschuss bringt, jeweils das Größte zuerst.
@@ -625,35 +687,64 @@ function renderFacilityLists({ facilities }, entry, residents, createContent) {
     const list = document.getElementById(elementId);
     const matches = rows.filter(({ cost }) => cost < 0 === hasSurplus);
 
-    list.append(
-      ...matches.map((row) => {
-        const { name, income, expenses, cost } = row;
-        const amount = Math.abs(cost);
-        const perResident = residents
-          ? ` · ${formatNumber(amount / residents, 2)}\u00a0€ je Einwohner`
-          : "";
+    const createItem = (row) => {
+      const { name, income, expenses, cost } = row;
+      const amount = Math.abs(cost);
+      const perResident = residents
+        ? ` · ${formatNumber(amount / residents, 2)}\u00a0€ pro Person`
+        : "";
 
-        return createElement(
-          "li",
-          "",
-          createElement(
-            "details",
-            "area",
-            createAreaSummary({
-              name,
-              examples: `Ausgaben ${formatEuro(expenses)}, Einnahmen ${formatEuro(income)}`,
-              // Ein einfarbiger Balken in Höhe des Saldos
-              income: amount,
-              expenses: amount,
-              maximum,
-              mainText: `${hasSurplus ? "Überschuss" : "Die Stadt trägt"} ${formatEuro(amount)}`,
-              incomeText: perResident
-            }),
-            createElement("div", "area-content", ...createContent(row, hasSurplus))
+      return createElement(
+        "li",
+        "",
+        createElement(
+          "details",
+          "area",
+          createAreaSummary({
+            name,
+            examples: `Ausgaben ${formatEuro(expenses)}, Einnahmen ${formatEuro(income)}`,
+            // Ein einfarbiger Balken in Höhe des Saldos
+            income: amount,
+            expenses: amount,
+            maximum,
+            mainText: `${hasSurplus ? "Überschuss" : "Die Stadt trägt"} ${formatEuro(amount)}`,
+            incomeText: perResident
+          }),
+          createElement("div", "area-content", ...createContent(row, hasSurplus))
+        )
+      );
+    };
+
+    list.append(...matches.map(createItem));
+
+    if (hasSurplus) {
+      addBarsOnlyNote(list, "Für einen Ring sind es zu wenige Einrichtungen.");
+    } else {
+      const rest = matches.slice(RING_FACILITY_COUNT);
+
+      addRingView(list, "Städtische Einrichtungen", {
+        values: matches.map(({ cost }) => cost),
+        createSlices: () => [
+          ...matches.slice(0, RING_FACILITY_COUNT).map((row, index) => ({
+            name: row.name,
+            value: row.cost,
+            className: `slice-${index}`,
+            createContent: () => createContent(row, false)
+          })),
+          createRestSlice(
+            `Übrige ${rest.length} Einrichtungen`,
+            "",
+            rest.reduce((sum, { cost }) => sum + cost, 0),
+            () => rest.map(createItem)
           )
-        );
-      })
-    );
+        ],
+        note:
+          `100 Prozent ist, was die Stadt für diese ${matches.length} ` +
+          "Einrichtungen zusammen trägt. Es ist eine Auswahl, und Überschüsse " +
+          "anderer Einrichtungen sind nicht abgezogen.",
+        format: { ...RING_MILLIONS, formatValue: formatEuro }
+      });
+    }
     // Ohne Einträge entfällt auch die Überschrift.
     list.parentElement.hidden = matches.length === 0;
   }

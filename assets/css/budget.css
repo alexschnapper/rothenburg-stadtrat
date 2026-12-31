@@ -220,7 +220,18 @@
 
 /* Seiten mit Eckwerten: Plan und Ergebnis unter dem Namen */
 
-.budget-table + p {
+/* Der Text nutzt die ganze Breite, damit das Diagramm weiter oben steht. */
+.budget-card.is-wide-text > p {
+  max-width: none;
+}
+
+.budget-card > .chart-source {
+  margin-top: var(--space-4);
+  color: var(--text-soft);
+}
+
+.budget-table + p,
+.ring-view + p {
   margin-top: var(--space-3);
 }
 

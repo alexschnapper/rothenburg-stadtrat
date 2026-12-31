@@ -40,7 +40,8 @@ Die Versionsnummern folgen [Semantic Versioning](https://semver.org/lang/de/).
 - 71 Tagesordnungen von Januar 2017 bis Juli 2019: 37 vom Stadtrat, 34 von Ausschüssen, mit Schlagwörtern und Fraktionsanträgen
 - fünf Tagesordnungen des Stadtrats von September bis Dezember 2019 mit zehn Beschlusstexten
 - Haushalt: Ergebnis 2018 mit Gewerbesteuer, Personal, Schlüsselzuweisung und Investitionen, dazu Schulden und Rücklage für 2018 und 2019
-- Haushalt: Plan 2019 nach Aufgabenbereichen mit Vergleich zum Ergebnis, Ergebnis 2018 nach Aufgabenbereichen und Kreisumlage 2018
+- Haushalt: Plan 2019 nach Aufgabenbereichen mit Vergleich zum Ergebnis, Ergebnis 2018 nach Aufgabenbereichen (Balken oder Ring) und Kreisumlage 2018
+- Haushalt: Beträge pro Person auch für 2019 und 2020, mit Herkunft der Einwohnerzahl
 - gefasste Beschlüsse und Abstimmungsergebnisse zu 431 Tagesordnungspunkten aus 133 Sitzungen, neben dem Vorschlag der Verwaltung; fehlt ein Ergebnis, steht das dabei
 - Vorhaben im Haushalt und Tagesordnungspunkte sind verknüpft: 78 Punkte aus 2025 und 2026 führen zum passenden Vorhaben und zurück
 - Suche findet auch gefasste Beschlüsse und nennt das Ergebnis der Abstimmung; als Filter gibt es „Mit Gegenstimmen“ und „Anders als vorgeschlagen“
@@ -50,6 +51,8 @@ Die Versionsnummern folgen [Semantic Versioning](https://semver.org/lang/de/).
 
 ### Changed
 
+- Haushalt: „Was die Stadt je Einwohner kostet“ heißt jetzt „Was die Stadt pro Person einsetzt“ und ist einfacher erklärt; 2021 gilt die Einwohnerzahl vom 31.12. statt vom 30.06.
+- Haushalt: Balken oder Ring jetzt auch beim Einsatz pro Person, bei den Einrichtungen und bei den geplanten Investitionen 2027; passt kein Ring, steht der Grund dabei, und ein Test prüft das für alle Jahresseiten
 - Übersicht: Suche über die ganze Breite, immer drei Karten nebeneinander oder untereinander, Zahlen auf gleicher Höhe, weniger Rand auf dem Smartphone
 - Abstände folgen auf allen Seiten gemeinsamen Stufen; der Verlauf im Hintergrund und der Schatten um den Sitzplan sind entfallen
 - Quiz: Bild, QR-Code und Text zum Teilen nennen die kurze Adresse `quiz.rothenburg.digital`

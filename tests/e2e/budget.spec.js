@@ -11,6 +11,18 @@ async function openYear(page, year) {
 }
 
 test.describe("Haushaltsseite", () => {
+  test("nennt die Einwohnerzahl mit dem Stichtag des Jahres", async ({ page }) => {
+    for (const [year, text] of [
+      [2022, "(11.367 am 31.12.2022)"],
+      [2025, "(11.331 am 31.12.2025)"],
+      [2026, "(11.365 am 31.12.2024)"],
+      [2027, "(11.331 am 31.12.2025)"]
+    ]) {
+      await page.goto(`/haushalt/${year}.html`);
+      await expect(page.locator("#residentsCount")).toHaveText(text);
+    }
+  });
+
   test("ist von der Übersicht aus erreichbar", async ({ page }) => {
     await page.goto("/");
     await page.getByRole("main").getByRole("link", { name: "Haushalt", exact: true }).click();
@@ -78,17 +90,20 @@ test.describe("Haushaltsseite", () => {
     await expect(page.locator("#budgetDebt .chart")).toHaveCount(3);
   });
 
-  test("zeigt Kosten je Einwohner und die Gewerbesteuer im Vergleich", async ({
+  test("zeigt den Einsatz pro Person und die Gewerbesteuer im Vergleich", async ({
     page
   }) => {
     await open(page);
 
     await expect(page.locator("#budgetPerResidentText")).toHaveText(
-      "Entwurf 2027: 1.241\u00a0€ je Einwohner im Jahr, " +
+      "Entwurf 2027: 1.241\u00a0€ pro Person im Jahr, " +
       "das sind 3,40\u00a0€ am Tag."
     );
+    await expect(page.locator("#residentsCount")).toHaveText(
+      "(11.331 am 31.12.2025)"
+    );
     const residents = page.locator("#budgetPerResident");
-    await expect(residents.locator(".chart-bar")).toHaveCount(7);
+    await expect(residents.locator(".chart-bar")).toHaveCount(9);
     await residents.getByText("Werte als Tabelle").click();
     // 2024 war ein Schaltjahr: 1.058 Euro durch 366 Tage
     await expect(
@@ -374,7 +389,7 @@ test.describe("Seiten der Haushaltsjahre", () => {
 
     const museum = costs.filter({ hasText: "RothenburgMuseum" });
     await expect(museum).toContainText("Die Stadt trägt 469.435\u00a0€");
-    await expect(museum).toContainText("41,43\u00a0€ je Einwohner");
+    await expect(museum).toContainText("41,43\u00a0€ pro Person");
     await museum.locator("> summary").click();
     await expect(museum.locator(".chart-bar")).toHaveCount(12);
 
@@ -609,7 +624,7 @@ test.describe("Seiten der Haushaltsjahre", () => {
     await expect(page.locator("#budgetPlanResult")).toHaveCount(0);
   });
 
-  test("teilen die Kosten je Einwohner nach Bereichen auf", async ({ page }) => {
+  test("teilen den Einsatz pro Person nach Bereichen auf", async ({ page }) => {
     await openYear(page, 2027);
 
     const areas = page.locator("#budgetPerResident > li");

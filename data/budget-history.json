@@ -461,21 +461,21 @@
       "year": 2019,
       "debt": 21652982,
       "reserves": 947752,
-      "residents": null,
+      "residents": 11391,
       "budget": 2020
     },
     {
       "year": 2020,
       "debt": 22081751,
       "reserves": 852431,
-      "residents": null,
+      "residents": 11273,
       "budget": 2022
     },
     {
       "year": 2021,
       "debt": 20483146,
       "reserves": 854686,
-      "residents": 11263,
+      "residents": 11238,
       "budget": 2023
     }
   ],
