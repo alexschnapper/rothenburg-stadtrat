@@ -177,7 +177,7 @@ test.describe("Automatische Prüfung auf Barrieren", () => {
 
   test("Übersicht", async ({ page }) => {
     await page.goto("/");
-    await expect(page.locator("#overviewSeatmap")).toBeVisible();
+    await expect(page.locator("#overviewCouncil")).toBeVisible();
     await expect(page.locator("#overviewBudget")).toBeVisible();
     await expectNoViolations(page);
   });
