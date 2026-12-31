@@ -266,6 +266,8 @@ test.describe("Karte der Vorhaben", () => {
   });
 
   test("führt durch die Orte", async ({ page }) => {
+    // Weiches Scrollen kann den nächsten Klick ins Leere gehen lassen.
+    await page.emulateMedia({ reducedMotion: "reduce" });
     await open(page);
     const details = page.locator("#placeDetails h3").first();
 
