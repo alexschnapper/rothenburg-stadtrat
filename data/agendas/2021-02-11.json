@@ -1,0 +1,338 @@
+{
+  "meeting": {
+    "committee": "council",
+    "date": "2021-02-11",
+    "time": "19:00",
+    "location": "Reichsstadthalle, Großer Saal"
+  },
+  "exportedAt": "2021-02-04",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 18.01.2021",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Haushaltsberatung Teil 2",
+      "reference": "VL-23/2021",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Beratungsfolge:",
+          "a) 2. Fortschreibung zum Haushaltsentwurf vom 15.12.2020",
+          "b) Anträge zum Haushalt der Stadt",
+          "c) Vermögenshaushalt der Stadt (ab S. 344) und Bauhaushalt (rosa Seiten ab S. 59)",
+          "d) 1. Fortschreibung zum Haushaltsentwurf der Hosp.Stiftung",
+          "e) Haushaltsentwürfe der Hosp.Stiftung z.Hl. Geist (Verwaltungshaushalt ab S. 52 und Vermögenshaushalt ab S.88)",
+          "f) Haushaltsentwürfe der sonstigen Stiftungen",
+          "g) Stellenplan der Stadt (siehe VL-33/2021 unter TOP 2.1)",
+          "Zu b) Einzelanträge zum Haushalt 2021:",
+          "1. Stadtratsfraktion der CSU:",
+          "Verzichtet auf eigene Anträge.",
+          "2. Stadtratsfraktion der SPD:",
+          "a) Reduzierung des Ferienüberhangs bei den Lehrern der Musikschule um 1 Std.",
+          "b) Haushaltsmittel i.H.v. 5.000 € für die Überplanung des Jugendraums in der MZH. Anm. der Verwaltung: Haushaltsmittel sind noch nicht eingeplant.",
+          "3. Stadtratsfraktion der FRV:",
+          "Es liegen keine Anträge vor.",
+          "4. Stadtratsfraktion der Grünen:",
+          "Es liegen keine Anträge vor.",
+          "5. Stadtratsfraktion der UR:",
+          "Es liegen keine Anträge vor.",
+          "6. Kulturforum Rothenburg o.d.T. e.V./Topplertheater Rothenburg:",
+          "a) Es wird beantragt, wie in den Vorjahren 3.000 € für geplante Kulturveranstaltungen zu gewähren.",
+          "Anm. der Verwaltung: Bei der HhSt. 0.3000.7090 sind 3.000 € eingeplant.",
+          "b) Es wird beantragt, den Defizitausgleich wie in den Vorjahren zu übernehmen.",
+          "Anm. der Verwaltung: Im Vorjahr wurde der Ansatz von 28.000 € auf 35.000 € erhöht. Im Haushaltsentwurf sind 35.000 € bei HhSt. 0.3310.7090 eingeplant.",
+          "7. EJSA Rothenburg gGmbH:",
+          "Es wird beantragt, wie in den vergangenen Jahren, einen Zuschuss in Höhe von 14.000 € zur Fortführung der präventiven Maßnahmen der Jugendsozialarbeit zu gewähren. Anm. der Verwaltung: Der Antrag wird seitens der Verwaltung befürwortet. Haushaltsmittel sind noch nicht eingeplant.",
+          "8. Stadtmarketing Rothenburg e.V.:",
+          "Es werden folgende Zuschüsse beantragt.",
+          "a) für die Veranstaltung „Stadtmosphäre“ 5.000 €;",
+          "b) für weitere Einzelveranstaltungen 6.200 €;",
+          "c) ein Personalkostenzuschuss für das Citymanagement i.H.v. 41.250 €;",
+          "d) Verlängerung der Vereinbarung um weitere 2 Jahre.",
+          "Anm. der Verwaltung: zu a) Soweit die Veranstaltung durchgeführt werden kann, wird der Zuschuss seitens der Verwaltung befürwortet. Haushaltsmittel sind noch nicht eingeplant; zu b) ein Ansatz bei HhSt. 0.7911.7099 ist gebildet; zu c) Haushaltsmittel sind noch nicht eingeplant;",
+          "Zu d) die Vereinbarung über den Personalkostenzuschuss wurde letztmalig um 1Jahr verlängert und ist zum 31.12.2020 ausgelaufen.",
+          "9. Kunst Kultur Korn:",
+          "Es wird beantragt, einen Zuschuss von 1.000 € pro Veranstaltung in der Kulturhalle Kunst Kultur Korn zu gewähren.",
+          "Anm. der Verwaltung: Soweit die Veranstaltungen durchgeführt werden können, wird der Antrag seitens der Verwaltung befürwortet. Haushaltsmittel sind noch nicht eingeplant. Die Höhe des Zuschusses war bisher auf 12 Veranstaltungen pro Jahr gedeckelt.",
+          "10. racesolution Sebastian Vorherr:",
+          "Es wird beantragt, wie im Vorjahr, einen Zuschuss von 3.000 € zur Durchführung des Rothenburger Lichterlaufes/Rothenburger Schulcups zu gewähren.",
+          "Anm. der Verwaltung: Soweit die Veranstaltungen durchgeführt werden können, wird der Antrag seitens der Verwaltung befürwortet. Haushaltsmittel sind noch nicht eingeplant.",
+          "11. Verkehrsverein Rothenburg e.V.:",
+          "Es wird wie in den Vorjahren ein Zuschuss i.H.v. 2.500 € beantragt.",
+          "Anm. der Verwaltung: ein Haushaltsansatz i.H.v. 2.500 € ist bei Hhst. 0.7901.7099 eingeplant.",
+          "12. Blaues Kreuz Ortsverein Rothenburg e.V.:",
+          "Es wird wie in den vergangenen Jahren ein Zuschuss in Höhe von 500 € beantragt. Anm. der Verwaltung: Mittel sind bei der HhSt. 0.5400.7096 eingeplant.",
+          "13. Freunde der FFW Rothenburg e.V.:",
+          "Es wird beantragt, einen Zuschuss von 2.500 € für die Arbeit des Vereins, insbesondere für Jugendarbeit zu gewähren.",
+          "Anm. der Verwaltung: Der Antrag wird seitens der Verwaltung befürwortet. Haushaltsmittel sind noch nicht eingeplant.",
+          "14. Kath. Pfarramt St. Johannis:",
+          "Es werden Zuschüsse zu folgenden Maßnahmen im Kindergarten St. Johannis beantragt: b) Sandkastenabdeckungen mit Sonnenschutz erneuern mit Kosten von ca. 5.000 € c) Sonnenschutz über Doppelschaukel mit Kosten von ca. 5.000 € d) Absturzsicherung im Spielhof errichten mit Kosten von ca. 5.000 €",
+          "e) Hangsicherung mit Anlage von Kinderbeeten im Spielhof, Kosten ca. 5.000 € Anm. der Verwaltung: In der Vergangenheit wurden die beantragten Baumaßnahmen seitens der Kirche in der Regel erst zeitversetzt durchgeführt. Ob die jetzt beantragten Maßnahmen, die teilweise bereits im letzten Jahr beantragt wurden, in 2021 tatsächlich kassenwirksam werden ist daher fraglich. Die Verwaltung schlägt vor, hierüber jeweils Einzelbeschlüsse zu fassen, wenn die Maßnahmen tatsächlich anstehen.",
+          "15. Kirchengemeinde Hl. Geist:",
+          "a) Für den Gospelchor/Kirchenchor werden Zuschüsse wie in den Vorjahren beantragt. Anm. der Verwaltung: im Haushaltsentwurf sind bei der HhSt. 0.3000.7090 je €150 eingeplant.",
+          "b) Sanierung des Pfarrhauses Hl. Geist;",
+          "Anm: der Verwaltung:",
+          "Siehe hierzu unter Punkt 14.",
+          "16. Verschiedene Träger der Kindertageseinrichtungen:",
+          "Beantragt wird ein Zuschuss zur Finanzierung von Praktikantinnen/Praktikanten. Anm. der Verwaltung: Mit Beschluss vom 15.12.11 hat der Stadtrat die Deckelung der Zuschüsse für Kindergartenpraktikantinnen auf jährlich 10.000 € beschlossen. Ein Ansatz in dieser Höhe ist im Entwurf bei der HhSt. 0.4641.7064 eingeplant. Die Verteilung erfolgt verwaltungsseitig.",
+          "17. AWO Kindertagesstätten:",
+          "a) Kinderhort Topplerweg:",
+          "Beantragt wird ein neues Spielgerätehaus im Garten.",
+          "b) Kindergarten Herterichweg:",
+          "– Anbringung von Eckleisten",
+          "– Erneuerung Sandkastenumrandung",
+          "– Erneuerung der Deckenhaken im Mehrzweckraum",
+          "Anm. der Verwaltung:",
+          "In beiden Fällen stehen das Grundstück und die Gebäude im Eigentum der Stadt. Die Eckleisten werden im Rahmen des Bauunterhaltes übernommen, da diese bereits beim Neubau hätten angebracht werden müssen. Ebenfalls im Rahmen des Bauunterhaltes erfolgt die Erneuerung der Sandkastenumrandung durch den Bauhof. Die Erneuerung der Deckenhaken erweist sich als schwierig, da konstruktionsbedingt die Decke abgenommen werden muss. Aus Sicht des Stadtbauamtes trifft die AWO hier aber eine Mitschuld an der vorzeitigen Abnutzung. Nach einer Lösung wird gesucht.",
+          "18. Kirchenkantorin Jasmin Neubauer:",
+          "a) Beantragt werden, wie in den Vorjahren, Zuschüsse zu verschiedenen kirchenmusikalischen Veranstaltungen. Insgesamt 8.900 €.",
+          "Anm. der Verwaltung: Eingeplant sind 5.500 € bei der HhSt. 0.3320.7180 für kirchenmusikalische Veranstaltungen, 900 € bei der HhSt. 0.7391.6317 Orgelmusik Weihnachtszeit und Adventschoräle und 1.000 € bei HhSt. 0.3320.7090 für Kirchenkonzert nach Wahl.",
+          "19. Zeidlerverein Rothenburg e.V.:",
+          "Beantragt wird die jährliche Förderung von 50 € sowie ein Zuschuss für den Bau eines Lagerraums mit Kosten von ca. 2.000 €.",
+          "Anm.d.Verwaltung: bei der HhSt. 0.3410.7090 sind 450 € eingeplant. Seitens der Verwaltung wird vorgeschlagen, den Zuschuss für den geplanten eigenen Lagerraum auf 700 € zu erhöhen.",
+          "20. Kneippverein Rothenburg e.V.:",
+          "Beantragt wird die Erneuerung des Gartentürchens. Zudem wird der Wunsch auf Anlegung einer Rampe weiterhin verfolgt.",
+          "Anm. der Verwaltung: bei der HhSt. 0.5400.7096 sind 250 € für die Vereinsarbeit eingeplant. Die Erneuerung des Gartentürchens erfolgt aus Mitteln des städt. Bauunterhaltes. Über den Wunsch auf Anlegung einer Rampe sollte zu gegebener Zeit entschieden werden.",
+          "21. Rothenburger Projektschmiede e.V.:",
+          "Beantragt werden Zuschüsse zur Deckung der Lohnkosten i.H.v. 5.000 € und zur Mithilfe bei der Abfallvermeidung i.H.v. 4.800 €.",
+          "Anm. der Verwaltung: Haushaltsmittel sind nicht eingeplant. Seitens der Verwaltung wird vorgeschlagen, den Zuschuss zu den Lohnkosten zu streichen und im Gegenzug den Zuschuss zur Mithilfe bei der Abfallverwertung auf 7.500 € zu erhöhen.",
+          "22. Hist. Festspiel „Der Meistertrunk“ e.V.",
+          "Beantragt wird ein Zuschuss von 35.000 € € für die Pfingstfestspiele und 12.500 € für den Heereszug.",
+          "Anm. der Verwaltung: Bei der HhSt. 0.3000.7090 ist ein Vereinszuschuss von 500 € eingeplant. Dazu kommen Mietwertverrechnung für die kostenlose Überlassung verschiedener Räumlichkeiten (siehe Anlage blauer Seiten). Im vergangenen Jahr wurde der Zuschuss wg. gestiegener Kosten von 37.000 € auf 45.600 € erhöht. Für 2021 wird -soweit die Pfingstfestspiele planmäßig durchgeführt werden können, ein Zuschuss von 47.500 € beantragt. Haushaltsmittel sind noch nicht eingeplant. Vorbehaltlich der Durchführung der Pfingstfestspiele wird der Antrag seitens der Verwaltung befürwortet.",
+          "23. Hospizverein Rothenburg o.d.T. e.V.:",
+          "Beantragt wird ein Zuschuss in Höhe von 2.500 € für die Arbeit des Vereins.",
+          "Anm. der Verwaltung: Haushaltsmittel sind bei HhSt. 0.4700.7090 noch nicht eingeplant. Im vergangenen Jahr wurde ein Zuschuss von 2.500 € gewährt. Seitens der Verwaltung wird der Antrag befürwortet.",
+          "24. Rothenburger Hans-Sachs-Spiele;",
+          "Beantragt wird wie im vergangenen Jahr ein Zuschuss von 1.500 €.",
+          "Anm. der Verwaltung: Im Entwurf ist ein Zuschuss von 1.500 € bei HhSt. 0.3000.7090 sowie Mietwertverrechnungen bei 0.3000.7091 eingeplant.",
+          "25. Diakonisches Werk Ansbach e.V.:",
+          "Beantragt wird ein Zuschuss wie in den Vorjahren.",
+          "Anm. der Verwaltung: In der Vergangenheit hat die Stadt 4.500 € gewährt. Haushaltsmittel sind bei der HhSt. 0.4700.7060 noch nicht eingeplant. Der Antrag wird seitens der Verwaltung jedoch befürwortet.",
+          "26. Arbeitsgemeinschaft TCM e.V.:",
+          "Beantragt wird ein Zuschuss von 30.000 € für die Durchführung des 52. TCM Kongresses.",
+          "Anm. der Verwaltung: Haushaltsmittel i.H.v. 30.000 € sind bei der HhSt. 0.7901.7090 eingeplant.",
+          "27. Rothenburger Tafel:",
+          "Beantragt wird ein Zuschuss wie jedes Jahr.",
+          "Anm. der Verwaltung: Bei HhSt. 0.4987.7889 sind Verrechnungen für eine Mülltonne (400 €) und ein Fahrtkostenzuschuss für die Nutzung des stadteigenen Fahrzeugs eingeplant (1.000 €).",
+          "28. Franken Knights e.V.:",
+          "Beantragt wird ein Zuschuss von 2.000 € für verschiedene Anschaffungen.",
+          "Anm. der Verwaltung: Haushaltsmittel hierfür sind noch nicht eingeplant.",
+          "29. Reichsstadtgymnasium Rothenburg:",
+          "Beantragt wird ein Zuschuss zur Unterstützung der Schüleraustausche und des Schülerchores wie in den vergangenen Jahren.",
+          "Anm. der Verwaltung: Für Schüleraustausche sind bei der HhSt. 0.3009.7180 € 7.000 eingeplant. Für den Zuschuss des RSG sind bei HhSt. 0.3000.7090 wie für die anderen Schülerchöre der hiesigen Schulen 100 € eingeplant.",
+          "30. Verein für außerklinische Ethikberatung Rothenburg:",
+          "Beantragt wird ein Zuschuss von 2.000 € wie im Vorjahr.",
+          "Anm. d. Verwaltung: Im vergangenen Jahr wurde ein Zuschuss ebenfalls ein Zuschuss von 2.000 € beantragt und ein Zuschuss von 1.000 € gewährt. Seitens der Verwaltung wird vorgeschlagen, einen Zuschuss von 1.000 € zu gewähren. Haushaltsmittel sind noch nicht eingeplant.",
+          "31. Evang.-Luth. Pfarramt St. Jakob:",
+          "a) Zuschuss zur Reinigung der Rieger-Orgel in St. Jakob mit Kosten von 249.200 €",
+          "b) Zuschuss zu Brandschutzmaßnahmen im Gemeindezentrum mit Kosten von 228.580 €",
+          "Anm. der Verwaltung:",
+          "Zu a) Im Rahmen der städt. Denkmalpflegerichtlinien kann ein Zuschuss zum denkmalpflegerischen Mehraufwand gewährt werden. Dieser ist durch das Bayer. Landesamt für Denkmalpflege festzulegen. Es wird vorgeschlagen, diesen Antrag vorerst zurück zustellen und im Laufe des Haushaltsjahres 2021 hierüber zu entscheiden.",
+          "Zu B) Bereits 2018 (Kosten 94.000 €) und 2019 (Kosten 190.000 €) wurden entsprechende Anträge zur Brandschutzertüchtigung gestellt. Von Seiten der Verwaltung wird vorgeschlagen, hierfür einen Zuschuss von 5% der Kosten in Aussicht zu stellen. Haushaltsmittel sind hierfür noch nicht eingeplant.",
+          "32. Katholisches Erwachsenenbildungswerk e.V.:",
+          "Beantragt wird ein Zuschuss für Bildungsarbeit in Rothenburg.",
+          "Anm. der Verwaltung: In den vergangenen Jahren wurde den Erwachsenenbildungswerken der Kirchen ein Zuschuss von zusammen 760 € gewährt. Haushaltsmittel sind bei HhSt. 0.3501.7060 eingeplant.",
+          "33. Valentin-Ickelsamer-Mittelschule:",
+          "Beantragt wird ein Zuschuss zum Schülerchor von 100 €.",
+          "Anm. der Verwaltung: Haushaltsmittel sind bei HhSt. 0.3000.7090 eingeplant.",
+          "34. Stadt Schrozberg:",
+          "Beantragt wird ein Kostenausgleich für die Betreuung Rothenburger Kinder im städt. Kindergarten Leuzendorf. i.H.v. 13.322,37 €.",
+          "Anm. der Verwaltung: Haushaltsmittel sind nicht eingeplant. In den vergangenen Jahren hat sich das Verhältnis von Rothenburger Kindern, die den Kindergarten in Leuzendorf besucht haben und von Kindern die mit Wohnsitz in Schrozberg eine Rothenburger Kindertageseinrichtung besucht haben immer die Waage gehalten. Daher erfolgte stillschweigend kein Ausgleich zwischen den Städten. Dieses Verhältnis hat sich jetzt zu Ungunsten von Rothenburg verschoben. Daher ist der Antrag der Stadt Schrozberg verständlich, einen Rechtsanspruch gibt es jedoch nicht. Seitens der Verwaltung wird vorgeschlagen, einen Kostenausgleich in Höhe von 50% der auf Grundlage des interkommunalen Kostenausgleichs für Baden-Württemberg ermittelten Sätze zu gewähren. Im Gegenzug soll, sobald wieder Kinder aus Schrozberg eine Rothenburger Einrichtung besuchen, ebenfalls ein Kostenausgleich in derselben Höhe erfolgen.",
+          "35. Gemeinschaftsbeirat:",
+          "Der Gemeinschaftsbeirat beantragt, das Arbeitszeitvolumen der Beauftragten für Gemeinwesen und Soziales bei der Stadt um 25% auf 75% der Arbeitszeit einer Vollzeitstelle zu erhöhen.",
+          "Anm. der Verwaltung: Sollte dem Antrag stattgegeben werden, ist eine Stellenplanänderung notwendig. Haushaltsmittel sind hierfür noch nicht eingeplant.",
+          "36. Blaue Seiten S. 6-13 des Haushaltsentwurfes:",
+          "In den blauen Seiten sind weitere Zuschüsse, Verrechnungen und Mitgliedsbeiträge genannt, die im Haushalt bereits mit Ansätzen hinterlegt sind."
+        ],
+        "costs": [
+          "Soweit Änderungen in den Planansätzen des Entwurfes (einschl. der 1. Fortschreibung) durch die heutige Beschlussfassung notwendig werden, müssen diese noch in den endgültigen Haushalt eingearbeitet werden."
+        ],
+        "decision": [
+          "1. Den Einzelanträgen der Ziffern 1-35 der Vorlage wird wie folgt zugestimmt: …….",
+          "2. Den sonstigen Zuschüssen und Verrechnungen in den blauen Seiten (Ziffer 36 der Vorlage) wird zugestimmt."
+        ]
+      }
+    },
+    {
+      "number": "2.1",
+      "title": "Änderungen im Stellenplan 2021",
+      "reference": "VL-33/2021",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Personalamt",
+        "background": [
+          "Für den Stellenplan 2021 werden folgende Änderungen vorgeschlagen:",
+          "A) Beamte / Beschäftigte – Umwandlung von Stellen:",
+          "Nr. UA von nach Bemerkungen",
+          "1 3101 A 9 EG 9 b Gleichwertige Umwandlung einer Beamten- in Stadtarchiv 1 VK 1 VK eine TVöD-Tarifbeschäftigtenstelle",
+          "B) Beschäftigte – Schaffung von neuen TVöD-Stellen:",
+          "[Tabelle im Original]",
+          "C) Beschäftigte – Anhebung der Arbeitszeit von bereits vorhandenen TVöD-Stellen:",
+          "[Tabelle im Original]"
+        ],
+        "costs": [
+          "1: Verschiebung Beamte/Beschäftigte im Wesentlichen kostenneutral",
+          "2: Brutto jährlich ca. 13.000 €, AG-Aufwand ca. 17.000 €",
+          "3: Brutto jährlich ca. 11.000 €, AG-Aufwand ca. 14.500 €",
+          "4: Brutto jährlich ca. 54.000 €, AG-Aufwand ca. 70.000 €",
+          "5: Erhöhung brutto jährlich ca. 27.000 €, AG-Mehraufwand ca. 35.000 € - Gegenfinanzierung durch staatliche Zuschüsse und Kostenbeteiligung der Stadtwerke Rothenburg o.d.T. GmbH und den Umlandgemeinden der Verwaltungsgemeinschaft Rothenburg o.d.T. geplant",
+          "6: Erhöhung brutto jährlich ca. 5.000 €, AG-Mehraufwand ca. 6.500 €",
+          "7: Erhöhung brutto jährlich ca. 850 €, AG-Mehraufwand ca. 1.100 €"
+        ],
+        "decision": [
+          "In den Stellenplan 2021 werden die in der Verwaltungsvorlage unter Nummer 1 bis 7 genannten Änderungen aufgenommen."
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "title": "Haushaltsüberschreitungen 2020 hier: Deckungsring 7",
+      "reference": "VL-18/2021",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Siehe Anlage."
+        ],
+        "costs": [
+          "Siehe Anlage."
+        ],
+        "decision": [
+          "Die Haushaltsüberschreitung beim Deckungsring 7 Abfallbeseitigung in Höhe von 68.000 € wird genehmigt."
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Haushaltsüberschreitungen 2020 hier: Hospitalstiftung",
+      "reference": "VL-25/2021",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Siehe Anlage."
+        ],
+        "costs": [
+          "Siehe Anlage."
+        ],
+        "decision": [
+          "Die Haushaltsüberschreitung bei der Hospitalstiftung HHSt. 0.8801.5200 in Höhe von 62.090,83 € wird genehmigt."
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "title": "Vollzug des § 10 Ladenschlussgesetzes (LadSchlG) Erlass einer Verordnung für die Freigabe von 40 verkaufsoffenen Sonn- und Feiertagen",
+      "reference": "VL-26/2021",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Gewerbeamt",
+        "background": [
+          "Auf Grund der Änderung der Ladenschlussverordnung vom 02.06.2003 wurde die Zuständigkeit zum Erlass der Verordnung nach § 10 LadSchlG auf die Gemeinden übertragen. Nachfolgende Waren können an insgesamt 40 Sonn- und Feiertagen verkauft werden: Badegegenstände, Devotionalien, frische Früchte, alkoholfreie Getränke, Milch und Milcherzeugnisse i. S. d. § 4 Abs. 2 des Milch- und Fettgesetzes, Süßwaren, Tabakwaren, Blumen und Zeitungen, ferner Waren die für Rothenburg ob der Tauber kennzeichnend sind. Eine Offenhaltung ist auf diejenigen Verkaufsstellen beschränkt, in denen die genannten Waren im Verhältnis zum Gesamtumsatz in erheblichem Umfang geführt werden. Diese Waren müssen unter Berücksichtigung des Gesamtumsatzes den Charakter der Verkaufsstelle wesentlich mitbestimmen.",
+          "Gemäß dem Vorschlag von Herrn Dr. Christöphler, RTS (E-Mail vom 27.10.2016) wurden die verkaufsoffenen Tage vom 4. Advent durchgehend rückgerechnet, es soll eine durchgehende Linie von Juni bis Dezember gezogen werden.",
+          "Dem Wunsch der örtlichen Evang. und Kath. Kirchen bezüglich späterer Öffnungszeiten an einigen besonderen Feiertagen wurde entsprochen."
+        ],
+        "costs": [
+          "keine"
+        ],
+        "decision": [
+          "Die beiliegende Verordnung in Vollzug des § 10 des Ladenschlussgesetzes wird beschlossen."
+        ]
+      }
+    },
+    {
+      "number": "6",
+      "title": "Barrierefreier Ausbau der Staatsstraße 2419 im Bereich der Bahnhofstraße und der Oberen Bahnhofstraße sowie Böschungssicherung Vorbachstraße",
+      "reference": "VL-27/2021",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Tiefbau Technik",
+        "background": [
+          "Der barrierefreie Ausbau der Bahnhofstraße und der Oberen Bahnhofstraße ist für 2021 vorgesehen. Nach der Vereinbarung zwischen dem Freistaat Bayern und der Stadt Rothenburg ob der Tauber ist die Stadtverwaltung für Planung, Ausschreibung, Vergabe und Bauüberwachung zuständig. Um diese umfangreiche und verkehrseinschneidende Maßnahme bis Ende des Jahres abschließen zu können, ist es notwendig, die Ausschreibung bereits im März durchzuführen.",
+          "Die Böschungssicherung an der Vorbachstraße ist ebenfalls für dieses Jahr vorgesehen. Die Böschung ist bereits in einigen Bereichen abgerutscht. Um die Verkehrssicherheit weiterhin zu gewährleisten, ist ein baldiger Baubeginn unumgänglich. Ein späterer Baubeginn könnte dann auch bei dem evtl. stattfindenden Taubertal-Open-Air ein Verkehrsproblem darstellen.",
+          "Die vorgesehenen Mittel sollten deshalb im Vorgriff auf den Haushalt 2021 bereitgestellt werden."
+        ],
+        "costs": [
+          "Im Haushaltsentwurf sind für die Maßnahmen folgende anteilige Mittel vorgesehen:",
+          "HhSt. 1.6810.9510 Barrierefreier Umbau der bestehenden Kreuzung der St 2419 400.000,-- € HhSt. 0.6900.5142 Wasserläufe, Wasserbau, Böschungssicherung Vorbachstraße 200.000,-- €"
+        ],
+        "decision": [
+          "Die für 2021 vorgesehenen Mittel bei den Haushaltstellen",
+          "1.6810.9510 Barrierefreier Umbau der bestehenden Kreuzung der St 2419 400.000,-- € 0.6900.5142 Wasserläufe, Wasserbau, Böschungssicherung Vorbachstraße 200.000,-- €",
+          "werden im Vorgriff auf den Haushalt 2021 bereitgestellt."
+        ]
+      }
+    },
+    {
+      "number": "7",
+      "title": "Öffentliches WC Mehrzweckhalle, Friedrich-Hörner-Weg 11, Rothenburg ob der Tauber - Erhöhung Benutzungsentgelt",
+      "reference": "VL-34/2021",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Zentrales Immobilienmanagement",
+        "background": [
+          "Derzeit beträgt das Benutzungsentgelt für das öffentliche WC an der Mehrzweckhalle 0,50 € pro Nutzung. Nach Gegenüberstellung der Einnahmen und Ausgaben in Bezug auf das Öffentliche WC an der Mehrzweckhalle sind die derzeitigen Einnahmen durch das Benutzerentgelt bei starkem Tourismus kostendeckend, jedoch in tourismusschwachen Jahren wie 2020 nicht kostendeckend. Des Weiteren steigen die Betriebskosten in der Regel stetig an.",
+          "Durch Vandalismus wurde das Drehkreuz so stark beschädigt, dass dieses komplett ausgetauscht werden muss. Die Kosten hierfür werden von der Versicherung übernommen.",
+          "Es besteht hierdurch die Möglichkeit kostengünstig das Benutzungsentgelt für das öffentliche WC an der Mehrzweckhalle auf 0,70 € zu erhöhen. Es entstehen lediglich die Kosten für den Austausch der Wechselgeldtuben in Höhe von ca. 500 €. Diese sind im Unterhalt für die öffentlichen WCs vorhanden."
+        ],
+        "costs": [
+          "Kosten für den Austausch der Wechselgeldtuben in Höhe von ca. 500 €.",
+          "Höhere Einnahmen aus der Benutzung des öffentlichen WCs an der Mehrzweckhalle. Die genaue Höhe ist nicht abschätzbar."
+        ],
+        "decision": [
+          "Der Erhöhung des Benutzungsentgelts für das öffentliche WC an der Mehrzweckhalle auf 0,70 €/Nutzung wird zugestimmt."
+        ]
+      }
+    },
+    {
+      "number": "8",
+      "title": "Vergaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "8.1",
+      "title": "Kanalerschließung Erlbacher Straße 78 / Dr.-Bühler-Straße – Kanalbauarbeiten",
+      "reference": "VL-29/2021",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Zentrale Vergabestelle",
+        "background": [
+          "Die Bauarbeiten umfassen die Straßen-, Kanalbau- und Erdarbeiten für die Verlegung der Versorgungsleitungen. Mit der Kanalerschließung soll bereits im Februar 2021, in Abhängigkeit der Witterung, begonnen werden. Die Diakonie Neuendettelsau beabsichtigt dort (ehemaliger ALDI-Parkplatz) beginnend ab 01.03.2021 eine Wohnanlage für Menschen mit Behinderung zu errichten.",
+          "1. Verfahren:",
+          "Die Arbeiten wurden im Rahmen einer freihändigen Vergabe auf Grundlage der Vergabe- und Vertragsordnung für Bauleistungen (VOB/A) i. V. m. der Bekanntmachung des Bayerischen Staatsministeriums des Innern und für Integration über die Vergabe von Aufträgen im kommunalen Bereich vom 31.07.2018, die zuletzt durch Bekanntmachung vom 04.08.2020 geändert worden ist, ausgeschrieben.",
+          "2. Anzahl der Bieter:",
+          "Insgesamt 10 geeignete Unternehmen wurden zur Angebotsabgabe aufgefordert. Am Eröffnungstermin beteiligten sich 5 Bieter.",
+          "3. Beteiligte:",
+          "Es wurde kein Ingenieurbüro beauftragt. Die eingereichten Angebote wurden von der Zentralen Vergabestelle in enger Abstimmung mit dem Tiefbauamt geprüft.",
+          "4. Vergabevorschlag der Zentralen Vergabestelle:",
+          "Die eingereichten Angebote wurden auf Einhaltung der gestellten Anforderungen, insbesondere in rechnerischer, technischer und wirtschaftlicher Hinsicht geprüft. Die Zentrale Vergabestelle schlägt vor, der bestbietenden Fa. Rudolf Steinbrenner GmbH & Co.KG, Blaufelden-Wiesenbach den Auftrag auf Grundlage des Angebots vom 28.01.2021 zu erteilen. Die Fa. Rudolf Steinbrenner GmbH & Co.KG, Blaufelden-Wiesenbach hat mit brutto 52.939,77 € (inkl. 2 % Preisnachlass ohne Bedingung) das günstigste Angebot abgegeben. Einziges Zuschlagskriterium ist der Preis. Das Unternehmen ist präqualifiziert und hat damit die Eignung zur Auftragsausführung nachgewiesen. Es ist eine sach- und termingerechte Auftragsausführung zu erwarten."
+        ],
+        "costs": [
+          "Die Ausgabemittel standen letztes Jahr bereits zur Verfügung und wurden in das Haushaltsjahr 2021 übertragen. Kostenanschlag: brutto 65.390,50 €; Auftragssumme: brutto 52.939,77 € (inkl. 2 % Preisnachlass ohne Bedingung); Minderkosten: brutto 12.450,73 €. Die Angebotssumme der Fa. Rudolf Steinbrenner GmbH & Co.KG, Blaufelden-Wiesenbach liegt damit unter den Ansätzen des Kostenanschlags. Die Einheitspreise wurden geprüft. Es wurden keine Auffälligkeiten festgestellt. Das Angebot insgesamt erscheint marktgerecht und angemessen."
+        ],
+        "decision": [
+          "Der Auftrag über Kanalbauarbeiten zur Kanalerschließung Erlbacher Straße 78 / Dr.-Bühler-Straße wird der Fa. Rudolf Steinbrenner GmbH & Co.KG, Gammesfelder Str. 23, 74572 Blaufelden-Wiesenbach erteilt. Auftragsgrundlage ist das Angebot vom 28.01.2021. Die Auftragssumme beträgt brutto 52.939,77 € (inkl. 2 % Preisnachlass ohne Bedingung)."
+        ]
+      }
+    },
+    {
+      "number": "9",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "10",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

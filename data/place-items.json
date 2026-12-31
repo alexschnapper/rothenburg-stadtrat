@@ -1,7 +1,7 @@
 {
   "himmelweiher": {
     "search": "Himmelweiher",
-    "matches": 11,
+    "matches": 12,
     "items": [
       {
         "meeting": "2025-02-27",
@@ -39,7 +39,7 @@
   },
   "reichsstadthalle": {
     "search": "Reichsstadthalle",
-    "matches": 35,
+    "matches": 36,
     "items": [
       {
         "meeting": "2026-12-17",
@@ -77,7 +77,7 @@
   },
   "mittelschule": {
     "search": "Mittelschule",
-    "matches": 33,
+    "matches": 35,
     "items": [
       {
         "meeting": "2026-07-13-finanz",
@@ -120,7 +120,7 @@
   },
   "grundschule": {
     "search": "Grundschule",
-    "matches": 127,
+    "matches": 131,
     "items": [
       {
         "meeting": "2026-10-19-bau",
@@ -158,8 +158,16 @@
   },
   "gewerbegebiet-nord": {
     "search": "Gewerbegebiet Nord",
-    "matches": 18,
+    "matches": 19,
     "items": [
+      {
+        "meeting": "2021-12-16",
+        "date": "2021-12-16",
+        "committee": "Stadtrat",
+        "number": "8",
+        "title": "Gewerbegebiet Nord - Viergruppiger Kindergarten in Containerbauweise",
+        "isLinked": false
+      },
       {
         "meeting": "2019-10-24",
         "date": "2019-10-24",
@@ -182,14 +190,6 @@
         "committee": "Stadtrat",
         "number": "4",
         "title": "Bebauungsplan Nr. XXXI \"Gewerbegebiet Nord\"; Billigungs- und Auslegungsbeschluss für die frühzeitige Beteiligung der Öffentlichkeit, der Behörden, der Träger öffentlicher Belange sowie der Nachbargemeinden",
-        "isLinked": false
-      },
-      {
-        "meeting": "2018-09-27",
-        "date": "2018-09-27",
-        "committee": "Stadtrat",
-        "number": "3",
-        "title": "Bauleitplanung der Stadt Rothenburg ob der Tauber; Aufstellungsbeschluss für den Bebauungsplan Nr. XXXI - Gewerbegebiet Nord",
         "isLinked": false
       }
     ]
@@ -226,7 +226,7 @@
   },
   "bauhof": {
     "search": "Bauhof",
-    "matches": 26,
+    "matches": 29,
     "items": [
       {
         "meeting": "2017-09-28",
@@ -248,7 +248,7 @@
   },
   "wolffstrasse": {
     "search": "Wolffstraße",
-    "matches": 7,
+    "matches": 11,
     "items": [
       {
         "meeting": "2026-06-25",
@@ -286,7 +286,7 @@
   },
   "rothenburgmuseum": {
     "search": "RothenburgMuseum",
-    "matches": 14,
+    "matches": 15,
     "items": [
       {
         "meeting": "2026-07-06-kultur",
@@ -324,7 +324,7 @@
   },
   "georgengasse-markt-kirchplatz": {
     "search": "Georgengasse",
-    "matches": 10,
+    "matches": 11,
     "items": [
       {
         "meeting": "2026-02-26",
@@ -354,7 +354,7 @@
   },
   "bruecke-noerdlinger-strasse": {
     "search": "Brücke Nördlinger",
-    "matches": 4,
+    "matches": 5,
     "items": [
       {
         "meeting": "2026-05-21",
@@ -379,13 +379,29 @@
         "number": "4.1",
         "title": "Nördlinger Straße über St 2419: Ersatzneubau einer Geh- und Radwegbrücke",
         "isLinked": true
+      },
+      {
+        "meeting": "2021-06-24",
+        "date": "2021-06-24",
+        "committee": "Stadtrat",
+        "number": "8",
+        "title": "Geh- und Radwegbrücke Nördlinger Straße",
+        "isLinked": false
       }
     ]
   },
   "kreuzung-bahnhofstrasse": {
     "search": "Obere Bahnhofstraße",
-    "matches": 4,
+    "matches": 5,
     "items": [
+      {
+        "meeting": "2021-02-11",
+        "date": "2021-02-11",
+        "committee": "Stadtrat",
+        "number": "6",
+        "title": "Barrierefreier Ausbau der Staatsstraße 2419 im Bereich der Bahnhofstraße und der Oberen Bahnhofstraße sowie Böschungssicherung Vorbachstraße",
+        "isLinked": false
+      },
       {
         "meeting": "2018-09-20-bau",
         "date": "2018-09-20",
@@ -474,8 +490,24 @@
   },
   "vorbachstrasse": {
     "search": "Vorbachstraße",
-    "matches": 4,
+    "matches": 6,
     "items": [
+      {
+        "meeting": "2021-03-25",
+        "date": "2021-03-25",
+        "committee": "Stadtrat",
+        "number": "10.2",
+        "title": "Böschungssicherung der Vorbachstraße, Rothenburg ob der Tauber – Erd-, Stahlbeton-, Bohrpfahl- und Straßenbauarbeiten",
+        "isLinked": false
+      },
+      {
+        "meeting": "2021-02-11",
+        "date": "2021-02-11",
+        "committee": "Stadtrat",
+        "number": "6",
+        "title": "Barrierefreier Ausbau der Staatsstraße 2419 im Bereich der Bahnhofstraße und der Oberen Bahnhofstraße sowie Böschungssicherung Vorbachstraße",
+        "isLinked": false
+      },
       {
         "meeting": "2013-03-21",
         "date": "2013-03-21",
@@ -496,8 +528,16 @@
   },
   "jugendzentrum": {
     "search": "Jugendzentrum",
-    "matches": 9,
+    "matches": 11,
     "items": [
+      {
+        "meeting": "2021-05-20",
+        "date": "2021-05-20",
+        "committee": "Stadtrat",
+        "number": "3",
+        "title": "Bericht des Jugendzentrums und der Stadtjugendpflege",
+        "isLinked": false
+      },
       {
         "meeting": "2017-05-18",
         "date": "2017-05-18",
@@ -520,14 +560,6 @@
         "committee": "Stadtrat",
         "number": "3",
         "title": "Bericht Jugendzentrum über die Neukonzeption der gemeindlichen und offenen Jugendarbeit",
-        "isLinked": false
-      },
-      {
-        "meeting": "2013-07-25",
-        "date": "2013-07-25",
-        "committee": "Stadtrat",
-        "number": "5",
-        "title": "Jugendzentrum, Deutschherrngasse 1, Rothenburg ob der Tauber - Deckensanierung - Haushaltsüberschreitung",
         "isLinked": false
       }
     ]
@@ -648,7 +680,7 @@
   },
   "stadtarchiv": {
     "search": "Stadtarchiv",
-    "matches": 14,
+    "matches": 16,
     "items": [
       {
         "meeting": "2015-10-01-finanz",
@@ -716,7 +748,7 @@
   },
   "musikschule": {
     "search": "Musikschule",
-    "matches": 13,
+    "matches": 14,
     "items": [
       {
         "meeting": "2025-09-25",
@@ -754,8 +786,16 @@
   },
   "mehrzweckhalle": {
     "search": "Mehrzweckhalle",
-    "matches": 79,
+    "matches": 81,
     "items": [
+      {
+        "meeting": "2021-02-11",
+        "date": "2021-02-11",
+        "committee": "Stadtrat",
+        "number": "7",
+        "title": "Öffentliches WC Mehrzweckhalle, Friedrich-Hörner-Weg 11, Rothenburg ob der Tauber - Erhöhung Benutzungsentgelt",
+        "isLinked": false
+      },
       {
         "meeting": "2019-05-23",
         "date": "2019-05-23",
@@ -778,14 +818,6 @@
         "committee": "Stadtrat",
         "number": "5",
         "title": "Mehrzweckhalle, Friedrich-Hörner-Weg 11, Strom- und Wasserkosten - Haushaltsüberschreitung",
-        "isLinked": false
-      },
-      {
-        "meeting": "2018-07-26",
-        "date": "2018-07-26",
-        "committee": "Stadtrat",
-        "number": "9",
-        "title": "Namensgebung für die Mehrzweckhalle",
         "isLinked": false
       }
     ]

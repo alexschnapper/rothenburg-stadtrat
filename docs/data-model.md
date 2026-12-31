@@ -430,8 +430,11 @@ Jahresrechnung.
 
 `yearEnds` ergänzt Schulden, Rücklage und Einwohner für 2019 bis 2021:
 2019 aus dem Nachtragshaushalt 2020 (Sitzungspaket vom 24.09.2020, PDF-Seiten 28
-und 35), danach aus den Vorberichten der Entwürfe 2022 und 2023 (`budget`). Der Vorbericht 2027
-in `budget.json` beginnt erst 2022.
+und 35), 2021 aus dem Vorbericht des Entwurfs 2023 (`budget`). Der Vorbericht 2027
+in `budget.json` beginnt erst 2022. Schulden und Rücklage 2020 folgen der
+Jahresrechnung 2020 (Sitzungspaket vom 16.12.2021, PDF-Seiten 40 und 43). Der
+Entwurf 2022 nennt 22.081.751 € Schulden, 40 € weniger; nur der Betrag der
+Jahresrechnung passt zu Anfangsstand, neuen Krediten und Tilgung.
 
 Die Einwohnerzahlen stehen im Vorbericht 2027 (PDF-Seite 29) und gelten für den
 31.12. Für 2019 bis 2021, 2023 und 2024 stimmen sie mit dem Bayerischen Landesamt

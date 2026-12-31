@@ -1,5 +1,9 @@
 {
   "projects": {
+    "2021": {
+      "6351": "Straße: Markt",
+      "6810": "Bau, Betrieb und Unterhaltung von öffentlichen Parkplätzen"
+    },
     "2025": {
       "1300": "Brandschutz",
       "2110": "Grundschule",
@@ -38,6 +42,20 @@
     }
   },
   "items": {
+    "2021-02-11": {
+      "6": {
+        "2021": [
+          "6810"
+        ]
+      }
+    },
+    "2021-06-24": {
+      "2": {
+        "2021": [
+          "6351"
+        ]
+      }
+    },
     "2025-02-10-bau": {
       "3.1": {
         "2025": [
