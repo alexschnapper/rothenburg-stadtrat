@@ -41,5 +41,12 @@ Schriftgrößen in `rem`, feste Abstände ab 4 px und feste Farben in Schatten.
 - **Diagramme:** Linien, Balken und Ringe haben eigene Farben, Balken kleine
   Rundungen von 4 px. Teile eines Rings tragen Nummern, die auch in der Legende
   stehen. Nachbarn müssen sich auch bei Farbfehlsichtigkeit unterscheiden.
+- **Balken und Ring:** Teile eines Ganzen lassen sich auf den Haushaltsseiten als
+  Balken und als Ring anzeigen (`addRingView()`). Unter dem Ring steht,
+  was 100 Prozent sind, auch bei einer Auswahl oder abgezogenen Überschüssen.
+  Nur bei negativen Beträgen, Vergleichen zweier Werte je Zeile und sehr wenigen
+  Einträgen bleibt es bei Balken, mit Grund („Nur als Balken: …“). Verläufe über
+  Jahre bleiben ohne Ring. `budget-rings.spec.js` prüft das für alle
+  Jahresseiten und lässt eine Begründung nur an festgelegten Stellen zu.
 - **Fraktionsfarben** stehen in `data/factions.json`.
 - **Überschriften**, die mit der Fensterbreite wachsen, verwenden `clamp()`.

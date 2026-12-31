@@ -2,6 +2,13 @@
   {
     "date": "2026-12-31",
     "area": "budget",
+    "title": "Haushalt: mehr Ringe und Beträge pro Person ab 2019",
+    "text": "Auch den Einsatz pro Person, die städtischen Einrichtungen und das Ergebnis 2018 kannst du jetzt als Ring ansehen. Die Beträge pro Person reichen bis 2019 zurück, und die Einwohnerzahl steht mit Stichtag und Quelle dabei.",
+    "href": "haushalt.html#perResidentTitle"
+  },
+  {
+    "date": "2026-12-31",
+    "area": "budget",
     "title": "Plan 2019 und Ergebnis 2018 nach Aufgaben",
     "text": "Beim Haushalt 2019 kannst du jetzt Plan und Ergebnis je Aufgabenbereich vergleichen. Für 2018 steht das Ergebnis nach Aufgaben da, dazu die Kreisumlage.",
     "href": "haushalt/2018.html#areasTitle"

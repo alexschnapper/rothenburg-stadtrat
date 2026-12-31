@@ -428,10 +428,17 @@ Jahresrechnung 2017 endet mit 592.142,46 €, die von 2018 beginnt mit
 Nachtragshaushalt 2020 dagegen 477.303 €. Übernommen ist jeweils der Endstand der
 Jahresrechnung.
 
-`yearEnds` ergänzt Schulden, Rücklage und Einwohner (30.06.) für 2019 bis 2021:
+`yearEnds` ergänzt Schulden, Rücklage und Einwohner für 2019 bis 2021:
 2019 aus dem Nachtragshaushalt 2020 (Sitzungspaket vom 24.09.2020, PDF-Seiten 28
 und 35), danach aus den Vorberichten der Entwürfe 2022 und 2023 (`budget`). Der Vorbericht 2027
 in `budget.json` beginnt erst 2022.
+
+Die Einwohnerzahlen stehen im Vorbericht 2027 (PDF-Seite 29) und gelten für den
+31.12. Für 2019 bis 2021, 2023 und 2024 stimmen sie mit dem Bayerischen Landesamt
+für Statistik überein (Statistik kommunal 2023, Statistische Berichte A1200C;
+geprüft am 31.12.2026). Die Schuldentabelle des Vorberichts verwendet für 2026 und
+2027 die Zahlen von 2024 und 2025. Ältere Vorberichte nennen Stände vom 30.06.;
+nicht mischen.
 
 Dass die Haushalte 2011 bis 2015 verabschiedet wurden, steht jeweils in der
 Jahresrechnung, ab 2016 im Beschlusstext. Die Ergebnisse ab 2012 und der

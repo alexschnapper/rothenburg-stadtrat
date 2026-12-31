@@ -61,49 +61,111 @@ function compareProjects({ documents }) {
   };
 }
 
-// Jede Gruppe mit ihrer Summe. Zusammen ergeben sie die Investitionen.
+/*
+ * Jede Gruppe mit ihrer Summe. Zusammen ergeben sie die Investitionen, deshalb
+ * gibt es dazu auch einen Ring mit den Beträgen des neuesten Entwurfs.
+ */
 function renderChangeGroups({ matched, renamed, added, removed }, year) {
-  const pairs = matched.map(({ before, after }) => [before[0], after[0]]);
+  const pairs = matched.map(({ name, before, after }) => ({
+    name,
+    before: before[0],
+    after: after[0]
+  }));
   const groups = [
-    ["Höherer Betrag", pairs.filter(([before, after]) => after > before)],
-    ["Niedrigerer Betrag", pairs.filter(([before, after]) => after < before)],
-    ["Gleicher Betrag", pairs.filter(([before, after]) => after === before)],
+    ["Höherer Betrag", pairs.filter(({ before, after }) => after > before)],
+    ["Niedrigerer Betrag", pairs.filter(({ before, after }) => after < before)],
+    ["Gleicher Betrag", pairs.filter(({ before, after }) => after === before)],
     [
       `Nur im Entwurf ${year}`,
-      added.map(({ spending }) => [0, spending[CURRENT_COLUMNS[0]]])
+      added.map(({ name, spending }) => ({
+        name,
+        before: 0,
+        after: spending[CURRENT_COLUMNS[0]]
+      }))
     ],
     [
       `Nur im Entwurf ${year - 1}`,
-      removed.map(({ spending }) => [spending[PREVIOUS_COLUMNS[0]], 0])
+      removed.map(({ name, spending }) => ({
+        name,
+        before: spending[PREVIOUS_COLUMNS[0]],
+        after: 0
+      }))
     ],
     [
       "Gleiche Nummer, anderer Name",
-      renamed.map(({ previous, current }) => [
-        previous.spending[PREVIOUS_COLUMNS[0]],
-        current.spending[CURRENT_COLUMNS[0]]
-      ])
+      renamed.map(({ previous, current }) => ({
+        name: current.name,
+        before: previous.spending[PREVIOUS_COLUMNS[0]],
+        after: current.spending[CURRENT_COLUMNS[0]]
+      }))
     ]
-  ].map(([label, amounts]) => [
+  ].map(([label, projects]) => [
     label,
     // Vorhaben ohne Geld für dieses Jahr zählen nicht mit.
-    amounts.filter((amount) => amount.some((value) => value !== 0))
+    projects.filter(({ before, after }) => before !== 0 || after !== 0)
   ]);
+  const sumOf = (projects, key) =>
+    sumAmounts(projects.map((project) => project[key]));
+  const body = document.getElementById("budgetChangeGroups");
 
-  document.getElementById("budgetChangeGroups").append(
+  body.append(
     ...[
       ...groups,
-      ["Alle Vorhaben", groups.flatMap(([, amounts]) => amounts)]
-    ].map(([label, amounts]) => {
-      const before = sumAmounts(amounts.map(([value]) => value));
-      const after = sumAmounts(amounts.map(([, value]) => value));
+      ["Alle Vorhaben", groups.flatMap(([, projects]) => projects)]
+    ].map(([label, projects]) => {
+      const before = sumOf(projects, "before");
+      const after = sumOf(projects, "after");
 
-      return createStackedRow(label, `${amounts.length} Vorhaben`, [
+      return createStackedRow(label, `${projects.length} Vorhaben`, [
         [`Entwurf ${year - 1}`, formatEuro(before)],
         [`Entwurf ${year}`, formatEuro(after)],
         ["Unterschied", formatChange(after - before)]
       ]);
     })
   );
+
+  const createProjects = (projects) => [
+    createTable(
+      `Ausgaben ${year} in Euro`,
+      ["Vorhaben", `Entwurf ${year - 1}`, `Entwurf ${year}`, "Unterschied"],
+      projects
+        .filter(({ after }) => after !== 0)
+        .sort((first, second) => second.after - first.after)
+        .map(({ name, before, after }) => [
+          name,
+          formatNumber(before),
+          formatNumber(after),
+          signedNumber(after - before)
+        ])
+    )
+  ];
+  // Die kleinen Gruppen wären einzeln nicht zu erkennen.
+  const rest = groups.slice(2).filter(([, projects]) => sumOf(projects, "after") > 0);
+  const slices = [
+    ...groups.slice(0, 2).map(([label, projects], index) => ({
+      name: label,
+      value: sumOf(projects, "after"),
+      className: `slice-${index}`,
+      createContent: () => createProjects(projects)
+    })),
+    {
+      name: "Gleich, neu oder umbenannt",
+      note: rest.map(([label]) => label).join(" · "),
+      value: sumAmounts(rest.map(([, projects]) => sumOf(projects, "after"))),
+      className: "slice-rest",
+      createContent: () => createProjects(rest.flatMap(([, projects]) => projects))
+    }
+  ].filter(({ value }) => value !== 0);
+
+  addRingView(body.closest("table"), "Investitionen: bisher und jetzt geplant", {
+    values: groups.flatMap(([, projects]) => projects.map(({ after }) => after)),
+    createSlices: () => slices,
+    note:
+      `100 Prozent sind die Ausgaben für ${year} im Entwurf ${year}. Der Ring ` +
+      `zeigt, wie viel davon auf Vorhaben entfällt, für die jetzt mehr oder ` +
+      `weniger geplant ist als im Entwurf ${year - 1}.`,
+    listName: "Tabelle"
+  });
 }
 
 // Ohne Betrag bleibt der Balken weg.
@@ -226,6 +288,7 @@ function renderProjectChanges(investments, year) {
 
   renderChangeGroups(comparison, year);
   list.append(...largest.map((item) => createChange(item, year, maximum)));
+  addBarsOnlyNote(list, "Je Vorhaben stehen zwei Entwürfe im Vergleich.");
   list.after(
     createDisclosure(
       `Alle ${changed.length} geänderten Beträge als Tabelle`,

@@ -82,7 +82,7 @@ fehlt er noch; die Seite weist dann darauf hin.
 - Startseite mit aktuellem Stand, allen Jahren, einer Liste der Lücken und der Entwicklung über die Jahre: Steuern, Umlage, Personal, Investitionen, Schulden und Rücklage
 - Entwicklung, Schulden, Rücklage und Gewerbesteuer wahlweise ab 2011, Lücken sind gekennzeichnet
 - ältere Haushalte von 2011 bis 2018 mit Plan, Ergebnis und Beschlüssen; das Ergebnis 2018 hat einen Platzhalter, bis Unterlagen vorliegen
-- Kosten je Einwohner im Jahr und am Tag, geplante und tatsächliche Gewerbesteuer
+- Einsatz der Stadt pro Person im Jahr und am Tag, geplante und tatsächliche Gewerbesteuer
 - Investitionen nach Plan und Ergebnis, für 2020 bis 2025 auch je Vorhaben
 - eigene Seiten für die Jahre 2011 bis 2027 mit Entwurf, Plan und Ergebnis, soweit vorhanden; vor 2019 nur Eckwerte und Beschlüsse, 2018 auch das Ergebnis nach Aufgabenbereichen
 - dort Aufgabenbereiche, Einrichtungen und größte Investitionen, jeweils mit Verlauf

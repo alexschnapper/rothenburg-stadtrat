@@ -234,7 +234,7 @@ function createDebt({ yearEnds, year }, timeline, history, recent) {
       createTrend("Schulden", points("debt"), year, scale),
       createTrend("Allgemeine Rücklage", points("reserves"), year, scale),
       createTrend(
-        "Schulden je Einwohner",
+        "Schulden pro Person",
         points("debtPerResident", yearEnds.map((entry) => entry.year)),
         year,
         {
@@ -247,7 +247,7 @@ function createDebt({ yearEnds, year }, timeline, history, recent) {
   );
 }
 
-// Laufender Betrieb je Einwohner, soweit Einwohnerzahlen vorliegen
+// Laufender Betrieb pro Person, soweit Einwohnerzahlen vorliegen
 function renderPerResident({ yearEnds, year }, timeline, recent) {
   const points = [
     ...recent.filter(({ residents }) => residents),
@@ -266,7 +266,7 @@ function renderPerResident({ yearEnds, year }, timeline, recent) {
   });
   const current = points.find((point) => point.year === year);
   const block = createColumnChart(
-    "Kosten je Einwohner und Jahr",
+    "Einsatz pro Person und Jahr",
     points.map(({ year: pointYear, kind, value }) => ({
       year: pointYear,
       columns: [{ kind, value }]
@@ -275,13 +275,14 @@ function renderPerResident({ yearEnds, year }, timeline, recent) {
     { unit: "in Euro", divisor: 1, format: formatEuro }
   );
 
+  showResidentsCount(current, current.residents);
   document.getElementById("budgetPerResidentText").textContent =
     `${KIND_LABELS[current.kind]} ${year}: ${formatEuro(current.value)} ` +
-    `je Einwohner im Jahr, das sind ${formatPerDay(current.value, year)} am Tag.`;
+    `pro Person im Jahr, das sind ${formatPerDay(current.value, year)} am Tag.`;
   block.append(
     createValueTable(
       "Kosten des laufenden Betriebs nach Abzug der Einnahmen, in Euro",
-      ["Jahr", "Gesamt", "Einwohner", "je Einwohner", "am Tag"],
+      ["Jahr", "Gesamt", "Einwohner", "pro Person", "am Tag"],
       points.map((point) => [
         kindedYear(point),
         formatNumber(point.total),

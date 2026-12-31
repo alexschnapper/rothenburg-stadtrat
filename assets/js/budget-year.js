@@ -345,39 +345,6 @@ function createAreaHistory(area, timeline, year) {
   ];
 }
 
-const expensesWithShare = (value, total) =>
-  `Ausgaben ${formatMillions(value)}` +
-  (total ? ` (${formatShare(value, total)})` : "");
-
-/*
- * Reihenfolge und Farbe gehören fest zum Bereich, damit er in jedem Ring gleich
- * aussieht. Die Farben sind so gewählt, dass sich Nachbarn unterscheiden.
- */
-const RING_ORDER = [7, 4, 0, 6, 2, 3, 8, 1, 5];
-const RING_AREA_COUNT = 4;
-
-// Die größten Bereiche einzeln, der Rest zusammen: Er wäre sonst zu schmal.
-function createAreaSlices(areas, createContent, createItem) {
-  const sorted = sortedAreas(areas).filter((area) => areas[area] > 0);
-  const largest = sorted.slice(0, RING_AREA_COUNT);
-  const rest = sorted.slice(RING_AREA_COUNT);
-
-  return [
-    ...RING_ORDER.filter((area) => largest.includes(area)).map((area) => ({
-      name: AREAS[area][0],
-      value: areas[area],
-      className: `slice-area-${area}`,
-      createContent: () => createContent(area)
-    })),
-    createRestSlice(
-      `Übrige ${rest.length} Bereiche`,
-      rest.map((area) => AREAS[area][0]).join(" · "),
-      rest.reduce((sum, area) => sum + areas[area], 0),
-      () => rest.map(createItem)
-    )
-  ];
-}
-
 // Vermögenshaushalt je Aufgabe. Negative Beträge bekommen keinen Balken.
 function renderInvestmentAreas(entries, timeline) {
   const { income, expenses } = entries.at(-1).capital;
@@ -498,7 +465,7 @@ function renderYearEnd({ yearEnds }, year) {
   const values = [
     ["Allgemeine Rücklage", formatMillions(yearEnd.reserves)],
     ["Schulden", formatMillions(yearEnd.debt)],
-    ["Schulden je Einwohner", formatEuro(yearEnd.debtPerResident)]
+    ["Schulden pro Person", formatEuro(yearEnd.debtPerResident)]
   ];
 
   document.getElementById("budgetYearEndValues").append(
@@ -514,7 +481,65 @@ function renderYearEnd({ yearEnds }, year) {
   document.getElementById("budgetYearEnd").hidden = false;
 }
 
-// Kosten je Einwohner und Bereich, nur mit Einwohnerzahl (ab 2022)
+/*
+ * Der Ring zeigt nur Bereiche, in die Geld fließt. Überschüsse stehen im Text
+ * darunter, damit die Summe zu den Balken passt.
+ */
+function addPerResidentRing(list, areas, residents, createItem) {
+  const perPerson = AREAS.map((_, area) => {
+    const cost = areas.find((entry) => entry.area === area)?.cost ?? 0;
+
+    return Math.max(cost, 0) / residents;
+  });
+  const sum = perPerson.reduce((total, value) => total + value, 0);
+  const surplus = areas
+    .filter(({ cost }) => cost < 0)
+    .reduce((total, { cost }) => total - cost / residents, 0);
+
+  // Mit Cent, weil gerundete Beträge nicht immer aufgehen
+  const exact = (value) => `${formatNumber(value, 2)}\u00a0€`;
+
+  addRingView(list, "Einsatz pro Person nach Aufgaben", {
+    values: perPerson,
+    createSlices: () =>
+      createAreaSlices(
+        perPerson,
+        (area) => {
+          const { income, expenses, cost } = areas.find(
+            (entry) => entry.area === area
+          );
+
+          return [
+            createTable(
+              `${AREAS[area][0]}: Beträge in Euro`,
+              ["Angabe", "pro Person"],
+              [
+                ["Ausgaben", expenses],
+                ["Einnahmen", income],
+                ["Ausgaben minus Einnahmen", cost]
+              ].map(([label, value]) => [
+                label,
+                formatNumber(value / residents)
+              ])
+            )
+          ];
+        },
+        (area) => createItem(areas.find((entry) => entry.area === area))
+      ),
+    note:
+      `100 Prozent sind ${exact(sum)} pro Person.` +
+      (surplus > 0
+        ? ` Davon geht noch der Überschuss anderer Bereiche ab: ${exact(surplus)}. ` +
+          `Zusammen bleiben ${exact(sum - surplus)}.`
+        : ""),
+    format: {
+      formatValue: formatEuro,
+      formatTotal: (total) => [formatNumber(total), "€ pro Person"]
+    }
+  });
+}
+
+// Kosten pro Person und Bereich, nur mit Einwohnerzahl (ab 2022)
 function renderAreasPerResident(entry, residents) {
   const list = document.getElementById("budgetPerResident");
 
@@ -525,35 +550,36 @@ function renderAreasPerResident(entry, residents) {
   const { areas, total } = netAreas(entry);
   const perYear = total / residents;
 
+  showResidentsCount(entry, residents);
   document.getElementById("budgetPerResidentText").textContent =
-    `Zusammen ${formatEuro(perYear)} je Einwohner im Jahr, ` +
+    `Zusammen ${formatEuro(perYear)} pro Person im Jahr, ` +
     `das sind ${formatPerDay(perYear, entry.year)} am Tag.`;
-  list.append(
-    ...areas.map(({ area, cost }) => {
-      const amount = Math.abs(cost) / residents;
+  const createItem = ({ area, cost }) => {
+    const amount = Math.abs(cost) / residents;
 
-      return createElement(
-        "li",
-        "area-static",
-        createAreaHead({
-          name: AREAS[area][0],
-          income: amount,
-          expenses: amount,
-          // Ein Überschuss ist keine Ausgabe und bekommt keinen Balken.
-          maximum: cost > 0 ? areas[0].cost / residents : undefined,
-          mainText: `${cost > 0 ? "" : "Überschuss "}${formatEuro(amount)}`,
-          incomeText:
-            cost > 0
-              ? ` · am Tag ${formatPerDay(amount, entry.year)}`
-              : ", mindert die Summe"
-        })
-      );
-    })
-  );
+    return createElement(
+      "li",
+      "area-static",
+      createAreaHead({
+        name: AREAS[area][0],
+        income: amount,
+        expenses: amount,
+        // Ein Überschuss ist keine Ausgabe und bekommt keinen Balken.
+        maximum: cost > 0 ? areas[0].cost / residents : undefined,
+        mainText: `${cost > 0 ? "" : "Überschuss "}${formatEuro(amount)}`,
+        incomeText:
+          cost > 0
+            ? ` · am Tag ${formatPerDay(amount, entry.year)}`
+            : ", mindert die Summe"
+      })
+    );
+  };
+
+  list.append(...areas.map(createItem));
   list.after(
     createValueTable(
       "Laufender Betrieb nach Aufgabenbereichen, in Euro",
-      ["Bereich", "Einnahmen", "Ausgaben", "Ausgaben minus Einnahmen", "je Einwohner"],
+      ["Bereich", "Einnahmen", "Ausgaben", "Ausgaben minus Einnahmen", "pro Person"],
       areas.map(({ area, income, expenses, cost }) => [
         AREAS[area][0],
         ...[income, expenses, cost, cost / residents].map((value) =>
@@ -562,6 +588,7 @@ function renderAreasPerResident(entry, residents) {
       ])
     )
   );
+  addPerResidentRing(list, areas, residents, createItem);
 }
 
 function renderBudgetYear(budget, investments, facilities) {

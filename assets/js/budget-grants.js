@@ -305,6 +305,10 @@ function renderGrants({ documents }, year) {
     .append(
       ...largest.map((row) => createGrantProject(row, columns, year, maximum))
     );
+  addBarsOnlyNote(
+    document.getElementById("budgetGrants"),
+    "Je Vorhaben stehen Ausgaben und Zuschüsse im Vergleich."
+  );
   document.getElementById("budgetGrants").after(
     createDisclosure(
       `Alle ${rows.length} Vorhaben mit Zuschüssen als Tabelle`,
