@@ -21,6 +21,32 @@ test.each([
   expect(committeeOf(name)).toBe(committee);
 });
 
+// Namen, wie sie andere Kommunen in ihren Kalendern verwenden
+test.each([
+  ["12. Sitzung des Stadtrates", "council"],
+  ["Sitzung des Marktgemeinderates", "council"],
+  ["Gemeinderat", "council"],
+  ["Gemeinderatsausflug", null],
+  ["2. Gemeinderat Muster", null],
+  ["3. Sitzung des Bau-, Grundstücks- und Umweltausschusses", "bau"],
+  ["Sitzung des Haupt-, Finanz- und Wirtschaftsausschusses", "haupt"],
+  ["Sitzung des Werkausschusses", "werk"],
+  ["Sitzung des Jugendhilfeausschusses", null]
+])("ordnet „%s“ mit anderer Konfiguration zu", (name, committee) => {
+  const committees = [
+    {
+      id: "council",
+      words: ["Stadtrates", "Gemeinderat", "Marktgemeinderates"],
+      prefixes: []
+    },
+    { id: "bau", words: [], prefixes: ["Bau"] },
+    { id: "haupt", words: [], prefixes: ["Haupt"] },
+    { id: "werk", words: [], prefixes: ["Werkausschuss"] }
+  ];
+
+  expect(committeeOf(name, committees)).toBe(committee);
+});
+
 test("unterscheidet Sitzungen am selben Tag", () => {
   expect(meetingId("2025-12-08", "council")).toBe("2025-12-08");
   expect(meetingId("2025-12-08", "bau")).toBe("2025-12-08-bau");

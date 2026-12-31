@@ -5,6 +5,7 @@ import { buildFacilities } from "./budget-facilities.mjs";
 import { parseInvestments } from "./budget-investments.mjs";
 import { writeBudgetPages } from "./generate-budget-pages.mjs";
 import { readPages } from "./import-agenda.mjs";
+import { municipality } from "./municipality.mjs";
 
 /*
  * Erzeugt data/budget.json aus den Haushaltsplänen der Stadt (PDF). Jeder
@@ -13,12 +14,8 @@ import { readPages } from "./import-agenda.mjs";
  * die Stände am Jahresende. data/investments.json enthält die Vorhaben aus
  * dem Investitionsprogramm, data/facilities.json die Einrichtungen. Danach entstehen die Jahresseiten neu.
  */
-const SOURCE_PREFIX = "https://ratsinfo.rothenburg.de/";
+const SOURCE_PREFIX = municipality.councilSystemUrl;
 const AREA_COUNT = 10;
-// Direkte Adressen der PDFs, soweit bekannt.
-const DOCUMENT_URLS = {
-  2027: "https://ratsinfo.rothenburg.de/sdnetrim/UGhVM0hpd2NXNFdFcExjZarB1sNAtwJYAnZh7juZPaxo8hUJ0xhQyFCYgiP081ee/Haushaltsentwurf_2027.pdf"
-};
 const AMOUNT = /(?<![\w.,])\d{1,3}(?:\.\d{3})*(?:,\d\d)?-?(?![\w.,])/g;
 
 /* Zahlen und Tabellen */
@@ -98,7 +95,7 @@ export function parsePlan(pages) {
     (lines) =>
       contains(lines, /Gesamtplan \d{4}/) &&
       contains(lines, /Ansatz \d{4}.*Ergebnis \d{4}/) &&
-      contains(lines, /Stadt Rothenburg ob der Tauber/)
+      lines.some(({ text }) => text.includes(municipality.officialName))
   );
 
   if (index === -1) {
@@ -322,7 +319,7 @@ export function buildBudget(documents, sourceUrl) {
       page,
       financePage: figures.financePage,
       personnelPage: figures.personnelPage,
-      url: DOCUMENT_URLS[year] ?? null
+      url: municipality.budgetDocumentUrls[year] ?? null
     })),
     keyFigures: parseKeyFigures(latest.pages, latest.year),
     // Nur im Vorbericht, der am Anfang des Dokuments steht.

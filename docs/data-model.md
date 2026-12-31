@@ -11,6 +11,7 @@ Die Architekturentscheidung dazu steht in
 
 | Datei | Aufgabe |
 |-------|---------|
+| `municipality.json` | Name, Adressen und Gremien der Kommune |
 | `room.json` | Raumgeometrie, ViewBox und Fraktionsbereiche |
 | `factions.json` | Namen, Farben und Info-Link der Fraktionen |
 | `people.json` | Stammdaten der Personen |
@@ -83,6 +84,32 @@ classDiagram
     Person "1" <-- "0..*" CouncilMember : personId
     Person "0..1" <-- "0..*" Official : personId
 ```
+
+## municipality.json
+
+Angaben zur Kommune, die Skripte über `scripts/municipality.mjs` lesen. Wer das
+Projekt übernimmt oder umzieht, ändert sie hier.
+
+| Feld | Bedeutung |
+|------|-----------|
+| `name` | Name ohne Zusatz, für die Vorschau beim Teilen |
+| `officialName` | Name, wie er im Haushaltsplan auf jeder Tabelle steht |
+| `siteUrl` | Adresse der Website, mit `/` am Ende |
+| `repositoryUrl` | Adresse des Repositorys, ohne `/` am Ende |
+| `councilSystemUrl` | Ratsinformationssystem, mit `/` am Ende; andere Quellen lehnt der Import ab |
+| `calendarUrl` | öffentlicher Kalender (iCal) |
+| `budgetDocumentUrls` | direkte Adressen einzelner Haushalts-PDFs, nach Jahr |
+| `committees` | Gremien mit Kürzel (`id`) und Stichwörtern |
+
+- `words` erkennt ein Gremium am ganzen Wort, `prefixes` am Wortanfang, auch
+  nach „Ausschuss für“. Das erste passende Gremium gilt.
+- `council` ist immer das Hauptorgan, zum Beispiel Stadtrat oder Gemeinderat.
+- Kürzel stehen in Dateinamen und Links und dürfen sich nicht mehr ändern. Die
+  Anzeigenamen stehen in `committees` in `ui-texts.json`.
+
+Nicht enthalten sind Texte auf den Seiten, `package.json`, die Formulare in
+`.github/`, die Adresse des Quiz mit ihrem QR-Code, der Kartenausschnitt und die
+Liste der Einrichtungen im Haushalt.
 
 ## room.json
 
@@ -246,7 +273,7 @@ Tagesordnungen und Beschlüssen. Reine Überschriften zählen nicht mit.
 ## past-meetings.json
 
 Vergangene Sitzungen mit `date`, `committee`, `title` und `agendaUrl` (oder `null`).
-`committee` ist ein Kürzel aus `scripts/committees.mjs`: `council` für den
+`committee` ist ein Kürzel aus `municipality.json`: `council` für den
 Stadtrat, sonst zum Beispiel `bau` oder `ferien`. Die Namen der Ausschüsse wechseln
 über die Jahre, das Kürzel bleibt gleich.
 Die Datei ist versioniert, damit Termine erhalten bleiben, die im Kalender der

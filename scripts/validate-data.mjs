@@ -57,6 +57,7 @@ const fileNames = {
   factions: "factions.json",
   councilMembers: "council-members.json",
   officials: "officials.json",
+  municipality: "municipality.json",
   room: "room.json",
   agendaIndex: "agendas/index.json",
   agendaTags: "agenda-tags.json",
@@ -84,6 +85,79 @@ function findDuplicates(values) {
 }
 
 const isDate = (value) => /^\d{4}-\d{2}-\d{2}$/.test(value ?? "");
+
+/*
+ * Angaben zur Kommune. Kürzel stehen in Dateinamen und Adressen, deshalb nur
+ * Kleinbuchstaben. "council" ist fest, weil nur seine Sitzungen als letzte
+ * oder nächste zählen.
+ */
+function validateMunicipality(municipality) {
+  const errors = [];
+  const isWebAddress = (value) => {
+    try {
+      return new URL(value).protocol === "https:";
+    } catch {
+      return false;
+    }
+  };
+
+  for (const key of ["name", "officialName"]) {
+    if (!isText(municipality[key])) {
+      errors.push(`municipality.json: ${key} fehlt`);
+    }
+  }
+
+  for (const key of ["siteUrl", "councilSystemUrl"]) {
+    if (!isWebAddress(municipality[key]) || !municipality[key].endsWith("/")) {
+      errors.push(
+        `municipality.json: ${key} muss mit https:// beginnen und mit / enden`
+      );
+    }
+  }
+
+  if (
+    !isWebAddress(municipality.repositoryUrl) ||
+    municipality.repositoryUrl.endsWith("/")
+  ) {
+    errors.push(
+      "municipality.json: repositoryUrl muss mit https:// beginnen und " +
+      "darf nicht mit / enden"
+    );
+  }
+
+  for (const url of [
+    municipality.calendarUrl,
+    ...Object.values(municipality.budgetDocumentUrls)
+  ]) {
+    if (!isWebAddress(url)) {
+      errors.push(`municipality.json: ungültige Adresse "${url}"`);
+    }
+  }
+
+  const ids = municipality.committees.map(({ id }) => id);
+
+  if (!ids.includes("council")) {
+    errors.push('municipality.json: das Gremium "council" fehlt');
+  }
+
+  for (const id of findDuplicates(ids)) {
+    errors.push(`municipality.json: Gremium ${id} ist mehrfach vorhanden`);
+  }
+
+  for (const { id, words, prefixes } of municipality.committees) {
+    if (
+      !/^[a-z]+$/.test(id) ||
+      !Array.isArray(words) ||
+      !Array.isArray(prefixes) ||
+      words.length + prefixes.length === 0 ||
+      ![...words, ...prefixes].every(isText)
+    ) {
+      errors.push(`municipality.json: Gremium ${id ?? "?"} ist unvollständig`);
+    }
+  }
+
+  return errors;
+}
 
 function validatePastMeetings(meetings) {
   const errors = [];
@@ -860,6 +934,7 @@ export function validateData(data) {
     ...validateBudgetHistory(data.budgetHistory, data.agendas, data.budget),
     ...validateQuizTimeline(data.quizTimeline, data.agendas),
     ...validateProjectLinks(data.projectLinks, data.agendas, data.investments),
+    ...validateMunicipality(data.municipality),
     ...validatePastMeetings(data.pastMeetings),
     ...validateBudget(data.budget),
     ...validateInvestments(data.investments, data.budget),
