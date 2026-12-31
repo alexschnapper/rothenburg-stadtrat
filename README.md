@@ -22,6 +22,7 @@ durchsuchbar.
 
 | Bereich | Inhalt |
 |---------|--------|
+| [Stadtrat](https://alexschnapper.github.io/rothenburg-stadtrat/stadtrat.html) | Stadtspitze, Fraktionen mit allen Mitgliedern und Ausschüsse mit Besetzung und nächster Sitzung |
 | [Sitzplan](https://alexschnapper.github.io/rothenburg-stadtrat/sitzplan.html) | Fraktionen mit Mitgliedern, Stadtspitze und Verwaltung im Sitzungssaal |
 | [Sitzungen](https://alexschnapper.github.io/rothenburg-stadtrat/sitzungen.html) | nächste Stadtratssitzung mit Countdown, dazu lesbare Tagesordnungen von Stadtrat und Ausschüssen |
 | [Haushalt](https://alexschnapper.github.io/rothenburg-stadtrat/haushalt.html) | Entwicklung über die Jahre, eigene Seiten für die Jahre 2011 bis 2027 |
@@ -58,6 +59,13 @@ Rothenburg ob der Tauber ist das erste Beispiel. Langfristig sollen auch andere
 Kommunen die Bausteine nutzen können.
 
 ## Funktionen
+
+### Stadtrat
+
+- alle Mitglieder mit Fraktion, Amt, Ausschüssen und Vertretungen, ohne Auswahl sichtbar
+- Sitzverteilung als Fächer, dazu die Zahl der Frauen und Männer
+- Ausschüsse mit Besetzung, nächster Sitzung, Tagesordnungen und Link zum Beschluss
+- auch ohne JavaScript lesbar, nur die nächsten Termine fehlen dann
 
 ### Sitzplan
 
@@ -235,6 +243,7 @@ Weitere Ausbaustufen stehen in der [Roadmap](ROADMAP.md), alle Änderungen im
 
 ```text
 index.html                  Übersicht mit aktuellen Angaben aus allen Bereichen und Suchfeld
+stadtrat.html               Mitglieder, Fraktionen und Ausschüsse, Inhalt automatisch erzeugt
 sitzplan.html               Sitzplan mit SVG-Grundgerüst
 sitzungen.html              nächster Termin und Tagesordnung
 haushalt.html               Haushalt der Stadt in Zahlen und Diagrammen
@@ -247,8 +256,8 @@ barrierefreiheit.html       Informationen zur Barrierefreiheit
 assets/
 ├── images/                 Vorschaubild beim Teilen, Symbole der Bereiche und des Browser-Tabs
 ├── css/                    tokens.css (Farben, Größen), seatmap.css (gemeinsam), budget.css (Haushalt),
-                            ring-chart.css (Ringe), project-map.css (Karte der Vorhaben), quiz.css (Quiz)
-└── js/                     site.js (gemeinsam), overview.js (Übersicht), seatmap.js (Plan),
+                            ring-chart.css (Ringe), project-map.css (Karte der Vorhaben), quiz.css (Quiz), council.css (Stadtrat)
+└── js/                     site.js (gemeinsam), overview.js (Übersicht), council.js (Stadtrat), seatmap.js (Plan),
                             sessions.js, meetings.js, agenda.js, search.js, archive.js, year-picker.js, topics.js
                             (Sitzungen),
                             budget*.js (Haushalt), ring-chart.js (Ringe für Haushalt und Themen),
@@ -260,6 +269,7 @@ data/
 ├── people.json             Personen
 ├── council-members.json    Zuordnung von Personen und Fraktionen
 ├── officials.json          Stadtspitze, Verwaltung und Gäste
+├── committee-members.json  Besetzung der Ausschüsse mit Quelle
 ├── agendas/                Tagesordnungen je Sitzung, aus den Sitzungspaketen erzeugt
 ├── resolutions/            Beschlüsse und Abstimmungsergebnisse je Sitzung
 ├── agenda-tags.json        Schlagwörter der Tagesordnungspunkte, von Hand vergeben
@@ -490,9 +500,9 @@ Gerundet, Stand 31.12.2026. Die Befehle zeigen die genaue Zahl:
 
 | Art | Anzahl | Neu ermitteln mit |
 |-----|-------:|-------------------|
-| Unit-Tests: prüfen Skripte und Daten ohne Browser | rund 300 | `npx vitest list \| wc -l` |
-| Browser-Tests: bedienen die Seiten wie ein Mensch | rund 360 | `npx playwright test --list --project=desktop-chromium` |
-| Durchläufe der Browser-Tests in drei Projekten | rund 1.070 | `npx playwright test --list` |
+| Unit-Tests: prüfen Skripte und Daten ohne Browser | rund 340 | `npx vitest list \| wc -l` |
+| Browser-Tests: bedienen die Seiten wie ein Mensch | rund 370 | `npx playwright test --list --project=desktop-chromium` |
+| Durchläufe der Browser-Tests in drei Projekten | rund 1.110 | `npx playwright test --list` |
 
 Etwa 25 Durchläufe überspringen sich selbst, weil sie auf dem Gerät nicht
 sinnvoll sind, zum Beispiel Antippen am Desktop. Manche Tests laufen mit mehreren Werten, etwa für jede Bildschirmbreite; jeder Wert zählt

@@ -16,6 +16,7 @@ Die Architekturentscheidung dazu steht in
 | `factions.json` | Namen, Farben und Info-Link der Fraktionen |
 | `people.json` | Stammdaten der Personen |
 | `council-members.json` | Zuordnung Person ↔ Fraktion, Funktion und Reihenfolge |
+| `committee-members.json` | Besetzung der Ausschüsse mit Beschluss als Quelle |
 | `officials.json` | Stadtspitze, Verwaltung und Gäste einschließlich Position |
 | `ui-texts.json` | Texte und Beschriftungen der Benutzeroberfläche |
 
@@ -211,6 +212,22 @@ benötigen einen Platz in `officials.json`, damit sie im Plan erscheinen.
 - Kennungen wie `person-l04` stammen aus dem früheren Sitzmodell und haben
   keine räumliche Bedeutung mehr.
 
+## committee-members.json
+
+Besetzung der Ausschüsse in einer Wahlperiode, von Hand aus einem Beschluss.
+
+| Feld | Bedeutung |
+|---|---|
+| `term` | Wahlperiode |
+| `meeting`, `item` | Sitzung und Punkt des Beschlusses |
+| `chairItem` | Punkt, der den Vorsitz im Rechnungsprüfungsausschuss regelt |
+| `composition` | Zahl der Frauen und Männer im Stadtrat, nach den Bezeichnungen im Beschluss |
+| `committees[].id` | Kürzel aus `municipality.json` |
+| `committees[].name`, `fullName` | Kurzname und voller Name, `""` ohne vollen Namen |
+| `committees[].members` | Personen in der Reihenfolge des Beschlusses |
+| `committees[].deputies` | je Fraktion erste und zweite Vertretung |
+| `committees[].chair`, `deputyChair` | nur, wenn ein Beschluss den Vorsitz nennt |
+
 ## officials.json
 
 Beschreibt die Plätze der Stadtspitze, der Verwaltung und der Gäste.
@@ -244,6 +261,7 @@ versioniert. Fehlt sie, steht auf der Seite ein Hinweis.
     {
       "id": "2027012788",
       "type": "council",
+      "committee": "council",
       "title": "Stadtrat",
       "start": "2027-01-28T18:00:00.000Z",
       "end": "2027-01-28T21:00:00.000Z",
@@ -254,7 +272,8 @@ versioniert. Fehlt sie, steht auf der Seite ein Hinweis.
 }
 ```
 
-`type` ist `council` für den Stadtrat und sonst `other`. Zeiten stehen in UTC,
+`type` ist `council` für den Stadtrat und sonst `other`. `committee` ist das
+Kürzel aus `municipality.json` oder `null` bei anderen Gremien. Zeiten stehen in UTC,
 die Anzeige rechnet sie in `Europe/Berlin` um. `agendaUrl` kann `null` sein.
 
 `previousCouncil` ist der Beginn der letzten Stadtratssitzung oder `null`. Damit

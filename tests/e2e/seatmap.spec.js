@@ -734,8 +734,9 @@ test.describe("Seite zur Barrierefreiheit", () => {
 
     await page
       .getByRole("navigation")
-      .getByRole("link", { name: "Sitzplan" })
+      .getByRole("link", { name: "Stadtrat" })
       .click();
+    await page.getByRole("main").getByRole("link", { name: "Sitzplan" }).last().click();
     await expect(page.locator("#seatmap")).toBeVisible();
   });
 

@@ -57,6 +57,7 @@ const fileNames = {
   factions: "factions.json",
   councilMembers: "council-members.json",
   officials: "officials.json",
+  committeeMembers: "committee-members.json",
   municipality: "municipality.json",
   room: "room.json",
   agendaIndex: "agendas/index.json",
@@ -236,6 +237,66 @@ function validateAgendaTags(tags, agendas) {
 
 // Nennt der Titel einen Fraktionsantrag, darf der Eintrag nicht fehlen.
 const MOTION_TITLE = /Antr(ag|äge)\b.*Fraktion/;
+
+/*
+ * Besetzung der Ausschüsse: Quelle vorhanden, jede Person im Stadtrat und nur
+ * einmal je Ausschuss, Vertretungen aus der eigenen Fraktion.
+ */
+function validateCommitteeMembers(
+  { term, meeting, item, chairItem, composition, committees },
+  { councilMembers, municipality, resolutions }
+) {
+  const errors = [];
+  const check = (valid, message) => {
+    if (!valid) {
+      errors.push(`committee-members.json: ${message}`);
+    }
+  };
+  const factionOf = (id) =>
+    councilMembers.find(({ personId }) => personId === id)?.factionId;
+  const { women, men } = composition ?? {};
+
+  check(isText(term), "Wahlperiode fehlt");
+  check(
+    women + men === councilMembers.length,
+    "Frauen und Männer ergeben nicht die Zahl der Mitglieder"
+  );
+
+  for (const number of [item, chairItem]) {
+    check(
+      resolutions[meeting]?.[number],
+      `Beschluss zu Punkt ${number} vom ${meeting} gibt es nicht`
+    );
+  }
+
+  for (const { id, name, members, deputies, chair, deputyChair } of committees) {
+    const all = [...members, ...Object.values(deputies).flat()];
+
+    check(
+      municipality.committees.some((committee) => committee.id === id),
+      `unbekanntes Gremium "${id}"`
+    );
+    check(isText(name), `${id}: Name fehlt`);
+    check(new Set(all).size === all.length, `${id}: Person ist doppelt`);
+
+    for (const person of all) {
+      check(factionOf(person), `${id}: "${person}" ist nicht im Stadtrat`);
+    }
+
+    for (const [faction, people] of Object.entries(deputies)) {
+      check(
+        people.every((person) => factionOf(person) === faction),
+        `${id}: Vertretung gehört nicht zur Fraktion ${faction}`
+      );
+    }
+
+    for (const person of [chair, deputyChair].filter(Boolean)) {
+      check(members.includes(person), `${id}: Vorsitz ist kein Mitglied`);
+    }
+  }
+
+  return errors;
+}
 
 // Alle Seiten zeigen die Fraktionen in der Reihenfolge der Datei: größte
 // zuerst, bei gleich vielen Sitzen nach dem Alphabet.
@@ -889,7 +950,7 @@ function validateProjectPlaces({ places, projects }, { documents }) {
   return errors;
 }
 
-const NEWS_AREAS = ["sessions", "budget", "seatmap", "website"];
+const NEWS_AREAS = ["sessions", "budget", "council", "seatmap", "website"];
 
 // Neuigkeiten: das Neueste zuerst, jeder Link führt zu einer Seite hier.
 function validateNews(news, agendas) {
@@ -1030,6 +1091,7 @@ export function validateData(data) {
   );
 
   errors.push(...validateFactionOrder(data.factions, data.councilMembers));
+  errors.push(...validateCommitteeMembers(data.committeeMembers, data));
 
   for (const faction of data.factions) {
     const members = data.councilMembers.filter(

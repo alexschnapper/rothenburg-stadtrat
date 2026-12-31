@@ -1,0 +1,202 @@
+{
+  "term": "2026–2032",
+  "meeting": "2026-05-12",
+  "item": "10",
+  "chairItem": "11",
+  "composition": {
+    "women": 7,
+    "men": 17
+  },
+  "committees": [
+    {
+      "id": "finanz",
+      "name": "Haupt- und Stadtentwicklungsausschuss",
+      "fullName": "Ausschuss für Finanz-, Wirtschafts-, Personalangelegenheiten, Stadtentwicklung und soziale Angelegenheiten",
+      "members": [
+        "person-l04",
+        "person-l03",
+        "person-l07",
+        "person-r08",
+        "person-r06",
+        "person-r09",
+        "person-u03",
+        "person-u02",
+        "person-l08",
+        "person-r02"
+      ],
+      "deputies": {
+        "csu": [
+          "person-peter-wack",
+          "person-l02"
+        ],
+        "spd": [
+          "person-r04",
+          "person-r05"
+        ],
+        "frv": [
+          "person-u04",
+          "person-u05"
+        ],
+        "ur": [
+          "person-l09",
+          "person-l10"
+        ],
+        "gruene": [
+          "person-r01",
+          "person-r03"
+        ]
+      }
+    },
+    {
+      "id": "bau",
+      "name": "Bauausschuss",
+      "fullName": "Ausschuss für Bau-, Umwelt- und Klimaschutz sowie Liegenschaftsangelegenheiten",
+      "members": [
+        "person-l04",
+        "person-l02",
+        "person-l06",
+        "person-r08",
+        "person-r05",
+        "person-r09",
+        "person-u05",
+        "person-u04",
+        "person-l08",
+        "person-r01"
+      ],
+      "deputies": {
+        "csu": [
+          "person-l07",
+          "person-l03"
+        ],
+        "spd": [
+          "person-r07",
+          "person-r06"
+        ],
+        "frv": [
+          "person-u02",
+          "person-u01"
+        ],
+        "ur": [
+          "person-l09",
+          "person-l10"
+        ],
+        "gruene": [
+          "person-r02",
+          "person-r03"
+        ]
+      }
+    },
+    {
+      "id": "kultur",
+      "name": "Ausschuss für Kultur und Tourismus",
+      "fullName": "",
+      "members": [
+        "person-l07",
+        "person-l01",
+        "person-r06",
+        "person-r05",
+        "person-u01",
+        "person-u04",
+        "person-l10",
+        "person-r03"
+      ],
+      "deputies": {
+        "csu": [
+          "person-peter-wack",
+          "person-l04"
+        ],
+        "spd": [
+          "person-r04",
+          "person-r08"
+        ],
+        "frv": [
+          "person-u05",
+          "person-u03"
+        ],
+        "ur": [
+          "person-l09",
+          "person-l08"
+        ],
+        "gruene": [
+          "person-r02",
+          "person-r01"
+        ]
+      }
+    },
+    {
+      "id": "ferien",
+      "name": "Ferienausschuss",
+      "fullName": "",
+      "members": [
+        "person-l04",
+        "person-l02",
+        "person-r06",
+        "person-r09",
+        "person-u05",
+        "person-u04",
+        "person-l09",
+        "person-r02"
+      ],
+      "deputies": {
+        "csu": [
+          "person-l01",
+          "person-l06"
+        ],
+        "spd": [
+          "person-r05",
+          "person-r04"
+        ],
+        "frv": [
+          "person-u01",
+          "person-u03"
+        ],
+        "ur": [
+          "person-l08",
+          "person-l10"
+        ],
+        "gruene": [
+          "person-r03",
+          "person-r01"
+        ]
+      }
+    },
+    {
+      "id": "pruefung",
+      "name": "Rechnungsprüfungsausschuss",
+      "fullName": "",
+      "members": [
+        "person-l01",
+        "person-l03",
+        "person-r07",
+        "person-r04",
+        "person-u02",
+        "person-l08",
+        "person-r01"
+      ],
+      "deputies": {
+        "csu": [
+          "person-l02",
+          "person-l07"
+        ],
+        "spd": [
+          "person-r09",
+          "person-r05"
+        ],
+        "frv": [
+          "person-u05",
+          "person-u04"
+        ],
+        "ur": [
+          "person-l09",
+          "person-l10"
+        ],
+        "gruene": [
+          "person-r03",
+          "person-r02"
+        ]
+      },
+      "chair": "person-l01",
+      "deputyChair": "person-l08"
+    }
+  ]
+}

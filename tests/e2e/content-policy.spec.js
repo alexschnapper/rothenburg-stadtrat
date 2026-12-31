@@ -2,6 +2,7 @@ import { expect, test } from "@playwright/test";
 
 const PAGES = [
   "/",
+  "/stadtrat.html",
   "/sitzplan.html",
   "/sitzungen.html#suche=Stadion",
   "/haushalt.html",

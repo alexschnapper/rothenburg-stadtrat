@@ -45,6 +45,8 @@ Schriftgrößen in `rem`, feste Abstände ab 4 px und feste Farben in Schatten.
   Claude Opus 5.6 erzeugt und frei nach CC0. Sie sind Schmuck neben dem Text und haben ein leeres
   `alt`. `favicon.svg` ist eine vereinfachte, gefüllte Fassung, damit sie im
   Browser-Tab erkennbar bleibt; bei Änderungen auch die beiden PNG erneuern.
+- **Piktogramme auf der Seite „Stadtrat“** stehen im Generator der Seite, sind mit
+  Claude Opus 5.6 erzeugt und frei nach CC0. Sie sind Schmuck neben dem Namen.
 - **Diagramme:** Linien, Balken und Ringe haben eigene Farben, Balken kleine
   Rundungen von 4 px. Teile eines Rings tragen Nummern, die auch in der Legende
   stehen. Nachbarn müssen sich auch bei Farbfehlsichtigkeit unterscheiden.
