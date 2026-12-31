@@ -1857,6 +1857,124 @@
     "3": ["bauen", "wirtschaft"],
     "4": ["sport", "finanzen"]
   },
+  "2021-01-18": {
+    "2": ["finanzen"],
+    "3": ["umwelt", "finanzen"]
+  },
+  "2021-01-28": {
+    "2": ["wirtschaft", "finanzen"],
+    "3": ["wirtschaft", "finanzen"],
+    "4": ["verkehr"],
+    "5": ["bildung", "finanzen"],
+    "6": ["bildung"],
+    "7": ["umwelt", "bauen"],
+    "8": ["verkehr"],
+    "9": ["finanzen", "bauen"],
+    "10": ["umwelt"]
+  },
+  "2021-02-11": {
+    "2": ["finanzen"],
+    "2.1": ["verwaltung", "finanzen"],
+    "3": ["finanzen", "umwelt"],
+    "4": ["finanzen"],
+    "5": ["wirtschaft"],
+    "6": ["verkehr", "bauen"],
+    "7": ["finanzen"],
+    "8.1": ["bauen"]
+  },
+  "2021-03-25": {
+    "3": ["finanzen"],
+    "4": ["kultur", "finanzen"],
+    "5": ["bauen"],
+    "6": ["bauen", "soziales"],
+    "7": ["soziales", "finanzen"],
+    "8": ["kultur"],
+    "9": ["bauen"],
+    "10.1": ["bauen"],
+    "10.2": ["bauen", "verkehr"]
+  },
+  "2021-04-29": {
+    "2": ["bildung"],
+    "3": ["soziales", "umwelt"],
+    "4": ["soziales", "verwaltung"],
+    "5": ["soziales"],
+    "6": ["soziales"],
+    "7": ["bildung"],
+    "8": ["bildung"],
+    "9.1": ["bildung", "bauen"]
+  },
+  "2021-05-20": {
+    "2": ["soziales"],
+    "3": ["soziales"],
+    "4": ["wirtschaft"],
+    "5.1": ["bauen"]
+  },
+  "2021-06-24": {
+    "2": ["verkehr"],
+    "3": ["wirtschaft"],
+    "4": ["umwelt", "finanzen"],
+    "5": ["umwelt", "bauen"],
+    "6": ["finanzen", "bildung"],
+    "7": ["finanzen"],
+    "8": ["verkehr", "bauen"],
+    "9": ["wirtschaft"],
+    "10": ["kultur"]
+  },
+  "2021-07-22": {
+    "3": ["verwaltung"],
+    "4": ["finanzen"],
+    "5": ["bauen"],
+    "6": ["wirtschaft", "finanzen"],
+    "7": ["wirtschaft"],
+    "8": ["verwaltung", "kultur"],
+    "9": ["kultur"],
+    "10.1": ["bauen"]
+  },
+  "2021-09-30": {
+    "4": ["umwelt"],
+    "5": ["wirtschaft"],
+    "6": ["finanzen"],
+    "7": ["finanzen"],
+    "8": ["finanzen"],
+    "9": ["finanzen"],
+    "10": ["wirtschaft"],
+    "11": ["bauen"],
+    "12": ["bauen"],
+    "13": ["kultur", "verwaltung"],
+    "14.1": ["bauen", "verkehr"],
+    "14.2": ["bauen", "verkehr"],
+    "14.3": ["umwelt"]
+  },
+  "2021-10-28": {
+    "2": ["kultur"],
+    "3": ["kultur"],
+    "4": ["wirtschaft"],
+    "5": ["finanzen"],
+    "6": ["bildung", "bauen"],
+    "7": ["bildung", "bauen"],
+    "8": ["umwelt", "bauen"]
+  },
+  "2021-11-25": {
+    "2": ["verwaltung"],
+    "3": ["verwaltung", "finanzen"],
+    "4": ["bauen"],
+    "5": ["wirtschaft", "finanzen"],
+    "6": ["bildung", "finanzen"],
+    "7": ["wirtschaft", "finanzen"],
+    "8": ["bauen", "finanzen"],
+    "9": ["soziales"]
+  },
+  "2021-12-16": {
+    "2": ["umwelt", "finanzen"],
+    "3": ["umwelt", "finanzen"],
+    "4": ["finanzen"],
+    "5": ["finanzen", "umwelt"],
+    "6": ["finanzen"],
+    "7": ["bildung"],
+    "8": ["bildung", "bauen"],
+    "9": ["kultur", "finanzen"],
+    "10": ["kultur"]
+  },
   "2025-01-16": {
     "2": ["finanzen"],
     "3": ["bauen", "verkehr"],

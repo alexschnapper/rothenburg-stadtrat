@@ -1,0 +1,118 @@
+{
+  "meeting": {
+    "committee": "council",
+    "date": "2021-05-20",
+    "time": "19:00",
+    "location": "Reichsstadthalle, Großer Saal"
+  },
+  "exportedAt": "2021-05-12",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 29.04.2021.",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Vorstellung des Arbeitskreises Wohnungslosenhilfe",
+      "reference": "MI-94/2020",
+      "proposal": {
+        "kind": "Mitteilungsvorlage",
+        "department": "Einwohnermeldeamt",
+        "background": [
+          "Frau Reimann von der Diakonie Ansbach, Wohnungsnotfallhilfe Rothenburg, und Herr Raithel, EJSA Rothenburg, stellen den Arbeitskreis Wohnungslosenhilfe vor."
+        ],
+        "costs": [],
+        "decision": []
+      }
+    },
+    {
+      "number": "3",
+      "title": "Bericht des Jugendzentrums und der Stadtjugendpflege",
+      "reference": "MI-3/2021",
+      "proposal": {
+        "kind": "Mitteilungsvorlage",
+        "department": "Einwohnermeldeamt",
+        "background": [
+          "Frau Gachstetter, Frau Laudenbacher – Herud und Herr Ehnes stellen die Tätigkeiten und Aufgaben des Jugendzentrums und der Stadtjugendpflege vor."
+        ],
+        "costs": [],
+        "decision": []
+      }
+    },
+    {
+      "number": "4",
+      "title": "Antrag der SPD-Fraktion zur Verbesserung der elektrischen Anlagen für die Wohnmobilstellplätze",
+      "reference": "AT-1/2021",
+      "proposal": {
+        "kind": "Sitzungsantrag",
+        "department": "OB/RD Vorzimmer OB und RD",
+        "background": [
+          "Die SPD-Fraktion hat anliegenden Antrag zur Verbesserung der elektrischen Anlagen für die Wohnmobilstellplätze durch die Stadtwerke gestellt.",
+          "Auf anliegenden Antrag vom 11.05.2021 und die Begründung wird Bezug genommen."
+        ],
+        "costs": [],
+        "decision": [
+          "Die Stadtverwaltung prüft, ob die Stadtwerke eine Verbesserung der elektrischen Anlagen für die Wohnmobilstellplätze herstellen können."
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "title": "Vergaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "5.1",
+      "title": "Erschließungsmaßnahmen für das Baugebiet „Wolffstraße“, Rothenburg ob der Tauber – Europaweite Ausschreibung der Ingenieurleistungen für die Objektplanung Verkehrsanlagen nach Teil 3, Abschnitt 4 und Ingenieurbauwerke nach Teil 3, Abschnitt 3 HOAI 2021",
+      "reference": "VL-117/2021",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Zentrale Vergabestelle",
+        "background": [
+          "1. Verfahren:",
+          "Für die Vergabe von solchen freiberuflichen Dienstleistungsaufträgen ab einem maßgeblichen Schwellenwert von derzeit 214.000,00 € ohne Umsatzsteuer ist eine europaweite Ausschreibung durchzuführen. Das Verhandlungsverfahren mit Teilnahmewettbewerb ist nach § 74 VgV in der Regel für die Vergabe von Architekten- und Ingenieurleistungen anzuwenden. Das Verhandlungsverfahren mit Teilnahmewettbewerb ist zweistufig ausgestaltet, d. h. nach vorgeschaltetem öffentlichem Teilnahmewettbewerb werden ausgewählte Unternehmen zur Angebotsabgabe aufgefordert. Nach der Aufforderung zur Angebotsabgabe wird in aller Regel anschließend über den Inhalt der abgegebenen (Erst-)Angebote verhandelt, um diese zu verbessern. Die Auswahl des erfolgreichen Bieters erfolgt dann auf der Grundlage der eingereichten endgültigen Angebote. Für die Durchführung des kompletten Vergabeverfahrens kann grob geschätzt mit ca. 4 Monaten gerechnet werden. Das Ergebnis wird dem Stadtrat voraussichtlich in der Sitzung am 30.09.2021 zur Entscheidung vorgelegt.",
+          "2. Anforderungen an die Eignung des Bieters:",
+          "Kriterium Wichtung Ausführung von Leistungen in den letzten drei abgeschlossenen Geschäftsjahren, die mit der zu vergebenden Leistung vergleichbar",
+          "25 % sind, mit Angabe des Werts und des Liefer- bzw. Erbringungszeitpunktes sowie des Empfängers",
+          "Zahl der in den letzten drei abgeschlossenen Geschäftsjahren jahresdurchschnittlich beschäftigten Arbeitskräfte, gegliedert nach Lohngrup- 15 % pen mit gesondert ausgewiesenem technischen Leitungspersonal",
+          "Darstellung der Bürostruktur anhand eines Organigramms, wobei auszuweisen ist, wie das Büro und die Arbeitsabläufe strukturiert sind, wie",
+          "20 % oder in welchen Abteilungen die Leistungsbereiche Planung, Ausschreibung, Bauleitung abgewickelt werden.",
+          "Eine Präsentation (max. 6 DIN A4 Seiten) von 2 besonders vergleichbaren Projekten aus den letzten 3 Jahren, anhand derer die fachliche Eig- 40 % nung für die anstehenden Leistungen besonders deutlich wird.",
+          "Die Angaben eines jeden Bewerbers zu den benannten Kriterien werden mit einer Punktezahl zwischen 1 und 3 bewertet. Dabei werden die Punkte nach folgender Systematik vergeben:",
+          "3 Punkte erhält ein Bewerber, wenn durch die Angaben im Teilnahmeantrag das jeweilige Kriterium bestmöglich erfüllt wird. Eine bestmögliche Erfüllung ist dann gegeben, wenn mindestens folgende Anforderungen erfüllt werden:",
+          "Mitarbeiteranzahl: mind. 10 Mitarbeiter/innen, schlüssige vollständige Darstellung der Bürostruktur, Referenzprojekte: mind. 4 vergleichbare Referenzprojekte, 2 besonders vergleichbare Projekte mit Erschließungen von Baugebieten, beide vorgenannten Kriterien mit Nachweis der Kosten- und Termineinhaltung, durch Erklärung / Referenzschreiben des Auftraggebers.",
+          "2 Punkte erhält ein Bewerber, wenn durch die Angaben im Teilnahmeantrag das jeweilige Kriterium überdurchschnittlich erfüllt wird. Eine überdurchschnittliche Erfüllung ist dann gegeben, wenn mindestens folgende Anforderungen erfüllt werden:",
+          "Mitarbeiteranzahl: mind. 8 Mitarbeiter/innen, grundsätzlich schlüssige und weitestgehend vollständige Darstellung der Bürostruktur mit leichten Defiziten, Referenzprojekte: mind. 4 vergleichbare Referenzprojekte, 1 besonders vergleichbares Projekt mit Erschließung von Baugebieten, beide vorgenannten Kriterien mit Nachweis der Kosten- und Termineinhaltung durch Erklärung / Referenzschreiben des Auftraggebers.",
+          "1 Punkt erhält ein Bewerber, wenn durch die Angaben im Teilnahmeantrag lediglich der Mindestjahresumsatz in Höhe von 250.000,00 € erfüllt wird.",
+          "Sind bei einem Bewerber die Mindestanforderungen bereits bei einem Kriterium nicht erfüllt, wird dieser nicht zur Abgabe eines Angebotes aufgefordert.",
+          "3. Zuschlagskriterien:",
+          "Siehe Anlage"
+        ],
+        "costs": [
+          "Ausgabemittel für Planungsleistungen sind in den Haushalt 2022 einzuplanen."
+        ],
+        "decision": [
+          "1. Den vorgeschlagenen Eignungs- und Zuschlagskriterien und deren Wichtung wird zugestimmt.",
+          "2. Die Verwaltung wird beauftragt, das europaweite Vergabeverfahren für die Ingenieurleistungen als Verhandlungsverfahren mit Teilnahmewettbewerb nach § 17 VgV durchzuführen. Die Ergebnisse und Bewertung der Verwaltung sind dem Stadtrat zur Entscheidung vorzulegen.",
+          "3. Der dargestellte Zeitplan des Vergabeverfahrens wird zur Kenntnis genommen."
+        ]
+      }
+    },
+    {
+      "number": "6",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "7",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

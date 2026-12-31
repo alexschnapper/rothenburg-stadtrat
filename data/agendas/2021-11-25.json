@@ -1,0 +1,192 @@
+{
+  "meeting": {
+    "committee": "council",
+    "date": "2021-11-25",
+    "time": "19:00",
+    "location": "Reichsstadthalle, Großer Saal"
+  },
+  "exportedAt": "2021-11-18",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 28.10.2021",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Vorstellung des Feuerwehrbedarfsplanes",
+      "reference": "MI-57/2021",
+      "proposal": {
+        "kind": "Mitteilungsvorlage",
+        "department": "Einwohnermeldeamt",
+        "background": [
+          "Vorstellung des Feuerwehrbedarfsplanes für die Feuerwehren Rothenburg ob der Tauber, Leuzenbronn und Bettenfeld durch das Büro Dittlmann, Fachbüro für Feuerwehrbedarfsplanung und Ausschreibungen in Passau."
+        ],
+        "costs": [],
+        "decision": []
+      }
+    },
+    {
+      "number": "3",
+      "title": "Aufwendungs- und Kostenersatz für Feuerwehreinsätze; Änderung der Satzung über Aufwendungs- und Kostenersatz für Einsätze und andere Leistungen der freiwilligen Feuerwehr Rothenburg ob der Tauber mit dem dazugehörigen Verzeichnis der Pauschalbeträge",
+      "reference": "VL-251/2021",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Straßenverkehrsamt / Verkehrsüberwachung",
+        "background": [
+          "Die Finanzierung der Feuerwehr stellt eine Pflichtaufgabe des eigenen Wirkungskreises dar. Zur Erfüllung dieser Aufgaben haben die Gemeinden in den Grenzen ihrer Leistungsfähigkeit gemeindliche Feuerwehren aufzustellen, auszurüsten und zu unterhalten. Der Freistaat Bayern gewährt hierfür, insbesondere zur Anschaffung von Geräten und zum Bau von Feuerwehrgerätehäusern Zuschüsse.",
+          "Als weitere Einnahmequelle hat der bayerische Gesetzgeber mit dem Art. 28 Bayerisches Feuerwehrgesetz für die Kommunen die Möglichkeit geschaffen, für bestimmte Feuerwehreinsätze (z.B. Hilfe bei Autounfällen, Beseitigung von Ölspuren, Absicherung von Unfallstellen, Abtragen von verseuchtem Erdreich, Falschalarmierungen usw.) einen Kostenersatz zu verlangen. Zur Abrechnungsvereinfachung wurde den Gemeinden gestattet, per Satzung Pauschalsätze festzulegen. Die Stadt Rothenburg ob der Tauber hat von dieser Möglichkeit mit Einführung der Satzung über Aufwendungs- und Kostenersatz und anderen Leistungen der freiwilligen Feuerwehr Rothenburg ob der Tauber zuletzt 2016 Gebrauch gemacht. 2019 erfolgte eine Nachkalkulation zur Anpassung der Gebührensätze.",
+          "Grundlage für die Berechnungen der Strecken- und Ausrückestundenkosten sind die Anschaffungskosten des jeweiligen Fahrzeuges abzüglich gewährter Zuschüsse, die Nutzungsdauer und die Betriebskosten.",
+          "Das Ordnungsamt hat die Pauschalsätze 2021 neu kalkuliert. Es wurde bestimmt, die Geltungsdauer der Satzung analog zu den Benutzungsgebühren nach Art. 8 Abs. 6 KAG auf einen max. Zeitraum von 4 Jahren, bis zur Neukalkulation festzusetzen. Für die Neukalkulation wurden nun die Jahre 2017 bis 2020 in Betracht gezogen"
+        ],
+        "costs": [
+          "keine Auswirkungen"
+        ],
+        "decision": [
+          "Der Stadtrat beschließt die beigefügte Neufassung der Satzung über Aufwendungs- und Kostenersatz für Einsätze und andere Leistungen der freiwilligen Feuerwehr Rothenburg ob der Tauber (siehe Anlage)."
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Bebauungsplan Nr. XXX \"Am Himmelweiher\" Neufassung des Aufstellungsbeschlusses vom 26.07.2018 Billigungs- und Auslegungsbeschluss für die frühzeitige Beteiligung der Öffentlichkeit, der Behörden und sonstigen Träger öffentlicher Belange, sowie der Nachbargemeinden",
+      "reference": "VL-264/2021",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "In der letzten Sitzung (siehe MI-56/2021) wurden die Entwürfe zum Bebauungsplan XXX „Am Himmelweiher“ vorgestellt und zur Beratung in die Fraktionen verwiesen, um heute den Billigungs- und Auslegungsbeschluss fassen zu können. Zwischenzeitlich ist eine Stellungnahme der SPD-Fraktion eingegangen, die sich grundsätzlich mit den Entwürfen einverstanden zeigt. Dabei wird die Schaffung von bezahlbarem Wohnraum insbesondere durch die Planung von Reihenhäusern gelobt, aber auch zusätzliche Mehrfamilienhäuser gewünscht. Gleichzeitig spricht sich die SPD-Fraktion für deutlich freieres Bauen ohne Einschränkung bei der Wahl der Dachformen, der Firstrichtung und der Art der Einfriedung aus. Zudem soll die Durchgängigkeit der Umfahrungsstraße gebrochen werden, sodass keine Abkürzungsstrecke als eine Art Entlastungsstraße von der Würzburger zur Schweinsdorfer Straße mitten im Wohngebiet entsteht. Nach Ansicht der Verwaltung sind die strengen Gestaltungsvorgaben jedoch gerechtfertigt und städtebaulich begründet. Diese Begründungen wurden als Antwort auf die Stellungnahme der SPD-Fraktion direkt bei den einzelnen Punkten eingefügt. Dieser Vorlage liegen sowohl die unkommentierte Stellungnahme der SPD-Fraktion, als auch die Fassung mit den Antworten der Verwaltung bei.",
+          "Der Aufstellungsbeschluss wurde bereits am 26.07.2018 (VL-199/2018) unter Verweis auf einen groben Lageplan zur Gliederung des Gebiets gefasst. Jedoch konnte zwischenzeitlich durch einen weiteren Grundstückserwerb der Geltungsbereich wesentlich nach Osten vergrößert werden. Er umfasst jetzt ganz oder teilweise die Grundstücke mit den Fl.Nr. 2619/2, 2620, 2621, 2622, 2623, 2624, 2625, 2625/1, 2734, 2751, 2752, 2753, 2754, 2755, 2756, 2757, 2758, 3241/54, 3241/55, 3241/56, 3241/57, 3241/58, 3241/59. Die genauen Abgrenzungen können den beiliegenden Planzeichnungen entnommen werden. Zudem soll das damals vorgesehene Blockheizkraftwerk entfallen, weil bei Einfamilienhausbebauung nach den heutigen energetischen Vorgaben eine zentrale Energieversorgung nicht sinnvoll ist. Deswegen empfiehlt die Verwaltung, diesen Aufstellungsbeschluss aufzuheben und neu zu fassen.",
+          "Hinsichtlich der Wohnbebauung sieht das Planungskonzept eine Bebauung mit Einfamilienhäusern vor, die größtenteils mit Satteldächern auszuführen sind (WA 1). Im Südwesten (WA 2) ist anknüpfend an den Bestand in der Stettiner Straße ein kleiner Bereich für Reihenhausbebauung vorgesehen. In der neu erworbenen Fläche ist entlang der Grünflächen nach Norden und Osten hin eine Hauszeile für Zeltdächer vorgesehen (WA 3). Im zentralen Bereich beim namensgebenden Himmelweiher sind ein kleiner Laden mit Bäckerei und Café (Satteldach) und eine Kinderbetreuungseinrichtung (Sattel- oder Zeltdach) vorgesehen. Ergänzend wird zum Planungskonzept auf die MI-56/2021 verwiesen. Das Erschließungskonzept mit einer Umfahrungsstraße und verkehrsberuhigtem Bereich im inneren des Baugebiets ist in der Begründung näher beschrieben.",
+          "Diesem Planungskonzept zu Grunde liegt die Überlegung, künftig keine Baugebiete mehr auszuweisen, in denen die gesamte Palette an Baustilen (insbesondere hinsichtlich der Dachform) und der Baumassen zulässig ist. Vielmehr soll eine klare Gliederung der Gebiete erfolgen. So soll im jetzt behandelten Baugebiet „Am Himmelweiher“ nördlich der Schweinsdorfer Straße nur kleinteilige Einfamilienhausbebauung mit Satteldächern, bzw. in einem kleinen, genau definierten Bereich mit Zeltdächern, zulässig sein. Dem hingegen soll in den parallel entwickelten Baugebieten des „Rahmenplans Wolffstraße“ südlich der Schweinsdorfer Straße größtenteils Geschosswohnungsbau und nur in kleinerem Umfang Einfamilienhausbebauung, jeweils mit Flachdächern, realisiert werden. Dadurch wird eine wilde Mischung an Baustilen und insbesondere auch ein direktes Nebeneinander von Einfamilienhäusern und viergeschossigen Wohnblocks wie im Heckenacker vermieden.",
+          "Die vorliegenden Unterlagen müssen vom Stadtrat gebilligt und zur Auslegung für die Dauer eines Monats beschlossen werden. Es werden folgende Unterlagen ausgelegt:",
+          "– Planentwurf Bebauungsplan Nr. XXX „Am Himmelweiher“ (Planfassung 25.11.2021)",
+          "– Textliche Festsetzungen zum Bebauungsplan Nr. XXX „Am Himmelweiher“ (Planfassung 25.11.2021)",
+          "– Begründung zum Bebauungsplan Nr. XXX „Am Himmelweiher“ (Planfassung 25.11.2021)",
+          "– Umweltbericht mit Ausgleichsbilanzierung vom 20.09.2021",
+          "– Spezielle artenschutzrechtliche Prüfung (saP) vom 11.10.2019",
+          "– Folgende Pläne zur Grünordnung, Planfassung jeweils 25.11.2021: ein Aufwertungsplan, ein Eingriffsplan und je ein Plan mit Piktogrammen der Wegachsen, der Grünstrukturen, sowie der Räume und Nutzungen",
+          "– Stellungnahme der SPD-Fraktion mit Aussagen zur Gestaltung der Baukörper und der Erschließung"
+        ],
+        "costs": [],
+        "decision": [
+          "1. Der Aufstellungsbeschluss des Bebauungsplans Nr. XXX „Am Himmelweiher“ vom 26.07.2018 wird aufgehoben.",
+          "2. Der Stadtrat beschließt die Aufstellung des Bebauungsplan Nr. XXX „Am Himmelweiher“ gemäß der Sachverhaltsdarstellung dieser Vorlage, der Vorlage MI-56/2021 und den beiliegenden Unterlagen. Der Aufstellungsbeschluss ist gemäß § 2 Abs. 1 BauGB öffentlich bekannt zu machen.",
+          "3. Die vorliegenden Entwürfe zum Bebauungsplan Nr. XXX „Am Himmelweiher“ (Planfassung vom 25.11.2021) werden gebilligt.",
+          "Die frühzeitige Beteiligung der Öffentlichkeit nach § 3 Abs. 1 BauGB und der Behörden und sonstigen Träger öffentlicher Belange, sowie der Nachbargemeinden nach § 4 Abs. 1 und § 2 Abs. 2 BauGB ist auf dieser Grundlage durchzuführen."
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "title": "Beteiligungsbericht der Stadt Rothenburg für das Jahr 2021",
+      "reference": "MI-89/2021",
+      "proposal": {
+        "kind": "Mitteilungsvorlage",
+        "department": "OB/RD Vorzimmer OB und RD",
+        "background": [
+          "Gem. Art. 94 Abs. 3 GO hat die Stadt jährlich einen Bericht über die Beteiligungen an Unternehmen in einer Rechtsform des Privatrechts zu erstellen, an denen sie mit mindestens 5 v.H. der Gesellschaftsanteile beteiligt ist.",
+          "Erfasst von der Verpflichtung einen Beteiligungsrecht zu erstellen sind dabei unmittelbare und mittelbare Beteiligungen im vorgenannten Umfang.",
+          "Auf den beiliegenden Beteiligungsbericht wird verwiesen."
+        ],
+        "costs": [],
+        "decision": []
+      }
+    },
+    {
+      "number": "6",
+      "title": "Ersatz von Elternbeiträgen im Kalenderjahr 2021 auf Grund der Corona-Pandemie",
+      "reference": "VL-250/2021",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Aufgrund der zeitweisen staatlich angeordneten Schließungen von Kindertageseinrichtungen in den Monaten Januar bis Mai 2021 haben viele Eltern (außerhalb der Notbetreuungen) keine Betreuungsleistung erhalten oder in Anspruch genommen. Dadurch fielen bei den Trägern geringere oder keine Elternbeiträge an.",
+          "Mit Bekanntmachung vom 26.03.2021, geändert durch Bekanntmachung vom 21.05.2021, gewährt der Freistaat Bayern den betroffenen Trägern hierfür einen pauschalen durchschnittlichen Ersatz von 70% der entgangenen Elternbeiträge. In der Richtlinie ist weiter festgelegt, dass weitere 30% im Rahmen einer freiwilligen kommunalen Mitfinanzierung erfolgen könnten.",
+          "Die Träger der Rothenburger Kindertageseinrichtungen stellen nun den Antrag, diese freiwillige kommunale Mitfinanzierung zu gewähren.",
+          "Die Mitfinanzierung erfolgt nur für Kinder mit Wohnsitz in Rothenburg."
+        ],
+        "costs": [
+          "Der zusätzliche kommunale Mitfinanzierungsanteil wird für den Zeitraum Jan. – Mai 2021 voraussichtlich ca. 26.000 € betragen. Entsprechende Haushaltsmittel stehen derzeit noch zur Verfügung."
+        ],
+        "decision": [
+          "Der Stadtrat stimmt der freiwilligen kommunalen Mitfinanzierungspauschale in Höhe von 30% des durchschnittlichen Beitragssatzes für Kinder mit Wohnsitz in Rothenburg gemäß der Richtlinie zur Gewährung eines Ersatzes von Elternbeiträgen in der Kindertagesbetreuung aufgrund der Corona-Pandemie 2021 vom 26.03.2021 i.d.F. der Änderungsrichtlinie vom 21.05.2021 zu."
+        ]
+      }
+    },
+    {
+      "number": "7",
+      "title": "Corona Pandemie; Sondernutzungsgebühren für Warenpräsentationen im Jahr 2022",
+      "reference": "VL-260/2021",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Einwohnermeldeamt",
+        "background": [
+          "Die Sondernutzungsgebühr für Warenpräsentation ist eine Jahresgebühr von 60 Euro (= 5 Euro pro Monat). Auch während des Lockdowns in der Corona Pandemie wurde von den Einzelhändlern die Sondernutzungsgebühr in voller Höhe entrichtet, obwohl der Einzelhandel geschlossen war. Auf Grund der Corona Pandemie wurde für das Jahr 2020 und das Jahr 2021 die Sondernutzungsgebühr für Außengastronomie gestaffelt erlassen (vgl. VL 181/2020 und VL 12/2021)."
+        ],
+        "costs": [
+          "bis zu 5.640,00 Euro (ca. 94 x 60 Euro)"
+        ],
+        "decision": [
+          "Die Sondernutzungsgebühr für Warenpräsentation für das Jahr 2022 wird vollständig erlassen."
+        ]
+      }
+    },
+    {
+      "number": "8",
+      "title": "Städtebauförderung; Jahresanmeldung 2022",
+      "reference": "VL-247/2021",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Im Rahmen des Bund-Länder-Städtebauförderungsprogramms muss bis zum 01.12.2021 gegenüber der Regierung von Mittelfranken die Jahresanmeldung für die Jahre 2022 bis 2025 fortgeschrieben werden. Die Maßnahmenliste wurde mit der zuständigen Sachbearbeiterin der Regierung am 26.10.21 besprochen.",
+          "Die Verwaltung schlägt vor, die in der Liste aufgeführten Vorhaben anzumelden, wobei Änderungen vorbehalten bleiben sollen."
+        ],
+        "costs": [
+          "Die auf die Stadt Rothenburg ob der Tauber entfallenden Kostenanteile sind in den Haushalt 2022 mit Finanzplanung bis 2025 einzuplanen."
+        ],
+        "decision": [
+          "Die Stadt Rothenburg ob der Tauber meldet zum Bund-Länder-Städtebauförderungsprogramm für die Jahre 2022 bis 2025 die in der Anlage zur Verwaltungsvorlage aufgeführten Vorhaben an. Änderungen bleiben vorbehalten."
+        ]
+      }
+    },
+    {
+      "number": "9",
+      "title": "Seniorenprojekte im Landkreis Ansbach Bewerbung - Prädikat \"Seniorenfreundliche Kommune im Landkreis Ansbach\"",
+      "reference": "VL-262/2021",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Amt für soziale Angelegenheiten",
+        "background": [
+          "Die Bevölkerungsstruktur wird sich in den kommenden Jahrzehnten grundlegend ändern.",
+          "Einer kleineren Anzahl von jungen Menschen wird eine immer größere Anzahl von Älteren gegenüberstehen.",
+          "Diese Entwicklung stellt eine große Herausforderung und auch eine Chance für uns alle und für die Stadt Rothenburg ob der Tauber dar.",
+          "Eine nachhaltige und zukunftsorientierte kommunale Seniorenpolitik berücksichtigt die Bedürfnisse der Menschen vor Ort und nutzt ihre Potenziale und Fähigkeiten.",
+          "Die Stadt Rothenburg ob der Tauber hebt sich durch eine aktive und seniorenfreundliche Kommunalpolitik hervor.",
+          "Deshalb sollte sich die Stadt Rothenburg ob der Tauber bewerben, um damit zum einen ihre Wertschätzung für die ältere Bevölkerung aufzuzeigen und zum anderen zu demonstrieren, dass sie für alle Generationen attraktiv ist – denn seniorenfreundlich heißt immer auch familienfreundlich zu sein."
+        ],
+        "costs": [
+          "keine"
+        ],
+        "decision": [
+          "Die Stadt Rothenburg ob der Tauber unterstützt den Antrag der CSU Fraktion und bewirbt sich beim Landkreis Ansbach um das Prädikat – „Seniorenfreundliche Kommune im Landkreis Ansbach“."
+        ]
+      }
+    },
+    {
+      "number": "10",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "11",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

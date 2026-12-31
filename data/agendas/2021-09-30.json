@@ -1,0 +1,365 @@
+{
+  "meeting": {
+    "committee": "council",
+    "date": "2021-09-30",
+    "time": "19:00",
+    "location": "Reichsstadthalle, Großer Saal"
+  },
+  "exportedAt": "2021-09-23",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Verabschiedung und Ehrung der ausgeschiedenen Stadträtinnen und Stadträte",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 22.07.2021",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "3",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils des Ferienausschusses vom 26.08.2021",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "4",
+      "title": "Integriertes Klimaschutzkonzept für die Stadt Rothenburg ob der Tauber",
+      "reference": "VL-181/2021",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Klimaschutz und Klimaanpassung sind in den kommenden Jahren national und international mit die größten Herausforderungen des 21. Jahrhunderts. Darauf zu reagieren wird künftig eine immer stärker werdende Bedeutung zukommen.",
+          "Neben dem Bund und den Ländern können insbesondere die Kommunen einen wichtigen Beitrag zum Klimaschutz leisten. Der Bayer. Landtag hat Ende 2020 ein Klimaschutzgesetz auf den Weg gebracht um die Vorbildfunktion des Freistaats beim Klimaschutz zu normieren. Den kommunalen Gebietskörperschaften wird darin empfohlen, nach dieser Vorbildfunktion zu verfahren.",
+          "Um dieser Vorbildfunktion gerecht zu werden soll der Klimaschutz auch in der Stadt Rothenburg mehr Beachtung finden und ein integriertes Klimaschutzkonzept erarbeitet werden um konkrete Maßnahmen zur Erreichung von Klimaschutzzielen zu benennen sowie den Klimaschutz als Bestandteil des kommunalen Umweltschutzes in die Verwaltungsabläufe zu integrieren.",
+          "Im Rahmen der Haushaltsberatungen des Haushaltes 2021 hat der Stadtrat der Anhebung einer Projektstelle eines/einer Klimamanagers/-managerin auf Vollzeit zugestimmt.",
+          "Kernaufgabe des/der Klimaschutzmanagers/-managerin soll in einem ersten Schritt die Erstellung eines integrierten Klimaschutzkonzeptes für den Bereich des Stadtgebietes Rothenburg sein. Mit dem integrierten Klimaschutzkonzept sollen alle relevanten Handlungsfelder für den Klimaschutz erfasst werden.",
+          "Die für ein Klimaschutzkonzept relevanten Handlungsfelder wird Herr Erich Maurer von der Energieagentur Nordbayern GmbH aus Nürnberg in einem mündlichen Vortrag vorstellen."
+        ],
+        "costs": [
+          "Die Finanzierung der Personal- und Sachausgaben soll über eine 100%ige Förderung aus Mitteln des Bundesministeriums für Umwelt, Naturschutz und nukleare Sicherheit (sog. „Kommunalrichtlinie“) erfolgen. Für das Erstvorhaben ist ein (Förder-)Zeitraum von 24 Monaten eingeplant. Danach kann zur Umsetzung von Zielen des integrierten Klimaschutzkonzeptes für weitere 36 Monate eine Förderung beantragt werden."
+        ],
+        "decision": [
+          "Der Erstellung eines integrierten Klimaschutzkonzeptes für den Bereich der Stadt Rothenburg ob der Tauber sowie den vorgestellten darin enthaltenen Handlungsfeldern wird zugestimmt. Die Zustimmung erfolgt vorbehaltlich der Bewilligung von Fördermitteln aus der Richtlinie zur Förderung von Klimaschutzprojekten im kommunalen Umfeld des Bundesministeriums für Umwelt, Naturschutz und nukleare Sicherheit vom 22.07.2020."
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "title": "Reiterlesmarkt 2021",
+      "reference": "MI-55/2021",
+      "proposal": {
+        "kind": "Mitteilungsvorlage",
+        "department": "Einwohnermeldeamt",
+        "background": [
+          "Mündlicher Bericht durch Herrn Ordnungsamtsleiter Pfaffelhuber."
+        ],
+        "costs": [],
+        "decision": []
+      }
+    },
+    {
+      "number": "6",
+      "title": "Jahresrechnung 2020 der Hospitalstiftung z.Hl. Geist",
+      "reference": "VL-189/2021",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Siehe Anlagen."
+        ],
+        "costs": [
+          "Siehe Anlagen."
+        ],
+        "decision": [
+          "Das Ergebnis der Jahresrechnung 2020 der Hospitalstiftung z.Hl. Geist Rothenburg o.d.T. wird zur Kenntnis genommen. Die Jahresrechnung 2020 wird dem Rechnungsprüfungsausschuss der Stadt zur örtlichen Prüfung zugeleitet (Art. 103 Abs. 1 GO)."
+        ]
+      }
+    },
+    {
+      "number": "7",
+      "title": "Jahresrechnung 2020 der Allgemeinen Wohlfahrtsstiftung",
+      "reference": "VL-190/2021",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "1. Jahresabschluss 2020:",
+          "Die Jahresrechnung 2020 der Allg. Wohlfahrtsstiftung schließt wie folgt ab (Anlage 1):",
+          "Haushaltsplan 2020 in € Rechnungsergebnis 2020 in € Verwaltungshaushalt E/A 350 29,56 Vermögenshaushalt E/A 90 29,01 Gesamthaushalt 440 58,57",
+          "Zusammen mit der Sparkasse Ansbach wurde Ende 2019 geprüft, ob andere Anlagenformen als die bisherigen Sparbücher in Frage kommen. Über eine entsprechende Anlagenrichtlinie hat der Stadtrat am 27.11.2019 entschieden. Nach mehreren Gesprächen mit der Sparkasse Ansbach im Laufe des Jahres 2020 wurde das Kapitalvermögen unter dem Dach der Deka Investment nach der vom Stadtrat beschlossenen Anlagenrichtlinie in zwei Segmenten angelegt. Segment 1 betrifft Zertifikate mit Kapitalschutz, Segment 2 Aktien- und Rentenfonds. Die Anlage erfolgte Anfang Dezember 2020. Daher konnten im Rechnungsjahr 2020 die erhofften höheren Zinseinnahmen noch nicht verwirklicht werden",
+          "An Zinseinnahmen konnten lediglich 0,55 € erzielt werden (Ansatz 350 €). Ausschüttungen waren in Höhe von 180 € eingeplant, wurden jedoch nicht vorgenommen. Für die Verwaltung der Stiftung fielen Kosten i.H.v. 29,56 € an. Diese mussten mit Mitteln aus der freien Rücklage ausgeglichen werden.",
+          "Das Gesamtvermögen (Kapitalvermögen) der Allg. Wohlfahrtsstiftung beträgt zum 31.12.2020 EUR 56.146,77 (siehe Anlage 3).",
+          "2. Nachweis der Mittelverwendung:",
+          "Aus dem Gebot, das Grundstockvermögen in seinem (realen) Wert zu erhalten, ergibt sich bei Kapitalvermögen die Forderung, die allgemeine Inflation auszugleichen. Unter Beachtung der steuerrechtlichen Vorgaben ist dies nur im Rahmen der Bildung einer sog. freien Rücklage möglich. Dieser darf jährlich höchstens ein Drittel des Überschusses zugeführt werden (§ 62 Abs. 1 Nr. 3 AO). Der Kommunale Prüfungsverband empfiehlt, diese Vorgabe -soweit möglichin voller Höhe auszuschöpfen. Dies dient als Nachweis zum Erhalt des Grundstockvermögens.",
+          "Im Rechnungsjahr 2020 wird diese Vorgabe nicht erreicht (siehe Anlage 2). Zum Ausgleich des Verwaltungshaushaltes musste ein Betrag von 29,01 € der freien Rücklage entnommen werden. Gem. Art. 62 Abs. 1 Nr. 3 AO kann die Aufstockung der freien Rücklage soweit der Höchstbetrag nicht ausgeschöpft ist, in den folgenden zwei Jahren nachgeholt werden"
+        ],
+        "costs": [
+          "Siehe Anlagen."
+        ],
+        "decision": [
+          "1. Die Vermögensübersicht der Allgemeinen Wohlfahrtsstiftung zum Stand 31.12.2020 wird zur Kenntnis genommen.",
+          "2. Der in der Vermögensübersicht der Allgemeinen Wohlfahrtsstiftung zum Stand 31.12.2020 aufgeführten Rücklagenbildung wird zugestimmt.",
+          "3. Das Ergebnis der Jahresrechnung 2020 der Allgemeinen Wohlfahrtsstiftung wird zur Kenntnis genommen. Die Jahresrechnung 2020 wird dem Rechnungsprüfungsamt der Stadt zur örtlichen Prüfung zugeleitet (Art. 103 Abs. 1 GO)."
+        ]
+      }
+    },
+    {
+      "number": "8",
+      "title": "Jahresrechnung 2020 der Allgemeinen Unterrichtsstiftung",
+      "reference": "VL-191/2021",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "1. Jahresabschluss 2020:",
+          "Die Jahresrechnung 2020 der Allg. Unterrichtsstiftung schließt wie folgt ab (Anlage 1):",
+          "Haushaltsplan 2020 in € Rechnungsergebnis 2020 in € Verwaltungshaushalt E/A 300,00 53,95 Vermögenshaushalt E/A 80,00 53,56 Gesamthaushalt 380,00 107,51",
+          "Zusammen mit der Sparkasse Ansbach wurde Ende 2019 geprüft, ob andere Anlageformen als die bisherigen Sparbücher in Frage kommen. Über eine entsprechende Anlagerichtlinie hat der Stadtrat am 27.11.2019 entschieden. Nach mehreren Gesprächen mit der Sparkasse im Laufe des Jahres 2020 wurde das Kapitalvermögen unter dem Dach der Deka Investment nach der vom Stadtrat beschlossenen Anlagenrichtlinie in zwei Segmenten angelegt. Segment 1 betrifft Zertifikate mit Kapitalschutz, Segment 2 Aktien- und Rentenfonds. Die Anlage erfolgte Anfang Dezember 2020. Daher konnten im Rechnungsjahr 2020 die erhofften höheren Zinseinnahmen noch nicht verwirklicht werden.",
+          "Die Zinseinnahmen 2020 betrugen 0,39 € (Ansatz 300 €). Ausschüttungen waren in Höhe von 160 € eingeplant wurden jedoch nicht vorgenommen. Für die Verwaltung der Stiftung fielen Kosten i.H.v. 53,95 € an. Diese mussten mit Mitteln der freien Rücklage ausgeglichen werden.",
+          "Das Gesamtvermögen (Kapitalvermögen) der Allg. Unterrichtstiftung beträgt zum 31.12.2020 39.871,95 EUR (siehe Anlage 3). Davon wurden 35.000 € in den Deka-Fonds eingebracht.",
+          "2. Nachweis der Mittelverwendung:",
+          "Aus dem Gebot, das Grundstockvermögen in seinem (realen) Wert zu erhalten, ergibt sich bei Kapitalvermögen die Forderung, die allgemeine Inflation auszugleichen. Unter Beachtung der steuerrechtlichen Vorgaben ist dies nur im Rahmen der Bildung einer sog. freien Rücklage möglich. Dieser darf jährlich höchstens ein Drittel des Überschusses zugeführt werden (§ 62 Abs. 1 Nr. 3 AO). Der Kommunale Prüfungsverband empfiehlt, diese Vorgabe -soweit möglichin voller Höhe auszuschöpfen. Dies dient als Nachweis zum Erhalt des Grundstockvermögens.",
+          "Im Rechnungsjahr 2020 wird diese Vorgabe wiederum nicht erreicht (siehe Anlage 2). Zum Ausgleich des Verwaltungshaushaltes musste ein Betrag von 53,56 € der freien Rücklage entnommen werden. Gem. Art. 62 Abs. 1 Nr. 3 AO kann die Aufstockung der freien Rücklage -soweit der Höchstbetrag nicht ausgeschöpft ist- in den folgenden zwei Jahren nachgeholt werden."
+        ],
+        "costs": [
+          "Siehe Anlagen."
+        ],
+        "decision": [
+          "1. Die Vermögensübersicht der Allgemeinen Unterrichtsstiftung zum Stand 31.12.2020 wird zur Kenntnis genommen.",
+          "2. Der in der Vermögensübersicht der Allgemeinen Unterrichtsstiftung zum Stand 31.12.2020 aufgeführten Rücklagenbildung wird zugestimmt.",
+          "3. Das Ergebnis der Jahresrechnung 2020 der Allgemeinen Unterrichtstiftung wird zur Kenntnis genommen. Die Jahresrechnung 2020 wird dem Rechnungsprüfungsamt der Stadt zur örtlichen Prüfung zugeleitet (Art. 103 Abs. 1 GO)."
+        ]
+      }
+    },
+    {
+      "number": "9",
+      "title": "Jahresrechnung 2020 der Dorndorff- und von Winterbachstiftung",
+      "reference": "VL-192/2021",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "1. Jahresabschluss 2020:",
+          "Die Jahresrechnung 2020 der Dorndorff- und von Winterbachstiftung schließt wie folgt ab (Anlage 1):",
+          "Haushaltsplan 2020 in € Rechnungsergebnis 2020 in € Verwaltungshaushalt E/A 3.400,00 2.625,25 Vermögenshaushalt E/A 1.430,00 2.122,47 Gesamthaushalt 4.830,00 4.747,72",
+          "Zusammen mit der Sparkasse Ansbach wurde Ende 2019 geprüft, ob andere Anlagenformen als die bisherigen Sparbücher in Frage kommen. Über eine entsprechende Anlagerichtlinie hat der Stadtrat am 27.11.2019 entschieden. Nach mehreren weiteren Gesprächen mit der Sparkasse im Lauf des Jahres 2020 wurde das Kapitalvermögen unter dem Dach der Deka Investment nach der vom Stadtrat beschlossenen Anlagenrichtlinie in zwei Segmenten angelegt. Segment 1 betrifft Zertifikate mit Kapitalschutz, Segment 2 Aktien- und Rentenfonds. Die Anlage erfolgte Anfang Dezember 2020. Daher konnten im Rechnungsjahr 2020 die erhofften höheren Zinseinnahmen noch nicht verwirklicht werden.",
+          "Die Zinseinnahmen betrugen 2020 € 1,25 (Ansatz 800 €). An Pachteinnahmen fielen 2.624 € (Ansatz 2.600 €) an.",
+          "Die Haus- und Grundstückslasten sowie sonstige Betriebskosten beliefen sich auf 164,57 €. An Ausschüttungen waren 1.300 € eingeplant. Auf Grund der Corona-Pandemie konnten keine Ausschüttungen an Rothenburger Schüler zu ausbildungs- und erziehungsfördernden Maßnahmen ausgeschüttet werden. Für die Verwaltung der Stiftung fielen Kosten i.H.v. 338,21 € an.",
+          "Der Überschuss des Verwaltungshaushaltes betrug 2.122,47 € (Ansatz 1.430 €) und wurde über den Vermögenshaushalt den Rücklagen zugeführt.",
+          "Das Kapitalvermögen der Allg. Unterrichtstiftung beträgt zum 31.12.2020 EUR 262.777,96 (Anlage 3). Davon wurden 230.000 € in den Deka-Fonds eingebracht.",
+          "Der Grundstücksbestand ist aus der Anlage 4 ersichtlich. In 2020 erfolgte kein Grundstücksverkehr.",
+          "2. Nachweis der Mittelverwendung:",
+          "Aus dem Gebot, das Grundstockvermögen in seinem (realen) Wert zu erhalten, ergibt sich bei Kapitalvermögen die Forderung, die allgemeine Inflation auszugleichen. Unter Beachtung der steuerrechtlichen Vorgaben ist dies nur im Rahmen der Bildung einer sog. freien Rücklage möglich. Dieser darf jährlich höchstens ein Drittel des Überschusses zugeführt werden (§ 62 Abs. 1 Nr. 3 AO). Der BKPV empfiehlt, diese Vorgabe -soweit möglich- in voller Höhe auszuschöpfen. Dies dient als Nachweis zum Erhalt des Grundstockvermögens.",
+          "Im Rechnungsjahr 2020 wird diese Vorgabe erreicht (siehe Anlage 2). Die Zuführung in die freie Rücklage beträgt 707,49 € und in die Verwendungsrücklage 1.414,98 €."
+        ],
+        "costs": [
+          "Siehe Anlagen."
+        ],
+        "decision": [
+          "1. Die Rücklagenübersicht und die Übersicht Grundstücksbestand der Dorndorff- und von Winterbachstiftung zum Stand 31.12.2020 wird zur Kenntnis genommen.",
+          "2. Der in der Rücklagenübersicht der Dorndoff- und von Winterbachstiftung zum Stand 31.12.2020 aufgeführten Rücklagenbildung wird zugestimmt.",
+          "3. Das Ergebnis der Jahresrechnung 2020 der Dorndorff- und von Winterbachstiftung wird zur Kenntnis genommen. Die Jahresrechnung 2020 wird dem Rechnungsprüfungsamt der Stadt zur örtlichen Prüfung zugeleitet (Art. 103 Abs. 1 GO)"
+        ]
+      }
+    },
+    {
+      "number": "10",
+      "title": "Vollzug des § 14 des Ladenschlussgesetzes (LadSchlG) Erlass einer Verordnung, die die Öffnung von Verkaufsstellen an Sonn- und Feiertagen anlässlich von Märkten, Messen oder ähnlichen Veranstaltungen im Jahr 2021 regelt",
+      "reference": "VL-194/2021",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Gewerbeamt",
+        "background": [
+          "Um allen Rothenburger Geschäften an jährlich max. 4 Sonn- und Feiertagen die Möglichkeit zu geben, zu öffnen, ist es erforderlich eine Verordnung nach § 14 Abs. 1 LadSchlG zu erlassen. Bedingt durch die Pandemie ist diese Regelung, soweit es die infektionsschutzrechtliche Regelung zulässt, an den Sonntagen 31. Oktober 2021, 07. November 2021 und 28. November 2021 vorgesehen.",
+          "Beansprucht wird diese Regelung für den Sonntag im Zusammenhang mit der Herbstmesse und dem Weihnachtsmarkt.",
+          "Nach Punkt 5 der Bekanntmachung des StMAS vom 10. November 2004 zu Rechtsverordnungen nach § 14 LadSchlG (Az. I2/3693/1/04) wurden Anhörungen ausgefertigt. Die ablehnende Stellungnahme des Deutschen Gewerkschaftsbundes liegt bei.",
+          "Der räumliche Bereich wird auf das unmittelbare Umfeld des Anlasses beschränkt werden. Der Bereich umfasst die Altstadt innerhalb der Stadtmauer."
+        ],
+        "costs": [
+          "keine"
+        ],
+        "decision": [
+          "Die beiliegende Verordnung in Vollzug des § 14 des Ladenschlussgesetzes wird beschlossen."
+        ]
+      }
+    },
+    {
+      "number": "11",
+      "title": "Bauleitplanung, Aufstellungsbeschluss für den Bebauungsplan XXXVIII \"Wohngebiet Blumenweg\" im beschleunigten Verfahren",
+      "reference": "VL-210/2021",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Im Bereich westlich der Georg-Bermeter-Straße und nördlich des Philosophenweges befindet sich die Fläche einer Gärtnerei mit 8.346 m², welche dauerhaft den Betrieb eingestellt hat.",
+          "Das Grundstück dieser ehemaligen Gärtnerei befindet sich im unbeplanten Innenbereich nach § 34 BauGB und ist im Flächennutzungsplan als Erwerbsgärtnerei dargestellt.",
+          "Um Planungsrecht mittels einer Bauleitplanung zu schaffen schlägt die Verwaltung vor, hier einen qualifizierten Bebauungsplan aufzustellen.",
+          "Da es sich um einen Bereich der Innenentwicklung handelt, kann das beschleunigte Verfahren gem. § 13 a BauGB angewendet werden. Für das vorgesehene Wohngebiet muss die Festsetzung im Flächennutzungsplan in eine Wohnbaufläche (W) im Wege der Berichtigung angepasst werden.",
+          "Dieses Bauleitplanverfahren ist erforderlich, da das umgebende Gebiet durch kleinteilige Ein- und Zweifamilienhäuser mit geneigten Dachformen geprägt ist. Es herrscht eine Wohnnutzung auf kleineren bis mittleren Bauparzellen vor. Der Charakter dieses Baugebietes sollte aus städtebaulichen Gründen dringend erhalten und gesichert werden.",
+          "Im Süden der Parzelle gibt es eine Grünfläche, die in den historischen Grüngürtel „Philosophenweg“ hineinwirkt. Der Erhalt dieser Fläche als Grünbereich ist die konsequente Beibehaltung der auch als Kaltluftabflussschneise dienenden Grünspange von West nach Ost und damit zwingend von einer Bebauung freizuhalten.",
+          "Der betroffene Bereich soll als „Allgemeines Wohngebiet“ ausgewiesen werden. Der Bebauungsplan soll in Anlehnung an die ehemalige Gärtnerei die Bezeichnung „Wohngebiet Blumenweg“ erhalten und im beschleunigten Verfahren gem. § 13 a BauGB aufgestellt werden.",
+          "Das beschleunigte Verfahren bedeutet, dass eine Umweltprüfung nach § 2 Abs. 4 BauGB nicht erforderlich ist und der Flächennutzungsplan im Wege der Berichtigung angepasst wird. Ein gesondertes Verfahren zur Änderung des Flächennutzungsplans ist nicht erforderlich.",
+          "Der Bebauungsplan soll die Bezeichnung Nr. XXXVIII \"Wohngebiet Blumenweg\" erhalten.",
+          "Der Geltungsbereich des Bebauungsplanes ergibt sich aus dem beiliegenden Lageplan und umfasst die Flur-Nr. 3270 der Gemarkung Rothenburg ob der Tauber:",
+          "Im Geltungsbereich des Bebauungsplanes soll als ein Allgemeines Wohngebiet festgesetzt werden.",
+          "Zur Sicherung der Planung soll zusätzlich in einem nachfolgenden Beschluss eine Veränderungssperre erlassen werden."
+        ],
+        "costs": [],
+        "decision": [
+          "Der Stadtrat beschließt die Aufstellung des Bebauungsplanes XXXVIII „Wohngebiet Blumenweg“ gemäß der Sachverhaltsdarstellung und des beiliegenden Lageplans. Der Aufstellungsbeschluss ist gemäß § 2 Abs. 1 BauGB öffentlich bekannt zu machen."
+        ]
+      }
+    },
+    {
+      "number": "12",
+      "title": "Erlass einer Veränderungssperre für den räumlichen Geltungsbereich des Bebauungsplans Nr. XXXVIII - „Wohngebiet Blumenweg“",
+      "reference": "VL-209/2021",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Sachverhalt:",
+          "Für den Geltungsbereich des Bebauungsplanes Nr. XXXVIII „Wohngebiet Blumenweg“ wurde mit Beschluss vom 30.09.2021 ein Aufstellungsbeschluss im vereinfachten Verfahren gem. § 13 a BauGB gefasst.",
+          "Zu Sicherung der Planung soll die in der Anlage befindliche Veränderungssperre nach § 14 BauGB erlassen werden."
+        ],
+        "costs": [],
+        "decision": [
+          "Der Stadtrat beschließt als Satzung den Erlass einer Veränderungssperre für den Geltungsbereich des Bebauungsplans XXXVIII – „Wohngebiet Blumenweg“ gemäß der Sachverhaltsdarstellung, dem beiliegenden Entwurf der Satzung und dem Lageplan, der Bestandteil dieser Satzung ist."
+        ]
+      }
+    },
+    {
+      "number": "13",
+      "title": "Ausschuss für Kultur und Tourismus - Neubestellung von Frau Tanja Benz als stellvertretende Beirätin von Frau Claudia Brand",
+      "reference": "VL-188/2021",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "OB/RD Vorzimmer OB und RD",
+        "background": [
+          "In der Sitzung des Stadtrates vom 26.11.2020 wurde mit Beschluss VL-272/2020 1. Ergänzung Frau Claudia Brand als Vertreterin des Gästeführervereins in den Beirat des Ausschusses für Kultur und Tourismus berufen und als ihr Stellvertreter Herr [Name im Original].",
+          "Der Gästeführerverein hat nun aufgrund des Todes von Herrn [Name im Original] Frau Tanja Benz als Stellvertreterin von Frau Claudia Brand vorgeschlagen."
+        ],
+        "costs": [],
+        "decision": [
+          "Frau Tanja Benz wird als Stellvertreterin von Frau Claudia Brand für den Beirat des Ausschusses für Kultur und Tourismus bestellt."
+        ]
+      }
+    },
+    {
+      "number": "14",
+      "title": "Vergaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "14.1",
+      "title": "Aufhebung der Ausschreibung Sanierung Sülzengäßchen und Einmündung Juden-/Klingengasse, Rothenburg ob der Tauber – Straßen- und Kanalbauarbeiten",
+      "reference": "MI-50/2021",
+      "proposal": {
+        "kind": "Mitteilungsvorlage",
+        "department": "Zentrale Vergabestelle",
+        "background": [
+          "Die Stadt Rothenburg ob der Tauber beabsichtigte die Vergabe von Bauleistungen für die Sanierung des Sülzengäßchens und der Einmündung von Juden- und Klingengasse. Die Arbeiten umfassten die Straßen- und Kanalbauarbeiten und wurden in zwei Teillosen ausgeschrieben. Es sind Fördermittel aus der Städtebauförderung zu erwarten.",
+          "1. Verfahren:",
+          "Die Arbeiten wurden im Rahmen einer beschränkten Ausschreibung ohne Teilnahmewettbewerb auf Grundlage der Vergabe- und Vertragsordnung für Bauleistungen (VOB/A) i. V. m. der Bekanntmachung des Bayerischen Staatsministeriums des Innern und für Integration über die Vergabe von Aufträgen im kommunalen Bereich vom 31.07.2018, die zuletzt durch Bekanntmachung vom 08.12.2020 geändert worden ist, ausgeschrieben.",
+          "2. Anzahl der Bieter:",
+          "Von den sieben von der Zentralen Vergabestelle über die Vergabeplattform zur Angebotsabgabe aufgeforderten geeigneten Unternehmen beteiligten sich am Eröffnungstermin drei Bieter.",
+          "3. Beteiligte:",
+          "Die Prüfung und Wertung der eingereichten Angebote erfolgte durch das Stadtbauamt in Zusammenarbeit mit der Zentralen Vergabestelle.",
+          "4. Stellungnahme der Zentralen Vergabestelle:",
+          "Die eingereichten Angebote wurden auf Einhaltung der gestellten Anforderungen, insbesondere in rechnerischer, technischer und wirtschaftlicher Hinsicht geprüft. Es lagen im Vergleich zur Kostenermittlung des Stadtbauamtes nur Angebote mit unerwartet hohen Preisen (rund 60 %) vor und die genehmigten Haushaltsmittel reichten nicht aus. Die Kostenermittlung wurde hinsichtlich Richtigkeit und Aktualität überprüft und im Wesentlichen bestätigt. Damit wurde die Ausschreibung nach § 17 Abs. 1 Nr. 3 VOB/A aufgehoben."
+        ],
+        "costs": [
+          "Kostenschätzung: brutto 205.236,10 €; Auftragssumme des günstigsten Bieters: brutto 325.504,15 €; Mehrkosten: brutto 120.268,05 €. Die aktuelle Marktsituation in der Bauwirtschaft führt zu deutlichen Preissteigerungen. Die Ausschreibung war aus Gründen der Wirtschaftlichkeit aufzuheben und wird im kommenden Jahr wiederholt."
+        ],
+        "decision": []
+      }
+    },
+    {
+      "number": "14.2",
+      "title": "Erschließung des Baugebietes Philosophenweg Ost, Rothenburg ob der Tauber – Tief- und Straßenbauarbeiten",
+      "reference": "VL-185/2021",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Zentrale Vergabestelle",
+        "background": [
+          "Die Stadt Rothenburg ob der Tauber beabsichtigt die Erschließung des Baugebietes Philosophenweg Ost.",
+          "1. Verfahren:",
+          "Die Arbeiten wurden auf der Grundlage der Vergabe- und Vertragsordnung für Bauleistungen (VOB/A) öffentlich ausgeschrieben.",
+          "2. Anzahl der Bieter:",
+          "Die Vergabeunterlagen wurden auf der elektronischen Vergabeplattform bereitgestellt und aufgrund der öffentlichen Auftragsbekanntmachung von 16 Firmen heruntergeladen. Am Eröffnungstermin beteiligten sich 5 Bieter.",
+          "3. Vergabevorschlag des Ingenieurbüros:",
+          "Das Ingenieurbüro Heller GmbH, Herrieden schlägt nach Prüfung und Wertung der eingereichten Angebote insbesondere in rechnerischer, wirtschaftlicher und technischer Hinsicht vor, der Fa. Ernst Hähnlein Bau GmbH, Feuchtwangen den Auftrag auf der Grundlage des Angebotes vom 10.09.2021 zu erteilen.",
+          "4. Vergabevorschlag der Zentralen Vergabestelle:",
+          "Nach Prüfung der Zuschlags- und Eignungskriterien schließt sich die Zentrale Vergabestelle dem Vergabevorschlag des Ingenieurbüros an. Das Unternehmen hat die Eignung zur Auftragsausführung nachgewiesen. Einziges Zuschlagskriterium ist der Preis. Die Fa. Ernst Hähnlein Bau GmbH, Feuchtwangen hat mit einer Angebotsendsumme in Höhe von brutto 692.225,76 € das preisgünstigste Angebot abgegeben. Es ist eine sach- und termingerechte Auftragsausführung zu erwarten. Die Aufteilung der Auftragssumme auf die Kostenträger Stadt und SWR Energie. Service. Bau GmbH erfolgte seitens des Ingenieurbüros mit brutto 581.654,06 € (Anteil Stadt) und brutto 110.571,71 € (Anteil SWR)."
+        ],
+        "costs": [
+          "Mittel sind im Haushalt 2021 in ausreichender Höhe eingeplant. Kostenberechnung: brutto 967.300,85 €; Auftragssumme: brutto 692.225,76 €; Minderkosten: brutto 275.075,09 €. Das Angebot kann als äußerst günstig bezeichnet werden, erscheint jedoch insgesamt angemessen und auskömmlich kalkuliert."
+        ],
+        "decision": [
+          "Der Auftrag für die Tief- und Straßenbauarbeiten zur Erschließung des Baugebietes Philosophenweg Ost, Rothenburg ob der Tauber wird der Fa. Ernst Hähnlein Bau GmbH, Daimlerstr. 3, 91555 Feuchtwangen erteilt. Auftragsgrundlage ist das Angebot vom 10.09.2021. Die Auftragssumme (Anteil Stadt) beträgt brutto 581.654,06 €."
+        ]
+      }
+    },
+    {
+      "number": "14.3",
+      "title": "Kläranlage, Creglinger Str. 1 a, Rothenburg ob der Tauber – Entwässerung, Transport und Entsorgung Klärschlamm 2022 bis 2025",
+      "reference": "VL-201/2021",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Zentrale Vergabestelle",
+        "background": [
+          "Der Vertrag über die Entwässerung, Transport und Entsorgung von Klärschlamm mit der Fa. Hock Abpresstechnik Abfallbeseitigung und Recycling GmbH, Niedernbergerstr. 50, 63762 Großostheim endet mit Ablauf des 31.12.2021.",
+          "Die Stadt Rothenburg ob der Tauber ist als Erzeuger bzw. Besitzer von Klärschlamm gesetzlich verpflichtet, den anfallenden Klärschlamm einer ordnungsgemäßen Verwertung und Beseitigung zuzuführen. Um eine möglichst lange Entsorgungssicherheit zu erreichen ist beabsichtigt, die Leistung erstmals für die Dauer von 4 Jahren europaweit auszuschreiben und zu vergeben. Aus Gründen der Entsorgungssicherheit darf der Klärschlamm der Kläranlage ausschließlich der thermischen Verwertung zugeführt werden. Neben der Entsorgungssicherheit steht die wirtschaftliche Entsorgung/Verwertung im Vordergrund. Aus ökologischen Gründen räumt die Verwaltung der geordneten, regionalen Klärschlammverwertung einen hohen Stellenwert ein.",
+          "1. Verfahren:",
+          "Bei einem offenen Verfahren fordert der Auftraggeber eine unbeschränkte Anzahl von Unternehmen öffentlich zur Angebotsabgabe auf. Jedes interessierte Unternehmen kann ein Angebot abgeben. Die Angebotsfrist beträgt mindestens 35 Tage ab dem Tag der Absendung der Auftragsbekanntmachung an das EU-Amtsblatt. Die Ergebnisse und Bewertung der Verwaltung werden dem Stadtrat in seiner Sitzung am 25.11.2021 vorgelegt.",
+          "2. Anforderungen an die Eignung der Bieter:",
+          "Gefordert werden Angaben über das Nichtvorliegen von Ausschlussgründen, die Befähigung und Erlaubnis zur Berufsausübung, Nachweise zur wirtschaftlichen und finanziellen Leistungsfähigkeit sowie Angaben zur Technischen und beruflichen Leistungsfähigkeit.",
+          "3. Zuschlagskriterien:",
+          "Im Sinne eines ressourcenschonenden Handelns und Vermeidung von CO2-Belastungen sind Transportaufwendungen zu minimieren, so dass eine kürzere Wegstrecke positiver zu bewerten ist. Es wird deshalb vorgeschlagen, neben dem Angebotspreis mit 60 %, den Umweltaspekt der kurzen Transportentfernung zur CO2-Vermeidung mit einer Gewichtung von 40 % zu bewerten.",
+          "Die angegebenen Entfernungen werden auf Basis der von Google Maps ermittelten Entfernungen von der Kläranlage zum Standort der Verwertungsanlage überprüft.",
+          "Für die Angebotswertung wird der Preis (in €) wie folgt in eine Punkteskala von 0 bis 10 Punkten normiert:",
+          "– 10 Punkte erhält das wertbare Angebot mit dem niedrigsten Preis.",
+          "– 0 Punkte erhält ein fiktives Angebot mit dem 2-fachen des niedrigsten Preises.",
+          "Alle Angebote mit darüber liegenden Preisen erhalten ebenfalls 0 Punkte. Die Punktermittlung für die dazwischen liegenden Preise erfolgt über eine lineare Interpolation mit bis zu drei Stellen nach dem Komma.",
+          "Die Bewertung der von den Bietern zum Kriterium Transportentfernung mit dem Angebot vorzulegenden Unterlagen erfolgt über eine Punktebewertung mit 5, 7,5 bzw. 10 Punkten:",
+          "– 10 Punkte erhält ein Bieter, wenn die Angaben im Angebot des Bieters eine optimale Erfüllung (0 bis 99 km) erwarten lassen,",
+          "– 7,5 Punkte erhält ein Bieter, wenn die Angaben im Angebot des Bieters eine überdurchschnittliche Erfüllung (100 bis 199 km) erwarten lassen,",
+          "– 5 Punkte erhält ein Bieter, wenn die Angaben im Angebot des Bieters eine normale Erfüllung (200 bis 299 km) erwarten lassen."
+        ],
+        "costs": [
+          "Die Kostenentwicklung für die Entwässerung, Transport und Entsorgung des Klärschlamms der vergangenen Jahre stellt sich wie folgt dar:",
+          "2021: brutto 232.972,50 €",
+          "2020: brutto 285.600,00 €",
+          "2019: brutto 232.050,00 €",
+          "2018: brutto 184.450,00 €",
+          "2017: brutto 104.839,00 €",
+          "Es ist von einem geschätzten Auftragswert von brutto etwa 1 Mio. Euro auszugehen die für die gesamte Laufzeit des Vertrages vom 01.01.2022 bis 31.12.2025 anfallen. Die erforderlichen Haushaltsmittel sind im Haushaltsplan 2022 und in den Finanzplanungsjahren vorzusehen."
+        ],
+        "decision": [
+          "1. Den vorgeschlagenen Eignungs- und Zuschlagskriterien und deren Wichtung wird zugestimmt.",
+          "2. Die Verwaltung wird beauftragt, das europaweite Offene Verfahren nach § 15 VgV durchzuführen. Die Ergebnisse und Bewertung der Verwaltung sind dem Stadtrat zur Entscheidung vorzulegen.",
+          "3. Der dargestellte Zeitplan des Vergabeverfahrens wird zur Kenntnis genommen."
+        ]
+      }
+    },
+    {
+      "number": "15",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "16",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

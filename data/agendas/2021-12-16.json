@@ -1,0 +1,226 @@
+{
+  "meeting": {
+    "committee": "council",
+    "date": "2021-12-16",
+    "time": "19:00",
+    "location": "Reichsstadthalle, Großer Saal"
+  },
+  "exportedAt": "2021-12-09",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 25.11.2021",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Abwasserbeseitigung; Neukalkulation der Abwassergebühren für die Jahre 2022 bis 2025",
+      "reference": "VL-279/2021",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "1. Die letzte Gebührenkalkulation für die Schmutzwasser- und Niederschlagswassergebühr erfolgte 2017 (siehe VL-356/2017) mit Anpassung ab 01.01.2018. Der vierjährige Kalkulationszeitraum endet 2021. Somit ist eine neue Kalkulation notwendig. Mit der Neukalkulation wurde nach erfolgter Ausschreibung die Kubus Kommunalberatung und Service GmbH, München, beauftragt. Das Ergebnis der Neukalkulation liegt nunmehr vor. Die Änderungen sollen zum 01.01.2022 in Kraft treten.",
+          "Die Ergebnisse der Nachkalkulation für die Jahre 2018 bis 2021 sowie der Vorauskalkulation 2022 bis 2025 ergeben folgende Gebührenanpassungen:",
+          "Schmutzwassergebühr bisher 2,33 €/m³ neu 2,18 €/m³ Niederschlagswassergebühr bisher 0,34 €/m² neu 0,11 €/m².",
+          "2. Die letzte Beitragskalkulation erfolgte 2008. Seitdem wurden laufend Investitionen in die Abwasserbeseitigung getätigt. Zudem haben sich die zu entwässernden Flächen durch neu ausgewiesene Baugebiete verändert. Daher wurde das Büro im Zuge der Gebührenkalkulation auch gebeten, die Beitragssätze für den Kanalherstellungsbeitrag neu zu kalkulieren.",
+          "Das Ergebnis der Neukalkulation der Herstellungsbeiträge ergibt folgende Beitragsanpassungen:",
+          "Beitrag für Grundstücksfläche (GF) bisher 1,80 €/m² neu 2,60 €/m²",
+          "Beitrag für Geschossflächen (GS) bisher 8,80 €/m² neu 11,18 €/m².",
+          "Die Kalkulation wird in der Sitzung von Frau Hannemann vom Beratungsbüro erläutert.",
+          "Das Berechnungsergebnis der Beiträge und Gebühren ist als Anlage beigefügt.",
+          "Abwassergebührenvergleich mit anderen Städten und Gemeinden (jeweils €/m³)",
+          "Bad Windsheim 2,89 (zzgl. Grundgebühr)",
+          "Dinkelsbühl 3,30",
+          "Feuchtwangen 3,40",
+          "Herrieden 3,22",
+          "Ansbach 2,07 (zzgl. Niederschlagswassergebühr 0,49)",
+          "Alle genannten Städte erheben daneben auch Beiträge wie folgt (jeweils €/m²):",
+          "Bad Windsheim GF 2,00 GS 6,00 Dinkelsbühl GF 1,80 GS 12,75 Feuchtwangen GF 0,90 GS 11,00 Herrieden GF 1,53 GS 10,53 Ansbach GF 1,23 GS 3,76",
+          "Mit Ausnahme von Ansbach erheben die o.g. Städte keine Niederschlagswassergebühr."
+        ],
+        "costs": [
+          "Mindereinnahmen bei den Gebühren werden durch die angesammelte Sonderrücklage zum Ausgleich von Gebührenschwankungen ausgeglichen."
+        ],
+        "decision": [
+          "Der Stadtrat stimmt dem Ergebnis der Neukalkulation der Entwässerungsgebühren und der Kanalherstellungsbeiträge zu."
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "title": "Abwasserbeseitigung; Änderung der Beitrags- und Gebührensatzung zur Entwässerungssatzung (BGS/EWS)",
+      "reference": "VL-280/2021",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Auf Grund der vorgelegten Neukalkulation der Entwässerungsgebühren und Kanalherstellungsbeiträge ist eine Änderung der derzeit gültigen Beitrags- und Gebührensatzung vom 23.12.2013 i.d.F. der zweiten Änderungssatzung vom 01.12.2017 notwendig."
+        ],
+        "costs": [
+          "Siehe VL-279/2021 in dieser Sitzung."
+        ],
+        "decision": [
+          "Der Stadtrat beschließt die beigefügte dritte Satzung zur Änderung der Beitrags- und Gebührensatzung vom 23.12.2013."
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Haushaltsvorlage 2022 der Stadt Rothenburg ob der Tauber und der von ihr verwalteten rechtsfähigen Stiftungen",
+      "reference": "BV-3/2021",
+      "proposal": {
+        "kind": "Beratungsvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Hinweise:",
+          "Mit der heutigen Vorlage werden die Haushalte 2022 der Stadt und der von der Stadt verwalteten Stiftungen zur Beratung in den Stadtrat eingebracht.",
+          "Der Ordner (als pdf-Datei im Ratsinfo-System ab 16.12. hinterlegt), enthält die Haushaltspläne für die Stadt und die von der Stadt verwalteten rechtsfähigen Stiftung (jeweils Gesamtplan, Haushaltsquerschnitt, Einzelpläne, Finanzplan usw. lt. vorangestelltem Inhaltsverzeichnis).",
+          "In den Anlagen zu den Haushaltsplanentwürfen befinden sich u.a. die Erläuterungen zum Investitionsprogramm, die Stellenpläne und der Bauhaushalt (siehe im Einzelnen das Inhaltsverzeichnis zum Anlagenband).",
+          "Die weiteren Beratungen der Haushalte 2022 erfolgen am 10.02.22 und 10.03.2022. Die Verabschiedung der Haushalte ist für den 31.03.2022 terminiert."
+        ],
+        "costs": [],
+        "decision": []
+      }
+    },
+    {
+      "number": "5",
+      "title": "Haushaltsüberschreitung 2021 beim Deckungsring 7 Abfallbeseitigung",
+      "reference": "VL-288/2021",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Siehe Anlage."
+        ],
+        "costs": [
+          "Siehe Anlage."
+        ],
+        "decision": [
+          "Der Stadtrat genehmigt die überplanmäßige Ausgabe i.H.v. 155.000 € beim Deckungsring 7, Abfallbeseitigung."
+        ]
+      }
+    },
+    {
+      "number": "6",
+      "title": "Jahresrechnung 2020 der Stadt Rothenburg ob der Tauber",
+      "reference": "VL-241/2021",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Siehe Anlagen."
+        ],
+        "costs": [
+          "Siehe Anlagen."
+        ],
+        "decision": [
+          "Das Ergebnis der Jahresrechnung 2020 der Stadt Rothenburg ob der Tauber wird zur Kenntnis genommen. Die Jahresrechnung 2020 wird dem Rechnungsprüfungsamt der Stadt zur örtlichen Prüfung weitergeleitet (Art. 103 Abs. 1 GO)."
+        ]
+      }
+    },
+    {
+      "number": "7",
+      "title": "Fortführung der Ferienbetreuung an der Toppler-Grundschule Rothenburg 2022",
+      "reference": "VL-283/2021",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "An der Toppler-Grundschule Rothenburg wurde erstmals 2016 in den Sommerferien eine Ferienbetreuung angeboten. Im Jahr darauf wurde die Betreuung auf die Oster- und Pfingstferien ausgeweitet. Seitdem sind die Anmeldezahlen stetig gestiegen.",
+          "Die Ferienbetreuung in den Oster- und Pfingstferien fiel 2020 Corona-bedingt vollständig aus. In den Sommer- und Herbstferien wurde die Betreuung wie geplant durchgeführt. Im Jahr 2021 konnte eine Betreuung erstmals in den Pfingstferien vom 25.05.-28.05. angeboten werden. Es nahmen insgesamt 48 Kinder daran teil. Im Durchschnitt 12 Kinder täglich.",
+          "In den Sommerferien wurde die Betreuung in der Zeit von 02.08. bis 27.08. angeboten. Im Durchschnitt nahmen hier 8,9 Kinder pro Kalendertag die Ferienbetreuung in Anspruch.",
+          "Die Kosten für die Ferienbetreuung in 2021 betrugen 15.519 €, wovon 3.009 € durch die Elternbeiträge gedeckt sind.",
+          "Damit Eltern frühzeitig ihre Urlaubsplanung für das Jahr 2022 vorbereiten können, soll bereits jetzt eine Entscheidung herbeigeführt werden, ob die Stadt dieses Angebot auch im nächsten Jahr weiterführt. Die Festlegung der Termine erfolgt durch die Verwaltung in Absprache mit der Schulleitung der Toppler-Grundschule und der Jugendhilfe Creglingen e.V., die sich bereit erklärt hat, auch im nächsten Jahr die Durchführung der Ferienbetreuung zu übernehmen."
+        ],
+        "costs": [
+          "Vorausgesetzt, dass Pandemie bedingt wieder alle Ferientermine durchgeführt werden können, ist eine Betreuung wie in 2019 (Osterferien 4 Tage, Pfingstferien 4 Tage und Sommerferien 20 Tage) vorgesehen. Die Kosten belaufen sich dann auf ca. 24 Tsd. €. Mittel in dieser Höhe sind im Haushaltsplanentwurf bei HhSt. 0.2110.6319 eingeplant. Durch den Elternbeitrag ist mit Einnahmen von rd. 6 Tsd. € zu rechnen."
+        ],
+        "decision": [
+          "Der Stadtrat stimmt einer Fortführung der Ferienbetreuung im Kalenderjahr 2022 zu.",
+          "Mit der Durchführung der Ferienbetreuung durch die Jugendhilfe Creglingen e.V. besteht Einverständnis. Die genauen Termine stimmt die Verwaltung mit der Jugendhilfe Creglingen e.V. und der Schulleitung der Toppler-Grundschule noch ab."
+        ]
+      }
+    },
+    {
+      "number": "8",
+      "title": "Gewerbegebiet Nord - Viergruppiger Kindergarten in Containerbauweise",
+      "reference": "VL-287/2021",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Im Gewerbegebiet Nord soll ein viergruppiger Kindergarten in Containerbauweise errichtet werden."
+        ],
+        "costs": [
+          "Es stehen aktuell keine Mittel für das Projekt zur Verfügung."
+        ],
+        "decision": [
+          "Im Vorgriff auf den Haushalt 2022 werden die notwendigen Haushaltsmittel für die Ausschreibungen und Planungsaufträge freigegeben."
+        ]
+      }
+    },
+    {
+      "number": "9",
+      "title": "Antrag des Toppler Theaters Rothenburg o. d. T. auf Teilerlass der noch nicht erstatteten Personalkosten und des städtischen Personal- und Sachaufwandes für die Spielsaison 2021",
+      "reference": "VL-285/2021",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Personalamt",
+        "background": [
+          "In der letzten Sitzung des Kultur- und Tourismusausschusses hat die Theaterleitung über den Verlauf der Spielsaison 2021 des Toppler Theaters berichtet.",
+          "Die Stadt hat hierfür Personal- und Sachkosten sowie vorfinanzierte Personalausgaben (v. a. Gehälter an Schauspieler/innen) von insgesamt 83.375,03 € verauslagt. Vom Toppler Theater wurden bereits 40.000,- € erstattet.",
+          "Im Rahmen der Haushaltsberatungen zum Haushalt 2021 hat der Stadtrat der Einplanung eines Zuschusses für das Toppler Theater in Höhe von 35.000 € zugestimmt.",
+          "Das Toppler Theater Rothenburg o.d.T. hat nun für die diesjährige Spielsaison einen städtischen Defizitausgleich in Höhe von 35.000 € beantragt, welcher mit den verauslagten o. g. Kosten zu verrechnen ist. Das Toppler Theater würde die dann noch ausstehenden 8.375,03 € aus eigenen Mitteln finanzieren. Es hat es darum gebeten, den Restbetrag erst im Laufe des Jahres 2022 begleichen zu dürfen.",
+          "Im Hinblick auf die hohe kulturelle Bedeutung des Toppler Theaters und der damit verbunden positiven Auswirkungen für die Stadt, wird vorgeschlagen dem Antrag zu entsprechen und dem Toppler Theater damit eine finanziell unvorbelastete Spielsaison 2022 zu ermöglichen."
+        ],
+        "costs": [
+          "Haushaltsmittel stehen unter HHst. 0.3310.7090 i. H. v. 35.000 € zur Verfügung."
+        ],
+        "decision": [
+          "Die für das Toppler Theater in der Spielsaison 2021 erbrachten städt. Personal- und Sachkosten und die noch nicht erstatteten (von der Stadt vorfinanzierten) Personalkosten werden dem Toppler Theater Rothenburg o.d.T. i. H. v. 35.000,- € erlassen. Der verbleibende Restbetrag von 8.375,03 € ist dem Toppler Theater Rothenburg o.d.T. in Rechnung zu stellen. Diese Summe ist im Laufe des Jahres 2022 zu begleichen."
+        ]
+      }
+    },
+    {
+      "number": "10",
+      "title": "Ausstellung zum „Rothenburger Weg“ im RothenburgMuseum",
+      "reference": "VL-282/2021",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Rothenburg Tourismus Service",
+        "background": [
+          "Rothenburgs Besonderheit in Stadtbild und Architektur ist erst durch die beiden wissenschaftlichen Tagungen „Pittoresk – Rothenburg als Landschaftsgarten“ (April 2019) und „Der Rothenburger Weg“ (Juni 2021) zusammenhängend erschlossen worden. Im Kern haben beide Tagungen die architektonische und stadtplanerische Alleinstellung Rothenburg ob der Taubers erschlossen. Die Alleinstellung des Rothenburger Stadtbildes ist seit Ende des 19. Jh. zugleich Basis für den touristischen Erfolg der Stadt.",
+          "Die geplante Ausstellung soll nun die übergreifenden Zusammenhänge von architektonischer Substanz, Stadtbild und Rezeption schlüssig aufbereiten und sowohl Gästen wie Einheimischen sinnfällig vor Augen führen. Es geht hier um ein Stück Rothenburger Identität, weshalb der Ausstellungsort RothenburgMuseum zutreffend gewählt ist. Die Ausstellung wird als Dauerausstellung konzipiert werden und soll im Kreuzgang prominent ihren Ort finden.",
+          "Die drei Teilbereiche der, vor allem auf visuelle Wirksamkeit abstellenden Ausstellung werden sein:",
+          "a. Wiederaufbau: Wieso kam es zum „Rothenburger Weg“? Wieso war den Rothenburgern die Wahrung des stimmigen Stadtbildes so wichtig? Worin liegt gar der „Outstanding Universal Value“?",
+          "b. Besonderheiten der Rothenburger Stadtbildentwicklung und der Rothenburger Architektur in Mittelalter und Früher Neuzeit",
+          "c. Rezeption Rothenburgs als Musterbeispiel des „malerischen (pittoresken) Architekturstils“ (hierin wird auch die Sonderausstellung „Rothenburg in London“ aufgehen)",
+          "Die Konzeption und Durchführung der Ausstellung soll bei dem Team Hanns Berger, Dr. Nils Schinker und Edith von Weitzel-Mudersbach liegen. Ein entsprechendes Angebot liegt der Dienststelle V vor.",
+          "Die Ausstellung soll ab September/Oktober 2022 fertiggestellt sein. Das Steuerkreisgremium der LEADER LAG „Region an der Romantischen Straße e.V.“ hat am 23. September 2021 bereits eine Befürwortung des Projekts in der neuen Förderkulisse in Aussicht gestellt. Das Ausstellungsprojekt reiht sich nahtlos in die bislang LEADER geförderten Tagungen 2019 und 2021 ein. Für einen entsprechenden LEADER-Förderantrag ist ein Beschluss des Stadtrats erforderlich."
+        ],
+        "costs": [
+          "Siehe Kontenstelle 0.3000.6320 im Haushaltsansatz für 2022: Einkauf der Ausstellung inkl. Konzeption, Grafik und Material für 70.000 EUR.",
+          "LEADER-Förderung: 60% vom Netto, dies bedeutet einen Rückfluss von 35.000 EUR"
+        ],
+        "decision": [
+          "Der Stadtrat befürwortet die Ausstellung zum „Rothenburger Weg“ im RothenburgMuseum und ermächtigt die Dienststelle V, den LEADER-Antrag für die Konzeption und Durchführung der Ausstellungseinheit „Rothenburger Weg“ im RothenburgMuseum zu stellen."
+        ]
+      }
+    },
+    {
+      "number": "11",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "12",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

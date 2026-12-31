@@ -1,0 +1,83 @@
+{
+  "meeting": {
+    "committee": "council",
+    "date": "2021-01-18",
+    "time": "18:00",
+    "location": "Reichsstadthalle, Großer Saal"
+  },
+  "exportedAt": "2021-01-12",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 26.11.2020",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Haushaltsberatung Teil 1",
+      "reference": "BV-1/2021",
+      "proposal": {
+        "kind": "Beratungsvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Die Haushaltsplanentwürfe 2021 (einschließlich der Anlagen) der Stadt und der von der Stadt verwalteten Stiftungen wurden den Stadträtinnen und Stadträten in der 51. KW sowohl in Papierform -soweit gewünscht- wie auch digital im SD-Net zur Verfügung gestellt.",
+          "Es erfolgt heute die 1. Beratung:",
+          "1. Mündlicher Bericht",
+          "2. Beratungsfolge Haushaltsplanentwurf:",
+          "a) 1. Fortschreibung zum Haushaltsentwurf der Stadt vom 15.12.2020",
+          "b) Verwaltungshaushalt der Stadt (S. 79 bis 338 des AKDB-Entwurfs)",
+          "c) Bauhaushalt der Stadt (nur Verwaltungshaushalt rosa Seiten von S. 34 bis 58)."
+        ],
+        "costs": [],
+        "decision": []
+      }
+    },
+    {
+      "number": "3",
+      "title": "Anpassung der Fäkalienabfuhrentgelte",
+      "reference": "VL-2/2021",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Für das Einbringen von Fäkalschlamm in die städt. Kläranlage hat der Stadtrat am 26.10.2017 eine Benutzungsordnung beschlossen. Darin sind u.a. auch die Entgelte für die Abfuhr durch das städt. Fäkalschlammfahrzeug sowie die Entgelte für die Entsorgung des Einbringungsgutes geregelt. Seitdem wurden die Entgelte in unveränderter Höhe erhoben.",
+          "In Angleichung an die veränderten Sach- und Personalkosten (u.a. Erhöhung des Verrechnungslohnes für Beschäftigte des Bauhofes) wird vorgeschlagen, die Entgelte ab dem 01.02.2021 wie folgt anzuheben:",
+          "Entgelt für die Fäkalienabfuhr von bisher 92 € auf 97 €.",
+          "Einbringen von Fäkalschlamm",
+          "a) aus dem Stadtgebiet Rothenburg von 20 € auf 21 €",
+          "b) außerhalb des Stadtgebietes von 25 € auf 27 €",
+          "Anlieferung von Fett/Öl von 33 € auf 36 € und",
+          "Anlieferung aus Chemietoiletten von 66 € auf 70 €.",
+          "Die vorgenannten Entgelte sind Nettobeträge und werden zzgl. der gesetzlichen Umsatzsteuer erhoben."
+        ],
+        "costs": [
+          "Erwartete Mehreinnahmen ca. 1.500 €."
+        ],
+        "decision": [
+          "Die Entgelte für das Einbringen von Fäkalschlamm in die städt. Kläranlage werden ab dem 01.02.2021 wie folgt festgesetzt:",
+          "Entgelt für die Fäkalienabfuhr 97 €.",
+          "Einbringen von Fäkalschlamm",
+          "a) aus dem Stadtgebiet Rothenburg 21 €",
+          "b) außerhalb des Stadtgebietes 27 €",
+          "Anlieferung von Fett/Öl 36 €",
+          "Anlieferung aus Chemietoiletten 70 €.",
+          "Die Benutzungsordnung ist entsprechend anzupassen."
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "5",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

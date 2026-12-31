@@ -1,0 +1,224 @@
+{
+  "meeting": {
+    "committee": "council",
+    "date": "2021-01-28",
+    "time": "19:00",
+    "location": "Reichsstadthalle, Großer Saal"
+  },
+  "exportedAt": "2021-01-21",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 17.12.20.",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Weihnachtsstadt; Gebühren für die Weihnachtsstände",
+      "reference": "VL-1/2021",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Einwohnermeldeamt",
+        "background": [
+          "Die Stände der Weihnachtsstadt sollten vom 01.12.2020 bis 23.12.2020 bzw. bis 06.01.2021 aufgestellt werden und geöffnet sein. Am 16.12.2020 setzte der harte Lockdown ein. Alle Stände der Weihnachtsstadt mussten schließen. Die Besucher- und Kundenfrequenz in der Zeit vom 01.12. – 15.12.2020 war unterdurchschnittlich. Es konnten nur sehr geringe Einnahmen erzielt werden. Von einigen Betreibern wurden Umsatzeinbußen bis zu 80 Prozent angegeben.",
+          "In der Sitzung am 26.11.2020 wurden vom Stadtrat für die Weihnachtsstadt die Mietgebühren, die Sondernutzungsgebühren und die Gebühren für den Auf-/Abbau der Stände durch den Bauhof festgelegt (VL 299/2020). Für die Auf- und Abbaugebühren der Weihnachtsstadtstände wurde bereits ein Teilerlass genehmigt. Um den Einnahmenausfall der Standbetreiber zu kompensieren, sollten die Mietgebühren von 50 Euro/Woche/Stand und die Gebühren für den Auf-/Abbau von ca. 540 Euro je Stand vollständig erlassen werden. Die Umsatzsteuer muss jedoch von den Standbetreibern entrichtet werden."
+        ],
+        "costs": [
+          "Einnahmeausfall ca. 3.200 Euro (je Stand ca. 640 Euro)"
+        ],
+        "decision": [
+          "1. Die Mietgebühren von 50 Euro / Woche / Stand werden erlassen. Die anfallende Umsatzsteuer ist von den Standbetreibern zu entrichten.",
+          "2. Die Auf-/Abbaugebühren für die städtischen Stände in Höhe von ca. 540 Euro pro Stand werden erlassen. Die anfallende Umsatzsteuer ist von den Standbetreibern zu entrichten."
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "title": "Corona Pandemie Sondernutzungsgebühren für Außenbestuhlung im Jahr 2021",
+      "reference": "VL-12/2021",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Einwohnermeldeamt",
+        "background": [
+          "Auf Grund der Corona Pandemie wurde für das Jahr 2020 die Sondernutzungsgebühr für Außengastronomie gestaffelt erlassen (vgl. VL 181/2020).",
+          "Da die Pandemie in 2021 weiter andauern wird, sollte für das Jahr 2021 analog verfahren werden.",
+          "Die Berechnung für die Sondernutzungsgebühren war in 2020 wie folgt gestaffelt:",
+          "– für bisher bereits durch einen Jahresgebührenbescheid genehmigte Außenbestuhlung wird die jährlich festgesetzte Sondernutzungsgebühr zu 50% erlassen",
+          "– für die Erweiterungsfläche der Außenbestuhlung auf die jährlich genehmigten m² wird die Sondernutzungsgebühr zu 100% erlassen",
+          "– bei neu genehmigter zusätzlicher Außenbestuhlung nur für das 2021 wird die Sondernutzung zu 25% erlassen"
+        ],
+        "costs": [
+          "Mindereinnahmen von ca. 56.000€"
+        ],
+        "decision": [
+          "Die Sondernutzungsgebühren für die Außenbestuhlung vor Gastwirtschaften und Cafes usw. werden wie folgt erlassen:",
+          "1. Für bisher bereits durch einen Jahresgebührenbescheid genehmigte Außenbestuhlung wird die jährlich festgesetzte Sondernutzungsgebühr zu 50% erlassen.",
+          "2. Für die Erweiterungsfläche der Außenbestuhlung auf die jährlich genehmigten m² wird die Sondernutzungsgebühr zu 100% erlassen.",
+          "3. Bei neu genehmigter zusätzlicher Außenbestuhlung nur für das Jahr 2021 wird die Sondernutzung zu 25% erlassen."
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Bewohnerparkausweise; Sonderparkberechtigungen für Bewohner mit Nebenwohnung",
+      "reference": "VL-3/2021",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Straßenverkehrsamt / Verkehrsüberwachung",
+        "background": [
+          "Die Parksituation innerhalb der Altstadt ist sehr angespannt. Dies wirkt sich auch auf unsere Bewohnerparkplätze aus. Momentan stellt die Stadt Rotheburg ob der Tauber ca. 395 reine Bewohnerparkplätze zur Verfügung. Zusätzlich gibt es noch ca. 346 Parkplätze die sowohl von Bewohnern mit Bewohnerparkausweis, als auch ganz normal von Tagesbesuchern genutzt werden können. Insgesamt stehen somit ca. 741 Parkplätze für Bewohnern der Altstadt zur Verfügung. In der Praxis werden die Parkplätze für Tagesbesucher und Bewohner (364 Parkplätze) aber auch sehr stark von den Tagesbesuchern beparkt. Zusätzlich dürfen auf Bewohnerparkplätzen auch Handwerkerfahrzeuge mit Handwerkerausweisen und auch Soziale Dienste mit entsprechender Ausnahmegenehmigung parken.",
+          "Aktuell sind 1265 Bewohnerparkausweise im gesamten Altstadtgebiet, also in den Parkbereichen A und B, ausgestellt. Von den insgesamt 1265 ausgestellten Bewohnerparkausweisen, sind 150 Ausweise aufgrund eines Nebenwohnsitzes ausgestellt worden.",
+          "Nach §45 Abs. 1b) Nr. 2a. StVO und den entsprechenden Kommentierungen zur StVO kann ein Bewohnerparkausweis auch aufgrund eines Nebenwohnsitzes ausgestellt werden. Allerdings ist die Ausstellung von den örtlichen Verhältnissen abhängig zu machen. Ist der Parkdruck zu hoch, so kann die Ausstellung von Bewohnerparkausweisen auf Bewohner mit Hauptwohnsitz begrenzt werden. Die Stadt (der Stadtrat) Rothenburg ob der Tauber hat dazu das Einvernehmen zu erteilen.",
+          "Der Parkdruck für Bewohnerparkplätze ist sehr hoch. Dies zeigt sich zum einen daran, dass sehr häufig Beschwerden eingehen. Bewohner mit Bewohnerausweis finden häufig auf den vorhandenen Bewohnerparkplätzen keinen freien Parkplatz. Setzt man zum anderen die momentan ausgestellten Bewohnerausweise in Relation zu den tatsächlich vorhandenen Bewohnerparkplätzen, dann ergibt sich daraus, dass auf 1,71 Bewohnerausweise ein Bewohnerparkplatz entfällt. Der ADAC empfiehlt hierzu, dass auf einen Bewohnerparkplatz maximal 1,5 Bewohnerausweise ausgestellt werden sollten. Würde man die 150 Bewohnerparkausweise wegen eines Nebenwohnsitzes abziehen, käme man genau auf 1,5 Bewohnerparkausweise pro Bewohnerparkplatz.",
+          "Die momentan ausgestellten Bewohnerparkausweise für Bewohner mit Nebenwohnsitz werden nicht sofort eingezogen. Diese Bewohnerausweise bleiben zunächst gültig. Nach Ablauf der Gültigkeit werden jedoch keine neuen Bewohnerausweise für Bewohner mit Nebenwohnsitz mehr ausgestellt."
+        ],
+        "costs": [
+          "Mindereinnahmen pro Bewohnerausweis von 16 Euro pro Jahr bzw. 25 Euro für 2 Jahre Mehreinnahmen bei Parkgebühren?"
+        ],
+        "decision": [
+          "Es werden ab sofort nur noch Bewohnerparkausweise für Bewohner mit Hauptwohnsitz ausgestellt. Das Einvernehmen hierzu wird erteilt."
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "title": "BayKiBiG; Fortführungsantrag des Kath. Pfarramts St. Johannis auf Erhöhung des Gewichtungsfaktors für die integrative Einrichtung im Kindergarten an der Erlbacher Straße ab 01.01.2021",
+      "reference": "VL-19/2021",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Mit Schreiben vom 24.11.2020 stellt das Kath. Pfarramt St. Johannis, als Träger des Kindergartens St. Johannis, Erlbacher Straße, den Antrag auf Verlängerung des Bewilligungszeitraums bis 31.12.2021. Die Voraussetzungen für die Erfüllung einer integrativen Einrichtung sind in beiden Einrichtungen nach wie vorgegeben.",
+          "In der Vergangenheit wurden diesbezüglich auch Anträge der Arbeiterwohlfahrt für den Kinderhort am Topplerweg gestellt. Derzeit liegt uns keiner vor. Nachdem die integrative Einrichtung auch dort weiter besteht, schlagen wir vor, die Fortführung heute gleich mitzubeschließen.",
+          "Nachdem die formalen Voraussetzungen für die Gewährung weiterhin vorliegen und auch weiterhin ein Bedarf an der Integration behinderter oder von Behinderung bedrohter Kinder gegeben ist, schlägt die Verwaltung vor, den erhöhten Gewichtungsfaktor bis zum 31.12.2021 zu gewähren."
+        ],
+        "costs": [
+          "Im Abrechnungszeitraum 2020/2021 werden es geschätzt 12 Kinder aus Rothenburg mit dem erhöhten Faktor sein. Voraussichtliche Kosten ca. 20.000 €."
+        ],
+        "decision": [
+          "Der Stadtrat beschließt, der Arbeiterwohlfahrt, Bezirksverband Ober- und Mittelfranken e.V., Nürnberg, sowie der Kath. Kirchengemeinde St. Johannis zur Betreuung behinderter oder von Behinderung bedrohter Kinder mit Wohnsitz in Rothenburg o.d.T. in den integrativen Einrichtungen im Kinderhort in Rothenburg o.d.T., Topplerweg 15a, bzw. im Kindergarten an der Erlbacher Straße, zur Deckung des erhöhten Personalaufwandes gem. der Empfehlung des Bayer. Sozialministeriums und der Kommunalen Spitzenverbände den Gewichtungsfaktor 4,5 + X weiterhin bis zum 31.12.2021 zu gewähren."
+        ]
+      }
+    },
+    {
+      "number": "6",
+      "title": "Festlegung des Standortes für den Waldkindergarten",
+      "reference": "VL-20/2021",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Das Thema Waldkindergarten beschäftigt die Verwaltung schon seit längerer Zeit. Im Rahmen unserer Elternbefragung Anfang letzten Jahres wurde daher u.a. abgefragt, ob Interesse an einem Waldkindergarten besteht. Die Auswertung der Befragung ergab, dass sich 36 Eltern die Betreuung in einem Waldkindergarten vorstellen könnten.",
+          "Die Betreuung in einem Waldkindergarten findet ausschließlich im Freien statt. Nur bei extremen Wetterlagen muss eine Betreuung auch außerhalb des Waldes sichergestellt sein. Vorgesehen sind hier Räume des Jugendzentrums oder im Spitalhof 2 (Hegereiterhaus). Eine Schutzhütte (oder Bauwagen) als Rückzugsort und Materiallager sollte vorhanden sein.",
+          "In der Regel besteht ein Waldkindergarten aus einer Gruppe mit max. 20 Kindern im Alter von 2,5 Jahren bis zum Schuleintritt. Die Betreuungszeiten liegen meist zwischen 7.30 und 14 Uhr.",
+          "Am 09.07. und 27.07.2020 wurde bei den bereits in Rothenburg etablierten Trägern angefragt, ob für sie eine Übernahme der Betriebsträgerschaft in Frage kommt. Seitens der beiden kirchlichen Träger erfolgte keine Rückmeldung. Die AWO, die bereits an verschiedenen Standorten (z.B. Volkach) derartige Einrichtung betreibt, hat Interesse an der Übernahme der Betriebsträgerschaft signalisiert.",
+          "Anhand verschiedener Kriterien wurden 3 Standorte in die engere Auswahl einbezogen. Diese wurden auch bereits mit der AWO besichtigt.",
+          "Eine Übersicht sowie Lagepläne sind als Anlage beigefügt. Nach Abwägung aller Kriterien schlägt die Verwaltung als Standort für den Waldkindergarten den Hammerberg oder Beim Sengelhof vor."
+        ],
+        "costs": [
+          "Kosten ca. 100.000 €, diese sind im Haushalt 2021 eingeplant."
+        ],
+        "decision": [
+          "Als Standort für den Waldkindergarten ist die Waldfläche am ?? vorzusehen."
+        ]
+      }
+    },
+    {
+      "number": "7",
+      "title": "Regionaler Planungsverband Westmittelfranken, 27. Änderung des Regionalplans",
+      "reference": "VL-331/2020",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Änderung im Regionalplan der Region Westmittelfranken – Übersicht",
+          "Der Entwurf zur 27. Änderung des Regionalplans liegt in der Zeit vom 28.12.2020 bis einschließlich 05.02.2021 zur Einsichtnahme für jedermann im Landratsamt Ansbach öffentlich aus.",
+          "Die Stadt Rothenburg ob der Tauber wird am Verfahren beteiligt.",
+          "Mit dem vorliegenden Änderungsentwurf ist beabsichtigt, den RP8 in den drei Teilkapiteln 5.2 „Bodenschätze“, 6.2.2 „Windenergie“ sowie 7.2 „Wasserwirtschaft“ punktuell neuen rechtlichen und fachlichen Grundlagen anzupassen.",
+          "Änderungen sind im Text (Ziele und Grundsätze sowie Begründung) durch eine farbliche Markierung (Graueinfärbung) gekennzeichnet. Ausschließlich die benannte Gebietsveränderung und die entsprechend markierten Textstellen sind Gegenstand des Beteiligungsverfahrens zur 27. Änderung.",
+          "Von den Änderungen sind keine Vorranggebiete bei den Bodenschätzen im Gemeindegebiet der Stadt Rothenburg ob der Tauber betroffen.",
+          "Bei der Änderung des Teilkapitels Windenergie ist kein Vorbehaltsgebiet im Gemeindegebiet der Stadt Rothenburg ob der Tauber betroffen.",
+          "Bei der Änderung des Kapitels Wasserwirtschaft sind keine Belange der Stadt Rothenburg ob der Tauber betroffen."
+        ],
+        "costs": [],
+        "decision": [
+          "Der Entwurf der Regionalplanänderung wird zur Kenntnis genommen. Es werden keine Einwendungen erhoben."
+        ]
+      }
+    },
+    {
+      "number": "8",
+      "title": "Staatsstraße 2250: Rothenburg ob der Tauber - Colmberg; Vereinbarung über die Baulast und Unterhaltung eines Geh- und Radweges im Zuge der St 2250 von Abschnitt 90 Station 0,670 bis Abschnitt 110 Station 0,243",
+      "reference": "VL-6/2021",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Tiefbau Technik",
+        "background": [
+          "In Ergänzung zur Vereinbarung vom 22.12.2017/05.01.2018 über die gemeinschaftliche Erneuerung der Fahrbahn, den Bau einer Radwegeverbindung, den Bau eines neuen Kreisverkehrs und den künftigen Unterhalt im Zuge der Staatsstraße 2250 ist die Baulast und Unterhaltung des Geh- und Radweges zu vereinbaren."
+        ],
+        "costs": [
+          "Kosten für betriebliche Unterhaltung (laufende Reinigungs- und Pflegearbeiten, Winterdienst)."
+        ],
+        "decision": [
+          "Der beiliegenden Vereinbarung zwischen dem Freistaat Bayern und der Stadt Rothenburg ob der Tauber über die Baulast und Unterhaltung eines Geh- und Radweges im Zuge der St 2250 wird zugestimmt."
+        ]
+      }
+    },
+    {
+      "number": "9",
+      "title": "Änderung der Erschließungsbeitragssatzung aufgrund der Straßenbaumaßnahme \"Am Luftsprung\"",
+      "reference": "VL-15/2021",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Tiefbau Technik",
+        "background": [
+          "Durch die Neufassung des Art. 5a Abs.7 Satz 2 Kommunalabgabengesetz (KAG) darf kein Erschließungsbeitrag mehr erhoben werden, wenn seit dem Beginn der erstmaligen technischen Herstellung (nach Baubeginn) einer Erschließungsanlage mindestens 25 Jahre vergangen sind. Erschließungsstraßen welche bereits angefangen aber noch nicht fertiggestellt sind, können nach dem 01.04.2021 nicht mehr abgerechnet werden.",
+          "Aus diesem Grunde wurde die Straße „Am Luftsprung“ im Jahre 2020 fertiggestellt. Der Grundbau, die Entwässerung und die Beleuchtung wurden bereits in den 90er Jahren gebaut.",
+          "Der Gesetzgeber hat zur Abmilderung des Übergangs in Art. 13 Abs. 6 Satz 2 KAG den Städten die Möglichkeit gegeben, in den Erschließungsbeitragssatzungen zu bestimmen, dass für die sog. Altanlagen Erschließungsbeiträge bis zum vollständigen Erlass des zu erhebenden oder bereits erhobenen Beitrages vorgesehen werden, wenn die Beitragspflichten im Zeitraum vom 01.01.2018 bis 31.03.2021 entstehen.",
+          "Eine entsprechende Regelung kann für die Straße „Am Luftsprung“ angewendet werden. Auf Nachfrage einiger Anlieger wurde diese Thematik bereits angesprochen.",
+          "Hierbei könnte ein Erlass von einem Drittel der Erschließungsbeiträge erfolgen, wenn es die Haushaltslage zulässt."
+        ],
+        "costs": [
+          "Mindereinnahmen ca. 63.000,-- EUR"
+        ],
+        "decision": [
+          "– Der Stadtrat beschließt die Änderung der Satzung zur Erhebung eines Erschließungsbeitrages entsprechend der beigefügten Anlage.",
+          "– Die Abrechnung der Erschließungsmaßnahme „Am Luftsprung“ erfolgt mit dem Erlass in Höhe von einem Drittel des zu zahlenden Erschließungsbeitrages."
+        ]
+      }
+    },
+    {
+      "number": "10",
+      "title": "Beitritt zum Verein \"Fonds für Klimaschutz und nachhaltige Entwicklung der Europäischen Metropolregion Nürnberg e. V.\"",
+      "reference": "VL-16/2021",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "OB/RD Vorzimmer OB und RD",
+        "background": [
+          "In Hinblick auf den Klimaschutz und die Verpflichtung, dass Deutschland bis 2050 klimaneutral werden soll, wird die Gründung eines Vereins „Fonds für Klimaschutz und nachhaltige Entwicklung der Europäischen Metropolregion Nürnberg e. V.“ angestrebt. Die Europäische Metropolregion Nürnberg ruft zur Unterstützung dieses Projektes und zum gemeinsamen Handeln auf.",
+          "Nähere Informationen und eine Entwurfssatzung können im Anhang entnommen werden."
+        ],
+        "costs": [
+          "900,00 € jährlich"
+        ],
+        "decision": [
+          "Der Stadtrat stimmt dem Beitritt zum Verein „Fonds für Klimaschutz und nachhaltige Entwicklung der Europäischen Metropolregion Nürnberg e. V.“ mit einem jährlichen Mitgliedsbeitrag von 900,00 € zu."
+        ]
+      }
+    },
+    {
+      "number": "11",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "12",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

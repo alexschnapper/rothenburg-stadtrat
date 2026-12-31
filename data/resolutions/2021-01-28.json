@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "text": [
+        "Die Sitzungsniederschrift des öffentlichen Teils vom 17.12.20 wird genehmigt."
+      ],
+      "result": [
+        "Einstimmig"
+      ]
+    }
+  ],
+  "6": [
+    {
+      "text": [
+        "Als Standort für den Waldkindergarten ist die Waldfläche „Beim Sengelhof“ vorzusehen."
+      ],
+      "result": [
+        "11 Ja-Stimmen, 3 Gegenstimmen"
+      ]
+    }
+  ],
+  "10": [
+    {
+      "text": [
+        "Der Stadtrat stimmt dem Beitritt zum Verein „Fonds für Klimaschutz und nachhaltige Entwicklung der Europäischen Metropolregion Nürnberg e. V.“ mit einem jährlichen Mitgliedsbeitrag von 900,00 € zu."
+      ],
+      "result": [
+        "Einstimmig"
+      ]
+    }
+  ]
+}

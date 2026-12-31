@@ -1,0 +1,342 @@
+{
+  "meeting": {
+    "committee": "council",
+    "date": "2021-03-25",
+    "time": "19:00",
+    "location": "Reichsstadthalle, Großer Saal"
+  },
+  "exportedAt": "2021-03-18",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 28.01.2021",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 11.02.2021",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "3",
+      "title": "Haushaltsverabschiedung 2021",
+      "reference": "VL-52/2021",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Die Haushaltsplanentwürfe samt Anlagen der Stadt Rothenburg ob der Tauber, der Hospitalstiftung z.Hl. Geist und der weiteren von der Stadt verwalteten rechtsfähigen Stiftungen für das Jahr 2021 wurden in den Sitzungen am 18.01.2021 und 11.02.2021 vom Stadtrat beraten. Änderungen, die sich im Rahmen der Beratungen ergeben haben bzw. beschlossen wurden, sind in den nunmehr zu beschließenden endgültigen Haushaltsplan nebst Anlagen eingearbeitet.",
+          "Nachfolgend die Haushaltssatzungen der Stadt Rothenburg ob der Tauber, der Hospitalstiftung z.Hl. Geist und der weiteren rechtsfähigen Stiftungen für das Haushaltsjahr 2021:",
+          "1. Haushaltssatzung der Stadt Rothenburg ob der Tauber",
+          "Der Stadtrat erlässt folgende Haushaltssatzung der Stadt Rothenburg ob der Tauber unter Zustimmung zu den Haushaltsvollzugsvorschriften für das Haushaltsjahr 2021:",
+          "Haushaltssatzung der Stadt Rothenburg ob der Tauber (Landkreis Ansbach) für das Haushaltsjahr 2021",
+          "Auf Grund der Art. 63 ff. der Gemeindeordnung für den Freistaat Bayern (GO) erlässt die Stadt Rothenburg ob der Tauber folgende Haushaltssatzung:",
+          "§ 1",
+          "Der als Anlage beigefügte Haushaltsplan für das Haushaltsjahr 2021 wird hiermit festgesetzt; er schließt",
+          "im Verwaltungshaushalt in den Einnahmen und Ausgaben mit 37.792.948 EUR",
+          "und im Vermögenshaushalt in den Einnahmen und Ausgaben mit 8.990.678 EUR",
+          "ab.",
+          "§ 2",
+          "Der Gesamtbetrag der Kreditaufnahme für Investitionen und Investitionsförderungsmaßnahmen wird auf 4.981.535 EUR festgesetzt.",
+          "§ 3",
+          "Verpflichtungsermächtigungen im Vermögenshaushalt werden keine festgesetzt.",
+          "§ 4",
+          "Die Steuersätze (Hebesätze) für nachstehende Gemeindesteuern werden wie folgt festgesetzt:",
+          "1. Grundsteuern",
+          "a) für die land- und forstwirtschaftlichen Betriebe (A) 340 v.H.",
+          "b) für die übrigen Grundstücke (B) 350 v.H.",
+          "2. Gewerbesteuer 380 v.H.",
+          "§ 5",
+          "Der Höchstbetrag der Kassenkredite zur rechtzeitigen Leistung von Ausgaben nach dem Haushaltsplan wird auf 1.000.000 EUR festgesetzt.",
+          "§ 6",
+          "Diese Haushaltssatzung tritt am 01. Januar 2021 in Kraft.",
+          "Rothenburg ob der Tauber,",
+          "Stadt Rothenburg ob der Tauber",
+          "Dr. Naser",
+          "Oberbürgermeister",
+          "2. Finanzplan der Stadt Rothenburg ob der Tauber (Art. 70 GO, § 24 KommHV)",
+          "Der Finanzplan der Stadt Rothenburg ob der Tauber und der diesem zu Grunde liegende Investitionsplan für die Jahre 2020 bis 2024 werden mit folgenden Abschlusssummen genehmigt:",
+          "2020 11.705.994 EUR",
+          "2021 8.990.678 EUR",
+          "2022 11.478.235 EUR",
+          "2023 8.290.536 EUR",
+          "2024 6.650.243 EUR.",
+          "3. Haushaltssatzung der Hospitalstiftung z.Hl. Geist Rothenburg ob der Tauber und der weiteren von der Stadt verwalteten rechtsfähigen Stiftungen:",
+          "Haushaltssatzung für die von der Stadt Rothenburg ob der Tauber verwalteten rechtsfähigen Stiftungen für das Haushaltsjahr 2021",
+          "Auf Grund des Art. 20 Abs. 3 des Bayer. Stiftungsgesetzes (BayStG) in Verbindung mit Art. 63 ff. der Bayer. Gemeindeordnung (GO) erlässt die Stadt Rothenburg ob der Tauber folgende Haushaltssatzung:",
+          "§ 1",
+          "Die als Anlage beigefügten Haushaltspläne für das Haushaltsjahr 2021 werden hiermit festgesetzt; sie schließen",
+          "in den Einnahmen und Ausgaben",
+          "im Verwaltungshaushalt für die Hospitalstiftung zum Hl. Geist 830.497 EUR Allgemeine Unterrichtsstiftung 300 EUR Allgemeine Wohlfahrtsstiftung 350 EUR Dorndorff- und von Winterbachstiftung 3.400 EUR",
+          "und im Vermögenshaushalt für die Hospitalstiftung zum Hl. Geist 1.337.140 EUR Allgemeine Unterrichtsstiftung 80 EUR Allgemeine Wohlfahrtsstiftung 90 EUR Dorndorff- und von Winterbachstiftung 95.450 EUR.",
+          "§ 2",
+          "Kreditaufnahmen für Investitionen und Investitionsförderungsmaßnahmen werden nicht festgesetzt.",
+          "§ 3",
+          "Verpflichtungsermächtigungen im Vermögenshaushalt der Stiftungen werden nicht festgesetzt.",
+          "§ 4",
+          "Der Höchstbetrag der Kassenkredite zur rechtzeigen Leistung von Ausgaben nach dem Haushaltsplan der Hospitalstiftung zum Hl. Geist wird auf 75.000 EUR festgesetzt.",
+          "§ 5",
+          "Für den Vollzug der Haushaltspläne der Stiftungen gelten die Geschäftsordnung des Stadtrates und die Vollzugsvorschriften zum Haushalt der Stadt Rothenburg ob der Tauber sinngemäß.",
+          "§ 6",
+          "Diese Haushaltssatzung tritt am 01. Januar 2021 in Kraft.",
+          "Rothenburg ob der Tauber,",
+          "Stadt Rothenburg ob der Tauber",
+          "Dr. Naser",
+          "Oberbürgermeister",
+          "4. Finanzplan der Hospitalstiftung zum Hl. Geist Rothenburg ob der Tauber (Art. 70 GO, § 24 KommHV)",
+          "Der Finanzplan der Hospitalstiftung und der diesem zu Grunde liegende Investitionsplan für die Jahre 2020 bis 2024 werden mit folgenden Abschlusssummen genehmigt:",
+          "2020 993.312 EUR",
+          "2021 1.337.140 EUR",
+          "2022 155.000 EUR",
+          "2023 275.000 EUR",
+          "2024 166.674 EUR."
+        ],
+        "costs": [
+          "Entfällt."
+        ],
+        "decision": [
+          "Zu 1: Der Stadtrat stimmt der Haushaltssatzung, dem Haushaltsplan und den Haushaltsvollzugsvorschriften der Stadt Rothenburg ob der Tauber für das Haushaltsjahr 2021 zu.",
+          "Zu 2: Der Stadtrat stimmt dem Finanz- und Investitionsplan der Stadt Rothenburg ob der Tauber für die Finanzplanungsjahre 2020 bis 2024 zu.",
+          "Zu 3: Der Stadtrat stimmt der Haushaltssatzung und den Haushaltsplänen für die Hospitalstiftung zum Hl. Geist Rothenburg ob der Tauber und der übrigen von der Stadt Rothenburg ob der Tauber verwalteten rechtsfähigen Stiftungen für das Haushaltsjahr 2021 zu.",
+          "Zu 4: Der Stadtrat stimmt dem Finanz- und Investitionsplan der Hospitalstiftung zum Hl. Geist Rothenburg ob der Tauber für die Finanzplanungsjahre 2020 bis 2024 zu."
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Neufassung der Archivgebührensatzung der Stadt Rothenburg ob der Tauber",
+      "reference": "VL-56/2021",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Rothenburg Tourismus Service",
+        "background": [
+          "Die Archivgebührensatzung wurde zuletzt am 01.01.2015 geändert. Inzwischen haben sich nicht nur in der Nutzung des Stadtarchivs Änderungen ergeben, auch die Höhe der Gebühren ist nicht mehr zeitgemäß. Mit Blick auf die Gebührenordnungen anderer Archive, aber auch auf die Realität der Arbeit im Stadtarchiv mit nur einer Vollzeitstelle, ist eine Anpassung zu empfehlen.",
+          "Auf Grundlage der Gebührensatzungen der Stadtarchive Dinkelsbühl, Nürnberg und Würzburg sowie der bayerischen Staatsarchive wurden die Gebührensätze überarbeitet. In den meisten Fällen wurde eine Erhöhung vorgenommen, die für die nächsten Jahre ausreichend ist.",
+          "Neu ist eine Ermäßigung des Reproduktionsentgelts für bestimmte Personengruppen (§ 3.1)."
+        ],
+        "costs": [
+          "Erwartete Mehreinnahmen, Höhe abhängig vom Nutzungsaufkommen."
+        ],
+        "decision": [
+          "Der Stadtrat beschließt die beigefügte Archivgebührensatzung der Stadt Rothenburg ob der Tauber."
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "title": "Bebauungsplan Nr. XXXIV \"Dienstleistungszentrum Ansbacher Straße\", sowie 13. Tektur des Flächennutzungsplanes - Rücknahme des Aufstellungsbeschlusses",
+      "reference": "VL-325/2020",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Technik",
+        "background": [
+          "Auf Wunsch eines Vorhabenträgers hat die Stadt Rothenburg ob der Tauber ein Bauleitplanverfahren zur Ausweisung von Flächen für ein Dienstleistungszentrum an der Ansbacher Straße im Bereich der Erdgastankstelle eingeleitet. Angedacht war, zwei mehrstöckige Gebäude für sogenannte freie Berufe, in diesem Fall Flächen für Arztpraxen und Büronutzung, zu errichten.",
+          "Dazu hat der Stadtrat in seiner Sitzung am 23.05.2019 die Aufstellung des Bebauungsplans XXXIV „Dienstleistungszentrum Ansbacher Straße“ und die 13. Tektur des Flächennutzungsplanes beschlossen (siehe VL-116/2019). Die Planentwürfe wurden gebilligt und der Auslegungsbeschluss gefasst. In der Folge wurde die frühzeitige Beteiligung der Öffentlichkeit gemäß § 3 Abs. 1 BauGB als öffentliche Auslegung durchgeführt, parallel dazu erfolgte die frühzeitige Beteiligung der betroffenen Behörden und sonstigen Träger öffentlicher Belange, sowie der Nachbargemeinden gemäß § 4 Abs. 1 BauGB und § 2 Abs. 2 BauGB.",
+          "Mit dem Vorhabenträger konnte bislang kein städtebaulicher Vertrag zur Umsetzung des Bebauungsplans geschlossen werden. Auch der Grunderwerb wurde nicht durchgeführt. Mehrere diesbezügliche Anfragen der Verwaltung blieben unbeantwortet. Zudem ist bekannt, dass der Vorhabenträger mittlerweile andere Räumlichkeiten zur Ausübung seines Gewerbes gefunden hat. Deswegen wird vorgeschlagen, die Aufstellungsbeschlüsse jetzt förmlich aufzuheben."
+        ],
+        "costs": [
+          "Die Übernahme bisher angefallener Kosten ist im Planungskostenerstattungsvertrag geregelt."
+        ],
+        "decision": [
+          "Die Aufstellungsbeschlüsse zur Aufstellung des Bebauungsplans XXXIV „Dienstleistungszentrum Ansbacher Straße“ und zur 13. Tektur des Flächennutzungsplans vom 23.05.2019 (VL-116/2019) werden aufgehoben."
+        ]
+      }
+    },
+    {
+      "number": "6",
+      "title": "Bebauungsplan Nr. XXXVI a \"Wolffstraße – Bauabschnitt 1 – Altersgerechtes Wohnen\" und 16. Tektur des Flächennutzungsplans Billigungs- und Auslegungsbeschluss für die frühzeitige Beteiligung der Öffentlichkeit, der Behörden und sonstigen Träger öffentlicher Belange, sowie der Nachbargemeinden",
+      "reference": "VL-70/2021",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Wie bereits bekannt, beabsichtigt der Antragssteller „SI Serviceresidenzen GmbH“ auf einer Fläche in östlicher Verlängerung der Wolffstraße verschiedene Formen altersgerechten Wohnens anzubieten. Dazu muss ein vorhabenbezogener Bebauungsplan aufgestellt und der Flächennutzungsplan geändert werden.",
+          "Ein entsprechender Aufstellungsbeschluss wurde am 25.05.2020 (VL-89/2020) unter Verweis auf einen Lageplan zur ungefähren Gebietsabgrenzung im damals zuständigen Bauausschuss gefasst. Jedoch haben sich zwischenzeitlich wesentliche Eckpunkte der planungsrechtlichen Festsetzungen geändert. Deswegen empfiehlt die Verwaltung, diesen Aufstellungsbeschluss aufzuheben und neu zu fassen. Da mittlerweile auch die ersten Entwürfe erarbeitet sind, kann auch gleich der Billigungs- und Auslegungsbeschluss gefasst werden. Zur Klarstellung erfolgt im Folgenden noch einmal die Beschreibung des Vorhabens:",
+          "Der Antragsteller beabsichtigt auf einer Teilfläche des Grundstücks Flur-Nr. 2608 der Gemarkung Rothenburg ob der Tauber mehrere Gebäude und Räumlichkeiten für altersgerechtes Wohnen zu errichten. Im Einzelnen soll das Objekt aus betreutem Wohnen, einer Tagespflege und zwei Demenz-Wohngemeinschaften bestehen. Zusätzlich sind im Gebäude noch eine Küche, Speise- und Aufenthaltsräume, Büroräume und Nebenräume untergebracht.",
+          "Da sich die dargestellte Fläche aktuell im baurechtlichen Außenbereich nach § 35 BauGB befindet, ist die Überplanung mittels eines Bebauungsplanes erforderlich. Der Bebauungsplan ist im regulären Verfahren nach § 1 ff. BauGB aufzustellen und erhält die Bezeichnung Bebauungsplan Nr. XXXVI a „Wolffstraße – Bauabschnitt 1 – Altersgerechtes Wohnen“. Vorgesehen ist ein vorhabenbezogener Bebauungsplan gemäß § 12 BauGB, dem ein Durchführungsvertrag und ein Vorhaben- und Erschließungsplan zugrunde gelegt wird. Als zulässige Art der baulichen Nutzung soll ein Allgemeines Wohngebiet nach § 4 BauNVO und den näheren Festlegungen im Durchführungsvertrag ausgewiesen werden. Diese Planung ist aus dem gültigen Flächennutzungsplan entwickelt, der in dem Bereich bereits Wohnbauflächen ausweist.",
+          "Der Geltungsbereich erstreckt sich auf eine Teilfläche der Flur-Nr. 2608 der Gemarkung Rothenburg ob der Tauber und befindet sich in der Verlängerung der Wolffstraße, bzw. westlich der Bebauung Wolffstraße und Lauterbachstraße, sowie nördlich der Bahnstrecke Strecke 5251 Steinach – Dombühl.",
+          "Die vorliegenden Unterlagen müssen vom Stadtrat gebilligt und zur Auslegung für die Dauer eines Monats beschlossen werden. Es werden folgende Unterlagen ausgelegt:",
+          "– Planentwurf vorhabenbezogener Bebauungsplan Nr. XXXVI a „Wolffstraße – Bauabschnitt 1 – Altersgerechtes Wohnen“ (Planfassung: 25.03.2021)",
+          "– Begründung mit Umweltbericht zum vorhabenbezogenen Bebauungsplan Nr. XXXVI a „Wolffstraße – Bauabschnitt 1 – Altersgerechtes Wohnen“ (Planfassung: 25.03.2021)",
+          "– Spezielle artenschutzrechtliche Prüfung (saP) vom 30.06.2020",
+          "– Bodengutachten vom 29.09.2020",
+          "– Grundriss- und Schnittzeichnungen (Stand: 28.10.2020)",
+          "– Nachrichtlich: Rahmenplan zum Bebauungsplan Wolffstraße (Planfassung: 25.03.2021)"
+        ],
+        "costs": [],
+        "decision": [
+          "1. Die Aufstellungsbeschlüsse zur Aufstellung des Bebauungsplans Nr. XXXVI „Altersgerechtes Wohnen – Wolffstraße“ und zur 16. Tektur des Flächennutzungsplans vom 25.05.2020 (VL-89/2020) werden aufgehoben.",
+          "2. Der Stadtrat beschließt die Aufstellung des vorhabenbezogenen Bebauungsplans Nr. XXXVI a „Wolffstraße – Bauabschnitt 1 – Altersgerechtes Wohnen“ gemäß der Sachverhaltsdarstellung und den beiliegenden Unterlagen. Der Aufstellungsbeschluss ist gemäß § 2 Abs. 1 BauGB öffentlich bekannt zu machen.",
+          "3. Die vorliegenden Entwürfe samt Begründung zum vorhabenbezogenen Bebauungsplan Nr. XXXVI a „Wolffstraße – Bauabschnitt 1 – Altersgerechtes Wohnen“ (Planfassung vom 25.03.2021) werden gebilligt.",
+          "Die frühzeitige Beteiligung der Öffentlichkeit nach § 3 Abs. 1 BauGB und der Behörden und sonstigen Träger öffentlicher Belange, sowie der Nachbargemeinden nach § 4 Abs. 1 und § 2 Abs. 2 BauGB ist auf dieser Grundlage durchzuführen."
+        ]
+      }
+    },
+    {
+      "number": "7",
+      "title": "Förderung einer hauptamtlichen Geschäftsführerstelle bei der Rothenburger Projektschmiede e.V.",
+      "reference": "VL-54/2021",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Bisher wurde die Rothenburger Projektschmiede e.V. auf ehrenamtlicher Basis geführt. Zum Jahresende scheiden die beiden bisherigen Geschäftsführer aus. Um ein Weiterbestehen der Projektschmiede zu gewährleisten ist angedacht, die Arbeit der Geschäftsführung und der sozialpädagogischen Betreuung in die Hände eines hauptamtlichen Mitarbeiters zu legen. Die Kosten hierfür betragen jährlich ca. 60.000 € und können vom Verein alleine nicht geleistet werden. Beantragt wird daher, dass die Kosten vom Landkreis Ansbach und der Stadt gefördert werden. Auf die weiteren Ausführungen in den Antragsschreiben wird verwiesen.",
+          "Der Landkreis Ansbach hat der beantragten Förderung bereits eine Absage erteilt. Unter Bezugnahme auf den Beschluss des Stadtrates zur letztmaligen Förderung einer Personalstelle beim Stadtmarketingverein in diesem Jahr, wird vorgeschlagen, den Antrag ebenfalls abzulehnen."
+        ],
+        "costs": [
+          "Gem. Beschluss des Stadtrates unterstützt die Stadt den Verein ab 2021 mit einem Zuschuss von 7.500 € (bisher 5.000 €) für den Bereich der Abfallvermeidung."
+        ],
+        "decision": [
+          "Der Antrag der Rothenburger Projektschmiede e.V. auf Förderung einer hauptamtlichen Geschäftsführerstelle wird abgelehnt."
+        ]
+      }
+    },
+    {
+      "number": "8",
+      "title": "LEADER-Förderantrag zur wissenschaftlichen Tagung am 25./26. Juni 2021 „Der Rothenburger Weg des Wiederaufbaus“",
+      "reference": "VL-60/2021",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Rothenburg Tourismus Service",
+        "background": [
+          "Um der Aufnahme Rothenburg ob der Taubers in die bayerische Tentativliste zum Weltkulturerbe möglichst wirksam Nachdruck zu verleihen, ist für den 25. und 26. Juni 2021 eine wissenschaftliche Tagung geplant. Der Rothenburger Weg des Wiederaufbaus soll auf seine Modernitätsimpulse hin befragt werden, die städtebauliche Ausnahmestellung Rothenburgs soll im Dreiklang von Mittelalter, Romantik und Wiederaufbau deutlich herausgestellt werden. Für die Tagung sind gleichermaßen hochkarätige wie einflussreiche Referenten bereits angefragt worden. Zugesagt haben u.a. Prof. Dr. Winfried Nerdinger (Präsident der Bayerischen Akademie für Schöne Künste), Prof. Dr. Adrian von Buttlar (TU Berlin, ehemals Mitglied des Fachbeirats „Weltkulturerbe“ an der Kultusministerkonferenz), Prof. Dr. Michael Mönninger (HbK Braunschweig und Publizist), Prof. Dr. Wolfgang Brönner (ehem. Landesamt für Denkmalpflege Rheinland-Pfalz), Prof. Dr. Konrad Bedal (ehem. Stadtheimatpfleger) sowie fünf weitere Expertinnen und Experten. Staatsminister Bernd Sibler, Mathias Pfeil (Generalkonservator des Bayerischen Amtes für Denkmalpflege) sowie Prof. Dr. Hermann Parzinger (Europa Nostra und Präsident der Stiftung Preußischer Kulturbesitz) sind bereits angefragt, haben aber noch nicht zugesagt.",
+          "Die Tagung soll von renommierten Journalisten (FAZ, SZ) nach Möglichkeit begleitet werden und so ein entsprechendes Presseecho finden. Die Ergebnisse der Tagung sollen zeitnah in einem Tagungsband veröffentlicht werden. Die Kosten für Vorbereitung, Durchführung und Dokumentation der Tagung sind förderfähig durch LEADER. Der Steuerungskreis LAG Region an der Romantischen Straße hat Mitte Februar per Umlaufbeschluss einen positiven Bescheid für den in der Anlage dokumentierten Antrag samt Kostenaufstellung gegeben. Um aussichtsreich in den Genuss der LEADER-Förderung zu kommen, musste der Antrag am 25. Februar 2021 bereits eingereicht werden."
+        ],
+        "costs": [
+          "Förderfähig sind 60 % des Nettobetrags der kalkulierten Gesamtsumme. Von ca. 34.500 € Gesamtkosten brutto beträgt der LEADER-Zuschuss dann ca. 17.250 €.",
+          "Auf der Haushaltstelle 0.3000.6320 sind insgesamt 35.000 € eingestellt, die LEADER-Förderung würde diesen Betrag um 17.250 € reduzieren."
+        ],
+        "decision": [
+          "Das Projekt „Wissenschaftliche Tagung : Der Rothenburger Weg des Wiederaufbaus. Gibt es eine Modernität in der Bewahrung der Vergangenheit?“ wird gemäß der Kostenermittlung vom 22.02.2021 befürwortet. Die Stadt Rothenburg ob der Tauber ist Veranstalter der Tagung und die Dienststelle V wird ermächtigt, die für die Durchführung der Tagung erforderlichen Verträge zu schließen. Die Finanzierung des gesamten Projektes und der laufende Betrieb mit den damit verbundenen Unterhaltskosten werden von der Großen Kreisstadt Rothenburg ob der Tauber für die geltende Zweckbindungsfrist getragen.",
+          "Der Stadtrat beschließt, dem Förderantrag sein Einvernehmen zu erteilen und beschließt, die LEADER Förderung über die LAG Region an der Romantischen Straße e.V. zu veranlassen."
+        ]
+      }
+    },
+    {
+      "number": "9",
+      "title": "Reichsstadthalle, Spitalhof 8 - Analyse Erneuerung/Modernisierung Lüftungsanlage, Erneuerung Sanitäranlage, Erneuerung Küche, Dämmung zum Dachgeschoss",
+      "reference": "MI-5/2021",
+      "proposal": {
+        "kind": "Mitteilungsvorlage",
+        "department": "Hochbau Technik",
+        "background": [
+          "Seitens des Stadtbauamts sollten nachfolgende Maßnahmen in der Reichstadthalle untersucht und zugehörige Grobkosten ermittelt werden.",
+          "Für eine technische Einschätzung der in die Jahre gekommenen Lüftungsanlage wurde ein Ingenieurbüro für technische Gebäudeausrüstung, Büro Herzner und Schröder aus Gunzenhausen beauftragt. Die Analyse des Ingenieurbüros mit zugehöriger Grobkostenschätzung bezieht sich ausschließlich auf die Lüftungsanlage im Hinblick auf Erneuerung oder Modernisierung. Seitens des Stadtbaumts wurden darüber hinaus Grobkosten für eine Sanierung der vorhandenen Toilettenanlagen, den Einbau einer neuen Küche sowie einer Dämmung der Decke zum Dachgeschoss ermittelt.",
+          "Durch einen Prüfbericht des TÜV Süd vom 22.02.2019 hat sich ergeben, dass die vorhandene raumlufttechnische Anlage Mängel aufweist, die schnellstmöglich beseitigt werden müssen. Die Mängel beziehen sich zumeist auf Brandschutzklappen, die sich im weit verzweigten Lüftungs-Kanalnetz befinden. Aufgrund des Alters und der Bauart der Brandschutzklappen (BJ 1975) wurde zudem angenommen, dass die inneren Bauteile asbesthaltige Baustoffe enthalten. Diese Annahme wurde durch eine darauffolgende Untersuchung und Begutachtung durch die LGA, Institut für Umweltgeologie und Altlasten GmbH, Nürnberg, vom 18.04.2019 bestätigt. Aufgrund der bestätigten Asbestbelastung wurden auf Empfehlung der LGA die Filterqualitäten erhöht (Klasse M5).",
+          "Darüber hinaus wurde die Lüftungsanlage auch im Prüfbericht für Brandschutz durch den Prüfsachverständigen bemängelt (Bescheinigung Brandschutz I), da keine Bescheinigung über die Wirksamkeit und Betriebssicherheit gem. Sicherheitsanlagenprüfverordnung vorliegt.",
+          "Durch die bestehenden Mängel, wie asbesthaltige Baustoffe im Zusammenhang mit der mangelhaften Einbausituation, kann die erforderliche Bescheinigung auch nicht erteilt werden. Eine abschließende Bescheinigung des Brandschutzes (Bescheinigung Brandschutz II) durch den Prüfsachverständigen ist somit derzeit nicht möglich und der Brandschutz nicht gewährleistet.",
+          "Es wurden daher nachfolgende Varianten durch das Ingenieurbüro Herzner und Schröder untersucht:",
+          "Variante 1 – Austausch der mangelhaften Brandschutzklappen (BSK)",
+          "Nach vorliegendem TÜV Bericht wurden alle 21 Brandschutzklappen bemängelt. Zwei dieser Brandschutzklappen wurden bereits außer Betrieb genommen. Bei den verbleibenden 19 BSK bemängelt der TÜV einen nicht fachgerechten Einbau sowie eine etwaige Asbestbelastung. Asbesthaltige BSK sind durch eine behördlich zugelassene Fachfirma gemäß GefStoffV zu demontieren und fachgerecht zu entsorgen.",
+          "Die Variante 1 beinhaltet die fachmännische Erneuerung der Brandschutzklappen. Von der Demontage über Neumontage und Abnahme durch einen Sachverständigen.",
+          "Diese Variante ist auch nach vorliegendem Erläuterungsbericht des beauftragten Ingenieurbüros Herzner und Schröder notwendig, um den Brandschutz im Gebäude gemäß vorliegendem Brandschutznachweis sicherzustellen.",
+          "Die Grobkosten für die Variante 1 betragen ca. 250.000 Euro inkl. Umsatzsteuer.",
+          "Variante 2 – Austausch der Brandschutzklappen, Erneuerung der Lüftungszentralen, Sanierung der Toilettenanlagen, Erneuerung der Küche, Dämmung Decke zum Dachgeschoss",
+          "Die gut 45 Jahre alten Lüftungsgeräte sind aus Sicht des Ingenieurbüros Herzner und Schröder aufgrund der jetzigen Mängel, der damaligen Konstruktion sowie vorhandener Undichtigkeiten und Verschleißspuren nicht mehr wirtschaftlich zu betreiben.",
+          "Die Lebenszeit der Lüftungsgeräte sei nach Erläuterungsbericht des Ingenieurbüros nahezu am Ende angelangt. Die Variante 2 würde zusammen mit der erforderlichen Variante 1 einen soliden Sanierungsplan ergeben.",
+          "Zu den nötigen Arbeiten zählen:",
+          "– Ausführung Variante 1 +",
+          "– Erstellen Einbringöffnung für die Lüftungsgeräte",
+          "– Erneuerung der Lüftungsgeräte",
+          "– Erneuerung der Außen- und Fortluft Zu- und Abführungen",
+          "– Erneuerung der elektrischen Anbindung",
+          "– Erneuerung der thermischen Anbindung",
+          "– Erneuerung der Steuerungs- und Regeltechnik",
+          "Die Grobkosten betragen ca. 1,25 Mio. Euro brutto",
+          "Die Grobkosten für die Erneuerung der Toilettenanlage, der Küche, Dämmung Decke zum Dachgeschoss betragen ca. 350.000 Euro brutto.",
+          "Grobe Gesamtkosten Variante 2 betragen ca. 1,6 Mio. Euro inkl. Umsatzsteuer.",
+          "Variante 3 – Komplette Sanierung der Lüftungsanlage, zusätzliche Erneuerung des Leitungsnetzes außerhalb der Lüftungszentralen",
+          "Gem. Erläuterungsbericht Ingenieurbüro Herzner und Schröder sind mit einem veralteten Kanalnetz die für Lüftungsanlagen geltenden hygienischen Bestimmungen nur schwer bis gar nicht einzuhalten.",
+          "Es wird daher empfohlen das Kanalnetz rückzubauen und nach neuestem Stand der Technik wiederaufzubauen. Dies bedeutet eine optimale Auslegung der Querschnitte, um Luftgeschwindigkeiten und Druckverluste gering zu halten.",
+          "Die Grobkosten betragen ca. 1,45 Mio. Euro brutto.",
+          "Die Grobkosten für die Erneuerung der Toilettenanlage, der Küche, Dämmung Decke zum Dachgeschoss betragen ca. 350.000 Euro brutto.",
+          "Grobe Gesamtkosten Variante 3 betragen ca. 1.8 Mio. Euro inkl. Umsatzsteuer."
+        ],
+        "costs": [
+          "Für die Variante 1 wurden seitens des Stadtbauamts unter der HhSt. 0.7621.5000 für das Haushaltsjahr 2021 Mittel in Höhe von 150.000 Euro angefordert."
+        ],
+        "decision": []
+      }
+    },
+    {
+      "number": "10",
+      "title": "Vergaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "10.1",
+      "title": "Verschiedene städtische und hospitälische Gebäude, Rothenburg ob der Tauber - Verlängerung der Rahmenvereinbarungen für Bauunterhaltsarbeiten",
+      "reference": "VL-43/2021",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Technik",
+        "background": [
+          "In der Stadtratssitzung vom 11.04.2019 wurden die Bauunterhaltsarbeiten in verschiedenen städt. und hosp. Gebäuden erstmalig als Rahmenvereinbarungen vergeben.",
+          "Gemäß besonderer Vertragsbedingungen verlängern sich diese Rahmenvereinbarungen jeweils um ein weiteres Jahr, wenn nicht eine Partei fristgerecht erklärt, dass sie den Vertrag nicht fortsetzen will.",
+          "Der Verlängerung um ein weiteres Jahr vom 01.05.2021 bis 30.04.2022 haben die nachfolgenden Unternehmen zu unveränderten Konditionen zugestimmt:",
+          "Bodenbelagsarbeiten: Fa. Wachtler Raumausstattung, Rügländer Str. 5, 91522 Ansbach; Grundlage ist das Angebot vom 15.03.2019. Die Auftragssumme beträgt brutto EUR 50.835,82 (inkl. 2 % Preisnachlass ohne Bedingung)",
+          "Maurerarbeiten: Fa. Seybold Bauunternehmen, Am Igelsbach 2, 91541 Rothenburg ob der Tauber; Grundlage ist das Angebot vom 25.03.2021. Die Auftragssumme beträgt brutto EUR 52.913,89.",
+          "Schreinerarbeiten: Fa. Holzwerkstatt Johannes Göttfert, Schulgasse 1, 91616 Neusitz; Grundlage ist das Angebot vom 25.03.2019. Die Auftragssumme beträgt brutto EUR 58.788,98.",
+          "Elektroinstallationsarbeiten: Fa. Gehringer Elektrotechnik GmbH, Dr.-Bühler-Str. 5, 91541 Rothenburg ob der Tauber; Grundlage ist das Angebot vom 10.03.2020. Die Auftragssumme beträgt EUR 96.811,09.",
+          "Malerarbeiten: Fa. Heinrich Schmid GmbH & Co. KG, Zur Flügelau 8, 74564 Crailsheim; Grundlage ist das Angebot vom 10.03.2020. Die Auftragssumme beträgt brutto EUR 119.088,06.",
+          "Fliesen- und Plattenarbeiten: Fa. Budweiser GmbH, Hardtstr. 18, 91522 Ansbach; Grundlage ist das Angebot vom 09.03.2020. Die Auftragssumme beträgt EUR 82.678,23.",
+          "Die Verlängerung um ein weiteres Jahr vom 01.06.2021 bis 31.05.2022 hat folgendes Unternehmen zugestimmt:",
+          "Heizungsinstallationsarbeiten: Fa. Hieber AG, Talstr. 25, 97990 Weikersheim; Grundlage ist das Angebot vom 08.05.2019. Die Auftragssumme beträgt brutto EUR 134.777,32.",
+          "Sanitärinstallationsarbeiten: Fa. Hieber AG, Talstr. 25, 97990 Weikersheim; Grundlage ist das Angebot vom 08.05.2019. Die Auftragssumme beträgt brutto EUR 180.133,26.",
+          "Die Verwaltung empfiehlt die laufenden Rahmenvereinbarungen nicht zu kündigen, da auf Grund der konjunkturellen Situation derzeit keine günstigeren Baupreise zu erwarten sind.",
+          "Folgende regelmäßig wiederkehrende Bauunterhaltsarbeiten müssen neu ausgeschrieben werden, da die beauftragten Firmen den Rahmenvertrag fristgerecht zum 30.04.2021 gekündigt haben:",
+          "Putz- und Trockenbauarbeiten: Fa. ho-mar GmbH, Kirnberg 43, 91607 Gebsattel.",
+          "Zimmerer- und Holzbauarbeiten: Fa. Lederer Zimmerei GmbH, Kellerfeld 7, 91604 Flachslanden."
+        ],
+        "costs": [
+          "Mittel sind im Haushalt eingeplant"
+        ],
+        "decision": [
+          "Den im Sachverhalt bezeichneten Vertragsverlängerungen um ein weiteres Jahr wird zugestimmt. Die Verwaltung wird beauftragt, die Neuausschreibung durchzuführen und die Ergebnisse in der nächsten Bauausschusssitzung am 19.04.2021 zur Entscheidung vorzulegen."
+        ]
+      }
+    },
+    {
+      "number": "10.2",
+      "title": "Böschungssicherung der Vorbachstraße, Rothenburg ob der Tauber – Erd-, Stahlbeton-, Bohrpfahl- und Straßenbauarbeiten",
+      "reference": "VL-66/2021",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Zentrale Vergabestelle",
+        "background": [
+          "Die Stadt Rothenburg ob der Tauber beabsichtigt die Vergabe von Bauleistungen für die Sicherung der Böschung entlang der Vorbachstraße. Das Gelände fällt direkt nach der Straße ab und weist bereits Schäden auf. Die Auftragserteilung und der Baubeginn sollen noch im März erfolgen.",
+          "1. Verfahren:",
+          "Die Arbeiten wurden im Rahmen einer beschränkten Ausschreibung ohne Teilnahmewettbewerb auf Grundlage der Vergabe- und Vertragsordnung für Bauleistungen (VOB/A) i. V. m. der Bekanntmachung des Bayerischen Staatsministeriums des Innern und für Integration über die Vergabe von Aufträgen im kommunalen Bereich vom 31.07.2018, die zuletzt durch Bekanntmachung vom 08.12.2020 geändert worden ist, ausgeschrieben.",
+          "2. Anzahl der Bieter:",
+          "Von den neun von der Zentralen Vergabestelle über die Vergabeplattform zur Angebotsabgabe aufgeforderten geeigneten Unternehmen beteiligten sich am Eröffnungstermin zwei Bieter.",
+          "3. Beteiligte:",
+          "Die Prüfung und Wertung der eingereichten Angebote erfolgte durch das Stadtbauamt in Zusammenarbeit mit der Zentralen Vergabestelle.",
+          "4. Vergabevorschlag der Zentralen Vergabestelle:",
+          "Die eingereichten Angebote wurden auf Einhaltung der gestellten Anforderungen, insbesondere in rechnerischer, technischer und wirtschaftlicher Hinsicht geprüft. Der Bieter ist präqualifiziert und hat die Eignung zur Auftragsausführung nachgewiesen. Die Zentrale Vergabestelle schlägt nach Prüfung der Zuschlags- und Eignungskriterien vor der Fa. Wolfgang und Jochen Hepp Bauunternehmung GmbH, Ansbacher Str. 19, 91541 Rothenburg ob der Tauber den Auftrag auf Grundlage des Angebots vom 11.03.2021 zu erteilen. Die Auftragssumme beträgt brutto 223.466,68 €."
+        ],
+        "costs": [
+          "Mittel sind im Haushalt 2021 in Höhe von brutto 200.000,00 € bei der Hhst. 0.6900.5142 eingeplant. Die Deckung der überplanmäßigen Mehrausgaben erfolgt durch Ausgabeeinsparung u. a. bei Hhst. 0.6300.5131 im Deckungsring 22. Kostenschätzung: brutto 197.955,01 €; Auftragssumme: brutto 223.466,68 €; Mehrkosten: brutto 25.511,67 €. Die Angebotsendsumme der Fa. Wolfgang und Jochen Hepp Bauunternehmung GmbH, Rothenburg ob der Tauber liegt damit über den Ansätzen der Kostenschätzung. Die Einheitspreise wurden überprüft. Dabei waren keine Auffälligkeiten festzustellen. Die aktuelle Marktsituation führt zu deutlichen Preissteigerungen. Die Einheitspreise im Angebot sind im Bezug zur aktuellen Marktlage jedoch angemessen."
+        ],
+        "decision": [
+          "Der Auftrag für die Erd-, Stahlbeton-, Bohrpfahl- und Straßenbauarbeiten zur Böschungssicherung der Vorbachstraße, Rothenburg ob der wird der Fa. Wolfgang und Jochen Hepp Bauunternehmung GmbH, Ansbacher Str. 19, 91541 Rothenburg ob der Tauber erteilt. Auftragsgrundlage ist das Angebot vom 11.03.2021. Die Auftragssumme beträgt brutto 223.466,68 €."
+        ]
+      }
+    },
+    {
+      "number": "11",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "12",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}
