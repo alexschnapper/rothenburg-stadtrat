@@ -84,7 +84,7 @@ fehlt er noch; die Seite weist dann darauf hin.
 - ältere Haushalte von 2011 bis 2018 mit Plan, Ergebnis und Beschlüssen; das Ergebnis 2018 hat einen Platzhalter, bis Unterlagen vorliegen
 - Kosten je Einwohner im Jahr und am Tag, geplante und tatsächliche Gewerbesteuer
 - Investitionen nach Plan und Ergebnis, für 2020 bis 2025 auch je Vorhaben
-- eigene Seiten für die Jahre 2011 bis 2027 mit Entwurf, Plan und Ergebnis, soweit vorhanden; vor 2019 nur Eckwerte und Beschlüsse
+- eigene Seiten für die Jahre 2011 bis 2027 mit Entwurf, Plan und Ergebnis, soweit vorhanden; vor 2019 nur Eckwerte und Beschlüsse, 2018 auch das Ergebnis nach Aufgabenbereichen
 - dort Aufgabenbereiche, Einrichtungen und größte Investitionen, jeweils mit Verlauf
 - beim Haushalt 2027 Zuschüsse bis 2030 nach Geldgeber und Vorhaben
 - Investitionen 2027 im Vergleich mit der früheren Planung

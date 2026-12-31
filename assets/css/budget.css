@@ -220,6 +220,10 @@
 
 /* Seiten mit Eckwerten: Plan und Ergebnis unter dem Namen */
 
+.budget-table + p {
+  margin-top: var(--space-3);
+}
+
 .history-bars {
   display: block;
   max-width: 420px;

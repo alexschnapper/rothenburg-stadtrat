@@ -262,8 +262,35 @@ function validateFactionMotions(motions, agendas, factions) {
   return errors;
 }
 
+// Einnahmen und Ausgaben beider Teilhaushalte mit je zehn Aufgabenbereichen
+function validateBudgetParts(file, name, entry) {
+  const errors = [];
+  const cents = (value) => Math.round(value * 100);
+
+  for (const part of ["operating", "capital"]) {
+    for (const side of ["income", "expenses"]) {
+      const { total, areas } = entry[part]?.[side] ?? {};
+
+      if (
+        !Number.isFinite(total) ||
+        !Array.isArray(areas) ||
+        areas.length !== 10 ||
+        !areas.every(Number.isFinite)
+      ) {
+        errors.push(`${file}: ${name}: ${part}.${side} ist unvollständig`);
+      } else if (
+        areas.reduce((sum, value) => sum + cents(value), 0) !== cents(total)
+      ) {
+        errors.push(`${file}: ${name}: ${part}.${side}: Summe stimmt nicht`);
+      }
+    }
+  }
+
+  return errors;
+}
+
 // Ältere Haushalte: jede Zahl braucht eine Sitzung als Quelle.
-function validateBudgetHistory({ years, yearEnds }, agendas, budget) {
+function validateBudgetHistory({ years, plans, yearEnds }, agendas, budget) {
   const file = "budget-history.json";
   const errors = [];
   const isAmount = (value) => Number.isFinite(value) && value >= 0;
@@ -276,6 +303,7 @@ function validateBudgetHistory({ years, yearEnds }, agendas, budget) {
       debt,
       reserves,
       figures,
+      areas,
       tradeTaxRate,
       adopted,
       changes
@@ -309,12 +337,45 @@ function validateBudgetHistory({ years, yearEnds }, agendas, budget) {
       errors.push(`${file}: ${year}: Kennzahl ohne Sitzung oder Seite`);
     }
 
+    if (areas) {
+      errors.push(...validateBudgetParts(file, `${year} (areas)`, areas));
+
+      if (!isDate(areas.meeting) || !(areas.page > 0)) {
+        errors.push(`${file}: ${year}: Aufgabenbereiche ohne Sitzung oder Seite`);
+      }
+
+      if (
+        ["operating", "capital"].some(
+          (part) => areas[part]?.expenses?.total !== result?.[part]
+        )
+      ) {
+        errors.push(`${file}: ${year}: Aufgabenbereiche passen nicht zum Ergebnis`);
+      }
+    }
+
     for (const { meeting, item } of [adopted, ...changes, result].filter(Boolean)) {
       if (!agendas[meeting]?.items.some(({ number }) => number === item)) {
         errors.push(`${file}: ${year}: ${meeting}, Punkt ${item} gibt es nicht`);
       }
     }
   });
+
+  for (const plan of plans) {
+    const name = `${plan.year} (${plan.kind})`;
+
+    errors.push(...validateBudgetParts(file, name, plan));
+
+    if (
+      plan.kind !== "plan" ||
+      !["tradeTax", "stateGrants", "districtLevy", "personnel"].every((id) =>
+        isAmount(plan.figures?.[id])
+      ) ||
+      !isDate(plan.source?.meeting) ||
+      !(plan.source.pages?.length > 0)
+    ) {
+      errors.push(`${file}: ${name}: Eckwerte oder Quelle unvollständig`);
+    }
+  }
 
   for (const { year, debt, reserves, residents } of yearEnds) {
     if (
@@ -503,7 +564,6 @@ function validateBudget({
       errors.push(`budget.json: ${message}`);
     }
   };
-  const cents = (value) => Math.round(value * 100);
 
   // Die Seite nennt den Haushalt "Entwurf". Ein beschlossener braucht
   // andere Texte, bevor hier ein weiterer Status erlaubt wird.
@@ -576,26 +636,7 @@ function validateBudget({
       `${name}: Eckwerte sind unvollständig`
     );
 
-    for (const part of ["operating", "capital"]) {
-      for (const side of ["income", "expenses"]) {
-        const { total, areas } = entry[part]?.[side] ?? {};
-        const isComplete =
-          Number.isFinite(total) &&
-          Array.isArray(areas) &&
-          areas.length === 10 &&
-          areas.every(Number.isFinite);
-
-        check(isComplete, `${name}: ${part}.${side} ist unvollständig`);
-
-        if (isComplete) {
-          const sum = areas.reduce((result, value) => result + cents(value), 0);
-          check(
-            sum === cents(total),
-            `${name}: ${part}.${side}: Summe stimmt nicht`
-          );
-        }
-      }
-    }
+    errors.push(...validateBudgetParts("budget.json", name, entry));
   }
 
   for (const name of findDuplicates(

@@ -2,7 +2,7 @@ import { readFileSync } from "node:fs";
 import { expect, test } from "vitest";
 
 const read = (path) => JSON.parse(readFileSync(path, "utf8"));
-const { years } = read("data/budget-history.json");
+const { years, plans } = read("data/budget-history.json");
 const format = (value, digits = 0) =>
   value.toLocaleString("de-DE", {
     minimumFractionDigits: digits,
@@ -68,18 +68,29 @@ test("Ergebnis, Schulden und Rücklage liegen für alle Jahre vor", () => {
   ).toEqual([]);
 });
 
-// Kreisumlage und Schlüsselzuweisung sind nur teilweise belegt und fehlen dann.
+// Schlüsselzuweisung und Kreisumlage sind nur teilweise belegt und fehlen dann.
 test("jede Kennzahl nennt Plan, Sitzung und Seite", () => {
   for (const { year, figures } of years) {
     expect(Object.keys(figures)).toEqual([
       "tradeTax",
       "personnel",
       "stateGrants",
+      "districtLevy",
       "investments"
     ]);
 
-    for (const figure of Object.values(figures).filter(Boolean)) {
-      expect(figure.plan).toBeGreaterThanOrEqual(0);
+    for (const [id, figure] of Object.entries(figures)) {
+      if (!figure) {
+        continue;
+      }
+
+      // Zur Kreisumlage 2018 ist nur das Ergebnis bekannt.
+      if (id === "districtLevy") {
+        expect(figure.result).toBeGreaterThan(0);
+      } else {
+        expect(figure.plan).toBeGreaterThanOrEqual(0);
+      }
+
       expect(figure.meeting > `${year}-01-01`).toBe(true);
       expect(figure.page).toBeGreaterThan(0);
     }
@@ -93,4 +104,13 @@ test("Investitionen sind nie höher als der Vermögenshaushalt", () => {
       expect(figures.investments.result).toBeLessThanOrEqual(result.capital);
     }
   }
+});
+
+test("der Plan 2019 entspricht dem verabschiedeten Haushalt", () => {
+  const [plan] = plans;
+  const text = textOf({ meeting: "2019-03-28", item: "2" });
+
+  expect(plans.map(({ year }) => year)).toEqual([2019]);
+  expect(text).toContain(format(plan.operating.expenses.total));
+  expect(text).toContain(format(plan.capital.expenses.total));
 });

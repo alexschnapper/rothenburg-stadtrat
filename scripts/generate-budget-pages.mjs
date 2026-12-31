@@ -1,5 +1,7 @@
+import { readFileSync } from "node:fs";
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
+import { runInNewContext } from "node:vm";
 import { createCouncilSection } from "./budget-council.mjs";
 import {
   createFooter,
@@ -11,10 +13,17 @@ import {
 /*
  * Erzeugt eine Seite je Haushaltsjahr (haushalt/*.html) und in haushalt.html
  * die Karten der Jahre und die Liste, was noch fehlt. Ab 2019 kommen die
- * Zahlen aus data/budget.json, davor nur Eckwerte aus data/budget-history.json.
+ * Zahlen aus data/budget.json, davor Eckwerte aus data/budget-history.json, 2018
+ * auch das Ergebnis nach Aufgabenbereichen.
  * Die Seiten nicht von Hand ändern.
  */
 const root = new URL("../", import.meta.url);
+// Namen der Aufgabenbereiche stehen nur einmal, im Skript der Seiten.
+const { AREAS, FINANCE_AREA, sortedAreas } = runInNewContext(
+  `${readFileSync(new URL("assets/js/budget-common.js", root), "utf8")}
+  ({ AREAS, FINANCE_AREA, sortedAreas });`,
+  {}
+);
 const YEARS_BLOCK =
   /(<!-- Jahre: erzeugt [^\n]*-->\n)[\s\S]*?(\n *<!-- Ende Jahre -->)/;
 const MISSING_BLOCK =
@@ -33,7 +42,7 @@ const COUNCIL_NOTES = {
   2019: `Der Stadtrat hat den Haushalt am
       ${agendaLink("2019-03-28", "2", "28.03.2019")} verabschiedet. Geplant waren
       37.981.882&nbsp;€ im Verwaltungshaushalt und 10.271.523&nbsp;€ im
-      Vermögenshaushalt.`,
+      Vermögenshaushalt, dazu 4.099.190&nbsp;€ neue Kredite.`,
   2025: `Der Stadtrat hat den Haushalt am
       ${agendaLink("2025-02-27", "2", "27.02.2025")} beschlossen und nach
       Einwänden der Rechtsaufsicht überarbeitet am
@@ -149,7 +158,7 @@ function yearCards(budget, history) {
           kind: older.result ? "result" : "plan",
           total: operating + capital,
           note: `
-          <span class="year-card-note">nur Eckwerte</span>`
+          <span class="year-card-note">${older.areas ? "Eckwerte und Bereiche" : "nur Eckwerte"}</span>`
         };
       }
 
@@ -227,9 +236,24 @@ function missingData(budget, history) {
         )
       ]
     ],
-    ["Kreisumlage", older],
-    ["Plan nach Aufgabenbereichen", detailed.filter((year) => !has(year, "plan"))],
-    ["Aufgabenbereiche, Einrichtungen und Investitionen", older]
+    ["Kreisumlage", older.filter(({ figures }) => !figures?.districtLevy)],
+    [
+      "Plan nach Aufgabenbereichen",
+      [
+        ...older.filter(({ areas }) => areas),
+        ...detailed.filter(
+          (year) =>
+            !has(year, "plan") &&
+            !history.plans?.some((plan) => plan.year === year)
+        )
+      ]
+    ],
+    [
+      "Plan der Einrichtungen und Vorhaben",
+      detailed.filter((year) => !has(year, "plan"))
+    ],
+    ["Aufgabenbereiche", older.filter(({ areas }) => !areas)],
+    ["Einrichtungen und einzelne Vorhaben", older]
   ]
     .map(([label, entries]) => [
       label,
@@ -249,7 +273,7 @@ function missingList(budget, history) {
   return `      <ul class="missing-data" role="list">\n${items.join("\n")}\n      </ul>`;
 }
 
-function sourceItems(budget, year) {
+function sourceItems(budget, history, year) {
   const document = budget.documents.find((entry) => entry.year === year);
   const byYear = (value) =>
     budget.documents.find((entry) => entry.year === value);
@@ -278,6 +302,16 @@ function sourceItems(budget, year) {
   if (budget.entries.some((entry) => entry.year === year && entry.kind === "plan")) {
     items.push(
       `Plan: Vorjahresspalte im Haushalt ${year + 1}, ${pages(byYear(year + 1))}`
+    );
+  } else {
+    items.push(
+      ...(history.plans ?? [])
+        .filter((plan) => plan.year === year)
+        .map(
+          ({ source }) =>
+            `Plan: Vorjahresspalte im ${source.title}, Sitzungspaket vom
+            ${germanDate(source.meeting)}, PDF-Seiten ${source.pages.join(", ")}`
+        )
     );
   }
 
@@ -579,7 +613,7 @@ function historyRow(label, note, plan, result, maximum) {
     ? Math.round(result) - Math.round(plan)
     : null;
   const cells = [
-    ["Plan", formatEuro(plan)],
+    ["Plan", plan === null ? "fehlt noch" : formatEuro(plan)],
     ["Ergebnis", result === null ? "fehlt noch" : formatEuro(result)],
     [
       "Unterschied",
@@ -605,7 +639,12 @@ ${cells
 }
 
 // Die Rollen bleiben so auch in der Smartphone-Ansicht erhalten.
-const historyTable = (labelId, heading, rows) => `      <table
+const historyTable = (
+  labelId,
+  heading,
+  rows,
+  columns = ["Plan", "Ergebnis", "Unterschied"]
+) => `      <table
         class="budget-table budget-changes"
         role="table"
         aria-labelledby="${labelId}"
@@ -613,9 +652,7 @@ const historyTable = (labelId, heading, rows) => `      <table
         <thead role="rowgroup">
           <tr role="row">
             <th scope="col" role="columnheader">${heading}</th>
-            <th scope="col" role="columnheader">Plan</th>
-            <th scope="col" role="columnheader">Ergebnis</th>
-            <th scope="col" role="columnheader">Unterschied</th>
+${columns.map((name) => `            <th scope="col" role="columnheader">${name}</th>`).join("\n")}
           </tr>
         </thead>
         <tbody role="rowgroup">
@@ -631,6 +668,7 @@ const ROUNDED_NOTES = {
 const HISTORY_FIGURES = [
   ["tradeTax", "Gewerbesteuer", "Einnahme"],
   ["stateGrants", "Schlüsselzuweisung vom Freistaat", "Einnahme"],
+  ["districtLevy", "Kreisumlage an den Landkreis", "Ausgabe"],
   ["personnel", "Personal", "Ausgabe"],
   ["investments", "Investitionen", "Ausgabe"]
 ];
@@ -645,6 +683,66 @@ function figureRows(figures) {
     historyRow(label, note, figures[id].plan, figures[id].result, maximum)
   );
 }
+
+// Einnahmen und Ausgaben je Bereich, die Allgemeine Finanzwirtschaft am Ende
+function areaTable(labelId, { income, expenses }) {
+  const order = sortedAreas(expenses.areas);
+  const maximum = expenses.areas[order[0]];
+  const rows = [...order, FINANCE_AREA].map((area) => {
+    const [received, spent] = [income, expenses].map(({ areas }) =>
+      Math.round(areas[area])
+    );
+    const cells = [
+      ["Einnahmen", received],
+      ["Ausgaben", spent],
+      ["Unterschied", spent - received]
+    ];
+    // Die Finanzwirtschaft ist keine Aufgabe und bekommt keinen Balken.
+    const bar = area === FINANCE_AREA
+      ? ""
+      : `<span class="history-bars" aria-hidden="true"><span class="plan-result-bar bar-result" style="width: ${((spent / maximum) * 100).toFixed(1)}%"></span></span>`;
+
+    return `            <tr role="row">
+              <th scope="row" role="rowheader">${AREAS[area][0]}<small>${AREAS[area][1]}</small>${bar}</th>
+${cells
+  .map(([name, value]) => `              <td role="cell" data-label="${name}">${formatEuro(value)}</td>`)
+  .join("\n")}
+            </tr>`;
+  });
+
+  return historyTable(labelId, "Bereich", rows, [
+    "Einnahmen",
+    "Ausgaben",
+    "Unterschied"
+  ]);
+}
+
+const historyAreasSection = ({ operating, capital, meeting, page }) => `
+
+    <section class="budget-card" aria-labelledby="areasTitle">
+      <h2 id="areasTitle">Ergebnis nach Aufgaben</h2>
+      <p>
+        Sortiert nach Ausgaben, die Balken zeigen die Ausgaben. Der Unterschied
+        ist Ausgaben minus Einnahmen. Die Allgemeine
+        Finanzwirtschaft steht am Ende, weil sie keine Aufgabe wie Schulen oder
+        Straßen beschreibt: Hier landen vor allem Steuern, Umlagen und Kredite.
+        Der Plan je Bereich fehlt noch.
+      </p>
+
+      <h3 id="operatingAreasTitle">Laufender Betrieb (Verwaltungshaushalt)</h3>
+${areaTable("operatingAreasTitle", operating)}
+
+      <h3 id="capitalAreasTitle">Vermögenshaushalt</h3>
+      <p>
+        Vor allem Investitionen. Einzelne Einnahmen sind negativ, so stehen sie
+        im Original.
+      </p>
+${areaTable("capitalAreasTitle", capital)}
+      <p>
+        Quelle: Nachtragshaushalt 2020, Sitzungspaket vom ${germanDate(meeting)},
+        PDF-Seite&nbsp;${page}.
+      </p>
+    </section>`;
 
 // "Aus den Sitzungsunterlagen vom 31.01.2019 (PDF-Seiten 22, 23 und 24)."
 function historySources(figures) {
@@ -667,8 +765,17 @@ function historySources(figures) {
 
 // Vor 2019 gibt es nur Eckwerte. Diese Seiten kommen ohne eigenes Skript aus.
 function createHistoryPage(budget, history, year) {
-  const { plan, result, debt, reserves, figures, tradeTaxRate, adopted, changes } =
-    historyEntry(history, year);
+  const {
+    plan,
+    result,
+    debt,
+    reserves,
+    figures,
+    areas,
+    tradeTaxRate,
+    adopted,
+    changes
+  } = historyEntry(history, year);
   const sum = (values) => values && values.operating + values.capital;
   const maximum = Math.max(sum(plan), sum(result) ?? 0);
   const details = [
@@ -720,7 +827,7 @@ ${historyTable("overviewTitle", "Ausgaben", [
     </section>
 
     <section class="budget-card" aria-labelledby="figuresTitle">
-      <h2 id="figuresTitle">Steuern, Personal und Investitionen</h2>
+      <h2 id="figuresTitle">${figures.districtLevy ? "Steuern, Kreisumlage, Personal und Investitionen" : "Steuern, Personal und Investitionen"}</h2>
       <p>
         ${historySources(figures)} Investitionen sind die Summe der Ausgaben für
         Käufe, Bau und Zuschüsse.${
@@ -730,7 +837,7 @@ ${historyTable("overviewTitle", "Ausgaben", [
         }
       </p>
 ${historyTable("figuresTitle", "Angabe", figureRows(figures))}
-    </section>
+    </section>${areas ? historyAreasSection(areas) : ""}
 
     <section class="budget-card" aria-labelledby="debtTitle">
       <h2 id="debtTitle">Kredite, Schulden und Rücklage</h2>
@@ -765,9 +872,9 @@ ${[...decisions.map((item) => `          <li>${item}</li>`), YEAR_NOTES[year]].f
     description:
       `Haushalt ${year} der Stadt Rothenburg ob der Tauber: ` +
       "Plan, Ergebnis, Kredite und Beschlüsse",
-    notice: `<strong>Hier gibt es nur Eckwerte.</strong>
+    notice: `<strong>${areas ? "Hier gibt es Eckwerte und das Ergebnis nach Aufgaben." : "Hier gibt es nur Eckwerte."}</strong>
       Sie stammen aus den Sitzungsunterlagen des Stadtrats. Der Haushaltsplan
-      liegt hier nicht vor, deshalb fehlen Aufgabenbereiche, Einrichtungen und
+      liegt hier nicht vor, deshalb fehlen ${areas ? "" : "Aufgabenbereiche, "}Einrichtungen und
       einzelne Vorhaben.${result ? "" : " Auch das Ergebnis ist noch nicht eingepflegt."}`,
     content,
     scripts: []
@@ -944,7 +1051,7 @@ ${isNewest ? projectChangesSection(year) : ""}${hasPlanAndResult ? planResultSec
       <section class="budget-card" aria-labelledby="methodTitle">
         <h2 id="methodTitle">Quellen</h2>
         <ul class="budget-notes">
-${[sourceItems(budget, year), YEAR_NOTES[year]].filter(Boolean).join("\n")}
+${[sourceItems(budget, history, year), YEAR_NOTES[year]].filter(Boolean).join("\n")}
         </ul>
         <p>
           Dies ist kein offizielles Angebot der Stadt. Begriffe und Hinweise

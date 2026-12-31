@@ -57,10 +57,15 @@ test("Seiten vor 2019 nennen Lücken und die Quelle", () => {
   const page = (year) =>
     createYearPage(budget, history, year).replaceAll("&nbsp;", " ");
 
-  expect(page(2018)).not.toContain("fehlt noch");
+  // Es fehlen nur die Pläne der Kreisumlage und der Aufgabenbereiche.
+  expect(page(2018).match(/fehlt noch/g)).toHaveLength(2);
+  expect(page(2018)).toContain("6.321.236 €");
+  expect(page(2018).match(/Bau- und Wohnungswesen, Verkehr/g)).toHaveLength(2);
+  expect(page(2018)).toContain("−451.000 €");
+  expect(page(2017)).not.toContain("areasTitle");
   expect(page(2018)).toContain("47.996.514 €");
   expect(page(2018)).toContain(
-    "24.10.2019 (PDF-Seiten 211, 212) und vom 24.09.2020 (PDF-Seite 74)"
+    "24.10.2019 (PDF-Seiten 211, 212) und vom 24.09.2020 (PDF-Seiten 74, 91)"
   );
   expect(page(2018)).toContain("9.523.433 €");
   // Es fehlt nur das Ergebnis der Schlüsselzuweisung.
@@ -95,6 +100,8 @@ test("die Liste der Lücken passt sich den Daten an", () => {
     "Schulden und Rücklage am Jahresende: 2016, 2018, 2019, 2021",
     "Kreisumlage: 2016 bis 2018",
     "Plan nach Aufgabenbereichen: 2019",
-    "Aufgabenbereiche, Einrichtungen und Investitionen: 2016 bis 2018"
+    "Plan der Einrichtungen und Vorhaben: 2019",
+    "Aufgabenbereiche: 2016 bis 2018",
+    "Einrichtungen und einzelne Vorhaben: 2016 bis 2018"
   ]);
 });

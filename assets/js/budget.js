@@ -98,7 +98,7 @@ function createFigures(timeline, year, history) {
         createElement(
           "p",
           "budget-range-note",
-          "Die Kreisumlage ist vor 2019 noch nicht eingepflegt. Die Gewerbesteuer ist 2013 im Original gerundet und enthält 2017 einen Tippfehler, hier steht sie auf Tausend Euro."
+          "Die Kreisumlage ist vor 2018 noch nicht eingepflegt. Die Gewerbesteuer ist 2013 im Original gerundet und enthält 2017 einen Tippfehler, hier steht sie auf Tausend Euro."
         )
       ]
     : [block];
@@ -317,12 +317,6 @@ function createTradeTax(pairs, history) {
       actual: tradeTax.result,
       isRounded: tradeTax.rounded
     })),
-    // 2019 liegt nur das Ergebnis vor.
-    ...(history?.results ?? []).map(({ year, figures }) => ({
-      year,
-      planned: null,
-      actual: figures.tradeTax
-    })),
     ...pairs.map(({ plan, result }) => ({
       year: plan.year,
       planned: plan.figures.tradeTax,
@@ -372,10 +366,7 @@ function createTradeTax(pairs, history) {
     )
   );
 
-  return [
-    createKindLegend(["plan", "result", ...(history ? ["missing"] : [])]),
-    block
-  ];
+  return createChartGroup(["plan", "result"], [block]);
 }
 
 function renderComparison(pairs) {
@@ -434,9 +425,8 @@ function renderDocuments({ documents }) {
   );
 }
 
-async function renderBudget(budget, investments) {
+function renderBudget(budget, investments, facilities, history) {
   const timeline = createTimeline(budget);
-  const history = await budgetHistory;
   const recent = history?.yearEnds ?? [];
   const pairs = planResultPairs(budget.entries);
   const firstPair = pairs[0].plan.year;
@@ -474,15 +464,15 @@ async function renderBudget(budget, investments) {
     "budgetTradeTax",
     "Gewerbesteuer nach Plan und Ergebnis",
     firstPair,
-    history && {
-      ...history,
-      results: timeline.filter(({ year }) => year < firstPair)
-    },
+    history,
     (range) => createTradeTax(pairs, range)
   );
   renderInvestmentComparison(
     investments,
-    pairs.map(({ plan }) => plan.year)
+    // Zum Plan 2019 liegen die einzelnen Vorhaben nicht vor.
+    pairs
+      .filter(({ plan }) => projectsOfEntry(investments, plan))
+      .map(({ plan }) => plan.year)
   );
   renderComparison(pairs);
   renderDocuments(budget);
