@@ -46,4 +46,18 @@
   --radius-lg: 18px;
   --radius-xl: 28px;
   --radius-pill: 999px;
+
+  /* Abstände: die Zahl mal 4 px */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+
+  /* Schatten: nur für Flächen, die über anderen liegen */
+  --shadow-popover: 0 12px 32px rgba(70, 52, 31, 0.2);
 }

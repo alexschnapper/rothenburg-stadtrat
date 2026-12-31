@@ -6,8 +6,8 @@
     "color-function-notation": null,
     "color-hex-length": null,
     "declaration-property-value-disallowed-list": [
-      { "/^(color|border.*)$/": ["/#[0-9a-f]{3,8}/i"], "/^background/": ["/^#/"], "font-size": ["/^[0-9.]+rem$/"] },
-      { "message": "Farbe oder Schriftgröße als Variable aus tokens.css angeben, siehe docs/design.md" }
+      { "/^(color|border.*)$/": ["/#[0-9a-f]{3,8}/i"], "/^background/": ["/^#/"], "font-size": ["/^[0-9.]+rem$/"], "/^(margin|padding|scroll-margin|gap|row-gap|column-gap)/": ["/(^|[^0-9.])([4-9]|[1-9][0-9]+)(\\.[0-9]+)?px/", "/[0-9]rem/"], "box-shadow": ["/rgba?\\(/"] },
+      { "message": "Farbe, Schriftgröße, Abstand oder Schatten als Variable aus tokens.css angeben, siehe docs/design.md" }
     ],
     "media-feature-range-notation": null,
     "no-descending-specificity": null,

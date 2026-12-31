@@ -99,7 +99,7 @@ Committee IDs and the patterns that recognize them live in `scripts/committees.m
 
 ### Design
 
-`assets/css/tokens.css` holds the shared colors, font sizes, and radii; every page loads it before the other stylesheets. Use its variables for text, surfaces, and borders. The drawings (room, monitor, map) and charts keep their own values. Rules and exceptions are in `docs/design.md`.
+`assets/css/tokens.css` holds the shared colors, font sizes, radii, spacing steps, and shadows; every page loads it before the other stylesheets. Use its variables for text, surfaces, and borders. The drawings (room, monitor, map) and charts keep their own values. Rules and exceptions are in `docs/design.md`.
 
 ### UI texts
 

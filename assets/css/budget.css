@@ -21,33 +21,33 @@
 }
 
 .budget-notice {
-  padding: 14px 20px;
+  padding: var(--space-3) var(--space-5);
   border-left: 6px solid var(--wood);
 }
 
 .budget-card {
-  margin-top: 24px;
-  padding: 24px 28px;
+  margin-top: var(--space-6);
+  padding: var(--space-6);
 }
 
 .budget-card h2 {
-  margin: 0 0 8px;
+  margin: 0 0 var(--space-2);
   line-height: 1.25;
 }
 
 .budget-card h3 {
-  margin: 28px 0 8px;
+  margin: var(--space-6) 0 var(--space-2);
 }
 
 .budget-card > p {
   max-width: 760px;
-  margin: 0 0 14px;
+  margin: 0 0 var(--space-4);
 }
 
 /* Inhaltsverzeichnis der Jahresseiten */
 
 .budget-contents {
-  padding-bottom: 14px;
+  padding-bottom: var(--space-3);
 }
 
 .budget-contents h2 {
@@ -56,7 +56,7 @@
 
 .budget-contents ul {
   columns: 2 300px;
-  column-gap: 32px;
+  column-gap: var(--space-8);
   margin: 0;
   padding: 0;
   list-style: none;
@@ -68,7 +68,7 @@
 
 .budget-contents a {
   display: block;
-  padding: 10px 0;
+  padding: var(--space-3) 0;
 }
 
 /* Hebt die Regeln für den Detailbereich des Sitzplans auf. */
@@ -90,18 +90,18 @@
 /* Auswahl der Haushaltsjahre */
 
 .budget-years {
-  margin: 20px 0;
+  margin: var(--space-5) 0;
 }
 
 .budget-years h2 {
-  margin: 0 0 8px;
+  margin: 0 0 var(--space-2);
   font-size: var(--text-base);
 }
 
 .budget-years ul {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px;
+  gap: var(--space-2);
   margin: 0;
   padding: 0;
   list-style: none;
@@ -112,7 +112,7 @@
   place-content: center;
   min-width: 64px;
   min-height: 44px;
-  padding: 0 14px;
+  padding: 0 var(--space-4);
   font-weight: 750;
   color: var(--ink);
   background: var(--surface);
@@ -138,7 +138,7 @@
 /* Karten der Haushaltsjahre auf der Startseite */
 
 .budget-overview {
-  margin: 8px 0 0;
+  margin: var(--space-2) 0 0;
 }
 
 .budget-overview h2,
@@ -150,8 +150,8 @@
 .year-cards {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(min(100%, 230px), 1fr));
-  gap: 12px;
-  margin: 14px 0 0;
+  gap: var(--space-3);
+  margin: var(--space-4) 0 0;
   padding: 0;
   list-style: none;
 }
@@ -159,9 +159,9 @@
 .year-card {
   display: grid;
   grid-template-columns: 1fr auto;
-  gap: 2px 12px;
+  gap: 2px var(--space-3);
   align-items: baseline;
-  padding: 16px 20px;
+  padding: var(--space-4) var(--space-5);
   background: var(--surface);
   border: 1px solid var(--line);
   border-radius: var(--radius-lg);
@@ -186,21 +186,21 @@
 .year-card-bar {
   grid-column: 1 / -1;
   height: 10px;
-  margin-top: 6px;
+  margin-top: var(--space-2);
   border-radius: 0 4px 4px 0;
 }
 
 /* Fehlende Angaben: gestrichelt und ohne Link */
 
 .missing-section {
-  margin-top: 24px;
+  margin-top: var(--space-6);
 }
 
 .missing-data {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(min(100%, 230px), 1fr));
-  gap: 8px;
-  margin: 14px 0 0;
+  gap: var(--space-2);
+  margin: var(--space-4) 0 0;
   padding: 0;
   list-style: none;
 }
@@ -208,7 +208,7 @@
 .missing-data li {
   display: grid;
   align-content: start;
-  padding: 10px 14px;
+  padding: var(--space-3) var(--space-4);
   color: var(--text-soft);
   border: 1px dashed var(--control-line);
   border-radius: var(--radius-md);
@@ -223,16 +223,16 @@
 .history-bars {
   display: block;
   max-width: 420px;
-  margin-top: 6px;
+  margin-top: var(--space-2);
 }
 
 /* Tagesordnungspunkte zu einem Vorhaben */
 
 .project-items {
   display: grid;
-  gap: 12px;
+  gap: var(--space-3);
   margin: 0;
-  padding: 8px 0 20px 20px;
+  padding: var(--space-2) 0 var(--space-5) var(--space-5);
 }
 
 .project-items a {
@@ -247,23 +247,23 @@
 }
 
 .area-content > .project-council {
-  margin: 16px 0 0;
+  margin: var(--space-4) 0 0;
 }
 
 .budget-map-link {
-  margin: 16px 0 0;
+  margin: var(--space-4) 0 0;
 }
 
 .budget-pager {
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
-  gap: 0 24px;
-  margin-top: 16px;
+  gap: 0 var(--space-6);
+  margin-top: var(--space-4);
 }
 
 .budget-pager a {
-  padding: 10px 0;
+  padding: var(--space-3) 0;
 }
 
 /* Überblick */
@@ -271,12 +271,12 @@
 .budget-totals {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-  gap: 12px;
-  margin: 16px 0 0;
+  gap: var(--space-3);
+  margin: var(--space-4) 0 0;
 }
 
 .budget-totals > div {
-  padding: 14px 18px;
+  padding: var(--space-3) var(--space-4);
   background: var(--surface-soft);
   border-radius: var(--radius-md);
 }
@@ -316,14 +316,14 @@
 }
 
 .budget-table caption {
-  padding: 8px 0;
+  padding: var(--space-2) 0;
   font-weight: 750;
   text-align: left;
 }
 
 .budget-table th,
 .budget-table td {
-  padding: 8px 10px;
+  padding: var(--space-2) var(--space-3);
   text-align: right;
   vertical-align: top;
   border-bottom: 1px solid var(--line);
@@ -336,8 +336,8 @@
 @media (max-width: 600px) {
   .budget-table th,
   .budget-table td {
-    padding-right: 5px;
-    padding-left: 5px;
+    padding-right: var(--space-1);
+    padding-left: var(--space-1);
   }
 }
 
@@ -358,15 +358,15 @@
 .budget-legend {
   display: flex;
   flex-wrap: wrap;
-  gap: 6px 22px;
-  margin: 0 0 14px;
+  gap: var(--space-2) var(--space-6);
+  margin: 0 0 var(--space-4);
   padding: 0;
   list-style: none;
 }
 
 .budget-legend li {
   display: flex;
-  gap: 8px;
+  gap: var(--space-2);
 }
 
 .budget-swatch {
@@ -428,8 +428,8 @@
 
 .area > summary {
   display: flex;
-  gap: 14px;
-  padding: 14px 0;
+  gap: var(--space-4);
+  padding: var(--space-3) 0;
   cursor: pointer;
   list-style: none;
 }
@@ -477,7 +477,7 @@
   display: flex;
   gap: 2px;
   height: 18px;
-  margin-top: 6px;
+  margin-top: var(--space-2);
 }
 
 .area-bar > span {
@@ -494,7 +494,7 @@
 .grant-bar {
   height: 11px;
   min-width: 3px;
-  margin-top: 6px;
+  margin-top: var(--space-2);
   border-radius: 0 4px 4px 0;
 }
 
@@ -508,11 +508,11 @@
 }
 
 .area-content {
-  padding: 6px 0 20px;
+  padding: var(--space-2) 0 var(--space-5);
 }
 
 .area-static {
-  padding: 14px 0;
+  padding: var(--space-3) 0;
 }
 
 .plan-result-values {
@@ -523,20 +523,20 @@
   display: block;
   min-width: 3px;
   height: 12px;
-  margin-top: 4px;
+  margin-top: var(--space-1);
   border-radius: 0 4px 4px 0;
 }
 
 .ring-detail > .budget-table-wrap + .budget-legend,
 .area-content > .budget-table-wrap + .budget-legend {
-  margin-top: 20px;
+  margin-top: var(--space-5);
 }
 
 /* Bisheriger und neuer Betrag eines Vorhabens untereinander */
 .change-bar {
   height: 12px;
   min-width: 3px;
-  margin-top: 4px;
+  margin-top: var(--space-1);
   border-radius: 0 4px 4px 0;
 }
 
@@ -546,7 +546,7 @@
 
 #budgetInvestmentsRest,
 #budgetOutlookRest {
-  margin: 14px 0 0;
+  margin: var(--space-4) 0 0;
 }
 
 /* Säulendiagramme */
@@ -556,7 +556,7 @@
 
   /* Höchstens zwei nebeneinander, sonst stoßen die Jahreszahlen zusammen. */
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 430px), 1fr));
-  gap: 24px 36px;
+  gap: var(--space-6) var(--space-8);
 }
 
 #budgetDebt .budget-charts:not(:has(.is-long)) {
@@ -590,13 +590,14 @@
   --chart-height: 190px;
 
   position: relative;
+  /* stylelint-disable-next-line declaration-property-value-disallowed-list -- Platz für die Achse */
   margin: 6px 0 6px 38px;
 }
 
 .chart-plot {
   position: relative;
   height: var(--chart-height);
-  margin: 8px 0 24px;
+  margin: var(--space-2) 0 var(--space-6);
 }
 
 .chart-axis {
@@ -756,6 +757,7 @@
 
 .chart-marker {
   position: absolute;
+  /* stylelint-disable-next-line declaration-property-value-disallowed-list -- halbe Breite des Zeichens */
   margin: 0 0 -5.5px -5.5px;
   outline: 2px solid var(--surface);
   pointer-events: none;
@@ -772,12 +774,13 @@
 
 .line-marker {
   flex: none;
+  /* stylelint-disable-next-line declaration-property-value-disallowed-list -- Mitte der Textzeile */
   margin-top: 7px;
 }
 
 .budget-values > summary {
   display: inline-block;
-  padding: 10px 0;
+  padding: var(--space-3) 0;
   cursor: pointer;
   text-decoration: underline;
   text-underline-offset: 0.2em;
@@ -799,7 +802,7 @@
 }
 
 .budget-terms dt {
-  margin-top: 12px;
+  margin-top: var(--space-3);
   font-weight: 750;
 }
 
@@ -814,12 +817,12 @@
 }
 
 .budget-notes li {
-  margin-bottom: 6px;
+  margin-bottom: var(--space-2);
 }
 
 @media (max-width: 600px) {
   .budget-page {
-    width: calc(100% - 36px);
+    width: calc(100% - 2 * var(--space-4));
   }
 
   .budget-page .intro {
@@ -827,7 +830,7 @@
   }
 
   .budget-card {
-    padding: 20px 16px;
+    padding: var(--space-5) var(--space-4);
   }
 
   .budget-page .next-meeting {
@@ -840,7 +843,7 @@
   }
 
   .year-card {
-    padding: 14px;
+    padding: var(--space-3);
   }
 
   /* Die Art steht unter dem Betrag. */
@@ -869,7 +872,7 @@
 
   .budget-changes tbody tr {
     display: grid;
-    padding: 10px 0;
+    padding: var(--space-3) 0;
     border-bottom: 1px solid var(--line);
   }
 
