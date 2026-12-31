@@ -64,6 +64,7 @@ describe("UI-Texte", () => {
       "site.skipLink",
       "site.navigationLabel",
       "site.overviewLink",
+      "site.councilLink",
       "site.seatmapLink",
       "site.sessionsLink",
       "site.budgetLink",

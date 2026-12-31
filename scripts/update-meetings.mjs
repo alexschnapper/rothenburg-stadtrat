@@ -217,6 +217,13 @@ function optionValue(args, optionName) {
   return index === -1 ? null : args[index + 1] ?? null;
 }
 
+// Auch übernommene Termine bekommen das Kürzel, null bei anderen Gremien.
+export const withCommittees = (meetings) =>
+  meetings.map((meeting) => ({
+    ...meeting,
+    committee: committeeOf(meeting.title)
+  }));
+
 async function updateMeetingsFile(args = process.argv.slice(2)) {
   const projectRoot = resolve(
     dirname(fileURLToPath(import.meta.url)),
@@ -235,6 +242,8 @@ async function updateMeetingsFile(args = process.argv.slice(2)) {
   if (!data) {
     return;
   }
+
+  data.meetings = withCommittees(data.meetings);
 
   await mkdir(dirname(outputPath), { recursive: true });
   await writeFile(

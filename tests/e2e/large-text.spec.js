@@ -1,6 +1,6 @@
 import { expect, test } from "@playwright/test";
 
-const PAGES = ["index", "sitzplan", "quiz", "neuigkeiten", "barrierefreiheit"];
+const PAGES = ["index", "stadtrat", "sitzplan", "quiz", "neuigkeiten", "barrierefreiheit"];
 
 test.describe("Doppelte Schriftgröße", () => {
   for (const name of PAGES) {

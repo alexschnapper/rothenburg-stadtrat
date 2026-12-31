@@ -3,6 +3,7 @@ import { expect, test } from "@playwright/test";
 const NOTICE = "Daten werden geladen …";
 const PAGES = [
   ["index.html", "budget.json"],
+  ["stadtrat.html", "meetings.json"],
   ["sitzplan.html", "people.json"],
   ["sitzungen.html", "past-meetings.json"],
   ["haushalt.html", "budget.json"],

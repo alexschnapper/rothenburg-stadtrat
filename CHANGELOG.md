@@ -9,6 +9,7 @@ Die Versionsnummern folgen [Semantic Versioning](https://semver.org/lang/de/).
 
 ### Added
 
+- Seite „Stadtrat“: Stadtspitze, Fraktionen mit allen Mitgliedern und Ausschüsse mit Besetzung, Vertretungen, nächster Sitzung und Beschluss, dazu die Sitzverteilung als Fächer; sie ersetzt den Sitzplan in der Navigation, der weiter unter `sitzplan.html` erreichbar ist
 - Alle Seiten zeigen bei langsamem Netz nach einer halben Sekunde „Daten werden geladen …“; der Sitzplan nennt ohne JavaScript, was fehlt
 - README: zwei Diagramme und eine Liste zeigen, wie aus den Unterlagen der Stadt die Website entsteht; dazu die Zahl der Tests, wofür sie gut sind und was sie nicht abdecken
 - `npm run build:site` stellt die fertige Website auch ohne GitHub zusammen; das Deployment nutzt denselben Befehl
