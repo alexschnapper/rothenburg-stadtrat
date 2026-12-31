@@ -91,6 +91,8 @@ function createYearPicker(
   };
 
   const set = (year) => {
+    const focused = arrows.find((button) => button === document.activeElement);
+
     value = values.includes(year) ? year : values[0];
     current.textContent = value || allLabel;
     choices.forEach((button, index) =>
@@ -99,6 +101,11 @@ function createYearPicker(
     arrows.forEach((button, index) => {
       button.disabled = neighbor(index === 0 ? -1 : 1) === undefined;
     });
+
+    // Ein gesperrter Pfeil verliert den Fokus. Er geht zum gewählten Jahr.
+    if (focused?.disabled) {
+      toggle.focus();
+    }
   };
   const choose = (year) => {
     set(year);

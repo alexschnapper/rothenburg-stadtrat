@@ -509,8 +509,18 @@ function setupArchive(history, calendar, ids, shownId, counts) {
         ? describeArchiveYear(year, inYear, ids)
         : uiText("archive.empty", "Für diese Auswahl sind keine Sitzungen bekannt.");
     element("archiveMonth").textContent = formatMonth(month);
-    element("archivePrevious").disabled = !neighborMonth(-1);
-    element("archiveNext").disabled = !neighborMonth(1);
+
+    const arrows = [element("archivePrevious"), element("archiveNext")];
+    const focused = arrows.find((button) => button === document.activeElement);
+
+    arrows[0].disabled = !neighborMonth(-1);
+    arrows[1].disabled = !neighborMonth(1);
+
+    // Ein gesperrter Pfeil verliert den Fokus. Er geht zum Namen des Monats.
+    if (focused?.disabled) {
+      element("archiveMonth").focus();
+    }
+
     element("archiveCalendar").replaceChildren(
       createCalendarTable(month, inMonth, ids, selectedDate, (date) => {
         // Ein zweiter Klick zeigt wieder den ganzen Monat.
