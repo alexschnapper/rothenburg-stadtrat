@@ -521,7 +521,7 @@
   },
   "2017-12-21": {
     "items": 21,
-    "resolutions": 5
+    "resolutions": 6
   },
   "2018-01-15-bau": {
     "items": 12,
@@ -573,7 +573,7 @@
   },
   "2018-05-17": {
     "items": 12,
-    "resolutions": 4
+    "resolutions": 5
   },
   "2018-06-07-finanz": {
     "items": 5,
@@ -625,7 +625,7 @@
   },
   "2018-11-29": {
     "items": 14,
-    "resolutions": 6
+    "resolutions": 7
   },
   "2018-12-06-finanz": {
     "items": 5,
@@ -638,6 +638,10 @@
   "2018-12-20": {
     "items": 12,
     "resolutions": 5
+  },
+  "2019-01-21-bau": {
+    "items": 5,
+    "resolutions": 1
   },
   "2019-01-31": {
     "items": 14,
@@ -689,7 +693,7 @@
   },
   "2019-10-24": {
     "items": 19,
-    "resolutions": 2
+    "resolutions": 3
   },
   "2019-11-28": {
     "items": 21,
