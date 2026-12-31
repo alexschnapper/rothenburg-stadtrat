@@ -703,6 +703,46 @@
     "items": 6,
     "resolutions": 2
   },
+  "2020-01-30": {
+    "items": 14,
+    "resolutions": 3
+  },
+  "2020-02-20": {
+    "items": 11,
+    "resolutions": 3
+  },
+  "2020-05-14": {
+    "items": 20,
+    "resolutions": 1
+  },
+  "2020-06-25-finanz": {
+    "items": 15,
+    "resolutions": 6
+  },
+  "2020-07-16-finanz": {
+    "items": 14,
+    "resolutions": 3
+  },
+  "2020-08-27-ferien": {
+    "items": 13,
+    "resolutions": 4
+  },
+  "2020-09-24": {
+    "items": 13,
+    "resolutions": 3
+  },
+  "2020-10-29": {
+    "items": 9,
+    "resolutions": 1
+  },
+  "2020-11-26": {
+    "items": 16,
+    "resolutions": 2
+  },
+  "2020-12-17": {
+    "items": 11,
+    "resolutions": 2
+  },
   "2021-01-18": {
     "items": 5,
     "resolutions": 0
@@ -809,7 +849,7 @@
   },
   "2025-09-25": {
     "items": 28,
-    "resolutions": 8
+    "resolutions": 9
   },
   "2025-10-20-bau": {
     "items": 11,

@@ -1,0 +1,216 @@
+{
+  "meeting": {
+    "committee": "council",
+    "date": "2020-10-29",
+    "time": "19:00",
+    "location": "Reichsstadthalle, Saal"
+  },
+  "exportedAt": "2020-10-23",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 24.09.2020.",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Jahresrechnung 2019 der Stadt Rothenburg ob der Tauber",
+      "reference": "VL-200/2020",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Siehe Anlagen."
+        ],
+        "costs": [
+          "Siehe Anlagen."
+        ],
+        "decision": [
+          "Das Ergebnis der Jahresrechnung 2019 der Stadt Rothenburg ob der Tauber wird zur Kenntnis genommen. Die Jahresrechnung 2019 wird dem Rechnungsprüfungsamt der Stadt zur örtlichen Prüfung weitergeleitet (Art. 103 Abs. 1 GO)."
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "title": "Bestellung von Beiräten für den Bau-, Umwelt-, Liegenschafts- und Stadtentwicklungsausschuss und den Ausschuss für Kultur und Tourismus",
+      "reference": "VL-272/2020",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "OB/RD Vorzimmer OB und RD",
+        "background": [
+          "In der vergangenen Stadtratsperiode wurden für den Bau-, Umwelt-, Liegenschafts- und Stadtentwicklungsausschuss und den Ausschuss für Kultur und Tourismus Beiräte bestellt, die dem Gremium beratend beigeordnet waren.",
+          "In der Stadtratssitzung vom 25.09.2014 wurden die Beiräte für die Sitzungsperiode 2014-2020 wie folgt bestellt:",
+          "1. Bau-, Umwelt-, Liegenschafts- und Stadtentwicklungsausschuss",
+          "– Baubeirat:",
+          "– der Stadtheimatpfleger",
+          "– ein Vertreter des Vereins Alt-Rothenburg",
+          "– ein Vertreter der Bauinnung",
+          "– Werbebeirat:",
+          "– der Stadtheimatpfleger",
+          "– ein Vertreter des Vereins Alt-Rothenburg",
+          "– ein Vertreter des Stadtmarketingvereins",
+          "– ein Vertreter des Hotel- und Gaststättenverbands",
+          "– Umweltbeirat:",
+          "– ein Vertreter des Bund Naturschutz",
+          "– ein Vertreter des Bauernverbandes",
+          "– ein Vertreter aus Industrie und Handel",
+          "2. Ausschuss für Kultur und Tourismus",
+          "– ein Vertreter des Hotel- und Gaststättenverbandes und des Vereins Pro-Gast",
+          "– ein Vertreter des Verkehrsvereins",
+          "– ein Vertreter des Gästeführervereins",
+          "– ein Vertreter der Firma KKK",
+          "– ein Vertreter der Firma KARO",
+          "– ein Vertreter vom Kulturforum",
+          "– der jeweilige Kirchenmusikdirektor",
+          "– ein Vertreter des Künstlerbundes",
+          "– ein Vertreter der Historischen Vereine",
+          "– ein Vertreter des Stadtmarketingvereins",
+          "– ein Vertreter des Stadt- und Jugendblasorchesters",
+          "Von Seiten des Stadtbauamts wird vorgeschlagen, im Umweltbeirat die Bestellung eines Vertreters aus Industrie und Handel zu streichen, da hier in der vergangenen Stadtratsperiode der benannte Vertreter nie anwesend war und man dies auch nicht für erforderlich hält.",
+          "Von Seiten des RTS wird vorgeschlagen, neu als Beirat in den Ausschuss für Kultur und Tourismus „Grenzkunst e.V.“ aufzunehmen. Des Weiteren wird angeregt, anstelle des Vereins Pro-Gast einen Vertreter des Vereins Genießen ob der Tauber zu bestellen und bei der Kirche nicht den Kirchenmusikdirektor zu benennen, sondern den Tourismuspfarrer.",
+          "Zudem sollte die Möglichkeit gegeben werden, eine/n Vertreter/in im Verhinderungsfall zu benennen."
+        ],
+        "costs": [],
+        "decision": [
+          "1. Der Stadtrat beschließt für die Stadtratsperiode 2020-2026 die Schaffung von Beiräten für den Bau-, Umwelt-, Liegenschafts- und Stadtentwicklungsausschuss und den Ausschuss für Kultur und Tourismus. Nachfolgende Beiräte sollen geschaffen werden und den benannten Vereinen / Verbänden ein Vorschlagsrecht eingeräumt werden.",
+          "1. Bau-, Umwelt-, Liegenschafts- und Stadtentwicklungsausschuss",
+          "– Baubeirat:",
+          "– der Stadtheimatpfleger",
+          "– ein Vertreter des Vereins Alt-Rothenburg",
+          "– ein Vertreter der Bauinnung",
+          "– Werbebeirat:",
+          "– der Stadtheimatpfleger",
+          "– ein Vertreter des Vereins Alt-Rothenburg",
+          "– ein Vertreter des Stadtmarketingvereins",
+          "– ein Vertreter des Hotel- und Gaststättenverbands",
+          "– Umweltbeirat:",
+          "– ein Vertreter des Bund Naturschutz",
+          "– ein Vertreter des Bauernverbandes",
+          "2. Ausschuss für Kultur und Tourismus",
+          "– ein Vertreter des Hotel- und Gaststättenverbandes und des Vereins Genießen ob der Tauber",
+          "– ein Vertreter des Verkehrsvereins",
+          "– ein Vertreter des Gästeführervereins",
+          "– ein Vertreter der Firma KKK",
+          "– ein Vertreter der Firma KARO",
+          "– ein Vertreter vom Kulturforum",
+          "– ein Vertreter des ev.-luth. Dekanat, Tourismuspfarrer",
+          "– ein Vertreter des Künstlerbundes",
+          "– ein Vertreter der Historischen Vereine",
+          "– ein Vertreter des Stadtmarketingvereins",
+          "– ein Vertreter des Stadt- und Jugendblasorchesters",
+          "– ein Vertreter von Grenzkunst e.V.",
+          "2. Die durch die Vereine / Verbände benannten Mitglieder und mögliche Stellvertreter werden dann dem Stadtrat zur nochmaligen Beschlussfassung vorgelegt."
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Mitgliederveränderung im Jugendbeirat und im Gemeinschaftbeirat",
+      "reference": "VL-251/2020",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Straßenverkehrsamt / Verkehrsüberwachung",
+        "background": [
+          "Frau [Name im Original] ist aus dem Jugendbeirat und aus dem Gemeinschaftsbeirat ausgetreten. Ihr Sitz und die Funktion als stellvertretende Sprecherin entfallen dadurch. Die Anzahl der Mitglieder des Jugendbeirates vermindern sich dadurch auf sieben Mitglieder für diese Legislaturperiode. Herr [Name im Original] soll den Jugendbeirat im Gemeinschaftsbeirat vertreten. Der Jugendbeirat hat [Name im Original] als Nachfolger gewählt."
+        ],
+        "costs": [
+          "ohne"
+        ],
+        "decision": [
+          "Der Stadtrat beruft [Name im Original] aus dem Jugendbeirat und aus dem Gemeinschaftsbeirat ab.",
+          "Herr [Name im Original] wird als Mitglied in den Gemeinschaftsbeirat bestellt."
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "title": "Bestellung eines Stadtratsbeauftragten als nicht stimmberechtigtes Mitglied des Gemeinschaftsbeirates",
+      "reference": "VL-275/2020",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Straßenverkehrsamt / Verkehrsüberwachung",
+        "background": [
+          "Herr Wolfgang Baumann als Stadtratsbeauftragter für den Seniorenbeirat, kann das Amt aus beruflichen und zeitlichen Gründen nicht mehr ausüben.",
+          "Gemäß Satzung für den Gemeinschaftsbeirat der Stadt Rothenburg i. d. F. vom 28.11.2019 schlägt laut §4 der entsendende Beirat eine*n Nachfolger*in vor.",
+          "Der Vorsitzende des Seniorenbeirats schlägt Frau Stadträtin Gabriele Müllender als Stadtratsbeauftragte für den Gemeinschaftsbeirat vor. Stellvertreter soll nach wie vor Herr Stadtrat Sommer bleiben."
+        ],
+        "costs": [],
+        "decision": [
+          "Herr Stadtrat Wolfgang Baumann wird als nicht stimmberechtigtes Mitglied aus dem Gemeinschaftsbeirat abberufen. Aus den Reihen des Stadtrates wird als nicht stimmberichtigtes Mitglied für den Seniorenbeirat Frau Stadträtin Gabriele Müllender in den Gemeinschaftsbeirat bestellt."
+        ]
+      }
+    },
+    {
+      "number": "6",
+      "title": "Vergaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "6.1",
+      "title": "Umbau der Kläranlage, Creglinger Str. 1 a, Rothenburg ob der Tauber, Neubau eines Belebungsbecken – Elektro-, Mess-, Steuer- und Regelungstechnik",
+      "reference": "VL-268/2020",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Zentrale Vergabestelle",
+        "background": [
+          "Aufgrund des Bescheides vom 12.06.2018 für die Einleitung des behandelten Abwassers aus der Kläranlage in den Vorfluter sind Umbaumaßnahmen erforderlich. Der Durchführung der Maßnahme wurde durch Beschluss in der Sitzung des Stadtrats am 11.04.2019 zugestimmt. Das im Bau befindliche Belebungsbecken ist Teil der Maßnahme und erfordert die oben bezeichneten Bauleistungen. Mit dem zusätzlichen Belebungsbecken können die Auflagen des Wasserrechtsbescheides zuverlässig eingehalten werden.",
+          "1. Verfahren:",
+          "Die Arbeiten wurden im Rahmen einer Freihändigen Vergabe auf Grundlage der Vergabe- und Vertragsordnung für Bauleistungen (VOB/A) i. V. m. der Bekanntmachung des Bayerischen Staatsministeriums des Innern und für Integration über die Vergabe von Aufträgen im kommunalen Bereich vom 31.07.2018, die zuletzt durch Bekanntmachung vom 04.08.2020 geändert worden ist, ausgeschrieben.",
+          "2. Anzahl der Bieter:",
+          "Insgesamt 3 Unternehmen wurden zur Einreichung von Angeboten aufgefordert. Die Vergabeunterlagen wurden von allen 3 Firmen von der elektronischen Vergabeplattform heruntergeladen. Am Eröffnungstermin beteiligte sich 1 Bieter.",
+          "3. Vergabevorschlag des Ingenieurbüros:",
+          "Das Ingenieurbüro b-a-u Ingenieurgesellschaft für Bauwesen, Anlagenbau und Umwelttechnik mbH, Puchheim schlägt nach Prüfung und Wertung des eingereichten Angebots insbesondere in rechnerischer, wirtschaftlicher und technischer Hinsicht vor, der Fa. Elektro Hofmockel GmbH & Co. Elektroanlagen KG, Gewerbering Nord 11, 91189 Rohr den Auftrag auf der Grundlage des Angebotes vom 30.09.2020 zu erteilen. Die Auftragssumme beträgt brutto 137.961,80 €.",
+          "4. Vergabevorschlag der Zentralen Vergabestelle:",
+          "Nach Prüfung der Zuschlags- und Eignungskriterien schließt sich die Zentrale Vergabestelle dem Vergabevorschlag des Ingenieurbüros an. Das Unternehmen hat die Eignung zur Auftragsausführung nachgewiesen. Einziges Zuschlagskriterium ist der Preis. Die Fa. Elektro Hofmockel GmbH & Co. Elektroanlagen KG, Rohr hat mit brutto 137.961,80 € das einzige Angebot abgegeben. Es ist eine sach- und termingerechte Auftragsausführung zu erwarten."
+        ],
+        "costs": [
+          "Mittel sind im Haushalt 2020 vorgesehen. Kostenberechnung: brutto 111.488,24 €; Auftragssumme: brutto 137.961,80 €; Mehrkosten: brutto 26.473,56 €. Die Angebotssumme der Fa. Elektro Hofmockel GmbH & Co. Elektroanlagen KG, Rohr liegt damit über den Ansätzen der Kostenberechnung. Die Einheitspreise wurden überprüft. Dabei wurden keine Auffälligkeiten festgestellt. Das Angebot erscheint marktgerecht und angemessen."
+        ],
+        "decision": [
+          "Der Auftrag für die Elektro-, Mess-, Steuer- und Regelungstechnik im Zuge des Umbaus der Kläranlage, Creglinger Str. 1 a, Rothenburg ob der Tauber wird der Fa. Elektro Hofmockel GmbH & Co. Elektroanlagen KG, Gewerbering Nord 11, 91189 Rohr erteilt. Auftragsgrundlage ist das Angebot vom 30.09.2020. Die Auftragssumme beträgt brutto 137.961,80 €."
+        ]
+      }
+    },
+    {
+      "number": "6.2",
+      "title": "Umbau der Kläranlage, Creglinger Str. 1 a, Rothenburg ob der Tauber, Neubau eines Belebungsbecken – Maschinentechnik und Anlagenbau",
+      "reference": "VL-269/2020",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Zentrale Vergabestelle",
+        "background": [
+          "Aufgrund des Bescheides vom 12.06.2018 für die Einleitung des behandelten Abwassers aus der Kläranlage in den Vorfluter sind Umbaumaßnahmen erforderlich. Der Durchführung der Maßnahme wurde durch Beschluss in der Sitzung des Stadtrats am 11.04.2019 zugestimmt. Das im Bau befindliche Belebungsbecken ist Teil der Maßnahme und erfordert die oben bezeichneten Bauleistungen. Mit dem zusätzlichen Belebungsbecken können die Auflagen des Wasserrechtsbescheides zuverlässig eingehalten werden.",
+          "1. Verfahren:",
+          "Die Arbeiten wurden im Rahmen einer beschränkten Ausschreibung ohne Teilnahmewettbewerb auf Grundlage der Vergabe- und Vertragsordnung für Bauleistungen (VOB/A) i. V. m. der Bekanntmachung des Bayerischen Staatsministeriums des Innern und für Integration über die Vergabe von Aufträgen im kommunalen Bereich vom 31.07.2018, die zuletzt durch Bekanntmachung vom 04.08.2020 geändert worden ist, ausgeschrieben.",
+          "2. Anzahl der Bieter:",
+          "Insgesamt 8 Unternehmen wurden zur Einreichung von Angeboten aufgefordert. Die Vergabeunterlagen wurden von 4 Firmen von der elektronischen Vergabeplattform heruntergeladen. Am Eröffnungstermin beteiligten sich 3 Bieter.",
+          "3. Vergabevorschlag des Ingenieurbüros:",
+          "Das Ingenieurbüro b-a-u Ingenieurgesellschaft für Bauwesen, Anlagenbau und Umwelttechnik mbH, Puchheim schlägt nach Prüfung und Wertung der eingereichten Angebote insbesondere in rechnerischer, wirtschaftlicher und technischer Hinsicht vor, der Fa. Kiffer GmbH, Beurer Str. 28, 82299 Türkenfeld den Auftrag auf der Grundlage des Angebotes vom 06.10.2020 zu erteilen. Die Auftragssumme beträgt brutto 407.114,53 €.",
+          "4. Vergabevorschlag der Zentralen Vergabestelle:",
+          "Nach Prüfung der Zuschlags- und Eignungskriterien schließt sich die Zentrale Vergabestelle dem Vergabevorschlag des Ingenieurbüros an. Das Unternehmen hat die Eignung zur Auftragsausführung nachgewiesen. Einziges Zuschlagskriterium ist der Preis. Die Fa. Kiffer GmbH, Türkenfeld hat mit brutto 407.114,53 € das günstigste Angebot abgegeben. Es ist eine sach- und termingerechte Auftragsausführung zu erwarten."
+        ],
+        "costs": [
+          "Mittel sind im Haushalt 2020 vorgesehen. Kostenberechnung: brutto 407.444,76 €; Auftragssumme: brutto 407.114,53 €; Minderkosten: brutto 330,23 €. Die Angebotssumme der Fa. Kiffer GmbH, Türkenfeld liegt damit knapp unter den Ansätzen der Kostenberechnung. Das Angebot bestätigt insgesamt die veranschlagten Kostenansätze, erscheint marktgerecht und angemessen."
+        ],
+        "decision": [
+          "Der Auftrag für Maschinentechnik und Anlagenbau im Zuge des Umbaus der Kläranlage, Creglinger Str. 1 a, Rothenburg ob der Tauber wird der Fa. Kiffer GmbH, Beurer Str. 28, 82299 Türkenfeld erteilt. Auftragsgrundlage ist das Angebot vom 06.10.2020. Die Auftragssumme beträgt brutto 407.114,53 €."
+        ]
+      }
+    },
+    {
+      "number": "7",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "8",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "1": [
+    {
+      "text": [
+        "Die Niederschrift der Sitzung des öffentlichen Teils vom 30.01.2020 wird genehmigt."
+      ],
+      "result": [
+        "Einstimmig"
+      ]
+    }
+  ],
+  "2": [
+    {
+      "text": [
+        "Zu 1: Der Stadtrat stimmt der Haushaltssatzung, dem Haushaltsplan und den Haushaltsvollzugsvorschriften der Stadt Rothenburg ob der Tauber für das Haushaltsjahr 2020 zu.",
+        "Zu 2: Der Stadtrat stimmt dem Finanz- und Investitionsplan der Stadt Rothenburg ob der Tauber für die Finanzplanungsjahre 2019 bis 2023 zu.",
+        "Zu 3: Der Stadtrat stimmt der Haushaltssatzung und den Haushaltsplänen für die Hospitalstiftung zum Hl. Geist Rothenburg ob der Tauber und der übrigen von der Stadt Rothenburg ob der Tauber verwalteten rechtsfähigen Stiftungen für das Haushaltsjahr 2020 zu.",
+        "Zu 4: Der Stadtrat stimmt dem Finanz- und Investitionsplan der Hospitalstiftung zum Hl. Geist Rothenburg ob der Tauber für die Finanzplanungsjahre 2019 bis 2023 zu."
+      ],
+      "result": [
+        "Zu 1.: einstimmig",
+        "Zu 2.: einstimmig",
+        "Zu 3.: einstimmig",
+        "Zu 4.: einstimmig"
+      ]
+    }
+  ],
+  "3": [
+    {
+      "text": [
+        "Der vorgelegten Dienstanweisung für die Vergabe von Bau-, Liefer- und Dienstleistungen, sowie Bau- und Dienstleistungskonzessionen durch die Stadt Rothenburg ob der Tauber (Vergabedienstanweisung) wird zugestimmt."
+      ],
+      "result": [
+        "Einstimmig"
+      ]
+    }
+  ]
+}

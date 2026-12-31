@@ -1,0 +1,232 @@
+{
+  "meeting": {
+    "committee": "council",
+    "date": "2020-12-17",
+    "time": "19:00",
+    "location": "Reichsstadthalle, Großer Saal"
+  },
+  "exportedAt": "2020-12-11",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Beteiligungsbericht der Stadt Rothenburg ob der Tauber für das Jahr 2020",
+      "reference": "MI-97/2020",
+      "proposal": {
+        "kind": "Mitteilungsvorlage",
+        "department": "OB/RD Vorzimmer OB und RD",
+        "background": [
+          "Gem. Art. 94 Abs. 3 GO hat die Stadt jährlich einen Bericht über die Beteiligungen an Unternehmen in einer Rechtsform des Privatrechts zu erstellen, an denen sie mit mindestens 5 v.H. der Gesellschaftsanteile beteiligt ist.",
+          "Erfasst von der Verpflichtung einen Beteiligungsrecht zu erstellen sind dabei unmittelbare und mittelbare Beteiligungen im vorgenannten Umfang.",
+          "Auf den beiliegenden Beteiligungsbericht wird verwiesen."
+        ],
+        "costs": [],
+        "decision": []
+      }
+    },
+    {
+      "number": "2",
+      "title": "Haushaltsvorlage 2021 der Stadt Rothenburg ob der Tauber und der von ihr verwalteten rechtsfähigen Stiftungen",
+      "reference": "BV-7/2020",
+      "proposal": {
+        "kind": "Beratungsvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Hinweise:",
+          "Mit der heutigen Vorlage werden die Haushalte 2021 der Stadt und der von der Stadt verwalteten Stiftungen zur Beratung in den Stadtrat eingebracht.",
+          "Der Ordner (als pdf-Datei im Ratsinfo-System ab 17.12. einzusehen), enthält die Haushaltspläne für die Stadt und die von der Stadt verwalteten rechtsfähigen Stiftung (jeweils Gesamtplan, Haushaltsquerschnitt, Einzelpläne, Finanzplan usw. lt. vorangestelltem Inhaltsverzeichnis).",
+          "In den Anlagen zu den Haushaltsplanentwürfen befinden sich u.a. die Erläuterungen zum Investitionsprogramm, die Stellenpläne und der Bauhaushalt (siehe im Einzelnen das Inhaltsverzeichnis zum Anlagenband).",
+          "Die weiteren Beratungen der Haushalte 2021 erfolgen am 18.01. und 11.02.2021. Die Verabschiedung der Haushalte ist für den 25.03.2021 terminiert."
+        ],
+        "costs": [],
+        "decision": []
+      }
+    },
+    {
+      "number": "3",
+      "title": "Antrag des Kulturforums Rothenburg o.d.T. e. V. auf Teilerlass der noch nicht erstatteten Personalkosten und des städtischen Personal- und Sachaufwandes für das Topplertheater in der Spielsaison 2020",
+      "reference": "VL-326/2020",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Personalamt",
+        "background": [
+          "In der Sitzung des Kultur- und Tourismusausschusses am 30.11.2020 hat die Theaterleitung über den Verlauf der Spielsaison 2020 des Topplertheaters berichtet.",
+          "Die Stadt hat hierfür Personal- und Sachkosten sowie vorfinanzierte Personalausgaben (v. a. Gehälter an Schauspieler/innen) von insgesamt 50.237,70 € verauslagt. Vom Kulturforum Rothenburg o.d.T. e. V. wurden bereits 20.000,- € erstattet.",
+          "Im Rahmen der Haushaltsberatungen zum Haushalt 2020 hat der Stadtrat der Einplanung eines Zuschusses für das Topplertheater in Höhe von 35.000 € zugestimmt. Durch Beschluss des Hauptausschusses vom 25.06.2020 wurden hiervon bereits 7.800 € für den Erlass der Restforderung aus der letztjährigen Spielsaison verwendet – siehe VL-84/2020.",
+          "Das Kulturforum Rothenburg o.d.T. e. V. hat nun für die diesjährige Spielsaison einen städtischen Defizitausgleich in Höhe von 28.000 € beantragt, welcher mit den verauslagten o. g. Kosten zu verrechnen ist. Das Kulturforum Rothenburg o.d.T. e. V. würde die dann noch ausstehenden 2.237,70 € aus eigenen Mitteln begleichen.",
+          "Im Hinblick auf die hohe kulturelle Bedeutung des Topplertheaters und der damit verbunden positiven Auswirkungen für die Stadt, wird vorgeschlagen dem Antrag zu entsprechen und dem Kulturforum e. V. damit eine finanziell unvorbelastete Spielsaison 2021 zu ermöglichen."
+        ],
+        "costs": [
+          "Haushaltsmittel stehen unter HHst. 0.3310.7090 noch i. H. v. 27.200 € zur Verfügung. Die Haushaltsüberschreitung i. H. v. 800 € könnte durch Minderausgaben bei HHst. 0.0831.5620 (Aus- und Fortbildung) ausgeglichen werden."
+        ],
+        "decision": [
+          "Die für das Topplertheater in der Spielsaison 2020 erbrachten städt. Personal- und Sachkosten und die noch nicht erstatteten (von der Stadt vorfinanzierten) Personalkosten werden dem Kulturforum Rothenburg o.d.T. e. V. i. H. v. 28.000,- € erlassen. Die Überschreitung der Haushaltsstelle 0.3310.7090 um 800,- € wird genehmigt. Der verbleibende Restbetrag von 2.237,70 € ist dem Kulturforum Rothenburg o.d.T. e. V. in Rechnung zu stellen."
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Abfallentsorgung; Neukalkulation der Abfallentsorgungsgebühren",
+      "reference": "VL-293/2020",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Zur Erfüllung abfallwirtschaftlicher Aufgaben sind in Bayern die Landkreise und die kreisfreien Städte zuständig (Art.3 Abs. 1 des Bayer. Abfallwirtschaftsgesetzes -BayAbfG-).",
+          "Mit Rechtsverordnung vom 01.07.1977 bzw. 17.12.1992 hat der Landkreis Ansbach auf Antrag der Stadt das Einsammeln und Befördern bestimmter Abfallarten übertragen. Die Stadt Rothenburg erfüllt diese übertragene Aufgabe somit in eigener Zuständigkeit. Rechtsgrundlage hierfür ist die Abfallwirtschaftssatzung vom 23.12.2013 i.d.F. der Änderungssatzung vom 04.12.2019.",
+          "Mit der Übertragung einzelner Aufgaben der Abfallentsorgung wurde gleichzeitig die Befugnis geschaffen, für die Entsorgung Gebühren zu erheben (Art. 7 Abs. 2 BayAbfG). Für die Gebührenerhebung gelten nach Art. 7 Abs. 5 BayAbfG die Art. 2 Abs. 1 und 2, Art. 5, 8 und 12 bis 17 des Kommunalabgabengesetzes entsprechend.",
+          "Gem. Art. 8 Abs. 2 KAG soll das Gebührenaufkommen die nach betriebswirtschaftlichen Grundsätzen ansatzfähigen Kosten decken. Hierzu gehören insbesondere Personal-, Sach- und Betriebskosten sowie Kalkulatorische Abschreibungen und Kalkulatorische Zinsen. Als höchstmöglichen Kalkulationszeitraum sieht Art. 8 Abs. 6 KAG einen Vierjahreszeitraum vor.",
+          "Die letzte Abfallgebührenkalkulation bei der Stadt erfolgte im Jahr 2017. Sie umfasste den Kalkulationszeitraum 2017 bis 2020. Dieser Kalkulationszeitraum endet zum 31.12.2020. Für die Jahre 2021 bis 2024 sind die Abfallgebühren daher neu zu kalkulieren.",
+          "Eine Gebührenkalkulation umfasst i.d.R. zwei Teile. Zum einen ist eine Nachkalkulation des vorherigen Zeitraumes auf Grundlage der tatsächlichen Rechnungsergebnisse durchzuführen um festzustellen, ob eine Kostenüber- oder -Kostenunterdeckung für diesen Zeitraum vorliegt. Hierzu wird eine Kosten- und Leistungsrechnung mit Hilfe eines Betriebsabrechnungsbogens erstellt.",
+          "Gem. Art. 8 Abs. 6 Satz 2 KAG sind Kostenüberdeckungen im nächsten Kalkulationszeitraum auszugleichen (Muss-Vorschrift!). Kostenunterdeckungen sollen ausgeglichen werden.",
+          "Im Rahmen der Nachkalkulation des Zeitraums 2017 bis 2020 ergab sich eine durchschnittliche jährliche Unterdeckung von rd. 196.000 €. Die Unterdeckung ergab sich insbesondere durch -eine zusätzliche Ganztagesstelle für die Deponie (ab 2018)",
+          "– Mehrkosten für die Vorhaltung des Wertstoffhofes (ab 2019)",
+          "– Mehrmengen bei der Verwertung von Grüngut,",
+          "Altholz und Sperrmüll (ab 2019)",
+          "– Nachrüstung der Grüngutsammelstellen (2019)",
+          "– Ertüchtigung Grüngutsammelstelle a.d.Deponie (2019).",
+          "Mehrkosten ca. 320 Tsd. EUR.",
+          "Zum anderen umfasst die Neukalkulation eine Vorauskalkulation bezogen auf den nächsten Kalkulationszeitraum. Grundlage hierfür sind die Planungsdaten für die Jahre 2021 bis 2024. Die entsprechenden Betriebsabrechnungsbögen einschließlich Gebührenbedarfsfeststellung sind als Anlage beigefügt. Die Unterdeckungen der Vorjahre wurden -verteilt auf die einzelnen Jahre- entsprechend gebührenerhöhend berücksichtigt.",
+          "Die Höhe der von der Stadt erhobenen Abfallgebühren richtet sich weitgehend linear nach der Größe des Restmüllbehältnisses. In dieser Gebühr inbegriffen sind die Kosten für die Entsorgung der meisten übrigen Abfallfraktionen wie z.B. Bioabfall, Papier, Grüngut aus Haushaltungen, Sperrmüll und Problemabfall. Gesonderte Gebühren werden erhoben für die Anlieferung von Bauschutt, Erdaushub und pflanzliche Abfälle aus Gewerbebetrieben sowie für die Selbstanlieferung von Abfällen zur Containerstation.",
+          "Im Ergebnis führt die Gebührenkalkulation 2021 bis 2024 zu Gebührenerhöhungen für die Gebührenzahler. Nachfolgend die neuen Gebührensätze mit Gegenüberstellung der bisher erhobenen Gebühren.",
+          "Restabfallbehälter Ab 01.01.2021 Bisher",
+          "35 l 13,00 € 10,30 €",
+          "40 l 14,85 € 11,80 €",
+          "50 l 18,57 € 14,70 €",
+          "60 l 22,28 € 17,60 €",
+          "80 l 29,71 € 23,50 €",
+          "120 l 44,56 € 35,20 €",
+          "240 l 89,13 € 70,40 €",
+          "1.100 l 408,49 € 322,80 €",
+          "80 l Müllsack* 10,80 € 10,80 €",
+          "Gebühr Contai- 92,36 € 86,00 € nerstation pro m³",
+          "Gebühr Bau- 16,35 € 15,10 schutt pro t",
+          "Gebühr Aushub 11,02 € 7,70 u. Grüngut pro t",
+          "Die Verwaltung empfiehlt, die oben genannten neuen Gebührensätze für Restmüllbehälter und die Abfallannahme an der städt. Deponie durch Änderung der Gebührensatzung zur Abfallwirtschaftssatzung vom 23.12.2013 i.d.F. der 2. Änderungssatzung vom 18.05.2018 festzusetzen."
+        ],
+        "costs": [
+          "Erwartete jährliche Mehreinnahmen von rd. 390.000 €."
+        ],
+        "decision": [
+          "Der Stadtrat nimmt das Ergebnis der Kalkulation der Benutzungsgebühren für die Abfallbeseitigungseinrichtung der Stadt für den Zeitraum 2021 bis 2024 zur Kenntnis."
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "title": "Änderung der Gebührensatzung zur Abfallwirtschaftssatzung der Stadt Rothenburg ob der Tauber",
+      "reference": "VL-322/2020",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Auf Grund der neuen Gebührenbedarfsberechnung ist die bestehende Gebührensatzung zur Abfallbeseitigungssatzung anzupassen. Neben der Änderung der Gebührensätze wird noch folgende Änderung vorgeschlagen:",
+          "In der Vergangenheit wurden die Gebühren für Bauschutt und Erdaushub auf Grundlage der angelieferten Kubikmeter abgerechnet. Mit dem Umzug in die neue Bauschuttdeponie an der Gothsteige konnte, da eine geeichte Waage vorhanden ist, umgestellt werden auf eine Abrechnung nach Gewicht. Daneben war immer noch eine Abrechnung nach Kubikmetern vorgesehen (siehe hierzu VL-135/2018). Die Abrechnung nach Kubikmetern wurde in letzter Zeit deutlich zurückgefahren.",
+          "Die Verwaltung schlägt aus Vereinfachungsgründen vor, dies aus der Satzung zu streichen und grundsätzlich Bauschutt, Erdaushub und Grüngut nur noch nach Gewicht bzw. unterhalb des Eichmaßes der Waage pauschal abzurechnen."
+        ],
+        "costs": [
+          "Erwartet Mehreinnahmen rd. 390.000 €."
+        ],
+        "decision": [
+          "Der Stadtrat beschließt die beigefügte 3. Satzung zur Änderung der Gebührensatzung zur Abfallwirtschaftssatzung (GS/AWS) der Stadt Rothenburg ob der Tauber."
+        ]
+      }
+    },
+    {
+      "number": "6",
+      "title": "Freiwillige Feuerwehr, Schweinsdorfer Str. 35, Rothenburg ob der Tauber - Ertüchtigung Schlauchwaschanlage",
+      "reference": "VL-308/2020",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Technik",
+        "background": [
+          "Die Ertüchtigung der bestehenden Anlage ist dringend erforderlich, da sie nach Stellungnahme des Kommandanten Herrn Holstein nicht mehr betriebssicher ist (Stellungnahme Kommandant Holstein vom 17.11.2020 siehe Anlage)."
+        ],
+        "costs": [
+          "Die Maßnahme ist förderfähig. Grobe Kostenschätzung EUR ca. 100.000,--.",
+          "Mittel in Höhe von EUR 90.000,-- sind unter HhSt. 0.1300.5000 in den Haushalt 2021 eingeplant."
+        ],
+        "decision": [
+          "Die bereits im Haushaltsentwurf 2021 aufgenommenen Mittel werden im Vorgriff auf die Genehmigung des Haushalts 2021 freigegeben.",
+          "Die Verwaltung wird ermächtigt, nach erfolgtem Vergabeverfahren, die Auftragsvergaben an die erforderlichen Firmen bereits jetzt zu erteilen."
+        ]
+      }
+    },
+    {
+      "number": "7",
+      "title": "Seniorenwohnen Bürgerheim, Spitalhof 5, Rothenburg ob der Tauber - Sanierung Gefache Südfassade",
+      "reference": "VL-313/2020",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Ein Teil des schadhaften Gefaches wurde bereits notgesichert. Aus Sicht des Stadtbauamtes besteht hier dringend Handlungsbedarf, die Maßnahme sollte nicht aufgeschoben werden.",
+          "Bei einem Vergabeverfahren über die Wintermonate ist mit einem wirtschaftlicheren Ergebnis zu rechnen. Da die Arbeiten witterungsabhängig sind könnte anschließend zeitnah im Frühjahr 2021 mit der Sanierung begonnen werden."
+        ],
+        "costs": [
+          "Mittel in Höhe von EUR 60.000,-- sind unter HhSt. 0.4320.5000 in den Haushalt 2021 eingeplant."
+        ],
+        "decision": [
+          "Die bereits im Haushaltsentwurf 2021 aufgenommenen Mittel werden im Vorgriff auf die Genehmigung des Haushalts 2021 freigegeben.",
+          "Die Verwaltung wird ermächtigt, nach erfolgtem Vergabeverfahren, die Auftragsvergaben an die erforderlichen Firmen bereits jetzt zu erteilen."
+        ]
+      }
+    },
+    {
+      "number": "8",
+      "title": "Straßenbeleuchtung Erlbacher Straße, Brunnenleitung Herrngasse und Umrüstung der Straßenbeleuchtung Heckenackerstraße und Altstadtbereich auf LED-Technik",
+      "reference": "VL-305/2020",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Tiefbau Technik",
+        "background": [
+          "Die Stadtwerke Rothenburg ob der Tauber GmbH erneuern im Jahr 2021 in der Erlbacher Straße (Schlachthofstraße bis Teuschleinstraße) die Gas-, Wasser- und Stromleitungen und in der Herrngasse die Wasserleitung. Im Zuge dieser Arbeiten ist es sinnvoll, die Straßenbeleuchtung einschl. Erdkabel in der Erlbacher Straße und die Brunnenleitung in der Herrngasse ebenfalls zu erneuern.",
+          "Die Ausschreibung für die Arbeiten in der Erlbacher Straße erfolgt noch im Dezember 2020 und für die Herrngasse im Januar 2021. Die für die Stadt notwendigen Leistungen werden durch die Stadtwerke Rothenburg ob der Tauber GmbH mit ausgeschrieben und gesondert abgerechnet.",
+          "Die Umrüstung der Straßenbeleuchtung auf LED-Technik in der Heckenackerstraße und im Altstadtbereich war bereits im Haushalt 2020 mit 70.000,-- € vorgesehen und genehmigt, wurde aber wegen der angespannten Haushaltslage zurückgestellt. Die Maßnahme wird laut Zuwendungbescheid mit 11.290,-- € gefördert. Der Bewilligungszeitraum läuft vom 01.07.2020 bis zum 30.06.2021. Die Maßnahme muss bis zum 31.03.2021 begonnen werden. Die Beleuchtungskörper haben eine Lieferzeit von ca. 6 - 8 Wochen. Um die Förderung nicht zu gefährden, ist es sinnvoll, das benötigte Material rechtzeitig zu bestellen.",
+          "Die hierfür vorgesehenen Mittel sollten deshalb im Vorgriff auf den Haushalt 2021 bereitgestellt werden."
+        ],
+        "costs": [
+          "Im Haushaltsentwurf 2021 sind für die Maßnahmen folgende anteilige Mittel vorgesehen:",
+          "0.6709.5133 Straßenbeleuchtung Erlbacher Straße € 130.000,-- Umrüstung Straßenbeleuchtung auf LED Heckenackerstraße € 56.000,-- Umrüstung Straßenbeleuchtung auf LED Altstadtbereich € 14.000,-- 0.7691.5110 Brunnenleitung Herrngasse € 55.000,--"
+        ],
+        "decision": [
+          "Die für 2021 vorgesehenen anteiligen Mittel bei den Haushaltstellen",
+          "0.6709.5133 Straßenbeleuchtung Erlbacher Straße € 130.000,-- Umrüstung Straßenbeleuchtung auf LED Heckenackerstraße € 56.000,-- Umrüstung Straßenbeleuchtung auf LED Altstadtbereich € 14.000,-- 0.7691.5110 Brunnenleitung Herrngasse € 55.000,--",
+          "werden im Vorgriff auf den Haushalt 2021 bereitgestellt."
+        ]
+      }
+    },
+    {
+      "number": "9",
+      "title": "Hindenburgstraße - Gehweg Rothenburg-Detwang",
+      "reference": "VL-324/2020",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Tiefbau Technik",
+        "background": [
+          "Die Sanierung der Stützmauer des Gehweges an der Hindenburgstraße ist für nächstes Jahr vorgesehen. Nach der Vereinbarung zwischen dem Freistaat Bayern und der Stadt aus dem Jahr 1984 ist das Staatliche Bauamt federführend bei der Instandsetzung der Mauer. Der Kostenanteil der Stadt liegt bei 28 %.",
+          "Dem Staatlichen Bauamt liegt ein Angebot der Fa. BST aus Gernsheim vor. Nach diesem beträgt unser Kostenanteil 255.933,80 €. Hierbei handelt es sich nur um die reine Sanierung der Mauer ohne Geländer und Oberflächenwiederherstellung des Gehweges. Als Baubeginn ist Anfang April 2021 vorgesehen. Um diesen Termin einhalten zu können, ist eine Beauftragung im Januar 2021 erforderlich. Das Staatliche Bauamt bittet um Zustimmung zur Vergabe.",
+          "Die vorgesehen Mittel sollten deshalb im Vorgriff auf den Haushalt 2021 bereitgestellt werden."
+        ],
+        "costs": [
+          "Im Haushaltsentwurf 2021 sind für die Maßnahme bei der Haushaltstelle 1.6359.9510 – Hindenburgstraße - Gehweg Rothenburg-Detwang Mittel in Höhe 350.000,00 € von vorgesehen."
+        ],
+        "decision": [
+          "Die für 2021 bei der Haushaltstelle 1.6359.9510 – Hindenburgstraße - Gehweg Rothenburg-Detwang vorgesehenen Mittel in Höhe von 350.000,00 € werden im Vorgriff auf den Haushalt 2021 bereitgestellt. Die Zustimmung zur Vergabe an die Firma Bau-Sanierungstechnik, Gernsheim, auf Grundlage des Angebotes vom 03.12.2020 wird erteilt."
+        ]
+      }
+    },
+    {
+      "number": "10",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "11",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

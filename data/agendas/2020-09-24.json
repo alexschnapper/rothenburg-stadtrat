@@ -1,0 +1,267 @@
+{
+  "meeting": {
+    "committee": "council",
+    "date": "2020-09-24",
+    "time": "19:00",
+    "location": "Reichsstadthalle, Großer Saal"
+  },
+  "exportedAt": "2020-09-17",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 16.07.2020",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils des Ferienausschusses vom 27.08.2020",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "3",
+      "title": "Aufhebung des Beschlusses vom 14.05.2020 (VL-125/2020), mit dem Aufgabenbereiche des Stadtrats auf den Hauptausschuss übertragen wurden",
+      "reference": "VL-234/2020",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "OB/RD Vorzimmer OB und RD",
+        "background": [
+          "Mit Beschluss des Stadtrates vom 14.05.2020 wurden Aufgabenbereiche des Stadtrates aufgrund der pandemiebedingten Einschränkungen durch die Coronakrise auf den Hauptausschuss übertragen, soweit dies nach den Regelungen der Gemeindeordnung zulässig war. Damit folgte der Stadtrat einer Empfehlung des Bayerischen Staatsministerium des Innern vom 08.04.2020 zur Sicherstellung der Handlungsfähigkeit der kommunalen Gebietskörperschaften. Entsprechend dieser Empfehlung sollten Entscheidungsbefugnisse vorerst möglichst weitgehend auf einen oder mehrere beschließende Ausschüsse übertragen werden. Sitzungen der Stadtratsgremien in voller Besetzung sollten auf das unbedingt notwendige Mindestmaß beschränkt werden.",
+          "Die Übertragung der Aufgabenbereiche erfolgte unter Berücksichtigung des Umstandes, dass dem Stadtrat jederzeit eine Rückübertragung der Aufgabenbereiche durch entsprechende einfache Beschlussfassung möglich ist.",
+          "Der Katastrophenfall ist zwischenzeitlich entfallen. Zudem bestehen zwischenzeitlich fachbasierte Ausführungen und Empfehlungen, wie und in welchem Umfang Veranstaltungen in geschlossenen Räumen abgehalten werden können.",
+          "Aufgrund der geänderten Situation wird empfohlen den Beschluss VL-125/2020 wieder aufzuheben und damit die übertragenen Aufgabenbereiche wieder vom Hauptausschuss auf den Stadtrat vorzunehmen."
+        ],
+        "costs": [],
+        "decision": [
+          "Der Beschluss VL-125/2020 vom 14.05.2020 wird aufgehoben."
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "1. Änderung der Geschäftsordnung vom 24.09.2020",
+      "reference": "VL-235/2020",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "OB/RD Vorzimmer OB und RD",
+        "background": [
+          "Bereits mit dem vorstehenden TOP soll die Regelzuständigkeit des Stadtrates - wie ursprünglich geplant - wiederhergestellt werden.",
+          "Insoweit ist auch eine Anpassung der Geschäftsordnung der Stadt Rothenburg ob der Tauber erforderlich.",
+          "Es bestand Einverständnis darüber, dass die Zuständigkeit für den Erlass, die Änderung, die Aufhebung von Bebauungsplänen und Satzungen nach dem BauGB und örtliche Bauvorschriften im Sinne des Art. 81 BayBO grundsätzlich beim Stadtrat liegen soll. In der Vorlage VL-125/2020 ist bereits ausgeführt, dass nach Wegfall der pandemiebedingten Beschränkungen auch insoweit eine Rückübertragung dieser Aufgaben auf den Stadtrat erfolgen soll.",
+          "Die insoweit notwendigen Änderungen sind in der anliegenden 1. Änderung der Geschäftsordnung dargestellt."
+        ],
+        "costs": [],
+        "decision": [
+          "Der anliegenden 1. Änderung der Geschäftsordnung für den Stadtrat vom 24.09.2020 wird zugestimmt."
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "title": "Nachtragshaushalt 2020",
+      "reference": "VL-229/2020",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Bedingt durch die Corona-Pandemie und die damit verbundenen Auswirkungen auf den städt. Haushalt ist der Erlass eines Nachtragshaushaltes zum Haushalt 2020 angezeigt. Eine erste Information erfolgte bereits in der Sitzung des Ferienausschusses des Stadtrates am 27.08.2020.",
+          "Durch den Nachtragshaushalt ändern sich die Summen des Verwaltungshaushaltes und des Vermögenshaushaltes wie folgt:",
+          "Verwaltungshaushalt Vermögenshaushalt Gesamthaushalt",
+          "E/A bisher 38.085.400 € 12.821.140 € 50.906.540 €",
+          "Änderungen -2.826.959 € -1.255.146 € --4.082.105 €",
+          "E/A neu 35.258.441 € 11.565.994 € 46.824.435 €.",
+          "Die bisher geplante Zuführung an den Vermögenshaushalt von 2.271.264 € muss um 1.968.810 € vermindert werden auf nunmehr 302.454 €. Damit rutscht die freie Finanzspanne ins Negative. Bedingt durch die geringere Zuführung aus dem Verwaltungshaushalt und der notwendigen Korrektur bei den Einnahmen aus dem Verkauf von gewerblich nutzbaren Grundstücken steigt der Anteil der Fremdfinanzierung von 251.042 € um 3.079.384 € auf nunmehr 3.330.426 €.",
+          "Im Übrigen wird auf den beiliegenden Nachtragshaushaltsplan für das Haushaltsjahr 2020 verwiesen.",
+          "Nachfolgend die Nachtragshaushaltssatzung der Stadt Rothenburg ob der Tauber für das Haushaltsjahr 2020:",
+          "Nachtragshaushaltssatzung der Stadt Rothenburg ob der Tauber für das Haushaltsjahr 2020",
+          "Auf Grund des Art. 68 Abs. 1 i.V.m. Art. 63 ff. der Gemeindeordnung erlässt die Stadt Rothenburg ob der Tauber nachfolgende Nachtragshaushaltssatzung:",
+          "§ 1",
+          "Der als Anlage beigefügte Nachtragshaushaltsplan wird hiermit festgesetzt; dadurch werden",
+          "erhöht um vermindert um und damit der Gesamtbetrag des EUR EUR Haushaltsplanes einschl. der Nachträge gegenüber bis- auf nunmehr her EUR EUR verändert",
+          "a) im Verwaltungshaushalt",
+          "[Tabelle im Original]",
+          "b) im Vermögenshaushalt",
+          "[Tabelle im Original]",
+          "§ 2",
+          "Der Gesamtbetrag der Kreditaufnahmen für Investitionen und Investitionsförderungsmaßnahmen wird von 251.042 EUR um 3.079.384 EUR erhöht und damit auf 3.330.426 EUR neu festgesetzt.",
+          "§ 3",
+          "Der Höchstbetrag der Kassenkredite zur rechtzeitigen Leistung von Ausgaben nach dem Haushaltsplan wird von 750.000 EUR um 250.000 EUR erhöht und damit auf 1.000.000 EUR neu festgesetzt.",
+          "§ 4",
+          "Der Gesamtbetrag der Verpflichtungsermächtigungen zur Leistung von Auszahlungen für Investitionen und Investitionsförderungsmaßnahmen in künftigen Jahren wird von 800.000 EUR vermindert um 800.000 EUR und damit auf 0,00 EUR neu festgesetzt.",
+          "Rothenburg ob der Tauber, 25. September 2020",
+          "Stadt Rothenburg ob der Tauber",
+          "Dr. Naser",
+          "Oberbürgermeister",
+          "Nachrichtliche Angaben:",
+          "Eine Änderung bei den Hebesätzen für die Gemeindesteuern (§ 4 der Haushaltssatzung vom 30.03.2020) ist nicht vorgesehen."
+        ],
+        "costs": [
+          "Siehe Anlage Nachtragshaushaltsplan."
+        ],
+        "decision": [
+          "Der Stadtrat stimmt der Nachtragshaushaltssatzung und dem Nachtragshaushaltsplan der Stadt Rothenburg ob der Tauber für das Haushaltsjahr 2020 zu."
+        ]
+      }
+    },
+    {
+      "number": "6",
+      "title": "Durchführungsvertrag zum vorhabenbezogenen Bebauungsplan Nr. XXXII \"Sondergebiet Montessorischule\"",
+      "reference": "VL-237/2020",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Zum vorhabenbezogenen Bebauungsplan Nr. XXXII „Sondergebiet Montessorischule“ muss ein Durchführungsvertrag mit Vorhaben- und Erschließungsplan abgeschlossen werden.",
+          "Der Durchführungsvertrag (siehe Anlage) regelt u. a. die Verpflichtung zur Durchführung des beantragten Vorhabens durch den Vorhabenträger innerhalb einer vereinbarten Frist. Zusätzlich werden Kostenübernahmen von Planungskosten geregelt.",
+          "Der Abschluss des Durchführungsvertrags mit Vorhaben- und Erschließungsplan ist Voraussetzung für den Satzungsbeschluss. Zum jetzigen Zeitpunkt wurde noch keine Finanzierungsbestätigung vorgelegt."
+        ],
+        "costs": [],
+        "decision": [
+          "Der Stadtrat stimmt dem Durchführungsvertrag samt Anlagen in vorliegender Form zu. Der Oberbürgermeister wird beauftragt, den Durchführungsvertrag mit dem Montessori Förderverein Rothenburg o. d. T. e. V. erst abzuschließen, nachdem die Finanzierung des Vorhabens durch eine ausreichende Bankfinanzierungsbestätigung nachgewiesen wurde."
+        ]
+      }
+    },
+    {
+      "number": "7",
+      "title": "Einrichtung eines Klimaschutzgremiums und Information Klimamanager/in",
+      "reference": "VL-239/2020",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "OB/RD Vorzimmer OB und RD",
+        "background": [
+          "1.",
+          "Der Stadtrat hat in seiner Sitzung vom 30.01.2020 zum Thema Klimabeirat folgenden Beschluss gefasst:",
+          "„Die Einrichtung eines Klimaschutzgremiums (Klimabeirat) wird in die Entscheidung des künftigen Stadtrates verwiesen.“",
+          "Aus Sicht der Verwaltung ist grundsätzlich die Einrichtung eines Klimaschutzgremiums nach wie vor sinnvoll und anzustreben.",
+          "Zunächst ist vom Stadtrat die Entscheidung zu treffen, ob ein entsprechendes Klimaschutzgremium eingerichtet werden soll. Sollte sich der Stadtrat für die Einrichtung eines Klimabeirates aussprechen, gilt es festzulegen, in welcher Form die Beteiligung stattfinden soll.",
+          "In anliegender Liste sind mögliche Beteiligungsformen kursorisch dargestellt, entsprechende Vor- und Nachteile angesprochen. Die dargestellten Vor- und Nachteile stellen natürlich Wertungsgesichtspunkte dar, die je nach persönlicher Einstellung unterschiedlich gewichtet werden können. Zudem erheben die angesprochenen Vor- und Nachteile natürlich keinen Anspruch auf Vollständigkeit.",
+          "Hinzuweisen ist zudem darauf, dass neben den dargestellten Beteiligungsformen natürlich weitere Beteiligungsformen oder entsprechende Mischformen denkbar sind.",
+          "2.",
+          "Zudem hat der Stadtrat in o.g. Sitzung zum Thema Klimaschutzmanager bzw. -managerin folgenden Beschluss gefasst:",
+          "„Eine Teilzeitstelle (50 %) für einen Klimaschutzmanager bzw. -managerin wird im Stellenplan ausgewiesen. Vor der Besetzung dieser Stelle ist auf Grundlage der aktuellen Förderrichtlinien des Freistaates Bayern zu prüfen, ob stattdessen ein externer Klimaschutzmanager mit der Erstellung eines Klimaschutzkonzeptes beauftragt werden soll.“",
+          "Die Stelle ist im aktuellen Stellenplan ausgewiesen.",
+          "Derzeit erfolgt durch die Verwaltung die Abklärung der Förderbedingungen, auch und gerade in Hinblick auf die Trägerschaft der Stelle."
+        ],
+        "costs": [],
+        "decision": [
+          "Die Verwaltung wird beauftragt, ein Klimaschutzgremium entsprechend Alternative 3 der Anlage einzurichten."
+        ]
+      }
+    },
+    {
+      "number": "8",
+      "title": "Verkehrsberuhigter Bereich Ackerweg",
+      "reference": "VL-35/2020",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Straßenverkehrsamt / Verkehrsüberwachung",
+        "background": [
+          "Der Ackerweg ist eine Sackgasse, die nur dem Anliegerverkehr dient. Er erschließt insbesondere zwei Schulen und eine Kita. Deswegen sind hier viele Kinder als Fußgänger und Radfahrer unterwegs, aber auch viele KFZ, die Kinder zu den genannten Einrichtungen bringen.",
+          "Dabei beanspruchen die Fußgänger (Schüler) insbesondere zu den Stoßzeiten die ganze Breite des Ackerwegs. Die Kraftfahrzeuge sind dadurch oftmals gezwungen, langsam hinter her zu fahren. Das ist grundsätzlich an dieser Stelle auch sachgerecht, weil der Ackerweg schmal und niveaugleich ausgebaut ist und keine Flächen für Fußgänger ausgewiesen sind. Lediglich auf der nördlichen Straßenseite ist ein Weg durch eine Rinne abgegrenzt, der aber nicht klar als Gehweg erkennbar ist und deshalb häufig zugeparkt wird.",
+          "Es wurde eine Verkehrsschau am 21.11.2019 durchgeführt, an der neben einem Vertreter der Realschule und der Kita auch die ansässigen Gewerbebetriebe und einige Anwohner teilgenommen haben. Seitens des Straßenverkehrsamtes wurde die Einrichtung eines verkehrsberuhigten Bereichs vorgeschlagen. Die Toppler-Grundschule wurde telefonisch am 16.09.2020 ebenfalls angehört. Die Schüler der Grundschule werden hauptsächlich über den Topplerweg an den Parkplatz P1 (Friedrich-Hörner-Weg) zur Schule gebracht. Im Ergebnis waren alle Beteiligten der Meinung, dass ein verkehrsberuhigter Bereich das richtige Instrument ist, um diesem Umstand auch in rechtlicher Hinsicht Rechnung zu tragen und die Schulwegsicherheit weiter zu erhöhen. Die PI Rothenburg ob der Tauber, die FFW Rothenburg und das BRK wurden hierzu ebenfalls um Stellungnahme gebeten. Seitens der FFW und dem BRK wurden keinerlei Einwände vorgelegt. Die PI Rothenburg war bei der Vorbereitung für den beiliegenden Plan beteiligt. Um den verkehrsberuhigten Bereich ausweisen zu können, muss das sogenannte gemeindliche Einvernehmen durch den Stadtrat erteilt werden.",
+          "Eine Konsequenz davon wird sein, dass sämtliche Parkflächen markiert werden müssen. Nachdem die Anwohner keine Parkflächen benötigen, soll dies zurückhaltend erfolgen und auch der Verkehrsberuhigung dienen. Dabei wäre eine Begrenzung auf 2 Stunden mit Parkscheibenpflicht sinnvoll (Besucher der öffentlichen Einrichtungen). Ein Vorschlag wurde durch das Straßenverkehrsamt erstellt (siehe Anhang). Die Anwohner wurden bereits für die Ausweisung des verkehrsberuhigten Bereichs angehört. Die Rückmeldungen für die Einrichtung des verkehrsberuhigten Bereiches waren durchweg positiv."
+        ],
+        "costs": [],
+        "decision": [
+          "Das gemeindliche Einvernehmen zur Einrichtung eines verkehrsberuhigten Bereichs im Ackerweg wird erteilt. Die Stadt Rothenburg ob der Tauber richtet im Bereich des Ackerwegs einen verkehrsberuhigten Bereich gemäß dem beiliegenden Plan ein."
+        ]
+      }
+    },
+    {
+      "number": "9",
+      "title": "Dinkelsbühler Straße 1, 3 und 5, Nachtrag in die Denkmalliste",
+      "reference": "VL-209/2020",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Das Schulzentrum „Bei der Bleiche“, bestehend aus Mittelschule, Gymnasium mit Turnhalle, der großen Dreifachturnhalle und der umgebenden Grünanlagen wurde durch das Bayer. Landesamt für Denkmalpflege auf eine mögliche Denkmaleigenschaft hin überprüft.",
+          "Hierzu wird Bezug auf die Anlage genommen.",
+          "Die Stadt Rothenburg ob der Tauber erhält im Verfahren die Gelegenheit, sachliche Ergänzungen oder Korrekturen dem Bayer. Landesamt für Denkmalpflege mitzuteilen.",
+          "Als Ergebnis ist festzuhalten, dass seitens des Bayer. Landesamt für Denkmalpflege ein Nachtrag in die Denkmalliste mit folgendem Text erfolgt:",
+          "„ D-5-71-193-959",
+          "Schul- und Sportzentrum \"Bei der Bleiche“:",
+          "Hauptschule, unregelmäßiger Baukörper aus um eine zentrale Halle gruppierten, 1- bis 3geschossigen Flachdachbauten mit durchgehenden Fensterbändern mit grünen Brüstungsfeldern, Rundpfeiler und Decken aus Stahlbetonfertigteilen, 1974-75;",
+          "Gymnasium, unregelmäßiger Baukörper aus um eine zentrale Halle gruppierten, 1- bis 2geschossigen Flachdachbauten, analog zur Hauptschule gestaltet, an der Ostseite Turnhalle, 1976-77;",
+          "große Sporthalle, zum Teil in das Erdreich hineingebauter Stahlskelettbau mit Stahldecke und die Fassaden durchstoßenden Stahlbindern, Südfassade verglaste Stahlkonstruktion mit Fenstern und Türen aus Aluminium, Schmalseiten mit Stahlpanelen und grüner Kunststoffbeschichtung, Mobiltribünen, 1974-75;",
+          "Grünanlage, gestaltete, die Gebäude mit einbeziehende Grünfläche mit Bäumen, Buschwerk und Rasenflächen, 1974-77; Gesamtplanung des Schul- und Sportzentrums und Entwürfe der einzelnen Gebäude von Behnisch & Partner, 1972.",
+          "Aus Sicht der Verwaltung kann dem Eintrag des Schulzentrums „Bei der Bleiche“, bestehend aus Mittelschule, Gymnasium mit Turnhalle, der großen Dreifachturnhalle und der umgebenden Grünanlagen in die Denkmalliste zugestimmt werden.",
+          "Es sollte lediglich die Benennung „Hauptschule“ in „Mittelschule“ im Denkmalbeschrieb geändert werden."
+        ],
+        "costs": [],
+        "decision": [
+          "Mit dem Eintrag des Schulzentrums „Bei der Bleiche“, bestehend aus Mittelschule, Gymnasium mit Turnhalle, der großen Dreifachturnhalle und der umgebenden Grünanlagen in die Denkmalliste besteht seitens der Stadt Rothenburg ob der Tauber mit der entsprechenden Änderung der Benennung Hauptschule in Mittelschule Einverständnis.",
+          "Die Stadt Rothenburg ob der Tauber erteilt hierzu ihr Benehmen gemäß Art. 2 Abs. 1 DSchG."
+        ]
+      }
+    },
+    {
+      "number": "10",
+      "title": "Rekultivierung der alten Hausmülldeponie \"Am Blinkbach\" an der Bossendorfer Steige; Preisanpassung Anlieferung von Aushubmaterial für die Rekultivierung",
+      "reference": "VL-241/2020",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Tiefbau Technik",
+        "background": [
+          "In der Stilllegungsphase hat der Betreiber alle erforderlichen Maßnahmen zur Errichtung des Oberflächenabdeckungssystems nach § 10 DepV Anhang 1 Nr. 2 durchzuführen. Die Rekultivierungsschicht sollte lt. Bescheid vom 06.12.2010, I Punkt 6, spätestens am 31.12.2014 abgeschlossen sein.",
+          "Mit Beschluss des Stadtrates vom 28.11.2019 (VL-299/2019) wurde zur schnelleren Verfüllung bereits einem Anlieferpreis von 10,00 €/m³ Verfüllmaterial für das Jahr 2020 zugestimmt. Um die restliche Deponiefläche von ca. 20.000 m² mit einer 2,00 m dicken Rekultivierungsschicht abzudecken sind ca. 40.000 m³ geeignetes Erdmaterial erforderlich. Um die Rekultivierungsmaßnahme in naher Zukunft abschließen zu können, ist weiterhin auch eine Anlieferung von außerhalb des Stadtgebietes notwendig.",
+          "Es hat sich gezeigt, dass der im letzten Jahr festgelegte Preis durchaus marktkonform war und auch ein höherer Preis erzielbar ist.",
+          "Es wird deshalb vorgeschlagen, den Preis für die Anlieferung von Aushubmaterial zur baulichen Rekultivierung der Deponie auf 11,00 €/m³ zuzüglich der gesetzlichen Umsatzsteuer festzusetzen. Bei einer Anlieferung nach Gewicht ist der Umrechnungsfaktor 1,8 im Verhältnis zum Volumen nach der Abfallwirtschaft und Luftreinhaltung des Bayerischen Landesamtes für Statistik und Datenverarbeitung anzuwenden.",
+          "Auf Grund der rechtlichen Vorgaben ist nur die Anlieferung von beprobtem Material zulässig. Dies haben die Anlieferer auf ihre Kosten zu veranlassen."
+        ],
+        "costs": [],
+        "decision": [
+          "Um für die Rekultivierung der alten Hausmülldeponie „Am Blinkbach“ an der Bossendorfer Steige genügend und geeignetes Erdmaterial zu bekommen, wird das Anlieferentgelt zum 01.01.2021 auf 11,00 €/m³ zuzüglich der gesetzlichen Umsatzsteuer festgelegt. Bei Anlieferung nach Gewicht ist der Umrechnungsfaktor 1,8 im Verhältnis zum Volumen nach der Erhebung der Abfallwirtschaft und Luftreinhaltung des Bayerischen Landesamtes für Statistik anzuwenden."
+        ]
+      }
+    },
+    {
+      "number": "11",
+      "title": "Sicherheitsüberprüfung Kleiner und Großer Lindleinsee",
+      "reference": "VL-242/2020",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Tiefbau Technik",
+        "background": [
+          "Vom Wasserwirtschaftsamt wird auf Grund des mangelhaften Dammzustandes, der unzureichenden Entlastungsmöglichkeit im Hochwasserfall und des damit einhergehenden Schadrisikos eine Sicherheitsüberprüfung der Stauanlagensicherheit des Großen und Kleinen Lindleinsees gefordert.",
+          "Die Sicherheitsüberprüfung kann nur durchgeführt werden, wenn die beiden Seen abgelassen sind (im Herbst).",
+          "Für die Sicherheitsüberprüfung ist eine Förderung mit 75 % der anfallenden Kosten über die „Richtlinie für Zuwendungen für wasserwirtschaftliche Vorhaben“ (RZWas 2018) möglich. Eine spätere bauliche Herstellung der Anlagensicherheit ist ebenfalls förderfähig, der Fördersatz beträgt hierbei 50 %.",
+          "Für den Förderantrag ist ein Beschluss des Stadtrates über die Durchführung der Maßnahme erforderlich. Es muss der vorzeitige Baubeginn beantragt werden, da die Ingenieurleistungen ausgeschrieben werden müssen und die Beauftragung hierfür erst nach Baufreigabe der Förderstelle erfolgen darf.",
+          "Mit der Zustimmung zur Beantragung des vorzeitigen Baubeginns wird bestätigt, dass",
+          "– aufgrund der Zustimmung zum vorzeitigen Maßnahmenbeginn kein Rechtsanspruch auf eine staatliche Förderung abgeleitet werden kann,",
+          "– die Zustimmung zum vorzeitigen Maßnahmenbeginn keine Zusicherung im Sinn des Art. 38 BayVwVfG auf Erlass eines Zuwendungsbescheids darstellt,",
+          "– eine etwaige spätere Förderung nach den dann jeweils geltenden Zuwendungsrichtlinien insbesondere mit dem dann geltenden Zuwendungssatz erfolgen wird,",
+          "– der Antragsteller das Finanzrisiko für das Vorhaben selbst zu tragen hat und",
+          "– die Kosten einer Vorfinanzierung nicht zuwendungsfähig sind."
+        ],
+        "costs": [
+          "Mittel in Höhe von EUR 95.000,-- sind bei HhSt. 0.6900.5142 in den Nachtragshaushalt 2020 einzuplanen."
+        ],
+        "decision": [
+          "Die Durchführung der Sicherheitsüberprüfung des Großen und Kleinen Lindleinsees durch ein Ingenieurbüro wird beschlossen.",
+          "Der vorzeitige Baubeginn für die Sicherheitsüberprüfung Kleiner und Großer Lindleinsee ist zu beantragen, unter Bestätigung der folgenden Punkte:",
+          "– aufgrund der Zustimmung zum vorzeitigen Maßnahmenbeginn kann kein Rechtsanspruch auf eine staatliche Förderung abgeleitet werden,",
+          "– die Zustimmung zum vorzeitigen Maßnahmenbeginn stellt keine Zusicherung im Sinn des Art. 38 BayVwVfG auf Erlass eines Zuwendungsbescheids dar,",
+          "– eine etwaige spätere Förderung wird nach den dann jeweils geltenden Zuwendungsrichtlinien insbesondere mit dem dann geltenden Zuwendungssatz erfolgen,",
+          "– der Antragsteller hat das Finanzrisiko für das Vorhaben selbst zu tragen und",
+          "– die Kosten einer Vorfinanzierung sind nicht zuwendungsfähig.",
+          "Die erforderlichen Haushaltsmittel sind in den Nachtragshaushalt 2020 einzuplanen."
+        ]
+      }
+    },
+    {
+      "number": "12",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "13",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}
