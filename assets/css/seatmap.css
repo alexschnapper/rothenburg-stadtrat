@@ -190,8 +190,8 @@ h1 {
 
 .seatmap-card {
   overflow: hidden;
-  background: rgba(255, 255, 255, 0.92);
-  border: 1px solid rgba(90, 70, 48, 0.12);
+  background: var(--surface);
+  border: 1px solid var(--line);
   border-radius: var(--radius-xl);
 }
 
@@ -210,6 +210,7 @@ h1 {
 
 .card-head p {
   margin: 0;
+  line-height: 1.5;
   color: var(--muted);
 }
 
@@ -643,14 +644,20 @@ h1 {
   border-left: 1px solid var(--line);
 }
 
+/* Linien und Knöpfe reichen auch bei kurzem Inhalt bis zum Rand. */
+.info-panel > div {
+  width: 100%;
+}
+
 .info-panel h3 {
   margin: var(--space-3) 0 var(--space-2);
-  font-size: var(--text-2xl);
+  font-size: var(--text-xl);
   line-height: 1.25;
   overflow-wrap: break-word;
 }
 
 .info-panel p {
+  margin: var(--space-2) 0;
   color: var(--muted);
   line-height: 1.55;
 }
@@ -746,6 +753,11 @@ dl div[hidden] {
   text-decoration: none;
 }
 
+.info-panel .primary-button,
+.info-panel .secondary-button {
+  min-height: 44px;
+}
+
 .primary-button[hidden],
 .motions-link[hidden] {
   display: none;
@@ -763,8 +775,7 @@ dl div[hidden] {
 
 .back-button {
   display: none;
-  min-height: 44px;
-  margin-top: var(--space-4);
+  margin-top: var(--space-3);
 }
 
 /* Knöpfe für Fraktionen und Stadtspitze */
@@ -2002,18 +2013,20 @@ dl div[hidden] {
 }
 
 .explanation article {
-  padding: var(--space-4) var(--space-6);
-  background: rgba(255, 255, 255, 0.55);
-  border: 1px solid rgba(90, 70, 48, 0.1);
-  border-radius: 16px;
+  padding: var(--space-6);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
 }
 
 .explanation h2 {
-  margin-top: 0;
-  font-size: var(--text-base);
+  margin: 0 0 var(--space-1);
+  font-size: var(--text-xl);
 }
 
 .explanation p {
+  margin: 0;
+  line-height: 1.6;
   max-width: 900px;
 }
 
@@ -2143,7 +2156,7 @@ code {
   }
 
   .layout {
-    grid-template-columns: minmax(0, 1fr) 280px;
+    grid-template-columns: minmax(0, 1fr) clamp(280px, 26%, 320px);
   }
 
   .map-wrap {
@@ -2157,17 +2170,7 @@ code {
     min-width: 0;
   }
 
-  .info-panel > div {
-    width: 100%;
-  }
-
-  .info-panel h3 {
-    margin-top: var(--space-3);
-    font-size: var(--text-xl);
-  }
-
   .info-panel p {
-    margin-top: var(--space-2);
     font-size: var(--text-md);
   }
 
@@ -2208,8 +2211,12 @@ code {
     padding: var(--space-2) 0;
   }
 
-  .primary-button {
+  /* Seitlich schmaler, damit die Beschriftung in eine Zeile passt */
+  .info-panel .primary-button,
+  .motions-link {
     width: 100%;
+    padding-right: var(--space-3);
+    padding-left: var(--space-3);
     text-align: center;
   }
 
@@ -2238,13 +2245,31 @@ code {
   }
 
   .info-panel {
-    min-height: 250px;
     border-top: 1px solid var(--line);
     border-left: 0;
   }
+}
 
-  .explanation {
-    grid-template-columns: 1fr;
+/* Nur Tablet: Angaben und Mitglieder in zwei Spalten */
+
+@media (min-width: 601px) and (max-width: 900px) {
+  .info-panel dl,
+  #detailMembersList {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: var(--space-8);
+  }
+
+  .info-panel dl {
+    margin: var(--space-4) 0;
+  }
+
+  #detailCommitteesRow {
+    grid-column: 1 / -1;
+  }
+
+  .motions-link {
+    margin: 0 var(--space-2) 0 0;
   }
 }
 
@@ -2355,6 +2380,7 @@ code {
   .card-head {
     flex-direction: column;
     align-items: stretch;
+    gap: var(--space-3);
     padding: var(--space-4);
   }
 
@@ -2372,12 +2398,11 @@ code {
   }
 
   .info-panel {
-    min-height: auto;
-    padding: var(--space-6) var(--space-4);
+    padding: var(--space-5) var(--space-4);
   }
 
-  .info-panel h3 {
-    font-size: var(--text-xl);
+  .info-panel dl {
+    margin: var(--space-4) 0;
   }
 
   .legend-area {
@@ -2480,11 +2505,11 @@ code {
   }
 
   .explanation {
-    padding: 0 var(--space-3);
+    padding: 0 var(--space-4);
   }
 
   .explanation article {
-    padding: var(--space-4);
+    padding: var(--space-5) var(--space-4);
   }
 
   .text-page {
