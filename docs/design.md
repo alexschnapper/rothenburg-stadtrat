@@ -13,12 +13,23 @@ Seite lädt diese Datei vor den anderen CSS-Dateien.
 - **Rundungen:** `--radius-sm` für Eingabefelder, `--radius-md` für Hinweise und
   Schaltflächen im Raster, `--radius-lg` für Karten, `--radius-xl` für große
   Flächen und `--radius-pill` für runde Knöpfe und Marken.
+- **Abstände:** `--space-1` bis `--space-12` für `margin`, `padding` und `gap`,
+  die Zahl mal 4 px. Innenabstand von Karten: `--space-6`, auf dem Smartphone
+  `--space-4` an den Seiten, ebenso der Rand der Seite. `--space-4` trennt
+  Absätze und Karten im Raster, `--space-6` Abschnitte.
+- **Schatten:** nur für Flächen, die über anderen liegen (`--shadow-popover`).
+  Karten heben sich durch Fläche und Rahmen ab.
+- **Verläufe:** nur, wenn sie etwas bedeuten, wie die Schraffur für Planwerte.
 
-`npm run lint:css` meldet feste Farben bei Text, Rahmen und Hintergrund sowie
-feste Schriftgrößen in `rem`.
+`npm run lint:css` meldet feste Farben bei Text, Rahmen und Hintergrund, feste
+Schriftgrößen in `rem`, feste Abstände ab 4 px und feste Farben in Schatten.
 
 ## Ausnahmen
 
+- **Abstände:** Werte bis 3 px gleichen Linien und Zeichen aus. Werte in `em`
+  wachsen mit der Schrift. Andere Einzelwerte brauchen einen Kommentar mit
+  Grund, zum Beispiel der Platz für die Achse eines Diagramms.
+- **Schatten im Saalplan** zeigen, welcher Platz ausgewählt ist, und bleiben.
 - **Zeichnungen:** Saalplan, Monitor und Karte haben eigene Farben, die nur dort
   vorkommen. Ihre Schriftgrößen in `px` beziehen sich auf die Zeichnung und
   nicht auf den Bildschirm.
