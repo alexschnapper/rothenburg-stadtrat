@@ -168,45 +168,6 @@
   border-radius: var(--radius-pill);
 }
 
-/* Sitzverteilung als Fächer, jedes Segment führt zur Fraktion. */
-.council-fan {
-  display: block;
-  width: 100%;
-  max-width: 26rem;
-  margin: var(--space-3) auto;
-}
-
-.council-fan path {
-  fill: var(--faction);
-  stroke: var(--surface-soft);
-  stroke-width: 3px;
-}
-
-.council-fan a:hover path {
-  opacity: 0.85;
-}
-
-.council-fan text {
-  font-size: 14px;
-  text-anchor: middle;
-  fill: var(--on-faction, var(--text-soft));
-}
-
-.council-fan a text {
-  font-size: 12px;
-  font-weight: 750;
-}
-
-.council-fan .council-fan-count {
-  font-size: 16px;
-}
-
-.council-fan .council-fan-number {
-  font-size: 40px;
-  font-weight: 800;
-  fill: var(--ink);
-}
-
 .council-page .council-fan-legend {
   display: flex;
   flex-wrap: wrap;
@@ -387,10 +348,6 @@
 
   .faction-tag {
     border: 1px solid;
-  }
-
-  .council-fan {
-    forced-color-adjust: none;
   }
 }
 

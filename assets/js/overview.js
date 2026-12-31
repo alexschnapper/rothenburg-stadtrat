@@ -12,32 +12,6 @@ function showOverview(id, ...content) {
 const overviewMain = (text) => createElement("p", "overview-main", text);
 const overviewNote = (text) => createElement("p", "overview-note", text);
 
-function showSeatmapOverview([factions, councilMembers]) {
-  const list = createElement(
-    "ul",
-    "overview-factions",
-    ...factions.map(({ id, shortName, color, textColor }) => {
-      const seats = councilMembers.filter(
-        ({ factionId }) => factionId === id
-      ).length;
-      const item = createElement("li", "", `${shortName} ${seats}`);
-
-      item.style.backgroundColor = color;
-      item.style.color = textColor;
-
-      return item;
-    })
-  );
-  list.setAttribute("role", "list");
-
-  showOverview(
-    "overviewSeatmap",
-    overviewMain(`${councilMembers.length} Mitglieder`),
-    overviewNote(`in ${factions.length} Fraktionen, mit Zahl der Sitze:`),
-    list
-  );
-}
-
 function showMeetingOverview({ updatedAt, meetings }, now = new Date()) {
   const { main } = selectMeetings(meetings, now);
 
@@ -128,10 +102,6 @@ async function loadOverview(files, show) {
   }
 }
 
-loadOverview(
-  ["data/factions.json", "data/council-members.json"],
-  showSeatmapOverview
-);
 setupOverviewSearch();
 loadOverview(["data/meeting-counts.json"], showSearchOverview);
 loadOverview(["data/budget.json"], ([budget]) => showBudgetOverview(budget));

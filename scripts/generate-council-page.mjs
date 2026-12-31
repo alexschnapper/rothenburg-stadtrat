@@ -79,6 +79,46 @@ export function fanSegments(counts) {
 const factionStyle = ({ color, textColor }) =>
   `style="--faction: ${color}; --on-faction: ${textColor}"`;
 
+// "wrap" umschließt jedes Segment, zum Beispiel mit einem Link.
+function createFan(factions, seats, wrap) {
+  const total = seats.reduce((sum, count) => sum + count, 0);
+  const segments = fanSegments(seats).map(({ path, middle: [x, y] }, index) => {
+    const { name, shortName } = factions[index];
+
+    return `              ${wrap(
+      `<title>${escapeHtml(name)}: ${countText(seats[index], "Sitz", "Sitze")}</title>` +
+        `<path d="${path}"/>` +
+        `<text x="${x}" y="${(y - 1).toFixed(1)}">${escapeHtml(shortName)}</text>` +
+        `<text class="council-fan-count" x="${x}" y="${(y + 14).toFixed(1)}">${seats[index]}</text>`,
+      factions[index]
+    )}`;
+  });
+
+  return `<svg class="council-fan" viewBox="0 0 ${FAN.width} ${FAN.height}" aria-hidden="true">
+${segments.join("\n")}
+              <text class="council-fan-number" x="${FAN.width / 2}" y="${FAN.height - 24}">${total}</text>
+              <text x="${FAN.width / 2}" y="${FAN.height - 6}">Mitglieder</text>
+            </svg>`;
+}
+
+/*
+ * Fächer für die Karte auf der Übersicht. Die ganze Karte ist ein Link,
+ * deshalb haben die Segmente keine eigenen.
+ */
+export function createOverviewFan({ factions, councilMembers }) {
+  const seats = factions.map(
+    ({ id }) => councilMembers.filter(({ factionId }) => factionId === id).length
+  );
+  const list = factions
+    .map(({ shortName }, index) => `${escapeHtml(shortName)} ${seats[index]}`)
+    .join(", ");
+
+  return `            ${createFan(factions, seats, (content, faction) =>
+    `<g ${factionStyle(faction)}>${content}</g>`
+  )}
+          <p class="overview-note">${councilMembers.length} Mitglieder in ${factions.length} Fraktionen<span class="visually-hidden">: ${list}</span></p>`;
+}
+
 export function createCouncilPage({
   people,
   factions,
@@ -116,17 +156,9 @@ export function createCouncilPage({
    * Die Grafik ist Schmuck: Dieselben Links stehen darunter als Liste. Deshalb
    * sind die Segmente nur mit Maus und Finger erreichbar.
    */
-  const fan = `<svg class="council-fan" viewBox="0 0 ${FAN.width} ${FAN.height}" aria-hidden="true">
-${fanSegments(seats)
-  .map(({ path, middle: [x, y] }, index) => {
-    const faction = factions[index];
-
-    return `              <a href="#fraktion-${faction.id}" tabindex="-1" ${factionStyle(faction)}><title>${escapeHtml(faction.name)}: ${countText(seats[index], "Sitz", "Sitze")}</title><path d="${path}"/><text x="${x}" y="${(y - 1).toFixed(1)}">${escapeHtml(faction.shortName)}</text><text class="council-fan-count" x="${x}" y="${(y + 14).toFixed(1)}">${seats[index]}</text></a>`;
-  })
-  .join("\n")}
-              <text class="council-fan-number" x="${FAN.width / 2}" y="${FAN.height - 24}">${councilMembers.length}</text>
-              <text x="${FAN.width / 2}" y="${FAN.height - 6}">Mitglieder</text>
-            </svg>`;
+  const fan = createFan(factions, seats, (content, faction) =>
+    `<a href="#fraktion-${faction.id}" tabindex="-1" ${factionStyle(faction)}>${content}</a>`
+  );
   const { women, men } = composition;
   const share = Math.round((women / (women + men)) * 100);
 
@@ -321,8 +353,8 @@ ${committees.map(createCommittee).join("\n")}
 
 export function insertCouncil(html, content) {
   return html.replace(
-    /( *<!-- Stadtrat: erzeugt [^\n]*-->\n)[\s\S]*?(\n *<!-- Ende Stadtrat -->)/,
-    (_, start, end) => start + content + end
+    /( *<!-- Stadtrat: erzeugt [^\n]*-->\n)[\s\S]*?( *<!-- Ende Stadtrat -->)/,
+    (_, start, end) => `${start}${content}\n${end}`
   );
 }
 
@@ -341,13 +373,17 @@ export function readCouncilData() {
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
-  const file = new URL(PAGE, root);
+  const data = readCouncilData();
 
-  await writeFile(
-    file,
-    insertCouncil(
-      await readFile(file, "utf8"),
-      createCouncilPage(readCouncilData())
-    )
-  );
+  for (const [page, create] of [
+    [PAGE, createCouncilPage],
+    ["index.html", createOverviewFan]
+  ]) {
+    const file = new URL(page, root);
+
+    await writeFile(
+      file,
+      insertCouncil(await readFile(file, "utf8"), create(data))
+    );
+  }
 }

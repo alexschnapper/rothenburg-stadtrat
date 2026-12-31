@@ -2,6 +2,7 @@ import { readFileSync } from "node:fs";
 import { describe, expect, test } from "vitest";
 import {
   createCouncilPage,
+  createOverviewFan,
   fanSegments,
   insertCouncil,
   readCouncilData
@@ -28,6 +29,13 @@ test("stadtrat.html ist aktuell", () => {
   const html = readFileSync("stadtrat.html", "utf8");
 
   expect(insertCouncil(html, createCouncilPage(data))).toBe(html);
+});
+
+test("der Fächer auf der Übersicht ist aktuell", () => {
+  const html = readFileSync("index.html", "utf8");
+
+  expect(html).toContain('class="council-fan"');
+  expect(insertCouncil(html, createOverviewFan(data))).toBe(html);
 });
 
 describe("Besetzung der Ausschüsse", () => {
