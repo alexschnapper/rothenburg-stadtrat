@@ -421,6 +421,16 @@ Die Gewerbesteuer 2018 ist wie 2011 bis 2013 Plan plus genannte Abweichung; der
 Nachtragshaushalt 2020 bestätigt sie. Der Plan der Schlüsselzuweisung 2018 stammt
 aus dem Sitzungspaket vom 26.07.2018 (PDF-Seite 5).
 
+Zwei weitere Fundstellen sind bekannt, aber nicht übernommen:
+
+- Einrichtungen vor 2019: Das Sitzungspaket vom 08.02.2018 (PDF-Seiten 5 und 6)
+  nennt für 29 Einrichtungen den Saldo aus Rechnung 2016, Plan 2017 und Entwurf
+  2018. `facilities.json` braucht Einnahmen und Ausgaben getrennt, und 2018 ist
+  nur der Entwurf.
+- Schlüsselzuweisung 2017: Der Halbjahresbericht im Sitzungspaket vom 26.07.2018
+  (PDF-Seite 5) nennt 439.660 € für das erste Halbjahr 2017, bei 440.000 € im
+  Plan. Ob das der Jahresbetrag ist, steht dort nicht.
+
 Bei der Rücklage passen die Unterlagen der Stadt nicht ganz zusammen: Die
 Jahresrechnung 2017 endet mit 592.142,46 €, die von 2018 beginnt mit
 544.142,46 €. Ende 2018 nennt die Jahresrechnung 473.253,81 €, der

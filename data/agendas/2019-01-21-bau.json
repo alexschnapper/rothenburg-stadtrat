@@ -1,0 +1,85 @@
+{
+  "meeting": {
+    "committee": "bau",
+    "date": "2019-01-21",
+    "time": "18:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2019-01-15",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 10.12.2018",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Bauausschuss",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2.1",
+      "title": "Karl-Rahn-Weg 4, Neubau eines Einfamilienhauses mit Doppelgarage",
+      "reference": "VL-258/2018",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Die Antragsteller beantragen den Neubau eines Einfamilienhauses mit Doppelgarage und Geräteraum auf dem Anwesen Karl-Rahn-Weg 4. Das Bauvorhaben befindet sich im Geltungsbereich des Bebauungsplanes Nr. XVII „Philosophenweg“.",
+          "Bauplanungsrecht:",
+          "Für das Bauvorhaben werden Befreiungen von der im Bebauungsplan festgesetzten Erdgeschossfußbodenhöhe von 410,20 üNN um 0,60 m auf 410,80 üNN und der festgesetzten Firsthöhe von 8,00 m um 0,90 m auf 8,90 m (gemessen ab EFH 410,80 üNN) beantragt.",
+          "Zusätzlich wurde eine Befreiung von der Dachgestaltung der Garage beantragt. Die Doppelgarage mit Geräteraum sollte mit einem Flachdach anstatt mit einem Satteldach errichtet werden. In der Vergangenheit wurden bereits Befreiungen hinsichtlich der Dachgestaltung von baulichen Anlagen mit einem Flachdach erteilt. Der Anteil der baulichen Anlagen mit einem Flachdach war jedoch untergeordnet. Bei der beantragten Doppelgarage mit Geräteraum entsteht ein über den bereits genehmigten Umfang hinaus höherer Anteil an Flachdach in Bezug auf das geplante Hauptgebäude.",
+          "Der Bauherr hat sich nach einem persönlichen Gespräch im Stadtbauamt dazu entschieden auf die Garage ein Satteldach zu errichten. Der Flachdachanteil wird deutlich reduziert und wirkt dadurch untergeordnet. Der First des Garagendaches wird entgegensetzt zur Firstrichtung des Hauptgebäudes errichtet. Hierfür ist eine Befreiung erforderlich, die städtebaulich vertretbar ist. Die geänderten Pläne der Garage werden derzeit noch erstellt und dem Gremium in der Bauausschusssitzung vorgestellt.",
+          "Bauordnungsrecht:",
+          "Das Bauvorhaben hält die gesetzlichen Abstandsflächen nach Art. 6 BayBO ein. Es wurden zwei Stellplätze nachgewiesen."
+        ],
+        "costs": [],
+        "decision": [
+          "Das gemeindliche Einvernehmen zum o. g. Bauvorhaben wird mit den beantragten Befreiungen hinsichtlich der festgesetzten Erdgeschossfußbodenhöhe, der Firsthöhe, der teilweisen Dachgestaltung als Flachdach und der Firstrichtung (Garage) erteilt."
+        ]
+      }
+    },
+    {
+      "number": "2.2",
+      "title": "Erlbacher Straße 48, Abbruch des bestehenden Lebensmittelmarktes sowie des Bäckercafés, Errichtung eines Lebensmittelmarktes",
+      "reference": "VL-329/2018",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Vorhaben:",
+          "Der bestehende Lebensmittelmarkt sowie das Bäckercafé sollen abgebrochen werden. Auf dem Grundstück soll dann ein neuer Lebensmittelmarkt errichtet werden.",
+          "Bauplanungsrecht:",
+          "Das betroffene Grundstück ist im Flächennutzungsplan als gemischte Baufläche ausgewiesen. Als großflächiger Einzelhandelsbetrieb wäre dieser neue Lebensmittelmarkt nur in einem Sondergebiet zulässig.",
+          "Aufgrund der Tatsache, dass bereits schon ein Lebensmittelmarkt auf dem Grundstück vorhanden ist und dieser lediglich durch einen Neubau so ersetzt wird, ist wegen des Bestandsschutzes kein Bauleitplanverfahren erforderlich.",
+          "Die Landesplanungsbehörde erhebt keine Einwände gegen das Vorhaben.",
+          "Die Überschreitung der höchstzulässigen Grundflächenzahl wird durch die Anlegung eines begrünten Flachdaches sowie einer gesonderten Ausführung der Außenanlagen und Anpflanzungen kompensiert.",
+          "Bauordnungsrecht:",
+          "Zur Wahrung öffentlich-rechtlich geschützter nachbarlicher Belange wurde die Nachbarbeteiligung durch öffentliche Bekanntmachung durchgeführt. Während der Auslegung für die Dauer eines Monats wurden keine Einwände gegen das Bauvorhaben vorgetragen.",
+          "Die erforderlichen Stellplätze werden nachgewiesen.",
+          "Der vorbeugende Brandschutz wird durch einen Prüfsachverständigen bescheinigt.",
+          "Sämtliche am Verfahren beteiligten Träger öffentlicher Belange erheben keine grundsätzlichen Bedenken gegen das Bauvorhaben."
+        ],
+        "costs": [],
+        "decision": [
+          "Das gemeindliche Einvernehmen zum Abbruch des bestehenden Lebensmittelmarktes sowie des Bäckercafés und zur Errichtung eines Lebensmittelmarktes wird erteilt. Der Überschreitung der Obergrenze bei der Grundflächenzahl wird gem. § 17 Abs. 2 Satz 1 BauNVO zugestimmt."
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "4",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}
