@@ -14,9 +14,9 @@ import { versionAssets } from "./version-assets.mjs";
  */
 const ROOT = resolve(fileURLToPath(new URL("../", import.meta.url)));
 
-export const OUTPUT_DIRECTORY = "_site";
+const OUTPUT_DIRECTORY = "_site";
 export const SITE_FILES = ["neuigkeiten.xml", "package.json"];
-export const SITE_DIRECTORIES = ["assets", "data", "haushalt"];
+const SITE_DIRECTORIES = ["assets", "data", "haushalt"];
 
 export async function buildSite({
   output = join(ROOT, OUTPUT_DIRECTORY),

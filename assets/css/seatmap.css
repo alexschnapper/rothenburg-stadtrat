@@ -2100,19 +2100,60 @@ dl div[hidden] {
   line-height: 1.4;
 }
 
-.overview-factions {
-  display: flex;
-  flex-wrap: wrap;
-  gap: var(--space-2);
-  margin: var(--space-3) 0 0;
-  padding: 0;
-  list-style: none;
+/* Sitzverteilung als Fächer, auf der Übersicht und der Seite "Stadtrat" */
+.council-fan {
+  display: block;
+  width: 100%;
+  max-width: 26rem;
+  margin: var(--space-3) auto;
 }
 
-.overview-factions li {
-  padding: 2px var(--space-3);
+.council-fan path {
+  fill: var(--faction);
+  stroke: var(--fan-gap, var(--surface-soft));
+  stroke-width: 3px;
+}
+
+.council-fan a:hover path {
+  opacity: 0.85;
+}
+
+.council-fan text {
+  font-size: 14px;
+  text-anchor: middle;
+  fill: var(--on-faction, var(--text-soft));
+}
+
+.council-fan :is(a, g) text {
+  font-size: 12px;
   font-weight: 750;
-  border-radius: var(--radius-pill);
+}
+
+.council-fan .council-fan-count {
+  font-size: 16px;
+}
+
+.council-fan .council-fan-number {
+  font-size: 40px;
+  font-weight: 800;
+  fill: var(--ink);
+}
+
+.overview-card .council-fan {
+  --fan-gap: var(--surface);
+
+  max-width: 20rem;
+  margin-top: 0;
+}
+
+.overview-card .council-fan + .overview-note {
+  text-align: center;
+}
+
+@media (forced-colors: active) {
+  .council-fan {
+    forced-color-adjust: none;
+  }
 }
 
 .overview-card:hover {

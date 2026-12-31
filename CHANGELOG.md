@@ -9,6 +9,7 @@ Die Versionsnummern folgen [Semantic Versioning](https://semver.org/lang/de/).
 
 ### Added
 
+- Seite „Stadtrat“: Stadtspitze, Fraktionen mit allen Mitgliedern und Ausschüsse mit Besetzung, Vertretungen, nächster Sitzung und Beschluss, dazu die Sitzverteilung als Fächer; sie ersetzt den Sitzplan in der Navigation, der weiter unter `sitzplan.html` erreichbar ist
 - Alle Seiten zeigen bei langsamem Netz nach einer halben Sekunde „Daten werden geladen …“; der Sitzplan nennt ohne JavaScript, was fehlt
 - README: zwei Diagramme und eine Liste zeigen, wie aus den Unterlagen der Stadt die Website entsteht; dazu die Zahl der Tests, wofür sie gut sind und was sie nicht abdecken
 - `npm run build:site` stellt die fertige Website auch ohne GitHub zusammen; das Deployment nutzt denselben Befehl
@@ -62,6 +63,8 @@ Die Versionsnummern folgen [Semantic Versioning](https://semver.org/lang/de/).
 ### Changed
 
 - Sitzplan: `seatmap.js` ist in Plan, Details, Bedienung und Start aufgeteilt, die doppelten Funktionen für den zentralen Bildschirm sind zusammengelegt; ohne sichtbare Änderung
+- Übersicht: Die Karte „Stadtrat“ zeigt die Sitzverteilung als Fächer, auch ohne JavaScript, und beschreibt die neue Seite
+- Code-Review: wiederholte Abläufe für die minütliche Aktualisierung, das Scrollen und das Entfernen privater Angaben beim Import zusammengelegt, zwei ungenutzte Texte entfernt; ohne sichtbare Änderung
 - Name, Adressen und Gremien der Kommune stehen gemeinsam in `data/municipality.json` statt verteilt in den Skripten; `validate:data` prüft die Datei
 - Prüfungen auf GitHub: Browser-Tests laufen in vier Jobs gleichzeitig, überholte Läufe eines Pull Requests werden abgebrochen, Actions sind auf einen Commit festgelegt und ein vergessenes `test.only` lässt die Prüfung scheitern
 - Haushalt: „Was die Stadt je Einwohner kostet“ heißt jetzt „Was die Stadt pro Person einsetzt“ und ist einfacher erklärt; 2021 gilt die Einwohnerzahl vom 31.12. statt vom 30.06.

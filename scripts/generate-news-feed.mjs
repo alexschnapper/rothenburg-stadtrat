@@ -12,6 +12,7 @@ const FEED_LENGTH = 30;
 const AREA_NAMES = {
   sessions: "Sitzungen",
   budget: "Haushalt",
+  council: "Stadtrat",
   seatmap: "Sitzplan",
   website: "Website"
 };

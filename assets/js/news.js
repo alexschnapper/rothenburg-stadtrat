@@ -5,6 +5,7 @@
 const NEWS_AREAS = {
   sessions: "Sitzungen",
   budget: "Haushalt",
+  council: "Stadtrat",
   seatmap: "Sitzplan",
   website: "Website"
 };

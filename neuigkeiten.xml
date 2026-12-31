@@ -9,6 +9,14 @@
     <lastBuildDate>Thu, 31 Dec 2026 12:00:00 GMT</lastBuildDate>
     <atom:link href="https://alexschnapper.github.io/rothenburg-stadtrat/neuigkeiten.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Neue Seite: Wer im Stadtrat und in den Ausschüssen sitzt</title>
+      <link>https://alexschnapper.github.io/rothenburg-stadtrat/stadtrat.html</link>
+      <guid isPermaLink="false">2026-12-31: Neue Seite: Wer im Stadtrat und in den Ausschüssen sitzt</guid>
+      <pubDate>Thu, 31 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Stadtrat</category>
+      <description>Alle 24 Mitglieder auf einen Blick, mit Fraktion, Ausschüssen und Vertretungen. Dazu die fünf Ausschüsse mit ihrer Besetzung, der nächsten Sitzung und dem Beschluss als Quelle. Der Sitzplan ist von dort aus verlinkt.</description>
+    </item>
+    <item>
       <title>Bauausschuss vom Januar 2019 und Beschlüsse aus 2017 bis 2019</title>
       <link>https://alexschnapper.github.io/rothenburg-stadtrat/sitzungen.html?sitzung=2019-01-21-bau#agenda</link>
       <guid isPermaLink="false">2026-12-31: Bauausschuss vom Januar 2019 und Beschlüsse aus 2017 bis 2019</guid>

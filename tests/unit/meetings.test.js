@@ -2,7 +2,8 @@ import { afterEach, describe, expect, test, vi } from "vitest";
 import {
   createMeetings,
   loadMeetings,
-  mergePastMeetings
+  mergePastMeetings,
+  withCommittees
 } from "../../scripts/update-meetings.mjs";
 
 const NOW = new Date("2027-01-10T12:00:00Z");
@@ -219,4 +220,14 @@ describe("Abruf", () => {
       loadMeetings({ fallbackUrl: "https://example.com/meetings.json" })
     ).resolves.toBeNull();
   });
+});
+
+test("ergänzt das Gremium je Termin", () => {
+  expect(
+    withCommittees([
+      { title: "Stadtrat – Verabschiedung Haushalt" },
+      { title: "Ausschuss für Finanz-, Wirtschafts-, Personalangelegenheiten – 1. Lesung" },
+      { title: "Bürgerversammlung" }
+    ]).map(({ committee }) => committee)
+  ).toEqual(["council", "finanz", null]);
 });

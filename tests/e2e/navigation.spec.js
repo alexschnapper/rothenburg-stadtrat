@@ -2,12 +2,13 @@ import { expect, test } from "@playwright/test";
 
 const SECTIONS = [
   ["Übersicht", /\/(index\.html)?$/, "Stadtrat Rothenburg – direkt durchstöbern"],
-  ["Sitzplan", /\/sitzplan\.html$/, "Sitzordnung des Rothenburger Stadtrats"],
+  ["Stadtrat", /\/stadtrat\.html$/, "Der Rothenburger Stadtrat"],
   ["Sitzungen", /\/sitzungen\.html$/, "Sitzungen des Stadtrats"],
   ["Haushalt", /\/haushalt\.html$/, "Haushalt der Stadt Rothenburg ob der Tauber"]
 ];
 const PAGES = [
   "/",
+  "/stadtrat.html",
   "/sitzplan.html",
   "/sitzungen.html",
   "/haushalt.html",

@@ -282,14 +282,6 @@ function resetSelection() {
   updateMobileSummary();
 }
 
-function scrollBehavior() {
-  return window.matchMedia(
-    "(prefers-reduced-motion: reduce)"
-  ).matches
-    ? "auto"
-    : "smooth";
-}
-
 /*
  * Holt die Details ins Bild, wenn sie unter dem Plan liegen und die
  * Auswahl per Maus oder Touch erfolgte. Bei Tastaturbedienung bleibt die

@@ -64,6 +64,7 @@ describe("UI-Texte", () => {
       "site.skipLink",
       "site.navigationLabel",
       "site.overviewLink",
+      "site.councilLink",
       "site.seatmapLink",
       "site.sessionsLink",
       "site.budgetLink",
@@ -269,9 +270,7 @@ describe("UI-Texte", () => {
       "footer.contributeLink",
 
       "errors.dataLoadTitle",
-      "errors.dataLoadText",
-      "errors.missingOfficialsLayer",
-      "errors.missingSeatsLayer"
+      "errors.dataLoadText"
     ];
 
     const invalidPaths = requiredTextPaths.filter(

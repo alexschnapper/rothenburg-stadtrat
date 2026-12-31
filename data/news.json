@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-12-31",
+    "area": "council",
+    "title": "Neue Seite: Wer im Stadtrat und in den Ausschüssen sitzt",
+    "text": "Alle 24 Mitglieder auf einen Blick, mit Fraktion, Ausschüssen und Vertretungen. Dazu die fünf Ausschüsse mit ihrer Besetzung, der nächsten Sitzung und dem Beschluss als Quelle. Der Sitzplan ist von dort aus verlinkt.",
+    "href": "stadtrat.html"
+  },
+  {
+    "date": "2026-12-31",
     "area": "sessions",
     "title": "Bauausschuss vom Januar 2019 und Beschlüsse aus 2017 bis 2019",
     "text": "Die Tagesordnung vom 21. Januar 2019 ist eingepflegt, dazu fünf Beschlüsse. Es geht zum Beispiel um den Neubau eines Lebensmittelmarktes, den Straßennamen „Am Rödlein“ und Mehrkosten bei der Abfallentsorgung.",

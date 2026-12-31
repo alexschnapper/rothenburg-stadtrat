@@ -1,0 +1,739 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta
+    http-equiv="Content-Security-Policy"
+    content="default-src 'none'; script-src 'self'; style-src 'self'; style-src-attr 'unsafe-inline'; img-src 'self'; connect-src 'self'; form-action 'self'; base-uri 'none'"
+  >
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1"
+  >
+
+  <meta
+    name="description"
+    content="Wer im Stadtrat Rothenburg ob der Tauber sitzt: Stadtspitze, Fraktionen, alle Mitglieder und die Besetzung der Ausschüsse"
+  >
+
+  <title>Stadtrat und Ausschüsse – Stadtrat Rothenburg</title>
+
+  <!-- Vorschau: erzeugt von scripts/site-layout.mjs -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="de_DE">
+  <meta property="og:site_name" content="Stadtrat Rothenburg ob der Tauber">
+  <meta property="og:title" content="Stadtrat und Ausschüsse – Stadtrat Rothenburg">
+  <meta property="og:description" content="Wer im Stadtrat Rothenburg ob der Tauber sitzt: Stadtspitze, Fraktionen, alle Mitglieder und die Besetzung der Ausschüsse">
+  <meta property="og:url" content="https://alexschnapper.github.io/rothenburg-stadtrat/stadtrat.html">
+  <meta property="og:image" content="https://alexschnapper.github.io/rothenburg-stadtrat/assets/images/share-card-1.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Stadtrat Rothenburg ob der Tauber: Sitzplan, Sitzungen, Haushalt. Freiwilliges Projekt, kein offizielles Angebot der Stadt.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-32.png">
+  <link rel="apple-touch-icon" href="assets/images/favicon-180.png">
+  <!-- Ende Vorschau -->
+
+  <link
+    rel="stylesheet"
+    href="assets/css/tokens.css"
+  >
+  <link
+    rel="stylesheet"
+    href="assets/css/seatmap.css"
+  >
+  <link
+    rel="stylesheet"
+    href="assets/css/council.css"
+  >
+</head>
+
+<body>
+  <!-- Kopf: erzeugt von scripts/site-layout.mjs -->
+  <a class="skip-link" href="#inhalt">Zum Inhalt springen</a>
+
+  <header class="site-header">
+    <nav aria-label="Hauptnavigation">
+      <ul role="list">
+        <li><a href="index.html">Übersicht</a></li>
+        <li><a href="stadtrat.html" aria-current="page">Stadtrat</a></li>
+        <li><a href="sitzungen.html">Sitzungen</a></li>
+        <li><a href="haushalt.html">Haushalt</a></li>
+      </ul>
+    </nav>
+  </header>
+  <!-- Ende Kopf -->
+
+  <main id="inhalt" class="page-shell council-page" tabindex="-1">
+    <header class="intro">
+      <img class="section-icon" src="assets/images/icon-seatmap.svg" alt="" width="44" height="44">
+      <p class="eyebrow">Mitglieder, Fraktionen und Ausschüsse</p>
+      <h1>Der Rothenburger Stadtrat</h1>
+      <p class="lead">
+        Wer im Stadtrat sitzt, zu welcher Fraktion die Mitglieder gehören und
+        in welchen Ausschüssen sie mitarbeiten.
+      </p>
+    </header>
+
+    <!-- Stadtrat: erzeugt von scripts/generate-council-page.mjs -->
+    <section class="council-map" aria-labelledby="overviewTitle">
+      <h2 id="overviewTitle">So hängt es zusammen</h2>
+      <div class="council-map-parts">
+        <div class="council-map-part council-map-leaders">
+          <h3 id="stadtspitze">Stadtspitze</h3>
+          <p>Der Oberbürgermeister leitet die Sitzungen und stimmt mit ab.</p>
+          <ul role="list">
+            <li id="person-christoph-roesch">
+              <svg class="person-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.5" r="4"/><path d="M4 21c0-5 3.5-7.5 8-7.5s8 2.5 8 7.5z"/></svg>
+              <div>
+                <strong>Christoph Rösch</strong>
+                <span>Oberbürgermeister</span>
+                <small>Vorsitz im Stadtrat</small>
+              </div>
+            </li>
+            <li>
+              <svg class="person-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.5" r="4"/><path d="M4 21c0-5 3.5-7.5 8-7.5s8 2.5 8 7.5z"/></svg>
+              <div>
+                <strong><a href="#person-r08">Michaela Ebner</a></strong>
+                <span>Zweite Bürgermeisterin</span>
+                <small>SPD-Fraktion</small>
+              </div>
+            </li>
+            <li>
+              <svg class="person-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.5" r="4"/><path d="M4 21c0-5 3.5-7.5 8-7.5s8 2.5 8 7.5z"/></svg>
+              <div>
+                <strong><a href="#person-peter-wack">Peter Wack</a></strong>
+                <span>Bürgermeister</span>
+                <small>CSU-Fraktion</small>
+              </div>
+            </li>
+          </ul>
+        </div>
+        <div class="council-map-part">
+          <h3><a href="#fraktionen">Stadtrat</a></h3>
+          <p>24 gewählte Mitglieder in 5 Fraktionen. Alle haben je eine Stimme.</p>
+            <svg class="council-fan" viewBox="0 0 320 168" aria-hidden="true">
+              <a href="#fraktion-csu" tabindex="-1" style="--faction: #202326; --on-faction: #ffffff"><title>Christlich-Soziale Union: 7 Sitze</title><path d="M4,164A156 156 0 0 1 65,40.2L122.3,114.8A62 62 0 0 0 98,164Z"/><text x="53.8" y="110.6">CSU</text><text class="council-fan-count" x="53.8" y="125.6">7</text></a>
+              <a href="#fraktion-spd" tabindex="-1" style="--faction: #e3000f; --on-faction: #ffffff"><title>Sozialdemokratische Partei Deutschlands: 6 Sitze</title><path d="M65,40.2A156 156 0 0 1 180.4,9.3L168.1,102.5A62 62 0 0 0 122.3,114.8Z"/><text x="129.4" y="48.6">SPD</text><text class="council-fan-count" x="129.4" y="63.6">6</text></a>
+              <a href="#fraktion-frv" tabindex="-1" style="--faction: #b78b2e; --on-faction: #1c1608"><title>Freie Rothenburger Vereinigung: 5 Sitze</title><path d="M180.4,9.3A156 156 0 0 1 270.3,53.7L203.8,120.2A62 62 0 0 0 168.1,102.5Z"/><text x="212.4" y="56.8">FRV</text><text class="council-fan-count" x="212.4" y="71.8">5</text></a>
+              <a href="#fraktion-gruene" tabindex="-1" style="--faction: #3b7f24; --on-faction: #ffffff"><title>Bündnis 90/Die Grünen: 3 Sitze</title><path d="M270.3,53.7A156 156 0 0 1 304.1,104.3L217.3,140.3A62 62 0 0 0 203.8,120.2Z"/><text x="258.4" y="97.2">Grüne</text><text class="council-fan-count" x="258.4" y="112.2">3</text></a>
+              <a href="#fraktion-ur" tabindex="-1" style="--faction: #55717f; --on-faction: #ffffff"><title>Unabhängige Rothenburger: 3 Sitze</title><path d="M304.1,104.3A156 156 0 0 1 316,164L222,164A62 62 0 0 0 217.3,140.3Z"/><text x="276.1" y="139.9">UR</text><text class="council-fan-count" x="276.1" y="154.9">3</text></a>
+              <text class="council-fan-number" x="160" y="144">24</text>
+              <text x="160" y="162">Mitglieder</text>
+            </svg>
+          <ul class="council-fan-legend" role="list">
+            <li style="--faction: #202326; --on-faction: #ffffff"><a href="#fraktion-csu"><span class="faction-tag">CSU</span> 7</a></li>
+            <li style="--faction: #e3000f; --on-faction: #ffffff"><a href="#fraktion-spd"><span class="faction-tag">SPD</span> 6</a></li>
+            <li style="--faction: #b78b2e; --on-faction: #1c1608"><a href="#fraktion-frv"><span class="faction-tag">FRV</span> 5</a></li>
+            <li style="--faction: #3b7f24; --on-faction: #ffffff"><a href="#fraktion-gruene"><span class="faction-tag">Grüne</span> 3</a></li>
+            <li style="--faction: #55717f; --on-faction: #ffffff"><a href="#fraktion-ur"><span class="faction-tag">UR</span> 3</a></li>
+          </ul>
+          <p class="person-note">Geordnet nach Größe der Fraktionen. Wo sie im Saal sitzen, zeigt der <a href="sitzplan.html">Sitzplan</a>.</p>
+          <p class="council-share"><strong>7 Frauen und 17 Männer</strong>, Frauenanteil 29&nbsp;%</p>
+          <p class="person-note">Ohne den Oberbürgermeister, nach den Bezeichnungen im <a href="sitzungen.html?sitzung=2026-05-12#top-10">Beschluss vom 12.05.2026, Punkt 10</a></p>
+        </div>
+        <div class="council-map-part">
+          <h3><a href="#ausschuesse">Ausschüsse</a></h3>
+          <p>Der Stadtrat bestellt sie aus seinen Mitgliedern.</p>
+          <ul class="committee-list" role="list">
+            <li><svg class="committee-icon" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="8" cy="12" rx="5" ry="2.2"/><path d="M3 12v6c0 1.2 2.2 2.2 5 2.2s5-1 5-2.2v-6M3 15c0 1.2 2.2 2.2 5 2.2s5-1 5-2.2M12 7l3.5-3 2.5 2L21.5 3M16 20.2h5.5M16 16.2h5.5M16 12.2h5.5"/></svg><div><a href="#ausschuss-finanz">Haupt- und Stadtentwicklungsausschuss</a><small>10 Mitglieder<span data-committee-short="finanz"></span></small></div></li>
+            <li><svg class="committee-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 11.5 8.5 6l6 5.5M4.5 10v10.5h8V10M7 20.5V15h3v5.5M18.5 20.5V14"/><circle cx="18.5" cy="10.5" r="3.5"/></svg><div><a href="#ausschuss-bau">Bauausschuss</a><small>10 Mitglieder<span data-committee-short="bau"></span></small></div></li>
+            <li><svg class="committee-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20.5V8l2.5-4L8 8v12.5M16 20.5V8l2.5-4L21 8v12.5M8 11h8M3 20.5h6.5V17a2.5 2.5 0 0 1 5 0v3.5H21M5.5 11v2M18.5 11v2"/></svg><div><a href="#ausschuss-kultur">Ausschuss für Kultur und Tourismus</a><small>8 Mitglieder<span data-committee-short="kultur"></span></small></div></li>
+            <li><svg class="committee-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg><div><a href="#ausschuss-ferien">Ferienausschuss</a><small>8 Mitglieder<span data-committee-short="ferien"></span></small></div></li>
+            <li><svg class="committee-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 20.5H4.5v-17h12V9M7.5 8h6M7.5 12h3"/><circle cx="15.5" cy="14.5" r="4"/><path d="m18.5 17.5 3 3M13.8 14.6l1.3 1.3 2.2-2.6"/></svg><div><a href="#ausschuss-pruefung">Rechnungsprüfungsausschuss</a><small>7 Mitglieder<span data-committee-short="pruefung"></span></small></div></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="fraktionen">
+      <h2 id="fraktionen">Fraktionen und Mitglieder</h2>
+      <section class="council-faction" style="--faction: #202326; --on-faction: #ffffff" aria-labelledby="fraktion-csu">
+        <div class="council-faction-head">
+          <h3 id="fraktion-csu"><span class="faction-tag">CSU</span> Christlich-Soziale Union</h3>
+          <p>7 Mitglieder · <a href="sitzungen.html#antrag=csu">Anträge der CSU-Fraktion</a></p>
+        </div>
+        <ul class="person-grid" role="list">
+          <li class="person-card" id="person-l04">
+            <svg class="person-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.5" r="4"/><path d="M4 21c0-5 3.5-7.5 8-7.5s8 2.5 8 7.5z"/></svg>
+            <div>
+              <h4>Florian Vogel</h4>
+              <p>Fraktionsvorsitzender</p>
+              <ul class="person-committees" role="list" aria-label="Ausschüsse"><li><a href="#ausschuss-finanz">Haupt- und Stadtentwicklungsausschuss</a></li><li><a href="#ausschuss-bau">Bauausschuss</a></li><li><a href="#ausschuss-ferien">Ferienausschuss</a></li></ul>
+              <p class="person-note">Vertretung: Ausschuss für Kultur und Tourismus</p>
+            </div>
+          </li>
+          <li class="person-card" id="person-l07">
+            <svg class="person-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.5" r="4"/><path d="M4 21c0-5 3.5-7.5 8-7.5s8 2.5 8 7.5z"/></svg>
+            <div>
+              <h4>Sebastian Baumann</h4>
+              <ul class="person-committees" role="list" aria-label="Ausschüsse"><li><a href="#ausschuss-finanz">Haupt- und Stadtentwicklungsausschuss</a></li><li><a href="#ausschuss-kultur">Ausschuss für Kultur und Tourismus</a></li></ul>
+              <p class="person-note">Vertretung: Bauausschuss, Rechnungsprüfungsausschuss</p>
+            </div>
+          </li>
+          <li class="person-card" id="person-l03">
+            <svg class="person-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.5" r="4"/><path d="M4 21c0-5 3.5-7.5 8-7.5s8 2.5 8 7.5z"/></svg>
+            <div>
+              <h4>Felix Kölle</h4>
+              <ul class="person-committees" role="list" aria-label="Ausschüsse"><li><a href="#ausschuss-finanz">Haupt- und Stadtentwicklungsausschuss</a></li><li><a href="#ausschuss-pruefung">Rechnungsprüfungsausschuss</a></li></ul>
+              <p class="person-note">Vertretung: Bauausschuss</p>
+            </div>
+          </li>
+          <li class="person-card" id="person-l01">
+            <svg class="person-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.5" r="4"/><path d="M4 21c0-5 3.5-7.5 8-7.5s8 2.5 8 7.5z"/></svg>
+            <div>
+              <h4>Marcus Pfalzer</h4>
+              <ul class="person-committees" role="list" aria-label="Ausschüsse"><li><a href="#ausschuss-kultur">Ausschuss für Kultur und Tourismus</a></li><li><a href="#ausschuss-pruefung">Rechnungsprüfungsausschuss</a> <small>Vorsitz</small></li></ul>
+              <p class="person-note">Vertretung: Ferienausschuss</p>
+            </div>
+          </li>
+          <li class="person-card" id="person-l06">
+            <svg class="person-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.5" r="4"/><path d="M4 21c0-5 3.5-7.5 8-7.5s8 2.5 8 7.5z"/></svg>
+            <div>
+              <h4>Gerhard Rohn</h4>
+              <ul class="person-committees" role="list" aria-label="Ausschüsse"><li><a href="#ausschuss-bau">Bauausschuss</a></li></ul>
+              <p class="person-note">Vertretung: Ferienausschuss</p>
+            </div>
+          </li>
+          <li class="person-card" id="person-l02">
+            <svg class="person-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.5" r="4"/><path d="M4 21c0-5 3.5-7.5 8-7.5s8 2.5 8 7.5z"/></svg>
+            <div>
+              <h4>Silke Sagmeister-Eberlein</h4>
+              <ul class="person-committees" role="list" aria-label="Ausschüsse"><li><a href="#ausschuss-bau">Bauausschuss</a></li><li><a href="#ausschuss-ferien">Ferienausschuss</a></li></ul>
+              <p class="person-note">Vertretung: Haupt- und Stadtentwicklungsausschuss, Rechnungsprüfungsausschuss</p>
+            </div>
+          </li>
+          <li class="person-card" id="person-peter-wack">
+            <svg class="person-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.5" r="4"/><path d="M4 21c0-5 3.5-7.5 8-7.5s8 2.5 8 7.5z"/></svg>
+            <div>
+              <h4>Peter Wack</h4>
+              <p>Bürgermeister</p>
+              <p class="person-note">Vertretung: Haupt- und Stadtentwicklungsausschuss, Ausschuss für Kultur und Tourismus</p>
+            </div>
+          </li>
+        </ul>
+      </section>
+      <section class="council-faction" style="--faction: #e3000f; --on-faction: #ffffff" aria-labelledby="fraktion-spd">
+        <div class="council-faction-head">
+          <h3 id="fraktion-spd"><span class="faction-tag">SPD</span> Sozialdemokratische Partei Deutschlands</h3>
+          <p>6 Mitglieder · <a href="sitzungen.html#antrag=spd">Anträge der SPD-Fraktion</a></p>
+        </div>
+        <ul class="person-grid" role="list">
+          <li class="person-card" id="person-r09">
+            <svg class="person-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.5" r="4"/><path d="M4 21c0-5 3.5-7.5 8-7.5s8 2.5 8 7.5z"/></svg>
+            <div>
+              <h4>Stefan Reihs</h4>
+              <p>Fraktionsvorsitzender</p>
+              <ul class="person-committees" role="list" aria-label="Ausschüsse"><li><a href="#ausschuss-finanz">Haupt- und Stadtentwicklungsausschuss</a></li><li><a href="#ausschuss-bau">Bauausschuss</a></li><li><a href="#ausschuss-ferien">Ferienausschuss</a></li></ul>
+              <p class="person-note">Vertretung: Rechnungsprüfungsausschuss</p>
+            </div>
+          </li>
+          <li class="person-card" id="person-r07">
+            <svg class="person-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.5" r="4"/><path d="M4 21c0-5 3.5-7.5 8-7.5s8 2.5 8 7.5z"/></svg>
+            <div>
+              <h4>Michael Benz</h4>
+              <ul class="person-committees" role="list" aria-label="Ausschüsse"><li><a href="#ausschuss-pruefung">Rechnungsprüfungsausschuss</a></li></ul>
+              <p class="person-note">Vertretung: Bauausschuss</p>
+            </div>
+          </li>
+          <li class="person-card" id="person-r08">
+            <svg class="person-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.5" r="4"/><path d="M4 21c0-5 3.5-7.5 8-7.5s8 2.5 8 7.5z"/></svg>
+            <div>
+              <h4>Michaela Ebner</h4>
+              <p>Zweite Bürgermeisterin</p>
+              <ul class="person-committees" role="list" aria-label="Ausschüsse"><li><a href="#ausschuss-finanz">Haupt- und Stadtentwicklungsausschuss</a></li><li><a href="#ausschuss-bau">Bauausschuss</a></li></ul>
+              <p class="person-note">Vertretung: Ausschuss für Kultur und Tourismus</p>
+            </div>
+          </li>
+          <li class="person-card" id="person-r06">
+            <svg class="person-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.5" r="4"/><path d="M4 21c0-5 3.5-7.5 8-7.5s8 2.5 8 7.5z"/></svg>
+            <div>
+              <h4>Simone Ehnes</h4>
+              <ul class="person-committees" role="list" aria-label="Ausschüsse"><li><a href="#ausschuss-finanz">Haupt- und Stadtentwicklungsausschuss</a></li><li><a href="#ausschuss-kultur">Ausschuss für Kultur und Tourismus</a></li><li><a href="#ausschuss-ferien">Ferienausschuss</a></li></ul>
+              <p class="person-note">Vertretung: Bauausschuss</p>
+            </div>
+          </li>
+          <li class="person-card" id="person-r05">
+            <svg class="person-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.5" r="4"/><path d="M4 21c0-5 3.5-7.5 8-7.5s8 2.5 8 7.5z"/></svg>
+            <div>
+              <h4>Jürgen Gerlinger</h4>
+              <ul class="person-committees" role="list" aria-label="Ausschüsse"><li><a href="#ausschuss-bau">Bauausschuss</a></li><li><a href="#ausschuss-kultur">Ausschuss für Kultur und Tourismus</a></li></ul>
+              <p class="person-note">Vertretung: Haupt- und Stadtentwicklungsausschuss, Ferienausschuss, Rechnungsprüfungsausschuss</p>
+            </div>
+          </li>
+          <li class="person-card" id="person-r04">
+            <svg class="person-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.5" r="4"/><path d="M4 21c0-5 3.5-7.5 8-7.5s8 2.5 8 7.5z"/></svg>
+            <div>
+              <h4>Peter Staudacher</h4>
+              <ul class="person-committees" role="list" aria-label="Ausschüsse"><li><a href="#ausschuss-pruefung">Rechnungsprüfungsausschuss</a></li></ul>
+              <p class="person-note">Vertretung: Haupt- und Stadtentwicklungsausschuss, Ausschuss für Kultur und Tourismus, Ferienausschuss</p>
+            </div>
+          </li>
+        </ul>
+      </section>
+      <section class="council-faction" style="--faction: #b78b2e; --on-faction: #1c1608" aria-labelledby="fraktion-frv">
+        <div class="council-faction-head">
+          <h3 id="fraktion-frv"><span class="faction-tag">FRV</span> Freie Rothenburger Vereinigung</h3>
+          <p>5 Mitglieder · <a href="sitzungen.html#antrag=frv">Anträge der FRV-Fraktion</a></p>
+        </div>
+        <ul class="person-grid" role="list">
+          <li class="person-card" id="person-u03">
+            <svg class="person-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.5" r="4"/><path d="M4 21c0-5 3.5-7.5 8-7.5s8 2.5 8 7.5z"/></svg>
+            <div>
+              <h4>Jutta Striffler</h4>
+              <p>Fraktionsvorsitzende</p>
+              <ul class="person-committees" role="list" aria-label="Ausschüsse"><li><a href="#ausschuss-finanz">Haupt- und Stadtentwicklungsausschuss</a></li></ul>
+              <p class="person-note">Vertretung: Ausschuss für Kultur und Tourismus, Ferienausschuss</p>
+            </div>
+          </li>
+          <li class="person-card" id="person-u05">
+            <svg class="person-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.5" r="4"/><path d="M4 21c0-5 3.5-7.5 8-7.5s8 2.5 8 7.5z"/></svg>
+            <div>
+              <h4>Andreas Baur</h4>
+              <ul class="person-committees" role="list" aria-label="Ausschüsse"><li><a href="#ausschuss-bau">Bauausschuss</a></li><li><a href="#ausschuss-ferien">Ferienausschuss</a></li></ul>
+              <p class="person-note">Vertretung: Haupt- und Stadtentwicklungsausschuss, Ausschuss für Kultur und Tourismus, Rechnungsprüfungsausschuss</p>
+            </div>
+          </li>
+          <li class="person-card" id="person-u01">
+            <svg class="person-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.5" r="4"/><path d="M4 21c0-5 3.5-7.5 8-7.5s8 2.5 8 7.5z"/></svg>
+            <div>
+              <h4>Lissy Berger</h4>
+              <ul class="person-committees" role="list" aria-label="Ausschüsse"><li><a href="#ausschuss-kultur">Ausschuss für Kultur und Tourismus</a></li></ul>
+              <p class="person-note">Vertretung: Bauausschuss, Ferienausschuss</p>
+            </div>
+          </li>
+          <li class="person-card" id="person-u02">
+            <svg class="person-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.5" r="4"/><path d="M4 21c0-5 3.5-7.5 8-7.5s8 2.5 8 7.5z"/></svg>
+            <div>
+              <h4>Michael Hanselmann</h4>
+              <ul class="person-committees" role="list" aria-label="Ausschüsse"><li><a href="#ausschuss-finanz">Haupt- und Stadtentwicklungsausschuss</a></li><li><a href="#ausschuss-pruefung">Rechnungsprüfungsausschuss</a></li></ul>
+              <p class="person-note">Vertretung: Bauausschuss</p>
+            </div>
+          </li>
+          <li class="person-card" id="person-u04">
+            <svg class="person-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.5" r="4"/><path d="M4 21c0-5 3.5-7.5 8-7.5s8 2.5 8 7.5z"/></svg>
+            <div>
+              <h4>Jürgen Holstein</h4>
+              <ul class="person-committees" role="list" aria-label="Ausschüsse"><li><a href="#ausschuss-bau">Bauausschuss</a></li><li><a href="#ausschuss-kultur">Ausschuss für Kultur und Tourismus</a></li><li><a href="#ausschuss-ferien">Ferienausschuss</a></li></ul>
+              <p class="person-note">Vertretung: Haupt- und Stadtentwicklungsausschuss, Rechnungsprüfungsausschuss</p>
+            </div>
+          </li>
+        </ul>
+      </section>
+      <section class="council-faction" style="--faction: #3b7f24; --on-faction: #ffffff" aria-labelledby="fraktion-gruene">
+        <div class="council-faction-head">
+          <h3 id="fraktion-gruene"><span class="faction-tag">Grüne</span> Bündnis 90/Die Grünen</h3>
+          <p>3 Mitglieder · <a href="sitzungen.html#antrag=gruene">Anträge der Grüne-Fraktion</a></p>
+        </div>
+        <ul class="person-grid" role="list">
+          <li class="person-card" id="person-r02">
+            <svg class="person-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.5" r="4"/><path d="M4 21c0-5 3.5-7.5 8-7.5s8 2.5 8 7.5z"/></svg>
+            <div>
+              <h4>Beate Junkersfeld</h4>
+              <p>Fraktionsvorsitzende</p>
+              <ul class="person-committees" role="list" aria-label="Ausschüsse"><li><a href="#ausschuss-finanz">Haupt- und Stadtentwicklungsausschuss</a></li><li><a href="#ausschuss-ferien">Ferienausschuss</a></li></ul>
+              <p class="person-note">Vertretung: Bauausschuss, Ausschuss für Kultur und Tourismus, Rechnungsprüfungsausschuss</p>
+            </div>
+          </li>
+          <li class="person-card" id="person-r01">
+            <svg class="person-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.5" r="4"/><path d="M4 21c0-5 3.5-7.5 8-7.5s8 2.5 8 7.5z"/></svg>
+            <div>
+              <h4>Dr. Thomas Gerlach</h4>
+              <ul class="person-committees" role="list" aria-label="Ausschüsse"><li><a href="#ausschuss-bau">Bauausschuss</a></li><li><a href="#ausschuss-pruefung">Rechnungsprüfungsausschuss</a></li></ul>
+              <p class="person-note">Vertretung: Haupt- und Stadtentwicklungsausschuss, Ausschuss für Kultur und Tourismus, Ferienausschuss</p>
+            </div>
+          </li>
+          <li class="person-card" id="person-r03">
+            <svg class="person-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.5" r="4"/><path d="M4 21c0-5 3.5-7.5 8-7.5s8 2.5 8 7.5z"/></svg>
+            <div>
+              <h4>Gabriele Müllender</h4>
+              <ul class="person-committees" role="list" aria-label="Ausschüsse"><li><a href="#ausschuss-kultur">Ausschuss für Kultur und Tourismus</a></li></ul>
+              <p class="person-note">Vertretung: Haupt- und Stadtentwicklungsausschuss, Bauausschuss, Ferienausschuss, Rechnungsprüfungsausschuss</p>
+            </div>
+          </li>
+        </ul>
+      </section>
+      <section class="council-faction" style="--faction: #55717f; --on-faction: #ffffff" aria-labelledby="fraktion-ur">
+        <div class="council-faction-head">
+          <h3 id="fraktion-ur"><span class="faction-tag">UR</span> Unabhängige Rothenburger</h3>
+          <p>3 Mitglieder · <a href="sitzungen.html#antrag=ur">Anträge der UR-Fraktion</a></p>
+        </div>
+        <ul class="person-grid" role="list">
+          <li class="person-card" id="person-l08">
+            <svg class="person-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.5" r="4"/><path d="M4 21c0-5 3.5-7.5 8-7.5s8 2.5 8 7.5z"/></svg>
+            <div>
+              <h4>Fritz Sommer</h4>
+              <p>Fraktionsvorsitzender</p>
+              <ul class="person-committees" role="list" aria-label="Ausschüsse"><li><a href="#ausschuss-finanz">Haupt- und Stadtentwicklungsausschuss</a></li><li><a href="#ausschuss-bau">Bauausschuss</a></li><li><a href="#ausschuss-pruefung">Rechnungsprüfungsausschuss</a> <small>stellvertretender Vorsitz</small></li></ul>
+              <p class="person-note">Vertretung: Ausschuss für Kultur und Tourismus, Ferienausschuss</p>
+            </div>
+          </li>
+          <li class="person-card" id="person-l10">
+            <svg class="person-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.5" r="4"/><path d="M4 21c0-5 3.5-7.5 8-7.5s8 2.5 8 7.5z"/></svg>
+            <div>
+              <h4>Oliver Krauthahn</h4>
+              <ul class="person-committees" role="list" aria-label="Ausschüsse"><li><a href="#ausschuss-kultur">Ausschuss für Kultur und Tourismus</a></li></ul>
+              <p class="person-note">Vertretung: Haupt- und Stadtentwicklungsausschuss, Bauausschuss, Ferienausschuss, Rechnungsprüfungsausschuss</p>
+            </div>
+          </li>
+          <li class="person-card" id="person-l09">
+            <svg class="person-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.5" r="4"/><path d="M4 21c0-5 3.5-7.5 8-7.5s8 2.5 8 7.5z"/></svg>
+            <div>
+              <h4>Ulrich Müller</h4>
+              <ul class="person-committees" role="list" aria-label="Ausschüsse"><li><a href="#ausschuss-ferien">Ferienausschuss</a></li></ul>
+              <p class="person-note">Vertretung: Haupt- und Stadtentwicklungsausschuss, Bauausschuss, Ausschuss für Kultur und Tourismus, Rechnungsprüfungsausschuss</p>
+            </div>
+          </li>
+        </ul>
+      </section>
+    </section>
+
+    <section aria-labelledby="ausschuesse">
+      <h2 id="ausschuesse">Ausschüsse</h2>
+      <p>Besetzung für die Wahlperiode 2026–2032, wie der Stadtrat sie am 12.05.2026 beschlossen hat. Spätere Änderungen erscheinen hier, sobald sie eingepflegt sind.</p>
+      <p id="committeeDates" class="person-note" hidden></p>
+      <ul class="committee-grid" role="list">
+        <li class="committee-card" id="ausschuss-finanz">
+          <h3><svg class="committee-icon" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="8" cy="12" rx="5" ry="2.2"/><path d="M3 12v6c0 1.2 2.2 2.2 5 2.2s5-1 5-2.2v-6M3 15c0 1.2 2.2 2.2 5 2.2s5-1 5-2.2M12 7l3.5-3 2.5 2L21.5 3M16 20.2h5.5M16 16.2h5.5M16 12.2h5.5"/></svg><span>Haupt- und Stadtentwicklungsausschuss</span></h3>
+          <p class="person-note">Ausschuss für Finanz-, Wirtschafts-, Personalangelegenheiten, Stadtentwicklung und soziale Angelegenheiten</p>
+          <p><strong>10 Mitglieder</strong></p>
+          <dl>
+            <div>
+              <dt style="--faction: #202326; --on-faction: #ffffff"><span class="faction-tag">CSU</span></dt>
+              <dd><a href="#person-l04">Florian Vogel</a>, <a href="#person-l03">Felix Kölle</a>, <a href="#person-l07">Sebastian Baumann</a></dd>
+            </div>
+            <div>
+              <dt style="--faction: #e3000f; --on-faction: #ffffff"><span class="faction-tag">SPD</span></dt>
+              <dd><a href="#person-r08">Michaela Ebner</a>, <a href="#person-r06">Simone Ehnes</a>, <a href="#person-r09">Stefan Reihs</a></dd>
+            </div>
+            <div>
+              <dt style="--faction: #b78b2e; --on-faction: #1c1608"><span class="faction-tag">FRV</span></dt>
+              <dd><a href="#person-u03">Jutta Striffler</a>, <a href="#person-u02">Michael Hanselmann</a></dd>
+            </div>
+            <div>
+              <dt style="--faction: #3b7f24; --on-faction: #ffffff"><span class="faction-tag">Grüne</span></dt>
+              <dd><a href="#person-r02">Beate Junkersfeld</a></dd>
+            </div>
+            <div>
+              <dt style="--faction: #55717f; --on-faction: #ffffff"><span class="faction-tag">UR</span></dt>
+              <dd><a href="#person-l08">Fritz Sommer</a></dd>
+            </div>
+          </dl>
+          <details>
+            <summary>Vertretungen</summary>
+            <p class="person-note">Je Fraktion zuerst die erste, dann die zweite Vertretung</p>
+            <dl>
+              <div>
+                <dt style="--faction: #202326; --on-faction: #ffffff"><span class="faction-tag">CSU</span></dt>
+                <dd><a href="#person-peter-wack">Peter Wack</a>, <a href="#person-l02">Silke Sagmeister-Eberlein</a></dd>
+              </div>
+              <div>
+                <dt style="--faction: #e3000f; --on-faction: #ffffff"><span class="faction-tag">SPD</span></dt>
+                <dd><a href="#person-r04">Peter Staudacher</a>, <a href="#person-r05">Jürgen Gerlinger</a></dd>
+              </div>
+              <div>
+                <dt style="--faction: #b78b2e; --on-faction: #1c1608"><span class="faction-tag">FRV</span></dt>
+                <dd><a href="#person-u04">Jürgen Holstein</a>, <a href="#person-u05">Andreas Baur</a></dd>
+              </div>
+              <div>
+                <dt style="--faction: #3b7f24; --on-faction: #ffffff"><span class="faction-tag">Grüne</span></dt>
+                <dd><a href="#person-r01">Dr. Thomas Gerlach</a>, <a href="#person-r03">Gabriele Müllender</a></dd>
+              </div>
+              <div>
+                <dt style="--faction: #55717f; --on-faction: #ffffff"><span class="faction-tag">UR</span></dt>
+                <dd><a href="#person-l09">Ulrich Müller</a>, <a href="#person-l10">Oliver Krauthahn</a></dd>
+              </div>
+            </dl>
+          </details>
+          <p class="committee-next" data-committee="finanz" hidden></p>
+          <p>Letzte Tagesordnungen: <a href="sitzungen.html?sitzung=2026-11-16-finanz#agenda">16.11.2026</a>, <a href="sitzungen.html?sitzung=2026-07-13-finanz#agenda">13.07.2026</a></p>
+          <p class="person-note">Quelle: <a href="sitzungen.html?sitzung=2026-05-12#top-10">Beschluss vom 12.05.2026, Punkt 10</a></p>
+        </li>
+        <li class="committee-card" id="ausschuss-bau">
+          <h3><svg class="committee-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 11.5 8.5 6l6 5.5M4.5 10v10.5h8V10M7 20.5V15h3v5.5M18.5 20.5V14"/><circle cx="18.5" cy="10.5" r="3.5"/></svg><span>Bauausschuss</span></h3>
+          <p class="person-note">Ausschuss für Bau-, Umwelt- und Klimaschutz sowie Liegenschaftsangelegenheiten</p>
+          <p><strong>10 Mitglieder</strong></p>
+          <dl>
+            <div>
+              <dt style="--faction: #202326; --on-faction: #ffffff"><span class="faction-tag">CSU</span></dt>
+              <dd><a href="#person-l04">Florian Vogel</a>, <a href="#person-l02">Silke Sagmeister-Eberlein</a>, <a href="#person-l06">Gerhard Rohn</a></dd>
+            </div>
+            <div>
+              <dt style="--faction: #e3000f; --on-faction: #ffffff"><span class="faction-tag">SPD</span></dt>
+              <dd><a href="#person-r08">Michaela Ebner</a>, <a href="#person-r05">Jürgen Gerlinger</a>, <a href="#person-r09">Stefan Reihs</a></dd>
+            </div>
+            <div>
+              <dt style="--faction: #b78b2e; --on-faction: #1c1608"><span class="faction-tag">FRV</span></dt>
+              <dd><a href="#person-u05">Andreas Baur</a>, <a href="#person-u04">Jürgen Holstein</a></dd>
+            </div>
+            <div>
+              <dt style="--faction: #3b7f24; --on-faction: #ffffff"><span class="faction-tag">Grüne</span></dt>
+              <dd><a href="#person-r01">Dr. Thomas Gerlach</a></dd>
+            </div>
+            <div>
+              <dt style="--faction: #55717f; --on-faction: #ffffff"><span class="faction-tag">UR</span></dt>
+              <dd><a href="#person-l08">Fritz Sommer</a></dd>
+            </div>
+          </dl>
+          <details>
+            <summary>Vertretungen</summary>
+            <p class="person-note">Je Fraktion zuerst die erste, dann die zweite Vertretung</p>
+            <dl>
+              <div>
+                <dt style="--faction: #202326; --on-faction: #ffffff"><span class="faction-tag">CSU</span></dt>
+                <dd><a href="#person-l07">Sebastian Baumann</a>, <a href="#person-l03">Felix Kölle</a></dd>
+              </div>
+              <div>
+                <dt style="--faction: #e3000f; --on-faction: #ffffff"><span class="faction-tag">SPD</span></dt>
+                <dd><a href="#person-r07">Michael Benz</a>, <a href="#person-r06">Simone Ehnes</a></dd>
+              </div>
+              <div>
+                <dt style="--faction: #b78b2e; --on-faction: #1c1608"><span class="faction-tag">FRV</span></dt>
+                <dd><a href="#person-u02">Michael Hanselmann</a>, <a href="#person-u01">Lissy Berger</a></dd>
+              </div>
+              <div>
+                <dt style="--faction: #3b7f24; --on-faction: #ffffff"><span class="faction-tag">Grüne</span></dt>
+                <dd><a href="#person-r02">Beate Junkersfeld</a>, <a href="#person-r03">Gabriele Müllender</a></dd>
+              </div>
+              <div>
+                <dt style="--faction: #55717f; --on-faction: #ffffff"><span class="faction-tag">UR</span></dt>
+                <dd><a href="#person-l09">Ulrich Müller</a>, <a href="#person-l10">Oliver Krauthahn</a></dd>
+              </div>
+            </dl>
+          </details>
+          <p class="committee-next" data-committee="bau" hidden></p>
+          <p>Letzte Tagesordnungen: <a href="sitzungen.html?sitzung=2026-10-19-bau#agenda">19.10.2026</a>, <a href="sitzungen.html?sitzung=2026-09-28-bau#agenda">28.09.2026</a>, <a href="sitzungen.html?sitzung=2026-07-20-bau#agenda">20.07.2026</a></p>
+          <p class="person-note">Quelle: <a href="sitzungen.html?sitzung=2026-05-12#top-10">Beschluss vom 12.05.2026, Punkt 10</a></p>
+        </li>
+        <li class="committee-card" id="ausschuss-kultur">
+          <h3><svg class="committee-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20.5V8l2.5-4L8 8v12.5M16 20.5V8l2.5-4L21 8v12.5M8 11h8M3 20.5h6.5V17a2.5 2.5 0 0 1 5 0v3.5H21M5.5 11v2M18.5 11v2"/></svg><span>Ausschuss für Kultur und Tourismus</span></h3>
+          <p><strong>8 Mitglieder</strong></p>
+          <dl>
+            <div>
+              <dt style="--faction: #202326; --on-faction: #ffffff"><span class="faction-tag">CSU</span></dt>
+              <dd><a href="#person-l07">Sebastian Baumann</a>, <a href="#person-l01">Marcus Pfalzer</a></dd>
+            </div>
+            <div>
+              <dt style="--faction: #e3000f; --on-faction: #ffffff"><span class="faction-tag">SPD</span></dt>
+              <dd><a href="#person-r06">Simone Ehnes</a>, <a href="#person-r05">Jürgen Gerlinger</a></dd>
+            </div>
+            <div>
+              <dt style="--faction: #b78b2e; --on-faction: #1c1608"><span class="faction-tag">FRV</span></dt>
+              <dd><a href="#person-u01">Lissy Berger</a>, <a href="#person-u04">Jürgen Holstein</a></dd>
+            </div>
+            <div>
+              <dt style="--faction: #3b7f24; --on-faction: #ffffff"><span class="faction-tag">Grüne</span></dt>
+              <dd><a href="#person-r03">Gabriele Müllender</a></dd>
+            </div>
+            <div>
+              <dt style="--faction: #55717f; --on-faction: #ffffff"><span class="faction-tag">UR</span></dt>
+              <dd><a href="#person-l10">Oliver Krauthahn</a></dd>
+            </div>
+          </dl>
+          <details>
+            <summary>Vertretungen</summary>
+            <p class="person-note">Je Fraktion zuerst die erste, dann die zweite Vertretung</p>
+            <dl>
+              <div>
+                <dt style="--faction: #202326; --on-faction: #ffffff"><span class="faction-tag">CSU</span></dt>
+                <dd><a href="#person-peter-wack">Peter Wack</a>, <a href="#person-l04">Florian Vogel</a></dd>
+              </div>
+              <div>
+                <dt style="--faction: #e3000f; --on-faction: #ffffff"><span class="faction-tag">SPD</span></dt>
+                <dd><a href="#person-r04">Peter Staudacher</a>, <a href="#person-r08">Michaela Ebner</a></dd>
+              </div>
+              <div>
+                <dt style="--faction: #b78b2e; --on-faction: #1c1608"><span class="faction-tag">FRV</span></dt>
+                <dd><a href="#person-u05">Andreas Baur</a>, <a href="#person-u03">Jutta Striffler</a></dd>
+              </div>
+              <div>
+                <dt style="--faction: #3b7f24; --on-faction: #ffffff"><span class="faction-tag">Grüne</span></dt>
+                <dd><a href="#person-r02">Beate Junkersfeld</a>, <a href="#person-r01">Dr. Thomas Gerlach</a></dd>
+              </div>
+              <div>
+                <dt style="--faction: #55717f; --on-faction: #ffffff"><span class="faction-tag">UR</span></dt>
+                <dd><a href="#person-l09">Ulrich Müller</a>, <a href="#person-l08">Fritz Sommer</a></dd>
+              </div>
+            </dl>
+          </details>
+          <p class="committee-next" data-committee="kultur" hidden></p>
+          <p>Letzte Tagesordnungen: <a href="sitzungen.html?sitzung=2026-07-06-kultur#agenda">06.07.2026</a></p>
+          <p class="person-note">Quelle: <a href="sitzungen.html?sitzung=2026-05-12#top-10">Beschluss vom 12.05.2026, Punkt 10</a></p>
+        </li>
+        <li class="committee-card" id="ausschuss-ferien">
+          <h3><svg class="committee-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg><span>Ferienausschuss</span></h3>
+          <p><strong>8 Mitglieder</strong></p>
+          <dl>
+            <div>
+              <dt style="--faction: #202326; --on-faction: #ffffff"><span class="faction-tag">CSU</span></dt>
+              <dd><a href="#person-l04">Florian Vogel</a>, <a href="#person-l02">Silke Sagmeister-Eberlein</a></dd>
+            </div>
+            <div>
+              <dt style="--faction: #e3000f; --on-faction: #ffffff"><span class="faction-tag">SPD</span></dt>
+              <dd><a href="#person-r06">Simone Ehnes</a>, <a href="#person-r09">Stefan Reihs</a></dd>
+            </div>
+            <div>
+              <dt style="--faction: #b78b2e; --on-faction: #1c1608"><span class="faction-tag">FRV</span></dt>
+              <dd><a href="#person-u05">Andreas Baur</a>, <a href="#person-u04">Jürgen Holstein</a></dd>
+            </div>
+            <div>
+              <dt style="--faction: #3b7f24; --on-faction: #ffffff"><span class="faction-tag">Grüne</span></dt>
+              <dd><a href="#person-r02">Beate Junkersfeld</a></dd>
+            </div>
+            <div>
+              <dt style="--faction: #55717f; --on-faction: #ffffff"><span class="faction-tag">UR</span></dt>
+              <dd><a href="#person-l09">Ulrich Müller</a></dd>
+            </div>
+          </dl>
+          <details>
+            <summary>Vertretungen</summary>
+            <p class="person-note">Je Fraktion zuerst die erste, dann die zweite Vertretung</p>
+            <dl>
+              <div>
+                <dt style="--faction: #202326; --on-faction: #ffffff"><span class="faction-tag">CSU</span></dt>
+                <dd><a href="#person-l01">Marcus Pfalzer</a>, <a href="#person-l06">Gerhard Rohn</a></dd>
+              </div>
+              <div>
+                <dt style="--faction: #e3000f; --on-faction: #ffffff"><span class="faction-tag">SPD</span></dt>
+                <dd><a href="#person-r05">Jürgen Gerlinger</a>, <a href="#person-r04">Peter Staudacher</a></dd>
+              </div>
+              <div>
+                <dt style="--faction: #b78b2e; --on-faction: #1c1608"><span class="faction-tag">FRV</span></dt>
+                <dd><a href="#person-u01">Lissy Berger</a>, <a href="#person-u03">Jutta Striffler</a></dd>
+              </div>
+              <div>
+                <dt style="--faction: #3b7f24; --on-faction: #ffffff"><span class="faction-tag">Grüne</span></dt>
+                <dd><a href="#person-r03">Gabriele Müllender</a>, <a href="#person-r01">Dr. Thomas Gerlach</a></dd>
+              </div>
+              <div>
+                <dt style="--faction: #55717f; --on-faction: #ffffff"><span class="faction-tag">UR</span></dt>
+                <dd><a href="#person-l08">Fritz Sommer</a>, <a href="#person-l10">Oliver Krauthahn</a></dd>
+              </div>
+            </dl>
+          </details>
+          <p class="committee-next" data-committee="ferien" hidden></p>
+          <p>Seit der Bestellung ist hier noch keine Tagesordnung eingepflegt.</p>
+          <p class="person-note">Quelle: <a href="sitzungen.html?sitzung=2026-05-12#top-10">Beschluss vom 12.05.2026, Punkt 10</a></p>
+        </li>
+        <li class="committee-card" id="ausschuss-pruefung">
+          <h3><svg class="committee-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 20.5H4.5v-17h12V9M7.5 8h6M7.5 12h3"/><circle cx="15.5" cy="14.5" r="4"/><path d="m18.5 17.5 3 3M13.8 14.6l1.3 1.3 2.2-2.6"/></svg><span>Rechnungsprüfungsausschuss</span></h3>
+          <p><strong>7 Mitglieder</strong></p>
+          <dl>
+            <div>
+              <dt style="--faction: #202326; --on-faction: #ffffff"><span class="faction-tag">CSU</span></dt>
+              <dd><a href="#person-l01">Marcus Pfalzer</a> (Vorsitz), <a href="#person-l03">Felix Kölle</a></dd>
+            </div>
+            <div>
+              <dt style="--faction: #e3000f; --on-faction: #ffffff"><span class="faction-tag">SPD</span></dt>
+              <dd><a href="#person-r07">Michael Benz</a>, <a href="#person-r04">Peter Staudacher</a></dd>
+            </div>
+            <div>
+              <dt style="--faction: #b78b2e; --on-faction: #1c1608"><span class="faction-tag">FRV</span></dt>
+              <dd><a href="#person-u02">Michael Hanselmann</a></dd>
+            </div>
+            <div>
+              <dt style="--faction: #3b7f24; --on-faction: #ffffff"><span class="faction-tag">Grüne</span></dt>
+              <dd><a href="#person-r01">Dr. Thomas Gerlach</a></dd>
+            </div>
+            <div>
+              <dt style="--faction: #55717f; --on-faction: #ffffff"><span class="faction-tag">UR</span></dt>
+              <dd><a href="#person-l08">Fritz Sommer</a> (stellvertretender Vorsitz)</dd>
+            </div>
+          </dl>
+          <details>
+            <summary>Vertretungen</summary>
+            <p class="person-note">Je Fraktion zuerst die erste, dann die zweite Vertretung</p>
+            <dl>
+              <div>
+                <dt style="--faction: #202326; --on-faction: #ffffff"><span class="faction-tag">CSU</span></dt>
+                <dd><a href="#person-l02">Silke Sagmeister-Eberlein</a>, <a href="#person-l07">Sebastian Baumann</a></dd>
+              </div>
+              <div>
+                <dt style="--faction: #e3000f; --on-faction: #ffffff"><span class="faction-tag">SPD</span></dt>
+                <dd><a href="#person-r09">Stefan Reihs</a>, <a href="#person-r05">Jürgen Gerlinger</a></dd>
+              </div>
+              <div>
+                <dt style="--faction: #b78b2e; --on-faction: #1c1608"><span class="faction-tag">FRV</span></dt>
+                <dd><a href="#person-u05">Andreas Baur</a>, <a href="#person-u04">Jürgen Holstein</a></dd>
+              </div>
+              <div>
+                <dt style="--faction: #3b7f24; --on-faction: #ffffff"><span class="faction-tag">Grüne</span></dt>
+                <dd><a href="#person-r03">Gabriele Müllender</a>, <a href="#person-r02">Beate Junkersfeld</a></dd>
+              </div>
+              <div>
+                <dt style="--faction: #55717f; --on-faction: #ffffff"><span class="faction-tag">UR</span></dt>
+                <dd><a href="#person-l09">Ulrich Müller</a>, <a href="#person-l10">Oliver Krauthahn</a></dd>
+              </div>
+            </dl>
+          </details>
+          <p class="committee-next" data-committee="pruefung" hidden></p>
+          <p>Seit der Bestellung ist hier noch keine Tagesordnung eingepflegt.</p>
+          <p class="person-note">Quelle: <a href="sitzungen.html?sitzung=2026-05-12#top-10">Beschluss vom 12.05.2026, Punkt 10</a> und <a href="sitzungen.html?sitzung=2026-05-12#top-11">Beschluss vom 12.05.2026, Punkt 11</a></p>
+        </li>
+      </ul>
+    </section>
+    <!-- Ende Stadtrat -->
+
+    <section class="council-room" aria-labelledby="roomTitle">
+      <h2 id="roomTitle">Im Sitzungssaal</h2>
+      <p>
+        Wo die Fraktionen, die Stadtspitze und die Gäste sitzen, zeigt der
+        <a href="sitzplan.html">Sitzplan</a>.
+      </p>
+    </section>
+  </main>
+
+  <!-- Fußzeile: erzeugt von scripts/site-layout.mjs -->
+  <footer class="site-footer">
+    <div class="footer-notice">
+      <p>Freiwilliges Civic-Tech-Projekt – kein offizielles Angebot der Stadt Rothenburg ob der Tauber.</p>
+      <p>Grundlage sind öffentlich zugängliche Unterlagen (u. a. PDFs), die heruntergeladen, eingelesen und für die Ansicht aufbereitet werden. Je nach Stand und Format einzelner Dokumente kann es Lücken oder Abweichungen geben; maßgeblich sind immer die Originale der Stadt. Alle Angaben ohne Gewähr.</p>
+      <p>
+        Einige Unterlagen fehlen hier noch. Mit einem GitHub-Konto kannst du helfen:
+        <a id="contributeLink" href="https://github.com/alexschnapper/rothenburg-stadtrat/issues/new?template=missing_documents.yml" target="_blank" rel="noopener noreferrer">Unterlagen beitragen</a>
+      </p>
+      <p class="build-information">
+        <span>Version</span>
+        <span id="appVersion">v0.6.0</span>
+
+        <span id="buildDetails" hidden>
+          <span aria-hidden="true">·</span>
+          <span>Build</span>
+          <span id="appBuildNumber"></span>
+          <span aria-hidden="true">·</span>
+          <span>Stand</span>
+          <span id="appBuildDate"></span>
+        </span>
+
+        <span id="localBuildHint">
+          <span aria-hidden="true">·</span>
+          <span>Lokale Entwicklung</span>
+        </span>
+      </p>
+    </div>
+
+    <div class="footer-links">
+      <a href="neuigkeiten.html">Neuigkeiten</a>
+      <a href="barrierefreiheit.html">Barrierefreiheit</a>
+      <a href="https://github.com/alexschnapper/rothenburg-stadtrat" target="_blank" rel="noopener noreferrer">Projekt auf GitHub</a>
+    </div>
+  </footer>
+  <!-- Ende Fußzeile -->
+
+  <script
+    src="assets/js/site.js"
+    defer
+  ></script>
+  <script
+    src="assets/js/meetings.js"
+    defer
+  ></script>
+  <script
+    src="assets/js/council.js"
+    defer
+  ></script>
+</body>
+</html>

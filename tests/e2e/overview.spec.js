@@ -39,17 +39,11 @@ test.describe("Übersicht", () => {
       meeting("council", "Stadtrat", "2027-01-28")
     ]);
 
-    await expect(page.locator("#overviewSeatmap")).toContainText(
-      "24 Mitglieder"
+    await expect(page.locator("#overviewCouncil .council-fan")).toBeVisible();
+    // Nach Sitzen, bei Gleichstand nach dem Alphabet
+    await expect(page.locator("#overviewCouncil p")).toHaveText(
+      "24 Mitglieder in 5 Fraktionen: CSU 7, SPD 6, FRV 5, Grüne 3, UR 3"
     );
-    await expect(page.locator(".overview-factions li")).toHaveText([
-      // Nach Sitzen, bei Gleichstand nach dem Alphabet
-      "CSU 7",
-      "SPD 6",
-      "FRV 5",
-      "Grüne 3",
-      "UR 3"
-    ]);
     await expect(page.locator("#overviewMeeting")).toContainText(
       "Noch 18 Tage"
     );
@@ -126,7 +120,9 @@ test.describe("Übersicht", () => {
 
     const cards = page.locator(".overview-card");
     await expect(cards).toHaveCount(7);
-    await expect(page.locator(".overview-data:visible")).toHaveCount(0);
+    // Die Sitzverteilung steht fest im HTML, alles andere fehlt.
+    await expect(page.locator(".overview-data:visible")).toHaveCount(1);
+    await expect(page.locator("#overviewCouncil")).toBeVisible();
     await cards.nth(1).click();
     await expect(page).toHaveURL(/\/sitzungen\.html$/);
   });
