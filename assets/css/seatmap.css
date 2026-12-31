@@ -1200,6 +1200,7 @@ dl div[hidden] {
 /* Eigener Pfeil: Safari ignoriert sonst die Höhe. */
 .search-field select {
   padding-right: var(--space-8);
+  overflow: hidden;
   text-overflow: ellipsis;
   appearance: none;
   background-image:
