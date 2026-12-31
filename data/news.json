@@ -2,6 +2,13 @@
   {
     "date": "2026-12-31",
     "area": "budget",
+    "title": "Plan 2019 und Ergebnis 2018 nach Aufgaben",
+    "text": "Beim Haushalt 2019 kannst du jetzt Plan und Ergebnis je Aufgabenbereich vergleichen. Für 2018 steht das Ergebnis nach Aufgaben da, dazu die Kreisumlage.",
+    "href": "haushalt/2018.html#areasTitle"
+  },
+  {
+    "date": "2026-12-31",
+    "area": "budget",
     "title": "Ergebnis 2018 und Schulden bis 2019",
     "text": "Für den Haushalt 2018 liegt jetzt das Ergebnis vor. Auch Schulden und Rücklage für 2018 und 2019 sind eingepflegt, damit ist diese Reihe seit 2011 vollständig.",
     "href": "haushalt.html#debtTitle"

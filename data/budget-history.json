@@ -40,6 +40,7 @@
           "meeting": "2011-10-20",
           "page": 12
         },
+        "districtLevy": null,
         "investments": {
           "plan": 4115166,
           "result": 3129997,
@@ -47,7 +48,8 @@
           "page": 12
         }
       },
-      "reserves": 1344546.07
+      "reserves": 1344546.07,
+      "areas": null
     },
     {
       "year": 2012,
@@ -89,6 +91,7 @@
           "meeting": "2013-07-25",
           "page": 50
         },
+        "districtLevy": null,
         "investments": {
           "plan": 6500815,
           "result": 5967810,
@@ -96,7 +99,8 @@
           "page": 22
         }
       },
-      "reserves": 1266837.63
+      "reserves": 1266837.63,
+      "areas": null
     },
     {
       "year": 2013,
@@ -150,6 +154,7 @@
           "meeting": "2013-07-25",
           "page": 50
         },
+        "districtLevy": null,
         "investments": {
           "plan": 12523000,
           "result": 11212998,
@@ -157,7 +162,8 @@
           "page": 12
         }
       },
-      "reserves": 1700915.27
+      "reserves": 1700915.27,
+      "areas": null
     },
     {
       "year": 2014,
@@ -205,6 +211,7 @@
           "meeting": "2015-07-30",
           "page": 27
         },
+        "districtLevy": null,
         "investments": {
           "plan": 7904800,
           "result": 5020900.12,
@@ -212,7 +219,8 @@
           "page": 40
         }
       },
-      "reserves": 400915.27
+      "reserves": 400915.27,
+      "areas": null
     },
     {
       "year": 2015,
@@ -254,6 +262,7 @@
           "meeting": "2015-07-30",
           "page": 27
         },
+        "districtLevy": null,
         "investments": {
           "plan": 13438055,
           "result": 12658772,
@@ -261,7 +270,8 @@
           "page": 26
         }
       },
-      "reserves": 400915
+      "reserves": 400915,
+      "areas": null
     },
     {
       "year": 2016,
@@ -303,6 +313,7 @@
           "meeting": "2016-07-28",
           "page": 7
         },
+        "districtLevy": null,
         "investments": {
           "plan": 8227800,
           "result": 7693693,
@@ -310,7 +321,8 @@
           "page": 14
         }
       },
-      "reserves": 400915
+      "reserves": 400915,
+      "areas": null
     },
     {
       "year": 2017,
@@ -353,6 +365,7 @@
           "meeting": "2017-07-27",
           "page": 176
         },
+        "districtLevy": null,
         "investments": {
           "plan": 11398100,
           "result": 8716053,
@@ -360,7 +373,8 @@
           "page": 24
         }
       },
-      "reserves": 592142
+      "reserves": 592142,
+      "areas": null
     },
     {
       "year": 2018,
@@ -402,6 +416,12 @@
           "meeting": "2020-09-24",
           "page": 74
         },
+        "districtLevy": {
+          "plan": null,
+          "result": 6321235.97,
+          "meeting": "2020-09-24",
+          "page": 91
+        },
         "investments": {
           "plan": 11708400,
           "result": 11081863.18,
@@ -409,7 +429,31 @@
           "page": 212
         }
       },
-      "reserves": 473253.81
+      "reserves": 473253.81,
+      "areas": {
+        "operating": {
+          "income": {
+            "total": 34943838.69,
+            "areas": [734319.07, 240835.04, 74574.5, 520773.24, 1897279.78, 6246.59, 1959576.08, 7408181.36, 2327963.84, 19774089.19]
+          },
+          "expenses": {
+            "total": 34943838.69,
+            "areas": [3754084.5, 872038.44, 839422.04, 1912609.73, 2956058.28, 480933.43, 3496209.56, 8735578.09, 1348719.66, 10548184.96]
+          }
+        },
+        "capital": {
+          "income": {
+            "total": 13052674.82,
+            "areas": [36200, -23500, -451000, -102430.62, -379000, 420.17, 3982770.5, 2290318.01, 301241.53, 7397655.23]
+          },
+          "expenses": {
+            "total": 13052674.82,
+            "areas": [94942.42, 147748.9, 107648.53, 1864632.36, 41698.08, 106500, 4774042.34, 3512673.37, 961721.44, 1441067.38]
+          }
+        },
+        "meeting": "2020-09-24",
+        "page": 43
+      }
     }
   ],
   "yearEnds": [
@@ -433,6 +477,43 @@
       "reserves": 854686,
       "residents": 11263,
       "budget": 2023
+    }
+  ],
+  "plans": [
+    {
+      "year": 2019,
+      "kind": "plan",
+      "operating": {
+        "income": {
+          "total": 37981882,
+          "areas": [937445, 213815, 77012, 623011, 2069510, 15869, 1933020, 7999942, 3433827, 20678431]
+        },
+        "expenses": {
+          "total": 37981882,
+          "areas": [4578663, 940469, 945966, 2392379, 3425390, 640321, 4064287, 9360025, 1334843, 10299539]
+        }
+      },
+      "capital": {
+        "income": {
+          "total": 10271523,
+          "areas": [45, 30000, 29000, 201800, 380000, 0, 1230740, 1187507, 576000, 6636431]
+        },
+        "expenses": {
+          "total": 10271523,
+          "areas": [399404, 263100, 326100, 212800, 1137300, 134696, 2970360, 3047056, 204000, 1576707]
+        }
+      },
+      "figures": {
+        "tradeTax": 8000000,
+        "stateGrants": 414048,
+        "districtLevy": 6261000,
+        "personnel": 9711356
+      },
+      "source": {
+        "title": "Nachtragshaushalt 2020",
+        "meeting": "2020-09-24",
+        "pages": [17, 43, 73, 74]
+      }
     }
   ]
 }

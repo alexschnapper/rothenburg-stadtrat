@@ -40,6 +40,7 @@ Die Versionsnummern folgen [Semantic Versioning](https://semver.org/lang/de/).
 - 71 Tagesordnungen von Januar 2017 bis Juli 2019: 37 vom Stadtrat, 34 von Ausschüssen, mit Schlagwörtern und Fraktionsanträgen
 - fünf Tagesordnungen des Stadtrats von September bis Dezember 2019 mit zehn Beschlusstexten
 - Haushalt: Ergebnis 2018 mit Gewerbesteuer, Personal, Schlüsselzuweisung und Investitionen, dazu Schulden und Rücklage für 2018 und 2019
+- Haushalt: Plan 2019 nach Aufgabenbereichen mit Vergleich zum Ergebnis, Ergebnis 2018 nach Aufgabenbereichen und Kreisumlage 2018
 - gefasste Beschlüsse und Abstimmungsergebnisse zu 431 Tagesordnungspunkten aus 133 Sitzungen, neben dem Vorschlag der Verwaltung; fehlt ein Ergebnis, steht das dabei
 - Vorhaben im Haushalt und Tagesordnungspunkte sind verknüpft: 78 Punkte aus 2025 und 2026 führen zum passenden Vorhaben und zurück
 - Suche findet auch gefasste Beschlüsse und nennt das Ergebnis der Abstimmung; als Filter gibt es „Mit Gegenstimmen“ und „Anders als vorgeschlagen“

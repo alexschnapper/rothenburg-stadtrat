@@ -42,10 +42,10 @@ test.describe("Haushaltsseite", () => {
 
     const cards = page.locator(".year-card");
     await expect(cards).toHaveCount(17);
-    await expect(cards.filter({ hasText: "Haushalt 2018" })).toContainText(/Ergebnis\s*nur Eckwerte/);
+    await expect(cards.filter({ hasText: "Haushalt 2018" })).toContainText(/Ergebnis\s*Eckwerte und Bereiche/);
 
     const missing = page.getByRole("region", { name: "Was noch fehlt" });
-    await expect(missing.getByRole("listitem").first()).toHaveText(/Kreisumlage\s*2011 bis 2018/);
+    await expect(missing.getByRole("listitem").first()).toHaveText(/Kreisumlage\s*2011 bis 2017/);
 
     await cards.filter({ hasText: "Haushalt 2017" }).click();
     await expect(page.locator("h1")).toHaveText("Haushalt 2017");
@@ -109,7 +109,7 @@ test.describe("Haushaltsseite", () => {
     await open(page);
 
     const chart = page.locator("#budgetComparison .chart").nth(1);
-    await chart.locator(".chart-group").nth(4).click();
+    await chart.locator(".chart-group").nth(5).click();
     await expect(chart.locator(".chart-readout")).toHaveText(
       "2024: Plan 15,89\u00a0Mio.\u00a0€ · Ergebnis 9,11\u00a0Mio.\u00a0€"
     );
@@ -161,9 +161,9 @@ test.describe("Haushaltsseite", () => {
     await expect(all).toHaveAttribute("aria-pressed", "true");
     await expect(all).toBeFocused();
 
-    // 17 Jahre mit drei Größen, die Kreisumlage erst ab 2019
-    await expect(figures.locator(".chart-marker")).toHaveCount(17 * 3 - 8);
-    await expect(figures.locator("line.line-1")).toHaveCount(8);
+    // 17 Jahre mit drei Größen, die Kreisumlage erst ab 2018
+    await expect(figures.locator(".chart-marker")).toHaveCount(17 * 3 - 7);
+    await expect(figures.locator("line.line-1")).toHaveCount(9);
     await figures.locator(".chart-group").first().click();
     await expect(figures.locator(".chart-readout")).toHaveText(
       "2011 (Ergebnis): Gewerbesteuer 4,80\u00a0Mio.\u00a0€ · " +
@@ -172,7 +172,7 @@ test.describe("Haushaltsseite", () => {
     await figures.getByText("Werte als Tabelle").click();
     await expect(
       figures.getByRole("row", { name: /^2018 \(Ergebnis\)/ })
-    ).toHaveText("2018 (Ergebnis)7.381.985fehlt noch9.218.549");
+    ).toHaveText("2018 (Ergebnis)7.381.9856.321.2369.218.549");
 
     const debt = page.locator("#budgetDebt");
     await debt.getByRole("button", { name: "Alle Jahre ab 2011" }).click();
@@ -262,6 +262,40 @@ test.describe("Haushaltsseite", () => {
 });
 
 test.describe("Seiten der Haushaltsjahre", () => {
+  test("zeigt 2018 das Ergebnis nach Aufgaben auch auf 320 Pixel Breite", async ({
+    page
+  }) => {
+    await page.setViewportSize({ width: 320, height: 568 });
+    await page.goto("/haushalt/2018.html");
+
+    const section = page.getByRole("region", { name: "Ergebnis nach Aufgaben" });
+    await expect(section.getByRole("table")).toHaveCount(2);
+    await expect(
+      section.getByRole("row", { name: /^Schulen/ }).last().getByRole("cell")
+    ).toHaveText(["\u2212451.000\u00a0€", "107.649\u00a0€", "558.649\u00a0€"]);
+    expect(
+      await page.evaluate(
+        () =>
+          document.documentElement.scrollWidth -
+          document.documentElement.clientWidth
+      )
+    ).toBeLessThanOrEqual(0);
+  });
+
+  test("vergleicht 2019 Plan und Ergebnis je Aufgabenbereich", async ({ page }) => {
+    await page.goto("/haushalt/2019.html");
+
+    const area = page.locator("#budgetAreas .area").filter({ hasText: "Schulen" });
+    await area.locator("summary").first().click();
+    await expect(
+      area.getByRole("row", { name: /^Betrieb: Ausgaben/ }).first().getByRole("cell")
+    ).toHaveText(["945.966", "926.410"]);
+    // Die einzelnen Vorhaben zum Plan 2019 liegen nicht vor.
+    await expect(
+      page.getByRole("row", { name: /^Investitionen/ }).getByRole("cell").first()
+    ).toHaveText("fehlt noch");
+  });
+
   test("kennzeichnet den Entwurf und nennt die Eckwerte", async ({ page }) => {
     await openYear(page, 2027);
 
@@ -521,7 +555,7 @@ test.describe("Seiten der Haushaltsjahre", () => {
   });
 
   for (const [year, kinds, hasYearEnd] of [
-    [2019, ["Ergebnis"], false],
+    [2019, ["Plan", "Ergebnis"], false],
     [2020, ["Plan", "Ergebnis"], false],
     [2021, ["Entwurf", "Plan", "Ergebnis"], false],
     [2026, ["Entwurf", "Plan"], true],

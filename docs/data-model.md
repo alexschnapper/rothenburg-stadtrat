@@ -401,16 +401,22 @@ Zahlen erscheinen von selbst. In `haushalt.html` steht der Plan 2019 als Text, w
 | `result` | bereinigtes Ergebnis laut Jahresrechnung mit Sitzung, Punkt und Seite im Sitzungspaket, sonst `null` |
 | `debt` | tatsächliche Schulden am 31.12. ohne offene Kreditermächtigungen, sonst `null` |
 | `reserves` | allgemeine Rücklage am 31.12., sonst `null` |
-| `figures` | Gewerbesteuer (`tradeTax`), Personal (`personnel`), Schlüsselzuweisung (`stateGrants`) und Investitionen (`investments`) mit `plan`, `result` (oder `null`), Sitzung und PDF-Seite im Sitzungspaket; `null`, wenn nichts belegt ist |
+| `figures` | Gewerbesteuer (`tradeTax`), Personal (`personnel`), Schlüsselzuweisung (`stateGrants`), Kreisumlage (`districtLevy`, `plan` kann `null` sein) und Investitionen (`investments`) mit `plan`, `result` (oder `null`), Sitzung und PDF-Seite im Sitzungspaket; `null`, wenn nichts belegt ist |
+| `areas` | Ergebnis nach Aufgabenbereichen, aufgebaut wie ein Eintrag in `budget.json`, mit Sitzung und PDF-Seite, sonst `null` |
 
 `rounded` steht bei der Gewerbesteuer 2013 (im Original gerundet) und 2017 (im
 Original „8.384.0049 €“). Die Ergebnisse 2011 bis 2013 sind Plan plus genannte
 Abweichung. `investments` ist die Summe der Gruppen 93 bis 96 und 98 der
 Jahresrechnung und nicht ganz gleich abgegrenzt wie das Investitionsprogramm.
-Die Kreisumlage ist vor 2018 nicht sicher belegt und fehlt deshalb. Das Ergebnis
-2018 (6.321.235,97 €) und die Aufgabenbereiche (Ergebnis 2018, Plan 2019) stehen
-im Sitzungspaket vom 24.09.2020 (PDF-Seiten 91 und 43), sind aber noch nicht
-eingepflegt.
+Die Kreisumlage ist vor 2018 nicht sicher belegt und fehlt deshalb; für 2018 ist
+nur das Ergebnis bekannt.
+
+`plans` enthält Pläne, die in keinem eingelesenen Haushaltsplan stehen, zurzeit
+nur 2019 aus dem Nachtragshaushalt 2020 (`source`). Der Aufbau ist wie bei
+`entries` in `budget.json`. `addHistoryPlans()` in `budget-common.js` ergänzt sie
+im Browser, denn der Import erzeugt `budget.json` jedes Mal neu. Wird der
+Haushaltsplan 2020 eingelesen, gilt dessen Plan 2019, und der Eintrag kann weg.
+Einrichtungen und einzelne Vorhaben zum Plan 2019 fehlen.
 
 Die Gewerbesteuer 2018 ist wie 2011 bis 2013 Plan plus genannte Abweichung; der
 Nachtragshaushalt 2020 bestätigt sie. Der Plan der Schlüsselzuweisung 2018 stammt

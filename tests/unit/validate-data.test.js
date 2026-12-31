@@ -243,6 +243,11 @@ describe("Datenprüfung", () => {
       "2014: Jahre sind nicht lückenlos sortiert"
     ],
     [
+      "ältere Haushalte mit falscher Summe der Bereiche",
+      (data) => { data.budgetHistory.plans[0].operating.expenses.areas[0] += 1; },
+      "2019 (plan): operating.expenses: Summe stimmt nicht"
+    ],
+    [
       "Orte außerhalb der Stadt",
       (data) => { data.projectPlaces.places[0].lat = 48; },
       "Koordinaten liegen nicht in Rothenburg"

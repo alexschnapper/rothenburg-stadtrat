@@ -9,8 +9,6 @@ const HISTORY_PARTS = [
   ["Davon Investitionen", (entry, kind) => entry.figures.investments?.[kind]]
 ];
 
-// Fehlt die Datei, entfallen nur die Jahre vor 2019.
-const budgetHistory = loadOptionalJson("data/budget-history.json");
 const HISTORY_MISSING = "noch nicht eingepflegt";
 
 const historyValue = (value) =>

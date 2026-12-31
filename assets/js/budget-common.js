@@ -58,6 +58,19 @@ function formatChange(value) {
 }
 
 // Alle Angaben zu einem Jahr, die aussagekräftigste zuletzt.
+/*
+ * Pläne aus budget-history.json, die in keinem eingelesenen Haushaltsplan
+ * stehen. Liegt der Plan später doch dort, gilt er.
+ */
+function addHistoryPlans(budget, history) {
+  const missing = (history?.plans ?? []).filter(
+    ({ year, kind }) =>
+      !budget.entries.some((entry) => entry.year === year && entry.kind === kind)
+  );
+
+  return { ...budget, entries: [...missing, ...budget.entries] };
+}
+
 function entriesOfYear({ entries }, year) {
   return ["forecast", "draft", "plan", "result"].flatMap((kind) =>
     entries.filter((entry) => entry.year === year && entry.kind === kind)
@@ -674,17 +687,17 @@ const DOCUMENT_OFFSETS = { draft: 0, plan: 1, result: 2 };
 /*
  * Vorhaben eines Jahres. Entwurf, Plan und Ergebnis stehen in drei
  * aufeinanderfolgenden Haushalten jeweils in einer anderen Spalte, die
- * Finanzplanung im neuesten.
+ * Finanzplanung im neuesten. "null" heißt: Dieser Haushalt liegt nicht vor.
  */
 function projectsOfEntry({ documents }, { year, kind }) {
-  const { year: documentYear, projects } =
+  const document =
     kind === "forecast"
       ? documents.at(-1)
-      : documents.find(
-          (document) => document.year === year + DOCUMENT_OFFSETS[kind]
-        );
+      : documents.find((entry) => entry.year === year + DOCUMENT_OFFSETS[kind]);
 
-  return rankProjects(projects, [year - documentYear + 2]);
+  return document
+    ? rankProjects(document.projects, [year - document.year + 2])
+    : null;
 }
 
 const sumExpenses = (projects) =>
@@ -741,13 +754,15 @@ function showProjectTarget() {
 
 async function loadBudget(render) {
   try {
-    const [budget, investments, facilities] = await Promise.all(
-      ["budget", "investments", "facilities"].map((name) =>
+    // Fehlt die Datei zu älteren Haushalten, entfallen nur deren Zahlen.
+    const [history, budget, investments, facilities] = await Promise.all([
+      loadOptionalJson("data/budget-history.json"),
+      ...["budget", "investments", "facilities"].map((name) =>
         loadJson(`data/${name}.json`)
       )
-    );
+    ]);
 
-    await render(budget, investments, facilities);
+    render(addHistoryPlans(budget, history), investments, facilities, history);
     document.getElementById("budgetContent").hidden = false;
     // Beim Laden war der Abschnitt aus der Adresse noch ausgeblendet.
     document.getElementById(location.hash.slice(1))?.scrollIntoView();

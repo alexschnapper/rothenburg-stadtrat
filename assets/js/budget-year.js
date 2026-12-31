@@ -263,7 +263,11 @@ function renderComparisonTable(entries, investments) {
     [
       "Investitionen",
       "bauen, kaufen und Zuschüsse dafür",
-      (entry) => sumExpenses(projectsOfEntry(investments, entry))
+      (entry) => {
+        const projects = projectsOfEntry(investments, entry);
+
+        return projects && sumExpenses(projects);
+      }
     ],
     ...YEAR_FIGURES.map((id) => [...KEY_FIGURES[id], ({ figures }) => figures[id]])
   ];
@@ -280,7 +284,14 @@ function renderComparisonTable(entries, investments) {
       createStackedRow(
         label,
         note,
-        entries.map((entry) => [KIND_LABELS[entry.kind], formatEuro(value(entry))])
+        entries.map((entry) => {
+          const amount = value(entry);
+
+          return [
+            KIND_LABELS[entry.kind],
+            amount === null ? "fehlt noch" : formatEuro(amount)
+          ];
+        })
       )
     )
   );
