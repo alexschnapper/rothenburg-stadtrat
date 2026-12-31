@@ -29,6 +29,33 @@ describe("Datenprüfung", () => {
       "siteUrl muss mit https:// beginnen und mit / enden"
     ],
     [
+      "Ausschussmitglieder, die nicht im Stadtrat sind",
+      (data) => { data.committeeMembers.committees[0].members[0] = "person-x"; },
+      'finanz: "person-x" ist nicht im Stadtrat'
+    ],
+    [
+      "doppelte Ausschussmitglieder",
+      ({ committeeMembers: { committees: [{ members }] } }) => members.push(members[0]),
+      "finanz: Person ist doppelt"
+    ],
+    [
+      "Vertretungen aus einer anderen Fraktion",
+      ({ committeeMembers: { committees: [{ deputies }] } }) => {
+        [deputies.csu, deputies.spd] = [deputies.spd, deputies.csu];
+      },
+      "finanz: Vertretung gehört nicht zur Fraktion csu"
+    ],
+    [
+      "Ausschüsse ohne Beschluss",
+      (data) => { data.committeeMembers.item = "99"; },
+      "Beschluss zu Punkt 99 vom 2026-05-12 gibt es nicht"
+    ],
+    [
+      "eine falsche Zahl von Frauen und Männern",
+      (data) => { data.committeeMembers.composition.women += 1; },
+      "ergeben nicht die Zahl der Mitglieder"
+    ],
+    [
       "fehlendes Hauptorgan",
       (data) => data.municipality.committees.shift(),
       'das Gremium "council" fehlt'

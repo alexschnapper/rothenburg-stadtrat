@@ -30,7 +30,7 @@ const SHARE_IMAGE_TEXT =
 
 const SECTIONS = [
   ["index.html", site.overviewLink],
-  ["sitzplan.html", site.seatmapLink],
+  ["stadtrat.html", site.councilLink],
   ["sitzungen.html", site.sessionsLink],
   ["haushalt.html", site.budgetLink]
 ];
@@ -38,6 +38,7 @@ const SECTIONS = [
 // Seiten mit Kopf und Fußzeile, ohne die erzeugten Jahresseiten
 export const PAGES = [
   ...SECTIONS.map(([page]) => page),
+  "sitzplan.html",
   "barrierefreiheit.html",
   "neuigkeiten.html",
   "vorhabenkarte.html",
@@ -128,7 +129,10 @@ function insertShareTags(html, path) {
 }
 
 // Unterseiten im Hauptverzeichnis und der Bereich, zu dem sie gehören
-const PARENT_SECTIONS = { "vorhabenkarte.html": "haushalt.html" };
+const PARENT_SECTIONS = {
+  "sitzplan.html": "stadtrat.html",
+  "vorhabenkarte.html": "haushalt.html"
+};
 
 /*
  * "page" ist die Seite selbst, "section" der Bereich, zu dem eine Unterseite

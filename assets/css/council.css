@@ -1,0 +1,411 @@
+/*
+ * Seite "Stadtrat": Übersicht, Mitglieder und Ausschüsse. Fraktionsfarben
+ * kommen als --faction und --on-faction aus dem HTML, der Name steht immer dabei.
+ */
+
+.council-page {
+  /* Lange Namen von Ausschüssen passen auch bei großer Schrift. */
+  overflow-wrap: anywhere;
+  hyphens: auto;
+}
+
+.council-page > section {
+  margin-top: var(--space-10);
+}
+
+.council-page h2 {
+  margin: 0 0 var(--space-4);
+  font-size: var(--text-2xl);
+}
+
+.council-page ul[role="list"] {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.council-page a {
+  color: var(--link);
+  text-underline-offset: 0.2em;
+}
+
+.council-page a:focus-visible,
+.council-page summary:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+  border-radius: 3px;
+}
+
+/* Übersicht: Stadtspitze oben, darunter Stadtrat und Ausschüsse; schmal alles untereinander */
+.council-map {
+  container-type: inline-size;
+  padding: var(--space-6);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+}
+
+.council-map-parts {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-4);
+}
+
+.council-map-part {
+  padding: var(--space-4) var(--space-5);
+  background: var(--surface-soft);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+}
+
+.council-map-part h3,
+.council-map-part p {
+  margin: 0 0 var(--space-2);
+}
+
+.council-map-part p {
+  line-height: 1.5;
+  color: var(--text-soft);
+}
+
+.council-map-part li {
+  display: flex;
+  align-items: center;
+  gap: 0 var(--space-2);
+  min-height: 32px;
+}
+
+.council-page small {
+  font-size: var(--text-sm);
+  color: var(--text-soft);
+}
+
+.council-map-leaders ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr));
+  gap: var(--space-3) var(--space-4);
+}
+
+.council-map-leaders li {
+  gap: var(--space-3);
+}
+
+.council-map-leaders li > div {
+  min-width: 0;
+  line-height: 1.4;
+}
+
+.council-map-leaders span,
+.council-map-leaders small {
+  display: block;
+}
+
+@container (min-width: 44rem) {
+  .council-map-parts {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .council-map-leaders {
+    grid-column: 1 / -1;
+  }
+}
+
+.committee-icon {
+  flex: none;
+  width: 44px;
+  height: 44px;
+  padding: var(--space-1);
+  fill: none;
+  stroke: var(--wood);
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+}
+
+.council-map-part .committee-list li {
+  gap: var(--space-3);
+  padding: var(--space-2) 0;
+}
+
+.committee-list li + li {
+  border-top: 1px solid var(--line);
+}
+
+.committee-list li > div {
+  min-width: 0;
+  line-height: 1.4;
+}
+
+.committee-list small {
+  display: block;
+}
+
+.committee-list small span:not(:empty)::before {
+  content: " · ";
+}
+
+.committee-card h3 {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.committee-card h3 span {
+  min-width: 0;
+}
+
+/* Piktogramme sind nur Schmuck neben Name oder Zahl. */
+.person-icon {
+  flex: none;
+  width: 48px;
+  height: 48px;
+  padding: var(--space-2);
+  fill: var(--on-faction, var(--on-dark));
+  background: var(--faction, var(--ink));
+  border-radius: var(--radius-pill);
+}
+
+/* Sitzverteilung als Fächer, jedes Segment führt zur Fraktion. */
+.council-fan {
+  display: block;
+  width: 100%;
+  max-width: 26rem;
+  margin: var(--space-3) auto;
+}
+
+.council-fan path {
+  fill: var(--faction);
+  stroke: var(--surface-soft);
+  stroke-width: 3px;
+}
+
+.council-fan a:hover path {
+  opacity: 0.85;
+}
+
+.council-fan text {
+  font-size: 14px;
+  text-anchor: middle;
+  fill: var(--on-faction, var(--text-soft));
+}
+
+.council-fan a text {
+  font-size: 12px;
+  font-weight: 750;
+}
+
+.council-fan .council-fan-count {
+  font-size: 16px;
+}
+
+.council-fan .council-fan-number {
+  font-size: 40px;
+  font-weight: 800;
+  fill: var(--ink);
+}
+
+.council-page .council-fan-legend {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-1) var(--space-3);
+  margin-bottom: var(--space-2);
+}
+
+.council-fan-legend a {
+  font-weight: 750;
+  text-decoration: none;
+}
+
+.council-fan-legend a:hover {
+  text-decoration: underline;
+}
+
+.council-map-part .council-share {
+  margin: var(--space-4) 0 0;
+  color: var(--ink);
+}
+
+.person-grid,
+.committee-grid {
+  display: grid;
+  gap: var(--space-4);
+}
+
+.person-grid {
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr));
+}
+
+.committee-grid {
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 25rem), 1fr));
+  margin-top: var(--space-4);
+}
+
+.person-card,
+.committee-card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+}
+
+.person-card {
+  display: flex;
+  gap: var(--space-4);
+  padding: var(--space-4);
+}
+
+.person-card > div {
+  min-width: 0;
+}
+
+.committee-card {
+  padding: var(--space-6);
+}
+
+/* Ziel eines Links auf dieser Seite */
+.person-card:target,
+.committee-card:target {
+  outline: 3px solid var(--wood);
+}
+
+.person-card h3,
+.person-card h4,
+.committee-card h3 {
+  margin: 0;
+  font-size: var(--text-lg);
+}
+
+.person-card p,
+.committee-card p {
+  margin: var(--space-1) 0 0;
+  line-height: 1.5;
+}
+
+.committee-card > p:not(.person-note) {
+  margin-top: var(--space-3);
+}
+
+.council-page .person-note {
+  font-size: var(--text-sm);
+  color: var(--text-soft);
+}
+
+.council-page .person-committees {
+  margin-top: var(--space-2);
+}
+
+.person-committees li {
+  line-height: 1.6;
+}
+
+.council-faction + .council-faction {
+  margin-top: var(--space-8);
+}
+
+.council-faction-head {
+  margin-bottom: var(--space-3);
+}
+
+.council-faction-head h3 {
+  margin: 0;
+  font-size: var(--text-xl);
+}
+
+.council-faction-head p {
+  margin: var(--space-1) 0 0;
+}
+
+.faction-tag {
+  display: inline-block;
+  min-width: 4.2em;
+  padding: 2px var(--space-2);
+  font-size: var(--text-sm);
+  font-weight: 750;
+  text-align: center;
+  color: var(--on-faction);
+  background: var(--faction);
+  border-radius: var(--radius-pill);
+}
+
+.committee-card dl {
+  margin: var(--space-2) 0 0;
+}
+
+.committee-card dl > div {
+  display: flex;
+  justify-content: flex-start;
+  gap: var(--space-3);
+  padding: var(--space-1) 0;
+}
+
+.committee-card dt {
+  flex: none;
+}
+
+.committee-card dd {
+  min-width: 0;
+  margin: 0;
+  font-weight: 400;
+  line-height: 1.6;
+  text-align: left;
+}
+
+.committee-card details {
+  margin-top: var(--space-3);
+}
+
+.committee-card summary {
+  padding: var(--space-2) 0;
+  font-weight: 750;
+  cursor: pointer;
+}
+
+@media (max-width: 600px) {
+  .council-page > section {
+    padding: 0 var(--space-4);
+  }
+
+  .council-page > .council-map {
+    padding: var(--space-5) var(--space-4);
+    border-right: 0;
+    border-left: 0;
+    border-radius: 0;
+  }
+
+  .committee-card {
+    padding: var(--space-5) var(--space-4);
+  }
+}
+
+@media (forced-colors: active) {
+  .person-icon {
+    fill: CanvasText;
+  }
+
+  .faction-tag {
+    border: 1px solid;
+  }
+
+  .council-fan {
+    forced-color-adjust: none;
+  }
+}
+
+/* Bei doppelter Schriftgröße bleibt neben dem Piktogramm zu wenig Platz. */
+@media (max-width: 20rem) {
+  .person-card,
+  .committee-card dl > div {
+    flex-direction: column;
+    gap: var(--space-2);
+  }
+}
+
+/* Namen werden nicht getrennt. */
+.person-card h3,
+.person-card h4,
+.committee-card dd {
+  hyphens: manual;
+}

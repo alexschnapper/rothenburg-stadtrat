@@ -33,6 +33,12 @@ test.describe("Automatische Prüfung auf Barrieren", () => {
     await page.emulateMedia({ reducedMotion: "reduce" });
   });
 
+  test("Seite zum Stadtrat", async ({ page }) => {
+    await page.goto("/stadtrat.html");
+    await page.locator("#ausschuss-bau summary").click();
+    await expectNoViolations(page);
+  });
+
   test("Sitzplan ohne Auswahl", async ({ page }) => {
     await page.goto("/sitzplan.html");
     await expect(page.locator(".faction-area")).toHaveCount(5);
