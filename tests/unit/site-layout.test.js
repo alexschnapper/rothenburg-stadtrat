@@ -41,6 +41,11 @@ test("der Hinweis zum Mithelfen öffnet eine vorhandene Issue-Vorlage", () => {
   expect(template).toContain(`name: ${footer.contributeLink}\n`);
   expect(template).toContain("sofort öffentlich");
 
+  // Das Archiv füllt diese Felder über die Adresse aus.
+  for (const id of ["datum", "link"]) {
+    expect(template).toContain(`- type: input\n    id: ${id}\n`);
+  }
+
   // Das Formular bietet jedes Gremium an, das die Website kennt.
   for (const name of Object.values(committees)) {
     expect(template).toContain(`        - ${name}\n`);

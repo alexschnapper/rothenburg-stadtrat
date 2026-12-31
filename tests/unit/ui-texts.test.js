@@ -209,6 +209,7 @@ describe("UI-Texte", () => {
       "archive.withResolution",
       "archive.missing",
       "archive.original",
+      "archive.contribute",
 
       "seatmap.title",
       "seatmap.summary",

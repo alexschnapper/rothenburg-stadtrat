@@ -71,6 +71,29 @@ async function pickYear(page, year) {
 }
 
 test.describe("Vergangene Sitzungen", () => {
+  test("füllt das Formular für eine fehlende Sitzung aus", async ({ page }) => {
+    await open(page, "/sitzungen.html", null, [], ["2026-11-26"]);
+
+    const href = await page
+      .getByRole("link", {
+        name: "Unterlagen beitragen: 17. Dezember 2026, Stadtrat"
+      })
+      .getAttribute("href");
+    const footer = await page
+      .getByRole("contentinfo")
+      .getByRole("link", { name: "Unterlagen beitragen" })
+      .getAttribute("href");
+
+    expect(href.startsWith(`${footer}&`)).toBe(true);
+    expect(href).not.toContain("+");
+    expect(Object.fromEntries(new URL(href).searchParams)).toEqual({
+      template: "missing_documents.yml",
+      title: "[Unterlagen]: Stadtrat 17.12.2026",
+      datum: "17.12.2026",
+      link: "https://ratsinfo.rothenburg.de/tops/?__=2026-12-17"
+    });
+  });
+
   test("nennt eingepflegte und fehlende Sitzungen", async ({ page }) => {
     await open(page);
 
@@ -106,6 +129,9 @@ test.describe("Vergangene Sitzungen", () => {
 
     await previousMonth(page).click();
     await expect(items).toContainText("12 Punkte · 10 mit Beschlusstext");
+    await expect(
+      items.getByRole("link", { name: /Unterlagen beitragen/ })
+    ).toHaveCount(0);
 
     // Ohne Beschlusstexte steht nur die Zahl der Punkte.
     await pickYear(page, "2025");
