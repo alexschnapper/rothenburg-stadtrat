@@ -4,6 +4,7 @@
   "description": "Sitzplan, Sitzungen und Haushalt des Stadtrats Rothenburg ob der Tauber direkt durchstöbern.",
   "scripts": {
     "serve": "node scripts/serve.mjs",
+    "build:site": "node scripts/build-site.mjs",
     "generate:build-info": "node scripts/generate-build-info.mjs",
     "import:agenda": "node scripts/import-agenda.mjs",
     "import:resolutions": "node scripts/import-resolutions.mjs",

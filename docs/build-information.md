@@ -41,6 +41,23 @@ npm run generate:build-info -- --build-number 42
 Die erzeugte Datei bleibt unversioniert und kann jederzeit gelöscht oder
 neu erzeugt werden.
 
+## Website zusammenstellen
+
+`npm run build:site` legt die fertige Website in `_site` ab, auch ohne GitHub:
+
+```bash
+npm run build:site                        # ohne Buildnummer, „Lokale Entwicklung“
+npm run build:site -- --build-number 42   # mit Buildnummer wie beim Deployment
+```
+
+Der Befehl ersetzt den Ordner jedes Mal und fragt keine anderen Server ab. Die
+Sitzungstermine übernimmt er nur, wenn `data/meetings.json` schon vorhanden ist.
+Sonst holt sie danach:
+
+```bash
+npm run update:meetings -- --output "_site/data/meetings.json"
+```
+
 ## GitHub Pages
 
 Der Deployment-Workflow veröffentlicht ausschließlich die für die Website

@@ -199,6 +199,7 @@ Der Ablauf in Worten:
 7. **Veröffentlichen:** Danach stellt GitHub die Website bereit. Die
    Sitzungstermine kommen erst hier dazu: Montags und freitags wird der Kalender
    der Stadt abgerufen. Klappt das nicht, bleibt die bisherige Seite online.
+   Ohne GitHub stellt `npm run build:site` dieselben Dateien in `_site` zusammen.
 8. **Anzeigen:** Dein Browser lädt die Seite und die JSON-Dateien und baut daraus
    Listen, Karten und Diagramme. Auch die Suche läuft nur in deinem Browser.
 

@@ -10,6 +10,7 @@ Die Versionsnummern folgen [Semantic Versioning](https://semver.org/lang/de/).
 ### Added
 
 - README: zwei Diagramme und eine Liste zeigen, wie aus den Unterlagen der Stadt die Website entsteht; dazu die Zahl der Tests, wofür sie gut sind und was sie nicht abdecken
+- `npm run build:site` stellt die fertige Website auch ohne GitHub zusammen; das Deployment nutzt denselben Befehl
 - Sitzungen und Übersicht: Hinweis beim nächsten Termin, wenn die Termine seit zehn Tagen oder länger nicht aktualisiert wurden
 - Quiz: neues Spiel „Wo liegt das?“, Orte mit geplanten Vorhaben auf der Karte finden, Punkte nach Abstand; mit drei Lagen zur Auswahl auch ohne Karte spielbar
 - Quiz: Piktogramme und Vorschauen in der Auswahl der Spiele, Punkte je Frage als farbiges Zeichen mit Zahl
