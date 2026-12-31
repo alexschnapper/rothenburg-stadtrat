@@ -60,6 +60,7 @@ Die Versionsnummern folgen [Semantic Versioning](https://semver.org/lang/de/).
 - Haushalt: „Was die Stadt je Einwohner kostet“ heißt jetzt „Was die Stadt pro Person einsetzt“ und ist einfacher erklärt; 2021 gilt die Einwohnerzahl vom 31.12. statt vom 30.06.
 - Haushalt: Balken oder Ring jetzt auch beim Einsatz pro Person, bei den Einrichtungen und bei den geplanten Investitionen 2027; passt kein Ring, steht der Grund dabei, und ein Test prüft das für alle Jahresseiten
 - Übersicht: Suche über die ganze Breite, immer drei Karten nebeneinander oder untereinander, Zahlen auf gleicher Höhe, weniger Rand auf dem Smartphone
+- Sitzungen: Suchfelder füllen die Zeile und sind überall gleich hoch, engere Überschriften, größere Tippflächen bei Schlagwörtern, Treffern, Themen und Terminen; bei doppelter Schriftgröße ragt auf dem Smartphone nichts mehr über den Rand
 - Sitzplan: Details über die ganze Breite und mit weniger Leerraum, auf dem Tablet in zwei Spalten; Knöpfe gleich breit oder mit gleichem Abstand und mindestens 44 px hoch, Hinweise wie die Karten der Übersicht
 - Abstände folgen auf allen Seiten gemeinsamen Stufen; der Verlauf im Hintergrund und der Schatten um den Sitzplan sind entfallen
 - Quiz: Bild, QR-Code und Text zum Teilen nennen die kurze Adresse `quiz.rothenburg.digital`

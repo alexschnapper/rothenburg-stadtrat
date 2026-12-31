@@ -378,4 +378,36 @@ test.describe("Suche in Tagesordnungen", () => {
       )
     ).toBeLessThanOrEqual(0);
   });
+
+  test("hat gleich hohe Felder, die ihre Zeile füllen", async ({ page }) => {
+    await page.setViewportSize({ width: 320, height: 700 });
+    await open(page);
+
+    const form = await page.locator("#searchForm").boundingBox();
+
+    for (const id of ["searchQuery", "searchTag", "searchMotion", "searchOutcome"]) {
+      const field = await page.locator(`#${id}`).boundingBox();
+      expect(field.height, id).toBeGreaterThanOrEqual(43.5);
+      expect(field.width, id).toBeCloseTo(form.width, 0);
+    }
+  });
+
+  test("passt auch bei doppelter Schriftgröße auf das Smartphone", async ({ page }) => {
+    await page.setViewportSize({ width: 320, height: 700 });
+    await open(page, "#suche=zuschuss");
+    await expect(page.locator(".search-result").first()).toBeVisible();
+    await page.evaluate(() => {
+      document.documentElement.style.fontSize = "200%";
+    });
+
+    await expect
+      .poll(() =>
+        page.evaluate(
+          () =>
+            document.documentElement.scrollWidth -
+            document.documentElement.clientWidth
+        )
+      )
+      .toBeLessThanOrEqual(0);
+  });
 });

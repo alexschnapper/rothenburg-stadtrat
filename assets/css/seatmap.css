@@ -47,6 +47,7 @@ a {
 
 .site-header ul {
   display: flex;
+  flex-wrap: wrap;
   gap: var(--space-1);
   width: min(1320px, calc(100% - 32px));
   margin: 0 auto;
@@ -88,6 +89,11 @@ main:focus {
   outline: none;
 }
 
+/* Lange Wörter ragen auch bei doppelter Schriftgröße nicht hinaus. */
+main {
+  overflow-wrap: break-word;
+}
+
 /* Kopf, Inhalt und Fußzeile beginnen auf jeder Seite an derselben Kante.
    Schmaler wird deshalb nur der Text, nicht die Seite. */
 .page-shell {
@@ -103,6 +109,7 @@ main:focus {
 
 .eyebrow {
   margin: 0 0 var(--space-2);
+  overflow-wrap: anywhere;
   text-transform: uppercase;
   letter-spacing: 0.13em;
   font-size: var(--text-xs);
@@ -129,6 +136,7 @@ h1 {
 .next-meeting {
   margin-bottom: var(--space-6);
   padding: var(--space-5) var(--space-6);
+  overflow-wrap: anywhere;
   line-height: 1.5;
   background: var(--surface);
   border: 1px solid var(--line);
@@ -173,6 +181,8 @@ h1 {
 
 .next-meeting-link {
   display: inline-block;
+  overflow-wrap: anywhere;
+  line-height: 1.5;
   padding: var(--space-3) 0;
   color: var(--link);
 }
@@ -874,6 +884,17 @@ dl div[hidden] {
   margin: 0;
 }
 
+.agenda h2 {
+  margin-bottom: var(--space-2);
+  overflow-wrap: anywhere;
+  line-height: 1.25;
+}
+
+.agenda h3 {
+  font-size: var(--text-lg);
+  line-height: 1.35;
+}
+
 .agenda .agenda-meeting {
   margin-bottom: var(--space-2);
   font-weight: 750;
@@ -927,8 +948,9 @@ dl div[hidden] {
 }
 
 .agenda-tags a {
-  display: inline-block;
-  padding: 2px var(--space-3);
+  display: inline-flex;
+  align-items: center;
+  padding: var(--space-1) var(--space-3);
   font-size: var(--text-sm);
   color: var(--link);
   background: var(--paper);
@@ -938,6 +960,13 @@ dl div[hidden] {
 
 .agenda-tags a:hover {
   border-color: currentcolor;
+}
+
+/* Mit dem Finger braucht es mehr Fläche als mit der Maus. */
+@media (pointer: coarse) {
+  .agenda-tags a {
+    min-height: 44px;
+  }
 }
 
 .agenda-projects a {
@@ -1090,7 +1119,7 @@ dl div[hidden] {
 
 .search-field input,
 .search-field select {
-  max-width: 100%;
+  width: 100%;
   min-height: 44px;
   padding: var(--space-2) var(--space-3);
   font: inherit;
@@ -1147,21 +1176,46 @@ dl div[hidden] {
   margin-top: var(--space-4);
 }
 
+/* Die Felder füllen ihre Zeile, auch bei großer Schrift. */
 .search-field {
   display: grid;
+  flex: 1 1 auto;
+  grid-template-columns: minmax(0, 1fr);
   gap: var(--space-1);
+  min-width: 0;
+  max-width: 100%;
   font-weight: 750;
 }
 
 .search-query {
   position: relative;
-  flex: 1 1 260px;
+  flex-basis: 100%;
 }
 
 .search-field input {
-  width: 100%;
   padding-right: var(--space-12);
   appearance: none;
+}
+
+/* Eigener Pfeil: Safari ignoriert sonst die Höhe. */
+.search-field select {
+  padding-right: var(--space-8);
+  text-overflow: ellipsis;
+  appearance: none;
+  background-image:
+    linear-gradient(45deg, transparent 50%, var(--ink) 50%),
+    linear-gradient(-45deg, transparent 50%, var(--ink) 50%);
+  background-repeat: no-repeat;
+  background-position:
+    right 17px center,
+    right 12px center;
+  background-size: 5px 5px;
+}
+
+@media (forced-colors: active) {
+  .search-field select {
+    appearance: auto;
+  }
 }
 
 /* Statt des Browserzeichens gibt es überall denselben Löschknopf. */
@@ -1213,23 +1267,17 @@ dl div[hidden] {
 }
 
 .search-result {
-  padding: var(--space-3) 0;
+  padding-bottom: var(--space-3);
   border-top: 1px solid var(--line);
 }
 
 .search-result a {
+  display: inline-block;
+  padding: var(--space-3) 0 var(--space-2);
   overflow-wrap: anywhere;
   font-weight: 750;
   color: var(--link);
   text-underline-offset: 3px;
-}
-
-.search .search-meta {
-  margin-top: var(--space-1);
-}
-
-.search-reference {
-  white-space: nowrap;
 }
 
 .search-outcome {
@@ -1369,10 +1417,16 @@ dl div[hidden] {
 
 /* In der Suche wie die Auswahlfelder daneben */
 .search-field .year-picker {
+  display: flex;
   font-weight: 400;
 }
 
 .search-field .year-picker-toggle {
+  display: flex;
+  flex: 1;
+  gap: var(--space-2);
+  justify-content: space-between;
+  padding: var(--space-2) var(--space-3);
   font-weight: 400;
 }
 
@@ -1598,12 +1652,17 @@ dl div[hidden] {
 .topic {
   display: grid;
   grid-template-columns: 1fr auto;
-  gap: var(--space-1) var(--space-4);
-  padding: var(--space-3) 0;
+  gap: 0 var(--space-4);
+  align-items: center;
+  padding-bottom: var(--space-3);
   border-top: 1px solid var(--line);
 }
 
 .topic a {
+  display: inline-flex;
+  align-items: center;
+  justify-self: start;
+  min-height: 44px;
   font-weight: 750;
   color: var(--link);
   text-underline-offset: 3px;
@@ -1698,6 +1757,10 @@ dl div[hidden] {
   }
 }
 
+.archive-list:empty {
+  display: none;
+}
+
 .archive-list {
   margin: 0 0 var(--space-3);
   padding: 0;
@@ -1716,6 +1779,13 @@ dl div[hidden] {
 .archive-item a {
   color: var(--link);
   text-underline-offset: 0.2em;
+}
+
+/* Größere Tippfläche, ohne die Zeile höher zu machen */
+.archive-item .archive-date a {
+  display: inline-block;
+  margin: calc(var(--space-3) * -1) 0;
+  padding: var(--space-3) 0;
 }
 
 .archive-item a[aria-current] {
@@ -2492,6 +2562,10 @@ code {
 
   .archive-item {
     flex-direction: column;
+  }
+
+  .search-form .search-button {
+    flex: 1 1 100%;
   }
 
   /* So passen zwei Gremien nebeneinander. */
