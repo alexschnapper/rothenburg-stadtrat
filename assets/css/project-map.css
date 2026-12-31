@@ -532,11 +532,47 @@
   .map-layout > div:first-child {
     position: static;
   }
+
+  /* Unter der Karte braucht der Hinweis vor der Auswahl keine große Fläche. */
+  .place-details {
+    min-height: 0;
+  }
 }
 
 @media (max-width: 600px) {
+  .map-legend {
+    padding: 0 var(--space-2);
+  }
+
   .map-legend-lists {
     grid-template-columns: minmax(0, 1fr);
+  }
+
+  /* Die Knöpfe füllen ihre Zeile, damit keiner allein übrig bleibt. */
+  .map-filters .year-picker {
+    flex: 3 1 200px;
+  }
+
+  .map-filters .year-picker-toggle {
+    padding: var(--space-2);
+  }
+
+  .map-filters .calendar-arrow {
+    flex: none;
+  }
+
+  .map-filters .year-picker-toggle,
+  .map-filters .play-button,
+  .map-tour .archive-chip {
+    flex: 1 1 auto;
+  }
+
+  .entry-views .view-switch:has(.view-icon) .view-switch-label {
+    flex-basis: 100%;
+  }
+
+  .entry-views .view-switch:not(:has(.view-icon)) .view-switch-label {
+    flex-basis: auto;
   }
 
   /* Nutzt den Kartenrand mit, damit die Zeichen mehr Platz haben. */
