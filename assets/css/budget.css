@@ -48,7 +48,6 @@
 
 .budget-card h2 {
   margin: 0 0 var(--space-2);
-  line-height: 1.25;
 }
 
 .budget-card h3 {
@@ -163,7 +162,6 @@
 
 .budget-overview h2 {
   margin-bottom: var(--space-1);
-  line-height: 1.25;
 }
 
 .year-cards {

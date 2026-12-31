@@ -38,7 +38,8 @@
   list-style: none;
 }
 
-@media (min-width: 701px) {
+/* Hängt an der Breite der Karte in rem, also auch an der Schriftgröße. */
+@container (min-width: 38.65rem) {
   .quiz-modes {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
@@ -52,6 +53,12 @@
   height: 100%;
   padding: var(--space-3);
   text-align: left;
+}
+
+.quiz-mode-text {
+  min-width: 0;
+  hyphens: auto;
+  overflow-wrap: anywhere;
 }
 
 .quiz-modes strong {
@@ -162,7 +169,7 @@
 }
 
 /* Sehr schmale Geräte: Der Text braucht den Platz. */
-@media (max-width: 360px) {
+@container (max-width: 18.4rem) {
   .quiz-preview {
     display: none;
   }
