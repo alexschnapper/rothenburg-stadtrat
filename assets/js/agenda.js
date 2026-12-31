@@ -486,15 +486,8 @@ function setupAgenda(
   );
   setMeetingLink("agendaSource", agenda.sourceUrl);
 
-  const update = () =>
-    updateAgendaState(agenda, calendar, Object.keys(resolutions).length > 0);
-
-  update();
+  keepUpdated(() =>
+    updateAgendaState(agenda, calendar, Object.keys(resolutions).length > 0)
+  );
   document.getElementById("agenda").hidden = false;
-  setInterval(update, MEETING_REFRESH_MS);
-  document.addEventListener("visibilitychange", () => {
-    if (!document.hidden) {
-      update();
-    }
-  });
 }

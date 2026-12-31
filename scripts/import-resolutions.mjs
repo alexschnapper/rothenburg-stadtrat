@@ -2,7 +2,13 @@ import { mkdir, readdir, readFile, writeFile } from "node:fs/promises";
 import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { committeeOf, meetingId } from "./committees.mjs";
-import { joinSuperscripts, readPages, toParagraphs } from "./import-agenda.mjs";
+import {
+  joinSuperscripts,
+  possibleAddresses,
+  readPages,
+  removalsFrom,
+  toParagraphs
+} from "./import-agenda.mjs";
 
 /*
  * Erzeugt data/resolutions/<Sitzung>.json aus den Beschlusstexten (PDF) des
@@ -212,12 +218,6 @@ export function findItem(items, { number, reference, title }) {
   );
 }
 
-function optionValues(args, optionName) {
-  return args.flatMap((value, index) =>
-    value === optionName && args[index + 1] ? [args[index + 1]] : []
-  );
-}
-
 const readJson = async (path, fallback) => {
   try {
     return JSON.parse(await readFile(path, "utf8"));
@@ -244,10 +244,7 @@ async function importResolutions(args = process.argv.slice(2)) {
     );
   }
 
-  const removals = [
-    ...optionValues(args, "--remove-address").map((text) => [text, "[Anschrift im Original]"]),
-    ...optionValues(args, "--remove-name").map((text) => [text, "[Name im Original]"])
-  ];
+  const removals = removalsFrom(args);
   const dataPath = resolve(dirname(fileURLToPath(import.meta.url)), "../data");
   const outputPath = resolve(dataPath, "resolutions");
   const agendaIds = await readJson(resolve(dataPath, "agendas/index.json"), []);
@@ -299,8 +296,8 @@ async function importResolutions(args = process.argv.slice(2)) {
 
     await writeFile(resolve(outputPath, `${id}.json`), `${json}\n`, "utf8");
 
-    for (const [address] of json.matchAll(/[^".;:]{0,40}\b\d{5} \p{Lu}\p{L}+/gu)) {
-      console.warn(`Bitte prüfen, mögliche Anschrift: ${id}: ${address.trim()}`);
+    for (const address of possibleAddresses(json)) {
+      console.warn(`Bitte prüfen, mögliche Anschrift: ${id}: ${address}`);
     }
   }
 

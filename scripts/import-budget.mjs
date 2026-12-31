@@ -130,7 +130,7 @@ export function parsePlan(pages) {
  * Eckwerte je Jahr aus den Tabellen, die in allen Dokumenten gleich sind.
  * Ein einzelner Strich steht dort für "kein Betrag".
  */
-export function parseFigures(pages) {
+function parseFigures(pages) {
   const findRow = (pattern) => {
     for (const [index, lines] of pages.entries()) {
       const line = lines.find(({ text }) => pattern.test(text));
@@ -185,7 +185,7 @@ export function parseFigures(pages) {
 }
 
 // Rücklage und Schulden zum 31.12. aus dem Vorbericht des jüngsten Haushalts.
-export function parseYearEnds(pages) {
+function parseYearEnds(pages) {
   const years = {};
 
   for (const { text } of pages.flat()) {
@@ -222,7 +222,7 @@ export function parseYearEnds(pages) {
  * Eckwerte aus dem Vorbericht: Vorjahr (Plan) und Haushaltsjahr. Die
  * Seitenzahl steht dabei, damit sich jeder Wert nachschlagen lässt.
  */
-export function parseKeyFigures(pages, year) {
+function parseKeyFigures(pages, year) {
   const find = (id, pattern, pick) => {
     for (const [index, lines] of pages.entries()) {
       const line = lines.find(({ text }) => pattern.test(text));
@@ -343,7 +343,7 @@ const sortDocuments = (documents) =>
     .sort((first, second) => first.year - second.year);
 
 // Nur der jüngste Haushalt enthält die Einzelposten der Vorhaben.
-export function buildInvestments(plans) {
+function buildInvestments(plans) {
   return {
     documents: plans.map(({ year, pages }) => ({
       year,

@@ -169,9 +169,7 @@
   },
   "errors": {
     "dataLoadTitle": "Der Sitzplan ist gerade nicht verfügbar.",
-    "dataLoadText": "Bitte lade die Seite neu oder versuche es später noch einmal.",
-    "missingOfficialsLayer": "Das SVG-Element #officialsLayer wurde nicht gefunden.",
-    "missingSeatsLayer": "Das SVG-Element #seatsLayer wurde nicht gefunden."
+    "dataLoadText": "Bitte lade die Seite neu oder versuche es später noch einmal."
   },
   "committees": {
     "council": "Stadtrat",

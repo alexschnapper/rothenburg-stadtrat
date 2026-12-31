@@ -58,7 +58,7 @@ const ORDINAL =
  * "a)"). Eine Zahl zählt nur in der richtigen Reihenfolge, sonst würde ein
  * umbrochenes Datum als Punkt gelten.
  */
-export function createListDetector() {
+function createListDetector() {
   const last = {};
 
   return (text) => {
@@ -606,6 +606,21 @@ function optionValues(args, optionName) {
   );
 }
 
+// Angaben, die nicht übernommen werden sollen, mit ihrem Ersatztext
+export const removalsFrom = (args) =>
+  [
+    ["--remove-address", REMOVED_ADDRESS],
+    ["--remove-name", REMOVED_NAME]
+  ].flatMap(([option, replacement]) =>
+    optionValues(args, option).map((text) => [text, replacement])
+  );
+
+// Textstellen mit Postleitzahl und Ort
+export const possibleAddresses = (json) =>
+  [...json.matchAll(/[^".;:]{0,40}\b\d{5} \p{Lu}\p{L}+/gu)].map(([text]) =>
+    text.trim()
+  );
+
 async function importAgenda(args = process.argv.slice(2)) {
   const [pdfPath] = args;
 
@@ -629,17 +644,12 @@ async function importAgenda(args = process.argv.slice(2)) {
   );
   let json = JSON.stringify(agenda, null, 2);
 
-  for (const [option, replacement] of [
-    ["--remove-address", REMOVED_ADDRESS],
-    ["--remove-name", REMOVED_NAME]
-  ]) {
-    for (const text of optionValues(args, option)) {
-      if (!json.includes(text)) {
-        throw new Error(`Nicht gefunden: ${text}`);
-      }
-
-      json = json.replaceAll(text, replacement);
+  for (const [text, replacement] of removalsFrom(args)) {
+    if (!json.includes(text)) {
+      throw new Error(`Nicht gefunden: ${text}`);
     }
+
+    json = json.replaceAll(text, replacement);
   }
 
   const agendasPath = resolve(dataPath, "agendas");
@@ -703,8 +713,8 @@ async function importAgenda(args = process.argv.slice(2)) {
     `${agenda.items.length} Punkte, davon ${count} mit Vorlage: ${outputPath}`
   );
 
-  for (const [address] of json.matchAll(/[^".;:]{0,40}\b\d{5} \p{Lu}\p{L}+/gu)) {
-    console.warn(`Bitte prüfen, mögliche Anschrift: ${address.trim()}`);
+  for (const address of possibleAddresses(json)) {
+    console.warn(`Bitte prüfen, mögliche Anschrift: ${address}`);
   }
 }
 

@@ -242,11 +242,7 @@ function createRingChart(slices, format) {
     select(index);
 
     if (isPointer && detail.getBoundingClientRect().top > innerHeight * 0.7) {
-      detail.scrollIntoView({
-        behavior: matchMedia("(prefers-reduced-motion: reduce)").matches
-          ? "auto"
-          : "smooth"
-      });
+      detail.scrollIntoView({ behavior: scrollBehavior() });
     }
   };
 
