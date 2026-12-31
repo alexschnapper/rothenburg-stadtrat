@@ -124,6 +124,17 @@ h1 {
   letter-spacing: -0.045em;
 }
 
+/* Überschriften in Abschnitten; Karten und Diagramme weichen ab, siehe docs/design.md. */
+h2,
+h3,
+h4 {
+  line-height: 1.25;
+}
+
+h3 {
+  font-size: var(--text-lg);
+}
+
 .lead {
   max-width: 780px;
   font-size: var(--text-lg);
@@ -662,7 +673,6 @@ h1 {
 .info-panel h3 {
   margin: var(--space-3) 0 var(--space-2);
   font-size: var(--text-xl);
-  line-height: 1.25;
   overflow-wrap: break-word;
 }
 
@@ -887,12 +897,6 @@ dl div[hidden] {
 .agenda h2 {
   margin-bottom: var(--space-2);
   overflow-wrap: anywhere;
-  line-height: 1.25;
-}
-
-.agenda h3 {
-  font-size: var(--text-lg);
-  line-height: 1.35;
 }
 
 .agenda .agenda-meeting {
@@ -1883,6 +1887,12 @@ dl div[hidden] {
   row-gap: 0;
 }
 
+.overview-sections h2 {
+  min-width: 0;
+  hyphens: auto;
+  overflow-wrap: anywhere;
+}
+
 .overview-sections .overview-card > p,
 .overview-sections .overview-data {
   grid-column: 1 / -1;
@@ -1907,8 +1917,13 @@ dl div[hidden] {
   padding-right: var(--space-3);
 }
 
+/* Die Karten richten sich nach der Breite in rem, also auch nach der Schriftgröße. */
+.page-shell:has(> .overview-grid) {
+  container-type: inline-size;
+}
+
 /* Immer drei Karten je Reihe, damit keine Lücke bleibt */
-@media (min-width: 761px) {
+@container (min-width: 45.55rem) {
   .overview-grid {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
@@ -1916,30 +1931,32 @@ dl div[hidden] {
 
 /* Ab Tablet: Suche über die ganze Breite, das Feld neben dem Text */
 @media (min-width: 601px) {
-  .overview-search-card {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-    grid-column: 1 / -1;
-    column-gap: var(--space-8);
-    align-items: start;
-  }
+  @container (min-width: 35rem) {
+    .overview-search-card {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      grid-column: 1 / -1;
+      column-gap: var(--space-8);
+      align-items: start;
+    }
 
-  .overview-search-card > * {
-    grid-column: 1;
-  }
+    .overview-search-card > * {
+      grid-column: 1;
+    }
 
-  .overview-search-card .overview-search {
-    grid-row: 1 / span 3;
-    grid-column: 2;
-    align-self: center;
-    margin-top: 0;
-  }
+    .overview-search-card .overview-search {
+      grid-row: 1 / span 3;
+      grid-column: 2;
+      align-self: center;
+      margin-top: 0;
+    }
 
-  .overview-search-card .overview-data {
-    margin-top: 0;
-    padding-top: 0;
-    color: var(--muted);
-    border-top: 0;
+    .overview-search-card .overview-data {
+      margin-top: 0;
+      padding-top: 0;
+      color: var(--muted);
+      border-top: 0;
+    }
   }
 }
 
@@ -2047,8 +2064,9 @@ dl div[hidden] {
   margin: 0;
 }
 
+/* Unterstrichene Zeilen brauchen etwas mehr Abstand. */
 .news-list h3 {
-  font-size: var(--text-lg);
+  line-height: 1.4;
 }
 
 .overview-factions {
@@ -2162,13 +2180,12 @@ dl div[hidden] {
 }
 
 .text-page h1 {
-  font-size: clamp(1.8rem, 7vw, 3rem);
+  hyphens: auto;
   overflow-wrap: break-word;
 }
 
 .text-page h2 {
   margin: var(--space-8) 0 var(--space-2);
-  line-height: 1.25;
 }
 
 .text-page li {
@@ -2419,7 +2436,8 @@ code {
     padding: 0 var(--space-4);
   }
 
-  .intro h1 {
+  .intro h1,
+  .text-page h1 {
     font-size: clamp(2rem, 10vw, 3rem);
   }
 

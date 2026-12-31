@@ -60,6 +60,7 @@ Die Versionsnummern folgen [Semantic Versioning](https://semver.org/lang/de/).
 - Haushalt: „Was die Stadt je Einwohner kostet“ heißt jetzt „Was die Stadt pro Person einsetzt“ und ist einfacher erklärt; 2021 gilt die Einwohnerzahl vom 31.12. statt vom 30.06.
 - Haushalt: Balken oder Ring jetzt auch beim Einsatz pro Person, bei den Einrichtungen und bei den geplanten Investitionen 2027; passt kein Ring, steht der Grund dabei, und ein Test prüft das für alle Jahresseiten
 - Übersicht: Suche über die ganze Breite, immer drei Karten nebeneinander oder untereinander, Zahlen auf gleicher Höhe, weniger Rand auf dem Smartphone
+- Überschriften haben auf allen Seiten einheitliche Größen und Zeilenabstände, auch bei „Neuigkeiten“ und „Barrierefreiheit“; Übersicht und Quiz passen auch bei doppelter Schriftgröße in die Breite
 - Karte der Vorhaben: Knöpfe füllen auf dem Smartphone die Zeile, das Feld für die Einzelheiten ist vor der Auswahl kleiner
 - Haushalt: Karten der Jahre mit einheitlichen Abständen, Jahresauswahl in gleich breiten Knöpfen, Zeitraum auf dem Smartphone in einer Zeile wählbar; bei doppelter Schriftgröße ragt nichts mehr über den Rand
 - Sitzungen: Suchfelder füllen die Zeile und sind überall gleich hoch, engere Überschriften, größere Tippflächen bei Schlagwörtern, Treffern, Themen und Terminen; bei doppelter Schriftgröße ragt auf dem Smartphone nichts mehr über den Rand
