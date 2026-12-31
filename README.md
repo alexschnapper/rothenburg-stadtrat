@@ -491,8 +491,8 @@ Gerundet, Stand 31.12.2026. Die Befehle zeigen die genaue Zahl:
 | Art | Anzahl | Neu ermitteln mit |
 |-----|-------:|-------------------|
 | Unit-Tests: prüfen Skripte und Daten ohne Browser | rund 300 | `npx vitest list \| wc -l` |
-| Browser-Tests: bedienen die Seiten wie ein Mensch | rund 345 | `npx playwright test --list --project=desktop-chromium` |
-| Durchläufe der Browser-Tests in drei Projekten | rund 1.030 | `npx playwright test --list` |
+| Browser-Tests: bedienen die Seiten wie ein Mensch | rund 360 | `npx playwright test --list --project=desktop-chromium` |
+| Durchläufe der Browser-Tests in drei Projekten | rund 1.070 | `npx playwright test --list` |
 
 Etwa 25 Durchläufe überspringen sich selbst, weil sie auf dem Gerät nicht
 sinnvoll sind, zum Beispiel Antippen am Desktop. Manche Tests laufen mit mehreren Werten, etwa für jede Bildschirmbreite; jeder Wert zählt

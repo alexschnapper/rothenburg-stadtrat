@@ -194,9 +194,9 @@ async function loadSearchEntries(ids) {
       .filter((id) => !searchEntries.get(id)?.isComplete)
       .map(async (id) => {
         const [agenda, resolutions] = await Promise.all([
-          loadOptionalJson(`data/agendas/${id}.json`),
+          readOptionalJson(`data/agendas/${id}.json`),
           searchResolutionIds.includes(id)
-            ? loadOptionalJson(`data/resolutions/${id}.json`)
+            ? readOptionalJson(`data/resolutions/${id}.json`)
             : {}
         ]);
 
