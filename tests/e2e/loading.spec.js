@@ -98,6 +98,19 @@ for (const [file, parts, hidden] of [
   ["meeting-counts.json", "Zahl der Punkte", []]
 ]) {
   test(`Sitzungen nennen, was ohne ${file} fehlt`, async ({ page }) => {
+    // Der Kalender liegt nicht im Repository und nennt auch vergangene Sitzungen.
+    await page.route("**/data/meetings.json", (route) =>
+      route.fulfill({
+        json: {
+          updatedAt: "2026-12-28T03:17:00.000Z",
+          previousCouncil: "2026-12-17T18:00:00.000Z",
+          pastMeetings: [
+            { date: "2026-12-17", committee: "council", title: "Stadtrat", agendaUrl: null }
+          ],
+          meetings: []
+        }
+      })
+    );
     await page.route(`**/data/${file}`, (route) =>
       route.fulfill({ status: 500 })
     );
