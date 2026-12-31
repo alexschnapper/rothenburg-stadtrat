@@ -578,7 +578,7 @@ ${createShareTags({ title, description, path: `haushalt/${year}.html` })}
 ${createHeader({ section: "haushalt.html", prefix: "../" })}
 
   <main id="inhalt" class="page-shell budget-page" tabindex="-1">
-    <p>
+    <p class="budget-back">
       <a href="../haushalt.html">Zurück zur Haushaltsübersicht</a>
     </p>
 

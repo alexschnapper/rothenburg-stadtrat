@@ -26,8 +26,24 @@
 }
 
 .budget-card {
+  container-type: inline-size;
   margin-top: var(--space-6);
   padding: var(--space-6);
+}
+
+.budget-card > :last-child {
+  margin-bottom: 0;
+}
+
+/* Größere Tippfläche für den Link zurück */
+.budget-back {
+  margin: 0;
+}
+
+.budget-back a {
+  display: inline-block;
+  max-width: 100%;
+  padding: var(--space-3) 0;
 }
 
 .budget-card h2 {
@@ -99,8 +115,8 @@
 }
 
 .budget-years ul {
-  display: flex;
-  flex-wrap: wrap;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(4rem, 1fr));
   gap: var(--space-2);
   margin: 0;
   padding: 0;
@@ -110,9 +126,7 @@
 .budget-page .budget-years a {
   display: grid;
   place-content: center;
-  min-width: 64px;
   min-height: 44px;
-  padding: 0 var(--space-4);
   font-weight: 750;
   color: var(--ink);
   background: var(--surface);
@@ -147,9 +161,14 @@
   margin: 0;
 }
 
+.budget-overview h2 {
+  margin-bottom: var(--space-1);
+  line-height: 1.25;
+}
+
 .year-cards {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(min(100%, 230px), 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 14.5rem), 1fr));
   gap: var(--space-3);
   margin: var(--space-4) 0 0;
   padding: 0;
@@ -160,6 +179,7 @@
   display: grid;
   grid-template-columns: 1fr auto;
   gap: 2px var(--space-3);
+  align-content: start;
   align-items: baseline;
   padding: var(--space-4) var(--space-5);
   background: var(--surface);
@@ -198,7 +218,7 @@
 
 .missing-data {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(min(100%, 230px), 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 14.5rem), 1fr));
   gap: var(--space-2);
   margin: var(--space-4) 0 0;
   padding: 0;
@@ -215,6 +235,7 @@
 }
 
 .missing-data strong {
+  overflow-wrap: anywhere;
   color: var(--ink);
 }
 
@@ -285,7 +306,7 @@
 
 .budget-totals {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 12.5rem), 1fr));
   gap: var(--space-3);
   margin: var(--space-4) 0 0;
 }
@@ -297,6 +318,7 @@
 }
 
 .budget-totals dt {
+  hyphens: auto;
   font-weight: 750;
 }
 
@@ -472,6 +494,7 @@
 .area-head {
   display: grid;
   flex: 1;
+  grid-template-columns: minmax(0, 1fr);
   min-width: 0;
 }
 
@@ -854,11 +877,16 @@
   }
 
   .year-cards {
-    grid-template-columns: repeat(auto-fill, minmax(min(100%, 150px), 1fr));
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 9.5rem), 1fr));
   }
 
   .year-card {
     padding: var(--space-3);
+  }
+
+  /* Die langen Knöpfe zum Zeitraum stehen zusammen unter ihrer Beschriftung. */
+  .view-switch:not(:has(.view-icon)) .view-switch-label {
+    flex-basis: 100%;
   }
 
   /* Die Art steht unter dem Betrag. */
@@ -871,6 +899,14 @@
     min-height: 6.2em;
   }
 
+  .chart-year > span,
+  .chart-wide .is-long .chart-year > span {
+    display: none;
+  }
+}
+
+/* Hängt an der Breite der Karte in rem und greift deshalb auch bei großer Schrift. */
+@container (max-width: 34rem) {
   /* Eckwerte untereinander statt seitlich scrollen */
   .budget-changes thead {
     position: absolute;
@@ -897,18 +933,19 @@
     border: 0;
   }
 
+  .budget-changes tbody th {
+    overflow-wrap: anywhere;
+  }
+
   .budget-changes td {
     display: flex;
+    flex-wrap: wrap;
+    gap: 0 var(--space-3);
     justify-content: space-between;
   }
 
   .budget-changes td::before {
     content: attr(data-label) / "";
-  }
-
-  .chart-year > span,
-  .chart-wide .is-long .chart-year > span {
-    display: none;
   }
 }
 

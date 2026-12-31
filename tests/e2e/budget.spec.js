@@ -708,3 +708,30 @@ test.describe("Seiten der Haushaltsjahre", () => {
     expect(Math.min(...heights)).toBeGreaterThanOrEqual(44);
   });
 });
+
+test.describe("Haushalt bei doppelter Schriftgröße", () => {
+  for (const path of ["haushalt", "haushalt/2027", "haushalt/2024", "haushalt/2018", "haushalt/2013"]) {
+    for (const width of [320, 390, 768]) {
+      test(`${path}.html passt bei ${width} Pixeln in die Breite`, async ({
+        page
+      }) => {
+        await page.setViewportSize({ width, height: 800 });
+        await page.goto(`/${path}.html`);
+        await page.waitForLoadState("networkidle");
+        await page.evaluate(() => {
+          document.documentElement.style.fontSize = "200%";
+        });
+
+        await expect
+          .poll(() =>
+            page.evaluate(
+              () =>
+                document.documentElement.scrollWidth -
+                document.documentElement.clientWidth
+            )
+          )
+          .toBeLessThanOrEqual(0);
+      });
+    }
+  }
+});
