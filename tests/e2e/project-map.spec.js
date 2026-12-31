@@ -378,3 +378,40 @@ test.describe("Karte der Vorhaben", () => {
     });
   }
 });
+
+test.describe("Karte der Vorhaben auf dem Smartphone", () => {
+  test("füllt unter der Karte jede Zeile mit Knöpfen", async ({ page }) => {
+    await page.setViewportSize({ width: 390, height: 844 });
+    await page.goto("/vorhabenkarte.html");
+    await expect(page.locator("#tourButtons button")).toHaveCount(3);
+
+    const free = await page.locator("#tourButtons").evaluate((row) => {
+      const edge = row.getBoundingClientRect().right;
+
+      return edge - row.lastElementChild.getBoundingClientRect().right;
+    });
+
+    expect(Math.abs(free)).toBeLessThan(1);
+  });
+
+  test("passt auch bei doppelter Schriftgröße in die Breite", async ({
+    page
+  }) => {
+    await page.setViewportSize({ width: 320, height: 700 });
+    await page.goto("/vorhabenkarte.html");
+    await expect(page.locator("#tourButtons button")).toHaveCount(3);
+    await page.evaluate(() => {
+      document.documentElement.style.fontSize = "200%";
+    });
+
+    await expect
+      .poll(() =>
+        page.evaluate(
+          () =>
+            document.documentElement.scrollWidth -
+            document.documentElement.clientWidth
+        )
+      )
+      .toBeLessThanOrEqual(0);
+  });
+});
