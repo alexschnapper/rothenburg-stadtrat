@@ -21,7 +21,7 @@ Die Versionsnummern folgen [Semantic Versioning](https://semver.org/lang/de/).
 - Seite „Neuigkeiten“: was bei Sitzungen, Haushalt, Sitzplan und Website dazugekommen ist, nach Tagen sortiert; die neuesten drei Einträge stehen oben auf der Übersicht
 - Symbole für Sitzplan, Sitzungen und Haushalt auf der Übersicht und neben den Seitentiteln, dazu ein Symbol im Browser-Tab
 - Neuigkeiten lassen sich als RSS-Feed abonnieren
-- Haushalt: Pläne 2011 bis 2018 und Ergebnisse 2011 bis 2017 aus den Sitzungsunterlagen, dazu Kredite, Schulden, Hebesatz der Gewerbesteuer und Links zu den Beschlüssen; das Ergebnis 2018 steht als „noch nicht eingepflegt“
+- Haushalt: Pläne 2011 bis 2018 und Ergebnisse 2011 bis 2017 aus den Sitzungsunterlagen, dazu Kredite, Schulden, Hebesatz der Gewerbesteuer und Links zu den Beschlüssen
 - Sicherheit: Der Browser lädt nur noch Inhalte dieser Website (Content Security Policy)
 - Haushalt: eigene Seiten auch für 2011 bis 2020, für 2019 und 2020 mit Aufgabenbereichen, Einrichtungen und Investitionen, davor mit Eckwerten und Beschlüssen; „Was noch fehlt“ nennt die Lücken
 - Haushalt: Anteile lassen sich als Balken oder Ring anzeigen, mit Prozent und Euro beim Überfahren und Einzelheiten nach einem Klick auf Ring oder Legende; bei negativen Beträgen gibt es nur Balken
@@ -38,6 +38,8 @@ Die Versionsnummern folgen [Semantic Versioning](https://semver.org/lang/de/).
 - 43 Tagesordnungen aus 2025 und 2026: 22 vom Stadtrat, 21 von Ausschüssen; alle Stadtratssitzungen seit Januar 2025 sind damit eingepflegt
 - 15 Tagesordnungen aus 2016: zwölf vom Stadtrat, drei von Ausschüssen
 - 71 Tagesordnungen von Januar 2017 bis Juli 2019: 37 vom Stadtrat, 34 von Ausschüssen, mit Schlagwörtern und Fraktionsanträgen
+- fünf Tagesordnungen des Stadtrats von September bis Dezember 2019 mit zehn Beschlusstexten
+- Haushalt: Ergebnis 2018 mit Gewerbesteuer, Personal, Schlüsselzuweisung und Investitionen, dazu Schulden und Rücklage für 2018 und 2019
 - gefasste Beschlüsse und Abstimmungsergebnisse zu 431 Tagesordnungspunkten aus 133 Sitzungen, neben dem Vorschlag der Verwaltung; fehlt ein Ergebnis, steht das dabei
 - Vorhaben im Haushalt und Tagesordnungspunkte sind verknüpft: 78 Punkte aus 2025 und 2026 führen zum passenden Vorhaben und zurück
 - Suche findet auch gefasste Beschlüsse und nennt das Ergebnis der Abstimmung; als Filter gibt es „Mit Gegenstimmen“ und „Anders als vorgeschlagen“

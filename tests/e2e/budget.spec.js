@@ -42,10 +42,10 @@ test.describe("Haushaltsseite", () => {
 
     const cards = page.locator(".year-card");
     await expect(cards).toHaveCount(17);
-    await expect(cards.filter({ hasText: "Haushalt 2018" })).toContainText(/Plan\s*nur Eckwerte/);
+    await expect(cards.filter({ hasText: "Haushalt 2018" })).toContainText(/Ergebnis\s*nur Eckwerte/);
 
     const missing = page.getByRole("region", { name: "Was noch fehlt" });
-    await expect(missing.getByRole("listitem").first()).toHaveText(/Ergebnis\s*2018/);
+    await expect(missing.getByRole("listitem").first()).toHaveText(/Kreisumlage\s*2011 bis 2018/);
 
     await cards.filter({ hasText: "Haushalt 2017" }).click();
     await expect(page.locator("h1")).toHaveText("Haushalt 2017");
@@ -119,25 +119,25 @@ test.describe("Haushaltsseite", () => {
     await open(page);
 
     const section = page.getByRole("region", { name: /^Ältere Haushalte/ });
-    await expect(section).toContainText("noch nicht eingepflegt");
+    await expect(section).not.toContainText("noch nicht eingepflegt");
     await expect(section.locator(".chart-block")).toHaveCount(3);
     await expect(section.locator(".chart-readout").first()).toHaveText(
-      "2017: Plan 35,62\u00a0Mio.\u00a0€ · Ergebnis 36,54\u00a0Mio.\u00a0€"
+      "2018: Plan 36,42\u00a0Mio.\u00a0€ · Ergebnis 34,94\u00a0Mio.\u00a0€"
     );
-    await section.locator(".chart-group").nth(7).click();
+    await section.locator(".chart-group").nth(6).click();
     await expect(section.locator(".chart-readout").first()).toHaveText(
-      "2018: Plan 36,42\u00a0Mio.\u00a0€ · Ergebnis noch nicht eingepflegt"
+      "2017: Plan 35,62\u00a0Mio.\u00a0€ · Ergebnis 36,54\u00a0Mio.\u00a0€"
     );
 
     await section.locator(".budget-values > summary").last().click();
     await expect(section.getByRole("row", { name: /^2018/ })).toContainText(
-      "fehlt noch"
+      "19.129.688"
     );
 
     const decisions = section.locator("#budgetHistoryDecisions > li");
     await expect(decisions).toHaveCount(8);
     await expect(decisions.last()).toHaveText(
-      "Haushalt 2018: verabschiedet am 22.03.2018. Ergebnis: noch nicht eingepflegt."
+      "Haushalt 2018: verabschiedet am 22.03.2018. Ergebnis: Jahresrechnung vom 24.10.2019, PDF-Seite\u00a0211."
     );
     await decisions
       .filter({ hasText: "Haushalt 2014" })
@@ -171,12 +171,12 @@ test.describe("Haushaltsseite", () => {
     );
     await figures.getByText("Werte als Tabelle").click();
     await expect(
-      figures.getByRole("row", { name: /^2018 \(Plan\)/ })
-    ).toHaveText("2018 (Plan)8.500.000fehlt noch9.523.433");
+      figures.getByRole("row", { name: /^2018 \(Ergebnis\)/ })
+    ).toHaveText("2018 (Ergebnis)7.381.985fehlt noch9.218.549");
 
     const debt = page.locator("#budgetDebt");
     await debt.getByRole("button", { name: "Alle Jahre ab 2011" }).click();
-    await expect(debt.locator(".chart-bar.bar-missing")).toHaveCount(4);
+    await expect(debt.locator(".chart-bar.bar-missing")).toHaveCount(0);
     await debt.getByText("Werte als Tabelle").first().click();
     await expect(debt.getByRole("row", { name: /^2011/ })).toContainText(
       "13.228.502"
@@ -189,7 +189,7 @@ test.describe("Haushaltsseite", () => {
       "rund 7.035.000"
     );
     await expect(tax.getByRole("row", { name: /^2018/ })).toHaveText(
-      "20188.500.000fehlt noch––"
+      /^20188\.500\.0007\.381\.985/
     );
 
     await figures.getByRole("button", { name: "Ab 2019" }).click();

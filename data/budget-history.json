@@ -375,33 +375,51 @@
         "item": "2"
       },
       "changes": [],
-      "result": null,
-      "debt": null,
+      "result": {
+        "operating": 34943838.69,
+        "capital": 13052674.82,
+        "meeting": "2019-10-24",
+        "item": "6",
+        "page": 211
+      },
+      "debt": 19129688,
       "figures": {
         "tradeTax": {
           "plan": 8500000,
-          "result": null,
-          "meeting": "2018-07-26",
-          "page": 5
+          "result": 7381984.75,
+          "meeting": "2019-10-24",
+          "page": 212
         },
         "personnel": {
           "plan": 9523433,
-          "result": null,
-          "meeting": "2018-07-26",
-          "page": 6
+          "result": 9218549.05,
+          "meeting": "2019-10-24",
+          "page": 211
         },
         "stateGrants": {
           "plan": 196000,
-          "result": null,
-          "meeting": "2018-07-26",
-          "page": 5
+          "result": 195364,
+          "meeting": "2020-09-24",
+          "page": 74
         },
-        "investments": null
+        "investments": {
+          "plan": 11708400,
+          "result": 11081863.18,
+          "meeting": "2019-10-24",
+          "page": 212
+        }
       },
-      "reserves": null
+      "reserves": 473253.81
     }
   ],
   "yearEnds": [
+    {
+      "year": 2019,
+      "debt": 21652982,
+      "reserves": 947752,
+      "residents": null,
+      "budget": 2020
+    },
     {
       "year": 2020,
       "debt": 22081751,

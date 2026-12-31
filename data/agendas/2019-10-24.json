@@ -1,0 +1,383 @@
+{
+  "meeting": {
+    "committee": "council",
+    "date": "2019-10-24",
+    "time": "19:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2019-10-18",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 26.09.2019",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Verordnung der Stadt Rothenburg ob der Tauber über das Taubenfütterungsverbot",
+      "reference": "VL-265/2019",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Straßenverkehrsamt / Verkehrsüberwachung",
+        "background": [
+          "Die Verordnung über das Taubenfütterungsverbot wurde zuletzt am 16. August 1996 vom Stadtrat beschlossen. In dieser Verordnung ist eine Geltungsdauer von 20 Jahren festgelegt. Da die Geltungsdauer der Verordnung bereits abgelaufen ist, wird diese neu beschlossen."
+        ],
+        "costs": [
+          "keine"
+        ],
+        "decision": [
+          "Der Stadtrat beschließt die in der Anlage beigefügte Satzung über die Verordnung über das Taubenfütterungsverbot. Diese tritt am Tage nach ihrer Bekanntmachung in Kraft und besitzt eine Geltungsdauer von 20 Jahren."
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "title": "Bebauungsplan Nr. XVII \"Philosophenweg\"; 1. Vorstellung der speziellen artenschutzrechtlichen Prüfung (saP) 2. Vorstellung der archäologischen Untersuchungen (Grabungsbericht)",
+      "reference": "MI-91/2019",
+      "proposal": {
+        "kind": "Mitteilungsvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Herr Dipl. Geoökol.-Geogr. Ralf Bolz vom Büro silvaea biome institut (sbi) stellt die Ergebnisse der speziellen artenschutzrechtlichen Prüfung vor.",
+          "Frau Petra Kohler von Kohler & Tomo Archäologie GbR stellt die Ergebnisse der archäologischen Untersuchung vor."
+        ],
+        "costs": [],
+        "decision": []
+      }
+    },
+    {
+      "number": "4",
+      "title": "Bebauungsplan Nr. XXXI \"Gewerbegebiet Nord\"; 1. Abwägung der eingegangen Stellungnahmen der Träger öffentlicher Belange, Behörden und der Öffentlichkeit im Rahmen der frühzeitigen Beteiligung 2. Billigungs- und Auslegungsbeschluss zur öffentlichen Auslegung und zur Beteiligung der Träger öffentlicher Belange, Behörden und Nachbargemeinden",
+      "reference": "VL-264/2019",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "In der Zeit vom 11.06.2019 – 19.07.2019 wurden die Planunterlagen zum Bebauungsplan Nr. XXXI „Gewerbegebiet Nord“ öffentlich ausgelegt sowie die Träger öffentlicher Belange beteiligt. Im weiteren Planungsprozess wurden die Ergebnisse des Lärmgutachtens sowie der speziellen artenschutzrechtlichen Prüfung in den Bebauungsplanentwurf eingearbeitet.",
+          "Im Bebauungsplanentwurf wurde zudem ein Ausschluss von Einzelhandelsnutzungen der Nahversorgung sowie der innenstadtrelevanten Sortimente aufgenommen entsprechend der Einstufung des Standortes als nicht integrierte Lage im Einzelhandels- und Entwicklungskonzept der Stadt Rothenburg (2004/2005). Gleichzeitig entfällt die Begrenzung der Verkaufsfläche auf 80 m² für Einzelhandelsnutzungen, die einem Gewerbebetrieb untergeordnet sind. Nicht innenstadtrelevante Einzelhandelsnutzungen (z. B. Raumausstattung/Möbel, Autozubehör,- teile, - reifen, Gartenbedarf, Farben/Lacke etc.) wären demnach allgemein zulässig.",
+          "Die vorliegenden Unterlagen müssen vom Stadtrat gebilligt und zur Auslegung für die Dauer eines Monats beschlossen werden.",
+          "Es werden folgende Unterlagen ausgelegt:",
+          "– Planentwurf des Bebauungsplanes Nr. XXXI „Gewerbegebiet Nord“ (Stand: 24.10.2019)",
+          "– Begründung mit Umweltbericht zum Bebauungsplan Nr. XXXI „Gewerbegebiet Nord“ (Planungsstand: 24.10.2019)",
+          "– speziell artenschutzrechtliche Prüfung (saP) (Stand: April 2019)",
+          "– Abwägungstabelle (Stand: 24.10.2019)",
+          "– Lärmgutachten vom 01.07.2019 mit DIN 45691",
+          "– Stellungnahme des Landesbund für Vogelschutz – Kreisgruppe Ansbach – vom 18.07.2019 mit Aussagen zur Formulierung / Festsetzung von Ausgleichsflächen, Vermeidungsmaßnahme zum Erhalt von Brachflächen",
+          "– Stellungnahme der unteren Naturschutzbehörde vom 03.07.2019 mit Aussagen zur Eingriffsregelung und Artenschutzrecht bzgl. CEF- und Vermeidungsmaßnahmen.",
+          "– Stellungnahme der Fachstelle Immissionsschutz vom 12.07.2019 mit Aussagen zu den gewählten Immissionsorten"
+        ],
+        "costs": [],
+        "decision": [
+          "1. Die im Rahmen der Beteiligung der Öffentlichkeit und der betroffenen Behörden und sonstigen Träger öffentlicher Belange, sowie der Nachbargemeinden eingegangenen Stellungnahmen werden im Sinne der Abwägungsvorschläge (siehe beiliegende Aufstellung vom 24.10.2019) gewertet und dementsprechend berücksichtigt oder unberücksichtigt gelassen.",
+          "2. Der vorliegende Entwurf zum Bebauungsplan Nr. XXXI \"Gewerbegebiet Nord\" samt Begründung und Umweltbericht (Planungsstand 24.10.2019) werden gebilligt. Die erneute Beteiligung der Öffentlichkeit nach § 3 Abs. 2 BauGB und der Behörden und sonstigen Träger öffentlicher Belange, sowie der Nachbargemeinden nach § 4 Abs. 2, § 2 Abs. 2 BauGB sind auf dieser Grundlage durchzuführen."
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "title": "Bebauungsplan Nr. XXXV \"Solarpark Oberer Weidleinsweg\" und 14. Tektur des Flächennutzungsplanes; Billigungs- und Auslegungsbeschluss für die frühzeitige Beteiligung der Öffentlichkeit und der Träger öffentlicher Belange, Behörden und Nachbargemeinden",
+      "reference": "VL-263/2019",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Der Stadtrat hat am 11.04.2019 die Aufstellung des Bebauungsplanes Nr. XXXV „Solarpark Oberer Weidleinsweg“ sowie die 14. Tektur des Flächennutzungsplanes beschlossen.",
+          "Es wurde zwischenzeitlich ein Bebauungsplanentwurf sowie die Begründung mit Umweltbericht erstellt. Die Photovoltaikanlage hat eine Anlagenleistung von ca. 750 kW/p. Die Modultische haben eine Höhe von max. 4 m. Um die Photovoltaikanlage werden eine zweireihige Hecke sowie Obstbäume gepflanzt. Regelungen zum Rückbau der Anlage, Pflanzgebote sowie die Kostentragung der Planungsleistungen werden in einem städtebaulichen Vertrag festgesetzt.",
+          "Der Geltungsbereich wurde angepasst und erstreckt sich auf Teilflächen der Flur-Nrn. 2478, 2483, 2485 und 2486 der Gemarkung Rothenburg ob der Tauber und befindet sich südlich der Bahnstrecke Rothenburg – Schweinsdorf und östlich bzw. nördlich des Oberen Kaiserwegs.",
+          "Im Rahmen der frühzeitigen Beteiligung werden folgende Unterlagen ausgelegt:",
+          "– Planentwurf vorhabenbezogener Bebauungsplan Nr. XXXV „Solarpark Oberer Weidleinsweg“ (Planungsstand: 24.10.2019)",
+          "– Begründung mit Umweltbericht zum vorhabenbezogenen Bebauungsplan Nr. XXXV „Solarpark Oberer Weidleinsweg“ (Planungsstand: 24.10.2019)",
+          "– spezielle artenschutzrechtliche Prüfung (saP) vom 24.10.2019",
+          "– Planentwurf 14. Tektur des Flächennutzungsplanes (Planungsstand 24.10.2019)",
+          "– Begründung zur 14. Tektur des Flächennutzungsplanes (Planungsstand 24.10.2019)"
+        ],
+        "costs": [],
+        "decision": [
+          "Der vorliegende Entwurf zum vorhabenbezogenen Bebauungsplan Nr. XXXV „Solarpark Oberer Weidleinsweg“ und zur 14. Tektur des Flächennutzungsplanes samt Begründung und Umweltbericht werden gebilligt. Die frühzeitige Beteiligung der Öffentlichkeit und der Träger öffentlicher Belange, Behörden und Nachbargemeinden (§ 3 Abs. 1, § 4 Abs. 1 BauGB) sind auf dieser Grundlage durchzuführen."
+        ]
+      }
+    },
+    {
+      "number": "6",
+      "title": "Jahresrechnung 2018 der Stadt Rothenburg ob der Tauber",
+      "reference": "VL-172/2019",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Siehe Anlagen."
+        ],
+        "costs": [
+          "Siehe Anlagen."
+        ],
+        "decision": [
+          "Das Ergebnis der Jahresrechnung 2018 der Stadt Rothenburg ob der Tauber wird zur Kenntnis genommen. Die Jahresrechnung 2018 wird dem Rechnungsprüfungsamt der Stadt zur örtlichen Prüfung weitergeleitet (Art. 103 Abs. 1 GO)."
+        ]
+      }
+    },
+    {
+      "number": "7",
+      "title": "Dienstanweisung zur Regelung der Besteuerung der Stadt Rothenburg (Tax Compliance Management System-TCMS)",
+      "reference": "VL-233/2019",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Bis 31.12.2016 unterlag die Stadt der Umsatzsteuer nur hinsichtlich ihrer Betriebe gewerblicher Art (§ 4 KStG i.V.m. § 2 Abs. 3 UStG a.F.). Hierunter fielen nur sehr wenige Bereiche der Verwaltung (z.B. Weihnachtsmarkt).",
+          "Seit 01.01.2017 gilt für die Stadt das neue Umsatzsteuerrecht nachdem auf die Optionsmöglichkeit des § 27 Abs. 22 UStG verzichtet wurde. Danach gilt im Grundsatz, dass sämtliche Umsätze der Stadt nunmehr der Umsatzsteuer unterliegen, es sei denn es gilt einer der Ausnahmetatbestände des neu eingeführten § 2b (z.B. Tätigwerden im hoheitlichen Bereich).",
+          "Damit hat sich der Umfang der umsatzsteuerlichen Sachbearbeitung immens erhöht. Um mögliche Fehlerquellen zu vermeiden und damit die steuerlichen Pflichten Best möglichst zu erfüllen, wird vom Kommunalen Prüfungsverband wie auch von den Kommunalen Spitzenverbänden die Einführung eines innerbetrieblichen Kontrollsystems angeraten.",
+          "Steuerliche Pflichten nicht zu beachten, kann empfindliche Rechtsfolgen nach sich ziehen, die von der Ordnungswidrigkeit bis zur Steuerstraftat reichen. Das Bundesfinanzministerium führt in seinem Einführungserlass vom 23.05.2016 zu § 153 AO aus, dass das Vorliegen eines innerbetrieblichen Kontrollsystems, das der Erfüllung der steuerlichen Pflichten dient, ggf. ein Indiz darstellt, dass ein schuldhaftes Handeln nicht vorliegt.",
+          "Mit der Einführung eines sog. Tax Compliance Management System soll so ein innerbetriebliches Kontrollsystem geschaffen werden. Damit soll erreicht werden, die vollständige und zeitgerechte Erfüllung steuerlicher Pflichten konkreter zu beschreiben und sicher zu stellen.",
+          "Der Personalrat wurde dazu angehört und hat keine Einwände erhoben."
+        ],
+        "costs": [
+          "Keine."
+        ],
+        "decision": [
+          "Der Stadtrat der Stadt Rothenburg ob der Tauber bekennt sich ausdrücklich zu dem Ziel, durch geeignete innerbetriebliche Maßnahmen die Einhaltung aller steuerlichen Vorschriften sicher zustellen. Um dieses Ziel zu erreichen, soll ein Tax Compliance Management System für den Bereich der Stadtverwaltung Rothenburg eingeführt werden. Der Stadtrat stimmt dieser Tax Compliance Richtlinie zu."
+        ]
+      }
+    },
+    {
+      "number": "8",
+      "title": "Pesthaus, Spitalhof 7: Ausschreibung des Anwesens, Spitalhof 7, sowie von Teilflächen aus den Fl.Nrn. 228 und 229/5 durch die Hospitalstiftung zum Heiligen Geist Rothenburg im Rahmen eines Erbpachtvertrages",
+      "reference": "VL-261/2019",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Zentrales Immobilienmanagement",
+        "background": [
+          "Auf die Vorlage Nr. 179/2019 für die Stadtratssitzung am 25.07.2019 wird Bezug genommen.",
+          "Das Grundstück, Teilfläche aus der Fl.Nr. 229/6, liegt im Spitalhof in Rothenburg ob der Tauber und ist mit einem dreigeschossigen Wohnhaus mit massivem Erdgeschoss und zwei Fachwerkobergeschossen an ein im Osten gelegenes Nachbargebäude (Jugendherberge) angebaut. Es ist mit Gewölbekellern unterkellert und weist ein Walmdach mit historischen Biberschwanzziegeln auf. Das Haus hat innen bestenfalls den Zustand eines Rohbaus. Das Gebäude ist ein ehemaliges „Hofpfründehaus“ aus dem Jahre 1399, welches als Wohnhaus für vier geistliche „Altarvikare“ gebaut und später auch zur Aufnahme von verschiedenen anderen Spitalbewohnern verwendet worden ist. Der Begriff „Pesthaus“ ist fälschlicherweise in der Annahme entstanden, dass die Räume Isolierstationen für Pestkranke gewesen waren. Es existieren noch zwei Bohlenstuben und drei historische Essen.",
+          "Es handelt sich bei dem Objekt um ein Einzeldenkmal. Das Grundstück befindet sich in dem Sanierungsgebiet „Altstadt“.",
+          "Da das Haus durch Leerstand dem Zerfall nahe war, wurde es 1970 von Grund auf historisierend saniert. Ein Innenausbau fand aber nicht statt. Seit dieser Zeit wurde es teilweise als Lager genutzt.",
+          "Es gibt derzeit keinen Kanal- und Wasseranschluss und auch keine Stromversorgung. Eine Schadstoffuntersuchung hat keine Auffälligkeiten gezeigt.",
+          "Zur Ermittlung des Gebäudewertes wurde ein neues Wertgutachten in Auftrag gegeben. Der Gebäudewert wurde hier mit einem Betrag von 30.000,00 € ermittelt. Für die Erschließung des Anwesens ist nach derzeitiger grober Kostenschätzung nochmals der gleiche Betrag anzusetzen, dies aber ohne Gewähr. Diese Kosten sind, ebenso wie die der Vermessung, Abmarkung, des Notars und der Eintragung im Grundbuch, von dem Investor zu tragen. Für die Berechnung des Erbbauzinses ist der Bodenrichtwert heranzuziehen, der mit 120,00 €/m² für diesen Bereich angesetzt wird.",
+          "Für die Ausgestaltung eines Erbpachtvertrages gelten folgende nicht verhandelbare Eckdaten:",
+          "Laufzeit: 99 Jahre",
+          "Bauverpflichtung: 3 Jahre",
+          "Erschließungspflicht: liegt bei Investor",
+          "Erschließungskosten: trägt Investor",
+          "Erstattung Zeitwert Gebäude: 30.000,00 €",
+          "Entschädigung bei Heimfall/Zeitablauf: gestaffelt nach Laufzeit, d.h. Reduzierung pro Jahr um 1 %; ausgehend von ca. 60.000,00 € (Zeitwert des Gebäudes + Erschließung), alle weiteren Investitionskosten werden, auch bei vorzeitigem Heimfall, nicht ausgeglichen.",
+          "Erbbauzins: 3 % von ca. 63.840,00 € (ca. 532 m² x 120,00 €/m²) = jährlich ca. 1.915,00 €; wertgesichert (gebunden an Verbraucherpreisindex)",
+          "Das rückwärtige Gartengrundstück (ca. 310 m²) ist bis zum 31.12.2022 an die benachbarte Jugendherberge verpachtet und kann erst nach diesem Datum genutzt werden. Daher wird der Erbpachtzins für diese ca. 310 m² erst ab dem 01.01.2023 fällig.",
+          "Die Laufzeit sollte auf 99 Jahre ausgelegt werden, da Banken einer Finanzierung im Wege eines Erbbaurechtes, gerade im Hinblick auf die o.g. Heimfallregelung ohne Wertausgleich der getätigten Investitionen kritisch gegenüberstehen; der Bieterkreis könnte sich dadurch erweitern.",
+          "Öffentliche Ausschreibung:",
+          "Das Anwesen „Pesthaus“, Spitalhof 7, Teilfläche aus der Fl.Nr. 229/6, sowie weitere Teilflächen aus den Fl.Nrn. 229/5 und 228, werden durch die Hospitalstiftung zum Heiligen Geist im Wege eines Erbbaurechtes vergeben und öffentlich ausgeschrieben. Die Ausschreibung darf allerdings erst erfolgen, wenn die sogenannte „Ausschreibungsreife“ gegeben ist. Dies setzt u.a. auch voraus, dass der Stadtrat beschlossen hat, das Grundstück im Erbbaurecht zu vergeben.",
+          "Die Vergabe im Erbbaurecht wird in Anlehnung an eine öffentliche Ausschreibung nach VOB/A durchgeführt. Entscheidend für das Verfahren ist, dass vor dessen Beginn sowohl der Vergabewille der Hospitalstiftung zum Heiligen Geist, vertreten durch die Stadt Rothenburg ob der Tauber, als auch alle für die Ausschreibung maßgeblichen Kriterien der Leistungsbeschreibung und des Zuschlags feststehen müssen.",
+          "Der/die Bieter muss/müssen alle Anforderungskriterien erfüllen. Die Wertungskriterien sind Bestandteil der Ausschreibung. Der Zuschlag wird nach Eingang und Wertung der Angebote durch den Stadtrat erteilt. Das Verfahren wird von der Auftraggeberin aufgehoben, wenn kein Angebot eingegangen ist, das der Leistungsbeschreibung entspricht. Um die Auswertung der eingehenden Angebote zu erleichtern, sind u.a. Auskünfte zur Leistungsfähigkeit des Bieters gefordert, im Wesentlichen zur projektbezogenen Kalkulation und Finanzierung sowie Nachweise zur technischen Fachkunde. Der Bieter hat darin zu erklären, dass keine Ausschlussgründe nach VOB/A (u.a. kein Insolvenzverfahren) vorliegen, dass er den Inhalten der Ausschreibung sowie dem Entwurf des Erbbaurechtsvertrages zustimmt. Das Angebot ist nur dann wertbar, wenn es vollständig und innerhalb der Einsendefrist gemeinsam mit den vom Bieter erstellten weiteren Bewerbungsunterlagen eingereicht worden ist. Ein unvollständig ausgefülltes und nicht unterzeichnetes Angebot führt zum Ausschluss des Bieters aus dem Ausschreibungsverfahren.",
+          "Bewertungskriterien:",
+          "Bei dem Gebäude handelt es sich um ein hochwertiges Einzeldenkmal. Gerade der Umgang mit dem Bestand ist von besonderer Bedeutung. Die Grundrisse dürfen nicht grundlegend durch bauliche Eingriffe verändert werden. Die historischen Essen, Bohlenstuben und Raumstrukturen müssen denkmalgerecht saniert und erhalten werden. Eine Sanierung ist unter besonderer Begleitung durch das Landesamt für Denkmalpflege und der Unteren Denkmalschutzbehörde durchzuführen. Bei einem Entwurf ist die gültige Gestaltungssatzung der Stadt Rothenburg zu beachten. Daher ist die Maßnahme von einem in der Denkmalpflege erfahrenen Planer und einem Restaurator zu begleiten.",
+          "Die Nutzung des Gebäudes muss als Wohnnutzung geplant werden (freiberufliche Tätigkeiten sind möglich). Ferienwohnungen sind grundsätzlich unzulässig. Es sind maximal 2 Wohneinheiten zu planen.",
+          "Die Entscheidung über die Vergabe erfolgt auf Grundlage eines ausführlichen schriftlichen Nutzungskonzeptes, das den denkmalpflegerischen Vorgaben Rechnung zu tragen hat. Des Weiteren ist zum Nachweis der finanziellen Leistungsfähigkeit eine Bankbestätigung über einen Betrag von mindestens 500.000,00 € vorzulegen.",
+          "Bei gleichwertigen Nutzungskonzepten geben soziale Gesichtspunkte, wie Anzahl der Kinder, Familienstand, usw. den Ausschlag.",
+          "[Tabelle im Original]"
+        ],
+        "costs": [
+          "Einnahme (einmalig) von 30.000,00 € (= Gebäudewert); Einnahme von ca. 1.915,00 € jährlich (ab 01.01.2023)"
+        ],
+        "decision": [
+          "Die Verwaltung wird beauftragt, die Vergabe des Anwesens „Pesthaus“, Spitalhof 7, Teilfläche aus der Fl.Nr. 229/6, sowie von Teilflächen aus den Fl.Nrn. 228 und 229/5, im Rahmen eines Erbbaurechtes, öffentlich auszuschreiben. Grundlage der Ausschreibung sind die unter dem Punkt „Bewertungskriterien“ genannten Anforderungen."
+        ]
+      }
+    },
+    {
+      "number": "9",
+      "title": "Gewährung eines Zuschusses der Dorndorff- und von Winterbach Stiftung an das Evang. Jugendwerk für die Durchführung des Konfi-Camps 2019",
+      "reference": "VL-244/2019",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Das Evang. Jugendwerk Rothenburg hat auch heuer wieder ein Konficamp durchgeführt und bittet darum, wie in den vergangenen Jahren, um einen Zuschuss aus Mitteln der Dorndorff- und von Winterbach Stiftung.",
+          "Im letzten Jahr wurde der bisherige Zuschuss von 5 € auf 10 € pro Person erhöht. Am Konficamp 2019 nahmen 35 Schülerinnen und Schüler bzw. Auszubildende aus Rothenburg teil.",
+          "Da in der Vergangenheit die der Stiftung zur Ausschüttung zur Verfügung stehenden Mittel nicht ausgeschöpft wurden, schlägt die Verwaltung vor, einen Zuschuss wie im vergangenem Jahr in Höhe von 10 € pro Person zu gewähren."
+        ],
+        "costs": [
+          "Zuschuss insgesamt 350 €; Haushaltsmittel in Höhe von 1.228 € stehen bei der HhSt. 05/0.8811.7180 noch zur Verfügung."
+        ],
+        "decision": [
+          "Für das Konficamp 2019 wird dem Evang. Jugendwerk Rothenburg aus Mitteln der Dorndorff- und von Winterbachstiftung ein Zuschuss in Höhe von 350 € gewährt."
+        ]
+      }
+    },
+    {
+      "number": "10",
+      "title": "Zuschussantrag des Kath. Pfarramtes St. Johannis für Maßnahmen im Kindergarten Erlbacher Straße",
+      "reference": "VL-245/2019",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Das Kath. Pfarramt St. Johannis möchte im laufenden Jahr noch die im beiliegenden Antrag genannten Maßnahmen im Kindergarten an der Erlbacher Straße durchführen und beantragt hierzu einen Zuschuss des Stadt."
+        ],
+        "costs": [
+          "Die voraussichtlichen Maßnahmenkosten betragen 24.050 €. In der Vergangenheit wurde seitens der Stadt zu solchen Maßnahmen ein Zuschuss in Höhe von 25% der Kosten bewilligt. Somit würde der Zuschuss rd. 6.000 € betragen. Haushaltsmittel sind bei HhSt. 0.4641.7060 nicht eingeplant."
+        ],
+        "decision": [
+          "Dem Kath. Pfarramt St. Johannis wird für die Absturzsicherung der 2.Spielebene, der Renovierung defekter Außenspielgeräte sowie der Erneuerung Sandkastenumrandung und Rutsche ein Zuschuss von 6.000 € gewährt. Die außerplanmäßige Ausgabe bei HhSt. 0.4641.7060 wird genehmigt. Deckung erfolgt durch Mehreinnahmen bei der Grundsteuer B."
+        ]
+      }
+    },
+    {
+      "number": "11",
+      "title": "Gewährung von Zuschüssen an Sportvereine im Jahr 2019",
+      "reference": "VL-234/2019",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Schul- und Sportverwaltung",
+        "background": [
+          "Von den örtlichen Sportvereinen wurden die Bescheide des Landratsamtes Ansbach über die pauschale Sportbetriebsförderung des Freistaates Bayern für das Jahr 2019 vorgelegt. Vom Bayerischen Staatsministerium für Unterricht und Kultus wurde hierfür ein Zuwendungsbetrag von 0,290 € je Mitgliedereinheit festgesetzt, max. allerdings 20 % über dem Zuschuss des Vorjahres, der vom Landratsamt Ansbach an die Vereine ausbezahlt wurde.",
+          "Wie in den Vorjahren auch, wird vorgeschlagen, die im Haushalt 2019 als städtischer Zuschuss dafür vorgesehenen Mittel auf Grundlage der vom Landratsamt Ansbach festgestellten Mitgliedereinheiten zu verteilen.",
+          "Die Reha-Vital-Sport-Gemeinschaft wird über den Landesbehindertenplan abgerechnet und kann deshalb (wie in den Vorjahren) keinen Bescheid des Landratsamtes vorlegen. Um eine gerechte Verteilung der Zuschüsse zu erlangen, wird vorgeschlagen, die Reha-Vital-Sport-Gemeinschaft ebenfalls anhand der fiktiven Mitgliedereinheiten zu bezuschussen. Auch vom Reit- und Fahrverein Rothenburg o.d.T. konnte in diesem Jahr kein Bescheid des Landratsamtes vorlegt werden. Bedingt durch Veränderungen im Verein wurde der Abgabetermin übersehen. Um dem Reit- und Fahrverein trotzdem den Zuschuss nach den Mitgliedereinheiten zukommen zu lassen, wird vorgeschlagen, diesen ebenfalls fiktiv zu berechnen. Die für die Berechnung der Mitgliedereinheiten maßgebende Anzahl der Mitglieder und der vorhandenen Übungsleiterlizenzen wurden uns hierfür vorgelegt.",
+          "Bemessungsgrundlage",
+          "Verein Mitgliedereinheiten 01.01.2019",
+          "TSV 2000 32.525 Franken Knights 7.484 Tennisclub 5.339 Reha-Vital-Sport-Gemeinschaft 7.022 Reit- und Fahrverein 2.131 Gesamtmitgliedereinheiten 54.501",
+          "Die im Haushalt zur Verfügung stehende Summe in Höhe von 5.700,- € wird auf die einzelnen Mitgliedereinheiten aufgeteilt, was 0,1046 € pro Mitgliedereinheit betragen würde und als städtischer Zuschuss vorgeschlagen wird. Dies würde folgende (gerundeten) Beträge ergeben:",
+          "Verein Zuschuss Stadt Zuschuss Stadt Differenz zum 2018 2019 Vorjahr",
+          "TSV 2000 3.583,00 € 3.402,00 € - 181,00 €",
+          "Franken Knights 415,00 € 783,00 € + 368,00 €",
+          "Tennisclub 558,00 € 558,00 € +/- 0,00 €",
+          "Reha-Vital-Sport- 850,00 € 734,00 € - 116,00 € Gemeinschaft",
+          "Reit- und Fahrverein 294,00 € 223,00 € - 71,00 €",
+          "Gesamt 5.700,00 € 5.700,00 € -,- €",
+          "Da die vorhandenen Restmülltonnen in der Valentin-Ickelsamer-Mittelschule für die Sportveranstaltungen in der Großsporthalle Bleiche nicht ausreichend sind, ist für die Sportvereine eine zusätzliche Restmülltonne mit 240 Liter bei den Stadtwerken angemeldet. Die Kosten hierfür betragen jährlich 844,80 €. Es wird vorgeschlagen, diese Kosten (wie in den Vorjahren) zusätzlich als Zuschuss zu übernehmen."
+        ],
+        "costs": [
+          "Die unter HhSt. 0.5500.7093 zur Verfügung stehenden Haushaltsmittel sind ausreichend."
+        ],
+        "decision": [
+          "Für die von den Sportvereinen für das Jahr 2019 nachgewiesenen Mitgliedereinheiten wird ein Zuschuss der Stadt Rothenburg ob der Tauber mit einem Gesamtbetrag von 5.700 € gewährt. Die Verteilung erfolgt nach der Verwaltungsvorlage.",
+          "Zusätzlich werden für den Vereinssport in der Großsporthalle Bleiche die Kosten der weiteren Restmülltonne für das Jahr 2019 in Höhe von 844,80 € von der Stadt Rothenburg o.d.T. als Zuschuss gewährt."
+        ]
+      }
+    },
+    {
+      "number": "12",
+      "title": "Zinslose Stundung der Erschließungsbeiträge für das Grundstück der Kleingartenanlage Nähe Wilhelm-Staudacher-Straße, Fl.Nr. 2237, Eigentümer Hospitalstiftung zum Hl. Geist",
+      "reference": "VL-262/2019",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Tiefbau Technik",
+        "background": [
+          "Die Kleingartenanlage wird von der Wilhelm-Staudacher-Straße und über eine Zufahrtsstraße in erschließungsbeitragsrechtlich relevanter Weise erschlossen. Die Nutzung ist einer baulichen Nutzung gleich. Das Grundstück ist demgemäß erschlossen und musste nach § 131 Abs. 1 BauGB zu Erschließungsbeiträgen herangezogen werden.",
+          "Nach dem Bundeskleingartengesetz (BKleinG) vom 08.04.1994 soll der Erschließungsbeitrag zinslos gestundet werden. Hierzu müssen die Voraussetzungen des § 1 Abs. 1 Nr. 1 u. 2 BKleinG gegeben sein. D. h. die Kleingärten müssen dem Nutzer (Kleingärtner) zur nichterwerbsmäßigen gärtnerischen Nutzung, insbesondere zur Gewinnung von Gartenbauerzeugnissen für den Eigenbedarf und zur Erholung dienen und in einer Anlage liegen in der mehrere Einzelgärten mit gemeinschaftlichen Einrichtungen (Kleingartenanlage) zusammengefasst sind. Außerdem muss eine Kleingärtnerorganisation als gemeinnützig anerkannt und im Vereinsregister eingetragen sein.",
+          "Die v.g. Voraussetzung liegen vor. Der Erschließungsbeitrag ist gemäß § 135 Abs. 4 Satz 3 BauGB zinslos zu stunden, solange das Grundstück als Kleingartenanlage im Sinne des BKleingG genutzt wird."
+        ],
+        "costs": [
+          "Mindereinnahmen bei Haushaltsstelle 1.6300.3521."
+        ],
+        "decision": [
+          "Die Erschließungsbeiträge in Höhe von 121.744,55 € für das Grundstück Fl.-Nr. 2237, welches als Kleingartenanlage nach § 1 Abs. 1 Nr.1 und 2 und Abs. 3 BKleinG genutzt wird, werden nach § 135 Abs. 4 Satz 3 Baugesetzbuch solange zinslos gestundet, bis die Kleingartenanlage einer anderen Nutzung zugeführt wird."
+        ]
+      }
+    },
+    {
+      "number": "13",
+      "title": "Sanierung von städtischen Wohnungen 2019",
+      "reference": "VL-271/2019",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Im Haushalt 2019 wurden bei der Haushaltsaufstellung für die Sanierung von städtischen Wohnungen keine Mittel bereitgestellt. Die in 2019 zur Verfügung stehenden Haushaltsausgabereste wurden zwischenzeitlich vom Bauamt abgearbeitet. Da noch immer mehrere Wohnungen wegen anstehender Sanierungsarbeiten leer stehen, wurde vom Stadtbauamt beantragt, durch den Stadtrat weitere Mittel zur Verfügung gestellt zu bekommen um mit den anstehenden Arbeiten zeitnah fortfahren zu können. Beantragt werden 100.000 €."
+        ],
+        "costs": [
+          "Da es sich bei den leerstehenden Wohnungen um Modernisierungen bzw. Komplettsanierungen handelt, erfolgt die finanzielle Abwicklung über den Vermögenshaushalt. Auf Grund der augenblicklich guten Gewerbesteuereinnahmen wird seitens der Kämmerei mit einer deutlich höheren Zuführung gerechnet, so dass die Deckung der Mehrausgaben bei der HhSt. 1.8801.9400 erfolgen kann."
+        ],
+        "decision": [
+          "Der Verwaltung werden 100.000 € außerplanmäßig für die Fortführung von Wohnungsmodernisierungen bei der HhSt. 1.8801.9400 zur Verfügung gestellt. Deckung erfolgt nach Maßgabe der Stadtkämmerei."
+        ]
+      }
+    },
+    {
+      "number": "14",
+      "title": "Haushaltsüberschreitung Deckungsring 7 Abfallentsorgung",
+      "reference": "VL-273/2019",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Siehe Anlage."
+        ],
+        "costs": [
+          "Siehe Anlage."
+        ],
+        "decision": [
+          "Die überplanmäßige Ausgabe beim Deckungsring 7, Abfallbeseitigung, in Höhe von 250.000 € wird genehmigt. Deckung erfolgt durch Mehreinnahmen bei der Gewerbesteuer (150.000 €) und Ausgabeneinsparungen bei der Abwasserbeseitigung (Deckungsring 20, 85.000 €) sowie beim Unterhalt öffentlicher Grünflächen (Deckungsring 15, 15.000 €)."
+        ]
+      }
+    },
+    {
+      "number": "15",
+      "title": "Fußgängersignalanlage Ansbacher Straße",
+      "reference": "VL-256/2019",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Tiefbau Technik",
+        "background": [
+          "In der Ansbacher Straße soll zwischen dem Verbrauchermarkt und dem Förderzentrum Rothenburg eine neue Fußgängersignalanlage eingerichtet werden. Ab der Einmündung der Schlachthofstraße (Aral-Kreuzung) bis zum Ortsende gibt es keine gesicherte Überquerungsmöglichkeit mehr. Insbesondere den Anwohnern aus der Eichendorffstraße ist dies schon länger ein Anliegen. Der Standort wurde gewählt, weil hier ein hoher, punktueller Querungsbedarf durch die Schüler des Förderzentrums, die Kunden des Verbrauchermarktes und die Patienten des Ärztehauses besteht.",
+          "Die Kosten der eigentlichen Signalanlage einschl. Unterhalt werden vom Staatlichen Bauamt getragen. Durch die Stadt sind die erforderlichen Erdarbeiten zu übernehmen. Einzelheiten werden in einer noch abzuschließenden Vereinbarung mit dem Staatlichen Bauamt geregelt.",
+          "Um die zeitlich mit dem Staatlichen Bauamt auf April/Mai 2020 abgestimmte Maßnahme termingerecht durchführen zu können, sollte die Ausschreibung noch in diesem Jahr erfolgen. Ferner ist bei der derzeitigen Auftragslage der Firmen eine größere Vorlaufzeit angebracht und hat evtl. auch Auswirkungen auf den Angebotspreis."
+        ],
+        "costs": [
+          "Nach Kostenschätzung beträgt der Aufwand 33.000,-- €. Die Ausgaben werden erst im Jahr 2020 kassenwirksam."
+        ],
+        "decision": [
+          "Die notwendigen Haushaltsmittel in Höhe von 33.000,-- € werden im Haushalt 2020 bereitgestellt."
+        ]
+      }
+    },
+    {
+      "number": "16",
+      "title": "Fertigstellung der Erschließungsstraße \"Am Luftsprung\"",
+      "reference": "VL-272/2019",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Tiefbau Technik",
+        "background": [
+          "Durch die Neufassung des Art. 5a Abs.7 Satz 2 Kommunalabgabengesetz (KAG), darf kein Erschließungsbeitrag mehr erhoben werden, wenn seit dem Beginn der erstmaligen technischen Herstellung einer Erschließungsanlage mindestens 25 Jahre vergangen sind.",
+          "Aus diesem Grunde ist im Haushaltsjahr 2020 die Fertigstellung der Straße „Am Luftsprung“ geplant. Zur rechtzeitigen Abrechnung dieser Erschließungsanlage ist es erforderlich den Bau und die Erschließungsbeitragsabrechnung noch vor dem 01.04.2021 abzuschließen. Ab diesem Zeitpunkt tritt die 25-jährige Verjährungsfrist in Kraft.",
+          "Der Grundbau der Straße wurde bereits im Jahre 1990 hergestellt. Eine Fertigstellung der Erschließungsstraße hat noch nicht stattgefunden. Eine Abrechnung von Erschließungsbeiträgen konnte wegen der fehlenden Fertigstellung der Straße noch nicht erfolgen.",
+          "Aufgrund dieser kurzen Zeitspanne der Fertigstellung und Abrechnung der v. g. Erschließungsanlage sollte eine schnelle Vergabe der Bauleistungen im Vorgriff auf den Haushalt 2020 durchgeführt werden. Dies könnte bei der Vergabe der Bauleistungen im Jahre 2019, wegen der Planungssicherheit der Baufirmen, zu günstigeren Baupreisen führen."
+        ],
+        "costs": [
+          "Im Haushaltsentwurf 2020 sind 140.000,-- € eingeplant."
+        ],
+        "decision": [
+          "Für die Baumaßnahme der Fertigstellung der Erschließungsstraße „Am Luftsprung“ werden für das Haushaltsjahr 2020 Mittel eingeplant. Mit der Planung und Vergabe der Bauleistungen kann im Vorgriff zum Haushalt 2020 bereits im Jahre 2019 begonnen werden."
+        ]
+      }
+    },
+    {
+      "number": "17",
+      "title": "Erlbacher Straße 5, Tribüne, Eintragung in die Denkmalliste",
+      "reference": "MI-86/2019",
+      "proposal": {
+        "kind": "Mitteilungsvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Mit Schreiben vom 17.09.2019 teilt das Bayer. Landesamt für Denkmalpflege die Gründe mit, warum die Stadiontribüne als Einzelbaudenkmal in die Denkmalliste aufgenommen wurde.",
+          "Die Einwände der Stadt Rothenburg ob der Tauber wurden dem Bayer. Landesamt für Denkmalpflege mitgeteilt, konnten jedoch die Bescheinigung der Denkmalwürdigkeit und somit den Eintrag in die Denkmalliste nicht abwenden.",
+          "Die Eintragung erfolgt vom Bayer. Landesamt für Denkmalpflege von Amts wegen und ist zur Kenntnis zu nehmen (Art. 2 Denkmalschutzgesetz)."
+        ],
+        "costs": [],
+        "decision": []
+      }
+    },
+    {
+      "number": "18",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "19",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

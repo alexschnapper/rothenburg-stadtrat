@@ -60,12 +60,12 @@ test("die Summen entsprechen den Gesamthaushalten der Jahresrechnungen", () => {
   ]);
 });
 
-test("Schulden und Rücklage fehlen nur 2018", () => {
+test("Ergebnis, Schulden und Rücklage liegen für alle Jahre vor", () => {
   expect(
     years
-      .filter(({ debt, reserves }) => debt === null || reserves === null)
+      .filter(({ result, debt, reserves }) => [result, debt, reserves].includes(null))
       .map(({ year }) => year)
-  ).toEqual([2018]);
+  ).toEqual([]);
 });
 
 // Kreisumlage und Schlüsselzuweisung sind nur teilweise belegt und fehlen dann.

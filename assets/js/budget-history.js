@@ -111,16 +111,15 @@ function createHistoryEntry({ year, adopted, changes, result }) {
 }
 
 function renderBudgetHistory({ years }) {
+  const charts = HISTORY_PARTS.map(([title, valueOf]) =>
+    createHistoryChart(years, title, valueOf)
+  );
+  const hasGaps = charts.some((chart) => chart.querySelector(".bar-missing"));
+
+  document.getElementById("budgetHistoryCharts").append(...charts);
   document
     .getElementById("budgetHistoryCharts")
-    .append(
-      ...HISTORY_PARTS.map(([title, valueOf]) =>
-        createHistoryChart(years, title, valueOf)
-      )
-    );
-  document
-    .getElementById("budgetHistoryCharts")
-    .before(createKindLegend(["plan", "result", "missing"]));
+    .before(createKindLegend(["plan", "result", ...(hasGaps ? ["missing"] : [])]));
   document.getElementById("budgetHistoryDetails").append(
     createValueTable(
       "Geplante neue Kredite, Schulden und Rücklage am 31.12. in Euro, Hebesatz der Gewerbesteuer",

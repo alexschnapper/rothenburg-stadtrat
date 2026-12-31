@@ -389,10 +389,8 @@ Haushaltsplänen. Die Datei ist versioniert.
 Haushalte vor 2019, von Hand aus den Sitzungsunterlagen übernommen. Sie stehen
 getrennt von `budget.json`, weil es keine Aufteilung nach Aufgabenbereichen gibt.
 
-Für 2018 fehlen Ergebnis, Schulden und Rücklage: Die Felder sind `null`, und die
-Seite zeigt Platzhalter. Eingetragene Zahlen erscheinen von selbst, nur der
-Hinweis in `haushalt.html` ist anzupassen. Dort steht auch der Plan 2019 als
-Text, weil 2019 schon mit seinem Ergebnis in `budget.json` vorkommt.
+Fehlende Zahlen sind `null`, die Seite zeigt dafür Platzhalter. Eingetragene
+Zahlen erscheinen von selbst. In `haushalt.html` steht der Plan 2019 als Text, weil 2019 schon mit seinem Ergebnis in `budget.json` vorkommt.
 
 | Feld | Beschreibung |
 |---|---|
@@ -409,10 +407,24 @@ Text, weil 2019 schon mit seinem Ergebnis in `budget.json` vorkommt.
 Original „8.384.0049 €“). Die Ergebnisse 2011 bis 2013 sind Plan plus genannte
 Abweichung. `investments` ist die Summe der Gruppen 93 bis 96 und 98 der
 Jahresrechnung und nicht ganz gleich abgegrenzt wie das Investitionsprogramm.
-Die Kreisumlage ist vor 2019 nicht sicher belegt und fehlt deshalb.
+Die Kreisumlage ist vor 2018 nicht sicher belegt und fehlt deshalb. Das Ergebnis
+2018 (6.321.235,97 €) und die Aufgabenbereiche (Ergebnis 2018, Plan 2019) stehen
+im Sitzungspaket vom 24.09.2020 (PDF-Seiten 91 und 43), sind aber noch nicht
+eingepflegt.
 
-`yearEnds` ergänzt Schulden, Rücklage und Einwohner (30.06.) für 2020 und 2021
-aus den Vorberichten der Entwürfe 2022 und 2023 (`budget`). Der Vorbericht 2027
+Die Gewerbesteuer 2018 ist wie 2011 bis 2013 Plan plus genannte Abweichung; der
+Nachtragshaushalt 2020 bestätigt sie. Der Plan der Schlüsselzuweisung 2018 stammt
+aus dem Sitzungspaket vom 26.07.2018 (PDF-Seite 5).
+
+Bei der Rücklage passen die Unterlagen der Stadt nicht ganz zusammen: Die
+Jahresrechnung 2017 endet mit 592.142,46 €, die von 2018 beginnt mit
+544.142,46 €. Ende 2018 nennt die Jahresrechnung 473.253,81 €, der
+Nachtragshaushalt 2020 dagegen 477.303 €. Übernommen ist jeweils der Endstand der
+Jahresrechnung.
+
+`yearEnds` ergänzt Schulden, Rücklage und Einwohner (30.06.) für 2019 bis 2021:
+2019 aus dem Nachtragshaushalt 2020 (Sitzungspaket vom 24.09.2020, PDF-Seiten 28
+und 35), danach aus den Vorberichten der Entwürfe 2022 und 2023 (`budget`). Der Vorbericht 2027
 in `budget.json` beginnt erst 2022.
 
 Dass die Haushalte 2011 bis 2015 verabschiedet wurden, steht jeweils in der

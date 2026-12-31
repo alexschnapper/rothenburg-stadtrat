@@ -57,10 +57,13 @@ test("Seiten vor 2019 nennen Lücken und die Quelle", () => {
   const page = (year) =>
     createYearPage(budget, history, year).replaceAll("&nbsp;", " ");
 
-  expect(page(2018)).toContain("Auch das Ergebnis ist noch nicht eingepflegt");
-  expect(page(2018).match(/fehlt noch/g)).toHaveLength(8);
-  // Schulden und Rücklage 2018, die Schlüsselzuweisung 2017
+  expect(page(2018)).not.toContain("fehlt noch");
+  expect(page(2018)).toContain("47.996.514 €");
+  expect(page(2018)).toContain(
+    "24.10.2019 (PDF-Seiten 211, 212) und vom 24.09.2020 (PDF-Seite 74)"
+  );
   expect(page(2018)).toContain("9.523.433 €");
+  // Es fehlt nur das Ergebnis der Schlüsselzuweisung.
   expect(page(2017).match(/fehlt noch/g)).toHaveLength(1);
   expect(page(2017)).toContain("31.01.2019 (PDF-Seiten 22, 23, 24)");
   expect(page(2017)).toContain("enthält im Original einen Tippfehler");

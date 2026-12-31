@@ -128,7 +128,9 @@ function createTrend(title, points, year, scale) {
 }
 
 // Vermerkt fehlende Zahlen nur, wenn es welche gibt.
-function createChartGroup(kinds, charts, hasGaps) {
+function createChartGroup(kinds, charts) {
+  const hasGaps = charts.some((chart) => chart.querySelector(".bar-missing"));
+
   return [
     createKindLegend(hasGaps ? [...kinds, "missing"] : kinds),
     createElement("div", "budget-charts", ...charts)
@@ -190,8 +192,7 @@ function createTrends(timeline, investments, year, history) {
         year,
         { ...MILLIONS, unit: "Einnahmen in Mio. Euro" }
       )
-    ],
-    Boolean(history)
+    ]
   );
 
   return history
@@ -200,7 +201,7 @@ function createTrends(timeline, investments, year, history) {
         createElement(
           "p",
           "budget-range-note",
-          "Investitionen bis 2017 sind die Summe der Ausgaben für Käufe, Bau und Zuschüsse laut Jahresrechnung, ab 2019 gilt das Investitionsprogramm. Beides ist nicht ganz gleich abgegrenzt. Schlüsselzuweisungen vor 2019 sind bis auf 2014 Planzahlen. Für 2012 war keine geplant, 2014 gab es keine."
+          "Investitionen bis 2018 sind die Summe der Ausgaben für Käufe, Bau und Zuschüsse laut Jahresrechnung, ab 2019 gilt das Investitionsprogramm. Beides ist nicht ganz gleich abgegrenzt. Schlüsselzuweisungen vor 2018 sind bis auf 2014 Planzahlen. Für 2012 war keine geplant, 2014 gab es keine."
         )
       ]
     : content;
@@ -242,8 +243,7 @@ function createDebt({ yearEnds, year }, timeline, history, recent) {
           format: formatEuro
         }
       )
-    ],
-    Boolean(history)
+    ]
   );
 }
 
