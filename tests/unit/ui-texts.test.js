@@ -77,6 +77,7 @@ describe("UI-Texte", () => {
       "sessions.lead",
       "sessions.meetingsEmpty",
       "sessions.agendaEmpty",
+      "sessions.incomplete",
       "sessions.sourceLink",
 
       "topics.title",
@@ -239,7 +240,6 @@ describe("UI-Texte", () => {
       "details.factionLabel",
       "details.areaLabel",
       "details.factionAreaText",
-      "details.committeesLabel",
       "details.backToSelection",
       "details.profileLink",
       "details.membersLabel",

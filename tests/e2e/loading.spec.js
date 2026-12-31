@@ -83,6 +83,71 @@ test("ersetzt den Hinweis durch die Fehlermeldung", async ({ page }) => {
   await expect(page.locator("#quizContent")).toBeHidden();
 });
 
+for (const [file, parts, hidden] of [
+  [
+    "agendas/index.json",
+    "Suche, Themen im Stadtrat, Vergangene Sitzungen",
+    ["#search", "#topics", "#archive"]
+  ],
+  ["agenda-tags.json", "Themen im Stadtrat, Schlagwörter", ["#topics"]],
+  ["past-meetings.json", "Vergangene Sitzungen", []],
+  ["resolutions/index.json", "Beschlüsse", []],
+  ["resolutions/2026-11-26.json", "Beschlüsse", []],
+  ["faction-motions.json", "Anträge der Fraktionen", []],
+  ["project-links.json", "Links zum Haushalt", []],
+  ["meeting-counts.json", "Zahl der Punkte", []]
+]) {
+  test(`Sitzungen nennen, was ohne ${file} fehlt`, async ({ page }) => {
+    // Der Kalender liegt nicht im Repository und nennt auch vergangene Sitzungen.
+    await page.route("**/data/meetings.json", (route) =>
+      route.fulfill({
+        json: {
+          updatedAt: "2026-12-28T03:17:00.000Z",
+          previousCouncil: "2026-12-17T18:00:00.000Z",
+          pastMeetings: [
+            { date: "2026-12-17", committee: "council", title: "Stadtrat", agendaUrl: null }
+          ],
+          meetings: []
+        }
+      })
+    );
+    await page.route(`**/data/${file}`, (route) =>
+      route.fulfill({ status: 500 })
+    );
+    await page.goto("/sitzungen.html?sitzung=2026-11-26");
+
+    await expect(page.getByRole("alert")).toHaveText(
+      "Einige Daten konnten nicht geladen werden. " +
+        `Hier fehlen deshalb Angaben: ${parts}. Versuche es später noch einmal.`
+    );
+
+    for (const id of ["#search", "#topics", "#archive"]) {
+      await expect(page.locator(id)).toBeVisible({
+        visible: !hidden.includes(id)
+      });
+    }
+  });
+}
+
+test("Haushaltsjahre nennen, dass Daten fehlen", async ({ page }) => {
+  await page.route("**/data/budget.json", (route) =>
+    route.fulfill({ status: 500 })
+  );
+  await page.goto("/haushalt/2027.html");
+  await expect(page.getByRole("alert")).toContainText("nicht verfügbar");
+});
+
+// Die Zahlen stehen im HTML, es entfällt nur die Ansicht als Ring.
+test("Haushaltsjahre vor 2019 bleiben ohne Daten vollständig", async ({ page }) => {
+  await page.route("**/data/budget-history.json", (route) =>
+    route.fulfill({ status: 500 })
+  );
+  await page.goto("/haushalt/2018.html");
+  await expect(
+    page.locator('table[aria-labelledby="operatingAreasTitle"] tbody tr')
+  ).toHaveCount(10);
+});
+
 test("die Suche zeigt beim Laden nur ihren eigenen Hinweis", async ({ page }) => {
   await page.goto("/sitzungen.html");
   await expect(page.locator("#search")).toBeVisible();

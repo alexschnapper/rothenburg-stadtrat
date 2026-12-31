@@ -2424,10 +2424,6 @@ code {
     margin: var(--space-4) 0;
   }
 
-  #detailCommitteesRow {
-    grid-column: 1 / -1;
-  }
-
   .motions-link {
     margin: 0 var(--space-2) 0 0;
   }

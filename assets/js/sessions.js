@@ -3,6 +3,34 @@
  * Sitzungen. Fehlt etwas, erscheint das andere trotzdem.
  * "?sitzung=2026-11-26" zeigt eine bestimmte Tagesordnung, bei Ausschüssen mit Kürzel wie "-bau".
  */
+
+/*
+ * Nennt die Bereiche, in denen Angaben fehlen, weil Dateien nicht laden. Ohne
+ * Hinweis sähe es aus, als gäbe es dazu nichts. Der Kalender hat einen eigenen.
+ */
+function showIncomplete(missing) {
+  const names = {
+    search: uiText("sessions.incompleteSearch", "Suche"),
+    topics: uiText("topics.title", "Themen im Stadtrat"),
+    archive: uiText("archive.title", "Vergangene Sitzungen"),
+    resolutions: uiText("sessions.incompleteResolutions", "Beschlüsse"),
+    tags: uiText("sessions.incompleteTags", "Schlagwörter"),
+    motions: uiText("sessions.incompleteMotions", "Anträge der Fraktionen"),
+    budget: uiText("sessions.incompleteBudget", "Links zum Haushalt"),
+    counts: uiText("sessions.incompleteCounts", "Zahl der Punkte")
+  };
+  const parts = Object.keys(names).filter((part) => missing.has(part));
+  const notice = document.getElementById("sessionsIncomplete");
+
+  if (parts.length > 0) {
+    notice.textContent = uiText(
+      "sessions.incomplete",
+      "Einige Daten konnten nicht geladen werden. Hier fehlen deshalb Angaben: {parts}. Versuche es später noch einmal."
+    ).replace("{parts}", parts.map((part) => names[part]).join(", "));
+    notice.hidden = false;
+  }
+}
+
 async function initSessions() {
   const [
     texts,
@@ -55,7 +83,12 @@ async function initSessions() {
     budgets: projectLinks?.items?.[agendaId],
     projectNames: projectLinks?.projects
   });
-  setupArchive(history, meetings, ids, agenda ? agendaId : null, counts ?? {});
+
+  // Ohne Verzeichnis sähe jede vergangene Sitzung aus wie nicht eingepflegt.
+  if (agendaIndex) {
+    setupArchive(history, meetings, ids, agenda ? agendaId : null, counts ?? {});
+  }
+
   setupTopics(ids, tags ?? {}, history, meetings);
   setupSearch(ids, {
     tags: tags ?? {},
@@ -63,6 +96,22 @@ async function initSessions() {
     factions: factions ?? [],
     resolutionIds: Array.isArray(resolutionIndex) ? resolutionIndex : []
   });
+
+  showIncomplete(
+    new Set(
+      [
+        [agendaIndex, ["search", "topics", "archive"]],
+        [tags, ["topics", "tags"]],
+        [history, ["archive"]],
+        [resolutionIndex, ["resolutions"]],
+        [resolutions ?? !resolutionIndex?.includes(agendaId), ["resolutions"]],
+        [motions, ["motions"]],
+        [factions, ["motions"]],
+        [projectLinks, ["budget"]],
+        [counts, ["counts"]]
+      ].flatMap(([data, parts]) => (data ? [] : parts))
+    )
+  );
 
   document.getElementById("meetingsEmpty").hidden =
     !document.getElementById("nextMeeting").hidden;

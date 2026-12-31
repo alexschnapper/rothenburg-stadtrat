@@ -252,7 +252,6 @@ function showOfficial(official) {
     ),
     categoryValue:
       officialCategory(official.type),
-    committees: [],
     profileUrl: official.profileUrl
   });
 

@@ -691,7 +691,6 @@ test.describe("Informationshierarchie der Fraktionsdetails", () => {
       await expect(page.locator("#detailMembersTitle")).toBeVisible();
 
       await expect(page.locator("#detailCategoryRow")).toBeHidden();
-      await expect(page.locator("#detailCommitteesRow")).toBeHidden();
       await expect(page.locator("#detailLink")).toBeVisible();
 
       const overflow = await page.evaluate(

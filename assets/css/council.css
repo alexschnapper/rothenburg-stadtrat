@@ -13,6 +13,10 @@
   margin-top: var(--space-10);
 }
 
+.council-page > section > p {
+  line-height: 1.6;
+}
+
 .council-page h2 {
   margin: 0 0 var(--space-4);
   font-size: var(--text-2xl);
