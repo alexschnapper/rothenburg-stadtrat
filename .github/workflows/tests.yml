@@ -6,41 +6,91 @@ on:
       - main
   pull_request:
 
-jobs:
-  tests:
-    runs-on: ubuntu-latest
+permissions:
+  contents: read
 
+# Neuer Stand im selben PR: alten Lauf abbrechen. Die PR-Nummer statt des
+# Branchnamens, damit gleich benannte Branches aus Forks sich nicht stören.
+# Läufe auf main haben je eine eigene Gruppe und werden nie abgebrochen.
+concurrency:
+  group: tests-${{ github.event.pull_request.number || github.run_id }}
+  cancel-in-progress: true
+
+jobs:
+  checks:
+    name: Code, Daten und Unit-Tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - name: Repository auschecken
-        uses: actions/checkout@v7
-
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
       - name: Node.js einrichten
-        uses: actions/setup-node@v7
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: 22
           cache: npm
-
       - name: Abhängigkeiten installieren
         run: npm ci
-
       - name: HTML, JavaScript und CSS prüfen
         run: npm run lint
-
       - name: Daten validieren
         run: npm run validate:data
-
       - name: Unit-Tests ausführen
         run: npm test
 
-      - name: Browser für Playwright installieren
-        run: npx playwright install --with-deps chromium webkit
-
-      - name: Browser-Tests ausführen
-        run: npm run test:e2e
-      
-      - name: Upload Playwright Report
-        if: always()
-        uses: actions/upload-artifact@v7
+  e2e:
+    name: Browser (${{ matrix.project }} ${{ matrix.shard }})
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    strategy:
+      # Ein Fehler in einem Browser soll die anderen Ergebnisse nicht verdecken.
+      fail-fast: false
+      matrix:
+        # Bei WebKit müssen immer alle Teile (1/2 und 2/2) aufgeführt sein.
+        include:
+          - { project: desktop-chromium, browser: chromium, shard: 1/1, id: desktop-chromium }
+          - { project: mobile-chromium, browser: chromium, shard: 1/1, id: mobile-chromium }
+          - { project: mobile-webkit, browser: webkit, shard: 1/2, id: mobile-webkit-1 }
+          - { project: mobile-webkit, browser: webkit, shard: 2/2, id: mobile-webkit-2 }
+    steps:
+      - name: Repository auschecken
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
-          name: playwright-report
+          persist-credentials: false
+      - name: Node.js einrichten
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 22
+          cache: npm
+      - name: Abhängigkeiten installieren
+        run: npm ci
+      - name: Browser für Playwright installieren
+        run: npx playwright install --with-deps ${{ matrix.browser }}
+      - name: Browser-Tests ausführen
+        run: npm run test:e2e -- --project=${{ matrix.project }} --shard=${{ matrix.shard }}
+      - name: Playwright-Bericht hochladen
+        if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: playwright-report-${{ matrix.id }}
           path: playwright-report/
+
+  # Einzige Pflichtprüfung im Ruleset "Protect main": Name nicht ändern.
+  # always() ist nötig, weil ein übersprungener Job als bestanden gilt.
+  tests:
+    name: tests
+    if: ${{ always() }}
+    needs: [checks, e2e]
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions: {}
+    steps:
+      - name: Alle Prüfungen müssen bestanden sein
+        env:
+          CHECKS: ${{ needs.checks.result }}
+          E2E: ${{ needs.e2e.result }}
+        run: |
+          echo "checks: ${CHECKS}, e2e: ${E2E}"
+          test "${CHECKS}" = "success" && test "${E2E}" = "success"

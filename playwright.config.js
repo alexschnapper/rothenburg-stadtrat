@@ -5,6 +5,9 @@ export default defineConfig({
 
   fullyParallel: true,
 
+  // Ein vergessenes "test.only" würde fast alle anderen Tests auslassen.
+  forbidOnly: Boolean(process.env.CI),
+
   reporter: [
     ["list"],
     ["html", {
@@ -16,7 +19,6 @@ export default defineConfig({
   use: {
     baseURL: "http://127.0.0.1:8080",
 
-    trace: "on-first-retry",
     screenshot: "only-on-failure",
     video: "retain-on-failure"
   },
