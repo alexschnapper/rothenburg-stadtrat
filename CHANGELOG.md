@@ -83,6 +83,7 @@ Die Versionsnummern folgen [Semantic Versioning](https://semver.org/lang/de/).
 
 ### Fixed
 
+- Sitzungen: Beim Blättern mit der Tastatur bis zum ersten oder letzten Monat oder Jahr geht der Fokus nicht mehr verloren, auch bei den Themen und auf der Karte der Vorhaben
 - Haushalt: Links zu „Ältere Haushalte“ landen zuverlässig an der richtigen Stelle
 - Links zu „Vergangene Sitzungen“ springen auch beim ersten Laden an die richtige Stelle
 - Tagesordnung vom 30.07.2015 endet nicht mehr bei Punkt 15.9: Die Punkte 15.10 bis 19 sind ergänzt

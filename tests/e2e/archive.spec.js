@@ -189,6 +189,32 @@ test.describe("Vergangene Sitzungen", () => {
     await expect(page.locator("#archiveMonth")).toHaveText("März 2025");
   });
 
+  test("behält den Tastaturfokus am Ende des Blätterns", async ({ page }) => {
+    await open(page);
+
+    const month = page.locator("#archiveMonth");
+    await previousMonth(page).focus();
+
+    for (const name of ["November 2026", "März 2025", "Februar 2025"]) {
+      await expect(previousMonth(page)).toBeFocused();
+      await page.keyboard.press("Enter");
+      await expect(month).toHaveText(name);
+    }
+
+    // Der Pfeil ist jetzt gesperrt, der Fokus steht auf dem Namen des Monats.
+    await expect(previousMonth(page)).toBeDisabled();
+    await expect(month).toBeFocused();
+
+    const arrow = page
+      .locator("#archiveYear")
+      .getByRole("button", { name: "Nächstes Jahr" });
+    await arrow.focus();
+    await page.keyboard.press("Enter");
+    await expect(arrow).toBeDisabled();
+    await expect(yearToggle(page)).toBeFocused();
+    await expect(yearToggle(page)).toHaveText("Jahr: 2026");
+  });
+
   test("öffnet eine ältere Tagesordnung", async ({ page }) => {
     await open(page);
     // Ohne Auswahl steht hier keine vergangene Sitzung.
