@@ -1,0 +1,525 @@
+{
+  "meeting": {
+    "committee": "council",
+    "date": "2020-05-14",
+    "time": "19:00",
+    "location": "Reichsstadthalle, Großer Saal"
+  },
+  "exportedAt": "2020-05-08",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Vereidigung des Oberbürgermeisters",
+      "reference": "MI-48/2020",
+      "proposal": {
+        "kind": "Mitteilungsvorlage",
+        "department": "OB/RD Vorzimmer OB und RD",
+        "background": [
+          "Gem. Art. 27 KWBG ist der neu gewählte Oberbürgermeister bis spätestens zu Beginn der ersten Stadtratssitzung zu vereidigen.",
+          "Der Diensteid wird durch das lebensälteste anwesende Stadtratsmitglied abgenommen.",
+          "Die Eidesformel lautet:",
+          "„Ich schwöre Treue dem Grundgesetz für die Bundesrepublik Deutschland und der Verfassung des Freistaates Bayern, Gehorsam den Gesetzen und gewissenhaften Erfüllung meiner Amtspflichten, so wahr mir Gott helfe.“",
+          "Der Diensteid kann auch ohne die Worte „so wahr mir Gott helfe“ geleistet werden. Anstelle der Worte „ich schwöre“ können auch die Worte „ich gelobe“ oder das Gelöbnis mit einer dem Bekenntnis einer Religionsgemeinschaft oder der Überzeugung einer Weltanschauungsgemeinschaften entsprechenden, gleichwertigen Beteuerungsformel eingeleitet werden."
+        ],
+        "costs": [],
+        "decision": []
+      }
+    },
+    {
+      "number": "2",
+      "title": "Vereidigung der neu gewählten ehrenamtlichen Stadträte und Stadträtinnen",
+      "reference": "MI-45/2020",
+      "proposal": {
+        "kind": "Mitteilungsvorlage",
+        "department": "OB/RD Vorzimmer OB und RD",
+        "background": [
+          "Gem. Art. 31 Abs. 4 GO sind die neu gewählten Stadträtinnen und Stadträte zu vereidigen. Für die wieder gewählten Stadtratsmitglieder entfällt die Eidesleistung.",
+          "Die Eidesformel lautet:",
+          "„Ich schwöre Treue dem Grundgesetz für die Bundesrepublik Deutschland und der Verfassung des Freistaates Bayern.",
+          "Ich schwöre, den Gesetzen gehorsam zu sein und meine Amtspflichten gewissenhaft zu erfüllen.",
+          "Ich schwöre, die Rechte der Selbstverwaltung zu wahren und ihren Pflichten nachzukommen, so wahr mir Gott helfe.“",
+          "Der Eid kann auch ohne die Worte „so wahr mir Gott helfe“ geleistet werden. Möglich ist auch anstelle der Worte „ich schwöre“ die Worte „ich gelobe“ zu sprechen oder das Gelöbnis mit einer dem Bekenntnis einer Religionsgemeinschaft oder der Überzeugung einer Weltanschauungsgemeinschaft entsprechenden, gleichwertigen Beteuerungsformel einzuleiten."
+        ],
+        "costs": [],
+        "decision": []
+      }
+    },
+    {
+      "number": "3",
+      "title": "Abfrage der Fraktionsvorsitzenden und Stellvertreter",
+      "reference": "MI-49/2020",
+      "proposal": {
+        "kind": "Mitteilungsvorlage",
+        "department": "OB/RD Vorzimmer OB und RD",
+        "background": [
+          "Die Fraktionen teilen ihre Vorsitzenden und Stellvertreter mit:",
+          "Fraktionsvorsitzende/r Stellvertreter/in",
+          "CSU-Fraktion",
+          "SPD-Fraktion",
+          "FRV-Fraktion",
+          "Grüne-Fraktion",
+          "UR-Fraktion"
+        ],
+        "costs": [],
+        "decision": []
+      }
+    },
+    {
+      "number": "4",
+      "title": "Beschlussfassung über die Zahl der weiteren Bürgermeister / innen",
+      "reference": "VL-105/2020",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "OB/RD Vorzimmer OB und RD",
+        "background": [
+          "Gem. Art. 35 Abs. 1 Satz 1 GO wählt der Stadtrat aus seiner Mitte für die Dauer seiner Wahlzeit einen oder zwei weitere Bürgermeister / innen.",
+          "Die Wahl von mehr als zwei weiteren Bürgermeister / innen ist rechtlich nicht zulässig.",
+          "Empfohlen wird die Wahl von zwei weiteren Bürgermeistern / innen."
+        ],
+        "costs": [],
+        "decision": [
+          "Der Stadtrat beschließt für die Wahlperiode 2020 – 2026 zwei weitere Bürgermeister / innen zu wählen."
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "title": "Wahl des weiteren Bürgermeisters / der weiteren Bürgermeisterin",
+      "reference": "MI-46/2020",
+      "proposal": {
+        "kind": "Mitteilungsvorlage",
+        "department": "OB/RD Vorzimmer OB und RD",
+        "background": [
+          "Der Bürgermeister / die Bürgermeisterin wird vom Stadtrat in geheimer Abstimmung gem. Art. 51 Abs. 3 GO gewählt."
+        ],
+        "costs": [],
+        "decision": []
+      }
+    },
+    {
+      "number": "6",
+      "title": "Wahl des 2. Bürgermeisters / der 2. Bürgermeisterin",
+      "reference": "MI-47/2020",
+      "proposal": {
+        "kind": "Mitteilungsvorlage",
+        "department": "OB/RD Vorzimmer OB und RD",
+        "background": [
+          "Der 2. Bürgermeister / die 2. Bürgermeisterin wird vom Stadtrat in geheimer Abstimmung gem. Art. 51 Abs. 3 GO gewählt."
+        ],
+        "costs": [],
+        "decision": []
+      }
+    },
+    {
+      "number": "7",
+      "title": "Bestellung der weiteren Stellvertreter / weiteren Stellvertreterinnen",
+      "reference": "VL-106/2020",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "OB/RD Vorzimmer OB und RD",
+        "background": [
+          "Zur Gewährleistung der Handlungsfähigkeit der Stadt wird wiederum die Bestellung von drei weiteren Stellvertretern i.S.d. Art. 39 Abs. 1 Satz 2 GO vorgeschlagen."
+        ],
+        "costs": [],
+        "decision": [
+          "Als weitere Stellvertretung im Sinne des Art. 39 Abs. 1 Satz 2 GO bestellt der Stadtrat aus seiner Mitte Mitglieder in nachfolgender Reihenfolge:",
+          "1.",
+          "2.",
+          "3."
+        ]
+      }
+    },
+    {
+      "number": "8",
+      "title": "Satzung zur Regelung von Fragen des örtlichen Gemeindeverfassungsrechts",
+      "reference": "VL-108/2020",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Die Satzung zur Regelung der Fragen des örtlichen Gemeindeverfassungsrechts enthält insbesondere Regelungen zu den zu bildenden Ausschüssen und die Anzahl der Ausschussmitglieder sowie zur Entschädigung der ehrenamtlichen Stadtratsmitglieder."
+        ],
+        "costs": [
+          "Entfällt."
+        ],
+        "decision": [
+          "Der Stadtrat beschließt die Satzung zur Regelung von Fragen des örtlichen Gemeindeverfassungsrechts gemäß dem beiliegenden Satzungsentwurf."
+        ]
+      }
+    },
+    {
+      "number": "9",
+      "title": "Erlass der Geschäftsordnung des Stadtrates",
+      "reference": "VL-109/2020",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "OB/RD Vorzimmer OB und RD",
+        "background": [
+          "Der Stadtrat gibt sich gem. Art. 45 Abs. 1 GO eine Geschäftsordnung."
+        ],
+        "costs": [],
+        "decision": [
+          "Der Stadtrat beschließt die in der Anlage beigefügte Geschäftsordnung."
+        ]
+      }
+    },
+    {
+      "number": "10",
+      "title": "Übertragung von Aufgabenbereichen des Stadtrates auf den Hauptausschuss für den Zeitraum der coronabedingten Einschränkungen",
+      "reference": "VL-125/2020",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "OB/RD Vorzimmer OB und RD",
+        "background": [
+          "Auch während des weiterhin bestehenden Katastrophenfalls und der pandemiebedingten Einschränkungen ist es zwingend erforderlich die Handlungsfähigkeit der Stadt Rothenburg weiterhin sicherzustellen.",
+          "Nach der Empfehlung des Bayerischen Staatsministerium des Innern vom 08.04.2020 sollten zur Sicherstellung der Handlungsfähigkeit der kommunalen Gebietskörperschaften Entscheidungsbefugnisse vorerst möglichst weitgehend auf einen oder mehrere beschließende Ausschüsse übertragen werden.",
+          "Sitzungen des neu gewählten Stadtrates in voller Besetzung sollten auf das unbedingt notwendige Mindestmaß beschränkt werden.",
+          "Seitens des Ministeriums wird zudem darauf hingewiesen, dass die Übertragung von Befugnissen des Stadtrates auf einen beschließenden Ausschuss natürlich jederzeit wieder geändert und auf den Stadtrat „zurückübertragen\" werden können. Zur Übertragung und Rückübertragung der Befugnisse ist ein Beschluss des Stadtrates erforderlich, aber auch ausreichend.",
+          "In rechtlicher Hinsicht ist Folgendes zu beachten:",
+          "Art. 32 Abs. 2 Satz 2 GO regelt Aufgabenbereiche, die nicht auf einen beschließenden Ausschuss übertragen werden können. Hierunter fällt insbesondere die Beschlussfassung über die Haushaltssatzung.",
+          "Ebenso wenig können die unter § 2 Nrn. 1-7 der Geschäftsordnung geregelten Angelegenheiten auf einen beschließenden Ausschuss übertragen werden. Um die Handlungsfähigkeit der Stadt allerdings weiterhin zu gewährleisten, sollten die Aufgabenbereiche, soweit dies rechtlich möglich ist, für den Zeitraum der pandemiebedingten Einschränkungen und solange die Notwendigkeit besteht, Gremien mit kleinem Personenkreis tagen zu lassen, auf den Hauptausschuss übertragen werden.",
+          "Unter § 2 Nr. 8 der Geschäftsordnung wurde zudem die Zuständigkeit für den Erlass, die Änderung, die Aufhebung von Bebauungsplänen und Satzungen nach dem BauGB und örtlichen Bauvorschriften im Sinne des Art. 81 BayBO auf den Bauausschuss übertragen. Damit ist sichergestellt, dass auch für den Zeitraum der pandemiebedingten Einschränkungen wichtige städtebauliche Entscheidungen getroffen werden können.",
+          "Es ist allerdings vorgesehen, nach Wegfall der Beschränkungen bzw. zu einem Zeitpunkt, zu dem das Tagen des Gesamtgremiums wieder möglich ist, wieder wie bisher auf den Stadtrat übertragen werden soll."
+        ],
+        "costs": [],
+        "decision": [
+          "Der Stadtrat überträgt aufgrund der pandemiebedingten Einschränkungen die Zuständigkeiten des Stadtrates auf den Ausschuss für Finanz-, Wirtschafts-, Personalangelegenheiten und soziale Angelegenheiten (Hauptausschuss), soweit dies rechtlich zulässig ist. Ausgenommen von dieser Übertragung sind die in der Geschäftsordnung unter § 2 Nr. 1-7 geregelten Angelegenheiten, sowie die in § 32 Abs. 2 Satz 2 GO (entspricht § 2 Nr. 9-15) geregelten Angelegenheiten."
+        ]
+      }
+    },
+    {
+      "number": "11",
+      "title": "Bestellung der Mitglieder der Ausschüsse",
+      "reference": "VL-110/2020",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "OB/RD Vorzimmer OB und RD",
+        "background": [
+          "Der Stadtrat bestellt aus seiner Mitte die Mitglieder seiner Ausschüsse. Die Bestellung anderer als der von den Parteien oder Wählergruppen vorgeschlagenen Personen ist nicht zulässig (Art. 33 Abs. 1 Satz 4 GO).",
+          "Aus der Satzung zur Regelung von Fragen des örtlichen Gemeindeverfassungsrechtes ergibt sich die Mitgliederanzahl der jeweiligen Ausschüsse.",
+          "Nach Proporz ergibt sich demnach eine Verteilung der Fraktionen im Hauptausschuss, Bauausschuss, Kultur- und Tourismusausschuss sowie Ferienausschuss wie folgt:",
+          "– CSU 2 Sitze",
+          "– SPD 2 Sitze",
+          "– FRV 2 Sitze",
+          "– Grüne 1 Sitz",
+          "– UR 1 Sitz",
+          "Im Rechnungsprüfungsausschuss ergibt sich folgende Verteilung:",
+          "– CSU 2 Sitze",
+          "– SPD 2 Sitze",
+          "– FRV 1 Sitz",
+          "– Grüne 1 Sitz",
+          "– UR 1 Sitz",
+          "Nach der Geschäftsordnung ist vorgesehen, dass je Fraktion zwei Vertreter für sämtliche Ausschussmitglieder einer Fraktion benannt werden."
+        ],
+        "costs": [],
+        "decision": [
+          "1. Als Ausschussmitglieder für den Ausschuss für Finanz-, Wirtschafts-, Personalangelegenheiten und soziale Angelegenheiten (Hauptausschuss) werden folgende Stadtratsmitglieder bestellt:",
+          "Mitglied",
+          "[Leere Felder im Original]",
+          "Allgemeine Stellvertretung im Ausschuss:",
+          "[Leere Felder im Original]",
+          "SPD-Fraktion: 1. Stellvertretet:……………….. 2. Stellvertreter:…………………..",
+          "[Leere Felder im Original]",
+          "2. Als Mitglieder für den Bau-, Umwelt-, Liegenschafts- und Stadtentwicklungsausschusses (Bauausschuss) werden folgende Stadtratsmitglieder bestellt:",
+          "Mitglied",
+          "[Leere Felder im Original]",
+          "Allgemeine Stellvertretung im Ausschuss:",
+          "[Leere Felder im Original]",
+          "SPD-Fraktion: 1. Stellvertretet:……………….. 2. Stellvertreter:…………………..",
+          "[Leere Felder im Original]",
+          "3. Als Mitglieder des Kultur- und Tourismusausschusses werden folgende Stadtratsmitglieder bestellt:",
+          "Mitglied",
+          "[Leere Felder im Original]",
+          "Allgemeine Stellvertretung im Ausschuss:",
+          "[Leere Felder im Original]",
+          "SPD-Fraktion: 1. Stellvertretet:……………….. 2. Stellvertreter:…………………..",
+          "[Leere Felder im Original]",
+          "4. Als Mitglieder des Ferienausschusses werden folgende Stadtratsmitglieder bestellt:",
+          "Mitglied",
+          "[Leere Felder im Original]",
+          "Allgemeine Stellvertretung im Ausschuss:",
+          "[Leere Felder im Original]",
+          "SPD-Fraktion: 1. Stellvertretet:……………….. 2. Stellvertreter:…………………..",
+          "[Leere Felder im Original]",
+          "5. Als Mitglieder des Rechnungsprüfungsausschusses werden folgende Stadtratsmitglieder bestellt:",
+          "Mitglied",
+          "[Leere Felder im Original]",
+          "Allgemeine Stellvertretung im Ausschuss:",
+          "[Leere Felder im Original]",
+          "SPD-Fraktion: 1. Stellvertretet:……………….. 2. Stellvertreter:…………………..",
+          "[Leere Felder im Original]"
+        ]
+      }
+    },
+    {
+      "number": "12",
+      "title": "Bestellung des/der Vorsitzenden und des Stellvertreters / der Stellvertreterin des Rechnungsprüfungsausschusses",
+      "reference": "VL-111/2020",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "OB/RD Vorzimmer OB und RD",
+        "background": [
+          "Der / die Vorsitzende und sein / ihr Stellvertreter/in sind aus der Mitte der Mitglieder des Rechnungsprüfungsausschusses durch den Stadtrat zu bestellen (Art. 103 Abs. 2 GO)."
+        ],
+        "costs": [],
+        "decision": [
+          "1. … wird zum / zur Vorsitzenden des Rechnungsprüfungsausschusses bestellt.",
+          "2. … wird zum / zur Stellvertreter/in des / der Vorsitzenden des Rechnungsprüfungsausschusses bestellt."
+        ]
+      }
+    },
+    {
+      "number": "13",
+      "title": "Bestellung der Verbandsräte / Verbandsrätinnen des Zweckverbandes Industrie-/Gewerbepark Rothenburg und Umland",
+      "reference": "VL-112/2020",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "OB/RD Vorzimmer OB und RD",
+        "background": [
+          "Gem. Art. 31 Abs. 1 KommZG i.V.m. der Satzung des Zweckverbandes Industrie-/Gewerbepark Rothenburg und Umland entsendet die Stadt Rothenburg ob der Tauber vier Verbandsräte in die Verbandsversammlung des Zweckverbandes. Bei einem Verbandsrat muss es sich um den gesetzlichen Vertreter des Verbandsmitgliedes, demnach den Oberbürgermeister, handeln."
+        ],
+        "costs": [],
+        "decision": [
+          "In die Zweckverbandsversammlung des Zweckverbands Industrie-/Gewerbepark Rothenburg und Umland werden folgende Verbandsräte / Verbandsrätinnen bestellt:",
+          "1. Oberbürgermeister Dr. Naser",
+          "1. Stellvertreter: 2. Stellvertreter:",
+          "2.",
+          "3.",
+          "4."
+        ]
+      }
+    },
+    {
+      "number": "14",
+      "title": "Bestellung der Verbandsräte/Verbandsrätinnen des Schulverbandes Valentin-Ickelsamer-Mittelschule",
+      "reference": "VL-113/2020",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Die Anzahl der Vertreter/-innen der Stadt Rothenburg ob der Tauber in der Schulverbandsversammlung richtet sich nach Art. 9 Abs. 3 des Bayer. Schulfinanzierungsgesetztes (BaySchFG). Danach hat die Stadt Rothenburg ob der Tauber in der Schulverbandsversammlung aktuell drei Vertreter/-innen. Gesetzlich vorgesehen ist die Mitgliedschaft des Oberbürgermeisters in der Schulverbandsversammlung, so dass durch den Stadtrat zwei weitere Vertreter/-innen für die Dauer der Wahlperiode des Stadtrates zu bestellen sind."
+        ],
+        "costs": [
+          "Entfällt."
+        ],
+        "decision": [
+          "Für die Schulverbandsversammlung des Schulverbandes Valentin-Ickelsamer-Mittelschule werden folgende Verbandsräte/Verbandsrätinnen bestellt:",
+          "1. Oberbürgermeister Dr. Naser",
+          "1. Stellvertreter: 2. Stellvertreter:",
+          "2.",
+          "3."
+        ]
+      }
+    },
+    {
+      "number": "15",
+      "title": "Bestellung der Verbandsräte / Verbandsrätinnen des Zweckverbandes der Fernwasserversorgung Franken",
+      "reference": "VL-114/2020",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "OB/RD Vorzimmer OB und RD",
+        "background": [
+          "Gemäß § 9 Abs. 1 der Verbandssatzung der Fernwasserversorgung Franken entsendet jedes Verbandsmitglied zwei Verbandsräte in die Verbandsversammlung.",
+          "Gemäß Art. 31 Abs. 2 Satz 1 KommZG ist der Oberbürgermeister kraft seines Amtes Verbandsrat der FWF.",
+          "Ein weiterer Verbandsrat ist vom Stadtrat zu bestellen, der gleichzeitig im Falle der Verhinderung des Oberbürgermeisters diesen im Werkausschuss vertritt."
+        ],
+        "costs": [],
+        "decision": [
+          "Neben Oberbürgermeister Dr. Naser wird als weiterer Verbandsrat / weitere Verbandsrätin für den Zweckverband Fernwasserversorgung Franken ... bestellt. Als Stellvertreter/in wird ... bestellt."
+        ]
+      }
+    },
+    {
+      "number": "16",
+      "title": "Bestellung der Mitglieder des Aufsichtsrates der Stadtwerke Rothenburg GmbH",
+      "reference": "VL-115/2020",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "OB/RD Vorzimmer OB und RD",
+        "background": [
+          "Gemäß § 8 Abs. 2 des Gesellschaftsvertrages der Stadtwerke Rothenburg ob der Tauber GmbH besteht der Aufsichtsrat der Stadtwerke aus dem Oberbürgermeister und so vielen weiteren Mitgliedern, wie der jeweilige Hauptausschuss einer Wahlperiode (weitere) Mitglieder zählt.",
+          "Der Stadtrat hat sich bei der Verteilung der Ausschusssitze bislang daran orientiert, im Aufsichtsrat möglichst ein Spiegelbild der Verteilung im Stadtrat abzubilden. Hinzuweisen ist in diesem Zusammenhang darauf, dass aus rechtlicher Sicht bei der Besetzung des Aufsichtsrats keine zwingende Bindung an die Sitzverteilung nach Hare-Niemeyer oder einem anderen Verfahren besteht."
+        ],
+        "costs": [],
+        "decision": [
+          "Als Aufsichtsräte / Aufsichtsrätinnen der Stadtwerke Rothenburg ob der Tauber GmbH werden folgende Mitglieder des Stadtrates bestellt:",
+          "1. Oberbürgermeister Dr. Naser",
+          "2.",
+          "3.",
+          "4.",
+          "5.",
+          "6.",
+          "7.",
+          "8.",
+          "9."
+        ]
+      }
+    },
+    {
+      "number": "17",
+      "title": "Bestellung der Pflegschaften",
+      "reference": "VL-129/2020",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "OB/RD Vorzimmer OB und RD",
+        "background": [
+          "Es wird vorgeschlagen, Pflegschaften für folgende Einrichtungen bzw. Tätigkeitsgebiete zu schaffen:",
+          "Grundschule, Sportanlagen, Grünanlagen und Friedhof, Bäder, RothenburgMuseum, Jugendzentrum u. -beauftragte, Musikschule, Stadtarchiv, schnelles Internet / Breitbandausbau, Stadtbücherei."
+        ],
+        "costs": [],
+        "decision": [
+          "1. Der Stadtrat beschließt, dass für die Wahlperiode 2020 – 2026 Pflegschaften für folgende Bereiche geschaffen werden sollen:",
+          "1. Grundschule, 2. Sportanlagen, 3. Grünanlagen und Friedhof, 4. Bäder, 5. RothenburgMuseum, 6. Jugendzentrum u. -beauftragte, 7. Musikschule, 8. Stadtarchiv, 9. Schnelles Internet / Breitbandausbau, 10. Stadtbücherei",
+          "2. Als Pfleger werden folgende Stadträte/Stadträtinnen bestellt:",
+          "1. Grundschule:",
+          "2. Sportanlagen:",
+          "3. Grünanlagen u. Friedhof:",
+          "4. Bäder:",
+          "5. RothenburgMuseum:",
+          "6. Jugendzentrum u. -beauftragte:",
+          "7. Musikschule:",
+          "8. Stadtarchiv:",
+          "9. Schnelles Internet / Breitbandausbau:",
+          "10. Stadtbücherei:"
+        ]
+      }
+    },
+    {
+      "number": "18",
+      "title": "Bestellung der Mitglieder der Einzelbeiräte und des Gemeinschaftsbeirates",
+      "reference": "VL-126/2020",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Einwohnermeldeamt",
+        "background": [
+          "1) Familienbeirat",
+          "Am 15.01.2020 fand die Wahlversammlung des Familienbeirates statt. Folgende stimmberechtige Mitglieder wurden in den Beirat gewählt:",
+          "1. Boreé Susanne",
+          "2. Gisbertz Andrea",
+          "3. Gundel Sabine",
+          "4. Hassel Sabine",
+          "5. Heilscher Martin",
+          "7. Pfänder Michaela",
+          "8. Rudolph Uta",
+          "Aus den Reihen des Stadtrates wurde als nicht stimmberechtigtes Mitglied ................................ und als Stellvertreter*in................................ für den Familienbeirat bestimmt.",
+          "2) Inklusionsbeirat",
+          "Am 14.01.2020 fand die Wahlversammlung des Inklusionsbeirates statt. Folgende stimmberechtigte Mitglieder wurden in den Beirat gewählt:",
+          "1. Banna Ruth, Zentraler Diakonieverein",
+          "2. Bartelmes Manuela",
+          "3. Baumann-Mayer Ilse",
+          "4. Döppert Helmut",
+          "5. Dürr Ralph",
+          "6. Ebert Silke, Selbsthilfegruppe „Mein zweites Leben“",
+          "7. Hahn Heidi",
+          "8. Hahn Norbert",
+          "9. Huber Cornelia",
+          "10. Hümmer Edith",
+          "11. Kauhausen Gerti",
+          "12. Kohler Thomas",
+          "13. Kolbeck- Hörber Tanja",
+          "14. Körber Walter",
+          "15. Malitz Irmgard",
+          "16. Scholz Ingrid",
+          "17. Schwarz Manuela",
+          "Aus den Reihen des Stadtrates wurden als nicht stimmberechtigtes Mitglied ................................ und als Stellvertreter*in................................ für den Inklusionsbeirat bestimmt.",
+          "3) Jugendbeirat",
+          "Am 17.01.2020 fand die Wahlversammlung des Jugendbeirates statt. Folgende stimmberechtigte Mitglieder wurden in den Beirat gewählt:",
+          "1. [Name im Original]",
+          "2. [Name im Original]",
+          "3. [Name im Original]",
+          "4. [Name im Original]",
+          "5. [Name im Original]",
+          "6. [Name im Original]",
+          "7. [Name im Original]",
+          "8. [Name im Original]",
+          "Aus den Reihen des Stadtrates wurde als nicht stimmberechtigtes Mitglied ................................ und als Stellvertreter*in................................ für den Jugendbeirat bestimmt.",
+          "4) Migrationsbeirat",
+          "Am 17.01.2020 fand die Wahlversammlung des Migrationsbeirates statt. Folgende stimmberechtige Mitglieder wurden in den Beirat gewählt:",
+          "1. Alfayad Al Mutassem Bellah",
+          "2. Boukas Miltos",
+          "3. Herrscher Cecil",
+          "4. Jadgal Zahedeh",
+          "5. Langenbuch Isabel",
+          "6. Mandosi Roberto",
+          "7. Ortolino Ildiko, Integrativer Kindergarten St. Johannis",
+          "8. Rehbogen Michael",
+          "9. Sipos Maria",
+          "10.Winkler Barbara",
+          "11. Zaharencu Florentina",
+          "12. Zerkowski Beate, Weltfrauentag im Ort der Vielfalt",
+          "Aus den Reihen des Stadtrates wurde als nicht stimmberechtigtes Mitglied ................................ und als Stellvertreter*in................................ für den Migrationsbeirat bestimmt.",
+          "5) Seniorenbeirat",
+          "Am 15.01.2020 fand die Wahlversammlung des Seniorenbeirates statt. Folgende stimmberechtigte Mitglieder wurden in den Beirat gewählt:",
+          "1. Eugen Burkhart",
+          "2. Fischer Irmgard",
+          "3. Gachstetter Jürgen, SeniorenWohnen Bürgerheim",
+          "4. Greis Joachim",
+          "5. Dr. Hoffmann Rainer",
+          "6. Dr. Kerscher Paul",
+          "7. Klieber Rudolf",
+          "8. Körber Claudia",
+          "9. Memhardt Ursula, Hospizverein",
+          "10. Dr. Pevak Daniel",
+          "11. Schönemann Rolf",
+          "12. Schrenk Jutta",
+          "13. Soldner Ingrid",
+          "14.Weigner Inge",
+          "Aus den Reihen des Stadtrates wurde als nicht stimmberechtigtes Mitglied ................................ und als Stellvertreter*in................................ für den Seniorenbeirat bestimmt.",
+          "6) Gemeinschaftsbeirat",
+          "Die konstituierende Sitzung des Gemeinschaftsbeirates findet voraussichtlich am 01.07.2020 statt. Die stimmberechtigten Mitglieder des Gemeinschaftsbeirates sind gemäß Satzung die Vorsitzenden und die stellvertretenden Vorsitzenden des Familien-, Inklusions-, Migrations- und Seniorenbeirates und die beiden Vertreter des Jugendbeirates. Dadurch ergeben sich folgende 10 stimmberechtigte Mitglieder:",
+          "1. Uta Rudolph - Familienbeirat",
+          "2. Heike Maltz - Familienbeirat",
+          "3. Ralph Dürr - Inklusionsbeirat",
+          "4. Walter Körber - Inklusionsbeirat",
+          "5. [Name im Original] - Jugendbeirat",
+          "6. [Name im Original] - Jugendbeirat",
+          "7. Ildiko Ortolino - Migrationsbeirat",
+          "8. Maria Sipos - Migrationsbeirat",
+          "9. Dr. Rainer Hoffmann - Seniorenbeirat",
+          "10. Irmgard Fischer - Seniorenbeirat",
+          "Für jeden Beirat sind jeweils zwei Stellvertreter benannt:",
+          "1. Martin Heilscher - Familienbeirat",
+          "2. Michaela Pfänder - Familienbeirat",
+          "3. Thomas Kohler - Inklusionsbeirat",
+          "4. Tanja Kolbeck- Hörber - Inklusionsbeirat",
+          "5. [Name im Original] - Jugendbeirat",
+          "6. [Name im Original] - Jugendbeirat",
+          "7. Secil Herrscher - Migrationsbeirat",
+          "8. Florentina Zaharencu - Migrationsbeirat",
+          "9. Claudia Körber - Seniorenbeirat",
+          "10. Rudolf Klieber – Seniorenbeirat",
+          "Gemäß Satzung sind weitere 9 nicht stimmberechtige Mitglieder zu besetzen:",
+          "1. Oberbürgermeister Dr. Markus Naser oder Stellvertreter*in",
+          "2. Je ein*e Stadtratsbeauftragte*r und Stellvertreter*in pro Einzelbeirat. Die Beauftragten des Stadtrats und deren Vertreter*innen werden in der konstituierenden Sitzung des Stadtrats am 14.05.2020 festgelegt und anschließend den Einzelbeiräten schriftlich mitgeteilt.",
+          "3. Drei Vertreter aus der Stadtverwaltung:",
+          "Rechtsdirektor Michael Sommerkorn",
+          "Roland Pfaffelhuber",
+          "Anke Schrenk"
+        ],
+        "costs": [],
+        "decision": [
+          "1. Die im Sachverhalt unter 1) Familienbeirat genannten stimmberechtigten und nicht stimmberechtigten Mitglieder werden bestellt.",
+          "2. Die im Sachverhalt unter 2) Inklusionsbeirat genannten stimmberechtigten und nicht stimmberechtigten Mitglieder werden bestellt.",
+          "3. Die im Sachverhalt unter 3) Jugendbeirat genannten stimmberechtigten und nicht stimmberechtigten Mitglieder werden bestellt.",
+          "4. Die im Sachverhalt unter 4) Migrationsbeirat genannten stimmberechtigten und nicht stimmberechtigten Mitglieder werden bestellt.",
+          "5. Die im Sachverhalt unter 5) Seniorenbeirat genannten stimmberechtigten und nicht stimmberechtigten Mitglieder werden bestellt.",
+          "6. Die im Sachverhalt unter 6) Gemeinschaftsbeirat genannten stimmberechtigten und nicht stimmberechtigten Mitglieder werden bestellt.",
+          "7. Die Bestellung der Mitglieder unter Ziffer 1-6 erfolgt bis zum 13.05.2022."
+        ]
+      }
+    },
+    {
+      "number": "19",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "20",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

@@ -43,6 +43,16 @@ const COUNCIL_NOTES = {
       ${agendaLink("2019-03-28", "2", "28.03.2019")} verabschiedet. Geplant waren
       37.981.882&nbsp;€ im Verwaltungshaushalt und 10.271.523&nbsp;€ im
       Vermögenshaushalt, dazu 4.099.190&nbsp;€ neue Kredite.`,
+  2020: `Der Stadtrat hat den Haushalt am
+      ${agendaLink("2020-02-20", "2", "20.02.2020")} beschlossen, mit
+      38.085.400&nbsp;€ im Verwaltungshaushalt und 12.821.140&nbsp;€ im
+      Vermögenshaushalt. Wegen der Corona-Pandemie folgte am
+      ${agendaLink("2020-09-24", "5", "24.09.2020")} ein Nachtragshaushalt mit
+      niedrigeren Summen. Laut Vorlage stiegen die geplanten neuen Kredite
+      dadurch von 251.042&nbsp;€ auf 3.330.426&nbsp;€. Die Planzahlen auf
+      dieser Seite enthalten den Nachtrag.`,
+  2021: `Der Stadtrat hat den Haushalt am
+      ${agendaLink("2021-03-25", "3", "25.03.2021")} beschlossen.`,
   2025: `Der Stadtrat hat den Haushalt am
       ${agendaLink("2025-02-27", "2", "27.02.2025")} beschlossen und nach
       Einwänden der Rechtsaufsicht überarbeitet am

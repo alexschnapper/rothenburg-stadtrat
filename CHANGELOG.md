@@ -39,7 +39,9 @@ Die Versionsnummern folgen [Semantic Versioning](https://semver.org/lang/de/).
 - 15 Tagesordnungen aus 2016: zwölf vom Stadtrat, drei von Ausschüssen
 - 71 Tagesordnungen von Januar 2017 bis Juli 2019: 37 vom Stadtrat, 34 von Ausschüssen, mit Schlagwörtern und Fraktionsanträgen
 - fünf Tagesordnungen des Stadtrats von September bis Dezember 2019 mit zehn Beschlusstexten
-- zwölf Tagesordnungen des Stadtrats von Januar bis Dezember 2021 mit 29 Beschlusstexten, dazu zwei Beschlusstexte vom 27.11.2025
+- zehn Tagesordnungen von Januar bis Dezember 2020 mit 28 Beschlusstexten: sieben vom Stadtrat, drei von Haupt- und Ferienausschuss
+- Haushalt: Beschlüsse zum Haushalt 2020 mit den Summen vor dem Nachtrag und zum Haushalt 2021
+- zwölf Tagesordnungen des Stadtrats von Januar bis Dezember 2021 mit 29 Beschlusstexten, dazu zwei Beschlusstexte vom 27.11.2025 und einer vom 25.09.2025
 - Haushalt: Schulden Ende 2020 nach der Jahresrechnung (22.081.791 € statt 22.081.751 €)
 - Haushalt: Ergebnis 2018 mit Gewerbesteuer, Personal, Schlüsselzuweisung und Investitionen, dazu Schulden und Rücklage für 2018 und 2019
 - Haushalt: Plan 2019 nach Aufgabenbereichen mit Vergleich zum Ergebnis, Ergebnis 2018 nach Aufgabenbereichen (Balken oder Ring) und Kreisumlage 2018

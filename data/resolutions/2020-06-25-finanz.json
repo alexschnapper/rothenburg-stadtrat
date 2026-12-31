@@ -1,0 +1,71 @@
+{
+  "1": [
+    {
+      "text": [
+        "Die Niederschrift der Sitzung des öffentlichen Teils vom 14.05.2020 wird genehmigt."
+      ],
+      "result": [
+        "Einstimmig"
+      ]
+    }
+  ],
+  "2": [
+    {
+      "text": [
+        "Die Niederschrift der Sitzung des öffentlichen Teils vom 25.05.2020 wird genehmigt."
+      ],
+      "result": [
+        "Einstimmig"
+      ]
+    }
+  ],
+  "6": [
+    {
+      "text": [
+        "Die Haushaltsüberschreitung beim Deckungsring 21 in Höhe von 173.735,29 € wird wie beantragt genehmigt."
+      ],
+      "result": [
+        "Einstimmig"
+      ]
+    }
+  ],
+  "7": [
+    {
+      "text": [
+        "Der Hauptausschuss stimmt der Bedarfsanerkennung von 15 Hortplätzen im neu entstehenden Montessori-Schulzentrum zu."
+      ],
+      "result": [
+        "Einstimmig"
+      ]
+    }
+  ],
+  "9": [
+    {
+      "text": [
+        "Die Stadt Rothenburg ob der Tauber richtet im Bereich Markt/Marktplatz eine Fußgängerzone gemäß dem beiliegenden Plan ein."
+      ],
+      "result": [
+        "Einstimmig"
+      ]
+    },
+    {
+      "text": [
+        "Ergänzender Antrag:",
+        "Die Einrichtung des Bereichs Markt/Marktplatz als Fußgängerzone wird zunächst auf ein Jahr befristet."
+      ],
+      "result": [
+        "6 Ja-Stimmen, 3 Gegenstimmen"
+      ]
+    }
+  ],
+  "10": [
+    {
+      "text": [
+        "Der Hauptausschuss beschließt, dass der RTS die Reichsstadt-Festtage 2020 absagt."
+      ],
+      "result": [
+        "Einstimmig"
+      ]
+    }
+  ]
+}

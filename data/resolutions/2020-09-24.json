@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "text": [
+        "Die Niederschrift der Sitzung des öffentlichen Teils vom 16.07.2020 wird genehmigt."
+      ],
+      "result": [
+        "Einstimmig"
+      ]
+    }
+  ],
+  "5": [
+    {
+      "text": [
+        "Der Stadtrat stimmt der Nachtragshaushaltssatzung und dem Nachtragshaushaltsplan der Stadt Rothenburg ob der Tauber für das Haushaltsjahr 2020 zu."
+      ],
+      "result": [
+        "Einstimmig"
+      ]
+    }
+  ],
+  "7": [
+    {
+      "text": [
+        "Die Verwaltung wird beauftragt, ein Klimaschutzgremium entsprechend Alternative 3 der Anlage einzurichten."
+      ],
+      "result": [
+        "21 Ja-Stimmen, 4 Gegenstimmen"
+      ]
+    }
+  ]
+}

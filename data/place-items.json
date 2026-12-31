@@ -1,7 +1,7 @@
 {
   "himmelweiher": {
     "search": "Himmelweiher",
-    "matches": 12,
+    "matches": 14,
     "items": [
       {
         "meeting": "2025-02-27",
@@ -77,7 +77,7 @@
   },
   "mittelschule": {
     "search": "Mittelschule",
-    "matches": 35,
+    "matches": 39,
     "items": [
       {
         "meeting": "2026-07-13-finanz",
@@ -120,7 +120,7 @@
   },
   "grundschule": {
     "search": "Grundschule",
-    "matches": 131,
+    "matches": 137,
     "items": [
       {
         "meeting": "2026-10-19-bau",
@@ -226,8 +226,16 @@
   },
   "bauhof": {
     "search": "Bauhof",
-    "matches": 29,
+    "matches": 32,
     "items": [
+      {
+        "meeting": "2020-01-30",
+        "date": "2020-01-30",
+        "committee": "Stadtrat",
+        "number": "10",
+        "title": "Verrechnung Bauhofleistungen – Verrechnung von Zusatzzeichen zu Verkehrszeichen",
+        "isLinked": false
+      },
       {
         "meeting": "2017-09-28",
         "date": "2017-09-28",
@@ -286,7 +294,7 @@
   },
   "rothenburgmuseum": {
     "search": "RothenburgMuseum",
-    "matches": 15,
+    "matches": 16,
     "items": [
       {
         "meeting": "2026-07-06-kultur",
@@ -324,7 +332,7 @@
   },
   "georgengasse-markt-kirchplatz": {
     "search": "Georgengasse",
-    "matches": 11,
+    "matches": 12,
     "items": [
       {
         "meeting": "2026-02-26",
@@ -528,7 +536,7 @@
   },
   "jugendzentrum": {
     "search": "Jugendzentrum",
-    "matches": 11,
+    "matches": 12,
     "items": [
       {
         "meeting": "2021-05-20",
@@ -566,7 +574,7 @@
   },
   "friedhof": {
     "search": "Friedhof",
-    "matches": 24,
+    "matches": 25,
     "items": [
       {
         "meeting": "2026-11-26",
@@ -642,7 +650,7 @@
   },
   "stadtbuecherei": {
     "search": "Stadtbücherei",
-    "matches": 13,
+    "matches": 14,
     "items": [
       {
         "meeting": "2014-10-23",
@@ -680,7 +688,7 @@
   },
   "stadtarchiv": {
     "search": "Stadtarchiv",
-    "matches": 16,
+    "matches": 18,
     "items": [
       {
         "meeting": "2015-10-01-finanz",
@@ -748,7 +756,7 @@
   },
   "musikschule": {
     "search": "Musikschule",
-    "matches": 14,
+    "matches": 16,
     "items": [
       {
         "meeting": "2025-09-25",
@@ -854,7 +862,7 @@
   },
   "bauschuttdeponie": {
     "search": "Gothsteige",
-    "matches": 7,
+    "matches": 8,
     "items": [
       {
         "meeting": "2026-11-26",

@@ -1,0 +1,288 @@
+{
+  "meeting": {
+    "committee": "council",
+    "date": "2020-02-20",
+    "time": "19:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2020-02-13",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 30.01.2020",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Haushaltsverabschiedung 2020",
+      "reference": "VL-48/2020",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Die Haushaltsplanentwürfe samt Anlagen der Stadt Rothenburg ob der Tauber, der Hospitalstiftung z.Hl. Geist und der weiteren von der Stadt verwalteten rechtsfähigen Stiftungen für das Jahr 2020 wurden in den Sitzungen am 12.12.2019 und 30.01.2020 vom Stadtrat beraten. Änderungen, die sich im Rahmen der Beratungen ergeben haben bzw. beschlossen wurden, sind in den nunmehr zu beschließenden endgültigen Haushaltsplan nebst Anlagen eingearbeitet.",
+          "Nachfolgend die Haushaltssatzungen der Stadt Rothenburg ob der Tauber, der Hospitalstiftung z.Hl. Geist und der weiteren rechtsfähigen Stiftungen für das Haushaltsjahr 2020:",
+          "1. Haushaltssatzung der Stadt Rothenburg ob der Tauber",
+          "Der Stadtrat erlässt folgende Haushaltssatzung der Stadt Rothenburg ob der Tauber unter Zustimmung zu den Haushaltsvollzugsvorschriften für das Haushaltsjahr 2020:",
+          "Haushaltssatzung der Stadt Rothenburg ob der Tauber (Landkreis Ansbach) für das Haushaltsjahr 2020",
+          "Auf Grund der Art. 63 ff. der Gemeindeordnung für den Freistaat Bayern (GO) erlässt die Stadt Rothenburg ob der Tauber folgende Haushaltssatzung:",
+          "§ 1",
+          "Der als Anlage beigefügte Haushaltsplan für das Haushaltsjahr 2020 wird hiermit festgesetzt; er schließt",
+          "im Verwaltungshaushalt in den Einnahmen und Ausgaben mit 38.085.400 EUR",
+          "und im Vermögenshaushalt in den Einnahmen und Ausgaben mit 12.821.140 EUR",
+          "ab.",
+          "§ 2",
+          "Der Gesamtbetrag der Kreditaufnahme für Investitionen und Investitionsförderungsmaßnahmen wird auf 251.042 EUR festgesetzt.",
+          "§ 3",
+          "Der Gesamtbetrag der Verpflichtungsermächtigungen im Vermögenshaushalt wird auf 800.000 EUR festgesetzt.",
+          "§ 4",
+          "Die Steuersätze (Hebesätze) für nachstehende Gemeindesteuern werden wie folgt festgesetzt:",
+          "1. Grundsteuern",
+          "a) für die land- und forstwirtschaftlichen Betriebe (A) 340 v.H.",
+          "b) für die übrigen Grundstücke (B) 350 v.H.",
+          "2. Gewerbesteuer 380 v.H.",
+          "§ 5",
+          "Der Höchstbetrag der Kassenkredite zur rechtzeitigen Leistung von Ausgaben nach dem Haushaltsplan wird auf 750.000 EUR festgesetzt.",
+          "§ 6",
+          "Diese Haushaltssatzung tritt am 01. Januar 2020 in Kraft.",
+          "Rothenburg ob der Tauber,",
+          "Stadt Rothenburg ob der Tauber",
+          "Hartl",
+          "Oberbürgermeister",
+          "2. Finanzplan der Stadt Rothenburg ob der Tauber (Art. 70 GO, § 24 KommHV)",
+          "Der Finanzplan der Stadt Rothenburg ob der Tauber und der diesem zu Grunde liegende Investitionsplan für die Jahre 2019 bis 2023 werden mit folgenden Abschlusssummen genehmigt:",
+          "2019 10.271.523 EUR",
+          "2020 12.821.140 EUR",
+          "2021 14.665.292 EUR",
+          "2021 11.310.472 EUR",
+          "2022 8.397.246 EUR.",
+          "3. Haushaltssatzung der Hospitalstiftung z.Hl. Geist Rothenburg ob der Tauber und der weiteren von der Stadt verwalteten rechtsfähigen Stiftungen:",
+          "Haushaltssatzung für die von der Stadt Rothenburg ob der Tauber verwalteten rechtsfähigen Stiftungen für das Haushaltsjahr 2020",
+          "Auf Grund des Art. 20 Abs. 3 des Bayer. Stiftungsgesetzes (BayStG) in Verbindung mit Art. 63 ff. der Bayer. Gemeindeordnung (GO) erlässt die Stadt Rothenburg ob der Tauber folgende Haushaltssatzung:",
+          "§ 1",
+          "Die als Anlage beigefügten Haushaltspläne für das Haushaltsjahr 2020 werden hiermit festgesetzt; sie schließen",
+          "in den Einnahmen und Ausgaben",
+          "im Verwaltungshaushalt für die Hospitalstiftung zum Hl. Geist 668.435 EUR Allgemeine Unterrichtsstiftung 300 EUR Allgemeine Wohlfahrtsstiftung 350 EUR Dorndorff- und von Winterbachstiftung 3.400 EUR",
+          "und im Vermögenshaushalt für die Hospitalstiftung zum Hl. Geist 993.312 EUR Allgemeine Unterrichtsstiftung 80 EUR Allgemeine Wohlfahrtsstiftung 90EUR Dorndorff- und von Winterbachstiftung 1.430 EUR.",
+          "§ 2",
+          "Kreditaufnahmen für Investitionen und Investitionsförderungsmaßnahmen werden nicht festgesetzt.",
+          "§ 3",
+          "Verpflichtungsermächtigungen im Vermögenshaushalt der Stiftungen werden nicht festgesetzt.",
+          "§ 4",
+          "Der Höchstbetrag der Kassenkredite zur rechtzeigen Leistung von Ausgaben nach dem Haushaltsplan der Hospitalstiftung zum Hl. Geist wird auf 75.000 EUR festgesetzt.",
+          "§ 5",
+          "Für den Vollzug der Haushaltspläne der Stiftungen gelten die Geschäftsordnung des Stadtrates und die Vollzugsvorschriften zum Haushalt der Stadt Rothenburg ob der Tauber sinngemäß.",
+          "§ 6",
+          "Diese Haushaltssatzung tritt am 01. Januar 2020 in Kraft.",
+          "Rothenburg ob der Tauber,",
+          "Stadt Rothenburg ob der Tauber",
+          "Hartl",
+          "Oberbürgermeister",
+          "4. Finanzplan der Hospitalstiftung zum Hl. Geist Rothenburg ob der Tauber (Art. 70 GO, § 24 KommHV)",
+          "Der Finanzplan der Hospitalstiftung und der diesem zu Grunde liegende Investitionsplan für die Jahre 2019 bis 2023 werden mit folgenden Abschlusssummen genehmigt:",
+          "2019 277.000 EUR",
+          "2020 993.312 EUR",
+          "2021 155.000 EUR",
+          "2021 155.000 EUR",
+          "2022 155.000 EUR."
+        ],
+        "costs": [
+          "Entfällt."
+        ],
+        "decision": [
+          "Zu 1: Der Stadtrat stimmt der Haushaltssatzung, dem Haushaltsplan und den Haushaltsvollzugsvorschriften der Stadt Rothenburg ob der Tauber für das Haushaltsjahr 2020 zu.",
+          "Zu 2: Der Stadtrat stimmt dem Finanz- und Investitionsplan der Stadt Rothenburg ob der Tauber für die Finanzplanungsjahre 2019 bis 2023 zu.",
+          "Zu 3: Der Stadtrat stimmt der Haushaltssatzung und den Haushaltsplänen für die Hospitalstiftung zum Hl. Geist Rothenburg ob der Tauber und der übrigen von der Stadt Rothenburg ob der Tauber verwalteten rechtsfähigen Stiftungen für das Haushaltsjahr 2020 zu.",
+          "Zu 4: Der Stadtrat stimmt dem Finanz- und Investitionsplan der Hospitalstiftung zum Hl. Geist Rothenburg ob der Tauber für die Finanzplanungsjahre 2019 bis 2023 zu."
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "title": "Dienstanweisung für die Vergabe von Bau-, Liefer- und Dienstleistungen, sowie Bau- und Dienstleistungskonzessionen durch die Stadt Rothenburg ob der Tauber (Vergabedienstanweisung)",
+      "reference": "VL-11/2020 1. Ergänzung",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Zentrale Vergabestelle",
+        "background": [
+          "Seitens der Zentralen Vergabestelle unter Beteiligung des Rechtsamtes, der Dienststellen und des Personalrats wurde eine Vergabedienstanweisung erarbeitet. Diese Vergabedienstanweisung, welche die wesentlichen einzuhaltenden Verfahrensschritte in den verschiedenen Vergabeverfahren fixiert, sollte bei jeder Kommune existieren. Sie trägt dazu bei, das Vergabeverfahren zu standardisieren und zu vereinfachen. Der Hauptausschuss hat die Dienstanweisung in seiner Sitzung am 23.01.2020 vorberaten und einen Empfehlungsbeschluss gefasst. Der Personalrat hat seine Zustimmung erteilt."
+        ],
+        "costs": [
+          "keine"
+        ],
+        "decision": [
+          "Der vorgelegten Dienstanweisung für die Vergabe von Bau-, Liefer- und Dienstleistungen, sowie Bau- und Dienstleistungskonzessionen durch die Stadt Rothenburg ob der Tauber (Vergabedienstanweisung) wird zugestimmt."
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Bauleitplanung der Stadt Rothenburg ob der Tauber, Bebauungsplan Nr. XXV \"Solarpark am Blinkbach\" und 10. Tektur des Flächennutzungsplanes 1. Abwägung der eingegangenen Stellungnahmen der Träger öffentlicher Belange, Behörden und der Öffentlichkeit 2. Feststellungsbeschluss der 10. Tektur des Flächennutzungsplanes",
+      "reference": "VL-50/2020",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Auf dem Standort der stillgelegten Hausmülldeponie am Blinkbach soll zur Förderung regenerativer Energien die Errichtung einer Freiflächen-Photovoltaikanlage realisiert werden. Dies stellt eine geeignete Form der Nachnutzung des Deponiestandortes dar.",
+          "Die überarbeiteten Planentwürfe wurden während der Zeit vom 17.12.2019 – 24.01.2020 öffentlich ausgelegt. Parallel wurde die Beteiligung der Träger öffentlicher Belange, der Behörden und der Nachbargemeinden durchgeführt.",
+          "Die Ergebnisse der Öffentlichkeits-und Behördenbeteiligung zu den Planunterlagen des Bebauungsplanes Nr. XXV „Solarpark am Blinkbach“ (Stand: 14.11.2019) und der 10. Tektur des Flächennutzungsplanes (Stand: 07.02.2020) können zusammen mit den Abwägungsvorschlägen der beiliegenden Aufstellung „Abwägung Stellungnahmen TöB und Öffentlichkeit“ vom 05.02.2020 entnommen werden.",
+          "Nach Abwägung der Stellungnahmen und Anregungen kann der Feststellungsbeschluss der 10. Tektur des Flächennutzungsplanes gefasst werden. Der Satzungsbeschluss zum Bebauungsplan kann erst nach finaler Abstimmung des Durchführungsvertrags gefasst werden."
+        ],
+        "costs": [],
+        "decision": [
+          "1. Die im Rahmen der Öffentlichkeit und der betroffenen Behörden und sonstigen Träger öffentlicher Belange, sowie der Nachbargemeinden eingegangenen Stellungnahmen zu den Planunterlagen des Bebauungsplanes Nr. XXV „Solarpark am Blinkbach“ und der 10. Tektur des Flächennutzungsplanes werden im Sinne der Abwägungsvorschläge des Stadtbauamtes (siehe beiliegende Aufstellung „Abwägung Stellungnahmen TöB und Öffentlichkeit“ vom 05.02.2020) gewertet und dementsprechend berücksichtigt oder unberücksichtigt gelassen.",
+          "2. Die 10. Tektur des Flächennutzungsplans wird mit Begründung in der Planfassung vom 07.02.2020 festgestellt und beschlossen. Die 10 Tektur des Flächennutzungsplans ist mit Begründung der Regierung von Mittelfranken nach § 6 BauGB zur Genehmigung vorzulegen."
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "title": "Bauleitplanung der Stadt Rothenburg ob der Tauber; Bebauungsplan Nr. XXXV \"Solarpark Oberer Weidleinsweg\" und 14. Tektur des Flächennutzungsplanes 1. Abwägung der eingegangenen Stellungnahmen der Träger öffentlicher Belange, Behörden und der Öffentlichkeit im Rahmen der frühzeitigen Beteiligung 2. Billigungs- und Auslegungsbeschluss für die öffentliche Auslegung und zur Beteiligung der Träger öffentlicher Belange, Behörden und Nachbargemeinden",
+      "reference": "VL-57/2020",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "In der Zeit vom 11.11.2019 – 13.12.2019 wurden die Planunterlagen zum Bebauungsplan Nr. XXXV „Solarpark Oberer Weidleinsweg“ und zur 14. Tektur des Flächennutzungsplanes öffentlich ausgelegt sowie die Träger öffentlicher Belange beteiligt.",
+          "Im weiteren Planungsprozess wurden aufgrund der eingegangen Stellungnahmen u. a. weitere naturschutz- und artenschutzrechtliche Festsetzungen und Hinweise im Bebauungsplan aufgenommen. Die Erforderlichkeit eines Blendgutachtens wird aktuell noch mit den Fachstellen abgestimmt.",
+          "Die vorliegenden Unterlagen müssen vom Stadtrat gebilligt und zur Auslegung für die Dauer eines Monats beschlossen werden.",
+          "Es werden folgende Unterlagen öffentlich ausgelegt:",
+          "– Abwägungstabelle (Stand: 20.02.2020)",
+          "– Planentwurf vorhabenbezogener Bebauungsplan Nr. XXXV „Solarpark Oberer Weidleinsweg“ (Planungsstand: 20.02.2020)",
+          "– Begründung mit Umweltbericht zum vorhabenbezogenen Bebauungsplan Nr. XXXV „Solarpark Oberer Weidleinsweg“ (Planungsstand: 20.02.2020)",
+          "– spezielle artenschutzrechtliche Prüfung (saP) vom 20.02.2020",
+          "– Planentwurf 14. Tektur des Flächennutzungsplanes (Planungsstand 20.02.2020)",
+          "– Begründung zur 14. Tektur des Flächennutzungsplanes (Planungsstand 20.02.2020)",
+          "– Stellungnahme des Landesbund für Vogelschutz – Kreisgruppe Ansbach – vom 13.12.2019 mit Aussagen zur Formulierung / Festsetzung von Ausgleichsflächen bzgl. dem Kompensationsfaktor,",
+          "– Stellungnahme der unteren Naturschutzbehörde vom 21.11.2019 mit Aussagen zur Eingriffsregelung und Eingrünungsmaßnahmen und dem Kompensationsfaktor von Ausgleichsflächen.",
+          "– Stellungnahme der höheren Naturschutzbehörde vom 10.12.2019 mit Hinweisen bzgl. der Meldung von Ausgleichsmaßnahmen an das Ökoflächenkataster des Landesamtes für Umwelt und des einzuhaltenden Baufensters.",
+          "– Stellungnahme der Fachstelle Immissionsschutz vom 06.12.2019 mit Aussagen zu den Lichteinwirkungen in der Nachbarschaft.",
+          "– Stellungnahme des Bayerischen Bauernverbands vom 27.11.2019 mit Aussagen zu Staubemissionen und Abständen zu landwirtschaftlichen Flächen."
+        ],
+        "costs": [],
+        "decision": [
+          "1. Die im Rahmen der frühzeitigen Beteiligung der Öffentlichkeit und der betroffenen Behörden und sonstigen Träger öffentlicher Belange, sowie der Nachbargemeinden eingegangenen Stellungnahmen werden im Sinne der Abwägungsvorschläge (siehe beiliegende Aufstellung vom 20.02.2020) gewertet und dementsprechend berücksichtigt oder unberücksichtigt gelassen.",
+          "2. Der vorliegende Entwurf zum Bebauungsplan Nr. XXXV \"Solarpark Oberer Weidleinsweg\" (Planungsstand: 20.02.2020) und der 14. Tektur des Flächennutzungsplanes (Planungsstand 20.02.2020) samt Begründungen und Umweltbericht werden gebilligt. Die reguläre Beteiligung der Öffentlichkeit nach § 3 Abs. 2 BauGB und der Behörden und sonstigen Träger öffentlicher Belange, sowie der Nachbargemeinden nach § 4 Abs. 2, § 2 Abs. 2 BauGB sind auf dieser Grundlage durchzuführen."
+        ]
+      }
+    },
+    {
+      "number": "6",
+      "title": "Zuschussantrag des Reichsstadtgymnasiums für Schüleraustausch mit Fermo/Italien",
+      "reference": "VL-32/2020",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Das Reichsstadtgymnasium beantragt eine Zuwendung zu einem Schüleraustausch mit Italien. Auf den Inhalt der beigefügten E-Mail vom 23.01.2020 wird verwiesen.",
+          "Die Stadt Rothenburg selbst hat in der Vergangenheit nur Reisen von Schülerinnen und Schülern in Partnerstädte oder befreundete Städte unterstützt. Diese Verfahrensweise sollte beibehalten werden.",
+          "Es besteht allerdings die Möglichkeit, die Schülerinnen und Schüler des Reichsstadtgymnasiums aus Mitteln der Dorndorff- und von Winterbachstiftung zu unterstützen.",
+          "Seitens der Verwaltung wird vorgeschlagen, die Fahrt der Schülerinnen und Schüler des Reichsstadtgymnasiums zum Schüleraustausch nach Fermo/Italien mit 500 € aus Mitteln der Dorndorff- und von Winterbachstiftung zu unterstützen."
+        ],
+        "costs": [
+          "Entsprechende Haushaltsmittel (1.300 €) sind in den Haushalt 2020 der Dorndorff- und von Winterbachstiftung eingestellt."
+        ],
+        "decision": [
+          "Zum Schüleraustausch des Reichsstadtgymnasiums mit dem Liceo Classico in Fermo/Italien vom 21. bis 28.03.2020 wird aus Mitteln der Dorndorff- und von Winterbachstiftung ein Zuschuss von 500 € gewährt."
+        ]
+      }
+    },
+    {
+      "number": "7",
+      "title": "Zuschuss für Uchiko Schülerreise 2020",
+      "reference": "VL-49/2020",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Rothenburg Tourismus Service",
+        "background": [
+          "Trotz erheblicher Werbebemühungen in den Schulen mit persönlicher Präsentation zweier Mitarbeiter und vierstündigem Arbeitsaufwand haben wir nur 4 Zusagen für die Uchiko-Reise erhalten. Durch die erhöhten Reisekosten (ca. 1625 EUR pro Person) bei nur kleinen Gruppen soll es einen Zuschuss von insgesamt 1000 EUR (250 EUR pro Teilnehmer) für die Reise von Seiten der Stadt geben."
+        ],
+        "costs": [
+          "1000 EUR für Zuschuss Schülereise auf Haushaltsstelle 03009 6318 Städtepartnerschaft Uchiko."
+        ],
+        "decision": [
+          "Der Stadtrat beschließt den Zuschuss für die Schülerreise"
+        ]
+      }
+    },
+    {
+      "number": "8",
+      "title": "Vergaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "8.1",
+      "title": "Verschiedene städtische und hospitälische Gebäude, Rothenburg ob der Tauber - Verlängerung der Rahmenvereinbarungen für Bauunterhaltsarbeiten",
+      "reference": "VL-45/2020",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Technik",
+        "background": [
+          "In der Stadtratssitzung vom 11.04.2019 wurden die Bauunterhaltsarbeiten in verschiedenen städt. und hosp. Gebäuden erstmalig als Rahmenvereinbarungen für den Zeitraum vom 01.05.2019 bis 30.04.2020 vergeben.",
+          "Gemäß besonderer Vertragsbedingungen verlängern sich diese Rahmenvereinbarungen jeweils um ein weiteres Jahr, wenn nicht drei Monate vor Ablauf der Vertragszeit von einer Partei gekündigt wird. Die maximale Gesamtlaufzeit beträgt vier Jahre (bis 30.04.2023).",
+          "Der Verlängerung um ein weiteres Jahr vom 01.05.2020 bis 30.04.2021 haben die nachfolgenden Unternehmen zu unveränderten Konditionen zugestimmt:",
+          "Bodenbelagsarbeiten: Fa. Wachtler Raumausstattung, Rügländer Str. 5, 91522 Ansbach; Grundlage ist das Angebot vom 15.03.2019. Die Auftragssumme beträgt brutto EUR 50.835,82 (inkl. 2 % Preisnachlass ohne Bedingung).",
+          "Maurerarbeiten: Fa. Seybold Bauunternehmen, Am Igelsbach 2, 91541 Rothenburg ob der Tauber; Grundlage ist das Angebot vom 25.03.2019. Die Auftragssumme beträgt brutto EUR 52.913,89.",
+          "Putz- und Trockenbauarbeiten: Fa. ho-mar GmbH, Kirnberg 43, 91607 Gebsattel; Grundlage ist das Angebot vom 07.03.2019. Die Auftragssumme beträgt brutto EUR 121.736,41.",
+          "Schreinerarbeiten: Fa. Holzwerkstatt Johannes Göttfert, Schulgasse 1, 91616 Neusitz; Grundlage ist das Angebot vom 25.03.2019. Die Auftragssumme beträgt brutto EUR 58.788,98.",
+          "Zimmerer- und Holzbauarbeiten: Fa. Lederer Zimmerei GmbH, Kellerfeld 7, 91604 Flachslanden; Grundlage ist das Angebot vom 04.03.2019. Die Angebotssumme beträgt brutto EUR 61.432,80.",
+          "Die Verlängerung um ein weiteres Jahr vom 01.06.2020 bis 31.05.2021 hat folgendes Unternehmen zugestimmt:",
+          "Heizungsinstallationsarbeiten: Fa. Hieber AG, Talstr. 25, 97990 Weikersheim; Grundlage ist das Angebot vom 08.05.2019. Die Auftragssumme beträgt brutto EUR 134.777,32.",
+          "Sanitärinstallationsarbeiten: Fa. Hieber AG, Talstr. 25, 97990 Weikersheim; Grundlage ist das Angebot vom 08.05.2019. Die Auftragssumme beträgt brutto EUR 180.133,26.",
+          "Die Verwaltung empfiehlt die laufenden Rahmenvereinbarungen nicht zu kündigen, da auf Grund der konjunkturellen Situation derzeit keine günstigeren Baupreise zu erwarten sind.",
+          "Folgende regelmäßig wiederkehrende Bauunterhaltsarbeiten müssen neu ausgeschrieben werden, da die beauftragten Firmen den Rahmenvertrag fristgerecht zum 30.04.2020 gekündigt haben:",
+          "Malerarbeiten: Fa. Jürgen Gebhart, Kreisfeldstr. 3, 91616 Neusitz,",
+          "Fliesen- und Plattenarbeiten: Fa. Fliesen Jörke, Adam-Hörber-Str. 29, 91541 Rothenburg ob der Tauber,",
+          "Elektroinstallationsarbeiten: Fa. Gehringer Elektrotechnik GmbH, Dr.-Bühler-Str. 5, 91541 Rothenburg ob der Tauber."
+        ],
+        "costs": [
+          "Mittel sind im Haushalt eingeplant."
+        ],
+        "decision": [
+          "Den im Sachverhalt bezeichneten Vertragsverlängerungen um ein weiteres Jahr wird zugestimmt."
+        ]
+      }
+    },
+    {
+      "number": "8.2",
+      "title": "Fertigstellung der Erschließungsanlagen \"Am Luftsprung\", Rothenburg ob der Tauber – Straßenbauarbeiten",
+      "reference": "VL-44/2020",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Zentrale Vergabestelle",
+        "background": [
+          "Die Stadt Rothenburg ob der Tauber beabsichtigt die Fertigstellung der Erschließungsanlagen der Straße „Am Luftsprung“. Auf den Beschluss des Stadtrates in seiner Sitzung vom 24.10.2019 wird verwiesen.",
+          "1. Verfahren:",
+          "Die Arbeiten wurden auf der Grundlage der Vergabe- und Vertragsordnung für Bauleistungen (VOB/A) öffentlich ausgeschrieben.",
+          "2. Anzahl der Bieter:",
+          "Die Vergabeunterlagen wurden auf der elektronischen Vergabeplattform bereitgestellt und aufgrund der öffentlichen Auftragsbekanntmachung von sechs Bietern heruntergeladen. Am Eröffnungstermin beteiligten sich vier Bieter.",
+          "3. Vergabevorschlag des Ingenieurbüros:",
+          "Das Ingenieurbüro für Tiefbau Hübner, Nürnberg schlägt nach Prüfung und Wertung der eingereichten Angebote insbesondere in rechnerischer, wirtschaftlicher und technischer Hinsicht vor, der Fa. Rossaro Bauunternehmung GmbH & Co.KG, Carl-Zeiss-Str. 79, 73431 Aalen den Auftrag auf der Grundlage des Angebotes vom 03.02.2020 zu erteilen.",
+          "4. Vergabevorschlag der Zentralen Vergabestelle:",
+          "Nach Prüfung der Zuschlags- und Eignungskriterien schließt sich die Zentrale Vergabestelle dem Vergabevorschlag des Ingenieurbüros an. Der Bieter ist präqualifiziert und hat die Eignung zur Auftragsausführung nachgewiesen. Einziges Zuschlagskriterium ist der Preis. Die Fa. Rossaro Bauunternehmung GmbH & Co.KG, Aalen hat mit brutto 155.581,25 € das günstigste Angebot abgegeben."
+        ],
+        "costs": [
+          "Mittel sind im Haushaltsentwurf 2020 vorgesehen. Kostenberechnung: brutto 154.819,00 €; Auftragssumme: brutto 155.581,25 €; Mehrkosten: brutto 762,25 €. Die Angebotssumme der Fa. Rossaro Bauunternehmung GmbH & Co.KG, Aalen liegt damit knapp über den Ansätzen der Kostenberechnung. Das Angebot bestätigt die veranschlagten Kostenansätze, erscheint marktgerecht und angemessen."
+        ],
+        "decision": [
+          "Der Auftrag für die Straßenbauarbeiten zur Fertigstellung der Erschließungsanlagen \"Am Luftsprung\", Rothenburg ob der Tauber wird der Fa. Rossaro Bauunternehmung GmbH & Co.KG, Carl-Zeiss-Str. 79, 73431 Aalen erteilt. Auftragsgrundlage ist das Angebot vom 03.02.2020. Die Auftragssumme beträgt brutto 155.581,25 €."
+        ]
+      }
+    },
+    {
+      "number": "9",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "10",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

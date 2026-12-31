@@ -1,0 +1,429 @@
+{
+  "meeting": {
+    "committee": "council",
+    "date": "2020-01-30",
+    "time": "19:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2020-01-24",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 12.12.2019",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 19.12.2019",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "3",
+      "title": "Empfehlungen der Bürgerversammlung vom 13.11.2019 zum Thema Klimanotstand",
+      "reference": "VL-322/2019 1. Ergänzung",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "OB/RD Vorzimmer OB und RD",
+        "background": [
+          "In der Bürgerversammlung vom 13.11.2019 wurde die an den Stadtrat gerichtete und in Anlage 1 beigefügte Empfehlung ausgesprochen, in Rothenburg den Klimanotstand auszurufen. Nach Art. 18 Abs. 4 GO hat der Stadtrat innerhalb von drei Monaten diese Empfehlung zu behandeln.",
+          "I. Stellungnahme der Verwaltung zur Ausrufung des Klimanotstandes:",
+          "1.",
+          "Angesichts des sich verändernden Klimas sind Maßnahmen zum Klimaschutz ein berechtigtes und begründetes Anliegen. Am 2. Mai 2019 hat Konstanz als erste Stadt in Deutschland den Klimanotstand ausgerufen. Dem haben sich seither 70 weitere Städte angeschlossen (Stand 12.11.2019). 55 Städte haben entsprechende Anträge abgelehnt - oft mit dem Ergebnis, dass anderweitige Konzepte verfolgt werden.",
+          "Mit der Ausrufung des Klimanotstandes sind keine rechtlichen Verpflichtungen verbunden. Er hat symbolische Bedeutung und will zunächst auf die Dringlichkeit der Eindämmung des Klimawandels und seiner schwerwiegenden Folgen als eine Aufgabe von höchster Priorität hinweisen.",
+          "2.",
+          "Das Präsidium des Deutschen Städtetages hat sich in seiner Sitzung am 24.09.2019 mit der aktuellen Debatte zum „Klimanotstand“ beschäftigt und dazu den folgenden Beschluss gefasst:",
+          "2.1",
+          "Der Klimaschutz ist eine globale Herausforderung, der sich die Städte schon seit vielen Jahren aktiv stellen. Dies gilt auch für die Anpassung an den Klimawandel als eine weitere wichtige Zukunftsaufgabe.",
+          "2.2",
+          "Das Präsidium betont, dass Initiativen, die den kommunalen Klimaschutz und das private Engagement für mehr Klimaschutz stärken, wie beispielsweise die Schülerbewegung „Fridays for Future“, die Arbeit der Städte unterstützen können. Er empfiehlt den Städten, gemeinsam mit den im Klimaschutz aktiven gesellschaftlichen Gruppen und Organisationen, wie beispielsweise den Klimabündnissen, Agenda 21-Gruppen und Schülerbewegungen, örtliche Projekte im Klimaschutz zu prüfen und umzusetzen.",
+          "3.",
+          "Klimaschutz stellt, wie bereits betont, eine globale Herausforderung dar. Dennoch ist auch der Klimaschutz nur ein Teilaspekt, wenn es darum geht, die Stadt nachhaltig zu entwickeln.",
+          "Nachhaltigkeit verbindet ökologisches, soziales und ökonomisches Handeln.",
+          "Die Stadtverwaltung empfiehlt, den Klimanotstand nicht auszurufen. Stattdessen wird vorgeschlagen, sich der Cittaslow-Initiative anzuschließen, deren Ziel in der nachhaltigen Entwicklung kleiner Städte liegt (Anlage 2 und 3).",
+          "Bereits in der Klausurtagung des Stadtrates im Jahr 2008 wurde von der Stadtverwaltung die Cittaslow-Initiative vorgestellt, die ihren Ursprung in Italien nahm und der in Deutschland zwischenzeitlich 21 Städte angehören.",
+          "Weltweit sind es 269 Städte in 30 Ländern. Auf der Bewerberliste befinden sich weltweit derzeit mehrere hundert Kommunen.",
+          "Das internationale Netzwerk Cittaslow verfolgt unter anderem folgende Ziele: Eine nachhaltige Umweltpolitik durch die Förderung innovativer Technologien, die Schonung der natürlichen Ressourcen, regional verträgliche Konzepte und Steigung der Energieeffizienz, daneben eine nachhaltige Stadtentwicklung, Erhalt der typischen Kulturlandschaft, die Unterstützung natürlicher Produktionsabläufe, kurze Wege, Förderung der Direktvermarktung und Schaffung regionaler Wirtschaftskreisläufe sowie die Förderung der Bewusstseinsbildung. All dies sind auch Klimaschutzziele, die gleichzeitig in der touristischen Werbung und der von der Stadt Rothenburg verfolgten Qualitätsoffensive positiv herausgearbeitet werden können.",
+          "Die Stadt kann diesbezüglich bereits auf einige Maßnahmen und Initiativen verweisen:",
+          "– vor 4 Jahren wurde im Aufsichtsrat der Stadtwerke Rothenburg das Energiekonzept 2030 beschlossen. Es sieht vor, bis zum 31.12.2030 mindestens den Stromverbrauch aller Haushalts- und Gewerbekunden im eigenen Netz durch Ökostrom aus eigenen Erzeugungsanlagen abzudecken. Nach vier Jahren liegt der Zielerreichungsgrad bereits bei 45 %. Unter Berücksichtigung der Fremdeinspeisung von Ökostrom durch Dritte sogar bei 68 %.",
+          "– Aktuell entwickeln die Stadtwerke das Projekt Solarpark Am Blinkbach mit einer Leistung von 3.500-4.500 kWp.",
+          "– Bereits 2009 wurde auf dem Bauhofgebäude eine Photovoltaikanlage installiert; ebenso 2017 auf dem Gebäude der Kläranlage.",
+          "– Seit Jahren wird die Straßenbeleuchtung konsequent durch neue LED-Technik ersetzt (siehe Anlage 4).",
+          "– Zur Förderung des Radverkehrs wurden bereits vor 10 Jahren alle dafür geeigneten Einbahnstraßen für Radfahrer zum Fahren in der Gegenrichtung freigegeben.",
+          "– Das Streckennetz von Rad- und Gehwegen wurde im Jahr 2019 um ca. 1,2 km vergrößert.",
+          "– Soweit rechtlich zulässig wurden die Straßen und Gassen in der Altstadt zum verkehrsberuhigenden Bereich erklärt. Dies umfasst ca. 1/3 des Straßennetzes. In den verbleibenden Bereichen ist ein Tempolimit von 20 km/h festgesetzt.",
+          "– Touristisch wurden in den vergangenen Jahren die Themen Wandern, Radfahren, regionale Produkte und Qualität in den Werbemittelpunkt gerückt. Regionale Kreisläufe und das Ziel kurzer Wege werden dadurch gefördert. Im Wettbewerb 100 Genussorte Bayerns erhielt die Initiative „Genießen ob der Tauber“ diese Auszeichnung.",
+          "– Das Konzept Fassadenbegrünung in der Altstadt sieht vor, dass in den Gehwegen auf städtische Kosten Pflanzflächen freigelegt werden. Die Gebäudeeigentümer bezahlen die Pflanze und pflegen diese. Seit Jahren gelingt es dadurch mehr Grün in die Altstadt zu bringen.",
+          "– Beschaffung von E- und Erdgasfahrzeugen für den städtischen Fuhrpark in hierfür geeigneten Dienstbereichen (z. Bsp. Stadtgärtnerei, RTS).",
+          "– Vor Jahren bereits wurden für den Dienstgebrauch der Rathausbeschäftigten 2 E-Bikes angeschafft, um die innerstädtischen Dienstfahrten mit dem PKW zu reduzieren. Aufgrund der starken Benutzung wurde bereits eine Neubeschaffung nötig.",
+          "– Bereits seit 2008 wurden für die Schaffung neuen Wohnraums die Möglichkeiten der Nachverdichtung konsequent genutzt.",
+          "– Das Nahwärmenetz wurde ausgebaut und in der städt. Kläranlage wird das anfallende Klärgas in Strom und Wärme umgewandelt.",
+          "– Die im vergangenen Jahr eingerichtete zentrale Vergabestelle prüft aktuell die juristischen Möglichkeiten, wie die Themen Klimaschutz und Nachhaltigkeit bei Ausschreibungen und Beschaffungen berücksichtigt werden können.",
+          "– In der Entwicklung des Neubaugebietes „Am Himmelweiher“ stellt das Thema Klimaschutz, Energieeffizienz und Ressourcenschonung ein wichtiges Planungsziel dar.",
+          "– Alleine im sog. Hochzeitswald wurden über 800 Obstbäume gepflanzt.",
+          "II. Zu den einzelnen Unterpunkten der Empfehlung nach Anlage 1 wird wie folgt Stellung genommen:",
+          "Zu 1: Dieser Empfehlung kann zugestimmt werden. Die Ziele klimaneutrale Gemeinde und klimafreundlicher Tourismus sind auch mit der Cittaslow-Initiative vereinbar.",
+          "Zu 2 und 4: Die Einrichtung eines Klimaschutzgremiums wird zum jetzigen Zeitpunkt nicht empfohlen. Nahezu jede Maßnahme hat Auswirkungen auf politische Entscheidungen und Verwaltungsabläufe. Insofern müsste zunächst der konkrete Aufgabenzuschnitt eines solchen Beirates, wie auch dessen Zusammensetzung definiert werden. Ebenso wäre es erforderlich eine Geschäftsordnung zu erarbeiten, um zu vermeiden, dass sich Verfahrensabläufe zu stark verzögern. Zudem sollte im Sinne einer nachhaltigen Stadtentwicklung eine Revision der städtischen Leitbilder erfolgen mit dem Ziel eines gemeinsamen Leitbilds für die Stadt Rothenburg.",
+          "Aufgrund der Auswirkungen auf die politische Entscheidungsfindung in der Arbeit des Stadtrates und innerhalb der Stadtverwaltung sollte eine Entscheidung hinsichtlich der Einrichtung eines Klimabeirats der neu zu wählende Stadtrat treffen.",
+          "Zu 3: Die Einstellung eines Klimaschutzmanagers wird gefördert. Die Förderrichtlinien bieten die Möglichkeit Zuschüsse auch für Kooperationen zu gewähren. Der Landkreis plant eine entsprechende Stelle ab dem 01.04.2020 zu besetzen. In der Relation zur Fläche und zum Aufgabenumfang erscheint eine Vollzeitstelle alleine für die Stadt Rothenburg zu groß. Die Stadtverwaltung schlägt deshalb vor, eine Stelle für einen Klimaschutzmanager bzw. -managerin in Teilzeit zu schaffen, um dieses Zukunftsthema fachlich kompetent bearbeiten zu können.",
+          "Zu 5: Dieser Empfehlung kann zugestimmt werden.",
+          "In seiner Sitzung vom 23.01.2020 hat der Ausschuss für Finanz-, Wirtschafts-, Personalangelegenheiten und soziale Angelegenheiten mehrheitlich die im unten stehenden Beschlussvorschlag aufgeführten Ziff. 1 – 6 als Empfehlung für den Stadtrat beschlossen."
+        ],
+        "costs": [
+          "Derzeit nicht abschätzbar"
+        ],
+        "decision": [
+          "1. Die Stadt Rothenburg ruft den Klimanotstand nicht aus.",
+          "2. Die Stadt Rothenburg verpflichtet sich, die Stadt in ihrer historischen und einzigartigen Bedeutung zu schützen und zu erhalten. Dazu wird sie so schnell wie möglich zur klimaneutralen Gemeinde für Einwohner und Touristen entwickelt.",
+          "3. Die Einrichtung eines Klimaschutzgremiums (Klima-Beirat) wird in die Entscheidung des künftigen Stadtrates verwiesen.",
+          "4. Die Stadt Rothenburg erkennt an, dass der Klimawandel nur durch einen Bewusstseinswandel aufgehalten werden kann. Sie bemüht sich daher um einen Bewusstseinswandel in ihren eigenen Reihen und um eine starke Öffentlichkeits- und Aufklärungsarbeit in der Bürgschaft.",
+          "5. Die Stadt Rothenburg ob der Tauber bewirbt sich um die Aufnahme in das Cittaslow-Netzwerk. Damit verfolgt sie das Ziel einer nachhaltigen Stadtentwicklung, die innovative Technologien fördert, die natürlichen Ressourcen schont, die Energieeffizienz steigert und damit eine nachhaltige Umweltpolitik betreibt, sowie die in Anlage 2 dargestellten weiteren Ziele der Cittaslow-Bewegung.",
+          "6. Eine Teilzeitstelle (50 %) für einen Klimaschutzmanager bzw. -managerin wird im Stellenplan ausgewiesen. Vor der Besetzung dieser Stelle ist auf Grundlage der aktuellen Förderrichtlinien des Freistaates Bayern zu prüfen, ob statt dessen ein externer Klimaschutzmanager mit der Erstellung eines Klimaschutzkonzeptes beauftragt werden soll."
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Haushaltsberatung Teil 2",
+      "reference": "VL-324/2019",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Beratungsfolge:",
+          "a) Beantwortung offener Fragen aus der 1. Beratung",
+          "b) 2. Fortschreibung zum Haushaltsentwurf vom 31.10.2019",
+          "c) Anträge zum Haushalt der Stadt",
+          "d) Vermögenshaushalt der Stadt (graue Seiten ab S. 325) und Bauhaushalt (rosa Seiten ab S. 75)",
+          "e) 1. Fortschreibung zum Haushaltsentwurf der Hosp.Stiftung",
+          "f) Haushaltsentwürfe der Hosp.Stiftung z.Hl. Geist (Verwaltungshaushalt graue Seiten von S. 52 bis 82 und Vermögenshaushalt von S.88 bis S.99)",
+          "g) Haushaltsentwürfe der sonstigen Stiftungen (beginnend mit Allg. Unterrichtsstiftung ab S. 8)",
+          "h) Stellenplan der Stadt (lila Seiten ab S. 91; wurde mit der Einladung zur Sitzung am 19.12.2019 verschickt und mit heutiger Einladung aktualisiert).",
+          "Zu b) Einzelanträge zum Haushalt 2020:",
+          "1. Stadtratsfraktion der SPD:",
+          "a) Reduzierung des Ferienüberhangs bei den Lehrern der Musikschule.",
+          "b) Zusätzliche Lehrerstunden zum Abbau der Warteliste bei der Musikschule.",
+          "c) Instandsetzung der Holz-Tribüne im Stadion an der Erlbacher Straße.",
+          "2. Stadtratsfraktion der CSU:",
+          "a) Verbesserung der Gestaltung des Rothenburger Wochenmarktes:",
+          "Für evtl. notwendige externe Beratung sollen 2.500 € in den Haushalt eingestellt werden.",
+          "b) Beteiligung der Stadt an der Bewerbung der Stadt Nürnberg als „Kulturhauptstadt 2025“ durch Unterstützung durch die Wirtschaftsförderung und das RTS; für evtl. anfallende Kosten sollen 2.500 € in den Haushalt eingestellt werden.",
+          "Anm. der Verwaltung: Aus Sicht der Verwaltung werden die Effekte der Kulturhauptstadt hauptsächlich dem Städtedreieck Nürnberg, Fürth, Erlangen sowie den näher angrenzenden Kommunen wie Neumarkt bis Bamberg zu Gute kommen.",
+          "3. Stadtratsfraktion der FRV:",
+          "Es liegen keine Anträge vor.",
+          "4. Stadtratsfraktion der UR:",
+          "Es wurden keine haushaltswirksamen Anträge gestellt.",
+          "5. Stadtratsfraktion der Grünen:",
+          "Es wurden keine Anträge gestellt.",
+          "6. Kulturforum Rothenburg o.d.T. e.V./Topplertheater Rothenburg:",
+          "a) Es wird beantragt, wie in den Vorjahren 3.000 € für geplante Kulturveranstaltungen zu gewähren.",
+          "Anm. der Verwaltung: Bei der HhSt. 0.3000.7090 sind 3.000 € eingeplant.",
+          "b) Es wird beantragt, den bisherigen Defizitausgleich von 28.000 € auf 35.000 € zu erhöhen. Zudem wird beantragt, für den notwendigen Austausch der Unterkonstruktion der Sitze im Theaterbereich 13.500 € in den Haushalt einzustellen.",
+          "Anm. der Verwaltung: Haushaltsmittel sind noch nicht eingeplant.",
+          "7. EJSA Rothenburg gGmbH:",
+          "Es wird beantragt, wie in den vergangenen Jahren, einen Zuschuss in Höhe von 14.000 € zur Fortführung der präventiven Maßnahmen der Jugendsozialarbeit zu gewähren. Anm. der Verwaltung: Haushaltsmittel sind noch nicht eingeplant.",
+          "8. Stadtmarketing Rothenburg e.V.:",
+          "Es werden folgende Zuschüsse beantragt.",
+          "a) für die Veranstaltung „Stadtmosphäre“ 5.000 € (bisher 4.000 €)",
+          "b) für weitere Einzelveranstaltungen 6.200 € (wie bisher)",
+          "c) ein Personalkostenzuschuss für das Citymanagement i.H.v. 41.250 € (wie bisher)",
+          "d) Verlängerung der Vereinbarung um weitere 2 Jahre.",
+          "Anm. der Verwaltung: Auf die Berichterstattung in der Sitzung am 28.11.2019 wird verwiesen; zu a) ein Ansatz bei HhSt. 0.7300.7180 in Höhe von 4.000 € ist gebildet zu b) ein Ansatz bei HhSt. 0.7911.7099 ist gebildet zu c) ein Ansatz bei HhSt. 0.7911.7090 ist gebildet.",
+          "Zu d) die Vereinbarung über den Personalkostenzuschuss galt für die Jahre 2017 und 2018.",
+          "9. Kunst Kultur Korn:",
+          "Es wird beantragt, einen Zuschuss von 1.000 € pro Veranstaltung in der Kulturhalle Kunst Kultur Korn zu gewähren.",
+          "Anm. der Verwaltung: Ein Ansatz i.H.v. 15.000 € ist bei der HhSt. 0.3000.7180 gebildet.",
+          "10. racesolution.de Sebastian Vorherr:",
+          "Es wird beantragt, wie im Vorjahr, einen Zuschuss von 3.000 € zur Durchführung des Rothenburger Lichterlaufes/Rothenburger Schulcups zu gewähren.",
+          "Anm. der Verwaltung: Im vergangenen Jahr wurde ein Zuschuss von 5.000 € beantragt und 3.000 € für die Laufveranstaltung gewährt. Haushaltsmittel sind noch nicht eingeplant.",
+          "11. Verkehrsverein Rothenburg e.V.:",
+          "Es wurde kein Antrag gestellt.",
+          "Anm. der Verwaltung: wie in den Vorjahren sind bei der HhSt. 0.7901.7099 Mittel i.H.v. 2.500 € eingeplant.",
+          "12. Blaues Kreuz Ortsverein Rothenburg e.V.:",
+          "Es wird ein Zuschuss wie in den vergangenen Jahren in Höhe von 500 € beantragt. Anm. der Verwaltung: Mittel sind bei der HhSt. 0.5400.7096 eingeplant.",
+          "13. Freunde der FFW Rothenburg e.V.:",
+          "Es wird beantragt, einen Zuschuss von 2.500 € für die Arbeit des Vereins, insbesondere für Jugendarbeit zu gewähren.",
+          "Anm. der Verwaltung: Im vergangenem Jahr betrug der Zuschuss 1.500 €. Dazu wurden noch verschiedene Aufwendungen (z.B. Verpflegung nach Einsätzen, Übungen u. Sicherheitswachen) über den Haushalt der Stadt übernommen. Durch die Erhöhung des Zuschusses sollen diese Ausgaben im städt. Haushalt künftig entfallen.",
+          "14. Kath. Pfarramt St. Johannis:",
+          "Es werden Zuschüsse zu folgenden Maßnahmen im Kindergarten St. Johannis beantragt:",
+          "a) Bau einer barrierefreien Zufahrt und die behindertengerechte Neugestaltung des Eingangsbereichs, Vordach am Haupteingang u.a. mit Kosten von ca. 106.100 €",
+          "b) Sandkastenabdeckungen mit Sonnenschutz erneuern mit Kosten von ca. 6.500 €",
+          "c) Erneuerung der Zaunanlage an der NW-Seite mit Kosten von ca. 20.000 €",
+          "d) Absturzsicherung im Spielhof errichten mit Kosten von ca. 5.000 e",
+          "Anm. der Verwaltung: In der Vergangenheit wurden die beantragten Baumaßnahmen seitens der Kirche in der Regel erst zeitversetzt durchgeführt. Ob die jetzt beantragten Maßnahmen, die teilweise bereits im letzten Jahr beantragt wurden, in 2020 tatsächlich kassenwirksam werden ist daher fraglich. Die Verwaltung schlägt vor, hierüber jeweils Einzelbeschlüsse zu fassen, wenn die Maßnahmen tatsächlich anstehen.",
+          "15. Gospelchor Hl. Geist:",
+          "Es wird ein Zuschuss wie in den vergangenen Jahren beantragt.",
+          "Anm. der Verwaltung: im Haushaltsentwurf sind bei der HhSt. 0.3000.7090 €150 eingeplant.",
+          "16. Verschiedene Träger der Kindertageseinrichtungen:",
+          "Beantragt wird ein Zuschuss zur Finanzierung von Praktikantinnen/Praktikanten. Anm. der Verwaltung: Mit Beschluss vom 15.12.11 hat der Stadtrat die Deckelung der Zuschüsse für Kindergartenpraktikantinnen auf jährlich 10.000 € beschlossen. Ein Ansatz in dieser Höhe ist im Entwurf bei der HhSt. 0.4641.7064 eingeplant. Die Verteilung erfolgt verwaltungsseitig.",
+          "17. Kirchenkantorin Jasmin Neubauer:",
+          "a) Beantragt werden, wie in den Vorjahren, Zuschüsse zu verschiedenen kirchenmusikalischen Veranstaltungen. Insgesamt 8.400 €.",
+          "Anm. der Verwaltung: Eingeplant sind 6.500 € bei der HhSt. 0.3320.7180 für kirchenmusikalische Veranstaltungen, 900 € bei der HhSt. 0.7391.6317 Orgelmusik Weihnachtszeit und Adventschoräle und 2.000 € bei HhSt. 0.3320.7090 für Kirchenkonzert.",
+          "Anm. der Verwaltung: der Ansatz bei 0.3320.7180 wird um 1.000 € gekürzt.",
+          "18. Zeidlerverein Rothenburg e.V.:",
+          "Beantrag wird die jährlich Förderung von 50 € sowie für die Anschaffung einer Honigschleuder und der Einrichtung eines Bienenlehrpfades ein einmaliger Zuschuss von 400 €.",
+          "Anm.d.Verwaltung: bei der HhSt. 0.3410.7090 sind beide Zuschüsse bereits eingeplant.",
+          "19. Kneippverein Rothenburg e.V.:",
+          "Beantragt wird ein Zuschuss zur Anlegung einer Rampe.",
+          "Anm. der Verwaltung: bei der HhSt. 0.5400.7096 sind 250 € für den Verein eingeplant. Für die Ertüchtigung der Kneippanlage liegt keine Kostenschätzung vor. Es wird vorgeschlagen, hierfür unterjährig einen Einzelbeschluss zu fassen.",
+          "20. Rothenburger Projektschmiede e.V.:",
+          "Es liegen keine Anträge vor.",
+          "21. Hist. Festspiel „Der Meistertrunk“ e.V.",
+          "Beantragt wird die Erhöhung des Zuschusses von 27.000 € auf 34.600 € für die Pfingstfestspiele und 11.000 € (bisher 10.000 €) für den Heereszug.",
+          "Anm. der Verwaltung: Bei der HhSt. 0.3000.7090 sind (siehe Anlage Blaue Seiten) an Zuschüssen insgesamt 39.500 € sowie an Mietwertverrechnung für die kostenlose Überlassung verschiedener Räumlichkeiten 16.600 € eingeplant. Nachdem die Stadt im vergangenem Jahr deutlich mehr Kosten für die Unterstützung bei den Pfingstfestspielen abgerechnet hat, wird vorgeschlagen, den Zuschuss zu erhöhen und im Gegenzug für einzelne Gruppierungen des Vereins (z.B. Spielmannszug) keine eigenständigen Zuschüsse mehr zu gewähren.",
+          "22. Hospizverein Rothenburg o.d.T. e.V.:",
+          "Beantragt wird ein Zuschuss in Höhe von 2.500 € für die Arbeit des Vereins.",
+          "Anm. der Verwaltung: Haushaltsmittel sind bei HhSt. 0.4700.7090 noch nicht eingeplant. Im vergangenem Jahr wurde ein Zuschuss von 2.000 € gewährt.",
+          "23. Rothenburger Hans-Sachs-Spiele;",
+          "Beantragt wird der bisher gewährte Zuschuss von 1.000 € und um eine Erhöhung gebeten.",
+          "Anm. der Verwaltung: Im Entwurf ist ein Zuschuss von 1.000 € bei HhSt. 0.3000.7090 sowie Mietwertverrechnungen i.H.v.4.200 € bei HhSt. 0.3000.7091 eingeplant.",
+          "24. Diakonisches Werk Ansbach e.V.:",
+          "Beantragt wird ein Zuschuss von 4.500 € für die Kosten der Beratungsstelle in Rothenburg.",
+          "Anm. der Verwaltung: In der Vergangenheit hat die Stadt 4.500 € gewährt. Haushaltsmittel sind bei der HhSt. 0.4700.7060 eingeplant.",
+          "25. Bayer. Rotes Kreuz Bereitschaft Rothenburg:",
+          "Beantragt wird ein Zuschuss zu den Kosten i.H.v. ca. 60.000 € für die Anschaffung eines Mannschafttransportwagens, eines Notfallbeatmungsgerätes und eines EKG-Monitorgerätes.",
+          "Anm. der Verwaltung: Haushaltsmittel sind nicht eingeplant.",
+          "26. Arbeitsgemeinschaft TCM e.V.:",
+          "Beantragt wird ein Zuschuss von 30.000 € für die Durchführung des 51. TCM Kongresses.",
+          "Anm. der Verwaltung: Haushaltsmittel i.H.v. 20.000 € sind bei der HhSt. 0.7901.7090 eingeplant. Auf die Mitteilungsvorlage-93/2019 vom 28.11.2019 wird verwiesen.",
+          "27. Rothenburger Tafel:",
+          "Beantragt wird ein Zuschuss wie jedes Jahr.",
+          "Anm. der Verwaltung: Bei HhSt. 0.4987.7889 sind Verrechnungen für eine Mülltonne und ein Fahrtkostenzuschuss für die Nutzung des stadteigenen Fahrzeugs eingeplant.",
+          "28. Grenzkunst e.V.:",
+          "Es wird um einen Zuschuss gebeten für ein Konzert auf dem Marktplatz 2020. Höhe ca. 2.000 bis 3.000 €.",
+          "Anm. der Verwaltung: Haushaltsmittel sind noch nicht eingeplant.",
+          "29. Franken Knights e.V.:",
+          "a) Erneuerung von Sitzflächen auf der Tribüne neben der alten Holztribüne",
+          "b) Ankauf einer Verkaufs-/Lagerbude",
+          "Anm. der Verwaltung: zu a) für den Austausch von Sitzen sind im Bauhaushalt 4.000 € eingeplant. Damit kann zumindest ein Teil der beschädigten und abgenutzten Sitze ausgewechselt werden. Zu b) aus Sicht der Verwaltung keine Aufgabe der Stadt.",
+          "30. Reichsstadtgymnasium Rothenburg:",
+          "Antrag auf Unterstützung der Schüleraustausche und des Schülerchores.",
+          "Anm. der Verwaltung: Für Schüleraustausche sind bei der HhSt. 0.3009.7180 € 13.000 eingeplant. Für den Zuschuss des RSG sind bei HhSt. 0.3000.7090 wie für die anderen Schülerchöre der hiesigen Schulen 100 € eingeplant.",
+          "31. Verein für außerklinische Ethikberatung Rothenburg:",
+          "Beantragt wird ein Zuschuss von 2.000 €.",
+          "Anm. d. Verwaltung: Es wird ein Zuschuss von 1.000 € vorgeschlagen.",
+          "32. Blaue Seiten S. 17-24 des Haushaltsentwurfes:",
+          "In den blauen Seiten sind weitere Zuschüsse, Verrechnungen und Mitgliedsbeiträge genannt, die im Haushalt z.T. bereits mit Ansätzen hinterlegt sind."
+        ],
+        "costs": [
+          "Soweit Änderungen in den Planansätzen des Entwurfes (einschl. der 1. Fortschreibung) durch die heutige Beschlussfassung notwendig werden, müssen diese noch in den endgültigen Haushalt eingearbeitet werden. Als Deckungsvorschlag wird eine verringerte Zuführung zum Vermögenshaushalt vorgeschlagen."
+        ],
+        "decision": [
+          "1. Den Einzelanträgen der Ziffern 1-31 der Vorlage wird wie folgt zugestimmt: …….",
+          "2. Den sonstigen Zuschüssen und Verrechnungen in den blauen Seiten (Ziffer 32 der Vorlage) wird zugestimmt."
+        ]
+      }
+    },
+    {
+      "number": "4.1",
+      "title": "Änderungen im Stellenplan 2020",
+      "reference": "VL-21/2020",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Personalamt",
+        "background": [
+          "Für den Stellenplan 2020 werden folgende Änderungen vorgeschlagen:",
+          "A) Beschäftigte – Schaffung von neuen TVöD-Stellen:",
+          "[Tabelle im Original]",
+          "B) Beschäftigte – befristete Verlängerung von bereits vorhandenen (befristeten) TVöD-Stellen:",
+          "[Tabelle im Original]",
+          "C) Beschäftigte – Anhebung von bereits vorhandenen TVöD-Stellen:",
+          "[Tabelle im Original]",
+          "Nr. UA Bemerkungen",
+          "6 1300 Wartung der FFW-Atemschutzausrüstung der Umlandgemeinden durch Brandschutz Mitglieder der FFW Rothenburg o. d. T. mit ca. 5 Wochenstunden. Aufwandsentschädigung analog Brandwachen i. H. v. z. Zt. 16,10 € / Std. mit Weiterverrechnung."
+        ],
+        "costs": [
+          "1: Brutto jährlich ca. 37.000 €, AG-Aufwand ca. 48.000 €",
+          "2: Brutto jährlich ca. 27.000 €, AG-Aufwand ca. 35.000 € - staatl. Förderung vss. 90 %",
+          "3: Aufwand jährlich ca. 25.000 €",
+          "4: Erhöhung brutto jährlich ca. 3.000 €, AG-Mehraufwand ca. 4.000 €",
+          "5: Erhöhung brutto jährlich ca. 3.000 €, AG-Mehraufwand ca. 4.000 €",
+          "6: Aufwand jährlich ca. 5.000 € - vollständige Gegenfinanzierung durch Weiterverrechnung an Umland-FFW"
+        ],
+        "decision": [
+          "In den Stellenplan 2020 werden die in der Verwaltungsvorlage unter Nummer 1 bis 6 genannten Änderungen aufgenommen."
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "title": "Kommunalwahl am 15.03.2020 und mögliche Stichwahl am 29.03.2020 Erfrischungsgeld für Wahlhelfer",
+      "reference": "VL-325/2019",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Einwohnermeldeamt",
+        "background": [
+          "Für die Durchführung der Kommunalwahl am 15.03.2020 und die Auszählung am 16.03.2020 werden für die Besetzung der Wahlvorstände je ca. 136 Wahlhelfer benötigt. Die Mitglieder der Wahlvorstände üben diese Tätigkeit ehrenamtlich aus, mit der Folge, dass für diese Tätigkeit kein Entgelt geleistet wird.",
+          "Gemäß Art. 7 Abs. 3 Gemeinde- und Landkreiswahlgesetz kann jedoch den Wahlhelfern ein Erfrischungsgeld gewährt werden. Über die Höhe der Entschädigung soll eine Absprache mit dem Landkreis getroffen werden, da dieser die Entschädigung zur Hälfte zu übernehmen hat (Art. 54 Abs. 3 GLKrWG). Laut Schreiben vom Landratsamt Ansbach vom 16.12.2019 kann als Richtwert für den Wahltag eine Entschädigung bis zu einer Höhe von 50€ und für den Tag nach der Wahl eine Entschädigung bis zu einer Höhe von 40€ gewährt werden.",
+          "Für die Durchführung einer möglichen Stichwahl bei der Oberbürgermeisterwahl und der Landratswahl am 29.03.2020 werden ca. 100 Wahlhelfer benötigt. Nach telefonischer Absprache mit dem Landratsamt Ansbach ist hier ein Erfrischungsgeld bis zu einer Höhe von 40 Euro möglich."
+        ],
+        "costs": [
+          "Mittel stehen im Haushalt zur Verfügung"
+        ],
+        "decision": [
+          "Bei der Kommunalwahl am 15.03.2020 wird den ehrenamtlichen Wahlhelfern am Sonntag ein Erfrischungsgeld von 50€ gewährt. Am Tag nach der Wahl wird den Wahlhelfern ein Erfrischungsgeld in Höhe von 40€ gewährt.",
+          "Bei einer möglichen Stichwahl am 29.03.2020 wird den ehrenamtlichen Helfern ein Erfrischungsgeld in Höhe von 40 Euro gewährt."
+        ]
+      }
+    },
+    {
+      "number": "6",
+      "title": "Vollzug des § 14 des Ladenschlussgesetzes (LadSchlG); Erlass einer Verordnung, die die Öffnung von Verkaufsstellen an Sonn- und Feiertagen anlässlich von Märkten, Messen oder ähnlichen Veranstaltungen im Jahr 2020 regelt",
+      "reference": "VL-1/2020",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Gewerbeamt",
+        "background": [
+          "Um Rothenburger Geschäften an jährlich 4 Sonn- und Feiertagen die Möglichkeit zu geben, zu öffnen, ist es erforderlich eine Verordnung nach § 14 Abs. 1 LadSchlG zu erlassen. Beansprucht wird diese Regelung an den Sonn- und Feiertagen der Stadtmosphäre, der Reichsstadttage, der Herbstmesse und am 1. Sonntag des Weihnachtsmarktes.",
+          "Nach Punkt 5 der Bekanntmachung des StMAS vom 10. November 2004 zu Rechtsverordnungen nach § 14 LadSchlG (Az. I2/3693/1/04) wurden mit Schreiben vom 29.08.2019 die örtlichen Evang. und Kath. Kirchen, die Industrie- und Handelskammer Nürnberg für Mittelfranken, die Handwerkskammer für Mittelfranken, der Handelsverband Bayern e.V. Bezirk Mittelfranken, die Vereinte Dienstleistungs-Gewerkschaft Bezirk Mittelfranken, der Deutsche Gewerkschaftsbund Region Mittelfranken, die Gewerkschaft Nahrung-Genuss-Gaststätten, das IHK-Gremium Rothenburg o.d.T., das Amt für Messen und Märkte, das RTS sowie das Landratsamt Ansbach angehört.",
+          "Der Deutsche Gewerkschaftsbund Region Mittelfranken hat mit Schreiben vom 26.09.2019 mitgeteilt, dass eine Verkaufsöffnung am 01.11.2020 (Allerheiligen) nicht zugestimmt wird. Es handelt sich bei Allerheiligen um einen Stillen Feiertag nach Art. 3 Feiertagsgesetz (FTG). Weiterhin wurde vom DGB bemängelt, dass keine Beschränkungen des räumlichen Geltungsbereichs bei den jeweiligen Anlässen vorgesehen sind.",
+          "In Gesprächen der Verwaltung mit dem DGB konnten Übereinstimmungen erreicht werden. Allerheiligen soll künftig kein verkaufsoffener Feiertag mehr sein. Beim Volksfestsonntag liegt im räumlichen Geltungsbereich nur noch 1 Geschäft. Dieses hatte bisher am Volksfestsonntag nicht geöffnet. Deshalb soll der Volksfestsonntag als verkaufsoffener Sonntag entfallen. Anstelle von Allerheiligen und dem Volksfestsonntag soll am Reichsstadttagesonntag und am 1. Sonntag des Weihnachtsmarktes je ein verkaufsoffener Sonntag durchgeführt werden.",
+          "Die räumlichen Bereiche sollen auf das unmittelbare Umfeld der Anlässe beschränkt werden. Die Bereiche sollen deshalb wie folgt angepasst werden. Am verkaufsoffenen Herbstmessesonntag und Weihnachtsmarktsonntag dürfen alle Geschäfte innerhalb der Stadtmauer öffnen. An der Stadtmosphäre und an den Reichsstadttagen dürfen alle Geschäfte innerhalb der Stadtmauer und im Umgriff des Galgentors öffnen.",
+          "Die daraufhin eingegangene Stellungnahme des DGB vom 16.12.2019 liegt als Anlage bei."
+        ],
+        "costs": [
+          "keine"
+        ],
+        "decision": [
+          "Die beiliegende Verordnung in Vollzug des § 14 des Ladenschlussgesetzes wird beschlossen."
+        ]
+      }
+    },
+    {
+      "number": "7",
+      "title": "Tourismusmesse \"Free Time\" in Danzig, Polen vom 04.-05.04.2020",
+      "reference": "VL-20/2020",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Rothenburg Tourismus Service",
+        "background": [
+          "Im Zuge des Auslandsmarketings soll ein Vertreter des Rothenburg Tourismus Service, Herr Robert Nehr, an der Tourismusmesse „Free Time“ in Danzig, Polen vom 04. bis 05. April 2020 teilnehmen. Rothenburg ob der Tauber präsentiert sich zusammen mit dem Tourismusverband Romantisches Franken am Stand des Bezirks Mittelfranken.",
+          "Deutschland ist das europäische Reiseziel Nr. 1 der Polen (Quelle: Deutsche Zentrale für Tourismus). Die Deutsche Zentrale für Tourismus sieht Polen in einer Prognose für das Jahr 2030 als einen der Top 10-Quellmärkte für das Deutschland-Incoming.",
+          "Im Jahr 2019 (Januar-November) konnten in Rothenburg ob der Tauber 2.149 Übernachtungen aus Polen verzeichnet werden (Dezember Zahlen liegen momentan noch nicht vor).",
+          "Terminübersicht:",
+          "Hinfahrt mit dem Bus des Bezirks Mittelfranken am 02.04.2020",
+          "Standaufbau am 03.04.2020",
+          "Messe 04.-05.04.2020",
+          "Rückfahrt mit dem Bus des Bezirks Mittelfranken 06.04.2020"
+        ],
+        "costs": [
+          "Der Bezirk Mittelfranken übernimmt sowohl die Kosten für den Transfer als auch die Standgebühren und die Gebühren für einen Dolmetscher vor Ort.",
+          "Hotelübernachtungen belaufen sich auf ca. 280,- €."
+        ],
+        "decision": [
+          "Der Stadtrat beschließt die Teilnahme des Rothenburg Tourismus Service an der „Free Time“ in Danzig."
+        ]
+      }
+    },
+    {
+      "number": "8",
+      "title": "Heckenacker Nord BA II - Restarbeiten Grünanlagen",
+      "reference": "VL-18/2020",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Tiefbau Technik",
+        "background": [
+          "Der nördliche Abgrenzungsstreifen zwischen dem Neubaugebiet Heckenacker Nord und den landwirtschaftlichen Flächen im Norden von Rothenburg ob der Tauber ist zum Teil im Jahr 2016 gepflanzt worden. Nun ist beabsichtigt die restlichen Flächen zu bepflanzen.",
+          "Um ein wirtschaftliches Angebot zu erhalten, ist es wichtig, dass die Arbeiten zeitnah ausgeschrieben werden. Außerdem ist es für das Anwachsen der Setzlinge von erheblichem Vorteil, wenn die Pflanzung spätestens Anfang Mai abgeschlossen ist."
+        ],
+        "costs": [
+          "Nach Kostenschätzung beträgt der Aufwand ca. 20.000,00 € brutto."
+        ],
+        "decision": [
+          "Die im Haushaltsentwurf 2020 aufgenommenen Mittel in Höhe von 20.000,00 € werden im Vorgriff auf die Genehmigung des Haushalts 2020 freigegeben."
+        ]
+      }
+    },
+    {
+      "number": "9",
+      "title": "Bettenfeld - Neubau eines Feuerwehrgerätehauses",
+      "reference": "VL-9/2020",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Technik",
+        "background": [
+          "Das bestehende Feuerwehrgerätehaus in Bettenfeld erfüllt nicht die erforderlichen Mindestanforderungen nach den Unfallverhütungsvorschriften (UVV) gem. § 4 Abs. 2 UVV „Feuerwehren“ (GUV-V-C53).",
+          "Der Stadtbrandinspektor, Herr Jürgen Holstein, teilt mit, dass 2021 ein Feuerwehrfahrzeug für die Freiwillige Feuerwehr Bettenfeld angeschafft werden soll. Hierfür ist es notwendig, dass der Stellplatz, die Durchfahrt sowie das restliche Gebäude den geltenden UVV entsprechen. Im bestehenden Feuerwehrgerätehaus können die Voraussetzungen baulich nicht umgesetzt werden, es ist deshalb ein Neubau erforderlich.",
+          "Südlich des bestehenden Feuerwehrgerätehauses, am vorhandenen Sportplatz angrenzend, könnte das neue Gebäude errichtet werden.",
+          "Im Februar 2019 fand ein Ortstermin mit der zuständigen Förderstelle der Regierung von Mittelfranken statt. Mittlerweile liegt eine Mitteilung der Regierung vor, dass mit dem vorgesehenen Standort Einverständnis besteht.",
+          "Um den Zeitplan der Fertigstellung des Gerätehauses zeitgleich mit dem der Neuanschaffung des Feuerwehrfahrzeuges einhalten zu können, ist es notwendig frühzeitig das erforderliche Planungsteam, bestehend aus Architekten, Statiker und Ingenieur für Technische Gebäudeausrüstung (TGA) zu beauftragen.",
+          "Darüber hinaus könnten die Ausschreibungen für das Projekt in den Herbstmonaten erfolgen, was eine höhere Bieterbeteiligung sowie ein wirtschaftlicheres Gesamtergebnis erwarten lässt."
+        ],
+        "costs": [
+          "HhSt 1.1300.9490 – Planung",
+          "Kostenschätzung Planerleistungen:",
+          "– Architekt ca. 90.000 € brutto",
+          "– Statiker ca. 30.000 € brutto",
+          "– TGA ca. 30.000 € brutto"
+        ],
+        "decision": [
+          "Die bereits im Haushaltsentwurf 2020 aufgenommen Mittel werden im Vorgriff auf die Genehmigung des Haushalts 2020 freigegeben.",
+          "Die Verwaltung wird ermächtigt, die erforderlichen Beauftragungen für die Planer bereits jetzt zu erteilen."
+        ]
+      }
+    },
+    {
+      "number": "10",
+      "title": "Verrechnung Bauhofleistungen – Verrechnung von Zusatzzeichen zu Verkehrszeichen",
+      "reference": "MI-1/2020",
+      "proposal": {
+        "kind": "Mitteilungsvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Beim Aufstellen von Verkehrszeichen, u.a. für die Sperrung von Parkplätzen oder bei verschiedenen Veranstaltungen wie beim Taubertal-Festival, der Stadtmosphäre oder beim Festspiel „Der Meistertrunk“, müssen häufig vom städt. Bauhof diverse Zusatzzeichen gefertigt, laminiert und mit befestigt werden. Diese Zusatzzeichen wurden bisher nicht in Rechnung gestellt.",
+          "Je nach Veranstaltung können dies bis zu 100 Zeichen sein. Ab 01.01.2020 werden diese Zusatzzeichen in Höhe von EUR 4,00 (netto) pro Stück verrechnet. Die Kalkulation beruht auf der benötigten Arbeitszeit, dem Material und der Entsorgung (Restmüll).",
+          "Die Veranstalter der Stadtmosphäre, des Taubertal-Festivals, des Lichterlaufes bzw. Swim & Run und das Festspiel wurden vom Stadtbauamt schriftlich über die Verrechnung informiert. Diesen Veranstaltern steht die Möglichkeit offen, die Zusatzzeichen selbst zu fertigen und eigenverantwortlich zu montieren und zu entsorgen.",
+          "Für Bürger, die eine Parkplatzsperrung z. B. für Umzug beantragen, werden die Zusatzzeichen gefertigt und verrechnet."
+        ],
+        "costs": [],
+        "decision": []
+      }
+    },
+    {
+      "number": "11",
+      "title": "Vergaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "11.1",
+      "title": "Verwaltungsgebäude Rathaus, Marktplatz 1, Rothenburg ob der Tauber; Einbau eines Aufzuges – Aufzugsanlage",
+      "reference": "VL-8/2020",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Zentrale Vergabestelle",
+        "background": [
+          "In das Rathaus, Marktplatz 1, soll ein Innenaufzug eingebaut werden. Auf die Beschlüsse des Bauausschusses vom 16.04.2018 sowie des Stadtrats vom 14.03.2019 wird verwiesen. Die erforderliche Aufzugsanlage war auszuschreiben.",
+          "1. Verfahren:",
+          "Die Arbeiten wurden auf der Grundlage der Vergabe- und Vertragsordnung für Bauleistungen (VOB/A) öffentlich ausgeschrieben.",
+          "2. Anzahl der Bieter:",
+          "Die Vergabeunterlagen wurden auf der elektronischen Vergabeplattform bereitgestellt und von sechs Bietern heruntergeladen. Am Eröffnungstermin beteiligten sich drei Bieter.",
+          "3. Vergabevorschlag des Ingenieurbüros:",
+          "Das Ingenieurbüro Plan R, Ingenieurgesellschaft für Fördertechnik, Ditzingen schlägt nach Prüfung und Wertung der eingereichten Angebote unter Berücksichtigung von Instandhaltungsangeboten insbesondere in rechnerischer, wirtschaftlicher und technischer Hinsicht vor, der Fa. ATH Aufzugstechnik GmbH & Co.KG, Austr. 103, 74076 Heilbronn den Auftrag auf der Grundlage des Angebotes vom 17.12.2019 zu erteilen.",
+          "4. Vergabevorschlag der Zentralen Vergabestelle:",
+          "Nach Prüfung der Zuschlags- und Eignungskriterien schließt sich die Zentrale Vergabestelle dem Vergabevorschlag des Ingenieurbüros an. Der Bieter ist präqualifiziert und hat die Eignung zur Auftragsausführung nachgewiesen. Die Fa. ATH Aufzugstechnik GmbH & Co.KG, Heilbronn hat mit brutto 189.902,58 € (mit Instandhaltungsvergütung) das wirtschaftlichste Angebot abgegeben."
+        ],
+        "costs": [
+          "Mittel stehen im Haushalt zur Verfügung. Kostenberechnung: brutto 172.567,85 €; Auftragssumme (mit Instandhaltungsvergütung): brutto 189.902,58 €; Mehrkosten: brutto 17.334,73 €. Die Angebotssumme der Fa. ATH Aufzugstechnik GmbH & Co.KG, Heilbronn liegt damit über den Ansätzen der Kostenberechnung. Die Einheitspreise wurden überprüft. Dabei waren keine Auffälligkeiten festzustellen. Die aktuelle Marktsituation führt zu deutlichen Preissteigerungen der Zukaufteile des Bieters. Die Einheitspreise im Angebot sind im Bezug zur aktuellen Marktlage jedoch angemessen und üblich."
+        ],
+        "decision": [
+          "Der Auftrag für den Einbau der Aufzugsanlage im Verwaltungsgebäude Rathaus, Marktplatz 1, Rothenburg ob der Tauber wird der Fa. ATH Aufzugstechnik GmbH & Co.KG, Austr. 103, 74076 Heilbronn erteilt. Auftragsgrundlage ist das Angebot vom 17.12.2019. Die Auftragssumme beträgt (mit Instandhaltungsvergütung) brutto 189.902,58 €."
+        ]
+      }
+    },
+    {
+      "number": "12",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "13",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}
