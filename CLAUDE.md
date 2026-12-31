@@ -115,7 +115,7 @@ Static markup binds to `ui-texts.json` through `data-ui-text` / `data-ui-aria-la
 
 `data/build-info.json` is gitignored and generated during deployment; without it the footer shows "Lokale Entwicklung". To preview locally: `npm run generate:build-info -- --build-number 42`. Delete it afterwards, since it makes the e2e test for the local footer fail.
 
-`package.json` overrides `glob` inside `htmlhint` to get a patched version; `glob` 15 breaks HTMLHint. Drop the override once HTMLHint ships a fixed dependency.
+`package.json` overrides `glob` inside `htmlhint` with the patched version 15, which breaks the `htmlhint` command. `scripts/lint-html.mjs` therefore calls HTMLHint directly. Drop both once HTMLHint ships a fixed dependency.
 
 The deploy workflow (push to `main`) adds `?v=<build>` to CSS and JS URLs (`scripts/version-assets.mjs`), because Pages caches files for ten minutes. It assembles the site with `npm run build:site` (`scripts/build-site.mjs`), which needs no GitHub and writes `_site/` (gitignored, replaced on every run): every HTML page in the root, `SITE_FILES`, and `SITE_DIRECTORIES`. Any other new top-level runtime file must be added there.
 
