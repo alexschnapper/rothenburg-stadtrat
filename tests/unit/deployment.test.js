@@ -1,20 +1,10 @@
+import { readFileSync } from "node:fs";
 import { expect, test } from "vitest";
-import { readdirSync, readFileSync } from "node:fs";
 
-test("veröffentlicht alle HTML-Seiten im Hauptverzeichnis", () => {
-  const workflow = readFileSync(
-    ".github/workflows/deploy-pages.yml",
-    "utf8"
-  );
-  const copyCommand = workflow
-    .split("\n")
-    .find((line) => line.includes("cp index.html"));
+const workflow = readFileSync(".github/workflows/deploy-pages.yml", "utf8");
 
-  const pages = readdirSync(".").filter((file) => file.endsWith(".html"));
-
-  for (const page of pages) {
-    expect(copyCommand.split(/\s+/)).toContain(page);
-  }
-
-  expect(workflow).toMatch(/cp -R .*\bhaushalt\b.* _site\//);
+test("veröffentlicht die mit build:site zusammengestellte Website", () => {
+  expect(workflow).toContain("npm run build:site -- --build-number");
+  expect(workflow).toMatch(/path: _site\n/);
+  expect(workflow).not.toMatch(/\bcp /);
 });

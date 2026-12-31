@@ -1,6 +1,7 @@
 import { readFileSync } from "node:fs";
 import { expect, test } from "vitest";
 import { createFeed, FEED_FILE } from "../../scripts/generate-news-feed.mjs";
+import { SITE_FILES } from "../../scripts/build-site.mjs";
 import { SITE_URL } from "../../scripts/site-layout.mjs";
 
 const news = JSON.parse(readFileSync("data/news.json", "utf8"));
@@ -34,9 +35,7 @@ test("Kennungen sind eindeutig", () => {
 });
 
 test("der Feed wird veröffentlicht und verlinkt", () => {
-  expect(readFileSync(".github/workflows/deploy-pages.yml", "utf8")).toContain(
-    ` ${FEED_FILE} `
-  );
+  expect(SITE_FILES).toContain(FEED_FILE);
 
   for (const page of ["index.html", "neuigkeiten.html"]) {
     expect(readFileSync(page, "utf8")).toContain(`href="${FEED_FILE}"`);

@@ -34,20 +34,8 @@ jobs:
         with:
           node-version: 22
 
-      - name: Statische Website vorbereiten
-        run: |
-          mkdir -p _site
-          cp index.html sitzplan.html sitzungen.html haushalt.html vorhabenkarte.html quiz.html neuigkeiten.html neuigkeiten.xml barrierefreiheit.html package.json _site/
-          cp -R assets data haushalt _site/
-
-      - name: CSS und JavaScript mit Buildnummer versehen
-        run: node scripts/version-assets.mjs _site "${GITHUB_RUN_NUMBER}"
-
-      - name: Buildinformationen erzeugen
-        run: >-
-          node scripts/generate-build-info.mjs
-          --build-number "${GITHUB_RUN_NUMBER}"
-          --output "_site/data/build-info.json"
+      - name: Statische Website zusammenstellen
+        run: npm run build:site -- --build-number "${GITHUB_RUN_NUMBER}"
 
       # Den Kalender der Stadt fragt nur der geplante Lauf ab, dazu ein von
       # Hand gestarteter. Schlägt der geplante Abruf fehl, bricht er ab und die
