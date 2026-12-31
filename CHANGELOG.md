@@ -9,6 +9,7 @@ Die Versionsnummern folgen [Semantic Versioning](https://semver.org/lang/de/).
 
 ### Added
 
+- README: zwei Diagramme und eine Liste zeigen, wie aus den Unterlagen der Stadt die Website entsteht; dazu die Zahl der Tests, wofür sie gut sind und was sie nicht abdecken
 - Quiz: neues Spiel „Wo liegt das?“, Orte mit geplanten Vorhaben auf der Karte finden, Punkte nach Abstand; mit drei Lagen zur Auswahl auch ohne Karte spielbar
 - Quiz: Piktogramme und Vorschauen in der Auswahl der Spiele, Punkte je Frage als farbiges Zeichen mit Zahl
 - Quiz auf einer eigenen Seite: Tagesordnungspunkte nach Datum ordnen und Beträge aus dem Haushalt schätzen, mit Punkten, Links zu den Quellen und einem Bild samt QR-Code oder kurzem Text zum Teilen
@@ -87,6 +88,7 @@ Die Versionsnummern folgen [Semantic Versioning](https://semver.org/lang/de/).
 
 ### Fixed
 
+- README und CONTRIBUTING: veraltete Angaben berichtigt, zum Beispiel zum lokalen Server (Node.js statt Python) und zum Ergebnis 2018; Karte der Vorhaben, Quiz und Neuigkeiten ergänzt
 - Sitzungen: Beim Blättern mit der Tastatur bis zum ersten oder letzten Monat oder Jahr geht der Fokus nicht mehr verloren, auch bei den Themen und auf der Karte der Vorhaben
 - Haushalt: Links zu „Ältere Haushalte“ landen zuverlässig an der richtigen Stelle
 - Links zu „Vergangene Sitzungen“ springen auch beim ersten Laden an die richtige Stelle

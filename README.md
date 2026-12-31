@@ -25,6 +25,9 @@ durchsuchbar.
 | [Sitzplan](https://alexschnapper.github.io/rothenburg-stadtrat/sitzplan.html) | Fraktionen mit Mitgliedern, Stadtspitze und Verwaltung im Sitzungssaal |
 | [Sitzungen](https://alexschnapper.github.io/rothenburg-stadtrat/sitzungen.html) | nächste Stadtratssitzung mit Countdown, dazu lesbare Tagesordnungen von Stadtrat und Ausschüssen |
 | [Haushalt](https://alexschnapper.github.io/rothenburg-stadtrat/haushalt.html) | Entwicklung über die Jahre, eigene Seiten für die Jahre 2011 bis 2027 |
+| [Karte der Vorhaben](https://alexschnapper.github.io/rothenburg-stadtrat/vorhabenkarte.html) | wo die Stadt von 2027 bis 2030 investieren will, als Karte und Liste |
+| [Quiz](https://alexschnapper.github.io/rothenburg-stadtrat/quiz.html) | drei Spiele zu Tagesordnungen, Beträgen und Orten |
+| [Neuigkeiten](https://alexschnapper.github.io/rothenburg-stadtrat/neuigkeiten.html) | was dazugekommen ist, nach Tagen |
 
 Einstieg ist die [Übersicht](https://alexschnapper.github.io/rothenburg-stadtrat/). Die Demo auf GitHub Pages zeigt den aktuellen Stand von `main`.
 
@@ -37,6 +40,9 @@ Einstieg ist die [Übersicht](https://alexschnapper.github.io/rothenburg-stadtra
 | [CHANGELOG.md](CHANGELOG.md) | Änderungen je Version |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | Lokale Entwicklung |
 | [docs/data-model.md](docs/data-model.md) | Datenmodell und Architektur |
+| [docs/pdf-findings.md](docs/pdf-findings.md) | Erkenntnisse beim Auslesen der PDFs |
+| [docs/writing.md](docs/writing.md) | Regeln für Texte |
+| [docs/design.md](docs/design.md) | Regeln für die Gestaltung |
 | [docs/faction-area-concept.md](docs/faction-area-concept.md) | Konzept der Fraktionsbereiche |
 | [docs/faction-area-data-model.md](docs/faction-area-data-model.md) | Architekturentscheidung zu Fraktionsbereichen |
 | [docs/build-information.md](docs/build-information.md) | Versions- und Buildinformationen |
@@ -81,7 +87,7 @@ fehlt er noch; die Seite weist dann darauf hin.
 
 - Startseite mit aktuellem Stand, allen Jahren, einer Liste der Lücken und der Entwicklung über die Jahre: Steuern, Umlage, Personal, Investitionen, Schulden und Rücklage
 - Entwicklung, Schulden, Rücklage und Gewerbesteuer wahlweise ab 2011, Lücken sind gekennzeichnet
-- ältere Haushalte von 2011 bis 2018 mit Plan, Ergebnis und Beschlüssen; das Ergebnis 2018 hat einen Platzhalter, bis Unterlagen vorliegen
+- ältere Haushalte von 2011 bis 2018 mit Plan, Ergebnis und Beschlüssen
 - Einsatz der Stadt pro Person im Jahr und am Tag, geplante und tatsächliche Gewerbesteuer
 - Investitionen nach Plan und Ergebnis, für 2020 bis 2025 auch je Vorhaben
 - eigene Seiten für die Jahre 2011 bis 2027 mit Entwurf, Plan und Ergebnis, soweit vorhanden; vor 2019 nur Eckwerte und Beschlüsse, 2018 auch das Ergebnis nach Aufgabenbereichen
@@ -96,6 +102,13 @@ fehlt er noch; die Seite weist dann darauf hin.
 - Karte der Vorhaben: wo die Stadt von 2027 bis 2030 investieren will, auch als Liste
 
 ![Karte mit Piktogrammen für die Orte, daneben die Vorhaben eines Orts](docs/images/project-map.png)
+
+### Quiz
+
+- „Wo liegt das?“: Orte mit geplanten Vorhaben auf der Karte finden
+- Zeitstrahl: Tagesordnungspunkte nach Datum ordnen
+- Schätzrunde: Beträge aus dem Haushalt schätzen
+- jede Auflösung mit Link zur Quelle auf dieser Website, auch mit der Tastatur spielbar
 
 ### Überall
 
@@ -114,8 +127,95 @@ fehlt er noch; die Seite weist dann darauf hin.
 | Tagesordnung | Sitzungspaket (PDF) | von Hand, siehe [Tagesordnung](#tagesordnung) |
 | Beschlüsse und Ergebnisse | Beschlusstexte (PDF) | von Hand, siehe [Beschlüsse](#beschlüsse) |
 | Haushalt | Haushaltspläne der Stadt (PDF) | von Hand, siehe [Haushalt importieren](#haushalt-importieren) |
+| Haushalte vor 2019 | Sitzungsunterlagen der Stadt | von Hand in `data/budget-history.json` |
 | Karte und Orte der Vorhaben | [OpenStreetMap](https://www.openstreetmap.org/copyright), ODbL 1.0 | von Hand, siehe [Karte der Vorhaben](#karte-der-vorhaben) |
 | Fraktionen und Personen | öffentliche Angaben | von Hand in `data/` |
+
+## So entstehen die Inhalte
+
+Von den Unterlagen der Stadt bis zur Seite in deinem Browser sind es zwei
+Abschnitte. Unter den Diagrammen steht derselbe Ablauf in Worten.
+
+**1. Aus Unterlagen werden Daten**
+
+```mermaid
+flowchart TD
+    sessions["Sitzungspakete,<br>Beschlusstexte<br>(PDF)"]
+    budget["Haushaltspläne<br>(PDF)"]
+    osm["Kartendaten von<br>OpenStreetMap"]
+    manual["Von Hand gepflegt:<br>Personen, Orte,<br>Schlagwörter"]
+    readText["Skript liest nur den<br>öffentlichen Teil"]
+    readSums["Skript liest Beträge<br>und prüft Summen"]
+    drawMap["Skript vereinfacht<br>die Karte"]
+    privacy["Mensch liest nach,<br>entfernt private<br>Angaben"]
+    data[("Dateien in data/<br>(JSON)")]
+
+    sessions --> readText --> privacy --> data
+    budget --> readSums --> data
+    osm --> drawMap --> data
+    manual --> data
+```
+
+**2. Aus Daten wird die Website**
+
+```mermaid
+flowchart TD
+    data[("Dateien in data/<br>(JSON)")]
+    pages["Skripte erzeugen<br>daraus Seiten"]
+    checks{"Automatische<br>Prüfungen<br>bestanden?"}
+    fix["Fehler<br>beheben"]
+    calendar["Sitzungskalender<br>der Stadt (iCal)"]
+    publish["Veröffentlichung<br>auf GitHub Pages"]
+    browser["Dein Browser zeigt<br>Listen, Karten<br>und Diagramme"]
+
+    data --> pages --> checks
+    data --> checks
+    checks -- nein --> fix --> checks
+    checks -- ja --> publish
+    calendar -- "montags und freitags" --> publish
+    publish --> browser
+```
+
+Der Ablauf in Worten:
+
+1. **Herunterladen:** Sitzungspakete, Beschlusstexte und Haushaltspläne werden
+   von Hand als PDF heruntergeladen. Die PDFs kommen nicht ins Repository und
+   nicht auf die Website.
+2. **Einlesen:** Skripte in `scripts/` lesen Texte und Beträge aus.
+   Nichtöffentliches und Anlagen lassen sie weg. Passt beim Haushalt eine Summe
+   nicht zu ihren Teilen, bricht der Import ab.
+   Die Grundkarte entsteht vereinfacht aus Daten von OpenStreetMap.
+3. **Nachlesen:** Bei Tagesordnungen und Beschlüssen meldet das Skript mögliche
+   Anschriften. Namen erkennt es nicht. Deshalb liest ein Mensch die Texte durch
+   und ersetzt private Angaben durch einen Hinweis wie „[Name im Original]“.
+4. **Ergänzen:** Schlagwörter, Fraktionsanträge, Orte der Vorhaben, Personen und
+   Haushalte vor 2019 werden von Hand gepflegt. Alles liegt als lesbare
+   JSON-Datei in [`data/`](data/).
+5. **Seiten erzeugen:** `npm run generate:pages` schreibt daraus die Seiten der
+   Haushaltsjahre, Kopf und Fußzeile, den RSS-Feed und einige Zählungen.
+6. **Prüfen:** GitHub prüft jede Änderung automatisch, siehe [Tests](#tests).
+   Erst wenn alles bestanden ist, lässt sie sich in den Hauptzweig `main`
+   übernehmen.
+7. **Veröffentlichen:** Danach stellt GitHub die Website bereit. Die
+   Sitzungstermine kommen erst hier dazu: Montags und freitags wird der Kalender
+   der Stadt abgerufen. Klappt das nicht, bleibt die bisherige Seite online.
+8. **Anzeigen:** Dein Browser lädt die Seite und die JSON-Dateien und baut daraus
+   Listen, Karten und Diagramme. Auch die Suche läuft nur in deinem Browser.
+
+Von Hand geschehen Herunterladen, Start der Skripte, Nachlesen und Ergänzen;
+automatisch laufen Prüfungen, Veröffentlichung und Abruf der Termine.
+
+**Was das Projekt bewusst nicht tut:**
+
+- **Keine Schätzungen für Lücken:** Fehlt eine Angabe, steht das dabei, zum
+  Beispiel „noch nicht eingepflegt“.
+- **Kein Umschreiben:** Der Wortlaut der Stadt bleibt unverändert. Angepasst
+  werden nur Umbrüche, Worttrennungen, Listen und Vordrucke. Wo eine Tabelle
+  nicht lesbar ankommt, steht „[Tabelle im Original]“.
+- **Kein eigenes Urteil über Abstimmungen:** „Angenommen“ oder „abgelehnt“ steht
+  nur da, wenn es im Original steht.
+- **Kein automatisches Auslesen des Ratsinformationssystems:** Abgerufen wird nur
+  der öffentliche Kalender, den die Stadt als Abo anbietet.
 
 ## Projektstatus
 
@@ -145,12 +245,13 @@ neuigkeiten.xml             dasselbe als RSS-Feed, automatisch erzeugt
 barrierefreiheit.html       Informationen zur Barrierefreiheit
 assets/
 ├── images/                 Vorschaubild beim Teilen, Symbole der Bereiche und des Browser-Tabs
-├── css/                    tokens.css (Farben, Größen), seatmap.css (gemeinsam), budget.css (Haushalt)
+├── css/                    tokens.css (Farben, Größen), seatmap.css (gemeinsam), budget.css (Haushalt),
+                            ring-chart.css (Ringe), project-map.css (Karte der Vorhaben), quiz.css (Quiz)
 └── js/                     site.js (gemeinsam), overview.js (Übersicht), seatmap.js (Plan),
-                            sessions.js, meetings.js, agenda.js, archive.js, year-picker.js, ring-chart.js, topics.js
+                            sessions.js, meetings.js, agenda.js, search.js, archive.js, year-picker.js, topics.js
                             (Sitzungen),
-                            budget-*.js (Haushalt),
-                            project-map*.js, project-lists.js (Karte der Vorhaben)
+                            budget*.js (Haushalt), ring-chart.js (Ringe für Haushalt und Themen),
+                            project-*.js (Karte der Vorhaben), quiz*.js (Quiz), news.js (Neuigkeiten)
 data/
 ├── room.json               Raumgeometrie und Fraktionsbereiche
 ├── factions.json           Fraktionen
@@ -171,6 +272,7 @@ data/
 ├── project-places.json     Orte der Vorhaben, von Hand zugeordnet
 ├── project-map.json        Grundkarte aus OpenStreetMap, erzeugt
 ├── facilities.json         Einrichtungen, aus den Haushaltsplänen erzeugt
+├── quiz-timeline.json      Punkte für den Zeitstrahl im Quiz, von Hand ausgewählt
 ├── news.json               Neuigkeiten, von Hand
 └── ui-texts.json           Texte der Oberfläche
 docs/                       Konzepte und Datenmodell
@@ -229,8 +331,9 @@ in `scripts/site-layout.mjs` die Adresse (`SITE_URL`) und das Bild.
 
 Die Termine stammen aus dem öffentlichen Kalender-Abo der Stadt. GitHub Actions
 ruft es montags und freitags ab und veröffentlicht daraus `data/meetings.json`. Andere
-Veröffentlichungen übernehmen diese Datei, ohne die Stadt abzufragen. Die Datei liegt nicht im Repository, lokal fehlt der
-Terminbereich deshalb zunächst. Für eine Vorschau:
+Veröffentlichungen übernehmen diese Datei in der Regel, ohne die Stadt abzufragen.
+Die Datei liegt nicht im Repository, lokal fehlt der Terminbereich deshalb zunächst.
+Für eine Vorschau:
 
 ```bash
 npm run update:meetings
@@ -378,32 +481,61 @@ npx playwright test --project=mobile-webkit
 npx playwright test tests/e2e/touch.spec.js
 ```
 
-### Was geprüft wird
+### Wie viele Tests es gibt
 
-| Ort | Inhalt |
-|-----|--------|
-| `eslint.config.mjs`, `.stylelintrc.json`, `.htmlhintrc` | Regeln für JavaScript, CSS und HTML |
-| `scripts/validate-data.mjs` | Pflichtfelder, eindeutige IDs und Verweise in den Daten |
-| `tests/unit/` | Daten, UI-Texte, Importe, erzeugte Seiten, lokaler Server und Buildinformationen |
-| `tests/e2e/overview.spec.js` | Angaben auf der Übersicht, auch wenn Daten fehlen |
-| `tests/e2e/navigation.spec.js` | Navigation, Sprunglink, Fußzeile und Bedienung ohne JavaScript |
-| `tests/e2e/seatmap.spec.js` | Auswahl, Tastatur, Layout in mehreren Breiten, Größe der Tippflächen |
-| `tests/e2e/meetings.spec.js` | nächste Sitzung, Countdown, Zeitumstellung und fehlende Termine |
-| `tests/e2e/archive.spec.js` | Eingepflegte und fehlende Sitzungen, ältere Tagesordnungen |
-| `tests/e2e/topics.spec.js` | Themen im Stadtrat: Zahlen, Links in die Suche, Tabelle |
-| `tests/e2e/agenda.spec.js` | Tagesordnung vor, am und nach dem Sitzungstag, Beschlüsse |
-| `tests/e2e/project-map.spec.js` | Karte der Vorhaben, Liste und Bedienung per Tastatur |
-| `tests/e2e/budget.spec.js` | Haushaltsübersicht und Jahresseiten, Diagramme und Tabellen |
-| `tests/e2e/touch.spec.js` | Antippen, Scrollen zu den Details und zurück (nur Smartphone-Projekte) |
-| `tests/e2e/accessibility.spec.js` | automatische Prüfung mit [axe](https://github.com/dequelabs/axe-core) nach WCAG 2.2 A/AA |
+Gerundet, Stand 31.12.2026. Die Befehle zeigen die genaue Zahl:
+
+| Art | Anzahl | Neu ermitteln mit |
+|-----|-------:|-------------------|
+| Unit-Tests: prüfen Skripte und Daten ohne Browser | rund 300 | `npx vitest list \| wc -l` |
+| Browser-Tests: bedienen die Seiten wie ein Mensch | rund 345 | `npx playwright test --list --project=desktop-chromium` |
+| Durchläufe der Browser-Tests in drei Projekten | rund 1.030 | `npx playwright test --list` |
+
+Etwa 25 Durchläufe überspringen sich selbst, weil sie auf dem Gerät nicht
+sinnvoll sind, zum Beispiel Antippen am Desktop. Manche Tests laufen mit mehreren Werten, etwa für jede Bildschirmbreite; jeder Wert zählt
+einzeln.
+
+Dazu kommen zwei Prüfungen ohne feste Anzahl:
+
+- **Linter** (`npm run lint`) finden Fehler in HTML, JavaScript und CSS, zum
+  Beispiel einen vertippten Namen im Skript.
+- **Datenprüfung** (`npm run validate:data`) geht die Datendateien durch: Sind
+  Pflichtfelder ausgefüllt, IDs eindeutig, Verweise gültig und Summen richtig?
+
+### Wofür die Tests gut sind
+
+Unit-Tests in `tests/unit/`:
+
+| Bereich | Tests | Ein Fehler, den sie verhindern |
+|---------|------:|--------------------------------|
+| Importe und Kalender | rund 85 | Ein nichtöffentlicher Punkt aus einem Sitzungspaket landet auf der Website (`import-agenda.test.js`) |
+| Daten und Quizfragen | rund 90 | Eine Haushaltssumme passt nicht zu ihren Aufgabenbereichen, und die Datenprüfung meldet es nicht (`validate-data.test.js`) |
+| Erzeugte Seiten und Zählungen | rund 80 | Daten sind geändert, aber die Seite eines Haushaltsjahres zeigt noch die alten Zahlen (`budget-pages.test.js`) |
+| Gestaltung, Texte und Veröffentlichung | rund 45 | Eine neue Seite fehlt nach der Veröffentlichung (`deployment.test.js`) |
+
+Browser-Tests in `tests/e2e/`:
+
+| Bereich | Tests | Ein Fehler, den sie verhindern |
+|---------|------:|--------------------------------|
+| Sitzplan | rund 90 | Plätze sind auf dem Smartphone zu klein zum Antippen (`seatmap.spec.js`) |
+| Sitzungen, Suche und Themen | rund 70 | Kurz nach Mitternacht steht am Sitzungstag noch „Morgen“ (`meetings.spec.js`) |
+| Haushalt und Karte der Vorhaben | rund 95 | Ein Ring zeigt andere Beträge als die Balken daneben (`budget-rings.spec.js`) |
+| Übersicht, Navigation, Neuigkeiten und Quiz | rund 40 | Ohne JavaScript führt die Navigation nirgendwohin (`navigation.spec.js`) |
+| Barrierefreiheit, große Schrift und Sicherheit | rund 50 | Eingeschleuster Code läuft, oder die Seite lädt etwas von fremden Servern (`content-policy.spec.js`) |
+
+Für Barrierefreiheit sucht `accessibility.spec.js` mit
+[axe](https://github.com/dequelabs/axe-core) nach Verstößen gegen WCAG 2.2 A und AA.
 
 ### Grenzen
 
 - Die Smartphones sind simuliert. WebKit verhält sich ähnlich wie Safari, ist
   aber nicht identisch.
-- axe findet nur einen Teil möglicher Barrieren. Tests mit VoiceOver, TalkBack
-  und echten Geräten bleiben nötig
-  ([Issue 59](https://github.com/alexschnapper/rothenburg-stadtrat/issues/59)).
+- axe findet nur einen Teil möglicher Barrieren. Echte Screenreader wie VoiceOver
+  und TalkBack und echte Geräte lassen sich so nicht prüfen, das geht nur von Hand.
+  Den Stand nennt die Seite zur
+  [Barrierefreiheit](https://alexschnapper.github.io/rothenburg-stadtrat/barrierefreiheit.html).
+- Kein Test vergleicht jeden eingelesenen Text mit dem PDF der Stadt. Geprüft
+  werden Aufbau, Verweise und Summen. Maßgeblich bleibt das Original.
 - Es gibt keinen automatischen Bildvergleich. Layoutänderungen bitte zusätzlich
   ansehen.
 

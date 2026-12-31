@@ -35,9 +35,8 @@ test/accessibility
 
 Für die lokale Entwicklung werden benötigt:
 
-- Node.js
+- Node.js, auch für den lokalen Webserver (die Prüfungen auf GitHub laufen mit Version 22)
 - npm
-- Python 3 für den lokalen Webserver
 - ein moderner Browser
 
 ### Repository installieren
@@ -152,7 +151,7 @@ Ein Pull Request sollte:
 - die Motivation der Änderung erklären,
 - getestete Ansichten oder Szenarien nennen,
 - bei visuellen Änderungen Screenshots enthalten,
-- keine generierten Dateien enthalten,
+- keine Dateien enthalten, die unter [Generierte Dateien](#generierte-dateien) ausgeschlossen sind,
 - erfolgreiche automatisierte Checks besitzen.
 
 Für Feature- und Fix-Branches wird derzeit bevorzugt `Squash and merge` verwendet.
@@ -242,10 +241,15 @@ playwright-report/
 test-results/
 coverage/
 data/build-info.json
+data/meetings.json
 .DS_Store
 ```
 
 Diese Einträge müssen in `.gitignore` enthalten sein.
+
+Was `npm run generate:pages` erzeugt, wird dagegen eingecheckt, zum Beispiel die
+Seiten in `haushalt/` und `neuigkeiten.xml`. Unit-Tests melden, wenn etwas davon
+veraltet ist.
 
 ## Issues
 
