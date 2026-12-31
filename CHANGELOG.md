@@ -48,7 +48,7 @@ Die Versionsnummern folgen [Semantic Versioning](https://semver.org/lang/de/).
 - Sitzungen: Themen im Stadtrat zeigt je Jahr, wie viele Tagesordnungspunkte zu welchem Schlagwort gehören, mit Links zu den Punkten
 - vergangene Sitzungen lassen sich mit einem Klick nach einem oder mehreren Gremien filtern; „Alle Gremien“ setzt die Auswahl zurück
 - Karte der Vorhaben: 31 geplante Investitionen an 26 Orten mit Beträgen von 2027 bis 2030, dazu eine Liste aller Orte und der Vorhaben ohne festen Ort; die Karte liegt auf der Seite selbst und lädt nichts von fremden Servern
-- Formular „Unterlagen beitragen“ auf GitHub für fehlende Sitzungs- und Haushaltsunterlagen, mit Hinweis im Footer jeder Seite
+- Formular „Unterlagen beitragen“ auf GitHub für fehlende Sitzungs- und Haushaltsunterlagen, mit Hinweis im Footer jeder Seite; bei vergangenen Sitzungen ohne Tagesordnung führt ein Link zum ausgefüllten Formular
 
 ### Changed
 

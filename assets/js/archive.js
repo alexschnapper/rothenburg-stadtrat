@@ -7,6 +7,10 @@
 const AGENDA_ID_PATTERN = /^\d{4}-\d{2}-\d{2}(-[a-z]+)?$/;
 const isCouncilId = (id) => id.length === 10;
 
+// Formular .github/ISSUE_TEMPLATE/missing_documents.yml, wie im Footer
+const CONTRIBUTE_URL =
+  "https://github.com/alexschnapper/rothenburg-stadtrat/issues/new?template=missing_documents.yml";
+
 const meetingId = ({ date, committee }) =>
   committee === "council" ? date : `${date}-${committee}`;
 
@@ -84,6 +88,25 @@ function describeCounts({ items, resolutions } = {}) {
   return parts.join(" · ");
 }
 
+/*
+ * Füllt die Textfelder des Formulars aus. Auswahlfelder kann GitHub so nicht
+ * sicher setzen, deshalb steht das Gremium im Titel.
+ */
+function contributeUrl({ date, agendaUrl }, label) {
+  const url = new URL(CONTRIBUTE_URL);
+  const day = date.split("-").reverse().join(".");
+
+  url.searchParams.set("title", `[Unterlagen]: ${label} ${day}`);
+  url.searchParams.set("datum", day);
+
+  if (agendaUrl) {
+    url.searchParams.set("link", agendaUrl);
+  }
+
+  // GitHub soll Leerzeichen als %20 bekommen, nicht als "+".
+  return url.href.replaceAll("+", "%20");
+}
+
 function createArchiveItem(meeting, isAvailable, isShown, counts) {
   const { date, committee, title, agendaUrl } = meeting;
   const item = createElement("li", "archive-item");
@@ -128,21 +151,24 @@ function createArchiveItem(meeting, isAvailable, isShown, counts) {
     name.append(createElement("span", "archive-subject", ` ${subject}`));
   }
 
-  if (!isAvailable && agendaUrl) {
-    const original = createElement(
-      "a",
-      "",
-      uiText("archive.original", "Original ansehen")
-    );
+  if (!isAvailable) {
+    const links = [
+      [uiText("archive.original", "Original ansehen"), agendaUrl],
+      [
+        uiText("archive.contribute", "Unterlagen beitragen"),
+        contributeUrl(meeting, label)
+      ]
+    ];
 
-    original.href = agendaUrl;
-    original.target = "_blank";
-    original.rel = "noopener";
-    original.setAttribute(
-      "aria-label",
-      `${original.textContent}: ${longDate}, ${label}`
-    );
-    status.append(" · ", original);
+    for (const [text, href] of links.filter(([, target]) => target)) {
+      const link = createElement("a", "", text);
+
+      link.href = href;
+      link.target = "_blank";
+      link.rel = "noopener";
+      link.setAttribute("aria-label", `${text}: ${longDate}, ${label}`);
+      status.append(" · ", link);
+    }
   }
 
   item.append(name, status);
