@@ -161,7 +161,9 @@
     "localBuildHint": "Lokale Entwicklung",
     "newsLink": "Neuigkeiten",
     "accessibilityLink": "Barrierefreiheit",
-    "repositoryLink": "Projekt auf GitHub"
+    "repositoryLink": "Projekt auf GitHub",
+    "contributeText": "Einige Unterlagen fehlen hier noch. Mit einem GitHub-Konto kannst du helfen:",
+    "contributeLink": "Unterlagen beitragen"
   },
   "errors": {
     "dataLoadTitle": "Der Sitzplan ist gerade nicht verfügbar.",

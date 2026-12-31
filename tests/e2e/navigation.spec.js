@@ -82,6 +82,21 @@ test.describe("Navigation", () => {
     await expect(footer).toContainText("Build 42 · Stand 04.08.2026");
   });
 
+  test("bietet auf jeder Seite an, Unterlagen beizutragen", async ({ page }) => {
+    for (const path of [...PAGES, "/haushalt/2018.html"]) {
+      await page.goto(path);
+
+      const link = page
+        .getByRole("contentinfo")
+        .getByRole("link", { name: "Unterlagen beitragen" });
+      await expect(link).toBeVisible();
+      await expect(link).toHaveAttribute(
+        "href",
+        /\/issues\/new\?template=missing_documents\.yml$/
+      );
+    }
+  });
+
   test("Inhalt und Fußzeile beginnen auf jeder Seite an derselben Kante", async ({
     page
   }) => {

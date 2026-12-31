@@ -1,6 +1,7 @@
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { expect, test } from "vitest";
 import {
+  createFooter,
   createHeader,
   insertLayout,
   PAGES,
@@ -30,6 +31,20 @@ test("Unterseiten verweisen auf ihren Bereich", () => {
   expect(header).toContain('href="../haushalt.html" aria-current="true"');
   expect(header).toContain('href="../index.html">');
   expect(header.match(/aria-current/g)).toHaveLength(1);
+});
+
+test("der Hinweis zum Mithelfen öffnet eine vorhandene Issue-Vorlage", () => {
+  const [, file] = createFooter({}).match(/issues\/new\?template=([\w.]+)"/);
+  const template = read(`.github/ISSUE_TEMPLATE/${file}`);
+  const { committees, footer } = JSON.parse(read("data/ui-texts.json"));
+
+  expect(template).toContain(`name: ${footer.contributeLink}\n`);
+  expect(template).toContain("sofort öffentlich");
+
+  // Das Formular bietet jedes Gremium an, das die Website kennt.
+  for (const name of Object.values(committees)) {
+    expect(template).toContain(`        - ${name}\n`);
+  }
 });
 
 test("meldet Seiten ohne vorbereiteten Bereich", () => {

@@ -2041,6 +2041,10 @@ dl div[hidden] {
   line-height: 1.5;
 }
 
+.footer-notice p + p {
+  margin-top: var(--space-2);
+}
+
 .build-information {
   display: flex;
   flex-wrap: wrap;

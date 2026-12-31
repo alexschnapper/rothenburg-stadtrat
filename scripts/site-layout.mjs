@@ -13,6 +13,8 @@ const readRootJson = (path) =>
 const { site, footer } = readRootJson("data/ui-texts.json");
 const { version } = readRootJson("package.json");
 const REPOSITORY_URL = "https://github.com/alexschnapper/rothenburg-stadtrat";
+// Öffnet .github/ISSUE_TEMPLATE/missing_documents.yml
+const CONTRIBUTE_URL = `${REPOSITORY_URL}/issues/new?template=missing_documents.yml`;
 
 // Dienste brauchen vollständige Adressen. Bei einem Umzug hier ändern.
 export const SITE_URL = "https://alexschnapper.github.io/rothenburg-stadtrat/";
@@ -162,6 +164,10 @@ export function createFooter({ page = null, prefix = "" }) {
     <div class="footer-notice">
       <p>${site.independence}</p>
       <p>${site.disclaimer}</p>
+      <p>
+        ${footer.contributeText}
+        <a href="${CONTRIBUTE_URL}" target="_blank" rel="noopener noreferrer">${footer.contributeLink}</a>
+      </p>
       <p class="build-information">
         <span>${footer.versionLabel}</span>
         <span id="appVersion">v${version}</span>

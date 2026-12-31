@@ -258,6 +258,16 @@ Neue Issues sollten:
 - einem passenden Milestone zugeordnet werden,
 - mit passenden Labels versehen werden.
 
+### Fehlende Unterlagen beitragen
+
+Für fehlende Sitzungs- und Haushaltsunterlagen gibt es das Formular
+[„Unterlagen beitragen“](https://github.com/alexschnapper/rothenburg-stadtrat/issues/new?template=missing_documents.yml).
+Der Footer der Website führt ebenfalls dorthin.
+
+- Nur Beschlusstexte als PDF anhängen, bei allem anderen genügt der Link zum Original.
+- Anhänge sind sofort öffentlich. Vorher auf private Angaben prüfen.
+- Vor dem Einlesen wird jede Datei mit dem Original verglichen.
+
 ## Verhaltenskodex
 
 Für die Zusammenarbeit gilt der in [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md) dokumentierte Verhaltenskodex.

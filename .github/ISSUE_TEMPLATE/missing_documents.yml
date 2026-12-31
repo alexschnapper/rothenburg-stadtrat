@@ -1,0 +1,92 @@
+name: Unterlagen beitragen
+description: Eine fehlende Sitzungs- oder Haushaltsunterlage nennen oder als PDF anhängen
+title: "[Unterlagen]: "
+labels:
+  - missing-documents
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Danke, dass du hilfst, Lücken zu schließen. Gesucht sind öffentliche Unterlagen aus dem [Ratsinformationssystem der Stadt](https://ratsinfo.rothenburg.de/).
+
+        **Alles, was du hier einträgst oder anhängst, ist sofort öffentlich**, auch der Name deines GitHub-Kontos. Eine Datei lässt sich danach möglicherweise nicht mehr vollständig entfernen.
+
+        Bitte ein Formular je Sitzung oder Haushaltsjahr.
+
+  - type: dropdown
+    id: art
+    attributes:
+      label: Welche Unterlage ist es?
+      options:
+        - Beschlusstext zu einem Tagesordnungspunkt
+        - Gesamtes Sitzungspaket (Tagesordnung mit Vorlagen)
+        - Haushaltsplan, vollständig
+        - Jahresrechnung
+        - Ich bin nicht sicher
+    validations:
+      required: true
+
+  - type: input
+    id: datum
+    attributes:
+      label: Datum der Sitzung oder Haushaltsjahr
+      placeholder: 25.09.2025 oder 2019
+    validations:
+      required: true
+
+  - type: dropdown
+    id: gremium
+    attributes:
+      label: Gremium
+      description: Bei Haushaltsunterlagen kannst du das Feld auslassen.
+      options:
+        - Stadtrat
+        - Bauausschuss
+        - Finanzausschuss
+        - Kulturausschuss
+        - Hauptausschuss
+        - Ferienausschuss
+        - Rechnungsprüfungsausschuss
+        - Ich bin nicht sicher
+
+  - type: textarea
+    id: vorlagen
+    attributes:
+      label: Vorlagennummern
+      description: Nur bei Beschlusstexten. Die Nummer steht in der Tagesordnung und im Dateinamen.
+      placeholder: VL-204/2025, VL-200/2025
+
+  - type: input
+    id: link
+    attributes:
+      label: Link zum Original
+      description: Adresse der Sitzung oder des Dokuments im Ratsinformationssystem. Damit lässt sich die Datei mit dem Original vergleichen.
+      placeholder: https://ratsinfo.rothenburg.de/…
+    validations:
+      required: true
+
+  - type: upload
+    id: dateien
+    attributes:
+      label: Beschlusstexte als PDF (freiwillig)
+      description: |
+        Bitte nur Beschlusstexte anhängen, höchstens zehn. Bei Sitzungspaketen, Haushaltsplänen und Jahresrechnungen genügt der Link: Sie sind oft zu groß und können private Anschriften enthalten.
+    validations:
+      required: false
+      accept: ".pdf"
+
+  - type: textarea
+    id: hinweise
+    attributes:
+      label: Hinweise
+      description: Zum Beispiel, wenn eine Seite fehlt oder sich die Datei nicht öffnen lässt. Bitte keine privaten Angaben eintragen.
+
+  - type: checkboxes
+    id: bestaetigung
+    attributes:
+      label: Bitte bestätigen
+      options:
+        - label: Die Unterlage ist im Ratsinformationssystem öffentlich zugänglich und stammt nicht aus einer nichtöffentlichen Sitzung.
+          required: true
+        - label: Falls ich Dateien anhänge, habe ich sie durchgesehen. Sie sind unverändert und enthalten keine Anschriften oder anderen Angaben zu Privatpersonen.
+          required: true
