@@ -263,6 +263,8 @@ describe("UI-Texte", () => {
       "footer.newsLink",
       "footer.accessibilityLink",
       "footer.repositoryLink",
+      "footer.contributeText",
+      "footer.contributeLink",
 
       "errors.dataLoadTitle",
       "errors.dataLoadText",
