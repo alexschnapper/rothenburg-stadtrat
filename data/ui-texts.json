@@ -36,6 +36,7 @@
     "earlierLabel": "Davor:",
     "agendaLink": "Tagesordnung im Ratsinformationssystem",
     "updatedLabel": "Stand",
+    "staleNotice": "Seit {days} Tagen nicht aktualisiert. Bitte prüfe den Termin im Ratsinformationssystem.",
     "sourceNotice": "Maßgeblich sind die Angaben im Ratsinformationssystem."
   },
   "agenda": {
