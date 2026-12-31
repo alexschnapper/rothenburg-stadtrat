@@ -10,6 +10,13 @@ Seite lädt diese Datei vor den anderen CSS-Dateien.
   eine vorhandene passt.
 - **Schriftgrößen:** `--text-xs` bis `--text-3xl`. Sie sind in `rem` angegeben
   und folgen deshalb der Schriftgröße, die im Browser eingestellt ist.
+- **Überschriften:** Seitentitel wachsen mit der Fensterbreite. Abschnitte (`h2`)
+  haben `--text-2xl`, Zwischenüberschriften (`h3`) `--text-lg`, Titel von Karten
+  und Hinweisen `--text-xl`, Titel von Diagrammen und Einträgen `--text-base`. Der
+  Zeilenabstand ist 1,25, bei unterstrichenen Überschriften 1,4.
+- **Umbrüche bei großer Schrift:** Wo mehrere Spalten eng werden, hängt der Wechsel
+  mit `@container` an der Breite in `rem`. So greift er auch bei doppelter
+  Schriftgröße.
 - **Rundungen:** `--radius-sm` für Eingabefelder, `--radius-md` für Hinweise und
   Schaltflächen im Raster, `--radius-lg` für Karten, `--radius-xl` für große
   Flächen und `--radius-pill` für runde Knöpfe und Marken.
