@@ -9,6 +9,7 @@ Die Versionsnummern folgen [Semantic Versioning](https://semver.org/lang/de/).
 
 ### Added
 
+- Alle Seiten zeigen bei langsamem Netz nach einer halben Sekunde „Daten werden geladen …“; der Sitzplan nennt ohne JavaScript, was fehlt
 - README: zwei Diagramme und eine Liste zeigen, wie aus den Unterlagen der Stadt die Website entsteht; dazu die Zahl der Tests, wofür sie gut sind und was sie nicht abdecken
 - `npm run build:site` stellt die fertige Website auch ohne GitHub zusammen; das Deployment nutzt denselben Befehl
 - Sitzungen und Übersicht: Hinweis beim nächsten Termin, wenn die Termine seit zehn Tagen oder länger nicht aktualisiert wurden
