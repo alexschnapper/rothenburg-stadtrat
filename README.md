@@ -254,6 +254,7 @@ assets/
                             budget*.js (Haushalt), ring-chart.js (Ringe für Haushalt und Themen),
                             project-*.js (Karte der Vorhaben), quiz*.js (Quiz), news.js (Neuigkeiten)
 data/
+├── municipality.json       Name, Adressen und Gremien der Kommune
 ├── room.json               Raumgeometrie und Fraktionsbereiche
 ├── factions.json           Fraktionen
 ├── people.json             Personen
@@ -326,7 +327,7 @@ Die Bereiche zwischen den Kommentaren „Kopf“ und „Fußzeile“ nicht von H
 Dasselbe Skript erzeugt die Angaben für die Vorschau beim Teilen, zum Beispiel
 in WhatsApp, Signal oder Bluesky. Titel und Beschreibung kommen aus der Seite,
 das Bild entsteht aus `docs/share-card.html`. Wer das Projekt übernimmt, ändert
-in `scripts/site-layout.mjs` die Adresse (`SITE_URL`) und das Bild.
+in `data/municipality.json` die Adresse und in `scripts/site-layout.mjs` das Bild.
 
 ### Sitzungstermine
 
@@ -364,7 +365,7 @@ Ratsinformationssystem automatische Abrufe dieser Seiten ablehnt:
 keine Anlagen. Das PDF selbst gehört nicht ins Repository.
 
 **Ausschüsse:** Der Import erkennt das Gremium selbst und kennzeichnet die
-Sitzung. Die Gremien stehen in `scripts/committees.mjs`, ihre Anzeigenamen in
+Sitzung. Die Gremien stehen in `data/municipality.json`, ihre Anzeigenamen in
 `committees` in `data/ui-texts.json`. Bauanträge nennen oft Grundstücke, deshalb
 dort besonders auf private Angaben achten.
 

@@ -1,5 +1,6 @@
 import { joinLines } from "./import-agenda.mjs";
 import { parseAmounts } from "./import-budget.mjs";
+import { municipality } from "./municipality.mjs";
 
 /*
  * Liest das Investitionsprogramm der Stadt aus einem Haushaltsplan. Jeder
@@ -95,7 +96,7 @@ function readProjects(pages, year) {
     lines.some(({ text }) => text.includes(`Investitionsprogramm ${year}`)) &&
     lines
       .slice(0, 2)
-      .some(({ text }) => text.includes("Stadt Rothenburg ob der Tauber"));
+      .some(({ text }) => text.includes(municipality.officialName));
   let project = null;
   let isTitle = false;
   let side = null;

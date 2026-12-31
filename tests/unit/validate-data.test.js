@@ -24,6 +24,21 @@ describe("Datenprüfung", () => {
       "Punkt 1 ist mehrfach vorhanden"
     ],
     [
+      "Adressen der Kommune ohne Schrägstrich am Ende",
+      (data) => { data.municipality.siteUrl = "https://example.org/stadtrat"; },
+      "siteUrl muss mit https:// beginnen und mit / enden"
+    ],
+    [
+      "fehlendes Hauptorgan",
+      (data) => data.municipality.committees.shift(),
+      'das Gremium "council" fehlt'
+    ],
+    [
+      "Gremien ohne Stichwort",
+      (data) => { data.municipality.committees[1].prefixes = []; },
+      "Gremium ferien ist unvollständig"
+    ],
+    [
       "geänderte Titel im Zeitstrahl des Quiz",
       (data) => { data.quizTimeline[0].title += " 2011"; },
       "gibt es mit diesem Titel nicht"

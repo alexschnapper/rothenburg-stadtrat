@@ -7,10 +7,6 @@
 const AGENDA_ID_PATTERN = /^\d{4}-\d{2}-\d{2}(-[a-z]+)?$/;
 const isCouncilId = (id) => id.length === 10;
 
-// Formular .github/ISSUE_TEMPLATE/missing_documents.yml, wie im Footer
-const CONTRIBUTE_URL =
-  "https://github.com/alexschnapper/rothenburg-stadtrat/issues/new?template=missing_documents.yml";
-
 const meetingId = ({ date, committee }) =>
   committee === "council" ? date : `${date}-${committee}`;
 
@@ -90,10 +86,17 @@ function describeCounts({ items, resolutions } = {}) {
 
 /*
  * Füllt die Textfelder des Formulars aus. Auswahlfelder kann GitHub so nicht
- * sicher setzen, deshalb steht das Gremium im Titel.
+ * sicher setzen, deshalb steht das Gremium im Titel. Die Adresse kommt aus dem
+ * Link im Footer; ohne ihn gibt es auch hier keinen.
  */
 function contributeUrl({ date, agendaUrl }, label) {
-  const url = new URL(CONTRIBUTE_URL);
+  const form = document.getElementById("contributeLink")?.href;
+
+  if (!form) {
+    return null;
+  }
+
+  const url = new URL(form);
   const day = date.split("-").reverse().join(".");
 
   url.searchParams.set("title", `[Unterlagen]: ${label} ${day}`);

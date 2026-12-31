@@ -2,6 +2,7 @@ import { readdir, readFile, writeFile } from "node:fs/promises";
 import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { committeeOf, meetingId } from "./committees.mjs";
+import { municipality } from "./municipality.mjs";
 import { mergePastMeetings } from "./update-meetings.mjs";
 
 /*
@@ -9,7 +10,7 @@ import { mergePastMeetings } from "./update-meetings.mjs";
  * Ratsinformationssystems. Übernommen werden nur die öffentliche
  * Tagesordnung und der Text öffentlicher Vorlagen, keine Anlagen.
  */
-const SOURCE_PREFIX = "https://ratsinfo.rothenburg.de/";
+const SOURCE_PREFIX = municipality.councilSystemUrl;
 // Ältere Pakete schreiben "aktualisiert" statt "exportiert".
 // Auch Seltenes wie "Dringlichkeitsentscheidung", nur Anlagen nicht.
 const PROPOSAL_START =
@@ -430,7 +431,7 @@ export function parseAgenda(pages, sourceUrl, pastMeetings = []) {
   if (!committee || !date || !time) {
     throw new Error(
       "Keine Bekanntmachung eines bekannten Gremiums gefunden. " +
-      "Die Gremien stehen in scripts/committees.mjs."
+      "Die Gremien stehen in data/municipality.json."
     );
   }
 

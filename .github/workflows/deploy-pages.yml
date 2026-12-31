@@ -48,15 +48,12 @@ jobs:
       # veröffentlichten Termine übernommen.
       - name: Sitzungstermine abrufen
         env:
-          FALLBACK_URL: >-
-            ${{ github.event_name != 'schedule' &&
-            'https://alexschnapper.github.io/rothenburg-stadtrat/data/meetings.json'
-            || '' }}
+          FALLBACK: ${{ github.event_name != 'schedule' && '--use-published' || '' }}
           REUSE: ${{ github.event_name == 'push' && '--reuse' || '' }}
         run: >-
           node scripts/update-meetings.mjs
           --output "_site/data/meetings.json"
-          --fallback-url "${FALLBACK_URL}"
+          ${FALLBACK}
           ${REUSE}
 
       - name: GitHub Pages einrichten

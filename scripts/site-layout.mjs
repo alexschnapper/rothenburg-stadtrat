@@ -1,6 +1,7 @@
 import { readFileSync } from "node:fs";
 import { readFile, writeFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
+import { municipality } from "./municipality.mjs";
 
 /*
  * Sicherheitsregel, Vorschau beim Teilen, Kopf mit Navigation und Fußzeile für
@@ -12,12 +13,11 @@ const readRootJson = (path) =>
   JSON.parse(readFileSync(new URL(path, root), "utf8"));
 const { site, footer } = readRootJson("data/ui-texts.json");
 const { version } = readRootJson("package.json");
-const REPOSITORY_URL = "https://github.com/alexschnapper/rothenburg-stadtrat";
 // Öffnet .github/ISSUE_TEMPLATE/missing_documents.yml
-const CONTRIBUTE_URL = `${REPOSITORY_URL}/issues/new?template=missing_documents.yml`;
+const CONTRIBUTE_URL = `${municipality.repositoryUrl}/issues/new?template=missing_documents.yml`;
 
-// Dienste brauchen vollständige Adressen. Bei einem Umzug hier ändern.
-export const SITE_URL = "https://alexschnapper.github.io/rothenburg-stadtrat/";
+// Dienste brauchen vollständige Adressen.
+export const SITE_URL = municipality.siteUrl;
 
 /*
  * Vorschaubild beim Teilen, Vorlage in docs/share-card.html. Dienste behalten
@@ -25,7 +25,7 @@ export const SITE_URL = "https://alexschnapper.github.io/rothenburg-stadtrat/";
  */
 export const SHARE_IMAGE = "assets/images/share-card-1.png";
 const SHARE_IMAGE_TEXT =
-  "Stadtrat Rothenburg ob der Tauber: Sitzplan, Sitzungen, Haushalt. " +
+  `Stadtrat ${municipality.name}: Sitzplan, Sitzungen, Haushalt. ` +
   "Freiwilliges Projekt, kein offizielles Angebot der Stadt.";
 
 const SECTIONS = [
@@ -87,7 +87,7 @@ export function createShareTags({ title, description, path }) {
   const properties = [
     ["og:type", "website"],
     ["og:locale", "de_DE"],
-    ["og:site_name", "Stadtrat Rothenburg ob der Tauber"],
+    ["og:site_name", `Stadtrat ${municipality.name}`],
     ["og:title", title],
     ["og:description", description],
     ["og:url", SITE_URL + (path === "index.html" ? "" : path)],
@@ -166,7 +166,7 @@ export function createFooter({ page = null, prefix = "" }) {
       <p>${site.disclaimer}</p>
       <p>
         ${footer.contributeText}
-        <a href="${CONTRIBUTE_URL}" target="_blank" rel="noopener noreferrer">${footer.contributeLink}</a>
+        <a id="contributeLink" href="${CONTRIBUTE_URL}" target="_blank" rel="noopener noreferrer">${footer.contributeLink}</a>
       </p>
       <p class="build-information">
         <span>${footer.versionLabel}</span>
@@ -191,7 +191,7 @@ export function createFooter({ page = null, prefix = "" }) {
     <div class="footer-links">
       <a href="${prefix}neuigkeiten.html"${current("neuigkeiten.html")}>${footer.newsLink}</a>
       <a href="${prefix}barrierefreiheit.html"${current("barrierefreiheit.html")}>${footer.accessibilityLink}</a>
-      <a href="${REPOSITORY_URL}" target="_blank" rel="noopener noreferrer">${footer.repositoryLink}</a>
+      <a href="${municipality.repositoryUrl}" target="_blank" rel="noopener noreferrer">${footer.repositoryLink}</a>
     </div>
   </footer>`;
 }

@@ -1,0 +1,20 @@
+{
+  "name": "Rothenburg ob der Tauber",
+  "officialName": "Stadt Rothenburg ob der Tauber",
+  "siteUrl": "https://alexschnapper.github.io/rothenburg-stadtrat/",
+  "repositoryUrl": "https://github.com/alexschnapper/rothenburg-stadtrat",
+  "councilSystemUrl": "https://ratsinfo.rothenburg.de/",
+  "calendarUrl": "https://ratsinfo.rothenburg.de/termine/ics/SD.NET_RIM.ics",
+  "budgetDocumentUrls": {
+    "2027": "https://ratsinfo.rothenburg.de/sdnetrim/UGhVM0hpd2NXNFdFcExjZarB1sNAtwJYAnZh7juZPaxo8hUJ0xhQyFCYgiP081ee/Haushaltsentwurf_2027.pdf"
+  },
+  "committees": [
+    { "id": "council", "words": ["Stadtrat", "Stadtrates"], "prefixes": [] },
+    { "id": "ferien", "words": [], "prefixes": ["Ferienausschuss"] },
+    { "id": "haupt", "words": [], "prefixes": ["Hauptausschuss"] },
+    { "id": "bau", "words": [], "prefixes": ["Bau"] },
+    { "id": "finanz", "words": [], "prefixes": ["Finanz"] },
+    { "id": "kultur", "words": [], "prefixes": ["Kultur"] },
+    { "id": "pruefung", "words": [], "prefixes": ["Rechnungsprüfungsausschuss"] }
+  ]
+}

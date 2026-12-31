@@ -2,14 +2,13 @@ import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { committeeOf, meetingId } from "./committees.mjs";
+import { municipality } from "./municipality.mjs";
 
 /*
  * Erzeugt data/meetings.json aus dem öffentlichen Sitzungskalender der
  * Stadt. Der Browser kann ihn mangels CORS-Freigabe nicht selbst laden.
  */
-const CALENDAR_URL =
-  "https://ratsinfo.rothenburg.de/termine/ics/SD.NET_RIM.ics";
-const AGENDA_PREFIX = "https://ratsinfo.rothenburg.de/";
+const PUBLISHED_URL = `${municipality.siteUrl}data/meetings.json`;
 const TIMEOUT_MS = 30_000;
 const FALLBACK_DURATION_MS = 4 * 60 * 60 * 1000;
 
@@ -49,10 +48,6 @@ function parseEvent(block) {
   return properties;
 }
 
-function meetingType(title) {
-  return /^Stadtrat(?![\p{L}\p{N}])/u.test(title) ? "council" : "other";
-}
-
 function toMeeting(event) {
   const start = parseUtcDate(event.DTSTART ?? "");
   const title = (event.SUMMARY ?? "")
@@ -74,12 +69,12 @@ function toMeeting(event) {
 
   return {
     id: event.UID,
-    type: meetingType(title),
+    type: committeeOf(title) === "council" ? "council" : "other",
     title,
     start: start.toISOString(),
     end: end.toISOString(),
     location: event.LOCATION ?? "",
-    agendaUrl: url.startsWith(AGENDA_PREFIX) ? url : null
+    agendaUrl: url.startsWith(municipality.councilSystemUrl) ? url : null
   };
 }
 
@@ -182,7 +177,7 @@ export async function loadMeetings({ fallbackUrl = null, reuse = false } = {}) {
   }
 
   try {
-    const response = await fetchOk(CALENDAR_URL);
+    const response = await fetchOk(municipality.calendarUrl);
 
     return createMeetings(await response.text());
   } catch (error) {
@@ -233,7 +228,7 @@ async function updateMeetingsFile(args = process.argv.slice(2)) {
   );
 
   const data = await loadMeetings({
-    fallbackUrl: optionValue(args, "--fallback-url"),
+    fallbackUrl: args.includes("--use-published") ? PUBLISHED_URL : null,
     reuse: args.includes("--reuse")
   });
 

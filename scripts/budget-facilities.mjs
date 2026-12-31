@@ -1,4 +1,5 @@
 import { parseAmounts } from "./import-budget.mjs";
+import { municipality } from "./municipality.mjs";
 
 /*
  * Einnahmen und Ausgaben städtischer Einrichtungen aus der Zusammenfassung
@@ -43,7 +44,7 @@ function readSections(pages, header) {
 
     if (
       !contains(/Verwaltungshaushalt nach Unterabschnitten/) ||
-      !contains(/Stadt Rothenburg ob der Tauber/) ||
+      !lines.some(({ text }) => text.includes(municipality.officialName)) ||
       !contains(header)
     ) {
       continue;
