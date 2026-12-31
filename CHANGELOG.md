@@ -109,6 +109,10 @@ Die Versionsnummern folgen [Semantic Versioning](https://semver.org/lang/de/).
 - eingescannte Anlagen ohne Kopfzeile landen nicht mehr im Text; Punkt 5.1 vom 19.12.2013 sowie zwei Punkte vom 26.01.2012 und 25.04.2013 sind bereinigt
 - leere Vordrucke erscheinen als kurzer Hinweis statt als lange Punktreihen
 
+### Security
+
+- Die HTML-Prüfung ruft HTMLHint direkt auf; so lässt sich dessen Abhängigkeit `glob` auf die abgesicherte Version 15 anheben. Die Website selbst war nicht betroffen
+
 ## [0.6.0] - 2026-12-29
 
 ### Added
