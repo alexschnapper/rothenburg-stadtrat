@@ -96,6 +96,17 @@ test.describe("Seite Stadtrat", () => {
     await expect(page.locator(".committee-card")).toHaveCount(5);
   });
 
+  test("nennt den Stand und einen Weg, Fehler zu melden", async ({ page }) => {
+    await page.goto("/stadtrat.html");
+
+    const section = page.getByRole("region", { name: "Stand und Korrekturen" });
+
+    await expect(section).toContainText("Beschluss vom 12.05.2026, Punkt 10");
+    await expect(
+      section.getByRole("link", { name: "Fehler auf GitHub melden" })
+    ).toHaveAttribute("href", /\/issues\/new\/choose$/);
+  });
+
   test("führt zum Sitzplan", async ({ page }) => {
     await page.goto("/stadtrat.html");
     await page.locator(".council-room").getByRole("link", { name: "Sitzplan" }).click();

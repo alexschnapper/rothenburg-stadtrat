@@ -25,6 +25,13 @@
     "lead": "Wann der Stadtrat das nächste Mal tagt und worüber er berät.",
     "meetingsEmpty": "Zurzeit sind keine Termine verfügbar. Alle Sitzungen stehen im Ratsinformationssystem der Stadt.",
     "agendaEmpty": "Zurzeit ist hier keine Tagesordnung verfügbar.",
+    "incomplete": "Einige Daten konnten nicht geladen werden. Hier fehlen deshalb Angaben: {parts}. Versuche es später noch einmal.",
+    "incompleteMotions": "Anträge der Fraktionen",
+    "incompleteResolutions": "Beschlüsse",
+    "incompleteSearch": "Suche",
+    "incompleteTags": "Schlagwörter",
+    "incompleteBudget": "Links zum Haushalt",
+    "incompleteCounts": "Zahl der Punkte",
     "sourceLink": "Alle Sitzungen im Ratsinformationssystem"
   },
   "meetings": {
@@ -133,7 +140,6 @@
     "factionLabel": "Fraktion",
     "areaLabel": "Bereich",
     "factionAreaText": "Fraktionsbereich im Sitzungssaal",
-    "committeesLabel": "Ausschüsse",
     "backToSelection": "Zurück zur Auswahl",
     "motionsLink": "Anträge dieser Fraktion",
     "profileLink": "Zum Ratsinformationssystem"

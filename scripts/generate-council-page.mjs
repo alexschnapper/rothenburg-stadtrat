@@ -1,6 +1,7 @@
 import { readFileSync } from "node:fs";
 import { readFile, writeFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
+import { municipality } from "./municipality.mjs";
 
 /*
  * Inhalt der Seite "Stadtrat": Übersicht, Fraktionen mit Mitgliedern und
@@ -348,6 +349,25 @@ ${factionList}
       <ul class="committee-grid" role="list">
 ${committees.map(createCommittee).join("\n")}
       </ul>
+    </section>
+
+    <section class="council-room" aria-labelledby="roomTitle">
+      <h2 id="roomTitle">Im Sitzungssaal</h2>
+      <p>
+        Wo die Fraktionen, die Stadtspitze und die Gäste sitzen, zeigt der
+        <a href="sitzplan.html">Sitzplan</a>.
+      </p>
+    </section>
+
+    <section aria-labelledby="stand">
+      <h2 id="stand">Stand und Korrekturen</h2>
+      <p>
+        Mitglieder, Fraktionen und Ausschüsse sind mit dem
+        ${sourceLink(item)} abgeglichen.
+        Ist jemand nachgerückt oder stimmt etwas nicht? Mit einem GitHub-Konto
+        kannst du den
+        <a href="${municipality.repositoryUrl}/issues/new/choose" target="_blank" rel="noopener noreferrer">Fehler auf GitHub melden</a>.
+      </p>
     </section>`;
 }
 

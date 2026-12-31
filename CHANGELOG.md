@@ -9,6 +9,8 @@ Die Versionsnummern folgen [Semantic Versioning](https://semver.org/lang/de/).
 
 ### Added
 
+- Sitzungen: Laden einzelne Daten nicht, nennt ein Hinweis die Bereiche, in denen Angaben fehlen; bisher verschwanden Suche, Themen oder vergangene Sitzungen ohne Erklärung
+- Stadtrat: Stand der Angaben und ein Link, um Fehler zu melden
 - Seite „Stadtrat“: Stadtspitze, Fraktionen mit allen Mitgliedern und Ausschüsse mit Besetzung, Vertretungen, nächster Sitzung und Beschluss, dazu die Sitzverteilung als Fächer; sie ersetzt den Sitzplan in der Navigation, der weiter unter `sitzplan.html` erreichbar ist
 - Alle Seiten zeigen bei langsamem Netz nach einer halben Sekunde „Daten werden geladen …“; der Sitzplan nennt ohne JavaScript, was fehlt
 - README: zwei Diagramme und eine Liste zeigen, wie aus den Unterlagen der Stadt die Website entsteht; dazu die Zahl der Tests, wofür sie gut sind und was sie nicht abdecken
@@ -62,6 +64,7 @@ Die Versionsnummern folgen [Semantic Versioning](https://semver.org/lang/de/).
 
 ### Changed
 
+- Datenmodell: das leere Feld `committees` in `council-members.json` und die nie sichtbare Zeile im Sitzplan entfernt, die Ausschüsse stehen in `committee-members.json`
 - Sitzplan: `seatmap.js` ist in Plan, Details, Bedienung und Start aufgeteilt, die doppelten Funktionen für den zentralen Bildschirm sind zusammengelegt; ohne sichtbare Änderung
 - Übersicht: Die Karte „Stadtrat“ zeigt die Sitzverteilung als Fächer, auch ohne JavaScript, und beschreibt die neue Seite
 - Code-Review: wiederholte Abläufe für die minütliche Aktualisierung, das Scrollen und das Entfernen privater Angaben beim Import zusammengelegt, zwei ungenutzte Texte entfernt; ohne sichtbare Änderung

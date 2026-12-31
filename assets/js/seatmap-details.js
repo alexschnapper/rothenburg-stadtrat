@@ -116,32 +116,6 @@ function setMotionsLink(factionId) {
   link.hidden = !factionId;
 }
 
-function setCommittees(committees) {
-  const committeesRow =
-    document.getElementById(
-      "detailCommitteesRow"
-    );
-
-  const committeesValue =
-    document.getElementById(
-      "detailCommittees"
-    );
-
-  if (
-    Array.isArray(committees) &&
-    committees.length > 0
-  ) {
-    committeesValue.textContent =
-      committees.join(", ");
-
-    committeesRow.hidden = false;
-    return;
-  }
-
-  committeesValue.textContent = "";
-  committeesRow.hidden = true;
-}
-
 function setMembers(members) {
   const section =
     document.getElementById("detailMembers");
@@ -186,7 +160,6 @@ function showDetailsPanel({
   seat,
   categoryLabel,
   categoryValue,
-  committees = [],
   members = [],
   motionsOf = "",
   profileUrl = ""
@@ -237,7 +210,6 @@ function showDetailsPanel({
     "detailFaction"
   ).textContent = categoryValue;
 
-  setCommittees(committees);
   setMembers(members);
   setMotionsLink(motionsOf);
   setDetailLink(profileUrl);

@@ -35,7 +35,6 @@ const schemas = {
     factionId: isStringOrNull,
     office: isString,
     roles: isStringList,
-    committees: isStringList,
     sortOrder: isPositiveInteger
   },
   officials: {

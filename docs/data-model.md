@@ -62,7 +62,6 @@ classDiagram
         +String|null factionId
         +String office
         +String[] roles
-        +String[] committees
         +Number sortOrder
     }
 
@@ -201,7 +200,6 @@ benötigen einen Platz in `officials.json`, damit sie im Plan erscheinen.
   "roles": [
     "Stadtratsmitglied"
   ],
-  "committees": [],
   "sortOrder": 1
 }
 ```
