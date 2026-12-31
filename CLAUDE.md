@@ -25,6 +25,8 @@ npx playwright test -g "Fraktionsbereiche" --project=desktop-chromium
 npx playwright install chromium webkit   # once, if the browsers are missing
 ```
 
+On GitHub, `tests.yml` splits the browser tests into one job per project (WebKit in two shards); the job `tests` collects all results and is the only required check, so keep its name, `always()`, and its result check. Actions are pinned to a commit. `workflows.test.js` checks this.
+
 Playwright projects are `desktop-chromium`, `mobile-chromium` (Pixel 7), and `mobile-webkit` (iPhone 15); every e2e test runs in all three unless it skips itself. `touch.spec.js` uses real taps and skips desktop; `accessibility.spec.js` runs axe. Accessible names must contain the visible text.
 
 ESLint knows the top-level names of the other classic scripts in `assets/js/`, so an undefined name is a real mistake. It forbids `innerHTML`, `outerHTML`, and `insertAdjacentHTML` there: use `textContent` and `append`.

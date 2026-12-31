@@ -61,6 +61,7 @@ Die Versionsnummern folgen [Semantic Versioning](https://semver.org/lang/de/).
 ### Changed
 
 - Name, Adressen und Gremien der Kommune stehen gemeinsam in `data/municipality.json` statt verteilt in den Skripten; `validate:data` prüft die Datei
+- Prüfungen auf GitHub: Browser-Tests laufen in vier Jobs gleichzeitig, überholte Läufe eines Pull Requests werden abgebrochen, Actions sind auf einen Commit festgelegt und ein vergessenes `test.only` lässt die Prüfung scheitern
 - Haushalt: „Was die Stadt je Einwohner kostet“ heißt jetzt „Was die Stadt pro Person einsetzt“ und ist einfacher erklärt; 2021 gilt die Einwohnerzahl vom 31.12. statt vom 30.06.
 - Haushalt: Balken oder Ring jetzt auch beim Einsatz pro Person, bei den Einrichtungen und bei den geplanten Investitionen 2027; passt kein Ring, steht der Grund dabei, und ein Test prüft das für alle Jahresseiten
 - Übersicht: Suche über die ganze Breite, immer drei Karten nebeneinander oder untereinander, Zahlen auf gleicher Höhe, weniger Rand auf dem Smartphone

@@ -1,0 +1,13 @@
+# Die Actions sind auf einen Commit festgelegt. Dependabot meldet neue
+# Versionen gesammelt einmal im Monat. Sicherheitsupdates für npm sind in den
+# Einstellungen des Repositorys eingeschaltet.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
+    groups:
+      actions:
+        patterns:
+          - "*"
