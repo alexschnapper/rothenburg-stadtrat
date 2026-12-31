@@ -5,6 +5,10 @@
 const MEETING_TIME_ZONE = "Europe/Berlin";
 const MEETING_REFRESH_MS = 60 * 1000;
 
+// Der Kalender wird montags und freitags abgerufen. Nach zehn Tagen sind
+// mindestens zwei Abrufe ausgefallen.
+const MEETING_STALE_DAYS = 10;
+
 function formatMeetingDate(date, options) {
   return new Intl.DateTimeFormat("de-DE", {
     ...options,
@@ -54,6 +58,18 @@ function meetingCountdown(start, now) {
     "{days}",
     String(days)
   );
+}
+
+// Hinweis bei altem Stand, sonst leer
+function staleMeetingsText(updatedAt, now) {
+  const days = meetingDayNumber(now) - meetingDayNumber(new Date(updatedAt));
+
+  return days < MEETING_STALE_DAYS
+    ? ""
+    : uiText(
+        "meetings.staleNotice",
+        "Seit {days} Tagen nicht aktualisiert. Bitte prüfe den Termin im Ratsinformationssystem."
+      ).replace("{days}", String(days));
 }
 
 /*
@@ -142,6 +158,7 @@ function renderMeetings({ updatedAt, meetings }, now = new Date()) {
   }
 
   setMeetingText("earlierMeeting", earlierText);
+  setMeetingText("meetingsStale", staleMeetingsText(updatedAt, now));
 
   const updated = formatMeetingDate(new Date(updatedAt), {
     day: "2-digit",

@@ -38,7 +38,7 @@ function showSeatmapOverview([factions, councilMembers]) {
   );
 }
 
-function showMeetingOverview({ meetings }, now = new Date()) {
+function showMeetingOverview({ updatedAt, meetings }, now = new Date()) {
   const { main } = selectMeetings(meetings, now);
 
   if (!main) {
@@ -47,6 +47,7 @@ function showMeetingOverview({ meetings }, now = new Date()) {
   }
 
   const start = new Date(main.start);
+  const stale = staleMeetingsText(updatedAt, now);
   const date = formatMeetingDate(start, {
     weekday: "long",
     day: "numeric",
@@ -60,7 +61,8 @@ function showMeetingOverview({ meetings }, now = new Date()) {
     overviewNote(
       `${main.type === "council" ? "bis zur nächsten Stadtratssitzung" : main.title}: ` +
       `${date}, ${formatMeetingTime(start)}\u00a0Uhr`
-    )
+    ),
+    ...(stale ? [createElement("p", "meetings-stale", stale)] : [])
   );
 }
 

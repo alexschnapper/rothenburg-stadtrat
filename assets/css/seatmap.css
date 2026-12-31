@@ -203,6 +203,15 @@ h3 {
   border-top: 1px solid var(--line);
 }
 
+/* Termine wurden länger nicht abgerufen */
+.next-meeting .meetings-stale,
+.overview-data .meetings-stale {
+  margin: var(--space-3) 0 var(--space-2);
+  padding-left: var(--space-3);
+  font-weight: 750;
+  border-left: 4px solid var(--wood);
+}
+
 .next-meeting-updated {
   margin-top: var(--space-2);
   font-size: var(--text-sm);

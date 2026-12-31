@@ -153,6 +153,7 @@ describe("UI-Texte", () => {
       "meetings.earlierLabel",
       "meetings.agendaLink",
       "meetings.updatedLabel",
+      "meetings.staleNotice",
       "meetings.sourceNotice",
 
       "agenda.pastTitle",
