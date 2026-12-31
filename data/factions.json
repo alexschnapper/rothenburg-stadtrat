@@ -5,10 +5,7 @@
     "shortName": "CSU",
     "color": "#202326",
     "textColor": "#ffffff",
-    "informationUrl": "https://ratsinfo.rothenburg.de/fraktionen",
-    "partyIds": [
-      "csu"
-    ]
+    "informationUrl": "https://ratsinfo.rothenburg.de/fraktionen"
   },
   {
     "id": "spd",

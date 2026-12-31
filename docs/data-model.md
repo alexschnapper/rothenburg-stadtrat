@@ -141,7 +141,6 @@ Alphabet. `npm run validate:data` prüft das.
 - Name und Kurzname
 - Hintergrund- und Textfarbe
 - Link zum Ratsinformationssystem (`informationUrl`)
-- optional zugehörige Parteien (`partyIds`)
 
 Die Mitgliederzahl wird aus `council-members.json` abgeleitet.
 
