@@ -248,7 +248,7 @@ assets/
 ├── images/                 Vorschaubild beim Teilen, Symbole der Bereiche und des Browser-Tabs
 ├── css/                    tokens.css (Farben, Größen), seatmap.css (gemeinsam), budget.css (Haushalt),
                             ring-chart.css (Ringe), project-map.css (Karte der Vorhaben), quiz.css (Quiz)
-└── js/                     site.js (gemeinsam), overview.js (Übersicht), seatmap.js (Plan),
+└── js/                     site.js (gemeinsam), overview.js (Übersicht), seatmap*.js (Plan),
                             sessions.js, meetings.js, agenda.js, search.js, archive.js, year-picker.js, topics.js
                             (Sitzungen),
                             budget*.js (Haushalt), ring-chart.js (Ringe für Haushalt und Themen),
