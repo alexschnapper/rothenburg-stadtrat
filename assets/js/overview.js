@@ -135,16 +135,6 @@ loadOverview(
 setupOverviewSearch();
 loadOverview(["data/meeting-counts.json"], showSearchOverview);
 loadOverview(["data/budget.json"], ([budget]) => showBudgetOverview(budget));
-loadOverview(["data/meetings.json"], ([calendar]) => {
-  const update = () => showMeetingOverview(calendar);
-
-  update();
-  setInterval(update, MEETING_REFRESH_MS);
-
-  // Zeitgeber ruhen in Hintergrund-Tabs und gesperrten Smartphones.
-  document.addEventListener("visibilitychange", () => {
-    if (!document.hidden) {
-      update();
-    }
-  });
-});
+loadOverview(["data/meetings.json"], ([calendar]) =>
+  keepUpdated(() => showMeetingOverview(calendar))
+);

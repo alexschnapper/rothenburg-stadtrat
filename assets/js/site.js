@@ -92,6 +92,10 @@ const loadJson = (path) => withLoadingNotice(() => readJson(path));
 const loadOptionalJson = (path) =>
   withLoadingNotice(() => readOptionalJson(path));
 
+// Ohne Bewegung, wenn das im System so eingestellt ist.
+const scrollBehavior = () =>
+  matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth";
+
 async function readJson(path) {
   const response = await fetchData(path);
 

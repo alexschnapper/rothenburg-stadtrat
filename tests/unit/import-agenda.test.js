@@ -3,6 +3,8 @@ import {
   joinLines,
   joinSuperscripts,
   parseAgenda,
+  possibleAddresses,
+  removalsFrom,
   toParagraphs,
   replaceTables
 } from "../../scripts/import-agenda.mjs";
@@ -463,4 +465,30 @@ test.each([
   ["in", "der", false, "in der"]
 ])("verbindet %s und %s", (first, second, isBroken, expected) => {
   expect(joinLines(first, second, isBroken)).toBe(expected);
+});
+
+describe("Private Angaben", () => {
+  test("liest mehrere Angaben zum Entfernen mit ihrem Ersatztext", () => {
+    expect(
+      removalsFrom([
+        "a.pdf",
+        "--remove-name", "Erika Muster",
+        "--remove-address", "Musterweg 1",
+        "--remove-address", "Musterweg 2"
+      ])
+    ).toEqual([
+      ["Musterweg 1", "[Anschrift im Original]"],
+      ["Musterweg 2", "[Anschrift im Original]"],
+      ["Erika Muster", "[Name im Original]"]
+    ]);
+    expect(removalsFrom(["a.pdf"])).toEqual([]);
+  });
+
+  test("findet mögliche Anschriften", () => {
+    expect(
+      possibleAddresses('"Antrag, Musterweg 1, 12345 Musterstadt"')
+    ).toEqual(["Antrag, Musterweg 1, 12345 Musterstadt"]);
+    expect(possibleAddresses('"Kosten von 12345 Euro"')).toHaveLength(1);
+    expect(possibleAddresses('"Kosten von 12.345 €"')).toEqual([]);
+  });
 });

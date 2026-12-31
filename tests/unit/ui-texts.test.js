@@ -270,9 +270,7 @@ describe("UI-Texte", () => {
       "footer.contributeLink",
 
       "errors.dataLoadTitle",
-      "errors.dataLoadText",
-      "errors.missingOfficialsLayer",
-      "errors.missingSeatsLayer"
+      "errors.dataLoadText"
     ];
 
     const invalidPaths = requiredTextPaths.filter(

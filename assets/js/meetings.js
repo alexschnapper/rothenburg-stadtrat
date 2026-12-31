@@ -176,16 +176,8 @@ function renderMeetings({ updatedAt, meetings }, now = new Date()) {
   );
 }
 
-function setupMeetings(data) {
-  if (
-    !Array.isArray(data?.meetings) ||
-    Number.isNaN(Date.parse(data.updatedAt))
-  ) {
-    return;
-  }
-
-  const update = () => renderMeetings(data);
-
+// Führt "update" sofort und danach jede Minute aus.
+function keepUpdated(update) {
   update();
   setInterval(update, MEETING_REFRESH_MS);
 
@@ -195,4 +187,15 @@ function setupMeetings(data) {
       update();
     }
   });
+}
+
+function setupMeetings(data) {
+  if (
+    !Array.isArray(data?.meetings) ||
+    Number.isNaN(Date.parse(data.updatedAt))
+  ) {
+    return;
+  }
+
+  keepUpdated(() => renderMeetings(data));
 }

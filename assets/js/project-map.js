@@ -323,11 +323,7 @@ function mapStart() {
 }
 
 function scrollToMap() {
-  mapStart().scrollIntoView({
-    behavior: matchMedia("(prefers-reduced-motion: reduce)").matches
-      ? "auto"
-      : "smooth"
-  });
+  mapStart().scrollIntoView({ behavior: scrollBehavior() });
 }
 
 // Bewegt die Seite nur, wenn Karte oder Angaben nicht gut zu sehen sind.
