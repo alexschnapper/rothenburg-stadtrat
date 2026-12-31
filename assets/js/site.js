@@ -40,7 +40,59 @@ function createSvgElement(name, attributes = {}, ...children) {
   return element;
 }
 
-async function loadJson(path) {
+/*
+ * Hinweis beim Laden, am unteren Rand und damit ohne Verschieben der Seite. Er
+ * erscheint erst nach einer halben Sekunde, damit er bei schnellem Netz nicht
+ * aufblitzt. Der Text steht hier, weil ui-texts.json selbst noch lädt.
+ */
+const LOADING_DELAY_MS = 500;
+// Folgt gleich der nächste Abruf, bleibt der Hinweis stehen.
+const LOADING_END_MS = 100;
+const loadingNotice = createElement("p", "loading-notice");
+let pendingLoads = 0;
+let loadingTimer = null;
+
+// Der leere Bereich ist von Anfang an da, sonst lesen ihn Screenreader nicht vor.
+loadingNotice.setAttribute("role", "status");
+document.querySelector("main").append(loadingNotice);
+
+function updateLoadingNotice() {
+  const text = pendingLoads > 0 ? "Daten werden geladen …" : "";
+
+  clearTimeout(loadingTimer);
+
+  if (loadingNotice.textContent !== text) {
+    loadingTimer = setTimeout(
+      () => { loadingNotice.textContent = text; },
+      text ? LOADING_DELAY_MS : LOADING_END_MS
+    );
+  }
+}
+
+async function withLoadingNotice(load) {
+  pendingLoads += 1;
+
+  // Weitere Abrufe verlängern die Wartezeit bis zum Hinweis nicht.
+  if (pendingLoads === 1) {
+    updateLoadingNotice();
+  }
+
+  try {
+    return await load();
+  } finally {
+    pendingLoads -= 1;
+
+    if (pendingLoads === 0) {
+      updateLoadingNotice();
+    }
+  }
+}
+
+const loadJson = (path) => withLoadingNotice(() => readJson(path));
+const loadOptionalJson = (path) =>
+  withLoadingNotice(() => readOptionalJson(path));
+
+async function readJson(path) {
   const response = await fetchData(path);
 
   if (!response.ok) {
@@ -50,8 +102,11 @@ async function loadJson(path) {
   return response.json();
 }
 
-// Liefert null, wenn die Datei fehlt oder nicht lesbar ist.
-async function loadOptionalJson(path) {
+/*
+ * Liefert null, wenn die Datei fehlt oder nicht lesbar ist. Ohne Hinweis beim
+ * Laden, für Abrufe mit eigenem Hinweis und Nebensächliches.
+ */
+async function readOptionalJson(path) {
   try {
     const response = await fetchData(path);
 
@@ -103,7 +158,7 @@ function applyUiTexts(texts) {
 }
 
 async function showBuildInformation() {
-  const buildInfo = await loadOptionalJson("data/build-info.json");
+  const buildInfo = await readOptionalJson("data/build-info.json");
   const version = document.getElementById("appVersion").textContent;
 
   if (
