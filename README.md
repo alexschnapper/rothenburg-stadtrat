@@ -462,8 +462,9 @@ npm run test:report     # letzten Bericht der Browser-Tests öffnen
 ```
 
 GitHub Actions führt alle Prüfungen bei jedem Pull Request und bei jedem Push
-auf `main` aus. Den Bericht der Browser-Tests gibt es dort als Artefakt
-`playwright-report`.
+auf `main` aus. Die Browser-Tests laufen dort in vier Jobs gleichzeitig. Der Job
+`tests` fasst alle Ergebnisse zusammen und wird nur grün, wenn alles bestanden
+ist. Die Berichte der Browser-Tests gibt es als Artefakte `playwright-report-…`.
 
 ### Geräte
 
