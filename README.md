@@ -483,17 +483,16 @@ npx playwright test tests/e2e/touch.spec.js
 
 ### Wie viele Tests es gibt
 
-Stand 31.12.2026:
+Gerundet, Stand 31.12.2026. Die Befehle zeigen die genaue Zahl:
 
 | Art | Anzahl | Neu ermitteln mit |
 |-----|-------:|-------------------|
-| Unit-Tests: prüfen Skripte und Daten ohne Browser | 300 | `npx vitest list \| wc -l` |
-| Browser-Tests: bedienen die Seiten wie ein Mensch | 328 | `npx playwright test --list --project=desktop-chromium` |
-| Durchläufe der Browser-Tests in drei Projekten | 984 | `npx playwright test --list` |
+| Unit-Tests: prüfen Skripte und Daten ohne Browser | rund 300 | `npx vitest list \| wc -l` |
+| Browser-Tests: bedienen die Seiten wie ein Mensch | rund 345 | `npx playwright test --list --project=desktop-chromium` |
+| Durchläufe der Browser-Tests in drei Projekten | rund 1.030 | `npx playwright test --list` |
 
-Von den 984 Durchläufen überspringen sich 24 selbst, weil sie auf dem Gerät nicht
-sinnvoll sind, zum Beispiel Antippen am Desktop. 960 laufen also wirklich. Manche
-Tests laufen mit mehreren Werten, etwa für jede Bildschirmbreite; jeder Wert zählt
+Etwa 25 Durchläufe überspringen sich selbst, weil sie auf dem Gerät nicht
+sinnvoll sind, zum Beispiel Antippen am Desktop. Manche Tests laufen mit mehreren Werten, etwa für jede Bildschirmbreite; jeder Wert zählt
 einzeln.
 
 Dazu kommen zwei Prüfungen ohne feste Anzahl:
@@ -509,20 +508,20 @@ Unit-Tests in `tests/unit/`:
 
 | Bereich | Tests | Ein Fehler, den sie verhindern |
 |---------|------:|--------------------------------|
-| Importe und Kalender | 87 | Ein nichtöffentlicher Punkt aus einem Sitzungspaket landet auf der Website (`import-agenda.test.js`) |
-| Daten und Quizfragen | 91 | Eine Haushaltssumme passt nicht zu ihren Aufgabenbereichen, und die Datenprüfung meldet es nicht (`validate-data.test.js`) |
-| Erzeugte Seiten und Zählungen | 78 | Daten sind geändert, aber die Seite eines Haushaltsjahres zeigt noch die alten Zahlen (`budget-pages.test.js`) |
-| Gestaltung, Texte und Veröffentlichung | 44 | Eine neue Seite fehlt nach der Veröffentlichung (`deployment.test.js`) |
+| Importe und Kalender | rund 85 | Ein nichtöffentlicher Punkt aus einem Sitzungspaket landet auf der Website (`import-agenda.test.js`) |
+| Daten und Quizfragen | rund 90 | Eine Haushaltssumme passt nicht zu ihren Aufgabenbereichen, und die Datenprüfung meldet es nicht (`validate-data.test.js`) |
+| Erzeugte Seiten und Zählungen | rund 80 | Daten sind geändert, aber die Seite eines Haushaltsjahres zeigt noch die alten Zahlen (`budget-pages.test.js`) |
+| Gestaltung, Texte und Veröffentlichung | rund 45 | Eine neue Seite fehlt nach der Veröffentlichung (`deployment.test.js`) |
 
 Browser-Tests in `tests/e2e/`:
 
 | Bereich | Tests | Ein Fehler, den sie verhindern |
 |---------|------:|--------------------------------|
-| Sitzplan | 90 | Plätze sind auf dem Smartphone zu klein zum Antippen (`seatmap.spec.js`) |
-| Sitzungen, Suche und Themen | 71 | Kurz nach Mitternacht steht am Sitzungstag noch „Morgen“ (`meetings.spec.js`) |
-| Haushalt und Karte der Vorhaben | 94 | Ein Ring zeigt andere Beträge als die Balken daneben (`budget-rings.spec.js`) |
-| Übersicht, Navigation, Neuigkeiten und Quiz | 40 | Ohne JavaScript führt die Navigation nirgendwohin (`navigation.spec.js`) |
-| Barrierefreiheit und Sicherheit | 33 | Eingeschleuster Code läuft, oder die Seite lädt etwas von fremden Servern (`content-policy.spec.js`) |
+| Sitzplan | rund 90 | Plätze sind auf dem Smartphone zu klein zum Antippen (`seatmap.spec.js`) |
+| Sitzungen, Suche und Themen | rund 70 | Kurz nach Mitternacht steht am Sitzungstag noch „Morgen“ (`meetings.spec.js`) |
+| Haushalt und Karte der Vorhaben | rund 95 | Ein Ring zeigt andere Beträge als die Balken daneben (`budget-rings.spec.js`) |
+| Übersicht, Navigation, Neuigkeiten und Quiz | rund 40 | Ohne JavaScript führt die Navigation nirgendwohin (`navigation.spec.js`) |
+| Barrierefreiheit, große Schrift und Sicherheit | rund 50 | Eingeschleuster Code läuft, oder die Seite lädt etwas von fremden Servern (`content-policy.spec.js`) |
 
 Für Barrierefreiheit sucht `accessibility.spec.js` mit
 [axe](https://github.com/dequelabs/axe-core) nach Verstößen gegen WCAG 2.2 A und AA.
