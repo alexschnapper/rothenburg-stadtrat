@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-31",
+    "area": "budget",
+    "title": "Ergebnis 2018 und Schulden bis 2019",
+    "text": "Für den Haushalt 2018 liegt jetzt das Ergebnis vor. Auch Schulden und Rücklage für 2018 und 2019 sind eingepflegt, damit ist diese Reihe seit 2011 vollständig.",
+    "href": "haushalt.html#debtTitle"
+  },
+  {
+    "date": "2026-12-31",
+    "area": "sessions",
+    "title": "Fünf Stadtratssitzungen von September bis Dezember 2019",
+    "text": "Die Tagesordnungen sind eingepflegt, zu einem Teil der Punkte auch die Beschlüsse. Es geht zum Beispiel um den Philosophenweg, zwei Solarparks und das RothenburgMuseum.",
+    "href": "sitzungen.html?sitzung=2019-11-28#agenda"
+  },
+  {
     "date": "2026-12-30",
     "area": "website",
     "title": "Quiz zu Stadtrat und Haushalt",

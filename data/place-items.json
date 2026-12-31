@@ -1,7 +1,7 @@
 {
   "himmelweiher": {
     "search": "Himmelweiher",
-    "matches": 10,
+    "matches": 11,
     "items": [
       {
         "meeting": "2025-02-27",
@@ -77,7 +77,7 @@
   },
   "mittelschule": {
     "search": "Mittelschule",
-    "matches": 30,
+    "matches": 33,
     "items": [
       {
         "meeting": "2026-07-13-finanz",
@@ -120,7 +120,7 @@
   },
   "grundschule": {
     "search": "Grundschule",
-    "matches": 124,
+    "matches": 127,
     "items": [
       {
         "meeting": "2026-10-19-bau",
@@ -158,8 +158,24 @@
   },
   "gewerbegebiet-nord": {
     "search": "Gewerbegebiet Nord",
-    "matches": 15,
+    "matches": 18,
     "items": [
+      {
+        "meeting": "2019-10-24",
+        "date": "2019-10-24",
+        "committee": "Stadtrat",
+        "number": "4",
+        "title": "Bebauungsplan Nr. XXXI \"Gewerbegebiet Nord\"; 1. Abwägung der eingegangen Stellungnahmen der Träger öffentlicher Belange, Behörden und der Öffentlichkeit im Rahmen der frühzeitigen Beteiligung 2. Billigungs- und Auslegungsbeschluss zur öffentlichen Auslegung und zur Beteiligung der Träger öffentlicher Belange, Behörden und Nachbargemeinden",
+        "isLinked": false
+      },
+      {
+        "meeting": "2019-09-26",
+        "date": "2019-09-26",
+        "committee": "Stadtrat",
+        "number": "9.5",
+        "title": "Gewerbegebiet Nord, Rothenburg ob der Tauber – Kanalbauarbeiten",
+        "isLinked": false
+      },
       {
         "meeting": "2019-05-23",
         "date": "2019-05-23",
@@ -174,22 +190,6 @@
         "committee": "Stadtrat",
         "number": "3",
         "title": "Bauleitplanung der Stadt Rothenburg ob der Tauber; Aufstellungsbeschluss für den Bebauungsplan Nr. XXXI - Gewerbegebiet Nord",
-        "isLinked": false
-      },
-      {
-        "meeting": "2018-09-20-bau",
-        "date": "2018-09-20",
-        "committee": "Bauausschuss",
-        "number": "3.1",
-        "title": "Bauleitplanung der Stadt Rothenburg ob der Tauber; Aufstellungsbeschluss für den Bebauungsplan Nr. XXXI – Gewerbegebiet Nord",
-        "isLinked": false
-      },
-      {
-        "meeting": "2011-02-24",
-        "date": "2011-02-24",
-        "committee": "Stadtrat",
-        "number": "3",
-        "title": "Gemeinde Gebsattel, Aufstellung des Bebauungsplans Gewerbegebiet Nordost, Beteiligung der Stadt am Verfahren - Bezug VL 411/2010",
         "isLinked": false
       }
     ]
@@ -286,7 +286,7 @@
   },
   "rothenburgmuseum": {
     "search": "RothenburgMuseum",
-    "matches": 13,
+    "matches": 14,
     "items": [
       {
         "meeting": "2026-07-06-kultur",

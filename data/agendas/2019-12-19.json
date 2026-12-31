@@ -1,0 +1,96 @@
+{
+  "meeting": {
+    "committee": "council",
+    "date": "2019-12-19",
+    "time": "18:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2019-12-12",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 28.11.2019.",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Bauleitplanung der Stadt Rothenburg ob der Tauber; Verlängerung der Veränderungssperre vom 09.02.2018 für den Geltungsbereich des Bebauungsplanes Nr. XXVIII \"Sondergebiet Vorm Würzburger Tor\"",
+      "reference": "VL-315/2019",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Am 09.02.2018 wurde eine Veränderungssperre für den Geltungsbereich des in Aufstellung befindlichen Bebauungsplan Nr. XXVIII „Sondergebiet Vorm Würzburger Tor“ erlassen.",
+          "Durch die geplanten/möglichen Erweiterungen des in diesem Gebiet befindlichen Hotelbetriebs, ist mit bedeutend mehr Touristen- und Besucheraufkommen zu rechnen, dass sich auf die bestehende Infrastruktur und Erschließung im Plangebiet auswirken wird. Durch die zunehmende Bebauung im Bereich „Vorm Würzburger Tor“ bzw. Mannstraße mit Beherbergungsbetrieben, gewinnt dieses Quartier immer mehr an städtebaulicher Relevanz. Steuerungsmöglichkeiten hinsichtlich der Anzahl, der Anordnung oder Gestaltung von Gebäuden, einer sinnvollen Erschließung und einer angemessenen Beteiligung der Öffentlichkeit und den betroffenen Trägern öffentlicher Belange bestehen nur durch eine Überplanung mittels eines Bebauungsplanes. Bereits die jüngste Entwicklung des betroffenen Bereichs erfordern städtebauliche Vorgaben zur Vermeidung von Missständen bzw. negativer Auswirkungen.",
+          "Da noch keine weiteren Fortschritte aufgrund eines komplexen Planungsprozesses erreicht wurden, jedoch die Fortführung einer geordneten städtebaulichen Überplanung aufgrund der o. g. Gründe von Bedeutung ist, wird empfohlen, die Geltungsdauer Veränderungssperre nach § 17 Abs. 1 Satz 3 BauGB um ein Jahr zu verlängern.",
+          "Der Satzungstext zur Verlängerung der Veränderungssperre ist samt Lageplan dem Beschlussvorschlag als Anlage beigefügt."
+        ],
+        "costs": [],
+        "decision": [
+          "Der Stadtrat beschließt die Satzung über die Verlängerung der Geltungsdauer der Veränderungssperre vom 09.02.2019 für den Geltungsbereich des in Aufstellung befindlichen Bebauungsplan Nr. XXVIII „Sondergebiet Vorm Würzburger Tor“ gemäß dem beigefügten Satzungstext zu erlassen."
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "title": "Bauleitplanung der Stadt Rothenburg ob der Tauber: Genehmigung der 9. Tektur des Flächennutzungsplanes durch die Regierung von Mittelfranken",
+      "reference": "VL-321/2019",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Die 9. Tektur des Flächennutzungsplanes die im Parallelverfahren zum Bebauungsplan Nr. XIX „Industriegebiet Ansbacher Straße“ erfolgte, wurde gem. § 6 Abs. 2 BauGB am 18.11.2019 durch die Regierung von Mittelfranken mit einer Auflage genehmigt:",
+          "„Das Planungsgebiet ist im Flächennutzungsplan mit dem Planzeichen 15.6 PlanZV „Umgrenzung von Flächen für Nutzungsbeschränkungen oder für Vorkehrungen zum Schutz gegen schädliche Umwelteinwirkungen im Sinne des Bundes-Immissionsschutzgesetzes“ zu kennzeichnen.“",
+          "Für den Bebauungsplan Nr. XIX „Industriegebiet Ansbacher Straße“ wurde eine schalltechnische Untersuchung vorgenommen. Aus dieser geht hervor, dass für das Industriegebiet aufgrund der maßgeblichen Immissionsorte (z. b. das nord-westlich gelegene Krankenhaus) und Vorbelastungen durch bestehende Gewerbegebiete Emissionskontingente von 57 dB(A)/m² Tags bzw. 47 dB(A)/m² Nachts festgelegt wurden. Dies bedeutet gegenüber einem nicht eingeschränkten Industriegebiet anzusetzenden flächenbezogenen Schallleistungspegel von 65 dB(A) eine wesentliche Einschränkung, die Vorkehrungen zum Schutz gegen schädliche Umwelteinwirkungen hinsichtlich des Schallschutzes erforderlich machen.",
+          "Die fachliche Immissionsschutzbehörde der Regierung von Mittelfranken hat daher unter der o. g. Auflage der Genehmigung des Flächennutzungsplanes zugestimmt.",
+          "Nach dem Beitrittsbeschluss des Stadtrats zu der o. g. Auflage wird der Flächennutzungsplan mit der öffentlichen Bekanntmachung seiner Genehmigung gemäß § 6 Abs. 5 BauGB wirksam."
+        ],
+        "costs": [],
+        "decision": [
+          "Der Stadtrat beschließt das Planungsgebiet des Flächennutzungsplanes (9. Tektur, Planfassung: 15.03.2018) und des Bebauungsplanes Nr. XIX „Industriegebiet Ansbacher Straße“ mit dem Planzeichen 15.6 PlanZV „Umgrenzung von Flächen für Nutzungsbeschränkungen oder für Vorkehrungen zum Schutz gegen schädliche Umwelteinwirkungen im Sinne des Bundes-Immissionsschutzgesetzes“ zu kennzeichnen."
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Zuschüsse zu den Nutzungskosten an Sportvereine für die Dreifachturnhalle des Schulverbandes Valentin-Ickelsamer-Mittelschule",
+      "reference": "VL-313/2019",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Schul- und Sportverwaltung",
+        "background": [
+          "Der TSV 2000, die Franken Knights und der Modellflugclub erhalten jährlich einen Zuschuss zu den in Rechnung gestellten Kosten für die Nutzung der Dreifachturnhalle des Schulverbandes Valentin-Ickelsamer-Mittelschule. Insgesamt stehen hierfür 9.100,00 € zur Verfügung.",
+          "Für das Haushaltsjahr 2019 werden",
+          "dem TSV 2000 Rothenburg o.d.T. 21.492,00 € (Vorjahr: 17.466,00 €) den Franken Knights Rothenburg o.d.T. 3.096,00 € (Vorjahr: 2.034,00 €) dem Modellflugclub 216,00 € (Vorjahr: 288,00 €)",
+          "für die Benutzung der Dreifachturnhalle des Schulverbandes Valentin-Ickelsamer-Mittelschule in Rechnung gestellt.",
+          "Wie in 2016 vom Stadtrat beschlossen, erfolgt die Verteilung des Höchstzuschusses von insgesamt 9.100,00 € auch in diesem Jahr prozentual. Folgende Zuschüsse errechnen sich für die Vereine:",
+          "TSV 2000 Rothenburg o.d.T. 7.860,00 €",
+          "Franken Knights Rothenburg o.d.T. 1.145,50 € Modellflugclub Rothenburg o.d.T. 94,50 €",
+          "Die Summen entsprechen ca. 36,5 % der jeweils entstandenen Hallenkosten."
+        ],
+        "costs": [
+          "Im Haushalt 2019 sind bei der Haushaltsstelle 0.5500.7093 für die Zuschüsse an Sportvereine insgesamt 44.184,00 € eingeplant. Davon sind 9.100,00 € als Höchstzuschuss für die Nutzung der Sporthalle des Schulverbandes Valentin-Ickelsamer-Mittelschule für den TSV 2000, die Franken Knights und den Modellflugclub vorgesehen."
+        ],
+        "decision": [
+          "Als Zuschuss zu den Nutzungskosten der Dreifachturnhalle des Schulverbandes Valentin-Ickelsamer-Mittelschule werden für das Jahr 2019 gewährt:",
+          "TSV 2000 Rothenburg o.d.T. 7.860,00 €",
+          "Franken Knights Rothenburg o.d.T. 1.145,50 € Modellflugclub Rothenburg o.d.T. 94,50 €"
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "6",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

@@ -1,0 +1,419 @@
+{
+  "meeting": {
+    "committee": "council",
+    "date": "2019-11-28",
+    "time": "19:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2019-11-21",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 24.10.2019.",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Bericht des Stadtmarketingvereins",
+      "reference": "MI-92/2019",
+      "proposal": {
+        "kind": "Mitteilungsvorlage",
+        "department": "OB/RD Vorzimmer OB und RD",
+        "background": [
+          "Bezugnehmend auf die Vereinbarung in der Vorlage VL-183/2017 trägt der Stadtmarketingverein seinen Tätigkeitsbericht vor."
+        ],
+        "costs": [],
+        "decision": []
+      }
+    },
+    {
+      "number": "3",
+      "title": "Erschließungsmaßnahmen für das Baugebiet „Am Himmelweiher“, Rothenburg ob der Tauber – Europaweite Ausschreibung der Architekten- und Ingenieurleistungen für die Objektplanung Verkehrsanlagen nach Teil 3, Abschnitt 4 und Ingenieurbauwerke nach Teil 3, Abschnitt 3 HOAI 2013",
+      "reference": "VL-291/2019",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Zentrale Vergabestelle",
+        "background": [
+          "Zur Umsetzung der Erschließungsmaßnahmen für das Baugebiet „Am Himmelweiher“, Rothenburg ob der Tauber ist die Vergabe von Ingenieurleistungen für die Leistungsbilder Objektplanung Verkehrsanlagen nach Teil 3, Abschnitt 4 und Ingenieurbauwerke nach Teil 3, Abschnitt 3 HOAI 2013 an geeignete Ingenieurbüros erforderlich. Auf den Beschluss des Stadtrates vom 26.07.2018 wird verwiesen. Das Büro Pfaller Ingenieure GmbH & Co.KG, Nürnberg wurde als von der Bayerischen Ingenieurekammer anerkannter VgV-Berater u. a. mit der Erstellung der Vergabeunterlagen und dem Entwurf der Eignungs- und Zuschlagskriterien beauftragt.",
+          "1. Verfahren:",
+          "Für die Vergabe von solchen öffentlichen Aufträgen ab einem maßgeblichen Schwellenwert von derzeit 221.000,- € netto ist eine europaweite Ausschreibung durchzuführen. Das Verhandlungsverfahren mit Teilnahmewettbewerb ist nach § 74 VgV in der Regel für die Vergabe von Architekten- und Ingenieurleistungen anzuwenden. Das Verhandlungsverfahren mit Teilnahmewettbewerb ist zweistufig ausgestaltet, d. h. nach vorgeschaltetem öffentlichem Teilnahmewettbewerb werden ausgewählte Unternehmen zur Angebotsabgabe aufgefordert. Nach der Aufforderung zur Angebotsabgabe wird in aller Regel anschließend über den Inhalt der abgegebenen (Erst-)Angebote verhandelt, um diese zu verbessern. Die Auswahl des erfolgreichen Bieters erfolgt dann auf der Grundlage der eingereichten endgültigen Angebote. Für die Durchführung des kompletten Vergabeverfahrens kann grob geschätzt mit ca. 4 Monaten gerechnet werden. Das Ergebnis wird dem Stadtrat voraussichtlich in der Sitzung am 26.03.2020 zu Entscheidung vorgelegt.",
+          "2. Anforderungen an die Eignung des Bieters:",
+          "Kriterium Wichtung Ausführung von Leistungen in den letzten drei abgeschlossenen Geschäftsjahren, die mit der zu vergebenden Leistung vergleichbar sind,",
+          "25 % mit Angabe des Werts und des Liefer- bzw. Erbringungszeitpunktes sowie des Empfängers",
+          "Zahl der in den letzten drei abgeschlossenen Geschäftsjahren jahres- 15 % durchschnittlich beschäftigten Arbeitskräfte, gegliedert nach Lohngruppen mit gesondert ausgewiesenem technischen Leitungspersonal",
+          "Darstellung der Bürostruktur anhand eines Organigramms, wobei auszuweisen ist, wie das Büro und die Arbeitsabläufe strukturiert sind, wie",
+          "20 % oder in welchen Abteilungen die Leistungsbereiche Planung, Ausschreibung, Bauleitung abgewickelt werden.",
+          "Eine Präsentation (max. 6 DIN A4 Seiten) von 2 besonders vergleichbaren Projekten aus den letzten 5 Jahren, anhand derer die fachliche Eig- 40 % nung für die anstehenden Leistungen besonders deutlich wird.",
+          "Die Angaben eines jeden Bewerbers zu den benannten Kriterien werden mit einer Punktezahl zwischen 1 und 3 bewertet. Dabei werden die Punkte nach folgender Systematik vergeben:",
+          "3 Punkte erhält ein Bewerber, wenn durch die Angaben im Teilnahmeantrag das jeweilige Kriterium bestmöglich erfüllt wird. Eine bestmögliche Erfüllung ist dann gegeben, wenn mindestens folgende Anforderungen erfüllt werden:",
+          "Umsatz: mind. 750.000,- € / Mitarbeiteranzahl: mind. 10 Mitarbeiter / Referenzprojekte: mind. 4 vergleichbare Referenzprojekte / 2 besonders vergleichbare Projekte Erschließungen von Baugebieten / beide vorgenannten Kriterien mit Nachweis Kosten- und Termineinhaltung, idealerweise durch Erklärung / Referenzschreiben des Auftraggebers.",
+          "2 Punkte erhält ein Bewerber, wenn durch die Angaben im Teilnahmeantrag das jeweilige Kriterium überdurchschnittlich erfüllt wird. Eine überdurchschnittliche Erfüllung ist dann gegeben, wenn mindestens folgende Anforderungen erfüllt werden:",
+          "Umsatz: mind. 500.000,- € / Mitarbeiteranzahl: mind. 8 Mitarbeiter / Referenzprojekte: mind. 4 vergleichbare Referenzprojekte /1 besonders vergleichbares Projekt Erschließung von Baugebieten / beide vorgenannten Kriterien mit Nachweis Kosten- und Termineinhaltung, idealerweise durch Erklärung / Referenzschreiben des Auftraggebers.",
+          "1 Punkt erhält ein Bewerber, wenn durch die Angaben im Teilnahmeantrag überwiegend lediglich der Mindestumsatz in Höhe von 250.000,- € erfüllt wird.",
+          "Sind bei einem Bewerber die Mindestanforderungen bereits bei einem Kriterium nicht erfüllt, wird dieser nicht zur Abgabe eines Angebotes aufgefordert.",
+          "3. Zuschlagskriterien:",
+          "Siehe Anlage"
+        ],
+        "costs": [
+          "Im lfd. Haushalt 2019 sind für Planungsleistungen 90.000,- € eingeplant, die übertragen werden müssen. Im Haushaltsentwurf 2020 sind für Planungsleistungen insgesamt 290.000,- € vorgesehen."
+        ],
+        "decision": [
+          "1. Den vorgeschlagenen Eignungs- und Zuschlagskriterien und deren Wichtung wird zugestimmt.",
+          "2. Die Verwaltung wird beauftragt, das europaweite Vergabeverfahren für die Architekten- und Ingenieurleistungen als Verhandlungsverfahren mit Teilnahmewettbewerb nach § 17 VgV durchzuführen. Die Ergebnisse und Bewertung der Verwaltung sind dem Stadtrat zu Entscheidung vorzulegen.",
+          "3. Der dargestellte Zeitplan des Vergabeverfahrens wird zur Kenntnis genommen."
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Antrag von Teilen der FRV-Fraktion vom 11.09.2018 zum Bebauungsplan XVII \"Philosophenweg“-Ost",
+      "reference": "VL-283/2019",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "OB/RD Vorzimmer OB und RD",
+        "background": [
+          "Auf den beiliegenden Antrag von Teilen der FRV-Fraktion wird Bezug genommen. Die ursprünglich für die Sitzung vom 29. November 2018 vorgesehene Beratung und Beschlussfassung über diesen Antrag wurde wegen der durchzuführenden speziellen artenschutzrechtlichen Prüfung abgesetzt.",
+          "Sowohl die Ergebnisse der speziellen artenschutzrechtlichen Prüfung, wie auch die archäologischen Untersuchungen liegen mittlerweile vor und wurden dem Stadtrat in der Sitzung vom 24.10.2019 vorgestellt. Die Bewertung dieser Untersuchungen lässt aus Sicht der Stadtverwaltung keine Hindernisse für den Vollzug des Bebauungsplanes erkennen, soweit die im Gutachten angeführten Maßnahmen zur Vermeidung und Sicherung der kontinuierlichen ökologischen Funktionalität beachtet werden. In diesem Fall werden keine Verbotstatbestände ausgelöst und der Erhaltungszustand der lokalen Population nicht verschlechtert."
+        ],
+        "costs": [],
+        "decision": [
+          "Der Antrag von Teilen der FRV-Fraktion auf Aufhebung des Bebauungsplanes XVII „Philosophenweg“-Ost wird abgelehnt. Mit der Erschließung des Baugebietes und dem Verkauf der Grundstücke wird schnellstmöglich begonnen."
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "title": "Bebauungsplan Nr. XXV \"Solarpark am Blinkbach\" und 10. Tektur des Flächennutzungsplanes 1. Abwägung der eingegangenen Stellungnahmen der Träger öffentlicher Belange, Behörden und der Öffentlichkeit 2. Billigungs- und Auslegungsbeschluss zur öffentlichen Auslegung und Beteiligung der Träger öffentlicher Belange, Behörden und Nachbargemeinden",
+      "reference": "VL-296/2019",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Auf dem Standort der stillgelegten Hausmülldeponie am Blinkbach soll zur Förderung regenerativer Energien die Errichtung einer Freiflächen‐Photovoltaikanlage realisiert werden. Dies stellt eine geeignete Form der Nachnutzung des Deponiestandortes dar.",
+          "Der Stadtrat der Stadt Rothenburg ob der Tauber hat bereits am 07.03.2013 beschlossen, den Bebauungsplan XXV „Solarpark am Blinkbach“ aufzustellen. In Zusammenarbeit mit den Stadtwerken Rothenburg o. d. T. soll nun das o. g. Projekt mittels eines vorhabenbezogenen Bebauungsplans fortgeführt werden.",
+          "Zwischenzeitlich wurde der Planentwurf überarbeitet. Der Bebauungsplan sieht die Errichtung von aufgeständerten Freiflächen-Photovoltaikmodulen mit einer Leistung von ca. 3.500 – 4500 kWp vor. Die bereits bestehenden Besucherparkplätze und die Zufahrt zum nördlich gelegenen Kletterwald sollen dabei planungsrechtlich gesichert werden.",
+          "Der räumliche Geltungsbereich umfasst die Grundstücke mit den Flurnummern 4363 (tlw.), 4364 (tlw.), 4365, 4366 (tlw.), 4367 (tlw.), 4380/2 (tlw.), 4396, 4397 sowie 4404 (tlw.), Gemarkung Rothenburg ob der Tauber. Die Gesamtfläche des Geltungsbereiches beträgt knapp 7 ha. Der exakte Zuschnitt des Geltungsbereichs ergibt sich aus den zeichnerischen Festsetzungen.",
+          "Im Zusammenhang mit dem vorhabenbezogenen Bebauungsplan wurde ein Vorhaben- und Erschließungsplan erstellt, der als Grundlage für den städtebaulichen Vertrag dienen soll.",
+          "Die vorliegenden Unterlagen müssen vom Stadtrat gebilligt und zur Auslegung für die Dauer eines Monats beschlossen werden.",
+          "Es werden folgende Unterlagen und umweltbezogene Informationen ausgelegt:",
+          "– Planentwurf des Bebauungsplanes Nr. XXV „Solarpark am Blinkbach“ (Stand: 14.11.2019)",
+          "– Begründung mit Umweltbericht zum Bebauungsplan Nr. XXV „Solarpark am Blinkbach“ (Stand: 14.11.2019)",
+          "– Planentwurf 10. Tektur des Flächennutzungsplanes (Stand: 14.11.2019)",
+          "– Begründung mit Umweltbericht zur 10. Tektur des Flächennutzungsplanes (Stand: 14.11.2019)",
+          "– speziell artenschutzrechtliche Prüfung (saP) (Stand: 16.10.2019)",
+          "– Vorhaben- und Erschließungsplan (Stand: 22.10.2019)",
+          "– Stellungnahme Wasserwirtschaftsamt Ansbach vom 07.05.2013 mit Aussagen zum Hochwasserschutz und Anforderungen der Rekultivierungsschicht in Bezug auf die Errichtung einer Photovoltaikanlage",
+          "– Stellungnahme der unteren Naturschutzbehörde vom 23.04.2013 mit Aussagen zum Ausgleichsbedarf der Deponie verbunden mit der Errichtung einer Photovoltaikanlage",
+          "– Härtfelder IT GmbH (2010): Rekultivierung der „Alten Hausmülldeponie“ an der Bossendorfer Steige",
+          "– Härtfelder IT GmbH (2018): Tekturplanung zur Rekultivierung der ehemaligen Hausmülldeponie „Am Blinkbach“ an der Bossendorfer Steige",
+          "– Härtfelder IT GmbH (2019): Lageplan zur Tekturplanung zur Rekultivierung der ehemaligen Hausmülldeponie „Am Blinkbach“ an der Bossendorfer Steige",
+          "– Formblatt „Datenschutzrechtliche Informationspflichten Bauleitplanverfahren“"
+        ],
+        "costs": [],
+        "decision": [
+          "1. Die im Rahmen der Beteiligung der Öffentlichkeit und der betroffenen Behörden und sonstigen Träger öffentlicher Belange, sowie der Nachbargemeinden eingegangenen Stellungnahmen werden im Sinne der Abwägungsvorschläge (siehe beiliegende Abwägungstabelle) gewertet und dementsprechend berücksichtigt oder unberücksichtigt gelassen.",
+          "2. Die vorliegenden Entwürfe zum Bebauungsplan Nr. XXV „Solarpark am Blinkbach“ und der 10. Tektur des Flächennutzungsplans samt Begründung und Umweltbericht (Planungsstand 14.11.2019) werden gebilligt. Die erneute Beteiligung der Öffentlichkeit nach § 4 a Abs. 3 BauGB, § 3 Abs. 2 BauGB und der Behörden und sonstigen Träger öffentlicher Belange, sowie der Nachbargemeinden nach § 4 Abs. 2, § 2 Abs. 2 BauGB sind auf dieser Grundlage durchzuführen."
+        ]
+      }
+    },
+    {
+      "number": "6",
+      "title": "Bauleitplanung der Gemeinde Neusitz; 7. Änderung des Flächennutzungsplanes und vorhabenbezogener Bebauungsplan Nr.13 Sondergebiet \"Freiflächenphotovoltaikanlage Neusitz II und III\" - frühzeitige Beteiligung nach § 4 Abs. 1 BauGB",
+      "reference": "VL-292/2019",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Die Gemeinde Neusitz plant einen vorhabenbezogenen Bebauungsplan für die Errichtung einer Freiflächenphotovoltaikanlage aufzustellen. Der Geltungsbereich des Bebauungsplans hat eine Fläche von 9,1 ha und befindet sich westlich der Autobahnabfahrt Nr. 108 der A7 gegenüber dem Betriebshof der Autobahnmeisterei Neusitz. Als Nachbargemeinde wird die Stadt Rothenburg im Bauleitverfahren beteiligt.",
+          "Die geplante Photovoltaikanlage ist mit Blick von der Staatsstraße 2250 auf Altstadt aufgrund der topographischen Lage und des bestehenden Baumbestandes nur begrenzt zu sehen (siehe beiliegendes Lichtbild).",
+          "Eine Randbegrünung mittels Heckenpflanzung ist nur im Norden des Geltungsbereichs geplant. Um eine möglichst geschlossene Randbegrünung, insbesondere in westlicher Ausrichtung, sicherzustellen wird angeregt, dass auch der westliche Grünstreifen mit einer Hecke bepflanzt wird. Ferner wird angeregt, den Luftsportverein Aero Club Rothenburg o.T. e. V. im Verfahren zu beteiligen."
+        ],
+        "costs": [],
+        "decision": [
+          "Die Stadt Rothenburg ob der Tauber erhebt keine Einwände gegen 7. Änderung des Flächennutzungsplanes und vorhabenbezogener Bebauungsplan Nr.13 Sondergebiet \"Freiflächenphotovoltaikanlage Neusitz II und III\". Es wird angeregt, dass auch der westliche Grünstreifen mit einer Hecke bepflanzt und der Luftsportverein Aero Club Rothenburg o.T. e. V. im Verfahren wird."
+        ]
+      }
+    },
+    {
+      "number": "7",
+      "title": "Rekultivierung der alten Hausmülldeponie \"Am Blinkbach\" an der Bossendorfer Steige; Preisanpassung Anlieferung von Aushubmaterial für die Rekultivierung",
+      "reference": "VL-299/2019",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Tiefbau Technik",
+        "background": [
+          "In der Stilllegungsphase hat der Betreiber alle erforderlichen Maßnahmen zur Errichtung des Oberflächenabdeckungssystems nach § 10 DepV Anhang 1 Nr. 2 durchzuführen. Die Rekultivierungsschicht sollte lt. Bescheid vom 06.12.2010, I Punkt 6, spätestens am 31.12.2014 abgeschlossen sein.",
+          "Mit Beschluss des Stadtrates vom 22.03.2018 (VL-66/2018) wurde zur schnelleren Verfüllung bereits einem Anlieferpreis von 8,00 €/m³ Verfüllmaterial für das Jahr 2018 zugestimmt. Um die restliche Deponiefläche von ca. 25.000 m² mit einer 2,00 m dicken Rekultivierungsschicht abzudecken sind ca. 50.000 m³ geeignetes Erdmaterial erforderlich. Um die Rekultivierungsmaßnahme in naher Zukunft abschließen zu können, ist weiterhin auch eine Anlieferung von außerhalb des Stadtgebietes notwendig.",
+          "Es hat sich gezeigt, dass der im letzten Jahr festgelegte Preis durchaus marktkonform war und auch ein höherer Preis erzielbar ist.",
+          "Es wird deshalb vorgeschlagen, den Preis für die Anlieferung von Aushubmaterial zur baulichen Rekultivierung der Deponie auf 10,00 €/m³ zuzüglich der gesetzlichen Umsatzsteuer festzusetzen. Bei einer Anlieferung nach Gewicht ist der Umrechnungsfaktor 1,8 im Verhältnis zum Volumen nach der Abfallwirtschaft und Luftreinhaltung des Bayerischen Landesamtes für Statistik und Datenverarbeitung anzuwenden.",
+          "Auf Grund der rechtlichen Vorgaben ist nur die Anlieferung von beprobtem Material zulässig. Dies haben die Anlieferer auf ihre Kosten zu veranlassen."
+        ],
+        "costs": [],
+        "decision": [
+          "Um für die Rekultivierung der alten Hausmülldeponie „Am Blinkbach“ an der Bossendorfer Steige genügend und geeignetes Erdmaterial zu bekommen, wird das Anlieferentgelt rückwirkend zum 01.01.2019 auf 10,00 €/m³ zuzüglich der gesetzlichen Umsatzsteuer festgelegt. Bei Anlieferung nach Gewicht ist der Umrechnungsfaktor 1,8 im Verhältnis zum Volumen nach der Erhebung der Abfallwirtschaft und Luftreinhaltung des Bayerischen Landesamtes für Statistik anzuwenden."
+        ]
+      }
+    },
+    {
+      "number": "8",
+      "title": "Kindergarten Heckenacker, Anton-Hoffmann-Straße 10, Errichtung einer Containeranlage zur Unterbringung einer Kinderkrippengruppe - Haushaltsüberschreitung",
+      "reference": "VL-309/2019",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Technik",
+        "background": [
+          "Für das Herrichten des Grundstücks und das Aufstellen der Container sowie Miete sind im Haushalt 2019 EUR 62.400,-- (HHSt. 0.4643.5000 und 0.4643.5300) eingeplant.",
+          "Mit Dringlichkeitsentscheidung vom 07.06.2019, dem Stadtrat bekanntgegeben am 27.06.2019, hat Herr Oberbürgermeister Hartl einer Haushaltsüberschreitung in Höhe von rd. EUR 62.600,-- zugestimmt.",
+          "Gegenüber der zu Grunde gelegten Kostenschätzung für die Dringlichkeitsentscheidung von insgesamt EUR 125.000,-- erhöhen sich die Kosten bei HHSt. 0.4643.5000 um ca. EUR 15.000,--.",
+          "Begründung: Beim Herrichten des Grundstücks sowie Umarbeiten und Ergänzen der bestehenden Zaunanlage entstand ein Mehraufwand."
+        ],
+        "costs": [
+          "Siehe Sachverhalt.",
+          "Deckungsvorschlag:",
+          "HHSt. 0.9000.0010, Mehreinnahmen bei Grundsteuer B: EUR 6.000,--. HHSt. 0.4643.5300, Minderausgaben bei Miete Container: EUR 9.000,--."
+        ],
+        "decision": [
+          "Die weitere Haushaltsüberschreitung bei HhSt. 0.4643.5000 in Höhe von ca. EUR 15.000,-- wird genehmigt. Der vorgeschlagenen Deckung durch Mehreinnahmen bei Grundsteuer B in Höhe von EUR 6.000,-- und Minderausgaben bei Miete Container in Höhe von EUR 9.000;-- wird zugestimmt."
+        ]
+      }
+    },
+    {
+      "number": "9",
+      "title": "Haushaltsüberschreitung bei Haushaltsstelle 0.6751.6329 (Straßenreinigung – verschiedener Betriebsaufwand)",
+      "reference": "VL-311/2019",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Siehe Anlage."
+        ],
+        "costs": [
+          "Siehe Anlage."
+        ],
+        "decision": [
+          "Die überplanmäßige Ausgabe bei der Haushaltsstelle 0.6751.6329, Straßenreinigung – verschiedener Betriebsaufwand in Höhe von 3.000 € wird genehmigt. Deckung erfolgt durch Ausgabeneinsparung bei Unterhalt Gewässer/Sanierung Vorbach, Haushaltsstelle 0.6900.5142."
+        ]
+      }
+    },
+    {
+      "number": "10",
+      "title": "Satzungsänderung Jugendbeirat (Zusammensetzung §22)",
+      "reference": "VL-294/2019",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Straßenverkehrsamt / Verkehrsüberwachung",
+        "background": [
+          "Der Jugendbeirat beantragt die bestehende Satzung zu ändern. Diese Änderung bezieht sich auf den § 22 Abs. a) und beschreibt die Zusammensetzung des Jugendbeirats:",
+          "Vorgeschlagene Änderung:",
+          "§ 22 Abs. a)",
+          "Der Jugendbeirat setzt sich zusammen aus",
+          "a) stimmberechtigten Mitgliedern:",
+          "– Vertretern von Verbänden, Vereinen und Gruppierungen",
+          "– gemeindeangehörigen Jugendlichen und jungen Erwachsenen im Alter zwischen 12 und 27 Jahren",
+          "Das freiwillige Engagement für die Jugend in Rothenburg, sollte nicht allein durch den Wohnort des Einzelnen bestimmt werden. Denn gerade für Personen, die einen Großteil ihres Lebens in Rothenburg verbringen (durch Schule, Vereine, Freunde und Freizeit), sollte es möglich sein, Teilhabe im Jugendbeirat Rothenburg zu erleben und somit mitgestalten zu können.",
+          "Diese Änderung der stimmberechtigten Mitglieder entspricht dann auch den bestehenden Formulierungen der anderen Beiräte."
+        ],
+        "costs": [
+          "keine"
+        ],
+        "decision": [
+          "Der Stadtrat beschließt die beiliegende Satzung für den Gemeinschaftsbeirat und den Familien-, Senioren-, Inklusions-, Migrations- und Jugendbeirat."
+        ]
+      }
+    },
+    {
+      "number": "11",
+      "title": "Vollzug des § 10 des Ladenschlussgesetzes (LadSchlG) Erlass der Verordnung für die Freigabe von 40 verkaufsoffenen Sonntagen",
+      "reference": "VL-298/2019",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Gewerbeamt",
+        "background": [
+          "Auf Grund der Änderung der Ladenschlussverordnung vom 02.06.2003 wurde die Zuständigkeit zum Erlass der Verordnung nach § 10 LadSchlG auf die Gemeinden übertragen. Nachfolgende Waren können an insgesamt 40 Sonn- und Feiertagen verkauft werden: Badegegenstände, Devotionalien, frische Früchte, alkoholfreie Getränke, Milch und Milcherzeugnisse i. S. d. § 4 Abs. 2 des Milch- und Fettgesetzes, Süßwaren, Tabakwaren, Blumen und Zeitungen, ferner Waren die für Rothenburg ob der Tauber kennzeichnend sind. Eine Offenhaltung ist auf diejenigen Verkaufsstellen beschränkt, in denen die genannten Waren im Verhältnis zum Gesamtumsatz in erheblichem Umfang geführt werden. Diese Waren müssen unter Berücksichtigung des Gesamtumsatzes den Charakter der Verkaufsstelle wesentlich mitbestimmen.",
+          "Gemäß dem Vorschlag von Herrn Dr. Christöphler, RTS (E-Mail vom 27.10.2016) wurden die verkaufsoffenen Tage vom 4. Advent durchgehend rückgerechnet, es soll eine durchgehende Linie von Juni bis Dezember gezogen werden.",
+          "Dem Wunsch der örtlichen Evang. und Kath. Kirchen bezüglich späterer Öffnungszeiten an einigen besonderen Feiertagen wurde entsprochen."
+        ],
+        "costs": [
+          "keine"
+        ],
+        "decision": [
+          "1. Die beiliegende Verordnung in Vollzug des § 10 des Ladenschlussgesetzes wird beschlossen."
+        ]
+      }
+    },
+    {
+      "number": "12",
+      "title": "Städtebauförderung; Jahresanmeldung 2020",
+      "reference": "VL-253/2019",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Im Rahmen des Bund-Länder-Städtebauförderungsprogramms Soziale Stadt 2020 muss bis zum 01.12.2019 gegenüber der Regierung von Mittelfranken die Jahresanmeldung für die Jahre 2020 bis 2023 fortgeschrieben werden. Die Maßnahmenliste wurde mit der zuständigen Sachbearbeiterin der Regierung am 07.11.2019 besprochen. Soweit Änderungen angezeigt sind, werden diese als Tischvorlage vorgelegt.",
+          "Es wird erwartet, dass von den förderfähigen Kosten der Bund und das Land Bayern wie bisher 60% tragen und der Eigenanteil der Stadt weiterhin 40% beträgt.",
+          "Die Verwaltung schlägt vor, die in der Anlage aufgeführten Vorhaben anzumelden, wobei Änderungen vorbehalten bleiben sollen."
+        ],
+        "costs": [
+          "Die auf die Stadt Rothenburg ob der Tauber entfallenden Kostenanteile sind in den Haushalt 2020 mit Finanzplanung bis 2023 einzuplanen."
+        ],
+        "decision": [
+          "Die Stadt Rothenburg ob der Tauber meldet zum Bund-Länder-Städtebauförderungsprogramm Soziale Stadt für die Jahre 2020 bis 2023 die in der Verwaltungsvorlage aufgeführten Vorhaben mit der darin enthaltenen Kostenverteilung an. Änderungen bleiben vorbehalten."
+        ]
+      }
+    },
+    {
+      "number": "13",
+      "title": "Fortführung der Ferienbetreuung an der Grundschule Rothenburg 2020",
+      "reference": "VL-288/2019",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "An der Toppler-Grundschule Rothenburg wurde erstmals 2016 in den Sommerferien eine Ferienbetreuung angeboten. Im Jahr darauf wurde die Betreuung auf die Oster- und Pfingstferien ausgeweitet. Seitdem sind die Anmeldezahlen stetig gestiegen.",
+          "An der Ferienbetreuung in den Osterferien nahmen heuer im Durchschnitt 23 Kinder pro Tag teil, wovon 16 Kinder die ganze Woche (4 Tage) gebucht hatten. Ähnlich viele Kinder nahmen die Ferienbetreuung in den Pfingst- und Sommerferien wahr (durchschnittlich jeweils 18 Kinder pro Tag).",
+          "Da viele Eltern frühzeitig ihre Urlaubsplanung für das Jahr 2020 vorbereiten, soll bereits jetzt eine Entscheidung herbeigeführt werden, ob die Stadt dieses Angebot auch im nächsten Jahr weiterführt. Die Festlegung der Termine soll durch die Verwaltung in Absprache mit der Schulleitung der Toppler-Grundschule und der Jugendhilfe Creglingen e.V. erfolgen, die auch 2020 wiederum mit der Durchführung der Ferienbetreuung beauftragt werden soll."
+        ],
+        "costs": [
+          "Bei einer Länge der Ferienbetreuung wie in 2019 (Osterferien 4 Tage, Pfingstferien 4 Tage und Sommerferien 20 Tage) belaufen sich die Kosten auf ca. 22 Tsd. €. Mittel sind im Haushaltsplanentwurf bei HhSt. 0.2110.7180 eingeplant. Durch den Elternbeitrag ist mit Einnahmen von rd. 7 Tsd. € zu rechnen."
+        ],
+        "decision": [
+          "Der Stadtrat stimmt einer Fortführung der Ferienbetreuung im Kalenderjahr 2020 zu.",
+          "Mit der Durchführung der Ferienbetreuung durch die Jugendhilfe Creglingen e.V. besteht Einverständnis. Die genauen Termine stimmt die Verwaltung mit der Jugendhilfe Creglingen e.V. und der Schulleitung der Toppler-Grundschule noch ab."
+        ]
+      }
+    },
+    {
+      "number": "14",
+      "title": "BayKiBiG; Fortführungsanträge der Arbeiterwohlfahrt Bezirksverband Ober- und Mittelfranken und des Kath. Pfarramts St. Johannis auf Erhöhung des Gewichtungsfaktors für die integrative Einrichtung im Kinderhort Topplerweg 15a und Kindergarten an der Erlbacher Straße ab 01.01.2020",
+      "reference": "VL-303/2019",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Mit Schreiben vom 16.10.2019 bzw. 07.11.2019 stellen die Arbeiterwohlfahrt, Bezirksverband Ober- und Mittelfranken e.V., als Träger des Kinderhortes am Topplerweg, und das Kath. Pfarramt St. Johannis, als Träger des Kindergartens St. Johannis, Erlbacher Straße, den Antrag auf Verlängerung des Bewilligungszeitraums bis 31.12.2020. Die Voraussetzungen für die Erfüllung einer integrativen Einrichtung sind in beiden Einrichtungen nach wie vorgegeben.",
+          "Nachdem die formalen Voraussetzungen für die Gewährung weiterhin vorliegen und auch weiterhin ein Bedarf an der Integration behinderter oder von Behinderung bedrohter Kinder gegeben ist, schlägt die Verwaltung vor, den erhöhten Gewichtungsfaktor bis zum 31.12.2020 zu gewähren."
+        ],
+        "costs": [
+          "Im Abrechnungszeitraum 2019/2020 werden es geschätzt 11 Kinder aus Rothenburg mit dem erhöhten Faktor sein. Voraussichtliche Kosten ca. 24.000 €."
+        ],
+        "decision": [
+          "Der Stadtrat beschließt, der Arbeiterwohlfahrt, Bezirksverband Ober- und Mittelfranken e.V., Nürnberg, sowie der Kath. Kirchengemeinde St. Johannis zur Betreuung behinderter oder von Behinderung bedrohter Kinder mit Wohnsitz in Rothenburg o.d.T. in den integrativen Einrichtungen im Kinderhort in Rothenburg o.d.T., Topplerweg 15a, bzw. im Kindergarten an der Erlbacher Straße, zur Deckung des erhöhten Personalaufwandes gem. der Empfehlung des Bayer. Sozialministeriums und der Kommunalen Spitzenverbände den Gewichtungsfaktor 4,5 + X weiterhin bis zum 31.12.2020 zu gewähren."
+        ]
+      }
+    },
+    {
+      "number": "15",
+      "title": "Gewährung von Zuschüssen an Sportvereine für den Kinder- und Jugendsport in landkreiseigenen Sportstätten im Jahr 2019",
+      "reference": "VL-275/2019",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Schul- und Sportverwaltung",
+        "background": [
+          "Für die Nutzung der Sporthallen des Landreises Ansbach verlangt dieser von den jeweiligen Vereinen eine entsprechende Nutzungsgebühr. Für den abgehaltenen Kinder- und Jugendsport in landkreiseigenen Sportstätten wurde bisher den örtlichen Vereinen von der Stadt Rothenburg o.d.T. ein Zuschuss gewährt. An Kosten sind angefallen:",
+          "Verein Gesamtkosten davon für Kinder- und Jugendsport",
+          "TSV 2000 Rothenburg e.V. 26.655,00 € 14.463,75 €",
+          "Es wird vorgeschlagen, die bisherige Regelung wieder anzuwenden und dem TSV 2000 den Kostenanteil für den Kinder- und Jugendsport als Zuschuss zu gewähren. Da von den Franken Knights derzeit keine Landkreishalle belegt ist, fällt hier kein Zuschuss an."
+        ],
+        "costs": [
+          "Im Haushalt 2019 sind bei der Haushaltsstelle 0.5500.7093 Zuschüsse an Sportvereine i. H. v. insgesamt 44.184,00 € eingeplant. Die hierin vorgesehenen Mittel für den Kinder- und Jugendsport in den Sporthallen des Landkreises Ansbach sind ausreichend."
+        ],
+        "decision": [
+          "Für den Kinder- und Jugendsport in landkreiseigenen Sportstätten werden von der Stadt Rothenburg o.d.T. im Jahr 2019 als Zuschuss gewährt:",
+          "TSV 2000 Rothenburg o.d.T. e.V. 14.463,75 €"
+        ]
+      }
+    },
+    {
+      "number": "16",
+      "title": "Änderung der Satzung über die Vermeidung, Wiederverwertung, Verwertung und das Einsammeln und Befördern von Abfällen in der Stadt Rothenburg ob der Tauber (Abfallwirtschaftssatzung – AWS)",
+      "reference": "VL-278/2019",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Tiefbau Technik",
+        "background": [
+          "Am 01.01.2019 trat das Verpackungsgesetz an die Stelle der Verpackungsverordnung. Damit werden einige Anpassungen in der Abfallwirtschaftssatzung der Stadt Rothenburg ob der Tauber notwendig.",
+          "Die beigefügte Synopse enthält die bisherige Vorschrift, die Neufassung und den Änderungsgrund.",
+          "Die Änderungen wurden teilweise von der in Sachen Verpackungsgesetz und Abstimmungsvereinbarung beauftragten Rechtsanwaltskanzlei Gruneberg, Köln angestoßen. Vom Stadtrat wurde am 26.09.2019 (VL. Nr. 205/2019) beschlossen die gleichen Verhandlungspositionen gegenüber dem Dualen System Deutschland wie der Landkreis Ansbach einzunehmen. Der Landkreis beabsichtigt seine Satzung ebenfalls entsprechend anzupassen. Eine entsprechende Empfehlung an den Kreistag wurde vom Kreisausschuss bereits beschlossen.",
+          "Regelungen, die das Verpackungsgesetz selbst trifft oder in der Abstimmungsvereinbarung zwischen der Stadt Rothenburg ob der Tauber und den Dualen Systemen vereinbart werden, müssen nicht in der Abfallwirtschaftssatzung aufgeführt werden."
+        ],
+        "costs": [
+          "Keine (Wie bereits in der Beschlussvorlage vom 26.09.2019 mitgeteilt, bleibt abzuwarten, wie die Verhandlungen mit dem Dualen System Deutschland verlaufen werden. Die finanziellen Auswirkungen und damit die Effekte für die Abfallgebühren sind derzeit noch nicht absehbar.)"
+        ],
+        "decision": [
+          "Der Stadtrat beschließt die Satzung zur Änderung der Satzung über die Vermeidung, Wiederverwertung, Verwertung und das Einsammeln und Befördern von Abfällen in der Stadt Rothenburg ob der Tauber (Abfallwirtschaftssatzung – AWS)."
+        ]
+      }
+    },
+    {
+      "number": "17",
+      "title": "Fuß- und Radweg Parkplatz P1 – Erneuerung Asphaltdeckschicht",
+      "reference": "VL-304/2019",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Tiefbau Technik",
+        "background": [
+          "Der Fuß- und Radweg zwischen dem Parkplatz P1 und der Nördlinger Straße ist nicht an die Entwässerungseinrichtung angeschlossen. Bei Starkregen bilden sich Pfützen mit Schlammablagerungen, was eine erhebliche Unfallgefahr mit sich bringt. Deshalb soll der Weg mit einer neuen Asphaltdeckschicht versehen werden. Im Zuge dieser Baumaßnahme sind auch die Rinnen für die Kabelanschlüsse der Schausteller gegen Leerrohre mit Kabelschächten auszutauschen, da diese immer unter Wasser stehen.",
+          "Um die Maßnahme in den Osterferien 2020 durchführen zu können, sollte die Ausschreibung noch in diesem Jahr erfolgen. Ferner ist bei der derzeitigen Auftragslage der Firmen eine größere Vorlaufzeit angebracht und hat evtl. auch Auswirkungen auf den Angebotspreis."
+        ],
+        "costs": [
+          "Nach Kostenschätzung beträgt der Aufwand 39.000,00 €. Die Ausgaben werden erst im Jahr 2020 kassenwirksam."
+        ],
+        "decision": [
+          "Die notwendigen Haushaltsmittel in Höhe von 39.000,00 € werden im Haushalt 2020 bereitgestellt. Die Planung und Ausschreibung kann bereits im Jahr 2019 erfolgen."
+        ]
+      }
+    },
+    {
+      "number": "18",
+      "title": "Bevollmächtigung des Vertreters der Stadt zur Beschlussfassung in der Gesellschafterversammlung der Stadtwerke Rothenburg ob der Tauber GmbH: Entlastung des Aufsichtsrates",
+      "reference": "VL-224/2019 2. Ergänzung",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "OB/RD Vorzimmer OB und RD",
+        "background": [
+          "Es wird inhaltlich Bezug genommen auf die Vorlage VL-185/2019.",
+          "Durch die Wirtschaftsprüfungsgesellschaft wurde am 10.05.2019 der uneingeschränkte Bestätigungsvermerk erteilt.",
+          "In den Sitzungen des Stadtrates am 26.09.2019 und 24.10.2019 wurde der Tagesordnungspunkt abgesetzt, da das Gremium zu diesem Punkt nicht beschlussfähig war."
+        ],
+        "costs": [],
+        "decision": [
+          "Der Vertreter der Stadt wird beauftragt und bevollmächtigt, in einer einzuberufenden Gesellschafterversammlung der Stadtwerke Rothenburg ob der Tauber GmbH nachfolgenden Beschluss zu fassen:",
+          "Dem Aufsichtsrat wird für das Geschäftsjahr 2018 die Entlastung erteilt."
+        ]
+      }
+    },
+    {
+      "number": "19",
+      "title": "Rückführung der Winter-Schließzeiten des RothenburgMuseums",
+      "reference": "VL-239/2019 1. Ergänzung",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "RothenburgMuseum",
+        "background": [
+          "Die probeweise Schließung des RothenburgMuseums vom 6.1.-31.3.2019 hat sich aus Sicht der Museumsleitung nicht bewährt. Das geschlossene Museum strahlte ein über den Schließungszeitraum hinaus negatives Image aus, so dass sich der Eindruck „geschlossen“ durch Mundpropaganda und z.T. falsche Darstellungen im Internet (Google) auch in die ersten Öffnungsmonate April-Juni 2019 hinzog. Der daraus resultierende Besucherrückgang im zweiten Quartal (150 Besucher im Vgl. zum Vorjahreszeitraum) ist nur deswegen so gering ausgefallen, weil dank der Sonderausstellung „Martin Monnickendam“ ein weitaus höherer Verlust einigermaßen kompensiert werden konnte.",
+          "Da am 07.03.2020 die Sonderausstellung „Pittoresk“ eröffnet werden soll und dies bereits seit zwei Jahren in diversen Medien kommuniziert wird, würde eine Schließung im ersten Quartal 2020 einen weiteren starken Imageverlust des RothenburgMuseums nach sich ziehen."
+        ],
+        "costs": [
+          "Dank Öffnung im 1. Quartal werden Mehreinnahmen von ca. 8.000 EUR erwartet. Diesen sind gegenzurechnen Personalkosten in Höhe von ca. 11.000 € (Kassen- und Aufsichtskräfte), also ein wesentlich geringerer Aufwand als vom RPA prognostiziert (ca. 19.000 €). An Energiekosten konnten geschätzt 4.500 EUR eingespart werden (Prognose RPA: 8.100 EUR), allerdings werden genauere Daten erst im Januar 2020 von der Kämmerei erhoben. Die Einsparungen belaufen sich demzufolge auf ca. 7.500 €. Diesem Einsparpotenzial ist nicht allein die Negativwerbung für das RothenburgMuseum entgegen zu stellen, sondern auch ein Kommunikationsproblem für die Themenjahre."
+        ],
+        "decision": [
+          "Der Stadtrat beschließt, die in 2019 erfolgte probeweise Schließung des RothenburgMuseums wieder aufzuheben."
+        ]
+      }
+    },
+    {
+      "number": "20",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "21",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

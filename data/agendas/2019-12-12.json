@@ -1,0 +1,120 @@
+{
+  "meeting": {
+    "committee": "council",
+    "date": "2019-12-12",
+    "time": "19:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2019-12-05",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Haushaltsberatung Teil 1",
+      "reference": "BV-8/2019",
+      "proposal": {
+        "kind": "Beratungsvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Der Ordner mit den Haushaltsplanentwürfen 2020 der Stadt und der von der Stadt verwalteten Stiftungen wurden den Stadträtinnen und Stadträten in der 46. KW sowohl in Papierform wie auch digital im SD-Net zur Verfügung gestellt.",
+          "Es erfolgt heute die 1. Beratung:",
+          "1. Mündlicher Bericht",
+          "2. Beratungsfolge Haushaltsplanentwurf:",
+          "a) 1. Fortschreibung zum Haushaltsentwurf der Stadt vom 31.10.2019",
+          "b) Verwaltungshaushalt der Stadt (graue Seiten S. 78 bis 320)",
+          "c) Bauhaushalt der Stadt (nur Verwaltungshaushalt rosa Seiten von S. 49 bis S. 74)."
+        ],
+        "costs": [],
+        "decision": []
+      }
+    },
+    {
+      "number": "2",
+      "title": "Antrag des Kulturforums Rothenburg o.d.T. e. V. auf Teilerlass der noch nicht erstatteten Personalkosten und des städtischen Personal- und Sachaufwandes für das Topplertheater in der Spielsaison 2019",
+      "reference": "VL-316/2019",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Personalamt",
+        "background": [
+          "In der Sitzung des Kultur- und Tourismusausschusses am 10.10.2019 hat die Theaterleitung über den erfreulichen Verlauf der Spielsaison 2019 des Topplertheaters berichtet.",
+          "Die Stadt hat hierfür Personal- und Sachkosten sowie vorfinanzierte Personalausgaben (v. a. Gehälter an Schauspieler/innen) von insgesamt 88.708,50 € verauslagt. Vom Kulturforum Rothenburg o.d.T. e. V. wurden bereits 50.000,- € erstattet.",
+          "Im Rahmen der Haushaltsberatungen zum Haushalt 2019 hat der Stadtrat der Einplanung eines Zuschusses für das Topplertheater in Höhe von 28.000 € zugestimmt.",
+          "Das Kulturforum Rothenburg o.d.T. e. V. hat nun beantragt, den im städtischen Haushalt eingeplanten Defizitausgleich von 28.000 € mit den verauslagten o. g. Kosten zu verrechnen. Das Kulturforum Rothenburg o.d.T. e. V. bittet zudem die dann noch ausstehenden 10.708,50 € erst im Laufe des Jahres 2020 begleichen zu dürfen.",
+          "Im Hinblick auf die hohe kulturelle Bedeutung des Topplertheaters und der damit verbunden positiven Auswirkungen für die Stadt, wird vorgeschlagen dem Antrag zu entsprechen und dem Kulturforum e. V. damit eine unvorbelastete neue Spielsaison zu ermöglichen."
+        ],
+        "costs": [
+          "Haushaltsmittel stehen unter HHst. 0.3310.7090 i. H. v. 28.000 € zur Verfügung."
+        ],
+        "decision": [
+          "Die für das Topplertheater in der Spielsaison 2019 erbrachten städt. Personal- und Sachkosten und die noch nicht erstatteten (von der Stadt vorfinanzierten) Personalkosten werden dem Kulturforum Rothenburg o.d.T. e. V. i. H. v. 28.000,- € erlassen. Der verbleibende Restbetrag von 10.708,50 € ist dem Kulturforum Rothenburg o.d.T. e. V. im Jahr 2020 in Rechnung zu stellen."
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "title": "Zuschuss an die Wholehearted-Events GbR für die Veranstaltung Klangtal-Open-Air 2019",
+      "reference": "VL-319/2019",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Am 06.07.2019 fand unter den Linden und in der MZH die Veranstaltung Klangtal-Open-Air statt. Die Veranstaltung war laut den Veranstaltern gut besucht aber es fielen auch hohe Kosten wegen der notwendigen Lärmmessung und Umweltverträglichkeitsabschätzung (Kosten ca. 3.200 €) an. Insgesamt konnten die erzielten Einnahmen die Ausgaben nicht decken und es gab ein Defizit von rd. 3.800 €",
+          "Nachdem die Veranstaltung zwischenzeitlich ein vor allem für junge Leute fester Termin im Veranstaltungskalender ist, schlägt die Verwaltung vor, einen Zuschuss zu dem Defizit von 2.000 € zu gewähren."
+        ],
+        "costs": [
+          "Haushaltsmittel stehen bei der HhSt. 0.3000.7090 (Zuschüsse f. allg. kulturelle Veranstaltungen) noch zur Verfügung."
+        ],
+        "decision": [
+          "Für die Veranstaltung Klangtal-Open-Air 2019 wird der Wholehearted-Events GbR, Rothenburg, ein Zuschuss von 2.000 € gewährt."
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Bevollmächtigung des Vertreters der Stadt zur Beschlussfassung in der Gesellschafterversammlung der Stadtwerke Rothenburg ob der Tauber GmbH: Entlastung des Aufsichtsrates",
+      "reference": "VL-224/2019 3. Ergänzung",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "OB/RD Vorzimmer OB und RD",
+        "background": [
+          "Es wird inhaltlich Bezug genommen auf die Vorlage VL-185/2019.",
+          "Durch die Wirtschaftsprüfungsgesellschaft wurde am 10.05.2019 der uneingeschränkte Bestätigungsvermerk erteilt.",
+          "In den Sitzungen des Stadtrates am 26.09.2019, 24.10.2019 und 28.11.2019 wurde der Tagesordnungspunkt abgesetzt, da das Gremium zu diesem Punkt nicht beschlussfähig war."
+        ],
+        "costs": [],
+        "decision": [
+          "Der Vertreter der Stadt wird beauftragt und bevollmächtigt, in einer einzuberufenden Gesellschafterversammlung der Stadtwerke Rothenburg ob der Tauber GmbH nachfolgenden Beschluss zu fassen:",
+          "Dem Aufsichtsrat wird für das Geschäftsjahr 2018 die Entlastung erteilt."
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "title": "Beteiligungsbericht der Stadt Rothenburg ob der Tauber für 2019",
+      "reference": "MI-95/2019",
+      "proposal": {
+        "kind": "Mitteilungsvorlage",
+        "department": "OB/RD Vorzimmer OB und RD",
+        "background": [
+          "Gem. Art. 94 Abs. 3 GO hat die Stadt jährlich einen Bericht über die Beteiligungen an Unternehmen in einer Rechtsform des Privatrechts zu erstellen, an denen sie mit mindestens 5 v.H. der Gesellschaftsanteile beteiligt ist.",
+          "Erfasst von der Verpflichtung einen Beteiligungsrecht zu erstellen sind dabei unmittelbare und mittelbare Beteiligungen im vorgenannten Umfang.",
+          "Auf den beiliegenden Beteiligungsbericht wird verwiesen."
+        ],
+        "costs": [],
+        "decision": []
+      }
+    },
+    {
+      "number": "6",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "7",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

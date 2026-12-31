@@ -51,6 +51,13 @@ const YEAR_NOTES = {
             In der Jahresrechnung passt die Plansumme (42.937.739&nbsp;€) nicht
             zu ihren Teilen (zusammen 42.393.739&nbsp;€). Hier stehen die Teile.
           </li>`,
+  2018: `          <li>
+            Bei der Rücklage passen die Unterlagen der Stadt nicht ganz
+            zusammen: Die Jahresrechnung 2017 endet mit 592.142&nbsp;€, die von
+            2018 beginnt mit 544.142&nbsp;€. Für Ende 2018 nennt der
+            Nachtragshaushalt 2020 477.303&nbsp;€. Hier steht der Wert aus der
+            Jahresrechnung.
+          </li>`,
   2027: `          <li>
             Erschließungsbeiträge sind bei den Investitionen nicht mitgezählt.
             Die Stadt zahlt sie für eigene Grundstücke an sich selbst, und der

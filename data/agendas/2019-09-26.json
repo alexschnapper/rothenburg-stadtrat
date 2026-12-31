@@ -1,0 +1,305 @@
+{
+  "meeting": {
+    "committee": "council",
+    "date": "2019-09-26",
+    "time": "19:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2019-09-20",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 25.07.2019.",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 29.08.2019.",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "3",
+      "title": "Verkehrsführungs- und Sicherheitskonzept",
+      "reference": "MI-59/2019",
+      "proposal": {
+        "kind": "Mitteilungsvorlage",
+        "department": "Einwohnermeldeamt",
+        "background": [
+          "Anlässlich der Diskussion über die Absicherung von Veranstaltungen wurde vom Stadtrat beschlossen, ein „Verkehrsführungs- und Sicherheitskonzept“ für die Altstadt erstellen zu lassen (vgl. BV 7/2017). Der Auftrag wurde an das Verkehrsplanungsbüro „LK Argus“ vergeben, vgl. VL 242/2018.",
+          "Als Grundlage dafür hat die Fa. LK Argus Verkehrszählungen an neuralgischen Punkten durchgeführt und mittlerweile ein Konzept mit verschiedenen Vorschlägen erstellt. Die Ergebnisse werden durch Herrn Kosarev und Herrn Keinath in der Sitzung vorgestellt."
+        ],
+        "costs": [],
+        "decision": []
+      }
+    },
+    {
+      "number": "4",
+      "title": "Kommunalwahlen am 15.03.2020 und evtl. Stichwahlen am 29.03.2020",
+      "reference": "VL-153/2019",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Einwohnermeldeamt",
+        "background": [
+          "Bei den Kommunalwahlen 2020 finden am 15.03.2020 die Wahl des Oberbürgermeisters und die Wahl zum Stadtrat statt. Zur ordnungsgemäßen Durchführung dieser Wahlen ist die Bestellung eines Wahlleiters und seines Stellvertreters erforderlich. Hierzu können der Oberbürgermeister, einer der weiteren Bürgermeister, einer der weiteren Stellvertreter, ein sonstiges Stadtratsmitglied, eine Person aus dem Kreis der Bediensteten der Stadt Rothenburg ob der Tauber oder eine Person aus dem Kreis der in der Stadt Rothenburg ob der Tauber Wahlberechtigten durch den Stadtrat berufen werden. Nicht berufen werden kann, wer bei der Wahl zum Oberbürgermeister oder zum Stadtrat mit seinem Einverständnis als sich bewerbende Person aufgestellt worden ist, für diese Wahlen eine Aufstellungsversammlung geleitet hat oder bei diesen Wahlen Beauftragter für den Wahlvorschlag oder dessen Stellvertretung ist (vgl. Art. 5 Gemeinde- und Landkreiswahlgesetz – GLKrWG - ). Mitglieder eines Wahl- und Briefwahlvorstandes dürfen ebenfalls nicht zum Wahlleiter oder dessen Stellvertreters bestellt werden (vgl. Art. 4 GLKrWG)."
+        ],
+        "costs": [
+          "ohne"
+        ],
+        "decision": [
+          "Für die Oberbürgermeisterwahl und die Stadtratswahl am 15.03.2020 und eine evtl. erforderliche Stichwahl am 29.03.2020 wird Herr Oberbürgermeister Walter Hartl zum Wahlleiter und Herr Verwaltungsfachwirt Roland Pfaffelhuber zum stellvertretenden Wahlleiter berufen."
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "title": "Erarbeitung eines Innenentwicklungskonzeptes für Bettenfeld und Detwang",
+      "reference": "VL-194/2019",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "OB/RD Vorzimmer OB und RD",
+        "background": [
+          "Von der ILE-Region Rothenburg ob der Tauber war am 21. Mai 2019 zu einer interkommunalen Gemeinderatssitzung im Gasthof Linden eingeladen worden. Schwerpunkt war die Information über die Erarbeitung von Innenentwicklungskonzepten und die damit verbundenen Fördermöglichkeiten. Es wurde vereinbart, dass die Kommunen bis Ende September mitteilen, in welchem Teilorten ein Bedarf für Maßnahmen der Innenentwicklung gesehen wird. Zentrale Zielsetzungen der Förderinitiative \"Innen statt Außen“ sind ein Leerstandsmanagement, Flächenentsiegelung, die Förderung von Modernisierungs- und Instandsetzungsmaßnahmen und das Flächensparen. Die in Bund-Länder-Programmen vorgesehene Grundförderung von 60 % kann bei diesem Programm, mit dem die Verpflichtung einhergeht, vorrangig Innenentwicklung zu betreiben, um 20 %, d.h. auf 80 % aufgestockt werden. In besonders struktur- und finanzschwachen Gemeinden ist eine weitere Anhebung um zusätzlich 10 % möglich.",
+          "Im Hinblick auf bereits durchgeführte oder laufende Dorferneuerungsmaßnahmen gibt es keine Sperrfrist, allerdings sind nur einfache und keine umfassenden Dorferneuerungsmaßnahmen möglich. Voraussetzung ist das Vorliegen eines städtebaulichen Entwicklungskonzeptes und das Vorliegen eines gemeindlichen Selbstbindungsbeschlusses zur Innenentwicklung. Die Erarbeitung eines solchen Konzeptes wird ebenfalls gefördert.",
+          "Infrage kommen Gemeinde- bzw. Ortsteile, die wie Bettenfeld und Detwang über kein Neubaugebiet verfügen."
+        ],
+        "costs": [
+          "Für die Erarbeitung des Konzeptes nach Abzug der Förderung einen geschätzten Anteil in Höhe von 2.000,- €."
+        ],
+        "decision": [
+          "Der Stadtrat beschließt die Ortsteile Bettenfeld und Detwang für das Projekt Innenentwicklung anzumelden. Der Stadtrat erkennt in diesen Ortsteilen einen erhöhten Innenentwicklungsbedarf."
+        ]
+      }
+    },
+    {
+      "number": "6",
+      "title": "Bebauungsplan Nr. XXXII \"Sondergebiet Montessorischule\" 1. Abwägung der eingegangenen Stellungnahmen der Träger öffentlicher Belange, Behörden und der Öffentlichkeit 2. Billigungs- und Auslegungsbeschluss zur erneuten öffentlichen Auslegung und zur Beteiligung der Behörden und sonstigen Träger öffentlicher Belange, sowie der Nachbargemeinden",
+      "reference": "VL-228/2019",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Im fortlaufenden Planungsprozess haben sich u. a. aufgrund der Stellungnahmen der Straßenverkehrsbehörde und der Polizeiinspektion Rothenburg ob der Tauber Änderungen bezüglich der Wegeführung für Pkw- und Anlieferverkehr sowie für den Fuß- und Radverkehr ergeben. Durch die Vergrößerung des Geltungsbereiches konnten die Hauptgebäude in einen größeren Abstand zu einander angeordnet werden. Zudem ist ein Parkplatz auf dem Grundstück geplant, sodass die ursprünglich geplanten Stellplätze entlang der Dinkelsbühler Straße entfallen.",
+          "Im Einzelnen ist die Wegeführung für Pkw- und Anlieferverkehr sowie der Fuß- und Radverkehr wie folgt beschrieben:",
+          "– Die Pkw – Zufahrt im Osten führt zu den Stellplätzen.",
+          "– Die Anlieferungszufahrt bzw. bei Bedarf Rettungswegzufahrt befindet sich im Westen mit einem Verbindungsweg zur östlichen Zufahrt, der im Bedarfsfall befahrbar ist.",
+          "– Als fußläufige Anbindung sind zwei direkte Wegeverbindungen, zum einen von der Hol- und Bringzone und zum anderen von der Bushaltestelle vorgesehen. Zusätzlich ist ein barrierefreier Zugang geplant.",
+          "– Die Radfahrer fahren über die westliche Zufahrt auf das Gelände.",
+          "Der Geltungsbereich des Bebauungsplanes wurde auf die ganze Flur-Nr. 2217/1 und auf eine Teilfläche der Flur-Nr. 2232/11 erweitert. Bei der Teilfläche der Dinkelsbühler Straße handelt es sich um einen Wendekreis mit einem Durchmesser von 8,35 m. Dies soll als Wendemöglichkeit für Kfz-Fahrzeuge im Bereich der Zufahrt zur Montessorischule dienen. Eine Detailplanung wird in der Ausführungsplanung erstellt.",
+          "Es werden folgende Unterlagen ausgelegt:",
+          "– Planentwurf vorhabenbezogener Bebauungsplan Nr. XXXII „Sondergebiet Montessorischule“ (Planungsstand: 05.09.2019)",
+          "– Begründung zum vorhabenbezogenen Bebauungsplan Nr. XXXII „Sondergebiet Montessorischule“ (Planungsstand: 18.09.2019)",
+          "– Abwägung der eingegangenen Stellungnahmen vom 09.01.2019",
+          "– speziell artenschutzrechtliche Prüfung (saP) vom 20.09.2018"
+        ],
+        "costs": [],
+        "decision": [
+          "1. Die im Rahmen der Beteiligung der Öffentlichkeit und der betroffenen Behörden und sonstigen Träger öffentlicher Belange, sowie der Nachbargemeinden eingegangenen Stellungnahmen werden im Sinne der Abwägungsvorschläge (siehe beiliegende Aufstellung vom 09.01.2019) gewertet und dementsprechend berücksichtigt oder unberücksichtigt gelassen.",
+          "2. Der vorliegende Entwurf zum Bebauungsplan XXXII „Sondergebiet Montessorischule“ (Planungsstand 05.09.2019) samt Begründung (Planungsstand 18.09.2019) werden gebilligt. Die erneute Beteiligung der Öffentlichkeit nach § 3 Abs. 2 BauGB und der Behörden und sonstigen Träger öffentlicher Belange, sowie der Nachbargemeinden nach § 4 Abs. 2, § 2 Abs. 2 BauGB und § 4 a Abs. 3 BauGB sind auf dieser Grundlage durchzuführen."
+        ]
+      }
+    },
+    {
+      "number": "7",
+      "title": "Bevollmächtigung des Vertreters der Stadt zur Beschlussfassung in der Gesellschafterversammlung der Stadtwerke Rothenburg ob der Tauber GmbH: 1. Feststellung des Jahresabschlusses 2018 2. Verwendung des Jahresüberschusses 2018",
+      "reference": "VL-185/2019",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "OB/RD Vorzimmer OB und RD",
+        "background": [
+          "Der Aufsichtsrat der Stadtwerke Rothenburg ob der Tauber GmbH hat in der Sitzung am 25.06.2019 den durch die Wirtschaftsprüfungsgesellschaft Bansbach GmbH, Stuttgart erstellten Jahresabschluss und den Prüfbericht für das Wirtschaftsjahr 2018 geprüft. Der uneingeschränkte Bestätigungsvermerk wurde durch die Wirtschaftsprüfungsgesellschaft am 10.05.2019 erteilt.",
+          "Der Aufsichtsrat hat beschlossen, der Gesellschafterversammlung der Stadtwerke Rothenburg ob der Tauber GmbH zu empfehlen, den vorgelegten und geprüften Jahresabschluss 2018 festzustellen, sowie die Gewinnverwendung zu beschließen und dem Aufsichtsrat die Entlastung zu erteilen.",
+          "Der Jahresabschluss und der Geschäftsbericht 2018 liegt zur Einsichtnahme für die Mitglieder des Stadtrats im SD-Net bereit.",
+          "Der Jahresüberschuss liegt bei 2.015.017,44 €."
+        ],
+        "costs": [
+          "Gewinnabführung an die Stadt Rothenburg ob der Tauber in Höhe von 839.000,00 € vor Steuern. (= 25 % des Jahresüberschusses, siehe Beschluss Stadtrat vom 25.07.2013 VL-239/2013)."
+        ],
+        "decision": [
+          "Der Vertreter der Stadt wird beauftragt und bevollmächtigt, in einer einzuberufenden Gesellschafterversammlung der Stadtwerke Rothenburg ob der Tauber GmbH nachfolgende Beschlüsse zu fassen:",
+          "1. Den geprüften Jahresabschluss der Stadtwerke Rothenburg ob der Tauber GmbH zum 31.12.2018 wie folgt festzustellen:",
+          "a) Bilanzsumme 32.817.393,26 €",
+          "b) Jahresüberschuss 2.015.017,44 €",
+          "2. Aus dem Jahresüberschuss in Höhe von 2.015.017,44 € wird gemäß Beschlussfassung vom 02.10.2013 (25 % des Jahresüberschusses des gewöhnlichen Geschäftsbetriebs auf volle TEUR aufgerundet), sowie 50 % des Gewinns nach Steuern aus dem Anteilsverkauf der SWR Energie . Service . Bau GmbH als Sonderausschüttung (vgl. VL-284/2018) ein Betrag in Höhe von 839.000,00 € an die Gesellschafterin Stadt Rothenburg ob der Tauber ausgeschüttet. Der restliche Teil des Jahresüberschusses in Höhe von 1.176.017,44 € wird in die Gewinnrücklage eingestellt."
+        ]
+      }
+    },
+    {
+      "number": "8",
+      "title": "Bevollmächtigung des Vertreters der Stadt zur Beschlussfassung in der Gesellschafterversammlung der Stadtwerke Rothenburg ob der Tauber GmbH: Entlastung des Aufsichtsrates",
+      "reference": "VL-224/2019",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "OB/RD Vorzimmer OB und RD",
+        "background": [
+          "Es wird inhaltlich Bezug genommen auf die Vorlage VL-185/2019.",
+          "Durch die Wirtschaftsprüfungsgesellschaft wurde am 10.05.2019 der uneingeschränkte Bestätigungsvermerk erteilt."
+        ],
+        "costs": [],
+        "decision": [
+          "Der Vertreter der Stadt wird beauftragt und bevollmächtigt, in einer einzuberufenden Gesellschafterversammlung der Stadtwerke Rothenburg ob der Tauber GmbH nachfolgenden Beschluss zu fassen:",
+          "Dem Aufsichtsrat wird für das Geschäftsjahr 2018 die Entlastung erteilt."
+        ]
+      }
+    },
+    {
+      "number": "9",
+      "title": "Vergaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "9.1",
+      "title": "Sanierung und Restaurierung Treppenturm Rathaus, Marktplatz 1, Rothenburg ob der Tauber – Massenmehrungen bei den Gewerken Zimmererarbeiten und Natursteinarbeiten",
+      "reference": "VL-231/2019",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Technik",
+        "background": [
+          "Die Dringlichkeit der Genehmigung der Massenmehrungen erfordert die Behandlung im Stadtrat. Es liegen Abschlagsrechnungen vor, welche vor der nächsten Sitzung (14.10.2019) des nach der Geschäftsordnung zuständigen Bauausschusses fällig sind.",
+          "Bei der Sanierung und Restaurierung des Treppenturms am Rathaus sind bei zwei Gewerken deutliche Massenmehrungen und somit auch höhere Gesamtkosten entstanden.",
+          "Zimmererarbeiten:",
+          "Die Fa. Lederer, Zimmerer GmbH, Flachslanden, erhielt am 29.03.2019 den Auftrag zur Ausführung der v.g. Arbeiten mit einer Auftragssumme von brutto EUR 87.066,47 (5 % Nachlass berücksichtigt).",
+          "Die Kostenberechnung der Arbeiten im Vorfeld lag bei EUR 108.597,--.",
+          "Diese Berechnung kommt deckungsgleich vom Stadtbauamt und vom beauftragten Architekten Staib. Die Ausschreibung erbrachte v.g. Auftragssumme. Das Angebot war für die ausgeschriebenen Leistungen angemessen und durchaus auskömmlich. Was nicht ausgeschrieben wurde, war der verbesserte Zugang in den Turmhelm, Regieleistungen zum Erstellen eines Notdaches über der Baustelle und die Gerüstverwahrung um den Haupteingang Rathaus. Bei dem verbauten Material entstanden zusätzlich Massenmehrungen. Die Leistungen sind sehr hochwertig und gerechtfertigt.",
+          "Die Prognose für die Schlussrechnung liegt bei ca. EUR 109.000,--. Somit ergeben sich Mehrkosten in Höhe von ca. EUR 22.000,--.",
+          "Natursteinarbeiten:",
+          "Die Fa. Herzig GmbH, Rot am See, erhielt am 29.03.2019 den Auftrag für die Natursteinarbeiten mit einer Auftragssumme von brutto EUR 65.005,67 (6 % Nachlass berücksichtigt).",
+          "Unsere Kostenberechnung lag bei EUR 80.012,--.",
+          "Es sind Massenmehrungen entstanden im Steinaustausch, bei der Festigung mürber Steinflanken und bei der Verfugung. Zusätzlich sind Zuarbeiten für Spengler und Gerüstbauer erledigt worden, sowie viele kleine Leistungen, die nur in Regie ausgeführt werden konnten. Es wurde zwar mit einem starken Schadenspotential gerechnet, dennoch war der Arbeitsaufwand deutlich höher. Die Prognose für die Schlussrechnung liegt bei ca. EUR 102.000,--, Mehrkosten ca. EUR 37.000,--.",
+          "Viele Kosten sind auch durch den hohen Zeitdruck auf dieser Baustelle, bei gleichzeitig immer wieder Arbeitsunterbrechung durch Konzerte, Hochzeiten und diverse andere Veranstaltungen entstanden.",
+          "Die Mehrkosten wurden vom beauftragten Architekturbüro Staib, Sommerhausen, fachlich und rechnerisch geprüft, die Preise sind angemessen.",
+          "Das Stadtbauamt schließt sich nach Prüfung aller Kriterien dem Vorschlag des Architekten über die Genehmigung der Massenmehrungen an."
+        ],
+        "costs": [
+          "Mehrkosten wurden aufgrund der schwierigen Untersuchungsmöglichkeiten am Turm befürchtet und im Haushalt berücksichtigt, Mittel sind im Rahmen der Gesamtbaumaßnahme vorhanden."
+        ],
+        "decision": [
+          "Die Auftragsüberschreitungen durch Massenmehrungen bei der Baumaßnahme Sanierung und Restaurierung Treppenturm Rathaus bei den Gewerken Zimmererarbeiten in Höhe von ca. EUR 22.000,-- brutto und bei Natursteinarbeiten in Höhe von ca. EUR 37.000,-- brutto werden genehmigt."
+        ]
+      }
+    },
+    {
+      "number": "9.2",
+      "title": "Seniorenwohnen Bürgerheim, Spitalhof 4, Rothenburg ob der Tauber - LV04.1 Türen Holz, Nachtrag 1 und Massenmehrungen",
+      "reference": "VL-230/2019",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Technik",
+        "background": [
+          "Die Dringlichkeit der Beauftragung des Nachtrages und der Genehmigung der Massenmehrungen erfordert die Behandlung im Stadtrat. Im Interesse der zügigen Weiterführung der Baumaßnahmen zur Umsetzung des Brandschutznachweises im bewohnten Bürgerheim sollte nicht die nächste Sitzung des Bauausschusses am 14.10.2019 abgewartet werden.",
+          "Die Fa. Ott, Oettingen, erhielt am 12.04.2019 den Auftrag zur Ausführung der o.g. Arbeiten mit einer Auftragssumme von (brutto) EUR 46.602,78.",
+          "Von der Fa. Ott wurde am 13.05.2019 ein Nachtragsangebot über (brutto) EUR 14.914,27 vorgelegt. Die Leistungen sind erforderlich zur Umsetzung des Brandschutznachweises, waren aber in der Ausschreibung durch mangelnde Abstimmung der Schnittpunktgewerke unter den Planern nicht enthalten.",
+          "Durch die Vergabestellung wurde festgestellt, dass diese Auftragsänderung während der Vertragslaufzeit ohne Durchführung eines neuen Vergabeverfahrens zulässig ist.",
+          "Am 05.08.2019 wurde außerdem eine Kostenaufstellung mit Massenmehrungen in Höhe von (brutto) EUR 14.858,34 vorgelegt. Die Leistungen sind für den betrieblichen Ablauf erforderlich, waren aber ebenfalls in der Ausschreibung nicht enthalten.",
+          "Beides wurde vom beauftragten Architekten A. Burkart, Rothenburg ob der Tauber, fachlich und rechnerisch geprüft, die Preise sind angemessen. Der Nachtrag und die Massenmehrungen resultieren aus Änderungen gegenüber der Ausschreibung vor allem hinsichtlich technischer Ausstattung der Türen (Türwächter, Panikbeschläge, RWA-Zentrale, Rauchmelder, Deckenraummelder an Türantrieb, Türschließer, Bodendichtungen etc.) welche für den betrieblichen Ablauf erforderlich sind (Forderungen des Nutzers).",
+          "Das Stadtbauamt schließt sich nach Prüfung aller Kriterien dem Vorschlag des Architekten über die Vergabe des Nachtrags und der Genehmigung der Massenmehrungen an."
+        ],
+        "costs": [
+          "Mittel stehen derzeit im Rahmen der Gesamtbaumaßnahme zur Verfügung."
+        ],
+        "decision": [
+          "Der Nachtragsauftrag im Rahmen der Brandschutzmaßnahmen im Seniorenwohnen Bürgerheim, Spitalhof 4, beim Gewerk Türen Holz wird der Fa. Ott, Oettingen, erteilt. Auftragsgrundlage ist das Nachtragsangebot 1 vom 13.05.2019; die Auftragssumme beträgt EUR 14.914,27 brutto.",
+          "Die Massenmehrungen bei v.g. Gewerk in Höhe von EUR 14.858,34 brutto werden genehmigt."
+        ]
+      }
+    },
+    {
+      "number": "9.3",
+      "title": "Toppler-Grundschule, Topplerweg 15, Rothenburg ob der Tauber – Pflasterarbeiten",
+      "reference": "MI-55/2019",
+      "proposal": {
+        "kind": "Dringlichkeitsentscheidung",
+        "department": "Zentrale Vergabestelle",
+        "background": [
+          "Der Landkreis stellt nach der Sanierung der Topplerturnhalle die Außenanlagen wieder her. Der Weg entlang der Topplerturnhalle befindet sich zum Teil im Besitz des Landkreises. Um ein einheitliches Gesamtbild zu schaffen, wird nach Absprache mit dem Stadtbauamt der gesamte Weg mit dem bereits auf der Terrasse der Toppler-Grundschule verbauten grauen Pflaster gepflastert. Es ist beabsichtigt den gesamten Weg entlang der Topplerturnhalle möglichst in einem Zuge zu pflastern. Der Landkreis hat bereits den Auftrag erteilt. Deshalb ist der baldmöglichste Termin der Vergabe erforderlich. Der Auftrag muss sofort erteilt werden um die Arbeiten möglichst in den Sommerferien 2019 abschließen zu können. Der Stadtrat hat sich bereits während des Ortstermins am 27.06.2019 mehrheitlich dafür ausgesprochen, dass der Weg in jedem Fall mit gepflastert werden soll. Der Pausenhof kann zum jetzigen Zeitpunkt nicht mitgepflastert werden.",
+          "1. Verfahren:",
+          "Die Arbeiten wurden im Rahmen einer Beschränkten Ausschreibung ohne Teilnahmewettbewerb auf der Grundlage der Vergabe- und Vertragsordnung für Bauleistungen (VOB/A) i. V. m. der Bekanntmachung des Bayerischen Staatsministeriums des Innern und für Integration über die Vergabe von Aufträgen im kommunalen Bereich vom 31.07.2018 (AllMBl. S. 547), die durch Bekanntmachung vom 27.02.2019 (BayMBl. Nr. 90) geändert worden ist, ausgeschrieben.",
+          "2. Anzahl der Bieter:",
+          "Von den vier von der Zentralen Vergabestelle zur Angebotsabgabe aufgeforderten geeigneten Unternehmen beteiligten sich am Eröffnungstermin zwei Bieter.",
+          "3. Vergabevorschlag des Architektur-/Ingenieurbüros:",
+          "Das Architekturbüro Harald Domscheit Architekt Dipl. Ing., Ansbach wurde mit der Erstellung des Leistungsverzeichnisses beauftragt.",
+          "4. Vergabevorschlag der Zentralen Vergabestelle:",
+          "Die eingereichten Angebote der Bieter wurden auf Einhaltung der gestellten Anforderungen, insbesondere in rechnerischer, technischer und wirtschaftlicher Hinsicht geprüft. Die Zentrale Vergabestelle schlägt nach Prüfung und Wertung der zwei eingegangenen Angebote in enger Abstimmung mit dem Stadtbauamt vor, den Auftrag der Fa. HBG Pflasterbau GmbH, Daimlerstr.",
+          "3, 91555 Feuchtwangen zu erteilen. Auftragsgrundlage ist das Angebot vom 09.08.2019. Die Auftragssumme beträgt brutto 64.865,72 €.",
+          "5. Vergabe:",
+          "Mit den Arbeiten muss zeitnah begonnen werden um den o g. Termin einhalten zu können. Herr Oberbürgermeister Hartl hat deshalb am 13.08.2019 eine Dringlichkeitsentscheidung gem. Art. 37 Abs. 3 GO über die Vergabe der Pflasterarbeiten an die Fa. HBG Pflasterbau GmbH, Daimlerstr. 3, 91555 Feuchtwangen getroffen."
+        ],
+        "costs": [
+          "Haushaltsmittel stehen im Haushalt 2019 bei der Haushaltsstelle 1.2110.9407 durch Ausgabeeinsparungen zur Verfügung."
+        ],
+        "decision": []
+      }
+    },
+    {
+      "number": "9.4",
+      "title": "Toppler-Grundschule Rothenburg ob der Tauber - Herstellung eines Glasfaseranschlusses einschließlich Netzabschlusseinheit",
+      "reference": "VL-173/2019",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Zentrale Vergabestelle",
+        "background": [
+          "Am 01.06.2018 ist die Richtlinie zur Förderung von Glasfaseranschlüssen und WLAN für öffentliche Schulen und Plankrankenhäuser in Kraft getreten (Glasfaser/WLAN-Richtlinie). Für die Anbindung an das Internet mit gigabitfähigen durchgängigen Glasfaserleitungen können die Sachaufwandsträger von öffentlichen Schulen und Krankenhausträger gemäß bayerischem Krankenhausplan mit i.d.R. bis zu 50.000,00 € je öffentlicher Schule/Plankrankenhaus gefördert werden. Sofern für mindestens 2 Jahre BayernWLAN verfügbar gemacht wird, ist zur Schaffung oder Erweiterung einer WLAN-Infrastruktur eine Zuwendung von bis zu 5.000,00 € möglich.",
+          "Zur Umsetzung dieses Förderprogramms hat die Wirtschaftsförderung der Stadt Rothenburg ob der Tauber parallel zum Landkreis Ansbach zur Aufforderung der Angebotsabgabe im Rahmen dieser Richtlinie aufgerufen, um mit einem geeigneten Anbieter alle förderfähigen Schulen in Rothenburg ob der Tauber (Toppler-Grundschule und Valentin-Ickelsamer-Mittelschule) versorgen zu können.",
+          "1. Verfahren:",
+          "Die Arbeiten wurden auf der Grundlage der Vergabe- und Vertragsordnung für Bauleistungen (VOB/A) i. V. m. der Bekanntmachung des Bayerischen Staatsministeriums des Innern und für Integration über die Vergabe von Aufträgen im kommunalen Bereich vom 31.07.2018 (AllMBl. S. 547), die durch Bekanntmachung vom 27.02.2019 (BayMBl. Nr. 90) geändert worden ist, beschränkt ausgeschrieben.",
+          "2. Anzahl der Bieter:",
+          "Von den insgesamt vier von der Stabsstelle Wirtschaftsförderung zur Angebotsabgabe aufgeforderten geeigneten Firmen beteiligte sich am Eröffnungstermin ein Bieter.",
+          "3. Vergabevorschlag des Beraters:",
+          "Das Büro Breitbandberatung Bayern GmbH, Neumarkt in der Oberpfalz schlägt nach Prüfung und Wertung des eingereichten Angebots insbesondere in rechnerischer, wirtschaftlicher und technischer Hinsicht vor, der Fa. T-Systems International GmbH, Dachauer Straße 651, 80995 München den Auftrag auf der Grundlage des Angebotes vom 03.06.2019 zu erteilen.",
+          "4. Vergabevorschlag der Zentralen Vergabestelle:",
+          "Nach Prüfung der Zuschlags- und Eignungskriterien schließt sich die Zentrale Vergabestelle dem Vergabevorschlag des Breitbandberatungsbüros an. Alleiniges Zuschlagskriterium ist der Preis."
+        ],
+        "costs": [
+          "Mittel werden in den Haushalt 2020 eingestellt. Kostenschätzung: brutto 87.108,00 €; Auftragssumme: brutto 63.906,50 €; Minderkosten: brutto 23.201,50 €. Die Angebotsendsumme der Fa. T- Systems International GmbH, München liegt damit unter den Ansätzen der Kostenschätzung. Der Angebotsendpreis wurde überprüft, dabei wurden keine Auffälligkeiten festgestellt. Die Preise erscheinen deshalb angemessen und auskömmlich.",
+          "Besonderheit:",
+          "Durch die gemeinsame Anschlusstrasse an die Toppler-Grundschule (Stadt) und die Oskarvon-Miller-Realschule (Landkreis) und die entsprechende Aufteilung der Gesamtkosten ist dieses Angebot der T-Systems International GmbH, München nur gültig, wenn die Angebote gleichzeitig beauftragt werden."
+        ],
+        "decision": [
+          "Der Stadtrat (Sachaufwandsträger) beschließt, der Vergabeempfehlung zu folgen und beauftragt die Verwaltung, den Förderantrag bei der Regierung von Mittelfranken zu stellen und bei positivem Bescheid die Auftragsvergabe an die Fa. T-Systems International GmbH, Dachauer Str. 651, 80995 München, durchzuführen.",
+          "Auftragsgrundlage für die Herstellung eines Glasfaseranschlusses einschließlich Netzabschlusseinheit für die Toppler-Grundschule in Rothenburg ob der Tauber ist das Angebot vom 03.06.2019. Die Auftragssumme beträgt brutto 63.906,50 €. Abzüglich des Förderbetrags (90 % bzw. max. 50.000,00 €) beträgt der Eigenanteil der Stadt Rothenburg ob der Tauber 13.906,50 €."
+        ]
+      }
+    },
+    {
+      "number": "9.5",
+      "title": "Gewerbegebiet Nord, Rothenburg ob der Tauber – Kanalbauarbeiten",
+      "reference": "VL-191/2019",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Zentrale Vergabestelle",
+        "background": [
+          "Das Gewebegebiet Nord ist abwassertechnisch nicht erschlossen. Für die Ableitung des Schmutzwassers ist ein neuer Kanal vom bestehenden Kanal in der Paul-Finkler-Straße bis zum Gewerbegebiet zu bauen. Die Arbeiten werden gemeinsam mit den Erschließungsarbeiten der SWR Energie Service Bau GmbH, Rothenburg ob der Tauber ausgeführt.",
+          "1. Verfahren:",
+          "Die Arbeiten wurden im Rahmen einer Beschränkten Ausschreibung ohne Teilnahmewettbewerb auf der Grundlage der Vergabe- und Vertragsordnung für Bauleistungen (VOB/A) i. V. m. der Bekanntmachung des Bayerischen Staatsministeriums des Innern und für Integration über die Vergabe von Aufträgen im kommunalen Bereich vom 31. Juli 2018 (AllMBl. S. 547), die durch Bekanntmachung vom 27. Februar 2019 (BayMBl. Nr. 90) geändert worden ist, ausgeschrieben.",
+          "2. Anzahl der Bieter:",
+          "Von den sechs von der Zentralen Vergabestelle über die Vergabeplattform zur Angebotsabgabe aufgeforderten geeigneten Unternehmen beteiligten sich am Eröffnungstermin zwei Bieter.",
+          "3. Vergabevorschlag des Ingenieurbüros:",
+          "Das Ingenieurbüro für Bauwesen Braun, Würzburg schlägt nach Prüfung und Wertung der eingereichten Angebote insbesondere in rechnerischer, wirtschaftlicher und technischer Hinsicht vor, der Fa. Trend-Bau GmbH & Co.KG, Strüther Str. 25, 97285 Röttingen den Auftrag auf der Grundlage des Angebotes vom 02.09.2019 zu erteilen. Die Maßnahme wurde als gemeinsame Baumaßnahme der Stadt Rothenburg ob der Tauber und der Fa. SWR Energie Service Bau GmbH, Rothenburg ob der Tauber ausgeschrieben. Die Auftragssumme für den städt. Anteil beträgt nach Aufteilung der Baustelleneinrichtung und Berücksichtigung eines Preisnachlasses in Höhe von 2,2 % brutto 105.697,05 €.",
+          "4. Vergabevorschlag der Zentralen Vergabestelle:",
+          "Nach Prüfung der Zuschlags- und Eignungskriterien schließt sich die Zentrale Vergabestelle dem Vergabevorschlag des Ingenieurbüros an. Als alleiniges Zuschlagskriterium wurde der Preis festgelegt. Die Fa. Trend-Bau GmbH & Co.KG, Strüther Str. 25, 97285 Röttingen hat das günstigste Angebot abgegeben."
+        ],
+        "costs": [
+          "Mittel stehen im Haushalt 2019 bei der Hhst. 1.7039.9535 in Höhe von 90.000,00 € zur Verfügung. Die Ausgabe wird im Haushaltsjahr 2020 kassenwirksam. Die Vergabe erfolgt im Vorgriff auf den Haushalt 2020. Entsprechende Mittel werden im Haushalt 2020 bereitgestellt. Kostenberechnung: brutto 120.470,64 €; Auftragssumme: brutto 105.697,05 € (inkl. Preisnachlass von 2,2 %); Minderkosten: brutto 14.773,59 €. Die Angebotssumme der Fa. Trend-Bau GmbH & Co.KG, Strüther Str. 25, 97285 Röttingen liegt damit unter den Ansätzen der Kostenberechnung. Die niedrigeren Einheitspreise wurden überprüft. Dabei waren keine Auffälligkeiten festzustellen. Die Preise erscheinen marktüblich und auskömmlich."
+        ],
+        "decision": [
+          "Der Auftrag für die Kanalbauarbeiten zur Erschließung des Gewerbegebiets Nord, Rothenburg ob der Tauber wird der Fa. Trend-Bau GmbH & Co.KG, Strüther Str. 25, 97285 Röttingen erteilt. Auftragsgrundlage ist das Angebot vom 02.09.2019. Die Auftragssumme beträgt brutto 105.697,05 € (inkl. Preisnachlass von 2,2 %). Entsprechende Mittel werden im Haushalt 2020 bereitgestellt."
+        ]
+      }
+    },
+    {
+      "number": "10",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "11",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}
