@@ -1,0 +1,45 @@
+{
+  "meeting": {
+    "committee": "council",
+    "date": "2023-02-09",
+    "time": "19:00",
+    "location": "Reichsstadthalle, Großer Saal"
+  },
+  "exportedAt": "2023-02-02",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Haushaltsberatung Teil 1",
+      "reference": "BV-2/2023",
+      "proposal": {
+        "kind": "Beratungsvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Die Haushaltsplanentwürfe 2023 (einschließlich der Anlagen) der Stadt und der von der Stadt verwalteten Stiftungen wurden den Stadträtinnen und Stadträten in der 51./52 KW 2022 sowohl in Papierform -soweit dies gewünscht war- wie auch digital im SD-Net zur Verfügung gestellt.",
+          "Es folgt heute die 1. Beratung:",
+          "1. Mündlicher Bericht",
+          "2. Beratungsfolge Haushaltsplanentwurf:",
+          "a) 1. Fortschreibung zum Haushaltsentwurf der Stadt.",
+          "b) Verwaltungshaushalt der Stadt (S. 77 bis 348 des AKDB-Entwurfs).",
+          "c) Bauhaushalt der Stadt (nur Verwaltungshaushalt rosa Seiten von S. 27 bis 40).",
+          "Es werden wie in den vergangenen Jahren nicht mehr die Seiten des Haushaltsplanentwurfes einzeln aufgerufen sondern nur der jeweilige Einzelplan. Dann werden von der Verwaltung die schriftlich gestellten Anfragen der Stadtratsfraktionen beantwortet. Den Mitgliedern des Stadtrates bleibt es unbenommen, weitere mündliche Anfragen in der Sitzung zu stellen."
+        ],
+        "costs": [],
+        "decision": []
+      }
+    },
+    {
+      "number": "2",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "3",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

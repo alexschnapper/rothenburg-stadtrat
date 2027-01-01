@@ -1,0 +1,316 @@
+{
+  "meeting": {
+    "committee": "council",
+    "date": "2023-03-30",
+    "time": "19:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2023-03-23",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 16.02.2023",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 09.03.2023",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "3",
+      "title": "Haushaltsverabschiedung 2023",
+      "reference": "VL-53/2023",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Die Haushaltsplanentwürfe samt Anlagen der Stadt Rothenburg ob der Tauber, der Hospitalstiftung z.Hl. Geist und der weiteren von der Stadt verwalteten rechtsfähigen Stiftungen für das Jahr 2023 wurden in den Sitzungen am 09. Februar und 09. März 2023 vom Stadtrat beraten. Änderungen, die sich im Rahmen der Beratungen ergeben haben bzw. beschlossen wurden, sind in den nunmehr zu beschließenden endgültigen Haushaltsplan nebst Anlagen eingearbeitet.",
+          "Nachfolgend die Haushaltssatzungen der Stadt Rothenburg ob der Tauber, der Hospitalstiftung z.Hl. Geist und der weiteren rechtsfähigen Stiftungen für das Haushaltsjahr 2023:",
+          "1. Haushaltssatzung der Stadt Rothenburg ob der Tauber",
+          "Der Stadtrat erlässt folgende Haushaltssatzung der Stadt Rothenburg ob der Tauber für das Haushaltsjahr 2023:",
+          "Haushaltssatzung der Stadt Rothenburg ob der Tauber (Landkreis Ansbach) für das Haushaltsjahr 2023",
+          "Auf Grund der Art. 63 ff. der Gemeindeordnung für den Freistaat Bayern (GO) erlässt die Stadt Rothenburg ob der Tauber folgende Haushaltssatzung:",
+          "§ 1",
+          "Der als Anlage beigefügte Haushaltsplan für das Haushaltsjahr 2023 wird hiermit festgesetzt; er schließt",
+          "im Verwaltungshaushalt in den Einnahmen und Ausgaben mit 42.247.140 EUR und im Vermögenshaushalt in den Einnahmen und Ausgaben mit 10.868.476 EUR",
+          "ab.",
+          "§ 2",
+          "Der Gesamtbetrag der Kreditaufnahme für Investitionen und Investitionsförderungsmaßnahmen wird auf 5.043.664 EUR festgesetzt.",
+          "§ 3",
+          "Verpflichtungsermächtigungen im Vermögenshaushalt werden keine festgesetzt.",
+          "§ 4",
+          "Die Steuersätze (Hebesätze) für nachstehende Gemeindesteuern werden wie folgt festgesetzt:",
+          "1. Grundsteuern",
+          "a) für die land- und forstwirtschaftlichen Betriebe (A) 340 v.H.",
+          "b) für die übrigen Grundstücke (B) 350 v.H.",
+          "2. Gewerbesteuer 380 v.H.",
+          "§ 5",
+          "Der Höchstbetrag der Kassenkredite zur rechtzeitigen Leistung von Ausgaben nach dem Haushaltsplan wird auf 1.000.000 EUR festgesetzt.",
+          "§ 6",
+          "Diese Haushaltssatzung tritt am 01. Januar 2023 in Kraft.",
+          "Rothenburg ob der Tauber,",
+          "Stadt Rothenburg ob der Tauber",
+          "Dr. Naser",
+          "Oberbürgermeister",
+          "2. Finanzplan der Stadt Rothenburg ob der Tauber (Art. 70 GO, § 24 KommHV)",
+          "Der Finanzplan der Stadt Rothenburg ob der Tauber und der diesem zu Grunde liegende Investitionsplan für die Jahre 2022 bis 2026 werden mit folgenden Abschlusssummen genehmigt:",
+          "2022 10.132.365 EUR",
+          "2023 10.868.476 EUR",
+          "2024 21.722.797 EUR",
+          "2025 17.896.917 EUR",
+          "2026 12.214.972 EUR.",
+          "3. Haushaltssatzung der Hospitalstiftung z.Hl. Geist Rothenburg ob der Tauber und der weiteren von der Stadt verwalteten rechtsfähigen Stiftungen:",
+          "Haushaltssatzung für die von der Stadt Rothenburg ob der Tauber verwalteten rechtsfähigen Stiftungen für das Haushaltsjahr 2023",
+          "Auf Grund des Art. 20 Abs. 3 des Bayer. Stiftungsgesetzes (BayStG) in Verbindung mit Art. 63 ff. der Bayer. Gemeindeordnung (GO) erlässt die Stadt Rothenburg ob der Tauber folgende Haushaltssatzung:",
+          "§ 1",
+          "Die als Anlage beigefügten Haushaltspläne für das Haushaltsjahr 2023 werden hiermit festgesetzt; sie schließen",
+          "in den Einnahmen und Ausgaben",
+          "im Verwaltungshaushalt für die Hospitalstiftung zum Hl. Geist 961.711 EUR Allgemeine Unterrichtsstiftung 620 EUR Allgemeine Wohlfahrtsstiftung 760 EUR Dorndorff- und von Winterbachstiftung 5.600 EUR",
+          "und im Vermögenshaushalt für die Hospitalstiftung zum Hl. Geist 379.568 EUR Allgemeine Unterrichtsstiftung 20 EUR Allgemeine Wohlfahrtsstiftung 50 EUR Dorndorff- und von Winterbachstiftung 1.200 EUR.",
+          "§ 2",
+          "Kreditaufnahmen für Investitionen und Investitionsförderungsmaßnahmen werden nicht festgesetzt.",
+          "§ 3",
+          "Verpflichtungsermächtigungen im Vermögenshaushalt werden nicht festgesetzt.",
+          "§ 4",
+          "Der Höchstbetrag der Kassenkredite zur rechtzeigen Leistung von Ausgaben nach dem Haushaltsplan der Hospitalstiftung zum Hl. Geist wird auf 75.000 EUR festgesetzt.",
+          "§ 5",
+          "Für den Vollzug der Haushaltspläne der Stiftungen gelten die Geschäftsordnung des Stadtrates und die Vollzugsvorschriften zum Haushalt der Stadt Rothenburg ob der Tauber sinngemäß.",
+          "§ 6",
+          "Diese Haushaltssatzung tritt am 01. Januar 2023 in Kraft.",
+          "Rothenburg ob der Tauber,",
+          "Stadt Rothenburg ob der Tauber",
+          "Dr. Naser",
+          "Oberbürgermeister",
+          "4. Finanzplan der Hospitalstiftung zum Hl. Geist Rothenburg ob der Tauber (Art. 70 GO, § 24 KommHV)",
+          "Der Finanzplan der Hospitalstiftung und der diesem zu Grunde liegende Investitionsplan für die Jahre 2022 bis 2026 werden mit folgenden Abschlusssummen genehmigt:",
+          "2022 740.105 EUR",
+          "2023 379.568 EUR",
+          "2024 2.123.025 EUR",
+          "2025 285.000 EUR",
+          "2026 285.000 EUR."
+        ],
+        "costs": [
+          "Entfällt."
+        ],
+        "decision": [
+          "Zu 1: Der Stadtrat stimmt der Haushaltssatzung, dem Haushaltsplan und den Haushaltsvollzugsvorschriften der Stadt Rothenburg ob der Tauber für das Haushaltsjahr 2023 zu.",
+          "Zu 2: Der Stadtrat stimmt dem Finanz- und Investitionsplan der Stadt Rothenburg ob der Tauber für die Finanzplanungsjahre 2022 bis 2026 zu.",
+          "Zu 3: Der Stadtrat stimmt der Haushaltssatzung und den Haushaltsplänen für die Hospitalstiftung zum Hl. Geist Rothenburg ob der Tauber und der übrigen von der Stadt Rothenburg ob der Tauber verwalteten rechtsfähigen Stiftungen für das Haushaltsjahr 2023 zu.",
+          "Zu 4: Der Stadtrat stimmt dem Finanz- und Investitionsplan der Hospitalstiftung zum Hl. Geist Rothenburg ob der Tauber für die Finanzplanungsjahre 2022 bis 2026 zu."
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Vollzug des § 14 Ladenschlussgesetzes (LadSchlG) Erlass einer Verordnung, die die Öffnung von Verkaufsstellen an Sonn- und Feiertagen anlässlich von Märkten, Messen oder ähnlichen Veranstaltungen im Jahr 2023 regelt",
+      "reference": "VL-48/2023",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Gewerbeamt",
+        "background": [
+          "Um allen Rothenburger Geschäften an jährlich 4 Sonn- und Feiertagen die Möglichkeit zu geben, zu öffnen, ist es erforderlich eine Verordnung nach § 14 Abs. 1 LadSchlG zu erlassen. Beansprucht wird diese Regelung an den Sonn- und Feiertagen der Stadtmosphäre, des Handwerkermarktes „HandmadeART“, der Reichsstadttage und der Herbstmesse. Diese Sonntage wurden in Abstimmung mit dem RTS und dem Stadtmarketing e. V. festgelegt.",
+          "Die räumlichen Bereiche sollen auf das unmittelbare Umfeld der Anlässe beschränkt werden. Die Bereiche sollen deshalb wie folgt angepasst werden. Am verkaufsoffenen HandmadeART-Sonntag dürfen alle Geschäfte innerhalb der Stadtmauer öffnen. Der HandmadeART-Markt findet auf dem Grünen Markt, auf dem Kirchplatz, im Feuerkessel, im Rosmariengäßchen, in einem Teil der Herrngasse und im Durchgang vom Grünen Markt zum Marktplatz statt. Es sind 53 Stände geplant. Im Jahr 2021 wurde bezüglich des HandemadeART-Markt bereits einmal ein verkaufsoffener Sonntag beschlossen. An der Stadtmosphäre, an den Reichsstadttagen und an der Herbstmesse dürfen alle Geschäfte innerhalb der Stadtmauer und im Umgriff des Galgentors öffnen. Bei der Stadtmosphäre und an den Reichsstadttagen finden Veranstaltungen im gesamten Altstadtbereich und zusätzlich im Bereich vor dem Galgentor statt. Bei der Herbstmesse sollen erstmals neben dem Markt auf dem Schrannenplatz ein kleiner Flohmarkt und ein kleines Karussell auf der Wiese vor dem Galgentor am Wochenende betrieben werden.",
+          "Nach Punkt 5 der Bekanntmachung des StMAS vom 10. November 2004 zu Rechtsverordnungen nach § 14 LadSchlG (Az. I2/3693/1/04) wurden mit Schreiben vom 16.02.2023 die örtlichen evangelischen Kirchen und die katholische Kirche, die Industrie- und Handelskammer Nürnberg für Mittelfranken, die Handwerkskammer für Mittelfranken, der Handelsverband Bayern e.V. Bezirk Mittelfranken, die Vereinte Dienstleistungs-Gewerkschaft Bezirk Mittelfranken, der Deutsche Gewerkschaftsbund Region Mittelfranken, die Gewerkschaft Nahrung-Genuss-Gaststätten, das IHK-Gremium Rothenburg o.d.T., das Amt für Messen und Märkte, das RTS sowie das Landratsamt Ansbach angehört. Es ging eine Stellungnahme des Deutschen Gewerkschaftsbundes DGB Region Mittelfranken ein. Diese ist beigefügt."
+        ],
+        "costs": [
+          "keine"
+        ],
+        "decision": [
+          "Die beiliegende Verordnung in Vollzug des § 14 des Ladenschlussgesetzes wird beschlossen."
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "title": "Planung des Feuerwehrgerätehauses Bettenfeld - Grundsatzbeschluss",
+      "reference": "VL-55/2023",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Straßenverkehrsamt / Verkehrsüberwachung",
+        "background": [
+          "Für die Feuerwehrbedarfsplanung wurde das Fachbüro Andreas Dittlmann aus Passau beauftragt. Der Feuerwehrbedarfsplan wurde am 17.02.2022 durch Herrn Rang, Fachbüro Dittlmann dem Stadtrat vorgestellt. Laut der Planung sind für die Feuerwehr Bettenfeld für das bestehende Gerätehaus bestimmte Maßnahmen durchzuführen. Hierunter wird ein Neubau gem. DIN 14092 „Feuerwehrhäuser“ mit zwei Stellplätzen zur ordnungsgemäßen Unterbringung von zwei Fahrzeugen mit notwendigen Nebenräumen empfohlen. Die FFW Bettenfeld besitzt ein Tragkraftspritzenfahrzeug. Ein Mannschaftstransportwagen soll neu angeschafft werden.",
+          "Es wurde in Bezug auf den Neubau eines Feuerwehrgerätehauses durch die Dienststelle I – Zentrale Dienste Herr Stilling, Fa. Stilling Arbeitsschutz hinzugezogen. Herr Stilling ist im Auftrag der gesetzlichen Unfallversicherung bei uns als Fachkraft für Arbeitssicherheit tätig, um über die zahlreichen Vorschriften aus den Bereichen Arbeitssicherheit und Gesundheitsschutz zu informieren und diese auch umzusetzen.",
+          "Nach Herrn Stilling ist es nicht möglich, das bestehende Feuerwehrgerätehaus für ein Einsatzfahrzeug zu nutzen, sehr wohl aber zur Unterstellung eines Mannschaftstransportwagens (MTW). Für das Einsatzfahrzeug ist ein Neubau erforderlich. Nach der DIN 14092 „Feuerwehrhäuser“ bestehen für neu zu errichtende oder zu erweiternde Stellplätze in Fahrzeughallen Mindestmaße. Diese sind abhängig von der Größe der einzustellenden Fahrzeuge.",
+          "Im Feuerwehrgerätehaus in Bettenfeld wäre somit die Möglichkeit das bestehende Feuerwehrgerätehaus für den Mannschaftstransportwagen (MTW) zu nutzen und den Neubau mit nur einem Stellplatz zu planen.",
+          "Für die weiteren Planungen des neuen Feuerwehrgerätehauses mit einem Stellplatz benötigt das Hochbauamt der Stadt Rothenburg ob der Tauber einen Grundsatzbeschluss des Stadtrates. Der Neubau des Feuerwehrgerätehauses muss den Förderrichtlinien der Regierung von Mittelfranken entsprechen."
+        ],
+        "costs": [
+          "Mittel sind im Haushalt 2023 eingeplant."
+        ],
+        "decision": [
+          "In Bettenfeld soll ein Neubau eines Feuerwehrgerätehauses mit einem Stellplatz entstehen. Das Stadtbauamt Rothenburg ob der Tauber soll zusammen mit der zentralen Vergabestelle ein Vergabeverfahren zur Findung der erforderlichen Planer in die Wege leiten."
+        ]
+      }
+    },
+    {
+      "number": "6",
+      "title": "Bebauungsplan Nr. XXXVI a \"Wolffstraße - Bauabschnitt 1 - Altersgerechtes Wohnen\" und 16. Tektur des Flächennutzungsplans; 1. Abwägung der eingegangenen Stellungnahmen der Träger öffentlicher Belange, Behörden und der Öffentlichkeit im Rahmen der frühzeitigen Beteiligung 2. Billigungs- und Auslegungbeschluss für die öffentliche Auslegung und zur Beteiligung der Träger öffentlicher Belange, Behörden und Nachbargemeinden",
+      "reference": "VL-62/2023",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "In der Zeit vom 22.04. – 25.05.2021 wurden die Planunterlagen zum Bebauungsplan Nr.XXXVI a „Wolffstraße – Bauabschnitt 1 – Altersgerechtes Wohnen“ öffentlich ausgelegt sowie die Träger öffentlicher Belange und die Nachbargemeinden beteiligt. Im weiteren Planungsprozess wurden die Ergebnisse des Lärmgutachtens in den Bebauungsplanentwurf eingearbeitet. Sämtliche Unterlagen und Entwürfe zum Bebauungsplan liegen dieser Vorlage bei, nachrichtlich ebenso der aktuelle Stand des Rahmenplans.",
+          "Hinsichtlich der eingegangenen Stellungnahmen sind zwei Tabellen mit Abwägungsvorschlägen, jeweils mit Bearbeitungsstand vom 21.03.2023 beigelegt. Auf dieser Grundlage können über die Inhalte der Stellungnahmen beraten und Abwägungsentscheidungen getroffen werden.",
+          "In die vorliegenden Entwürfe wurden die Ergebnisse der Auslegung gemäß den Abwägungsvorschlägen der Verwaltung eingearbeitet. Sie müssen gebilligt und zur öffentlichen Auslegung für die Dauer eines Monats beschlossen werden.",
+          "Es werden folgende Unterlagen ausgelegt:",
+          "– Planentwurf vorhabenbezogener Bebauungsplan XXXVIa – Wolffstraße – Bauabschnitt 1 – Altersgerechtes Wohnen (Planfassung 30.03.2023)",
+          "– Begründung mit Umweltbericht zum Bebauungsplan XXXVIa (Planfassung 30.03.2023)",
+          "– Spezielle artenschutzrechtliche Prüfung (saP vom 30.06.2020)",
+          "– Bodengutachten vom 29.09.2020",
+          "– Schalltechnische Untersuchung vom 06.10.2022",
+          "– Lageplan Gebäudeeinstellung (Planfassung 30.03.2023)",
+          "– Schnitt Zufahrt (Planfassung 30.03.2023)",
+          "– sowie relevante naturschutzfachliche Stellungnahmen",
+          "– und nachrichtlich Rahmenplan Wolffstraße"
+        ],
+        "costs": [],
+        "decision": [
+          "1. Die im Rahmen der Beteiligung der Öffentlichkeit und der betroffenen Behörden und sonstigen Träger öffentlicher Belange, sowie der Nachbargemeinden eingegangenen Stellungnahmen werden im Sinne der Abwägungsvorschläge (siehe beiliegende Aufstellungen vom 21.03.2023) gewertet und dementsprechend berücksichtigt oder unberücksichtigt gelassen.",
+          "2. Die vorliegenden Entwürfe zum Bebauungsplan Nr. XXXVIa – Wolffstraße – Bauabschnitt 1 – Altersgerechtes Wohnen samt Begründung und Umweltbericht (Planungsstand 30.03.2023) werden gebilligt. Die erneute Beteiligung der Öffentlichkeit nach § 3 Abs. 2 BauGB und der Behörden und sonstigen Träger öffentlicher Belange, sowie der Nachbargemeinden nach § 4 Abs. 2, § 2 Abs. 2 BauGB sind auf dieser Grundlage durchzuführen."
+        ]
+      }
+    },
+    {
+      "number": "7",
+      "title": "Bebauungsplan XXXIX \"Bau- und Gartenmarkt Laiblestraße\"; Billigungs- und Auslegungsbeschluss für die frühzeitige Beteiligung der Öffentlichkeit, der Behörden und sonstigen Träger öffentlicher Belange, sowie der Nachbargemeinden",
+      "reference": "VL-63/2023",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Der Stadtrat hat am 19.01.2023 die Aufstellung des Bebauungsplans XXXIX „Bau- und Gartenmarkt Laiblestraße“ beschlossen, siehe VL-13/2023. Auf die dortige Sachverhaltsdarstellung wird Bezug genommen. Mittlerweile wurden von einem vom Vorhabenträger beauftragten Planungsbüro erste Entwürfe für den Bebauungsplan, den Vorhaben- und Erschließungsplan, sowie die dazugehörige Begründung erarbeitet. Außerdem wurde ein Schallschutzgutachten erstellt. Zur Regelung der weiteren Modalitäten wird ein Durchführungsvertrag erarbeitet, in dem u.a. die Kostentragung, die notwendige Erschließung und sonstige Rechte und Pflichten des Vorhabenträgers geregelt werden.",
+          "Der südwestliche Teil des Parkplatzes liegt auf einem städtischen Grundstück und war an den bisherigen Betreiber des ansässigen Bau- und Gartenmarktes verpachtet. Die Fläche wird für das aktuelle Vorhaben nicht zwingend benötigt. Deswegen sollte sie nach Ansicht der Verwaltung aus dem Vorhaben ausgenommen werden, um künftig für öffentliche Stellplätze zur Verfügung zu stehen. Dazu soll im Durchführungsvertrag geregelt werden, dass die Zufahrt von der Schweinsdorfer Straße über den Kundenparkplatz erfolgen kann und dass auch dieser außerhalb der Betriebszeiten der Öffentlichkeit zur Verfügung stehen muss.",
+          "Die vorliegenden Unterlagen müssen jetzt vom Stadtrat gebilligt und zur Auslegung im Rahmen der frühzeitigen Beteiligung der Öffentlichkeit, der Behörden und sonstigen Träger öffentlicher Belange, sowie der Nachbargemeinden beschlossen werden. Es werden folgende Unterlagen ausgelegt:",
+          "– Planentwurf vorhabenbezogener Bebauungsplan XXXIX „Bau- und Gartenmarkt Laiblestraße“ (Planfassung 30.03.2023)",
+          "– Planentwurf Vorhaben- und Erschließungsplan (Planfassung 30.03.2023)",
+          "– Begründung zum Bebauungsplan XXXIX „Bau- und Gartenmarkt Laiblestraße“ (Planfassung 30.03.2023)",
+          "– Schalltechnische Untersuchung vom 13.03.2023"
+        ],
+        "costs": [],
+        "decision": [
+          "Die vorliegenden Entwürfe samt Begründung zum vorhabenbezogenen Bebauungsplan XXXIX „Bau- und Gartenmarkt Laiblestraße“ (jeweils Planfassung vom 30.03.2023) werden gebilligt. Die Beteiligung der Öffentlichkeit nach § 3 Abs. 2 BauGB und der Behörden und sonstigen Träger öffentlicher Belange, sowie der Nachbargemeinden nach § 4 Abs. 2 bzw. § 2 Abs. 2 BauGB sind auf dieser Grundlage durchzuführen."
+        ]
+      }
+    },
+    {
+      "number": "8",
+      "title": "Bauleitplanung; Aufstellungsbeschluss für das Bauleitplanverfahren „Erste Änderung des Bebauungsplans XVI – Sondergebiet Nord – Drogeriemarkt“",
+      "reference": "VL-64/2023",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Der Projektträger des Nahversorgungszentrums im Sondergebiet Nord mit derzeit einem Rewe- und einem Norma-Markt möchte zur Ergänzung des Sortiments einen Drogeriemarkt der Kette Rossmann auf der bestehenden Sondergebietsfläche errichten. Die Stellplätze sollen teilweise auf der benachbarten gewerblichen Fläche nachgewiesen werden.",
+          "Da der Bebauungsplan XVI – Sondergebiet Nord explizit auf die Ansiedlung der zwei bestehenden Märkte ausgerichtet ist und sämtliche Festsetzungen dahingehend getroffen sind, werden durch das Vorhaben die Grundzüge der Planung berührt, sodass ein Änderungsverfahren erforderlich ist.",
+          "Vorgesehen ist, die Änderung im vereinfachten Verfahren nach § 13 BauGB durchzuführen. Dabei muss es sich formell nicht um einen vorhabenbezogenen Bebauungsplan (§ 12 BauGB) handeln, wenn der Projektträger sämtliche Unterlagen auf eigene Kosten erstellen lässt und ein flankierender städtebaulicher Vertrag geschlossen wird.",
+          "Der Geltungsbereich des Änderungsverfahrens entspricht dem Geltungsbereich des bisherigen Bebauungsplans. Die Erschließung muss geändert werden, weil der Wendehammer entfallen soll und dafür eine Durchfahrt durch den Parkplatz von der Planstraße A zur Planstraße B geschaffen wird. Außerdem ist eine Verkürzung der Bauverbotszone zur Staatsstraße hin erforderlich. Nach Aussage des Vorhabenträgers kann das staatliche Bauamt beiden Änderungen zustimmen. Zudem müssen die Baugrenzen geändert werden und auch in den textlichen Festsetzungen zur Art der baulichen Nutzung muss eine dritte Sondergebietsfläche für das Sortiment eines Drogeriemarktes vorgesehen werden."
+        ],
+        "costs": [],
+        "decision": [
+          "Der Stadtrat beschließt die Einleitung eines Bauleitplanverfahrens „Erste Änderung des Bebauungsplans XVI – Sondergebiet Nord – Drogeriemarkt“ gemäß der Sachverhaltsdarstellung und dem Antragsschreiben des Projektträgers."
+        ]
+      }
+    },
+    {
+      "number": "9",
+      "title": "Umwidmung von Haushaltsausgaberesten",
+      "reference": "VL-60/2023",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "1. HhSt. 1.4641.9350 Kindergärten bewegliche Sachen des Anlagevermögens:",
+          "Für die Einrichtung der prov. Krippengruppe am Heckenacker stehen noch 11.000 € Haushaltsreste zur Verfügung, die für diese Einrichtung nicht mehr benötigt werden. Es hat sich herausgestellt, dass sich die Metalltüren im Kindergarten Herterichweg in den Sommermonaten stark erhitzen. Abhilfe soll mit Verdunklungsrollos geschaffen werden. Für diese Anschaffungen sollen die Haushaltsausgabereste bei der HhST. 1.4641.9350 verwendet werden.",
+          "2. HhSt. 1.7624.9490 Herrngasse 17 Nebenkosten Hochbau:",
+          "Für die Umnutzung der Herrngasse 17 nach Auszug der Montessori-Sekundarstufe waren im Haushaltsjahr 2022 Planungskosten von 50.000 € eingeplant. Die Montessorischule ist zwischenzeitlich ausgezogen. Die weitere Nutzung erfolgt ab Mai durch die Ganztagesbetreuung der Grundschule, die bisher im Hegereiterhaus untergebracht war. Dafür sind einige bauliche Änderungen notwendig (z.B. neue Transponderschließanlage oder Nachbesserungen beim Brandschutz). Dafür werden ca. 30.000 € benötigt. Die Ganztagesbetreuung wird in der Herrngasse 17 bis zur Fertigstellung des Erweiterungsbaus untergebracht sein. Die angesetzten Planungskosten werden daher aktuell nicht benötigt und können für die vorgenannte bauliche Ertüchtigung eingesetzt werden."
+        ],
+        "costs": [
+          "Durch die Umwidmung entstehen der Stadt keine zusätzlichen Kosten."
+        ],
+        "decision": [
+          "Die Haushaltsausgabereste bei den HhSt. 1.4641.9350 und 1.7624.9490 können von der Verwaltung für die Anschaffung von Verdunklungsrollos im Kindergarten Herterichweg bzw. die bauliche Ertüchtigung der Herrngasse 17 verwendet werden."
+        ]
+      }
+    },
+    {
+      "number": "10",
+      "title": "Geh- und Radwegbrücke Nördlinger Straße",
+      "reference": "VL-50/2023",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Tiefbau Technik",
+        "background": [
+          "Mit Beschluss des Stadtrates vom 24.06.2021 ist der Ersatzneubau der Geh- und Radwegbrücke Nördlinger Straße als Fünffeldbrücke vorgesehen (Vorlage VL134/2021). Zwischenzeitlich haben sich nach Besprechungen mit dem Staatlichen Bauamt Ansbach und der Regierung von Mittelfranken neue Erkenntnisse ergeben.",
+          "Der in der Nördlinger Straße (St. 2419) straßenbegleitende Radweg befindet sich in Baulast des Freistaates Bayern. Die Brücke stellt die Verbindung zwischen dem Radweg Nördlinger Straße und dem Radweg an der Staatsstraße Richtung Gebsattel dar. Daher kann die Brücke nach dem Ersatzneubau in Baulast des Freistaates Bayern übernommen werden. Nach Aussage der Regierung von Mittelfranken ist eine Förderung im Rahmen der Sonderbaulast möglich, die Stadt Rothenburg ob der Tauber wäre somit Bauherr der Maßnahme und erhält vom Freistaat Bayern Fördermittel. Voraussetzung für die Übernahme der Baulast durch den Freistaat Bayern und einer Förderung ist jedoch eine für den späteren Unterhalt einfache und wirtschaftliche Bauweise (Dreifeldbrücke).",
+          "Nach Auffassung des staatlichen Bauamtes und der Regierung von Mittelfranken entspricht die mit Beschluss vom 14.06.2021 vorgesehene Bauweise (Fünffeldbrücke) diesen Kriterien nicht. Sollte der Bau dieser Variante zur Ausführung kommen, ist eine Förderung der Regierung von Mittelfranken lediglich in der Höhe möglich, wie sie bei der einfachen Bauweise (Dreifeldbrücke) vorgesehen wäre.",
+          "Die Stellungnahme der Regierung von Mittelfranken und des Staatlichen Bauamtes bezüglich des Baues und der Förderung des Ersatzneubaus sind in den Anlagen beigefügt."
+        ],
+        "costs": [
+          "Die 2021 geschätzten Kosten belaufen sich für die Dreifeldbrücke (Variante 1) auf EUR 1,4 Mio. und für die Fünffeldbrücke (Variante 2) auf EUR 1,65 Mio.",
+          "Inflationsbedingt ist davon auszugehen, dass sich die geschätzten Kosten in den letzten zwei Jahren erhöht haben.",
+          "Nach mündlicher Aussage der Regierung von Mittelfranken wird eine Förderung von ca. 70 % der förderfähigen Kosten in Aussicht gestellt."
+        ],
+        "decision": [
+          "Aus wirtschaftlichen Gründen wird vorgeschlagen den Ersatzneubau als Dreifeldbrücke auszuführen. Ausführungsdetails sind noch mit dem Staatlichen Bauamt im Rahmen der Entwurfsplanung abzustimmen."
+        ]
+      }
+    },
+    {
+      "number": "11",
+      "title": "Staatsstraße 2250: Rothenburg ob der Tauber - Colmberg; Vereinbarung über die Baulast und Unterhaltung eines Geh- und Radweges im Zuge der St 2250 von Abschnitt 90 Station 0,670 bis Abschnitt 110 Station 0,243",
+      "reference": "VL-51/2023",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Tiefbau Verwaltung",
+        "background": [
+          "In Ergänzung zur Vereinbarung vom 22.12.2017 / 05.01.2018 über die gemeinschaftliche Erneuerung der Fahrbahn, den Bau einer Radwegeverbindung, den Bau eines neuen Kreisverkehrs und den künftigen Unterhalt im Zuge der Staatsstraße 2250 ist die Baulast und Unterhaltung des Geh- und Radweges zu vereinbaren."
+        ],
+        "costs": [
+          "Kosten für betriebliche Unterhaltung (laufende Reinigungs- und Pflegearbeiten, Winterdienst). Hierfür wird vom Freistaat Bayern eine einmalige Ablöse von 8.080 € aufgrund der ABBV-Richtlinien-RL ABBV entrichtet."
+        ],
+        "decision": [
+          "Der beiliegenden Vereinbarung zwischen dem Freistaat Bayern und der Stadt Rothenburg ob der Tauber über die Baulast und Unterhaltung eines Geh- und Radweges im Zuge der St 2250 wird zugestimmt."
+        ]
+      }
+    },
+    {
+      "number": "12",
+      "title": "Antrag des Toppler Theaters Rothenburg o. d. T. auf Teilerlass der noch nicht erstatteten Personalkosten und des städtischen Personal- und Sachaufwandes für die Spielsaison 2022",
+      "reference": "VL-300/2022",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Personalamt",
+        "background": [
+          "In der Sitzung des Kultur- und Tourismusausschusses am 21.11.2022 hat die Theaterleitung über den Verlauf der Spielsaison 2022 des Toppler Theaters berichtet.",
+          "Die Stadt hat hierfür Personal- und Sachkosten sowie vorfinanzierte Personalausgaben (v. a. Gehälter an Schauspieler/innen) von insgesamt 97.481,03 € verauslagt. Vom Toppler Theater wurden bisher 25.000 € erstattet.",
+          "Im Rahmen der Haushaltsberatungen zum Haushalt 2022 hat der Stadtrat der Einplanung eines Zuschusses für das Toppler Theater in Höhe von 35.000 € zugestimmt.",
+          "Das Toppler Theater Rothenburg o. d. T. hat für die Spielsaison 2022 einen städtischen Defizitausgleich in Höhe von 35.000 € beantragt, welcher mit den verauslagten o. g. Kosten zu verrechnen ist. Zudem hat das Toppler Theater (wie in den Vorjahren) darum gebeten, den Restbetrag erst im Laufe des Jahres 2023 begleichen zu dürfen.",
+          "Im Hinblick auf die hohe kulturelle Bedeutung des Toppler Theaters und der damit verbunden positiven Auswirkungen für die Stadt wird die Genehmigung des Antrages vorgeschlagen."
+        ],
+        "costs": [
+          "Haushaltsmittel (aus 2022) stehen unter HHst. 0.3310.7090 i. H. v. 35.000 € zur Verfügung."
+        ],
+        "decision": [
+          "Die für das Toppler Theater in der Spielsaison 2022 erbrachten städt. Personal- und Sachkosten und die noch nicht erstatteten (von der Stadt vorfinanzierten) Personalkosten werden dem Toppler Theater Rothenburg o. d. T. i. H. v. 35.000,- € erlassen. Der verbleibende Restbetrag ist dem Toppler Theater Rothenburg o. d. T. in Rechnung zu stellen. Diese Summe ist im Laufe des Jahres 2023 zu begleichen."
+        ]
+      }
+    },
+    {
+      "number": "13",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "14",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

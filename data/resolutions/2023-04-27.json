@@ -1,0 +1,48 @@
+{
+  "1": [
+    {
+      "text": [
+        "Die Sitzungsniederschrift des öffentlichen Teils vom 30.03.23 wird genehmigt."
+      ],
+      "result": [
+        "Einstimmig"
+      ]
+    }
+  ],
+  "2": [
+    {
+      "text": [
+        "Die Verwaltung wird mit der Umsetzung der oben genannten Punkte 1 bis 14 beauftragt. Die Umsetzung soll am 01.05.2024 abgeschlossen sein."
+      ],
+      "result": [
+        "1. einstimmig",
+        "2. einstimmig",
+        "3. einstimmig",
+        "4.",
+        "8-22 Uhr: 3 Ja-Stimmen,19 Gegenstimmen",
+        "8-21 Uhr: 10 Ja-Stimmen, 12 Gegenstimmen",
+        "8-20 Uhr: 13 Ja-Stimmen, 9 Gegenstimmen",
+        "5. einstimmig",
+        "6. einstimmig",
+        "7. einstimmig",
+        "8. einstimmig",
+        "9. einstimmig",
+        "10. einstimmig",
+        "11. einstimmig",
+        "12. einstimmig",
+        "13. einstimmig",
+        "14. einstimmig"
+      ]
+    }
+  ],
+  "5": [
+    {
+      "text": [
+        "Der Stadtrat beschließt die Satzung über die Errichtung von Kinderspielplätzen (Kinderspielplatzsatzung – KSpS) als Satzung."
+      ],
+      "result": [
+        "Einstimmig"
+      ]
+    }
+  ]
+}

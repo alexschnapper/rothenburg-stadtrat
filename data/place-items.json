@@ -1,7 +1,7 @@
 {
   "himmelweiher": {
     "search": "Himmelweiher",
-    "matches": 16,
+    "matches": 18,
     "items": [
       {
         "meeting": "2025-02-27",
@@ -39,7 +39,7 @@
   },
   "reichsstadthalle": {
     "search": "Reichsstadthalle",
-    "matches": 39,
+    "matches": 40,
     "items": [
       {
         "meeting": "2026-12-17",
@@ -77,7 +77,7 @@
   },
   "mittelschule": {
     "search": "Mittelschule",
-    "matches": 42,
+    "matches": 43,
     "items": [
       {
         "meeting": "2024-12-19",
@@ -120,7 +120,7 @@
   },
   "grundschule": {
     "search": "Grundschule",
-    "matches": 145,
+    "matches": 152,
     "items": [
       {
         "meeting": "2026-10-19-bau",
@@ -158,7 +158,7 @@
   },
   "gewerbegebiet-nord": {
     "search": "Gewerbegebiet Nord",
-    "matches": 19,
+    "matches": 20,
     "items": [
       {
         "meeting": "2021-12-16",
@@ -226,7 +226,7 @@
   },
   "bauhof": {
     "search": "Bauhof",
-    "matches": 35,
+    "matches": 36,
     "items": [
       {
         "meeting": "2024-11-28",
@@ -264,7 +264,7 @@
   },
   "wolffstrasse": {
     "search": "Wolffstraße",
-    "matches": 12,
+    "matches": 16,
     "items": [
       {
         "meeting": "2026-06-25",
@@ -302,7 +302,7 @@
   },
   "rothenburgmuseum": {
     "search": "RothenburgMuseum",
-    "matches": 19,
+    "matches": 20,
     "items": [
       {
         "meeting": "2026-07-06-kultur",
@@ -378,7 +378,7 @@
   },
   "bruecke-noerdlinger-strasse": {
     "search": "Brücke Nördlinger",
-    "matches": 5,
+    "matches": 7,
     "items": [
       {
         "meeting": "2026-05-21",
@@ -405,10 +405,10 @@
         "isLinked": true
       },
       {
-        "meeting": "2021-06-24",
-        "date": "2021-06-24",
+        "meeting": "2023-03-30",
+        "date": "2023-03-30",
         "committee": "Stadtrat",
-        "number": "8",
+        "number": "10",
         "title": "Geh- und Radwegbrücke Nördlinger Straße",
         "isLinked": false
       }
@@ -446,7 +446,7 @@
   },
   "nuschweg": {
     "search": "Nuschweg",
-    "matches": 5,
+    "matches": 7,
     "items": [
       {
         "meeting": "2025-03-27",
@@ -457,26 +457,34 @@
         "isLinked": false
       },
       {
+        "meeting": "2023-11-30",
+        "date": "2023-11-30",
+        "committee": "Stadtrat",
+        "number": "2",
+        "title": "Ehem. Brauhaus, Nuschweg 2, Rothenburg ob der Tauber - Auswahl einer Planungsvariante und Aufstellungsbeschluss des Bebauungsplanes Nr. XXVI \"Brauhausareal\" sowie die 15. Tektur des Flächennutzungsplans",
+        "isLinked": false
+      },
+      {
+        "meeting": "2023-05-25",
+        "date": "2023-05-25",
+        "committee": "Stadtrat",
+        "number": "10",
+        "title": "Ehem. Brauhaus, Nuschweg 2, Rothenburg ob der Tauber - Grundsatzbeschluss",
+        "isLinked": false
+      },
+      {
         "meeting": "2019-07-25",
         "date": "2019-07-25",
         "committee": "Stadtrat",
         "number": "5.2",
         "title": "Verkauf des ehem. Brauhauses, Nuschweg 2, Rothenburg ob der Tauber - Investorenangebotsverfahren - Feststellung des Bewertungsergebnisses",
         "isLinked": false
-      },
-      {
-        "meeting": "2018-11-29",
-        "date": "2018-11-29",
-        "committee": "Stadtrat",
-        "number": "9",
-        "title": "Ehem. Brauhaus, Nuschweg 2, Rothenburg ob der Tauber - Grundsatzentscheidung über zukünftige Nutzung",
-        "isLinked": false
       }
     ]
   },
   "spitalgasse": {
     "search": "Spitalgasse",
-    "matches": 67,
+    "matches": 68,
     "items": [
       {
         "meeting": "2026-02-26",
@@ -590,7 +598,7 @@
   },
   "friedhof": {
     "search": "Friedhof",
-    "matches": 25,
+    "matches": 26,
     "items": [
       {
         "meeting": "2026-11-26",
@@ -628,7 +636,7 @@
   },
   "kreuzung-bettenfeld-schnepfendorf": {
     "search": "Schnepfendorf",
-    "matches": 9,
+    "matches": 10,
     "items": [
       {
         "meeting": "2026-10-01",
@@ -655,11 +663,11 @@
         "isLinked": false
       },
       {
-        "meeting": "2017-09-18-bau",
-        "date": "2017-09-18",
-        "committee": "Bauausschuss",
-        "number": "2.5",
-        "title": "Bauvoranfrage - Neubau eines Einfamilienhauses, Schnepfendorf 7 (Flur-Nr. 838)",
+        "meeting": "2023-05-25",
+        "date": "2023-05-25",
+        "committee": "Stadtrat",
+        "number": "9.1",
+        "title": "Ortsverbindungsstraße Leuzenbronn-Schnepfendorf - Straßenbauarbeiten",
         "isLinked": false
       }
     ]
@@ -734,7 +742,7 @@
   },
   "campus": {
     "search": "Campus",
-    "matches": 19,
+    "matches": 20,
     "items": [
       {
         "meeting": "2025-09-25",
@@ -810,7 +818,7 @@
   },
   "mehrzweckhalle": {
     "search": "Mehrzweckhalle",
-    "matches": 81,
+    "matches": 82,
     "items": [
       {
         "meeting": "2021-02-11",
@@ -878,7 +886,7 @@
   },
   "bauschuttdeponie": {
     "search": "Gothsteige",
-    "matches": 8,
+    "matches": 10,
     "items": [
       {
         "meeting": "2026-11-26",
@@ -889,27 +897,27 @@
         "isLinked": false
       },
       {
+        "meeting": "2023-04-27",
+        "date": "2023-04-27",
+        "committee": "Stadtrat",
+        "number": "8.2",
+        "title": "Wertstoffhof, An der Gothsteige 10, Rothenburg ob der Tauber – Neubau eines Wertstoffhofs",
+        "isLinked": false
+      },
+      {
+        "meeting": "2023-01-19",
+        "date": "2023-01-19",
+        "committee": "Stadtrat",
+        "number": "2",
+        "title": "Neubau eines Wertstoffhofes an der Gothsteige 10, Rothenburg ob der Tauber Weiterführung der Baumaßnahme - Beauftragung weiterer Stufen des Ingenieurvertrages",
+        "isLinked": false
+      },
+      {
         "meeting": "2018-07-26",
         "date": "2018-07-26",
         "committee": "Stadtrat",
         "number": "8.3",
         "title": "Müllumladestation, An der Gothsteige 10, Rothenburg ob der Tauber - Baumeisterarbeiten",
-        "isLinked": false
-      },
-      {
-        "meeting": "2017-05-08-bau",
-        "date": "2017-05-08",
-        "committee": "Bauausschuss",
-        "number": "5.2",
-        "title": "Errichtung von Grundwassermessstellen im Bereich der Inertabfalldeponie An der Gothsteige 10",
-        "isLinked": false
-      },
-      {
-        "meeting": "2013-04-25",
-        "date": "2013-04-25",
-        "committee": "Stadtrat",
-        "number": "8.4",
-        "title": "Neubau einer Lager- und Gerätehalle, An der Gothsteige, Rothenburg ob der Tauber - Zimmererarbeiten",
         "isLinked": false
       }
     ]

@@ -46,6 +46,21 @@ describe("Anträge der Fraktionen", () => {
     }
   });
 
+  test("nennt mehr Gegenstimmen nur bei einer Abstimmung über die Zustimmung", () => {
+    const found = entries.filter(({ outcome }) => outcome === "gegenstimmen");
+
+    expect(found.length).toBeGreaterThan(0);
+    for (const { meeting, number } of found) {
+      const votes = motionData.resolutions[meeting][number];
+      const [, yes, no] = JSON.stringify(votes).match(
+        /(\d+) Ja-Stimmen?, (\d+) Gegenstimmen?/
+      );
+
+      expect(JSON.stringify(votes)).toContain("Dem Antrag wird zugestimmt");
+      expect(Number(no)).toBeGreaterThan(Number(yes));
+    }
+  });
+
   test("nennt nicht, wer bei der Abstimmung gefehlt hat", () => {
     expect(html).not.toContain("Abstimmung ohne");
   });

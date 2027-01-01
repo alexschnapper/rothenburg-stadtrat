@@ -1,0 +1,163 @@
+{
+  "meeting": {
+    "committee": "council",
+    "date": "2023-10-26",
+    "time": "19:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2023-10-19",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 28.09.2023",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Jahresrechnung 2022 der Stadt Rothenburg ob der Tauber",
+      "reference": "VL-239/2023",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Siehe Anlagen."
+        ],
+        "costs": [
+          "Siehe Anlagen."
+        ],
+        "decision": [
+          "Das Ergebnis der Jahresrechnung 2022 der Stadt Rothenburg ob der Tauber wird zur Kenntnis genommen. Die Jahresrechnung 2022 wird dem Rechnungsprüfungsamt der Stadt zur örtlichen Prüfung weitergeleitet (Art. 103 Abs. 1 GO)."
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "title": "Erste Änderung des Bebauungsplans XVI - Sondergebiet Nord - Drogeriemarkt; 1. Abwägung der eingegangenen Stellungnahmen der Behörden, Nachbargemeinden und sonstigen Träger öffentlicher Belange, sowie der Öffentlichkeit 2. Satzungsbeschluss",
+      "reference": "VL-230/2023",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "In der Zeit vom 15.08.2023 bis zum 18.09.2023 wurde die reguläre Beteiligung der Öffentlichkeit, sowie der Träger öffentlicher Belange und der Nachbargemeinden nach § 3 Abs. 2 und § 4 Abs. 2 BauGB durchgeführt.",
+          "Seitens der Behörden und sonstigen Träger öffentlicher Belange sind einige Stellungnahmen eingegangen, deren Inhalte zusammen mit den Abwägungsvorschlägen der Verwaltung in der beiliegenden Datei „Abwägungstabelle Beteiligung TöB vom 19.09.2023“ wiedergegeben sind. Relevante Änderungen der Planung haben sich daraus nicht ergeben, es kam lediglich zu redaktionellen Ergänzungen und genaueren Darstellungen in der Begründung. Insbesondere wurden weitere Hinweise zu wasserwirtschaftlichen und abfallrechtlichen Belangen eingefügt. Zudem mahnt der Verein Alt Rothenburg zur Begrenzung des Flächenverbrauchs die Anordnung der Stellplätze in einem Parkhaus an, anstatt die bislang ungenutzte Gewerbegebietsfläche im Süden des Plangebietes dafür zu verwenden. Außerdem sollten grünordnerische Festsetzungen nach dem „Schwammstadtprinzip“ aufgenommen werden. Beide Aspekte wurden bereits im Vorfeld von der Verwaltung gegenüber dem Investor angesprochen. Dieser ist jedoch der Meinung, dann wäre die Wirtschaftlichkeit nicht mehr gegeben und Parkhäuser würden von Einzelhandelskunden nicht angenommen. Deswegen wurde von diesen Forderungen Abstand genommen. Auch das Wasserwirtschaftsamt hat mit Verweis auf das Schwammstadtprinzip die Festsetzung von Grünbedachung, Fassadenbegrünungen und Speicherung von Niederschlagswasser angeregt.",
+          "Die beiliegenden Entwürfe der Bebauungsplanunterlagen wurden im Sinne dieser Abwägungsvorschläge geändert, sodass der Satzungsbeschluss nach Ansicht der Verwaltung auf dieser Grundlage gefasst werden kann. Im Anschluss wird der Bebauungsplan durch den Oberbürgermeister ausgefertigt und tritt mit der amtlichen Bekanntmachung in Kraft."
+        ],
+        "costs": [],
+        "decision": [
+          "1. Die im Rahmen der Beteiligung der Öffentlichkeit und der betroffenen Behörden und sonstigen Träger öffentlicher Belange, sowie der Nachbargemeinden eingegangenen Stellungnahmen werden im Sinne der Abwägungsvorschläge (siehe beiliegende Abwägungstabelle vom 19.09.2023) gewertet und dementsprechend berücksichtigt oder unberücksichtigt gelassen.",
+          "2. Die erste Änderung des Bebauungsplans XVI – Sondergebiet Nord – Drogeriemarkt inklusive Begründung wird gemäß § 10 BauGB als Satzung beschlossen. Sie ist durch den Oberbürgermeister auszufertigen und im Anschluss ortsüblich bekannt zu machen."
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Aufstellung des Bebauungsplans XXXVII „Solarpark am Bahngleis\" und Änderung des Flächennutzungsplans Tektur 17 „Solarpark am Bahngleis“; Billigungs- und Auslegungsbeschluss für die öffentliche Auslegung und zur Beteiligung der Träger öffentlicher Belange, Behörden und Nachbargemeinden",
+      "reference": "VL-257/2023",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "In der Zeit vom 10.11.2021 bis zum 13.12.2021 wurden die frühzeitigen Beteiligungen durch öffentliche Auslegung und Einholung der Stellungnahmen der Behörden und sonstigen Träger öffentlicher Belange, sowie der Nachbargemeinden durchgeführt, siehe VL-137/2021 und VL-238/2021.",
+          "In der Zwischenzeit wurde insbesondere der Umweltbericht (inklusive spezieller artenschutzrechtlicher Prüfung – saP) erarbeitet und die Flächensicherung abgeschlossen. Aus dem Rücklauf der Fachbehörden (hier insbesondere der Unteren Immissionsschutzbehörde, des Eisenbahnbundesamts und der Deutschen Bahn) ergibt sich, dass ein Blendgutachten erforderlich ist. Dieses kann erst in einem späteren Planungsstadium zusammen mit dem Belegungsplan erstellt werden und liegt voraussichtlich bis zum Satzungsbeschluss vor. Dennoch ist vorgesehen, eine Regelung in den Durchführungsvertrag aufzunehmen, dass Baurecht erst dann besteht, wenn ein Blendgutachten vorgelegt und der Belegungsplan auf dieser Grundlage mit den genannten Fachbehörden abgestimmt ist. Auch im Bebauungsplan ist eine entsprechende textliche Festsetzung enthalten.",
+          "Darüber hinaus wurden nur redaktionelle Änderungen und Hinweise in die Unterlagen aufgenommen. Im Durchführungsvertrag sollen außerdem Regelungen zum Rückbau der Anlage, zu den Pflanzgeboten sowie zur Kostentragung getroffen werden.",
+          "Die geänderten Unterlagen müssen vom Stadtrat gebilligt und zur Auslegung für die Dauer eines Monats beschlossen werden.",
+          "Es werden folgende Unterlagen öffentlich ausgelegt, wobei Planungsstand bei sämtlichen Entwürfen der 18.10.2023 ist:",
+          "– Abwägungstabelle (Stand: 18.10.2023)",
+          "– Planentwurf vorhabenbezogener „Bebauungsplan Nr. XXXVII – Solarpark am Bahngleis“",
+          "– Begründung zum „Bebauungsplan Nr. XXXVII – Solarpark am Bahngleis“",
+          "– Umweltbericht zum „Bebauungsplan Nr. XXXVII – Solarpark am Bahngleis“",
+          "– Planentwurf „Tektur 17 – Solarpark am Bahngleis“ des Flächennutzungsplanes",
+          "– Begründung zur „Tektur 17 – Solarpark am Bahngleis“ des Flächennutzungsplanes",
+          "– Umweltbericht zur „Tektur 17 – Solarpark am Bahngleis“ des Flächennutzungsplanes",
+          "– spezielle artenschutzrechtliche Prüfung (saP) vom 05.01.2023",
+          "– Stellungnahmen der Regierung von Mittelfranken vom 01.12.2021 und des Regionalen Planungsverbands vom 06.12.2021 mit Aussagen zu den Zielen der Raumordnung und des notwendigen ökologischen Ausgleichs",
+          "– Stellungnahme des Bayerischen Landesamtes für Umwelt vom 15.12.2023 mit Hinweisen zur Rohstoffgeologie",
+          "– Stellungnahmen des Amts für Ernährung, Landwirtschaft und Forsten vom 01.12.2021 und des Bayerischen Bauernverbands vom 15.12.2021 mit Aussagen zum Flächenverbrauch, zu Staubemissionen und notwendigen Abständen zu landwirtschaftlichen Flächen und Erschließungsanlagen",
+          "– Stellungnahmen der Deutschen Bahn AG vom 07.01.2023 und des Eisenbahnbundesamts vom 14.12.2021 mit Aussagen zu Emissionen des Bahnbetriebs, der Erfordernis eines Blendgutachtens und einer Einzäunung, sowie zu notwendigen Abständen und freizuhaltenden Flächen",
+          "Zu beachten ist hierbei, dass im Entwurf zum Umweltbericht des Bebauungsplans im Fließtext direkt über Tabelle 3 ein falscher Wert für die Eingriffs-/Ausgleichsbilanz angegeben ist. Wie sich aus der Berechnung in der Tabelle ergibt, beträgt die korrekte Zahl 66.920 Wertpunkte, siehe beiliegende E-Mail des Planungsbüros. Dies wird noch redaktionell angepasst."
+        ],
+        "costs": [
+          "Die Stadtwerke bieten der Stadt nach § 6 EEG 2023 einen Betrag i.H.v. 0,2 ct/kWh für die tatsächlich eingespeiste Strommenge an. Eine Regelung hierzu ist für den Durchführungsvertrag vorgesehen. Wenn alle Bauabschnitte mit insgesamt gut 25 MWp Leistung installiert worden sind, entspricht dies einem jährlichen Betrag von über 50.000 €. Nach Realisierung des ersten, für 2024 geplanten Bauabschnitts mit ca. 12 MWp Leistung werden dies ca. 25.000 € pro Jahr sein. Dies ist keine Pachtzahlung, sondern ein Beitrag zur Erhöhung der Akzeptanz der Anlage."
+        ],
+        "decision": [
+          "1. Die im Rahmen der frühzeitigen Beteiligung der Öffentlichkeit und der betroffenen Behörden und sonstigen Träger öffentlicher Belange, sowie der Nachbargemeinden eingegangenen Stellungnahmen werden im Sinne der Abwägungsvorschläge (siehe beiliegende Aufstellung vom 18.10.2023) gewertet und dementsprechend berücksichtigt oder unberücksichtigt gelassen.",
+          "2. Die vorliegenden Entwürfe zum vorhabenbezogenen „Bebauungsplan Nr. XXXVII – Solarpark am Bahngleis“ (Planungsstand: 18.10.2023) und der „Tektur 17 – Solarpark am Bahngleis“ des Flächennutzungsplanes (Planungsstand 18.10.2023) samt Begründungen und Umweltbericht werden gebilligt. Die reguläre Beteiligung der Öffentlichkeit nach § 3 Abs. 2 BauGB und der Behörden und sonstigen Träger öffentlicher Belange, sowie der Nachbargemeinden nach § 4 Abs. 2, § 2 Abs. 2 BauGB sind auf dieser Grundlage durchzuführen."
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "title": "Bauleitplanung der Stadt Rothenburg ob der Tauber; Verlängerung der Veränderungssperre vom 11.11.2021 für den Geltungsbereich des Bebauungsplans Nr. XXXVIII – \"Wohngebiet Blumenweg\"",
+      "reference": "VL-249/2023",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Am 11.11.2021 wurde eine Veränderungssperre für den Geltungsbereich des in Aufstellung befindlichen Bebauungsplans Nr. XXXVIII – „Wohngebiet Blumenweg“ erlassen.",
+          "Die Zweijahresfrist der Veränderungssperre läuft am 11.11.2023 ab und die Satzung tritt somit mit Ablauf des Tages vom 11.11.2023 außer Kraft.",
+          "In der Sitzung des Stadtrates am 30.09.2021 wurde der Aufstellungsbeschluss für den Bebauungsplan XXXVIII „Wohngebiet Blumenweg“ im vereinfachten Verfahren gem. § 13 a BauGB gefasst. Bisher befindet sich die Bebauungsplanung weiterhin in Aufstellung und es wurde noch kein rechtskräftiger Bebauungsplan erlassen. Dieses Gebiet soll weiterhin überplant werden.",
+          "Um diese Planungen zu sichern, soll die Veränderungssperre vom 11.11.2021 um ein Jahr nach § 17 Abs. 2 BauGB verlängert werden."
+        ],
+        "costs": [],
+        "decision": [
+          "Der Stadtrat beschließt die Satzung über die Verlängerung der Geltungsdauer der Veränderungssperre vom 11.11.2021 für den Geltungsbereich des in Aufstellung befindlichen Bebauungsplans Nr. XXXVIII „Wohngebiet Blumenweg“ gemäß beigefügtem Satzungstext zu erlassen."
+        ]
+      }
+    },
+    {
+      "number": "6",
+      "title": "Genehmigung einer außerplanmäßigen Ausgabe bei HhSt. 1.7919.9830",
+      "reference": "VL-266/2023",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Mit Bescheid vom 05.10.23 hat uns der Zweckverband Gewerbepark Rothenburg und Umland mitgeteilt, dass für das Haushaltsjahr 2023 eine Investitionskostenumlage erhoben wird. Für die Stadt Rothenburg beträgt diese gem. der Satzung des Zweckverbandes 28% von 60.000 €. Somit entfällt auf die Stadt ein Anteil von 16.800 €."
+        ],
+        "costs": [
+          "Haushaltsmittel sind bei der HhSt. 1.7919.9830 Investitionszuweisungen an Zweckverbände nicht eingeplant."
+        ],
+        "decision": [
+          "Die außerplanmäßige Ausgabe in Höhe von 16.800 € bei der HhSt. 1.7919.9830 wird genehmigt. Deckung erfolgt durch eine Ausgabeneinsparung beim 1.6320.9510 Sanierung Taubertalweg."
+        ]
+      }
+    },
+    {
+      "number": "7",
+      "title": "Abberufung einer/s zusätzlich bestellten Vertreters/-in die Schulverbandsversammlung des Schulverbandes Valentin-Ickelsamer-Mittelschule",
+      "reference": "VL-256/2023",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Die Anzahl der Vertreter/-innen der Stadt Rothenburg ob der Tauber in der Schulverbandsversammlung richtet sich nach Art. 9 Abs. 3 des Bayer. Schulfinanzierungsgesetzes (BaySchFG). Danach hat die Stadt Rothenburg o.d.T. in der Schulverbandsversammlung aktuell vier Vertreter/-innen. Gesetzlich vorgesehen ist die Mitgliedschaft des Oberbürgermeisters in der Schulverbandsversammlung. Seitens der Stadt sind aus der Mitte des Stadtrates noch drei weitere Vertreter/-innen in die Verbandsversammlung entsandt.",
+          "Die Entsendung weiterer Vertreter/-innen neben dem Oberbürgermeister richtet sich nach der Schülerzahl zum 01.10. jeden Jahres. Zum Stichtag 01.10.2023 ist die Schülerzahl aus Rothenburg auf 186 gefallen (vormals 201). Somit hat die Stadt einen der bestellten Vertreter/- innen aus der Schulverbandsversammlung wieder abzuberufen.",
+          "Die Gesamtzahl der Verbandsräte/-innen, die der Schulverbandsversammlung künftig angehören, beträgt somit wieder 3 Personen."
+        ],
+        "costs": [
+          "Entfällt."
+        ],
+        "decision": [
+          "Von den zusätzlich bestellten Verbandsräten/-innen für den Schulverband Valentin-Ickelsamer-Mittelschule wird wieder abberufen:",
+          "Verbandsrat/Verbandsrätin:",
+          "1. Stellvertreter/Stellvertreterin:",
+          "2. Stellvertreter/Stellvertreterin:"
+        ]
+      }
+    },
+    {
+      "number": "8",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "9",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}
