@@ -131,8 +131,9 @@ The deploy workflow (push to `main`) adds `?v=<build>` to CSS and JS URLs (`scri
 
 ## Contribution conventions
 
-- Branch prefixes: `feature/`, `fix/`, `docs/`, `refactor/`, `test/`. PRs go to `main` and are squash-merged; the PR template is in German.
-- PRs opened from the maintainer's account (`alexschnapper`) may be squash-merged without asking again once every GitHub check has passed and no item under "Prüfung" in the PR is still open. Never merge with failed, missing, or pending checks. Afterwards, check that the deployment succeeded. PRs from other people or bots need the maintainer's approval, and so do committing, pushing, and opening a PR.
+- Branch prefixes: `feature/`, `fix/`, `docs/`, `refactor/`, `test/`. Branch from `next`; PRs go to `next` (`gh pr create --base next`) and are squash-merged. The PR template is in German.
+- `next` collects changes, and only `main` is published. A release PR from `next` to `main` lists the included PRs, repeats their `Closes #…` lines (GitHub closes issues only on `main`), and is merged with a merge commit, never squashed. Once the tests on `main` have passed, run `git push origin origin/main:next`. Steps and urgent fixes: `CONTRIBUTING.md`, "Veröffentlichen".
+- PRs opened from the maintainer's account (`alexschnapper`) may be squash-merged into `next` without asking again once every GitHub check has passed and no item under "Prüfung" in the PR is still open. Never merge with failed, missing, or pending checks. Every merge into `main` needs the maintainer's explicit approval for that PR; afterwards, check that the deployment succeeded. PRs from other people or bots need the maintainer's approval, and so do committing, pushing, and opening a PR.
 - Record notable changes in `CHANGELOG.md` under `[Unreleased]` (Keep a Changelog, in German).
 - For layout or SVG changes, check 320×568, 375×667, 390×844, 768×1024, 844×390, and desktop: no horizontal overflow, no clipped text, all targets reachable. Include screenshots in the PR.
 - Information must not be conveyed by color alone.

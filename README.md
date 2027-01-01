@@ -105,8 +105,8 @@ Gezählt vom 28.12.2026 bis 01.01.2027:
 | Monat | Geschrieben | Neu gelesen | Erneut gelesen | Kosten ohne Abo, etwa |
 |-------|------------:|------------:|---------------:|----------------------:|
 | 12/2026 | 3,04 Mio. | 14,07 Mio. | 415,86 Mio. | 241 $ |
-| 01/2027 | 0,08 Mio. | 0,42 Mio. | 16,54 Mio. | 8 $ |
-| **Gesamt** | 3,12 Mio. | 14,49 Mio. | 432,40 Mio. | 249 $ |
+| 01/2027 | 0,19 Mio. | 1,04 Mio. | 27,63 Mio. | 17 $ |
+| **Gesamt** | 3,23 Mio. | 15,11 Mio. | 443,49 Mio. | 258 $ |
 <!-- token-usage:end -->
 
 - **Geschrieben** ist alles, was die KI ausgibt: Code, Texte und Zwischenschritte.
@@ -282,9 +282,10 @@ Der Ablauf in Worten:
 5. **Seiten erzeugen:** `npm run generate:pages` schreibt daraus die Seiten der
    Haushaltsjahre, Kopf und Fußzeile, den RSS-Feed und einige Zählungen.
 6. **Prüfen:** GitHub prüft jede Änderung automatisch, siehe [Tests](#tests).
-   Erst wenn alles bestanden ist, lässt sie sich in den Hauptzweig `main`
-   übernehmen.
-7. **Veröffentlichen:** Danach stellt GitHub die Website bereit. Die
+   Erst wenn alles bestanden ist, kommt sie in den Sammelzweig `next`. Die
+   Website ändert sich dadurch noch nicht.
+7. **Veröffentlichen:** Gesammelte Änderungen kommen nach einer Freigabe gemeinsam
+   in den Hauptzweig `main`. Danach stellt GitHub die Website bereit. Die
    Sitzungstermine kommen erst hier dazu: Montags und freitags wird der Kalender
    der Stadt abgerufen. Klappt das nicht, bleibt die bisherige Seite online.
    Ohne GitHub stellt `npm run build:site` dieselben Dateien in `_site` zusammen.
@@ -572,7 +573,7 @@ npm run test:report     # letzten Bericht der Browser-Tests öffnen
 ```
 
 GitHub Actions führt alle Prüfungen bei jedem Pull Request und bei jedem Push
-auf `main` aus. Die Browser-Tests laufen dort in vier Jobs gleichzeitig. Der Job
+auf `main` und `next` aus. Die Browser-Tests laufen dort in vier Jobs gleichzeitig. Der Job
 `tests` fasst alle Ergebnisse zusammen und wird nur grün, wenn alles bestanden
 ist. Die Berichte der Browser-Tests gibt es als Artefakte `playwright-report-…`.
 

@@ -27,6 +27,16 @@ test("prüft jedes Gerät vollständig", () => {
   }
 });
 
+// Auf "next" sammeln sich Änderungen. Online geht nur, was auf main liegt.
+test("prüft main und next, veröffentlicht aber nur main", () => {
+  const pushBranches = (file) =>
+    [...read(file).match(/\n {2}push:\n {4}branches:\n((?: {6}.*\n)+)/)[1].matchAll(/- (\S+)/g)]
+      .map(([, branch]) => branch);
+
+  expect(pushBranches("tests.yml")).toEqual(["main", "next"]);
+  expect(pushBranches("deploy-pages.yml")).toEqual(["main"]);
+});
+
 // Nur der Job "tests" ist auf GitHub Pflicht. Ein übersprungener Job gilt
 // dort als bestanden, deshalb muss er immer laufen und jedes Ergebnis prüfen.
 test("lässt die Pflichtprüfung nur bestehen, wenn alles bestanden ist", () => {
