@@ -30,7 +30,7 @@ test.describe("Seite Stadtrat", () => {
 
     await expect(page.locator(".person-card:visible")).toHaveCount(24);
     await expect(page.locator(".council-map-leaders li:visible")).toHaveCount(3);
-    await expect(page.locator(".committee-card:visible")).toHaveCount(5);
+    await expect(page.locator('[id^="ausschuss-"]:visible')).toHaveCount(5);
     await expect(page.locator(".council-share")).toHaveText(
       "7 Frauen und 17 Männer, Frauenanteil 29 %"
     );
@@ -93,7 +93,7 @@ test.describe("Seite Stadtrat", () => {
 
     await expect(page.locator(".committee-next:visible")).toHaveCount(0);
     await expect(page.locator("#committeeDates")).toBeHidden();
-    await expect(page.locator(".committee-card")).toHaveCount(5);
+    await expect(page.locator('[id^="ausschuss-"]')).toHaveCount(5);
   });
 
   test("nennt den Stand und einen Weg, Fehler zu melden", async ({ page }) => {
@@ -105,6 +105,37 @@ test.describe("Seite Stadtrat", () => {
     await expect(
       section.getByRole("link", { name: "Fehler auf GitHub melden" })
     ).toHaveAttribute("href", /\/issues\/new\/choose$/);
+  });
+
+  test("führt von der Person zu ihren weiteren Aufgaben", async ({ page }) => {
+    await page.goto("/stadtrat.html");
+
+    const person = page.locator("#person-l01");
+
+    await expect(
+      person.getByRole("list", { name: "Weitere Aufgaben" }).getByRole("listitem")
+    ).toHaveText([
+      "Zweckverband Industrie-/Gewerbepark Rothenburg und Umland Vertretung",
+      "Pflegschaft Musikschule",
+      "Familienbeirat Vertretung",
+      "Verein für Städtepartnerschaften und internationale Begegnungen"
+    ]);
+    await person.getByRole("link", { name: "Pflegschaft Musikschule" }).click();
+
+    const duty = page.locator("#aufgabe-pflegschaften");
+
+    await expect(duty).toBeInViewport();
+    await expect(duty.getByRole("listitem")).toHaveCount(9);
+    await expect(
+      duty.getByRole("link", { name: "Beschluss vom 12.05.2026, Punkt 16" })
+    ).toHaveAttribute("href", "sitzungen.html?sitzung=2026-05-12#top-16");
+  });
+
+  test("nennt Bestellungen, deren Beschlusstext fehlt", async ({ page }) => {
+    await page.goto("/stadtrat.html");
+    await expect(
+      page.getByRole("region", { name: "Weitere Aufgaben" })
+    ).toContainText("Noch nicht eingepflegt: Zweckverband Vereinigte Sparkassen");
   });
 
   test("führt zum Sitzplan", async ({ page }) => {

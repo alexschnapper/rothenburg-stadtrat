@@ -4,9 +4,10 @@ import { fileURLToPath } from "node:url";
 import { municipality } from "./municipality.mjs";
 
 /*
- * Inhalt der Seite "Stadtrat": Übersicht, Fraktionen mit Mitgliedern und
- * Ausschüsse. Er steht fertig im HTML und ist damit ohne JavaScript lesbar.
- * Die Besetzung der Ausschüsse stammt aus data/committee-members.json.
+ * Inhalt der Seite "Stadtrat": Übersicht, Fraktionen mit Mitgliedern,
+ * Ausschüsse und weitere Aufgaben. Er steht fertig im HTML und ist damit ohne
+ * JavaScript lesbar. Die Besetzung der Ausschüsse stammt aus
+ * data/committee-members.json, die Aufgaben aus data/council-duties.json.
  */
 const root = new URL("../", import.meta.url);
 const PAGE = "stadtrat.html";
@@ -126,6 +127,7 @@ export function createCouncilPage({
   councilMembers,
   officials,
   committeeData,
+  dutyData,
   agendaIds
 }) {
   const { committees, composition, meeting, item, chairItem, term } =
@@ -138,8 +140,8 @@ export function createCouncilPage({
         councilMembers.find(({ personId }) => personId === id)?.factionId
     );
   const personLink = (id) => `<a href="#${id}">${nameOf(id)}</a>`;
-  const sourceLink = (number) =>
-    `<a href="sitzungen.html?sitzung=${meeting}#top-${number}">Beschluss vom ${germanDate(meeting)}, Punkt ${number}</a>`;
+  const sourceLink = (number, date = meeting) =>
+    `<a href="sitzungen.html?sitzung=${date}#top-${number}">Beschluss vom ${germanDate(date)}, Punkt ${number}</a>`;
   const membersOf = (faction) =>
     councilMembers
       .filter(({ factionId }) => factionId === faction.id)
@@ -231,6 +233,22 @@ ${committees
     const deputies = committees.filter(({ deputies: list }) =>
       Object.values(list).flat().includes(personId)
     );
+    const duties = dutyData.duties.flatMap((duty) =>
+      duty.entries
+        .filter(
+          (entry) =>
+            entry.personId === personId || entry.deputies.includes(personId)
+        )
+        .map((entry) => {
+          const text = entry.label
+            ? `${duty.entryPrefix} ${entry.label}`.trim()
+            : duty.name;
+
+          return `<li><a href="#aufgabe-${duty.id}">${escapeHtml(text)}</a>${
+            entry.personId === personId ? "" : " <small>Vertretung</small>"
+          }</li>`;
+        })
+    );
     // Der Platz im Saal gehört zum Sitzplan.
     const role = office.replace(/, Platz bei der Stadtspitze$/, "");
     const roleIn = ({ id, chair, deputyChair, name }) =>
@@ -253,6 +271,10 @@ ${role ? `              <p>${escapeHtml(role)}</p>\n` : ""}${
 }${
   deputies.length > 0
     ? `              <p class="person-note">Vertretung: ${deputies.map(({ name }) => escapeHtml(name)).join(", ")}</p>\n`
+    : ""
+}${
+  duties.length > 0
+    ? `              <h5 id="aufgaben-${personId}">Weitere Aufgaben</h5>\n              <ul class="person-committees" role="list" aria-labelledby="aufgaben-${personId}">${duties.join("")}</ul>\n`
     : ""
 }            </div>
           </li>`;
@@ -338,6 +360,38 @@ ${factions
         </li>`;
   };
 
+  const lordMayor = leaders.find(({ type }) => type === "lord-mayor");
+
+  const createDutyEntry = ({ label, personId, deputies }) => {
+    const faction = escapeHtml(factionOf(personId).shortName);
+
+    return `            <li>${label ? `<strong>${escapeHtml(label)}:</strong> ` : ""}${personLink(personId)} (${faction})${
+      deputies.length > 0
+        ? `<small>Vertretung: ${deputies.map(personLink).join(", ")}</small>`
+        : ""
+    }</li>`;
+  };
+
+  const createDuty = (duty) => {
+    const list = duty.ordered ? "ol" : "ul";
+
+    return `        <li class="committee-card" id="aufgabe-${duty.id}">
+          <h3>${escapeHtml(duty.name)}</h3>
+${duty.note ? `          <p class="person-note">${escapeHtml(duty.note)}</p>\n` : ""}          <${list} class="duty-list"${duty.ordered ? "" : ' role="list"'}>
+${duty.withLordMayor ? `            <li>${personLink(lordMayor.personId)} (${escapeHtml(lordMayor.office)})</li>\n` : ""}${duty.entries.map(createDutyEntry).join("\n")}
+          </${list}>
+          <p class="person-note">Quelle: ${sourceLink(duty.item, duty.meeting)}</p>
+        </li>`;
+  };
+
+  // Bestellungen, deren Beschlusstext noch fehlt
+  const missingDuties = dutyData.missing
+    .map(
+      (duty) => `
+      <p class="person-note">Noch nicht eingepflegt: ${escapeHtml(duty.name)}. Der Stadtrat hat darüber am ${germanDate(duty.meeting)} beraten (<a href="sitzungen.html?sitzung=${duty.meeting}#top-${duty.item}">Punkt ${duty.item}</a>), der Beschlusstext mit den Namen fehlt hier noch.</p>`
+    )
+    .join("");
+
   return `${overview}
 
 ${factionList}
@@ -349,6 +403,14 @@ ${factionList}
       <ul class="committee-grid" role="list">
 ${committees.map(createCommittee).join("\n")}
       </ul>
+    </section>
+
+    <section aria-labelledby="aufgaben">
+      <h2 id="aufgaben">Weitere Aufgaben</h2>
+      <p>Der Stadtrat bestellt Mitglieder auch für Verbände, den Aufsichtsrat der Stadtwerke, Pflegschaften und Beiräte. Hier stehen nur die Ratsmitglieder und der Oberbürgermeister. Andere Personen, die in den Beschlüssen genannt sind, fehlen.</p>
+      <ul class="committee-grid" role="list">
+${dutyData.duties.map(createDuty).join("\n")}
+      </ul>${missingDuties}
     </section>
 
     <section class="council-room" aria-labelledby="roomTitle">
@@ -388,6 +450,7 @@ export function readCouncilData() {
     councilMembers: read("council-members.json"),
     officials: read("officials.json"),
     committeeData: read("committee-members.json"),
+    dutyData: read("council-duties.json"),
     agendaIds: read("agendas/index.json")
   };
 }

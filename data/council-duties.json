@@ -1,0 +1,143 @@
+{
+  "duties": [
+    {
+      "id": "stellvertretung",
+      "name": "Weitere Stellvertretung der Bürgermeister",
+      "meeting": "2026-05-12",
+      "item": "7",
+      "ordered": true,
+      "withLordMayor": false,
+      "entryPrefix": "",
+      "note": "Sie vertreten den Oberbürgermeister und die beiden weiteren Bürgermeister, in dieser Reihenfolge.",
+      "entries": [
+        { "label": "", "personId": "person-u03", "deputies": [] },
+        { "label": "", "personId": "person-r03", "deputies": [] },
+        { "label": "", "personId": "person-l08", "deputies": [] }
+      ]
+    },
+    {
+      "id": "stadtwerke",
+      "name": "Aufsichtsrat der Stadtwerke",
+      "meeting": "2026-05-12",
+      "item": "15",
+      "ordered": false,
+      "withLordMayor": true,
+      "entryPrefix": "",
+      "note": "",
+      "entries": [
+        { "label": "", "personId": "person-peter-wack", "deputies": [] },
+        { "label": "", "personId": "person-l03", "deputies": [] },
+        { "label": "", "personId": "person-l02", "deputies": [] },
+        { "label": "", "personId": "person-r07", "deputies": [] },
+        { "label": "", "personId": "person-r04", "deputies": [] },
+        { "label": "", "personId": "person-r09", "deputies": [] },
+        { "label": "", "personId": "person-u03", "deputies": [] },
+        { "label": "", "personId": "person-u05", "deputies": [] },
+        { "label": "", "personId": "person-l09", "deputies": [] },
+        { "label": "", "personId": "person-r03", "deputies": [] }
+      ]
+    },
+    {
+      "id": "gewerbepark",
+      "name": "Zweckverband Industrie-/Gewerbepark Rothenburg und Umland",
+      "meeting": "2026-05-12",
+      "item": "12",
+      "ordered": false,
+      "withLordMayor": true,
+      "entryPrefix": "",
+      "note": "",
+      "entries": [
+        { "label": "", "personId": "person-l06", "deputies": ["person-l01", "person-l07"] },
+        { "label": "", "personId": "person-r08", "deputies": ["person-r09", "person-r04"] },
+        { "label": "", "personId": "person-u03", "deputies": ["person-u05", "person-u04"] }
+      ]
+    },
+    {
+      "id": "schulverband",
+      "name": "Schulverband Valentin-Ickelsamer-Mittelschule",
+      "meeting": "2026-05-12",
+      "item": "13",
+      "ordered": false,
+      "withLordMayor": true,
+      "entryPrefix": "",
+      "note": "",
+      "entries": [
+        { "label": "", "personId": "person-peter-wack", "deputies": ["person-l02", "person-l04"] },
+        { "label": "", "personId": "person-r07", "deputies": ["person-r08", "person-r09"] }
+      ]
+    },
+    {
+      "id": "fernwasser",
+      "name": "Zweckverband Fernwasserversorgung Franken",
+      "meeting": "2026-05-12",
+      "item": "14",
+      "ordered": false,
+      "withLordMayor": true,
+      "entryPrefix": "",
+      "note": "",
+      "entries": [
+        { "label": "", "personId": "person-u05", "deputies": ["person-r01"] }
+      ]
+    },
+    {
+      "id": "pflegschaften",
+      "name": "Pflegschaften",
+      "meeting": "2026-05-12",
+      "item": "16",
+      "ordered": false,
+      "withLordMayor": false,
+      "entryPrefix": "Pflegschaft",
+      "note": "Je ein Ratsmitglied ist für eine Einrichtung oder ein Tätigkeitsgebiet der Stadt bestellt.",
+      "entries": [
+        { "label": "Schule und Erziehung", "personId": "person-r08", "deputies": [] },
+        { "label": "Sportanlagen", "personId": "person-peter-wack", "deputies": [] },
+        { "label": "Spielplätze, Grünanlagen u. Friedhof", "personId": "person-l09", "deputies": [] },
+        { "label": "Bäder", "personId": "person-u03", "deputies": [] },
+        { "label": "RothenburgMuseum", "personId": "person-u04", "deputies": [] },
+        { "label": "Jugendzentrum u. -beauftragte", "personId": "person-l10", "deputies": [] },
+        { "label": "Musikschule", "personId": "person-l01", "deputies": [] },
+        { "label": "Stadtarchiv", "personId": "person-r05", "deputies": [] },
+        { "label": "Stadtbücherei", "personId": "person-r03", "deputies": [] }
+      ]
+    },
+    {
+      "id": "beiraete",
+      "name": "Beiräte",
+      "meeting": "2026-06-25",
+      "item": "4",
+      "ordered": false,
+      "withLordMayor": false,
+      "entryPrefix": "",
+      "note": "Je ein Ratsmitglied ohne Stimmrecht, bestellt bis zum 24.06.2028. Für den Inklusionsbeirat und den Migrationsbeirat nennt die Vorlage keine Vertretung.",
+      "entries": [
+        { "label": "Familienbeirat", "personId": "person-l03", "deputies": ["person-l01"] },
+        { "label": "Inklusionsbeirat", "personId": "person-l10", "deputies": [] },
+        { "label": "Jugendbeirat", "personId": "person-u02", "deputies": ["person-u01"] },
+        { "label": "Migrationsbeirat", "personId": "person-r06", "deputies": [] },
+        { "label": "Seniorenbeirat", "personId": "person-r03", "deputies": ["person-r02"] }
+      ]
+    },
+    {
+      "id": "staedtepartnerschaften",
+      "name": "Verein für Städtepartnerschaften und internationale Begegnungen",
+      "meeting": "2026-05-12",
+      "item": "17",
+      "ordered": false,
+      "withLordMayor": true,
+      "entryPrefix": "",
+      "note": "",
+      "entries": [
+        { "label": "", "personId": "person-r03", "deputies": [] },
+        { "label": "", "personId": "person-u05", "deputies": [] },
+        { "label": "", "personId": "person-l01", "deputies": [] }
+      ]
+    }
+  ],
+  "missing": [
+    {
+      "name": "Zweckverband Vereinigte Sparkassen Stadt und Landkreis Ansbach",
+      "meeting": "2026-05-21",
+      "item": "2"
+    }
+  ]
+}

@@ -266,6 +266,33 @@
   line-height: 1.6;
 }
 
+.person-card h5 {
+  margin: var(--space-3) 0 0;
+  font-size: var(--text-sm);
+}
+
+.person-card h5 + .person-committees {
+  margin-top: var(--space-1);
+}
+
+.council-page .committee-card .duty-list {
+  margin-top: var(--space-3);
+}
+
+.council-page .committee-card ol.duty-list {
+  margin-bottom: 0;
+  padding-left: var(--space-5);
+}
+
+.duty-list li {
+  padding: var(--space-1) 0;
+  line-height: 1.5;
+}
+
+.duty-list small {
+  display: block;
+}
+
 .council-faction + .council-faction {
   margin-top: var(--space-8);
 }
@@ -367,6 +394,7 @@
 /* Namen werden nicht getrennt. */
 .person-card h3,
 .person-card h4,
-.committee-card dd {
+.committee-card dd,
+.duty-list a {
   hyphens: manual;
 }
