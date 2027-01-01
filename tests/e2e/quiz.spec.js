@@ -277,6 +277,33 @@ test.describe("Quiz", () => {
     await expect(heading).toContainText("Frage 1 von 6");
   });
 
+  test("Spielanleitung erscheint mit Teams und Moderation", async ({ page }) => {
+    await page.goto("/quiz.html");
+    const rules = page.locator(".quiz-rules");
+    const teams = page.getByLabel("Wer spielt?");
+    const moderation = page.getByRole("checkbox", { name: /^Mit Moderation/ });
+    const timing = page.getByRole("checkbox", { name: /Mit Countdown/ });
+
+    await expect(rules).toBeHidden();
+    await teams.selectOption("4 Teams");
+    await expect(page.getByRole("region", { name: "So spielt ihr in Teams" })).toBeVisible();
+    await expect(rules).toContainText("Bildet 4 Teams");
+    await expect(rules).toContainText("60 Sekunden");
+    await expect(page.locator("#quizStatus")).toContainText("Spielanleitung");
+    await timing.uncheck();
+    await expect(rules).not.toContainText("Sekunden");
+
+    await moderation.check();
+    await expect(
+      page.getByRole("region", { name: "So läuft das Quiz mit Moderation" })
+    ).toContainText("kreuzt an");
+    await teams.selectOption("Ohne Teams");
+    await expect(rules).toContainText("Handzeichen");
+    await expect(rules).not.toContainText("Punkt");
+    await moderation.uncheck();
+    await expect(rules).toBeHidden();
+  });
+
   test("zwei Teams spielen reihum bis zum Ergebnis", async ({ page }) => {
     await page.goto("/quiz.html");
     await page.getByLabel("Wer spielt?").selectOption("2 Teams");
@@ -356,6 +383,7 @@ test.describe("Quiz", () => {
       await expect(heading).toBeFocused();
       await expect(page.getByRole("timer")).toHaveCount(0);
       await expect(letters).toHaveText(index % 3 === 0 ? ["A", "B", "C", "D"] : ["A", "B", "C"]);
+      await expect(page.locator(".quiz-call")).toContainText("Sagt den Buchstaben laut");
       await expect(page.locator(".quiz-verdict, .is-correct, #quiz .is-target")).toHaveCount(0);
 
       // Alles mit der Tastatur

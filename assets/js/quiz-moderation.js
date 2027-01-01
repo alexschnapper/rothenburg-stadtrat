@@ -189,8 +189,16 @@ function showModeratedQuestion() {
     revealQuiz();
   };
 
+  // Die Antworten sind keine Knöpfe, das muss dabeistehen.
   area.append(
     ...create(question, false),
+    createElement(
+      "p",
+      "quiz-hint quiz-call",
+      `Sagt den Buchstaben laut oder schreibt ihn auf. ${
+        isTeamRound() ? "Punkte gibt es nach der Auflösung." : "Danach kommt die Auflösung."
+      }`
+    ),
     createElement(
       "div",
       "quiz-actions",

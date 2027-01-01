@@ -866,7 +866,7 @@ function startRound(mode) {
 
 const describeSingle = () => (quizState.isModerated ? "Ohne Teams" : "Allein");
 
-function createTeamSelect() {
+function createTeamSelect(onChange) {
   const select = createElement("select");
 
   for (let teams = 1; teams <= TEAM_MAXIMUM; teams += 1) {
@@ -882,6 +882,7 @@ function createTeamSelect() {
 
   select.addEventListener("change", () => {
     quizState.teams = Number(select.value);
+    onChange();
   });
 
   return createElement("label", "quiz-teams", "Wer spielt?", select);
@@ -897,20 +898,91 @@ function createCheckOption(text, isChecked, onChange) {
   return createElement("label", "quiz-timing", checkbox, ` ${text}`);
 }
 
-// Auswahl vor dem Start: Teams, Moderation und Countdown
+// Schritte der Spielanleitung, allein ohne Moderation braucht es keine.
+function describeRules() {
+  const { teams, isModerated, isTimed } = quizState;
+
+  if (isModerated) {
+    return {
+      title: "So läuft das Quiz mit Moderation",
+      steps: [
+        "Zeige diese Seite auf einem Beamer oder Fernseher. Eine Person moderiert und bedient das Gerät.",
+        isTeamRound()
+          ? `Bildet ${teams} Teams. Alle beantworten dieselben sechs Fragen, zum Beispiel mit dem Buchstaben auf einem Zettel.`
+          : "Alle raten bei denselben sechs Fragen mit, zum Beispiel per Handzeichen für A, B oder C.",
+        "Die Antworten lassen sich nicht anklicken. Haben sich alle festgelegt, drückt die Moderation auf „Auflösung zeigen“.",
+        ...(isTeamRound()
+          ? [
+              "Die Moderation kreuzt an, welche Teams richtig lagen. Dafür gibt es je einen Punkt, beim Zeitstrahl nur für die ganze Reihenfolge.",
+              "Nach sechs Fragen gewinnt das Team mit den meisten Punkten."
+            ]
+          : [])
+      ]
+    };
+  }
+
+  return isTeamRound()
+    ? {
+        title: "So spielt ihr in Teams",
+        steps: [
+          `Bildet ${teams} Teams und legt fest, wer welche Nummer hat. Ihr braucht nur dieses eine Gerät.`,
+          "Wählt unten ein Spiel. Team 1 beginnt, danach geht es reihum. Oben steht immer, wer dran ist.",
+          "Das Team berät sich und gibt eine gemeinsame Antwort." +
+            (isTimed ? ` Dafür hat es ${QUIZ_SECONDS} Sekunden.` : ""),
+          "Nach der Auflösung gebt ihr das Gerät weiter. Erst das nächste Team drückt auf „Weiter mit Team …“" +
+            (isTimed ? ", denn dann läuft seine Zeit." : "."),
+          `Jedes Team bekommt drei Fragen mit je bis zu ${QUIZ_POINTS} Punkten. Die meisten Punkte gewinnen.`
+        ]
+      }
+    : null;
+}
+
+// Auswahl vor dem Start: Teams, Moderation, Countdown und dazu die Anleitung
 function createOptions() {
-  const teams = createTeamSelect();
+  const rules = createElement("section", "quiz-rules");
+  const showRules = () => {
+    const content = describeRules();
+
+    rules.hidden = !content;
+    rules.replaceChildren();
+
+    if (content) {
+      const title = createElement("h3", "", content.title);
+
+      title.id = "quizRulesTitle";
+      rules.append(
+        title,
+        createElement(
+          "ol",
+          "",
+          ...content.steps.map((step) => createElement("li", "", step))
+        )
+      );
+    }
+  };
+  // Nur ansagen, dass es sie gibt: Der ganze Text wäre als Ansage zu lang.
+  const announceRules = () => {
+    setQuizStatus(
+      rules.hidden ? "" : "Die Spielanleitung steht unter den Einstellungen."
+    );
+  };
+  const teams = createTeamSelect(() => {
+    showRules();
+    announceRules();
+  });
   const timing = createCheckOption(
     `Mit Countdown, ${QUIZ_SECONDS} Sekunden je Frage`,
     quizState.isTimed,
     (isChecked) => {
       quizState.isTimed = isChecked;
+      showRules();
     }
   );
   // Mit Moderation bestimmt sie das Tempo.
   const update = () => {
     timing.hidden = quizState.isModerated;
     teams.querySelector("option").textContent = describeSingle();
+    showRules();
   };
   const moderation = createCheckOption(
     "Mit Moderation: große Schrift, Auflösung auf Knopfdruck",
@@ -918,12 +990,20 @@ function createOptions() {
     (isChecked) => {
       quizState.isModerated = isChecked;
       update();
+      announceRules();
     }
   );
 
   update();
 
-  return createElement("div", "quiz-options", teams, moderation, timing);
+  rules.setAttribute("aria-labelledby", "quizRulesTitle");
+
+  return createElement(
+    "div",
+    "",
+    createElement("div", "quiz-options", teams, moderation, timing),
+    rules
+  );
 }
 
 function showStart(isFirst = false) {
