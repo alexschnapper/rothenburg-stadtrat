@@ -75,10 +75,58 @@ function drawQuizIcon(context, left, top, size) {
   context.restore();
 }
 
-function createShareImage(points, questionPoints, game) {
+/*
+ * Inhalt von Bild und Text: "title" steht groß oben, "boxes" sind die Kästen
+ * darunter. Die Zahl steht immer dabei, die Farbe ist nur Zugabe.
+ */
+function createSoloShare(questionPoints, game) {
+  const points = sumPoints(questionPoints);
+  const maximum = questionPoints.length * QUIZ_POINTS;
+  const score = `${points} von ${maximum} Punkten`;
+
+  return {
+    title: String(points),
+    titleSize: 230,
+    subtitle: `von ${maximum} Punkten`,
+    boxes: questionPoints.map((value) => ({
+      value,
+      isFull: value === QUIZ_POINTS
+    })),
+    caption: `„${game}“, Punkte je Frage`,
+    isCheer: points / maximum >= SHARE_CHEER,
+    description: score,
+    message: `Ich habe ${score} im Quiz zu Rothenburg ob der Tauber. Spiel mit: ${QUIZ_URL}`
+  };
+}
+
+function createTeamShare(totals, game) {
+  const winners = findWinners(totals);
+  const best = Math.max(...totals);
+  const maximum = TEAM_LENGTH * QUIZ_POINTS;
+  const isDraw = winners.length === totals.length;
+  const description = describeWinners(totals);
+
+  return {
+    title: isDraw
+      ? "Unentschieden"
+      : winners.length > 1 ? "Gleichstand" : `Team ${winners[0]} gewinnt`,
+    titleSize: 120,
+    subtitle: `mit ${winners.length > 1 ? "je " : ""}${best} von ${maximum} Punkten`,
+    boxes: totals.map((value, index) => ({
+      value,
+      label: `Team ${index + 1}`,
+      isFull: !isDraw && value === best
+    })),
+    caption: `„${game}“, Punkte je Team`,
+    isCheer: best / maximum >= SHARE_CHEER,
+    description,
+    message: `${description}. So ging unser Quiz zu Rothenburg ob der Tauber aus. Spielt mit: ${QUIZ_URL}`
+  };
+}
+
+function createShareImage(share) {
   const canvas = createElement("canvas", "quiz-share-image");
   const context = canvas.getContext("2d");
-  const maximum = questionPoints.length * QUIZ_POINTS;
   const middle = SHARE_WIDTH / 2;
   const write = (text, x, y, size, color, weight = 700) => {
     context.font = `${weight} ${size}px ${SHARE_FONT}`;
@@ -111,18 +159,19 @@ function createShareImage(points, questionPoints, game) {
   drawQuizIcon(context, middle - 52, 36, 104);
   write("Quiz zu Stadtrat und Haushalt", middle, 190, 42, "#7c5a1a");
   write("Rothenburg ob der Tauber", middle, 260, 64, "#24211e", 800);
-  write(String(points), middle, 480, 230, "#24211e", 800);
-  write(`von ${maximum} Punkten`, middle, 550, 52, "#24211e");
+  write(share.title, middle, share.boxes[0].label ? 420 : 480, share.titleSize, "#24211e", 800);
+  write(share.subtitle, middle, share.boxes[0].label ? 495 : 550, 52, "#24211e");
 
-  // Punkte je Frage, die Zahl steht immer dabei
   const size = 88;
-  const gap = 20;
-  const start =
-    middle - (questionPoints.length * (size + gap) - gap) / 2;
+  const gap = share.boxes[0].label ? 60 : 20;
+  const start = middle - (share.boxes.length * (size + gap) - gap) / 2;
 
-  questionPoints.forEach((value, index) => {
-    const isFull = value === QUIZ_POINTS;
+  share.boxes.forEach(({ value, label, isFull }, index) => {
     const x = start + index * (size + gap);
+
+    if (label) {
+      write(label, x + size / 2, 570, 32, "#24211e");
+    }
 
     box(
       x, 586, size, size, 20,
@@ -131,9 +180,9 @@ function createShareImage(points, questionPoints, game) {
     );
     write(String(value), x + size / 2, 647, 48, isFull ? "#ffffff" : "#24211e");
   });
-  write(`„${game}“, Punkte je Frage`, middle, 720, 32, "#5f5b55", 400);
+  write(share.caption, middle, 720, 32, "#5f5b55", 400);
 
-  if (points / maximum >= SHARE_CHEER) {
+  if (share.isCheer) {
     box(middle - 270, 752, 540, 84, 42, "#ffe9a8", "#24211e");
     write("Es lebe Rothenburg!", middle, 809, 46, "#24211e", 800);
   }
@@ -155,7 +204,7 @@ function createShareImage(points, questionPoints, game) {
   canvas.setAttribute("role", "img");
   canvas.setAttribute(
     "aria-label",
-    `Bild zum Teilen: ${points} von ${maximum} Punkten, mit QR-Code zum Quiz`
+    `Bild zum Teilen: ${share.description}, mit QR-Code zum Quiz`
   );
 
   return canvas;
@@ -173,15 +222,13 @@ function shareFileName(date) {
   return `quiz.rothenburg.digital-${day}-${pad(date.getHours())}${pad(date.getMinutes())}.png`;
 }
 
-function createShareArea(points, questionPoints, game) {
-  const canvas = createShareImage(points, questionPoints, game);
+function createShareArea(share) {
+  const canvas = createShareImage(share);
+  const { message } = share;
   const area = createElement("section", "quiz-share");
   const heading = createElement("h3", "", "Ergebnis teilen");
   const actions = createElement("div", "quiz-actions");
   const status = createElement("p", "quiz-share-status");
-  const message =
-    `Ich habe ${points} von ${questionPoints.length * QUIZ_POINTS} Punkten im Quiz ` +
-    `zu Rothenburg ob der Tauber. Spiel mit: ${QUIZ_URL}`;
   const text = createElement("p", "quiz-share-text", message);
   const copyText = async () => {
     status.textContent = "";

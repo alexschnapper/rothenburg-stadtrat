@@ -277,6 +277,102 @@ test.describe("Quiz", () => {
     await expect(heading).toContainText("Frage 1 von 6");
   });
 
+  test("zwei Teams spielen reihum bis zum Ergebnis", async ({ page }) => {
+    await page.goto("/quiz.html");
+    await page.getByLabel("Wer spielt?").selectOption("2 Teams");
+    await page.getByRole("button", { name: /^Schätzrunde/ }).click();
+
+    const heading = page.locator("#quiz h2");
+    const table = page.getByRole("table", { name: "Punktestand" });
+    const totals = [0, 0];
+
+    for (let index = 0; index < 6; index += 1) {
+      const team = index % 2;
+      const round = Math.floor(index / 2);
+
+      await expect(heading).toContainText(`Team ${team + 1} Frage ${round + 1} von 3`);
+      await expect(heading).toBeFocused();
+
+      if (round > 0) {
+        await expect(heading).toContainText(
+          `bisher ${totals[team]} von ${round * 3} Punkten`
+        );
+      }
+
+      await page.locator(".quiz-choices button").first().click();
+      totals[team] += Number(await page.locator(".quiz-verdict .quiz-badge").textContent());
+
+      if (index < 5) {
+        await expect(table.locator("tbody tr").nth(team).locator("td").last()).toHaveText(
+          String(totals[team])
+        );
+        await page
+          .getByRole("button", { name: `Weiter mit Team ${((index + 1) % 2) + 1}` })
+          .click();
+      }
+    }
+
+    await page.getByRole("button", { name: "Ergebnis ansehen" }).click();
+
+    const [first, second] = totals;
+    const result =
+      first === second
+        ? `Unentschieden: alle Teams mit ${first} von 9 Punkten`
+        : `Team ${first > second ? 1 : 2} gewinnt mit ${Math.max(first, second)} von 9 Punkten`;
+
+    await expect(heading).toHaveText(result);
+    await expect(table.locator("tbody td:last-child")).toHaveText(totals.map(String));
+    await expect(
+      page.getByRole("img", { name: `Bild zum Teilen: ${result}, mit QR-Code zum Quiz` })
+    ).toBeVisible();
+    await expect(page.locator(".quiz-share-text")).toContainText(`${result}. So ging`);
+    await page.getByText("Alle Fragen zum Nachlesen").click();
+    await expect(page.locator(".quiz-solution > li")).toHaveCount(6);
+    await expect(page.locator(".quiz-solution > li").nth(1)).toContainText("Team 2: ");
+
+    // Die Wahl gilt auch für die nächste Runde und lässt sich wieder ändern.
+    await page.getByRole("button", { name: "Neue Runde" }).click();
+    await expect(heading).toContainText("Team 1 Frage 1 von 3");
+    await page.reload();
+    await expect(page.getByLabel("Wer spielt?")).toHaveValue("1");
+  });
+
+  for (const width of [320, 375, 768, 1280]) {
+    test(`sechs Teams passen bei ${width} Pixeln`, async ({ page }) => {
+      await page.setViewportSize({ width, height: 700 });
+      await page.goto("/quiz.html");
+      await page.getByLabel("Wer spielt?").selectOption("6 Teams");
+      await page.getByRole("button", { name: /^Schätzrunde/ }).click();
+
+      const expectFit = async () => {
+        expect(
+          await page.evaluate(() => document.documentElement.scrollWidth)
+        ).toBeLessThanOrEqual(width);
+        expect(
+          await page.locator(".quiz-score").evaluate((table) => {
+            const card = table.closest(".budget-card");
+
+            return (
+              table.getBoundingClientRect().right <=
+              card.getBoundingClientRect().right
+            );
+          })
+        ).toBe(true);
+      };
+
+      for (let index = 0; index < 18; index += 1) {
+        await page.locator(".quiz-choices button").first().click();
+        if (index === 0) {
+          await expectFit();
+        }
+        await page.locator("#quizAnswer .quiz-actions button").click();
+      }
+
+      await expect(page.locator(".quiz-score tbody tr")).toHaveCount(6);
+      await expectFit();
+    });
+  }
+
   for (const width of [320, 375, 768, 1280]) {
     test(`passt bei ${width} Pixeln`, async ({ page }) => {
       await page.setViewportSize({ width, height: 700 });

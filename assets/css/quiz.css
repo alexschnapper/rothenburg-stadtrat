@@ -182,12 +182,30 @@
   max-width: none;
 }
 
+.quiz-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2) var(--space-6);
+  align-items: center;
+  margin-bottom: var(--space-4);
+}
+
+.quiz-teams,
 .quiz-timing {
   display: flex;
   gap: var(--space-3);
   align-items: center;
   min-height: 44px;
-  margin-bottom: var(--space-2);
+}
+
+.quiz-teams select {
+  min-height: 44px;
+  padding: var(--space-2) var(--space-3);
+  font: inherit;
+  color: var(--ink);
+  background: var(--surface);
+  border: 1px solid var(--control-line);
+  border-radius: var(--radius-sm);
 }
 
 .quiz-timing input {
@@ -571,6 +589,69 @@
 
 .quiz-solution li {
   margin-bottom: var(--space-3);
+}
+
+/* Teams */
+
+.quiz-team {
+  padding: 2px var(--space-3);
+  margin-right: var(--space-1);
+  font-weight: 750;
+  color: var(--ink);
+  background: var(--highlight);
+  border: 1px solid var(--ink);
+  border-radius: var(--radius-pill);
+}
+
+.quiz h2 small:has(.quiz-team) {
+  margin-bottom: var(--space-2);
+  line-height: 1.8;
+}
+
+.quiz-score {
+  width: min(100%, 32rem);
+  margin-top: var(--space-5);
+  font-variant-numeric: tabular-nums;
+  border-collapse: collapse;
+}
+
+.quiz-score caption {
+  margin-bottom: var(--space-1);
+  font-weight: 750;
+  text-align: left;
+}
+
+.quiz-score th,
+.quiz-score td {
+  padding: var(--space-1);
+  text-align: center;
+  border-bottom: 1px solid var(--line);
+}
+
+/* Gleich breit, damit die Spalten beim Ausfüllen nicht springen */
+.quiz-score th:nth-child(n + 2):nth-child(-n + 4) {
+  width: 18%;
+}
+
+.quiz-score th:first-child {
+  padding-left: 0;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.quiz-score td {
+  height: 42px;
+}
+
+.quiz-review {
+  margin-top: var(--space-5);
+}
+
+.quiz-review summary {
+  min-height: 44px;
+  font-weight: 750;
+  line-height: 44px;
+  cursor: pointer;
 }
 
 /* Bild zum Teilen */
