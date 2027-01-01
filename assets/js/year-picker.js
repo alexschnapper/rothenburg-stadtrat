@@ -24,6 +24,9 @@ function moveInYearGrid(event, buttons) {
   }
 }
 
+/** @type {(year: string) => void} */
+const noChange = () => {};
+
 /*
  * Füllt "container". "years" ist aufsteigend sortiert, "allLabel" bietet
  * zusätzlich den Wert "" für alle Jahre an. Das neueste Jahr steht vorn, mit
@@ -32,7 +35,7 @@ function moveInYearGrid(event, buttons) {
  */
 function createYearPicker(
   container,
-  { label, years, allLabel = "", hasArrows = true, isUpcoming = false, onChange = () => {} }
+  { label, years, allLabel = "", hasArrows = true, isUpcoming = false, onChange = noChange }
 ) {
   const values = isUpcoming ? [...years] : [...years].reverse();
   const current = createElement("span", "year-picker-value");

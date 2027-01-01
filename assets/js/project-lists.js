@@ -64,7 +64,7 @@ function createEntryRing(entries, restName) {
  * Betrag, Notiz und createContent(). "list" ist eine vorhandene Liste mit
  * denselben Einträgen in derselben Reihenfolge und darf fehlen.
  */
-function setupEntryViews(container, { title, entries, restName, list }) {
+function setupEntryViews(container, { title, entries, restName, list = null }) {
   const bars = createElement(
     "ol",
     "budget-areas entry-bars",

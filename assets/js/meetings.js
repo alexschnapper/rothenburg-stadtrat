@@ -79,7 +79,7 @@ function staleMeetingsText(updatedAt, now) {
 function selectMeetings(meetings, now) {
   const upcoming = meetings
     .filter(({ end }) => new Date(end) > now)
-    .sort((first, second) => new Date(first.start) - new Date(second.start));
+    .sort((first, second) => Date.parse(first.start) - Date.parse(second.start));
   const main =
     upcoming.find(({ type }) => type === "council") ?? upcoming[0] ?? null;
   const earlier = upcoming[0] === main ? null : upcoming[0];
@@ -99,7 +99,7 @@ function setMeetingText(id, text) {
 }
 
 function setMeetingLink(id, url) {
-  const link = document.getElementById(id);
+  const link = /** @type {HTMLAnchorElement} */ (document.getElementById(id));
 
   link.hidden = !url;
 
@@ -138,7 +138,9 @@ function renderMeetings({ updatedAt, meetings }, now = new Date()) {
     "nextMeetingDate",
     `${formatMeetingDate(start, longDate)}, ${formatMeetingTime(start)}\u00a0${hour}`
   );
-  document.getElementById("nextMeetingDate").dateTime = main.start;
+  /** @type {HTMLTimeElement} */ (
+    document.getElementById("nextMeetingDate")
+  ).dateTime = main.start;
   setMeetingText(
     "nextMeetingSubject",
     isCouncil ? main.title.replace(/^Stadtrat\s*–?\s*/, "") : main.title

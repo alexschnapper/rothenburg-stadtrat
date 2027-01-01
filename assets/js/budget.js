@@ -437,7 +437,9 @@ function renderBudget(budget, investments, facilities, history) {
 
   document.getElementById("budgetCurrentTotal").textContent =
     formatMillions(operating.expenses.total + capital.expenses.total, 1);
-  document.getElementById("budgetSource").href = budget.sourceUrl;
+  /** @type {HTMLAnchorElement} */ (
+    document.getElementById("budgetSource")
+  ).href = budget.sourceUrl;
 
   addRangeSwitch(
     "budgetFigures",

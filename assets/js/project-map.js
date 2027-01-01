@@ -597,12 +597,15 @@ function setupControls() {
     }
   };
 
+  /** @type {[string, () => void][]} */
+  const choices = [
+    ["Vorheriger Ort", step(-1)],
+    ["Nächster Ort", step(1)],
+    ["Zufälliger Ort", surprise]
+  ];
+
   document.getElementById("tourButtons").append(
-    ...[
-      ["Vorheriger Ort", step(-1)],
-      ["Nächster Ort", step(1)],
-      ["Zufälliger Ort", surprise]
-    ].map(([name, listener]) => {
+    ...choices.map(([name, listener]) => {
       const button = createElement("button", "archive-chip", name);
 
       button.type = "button";
@@ -686,7 +689,12 @@ function renderSites(sites, city) {
 
 function renderCharts(planned, years) {
   // Was zu keinem Bereich der Karte gehört, steht unter "Weitere Bereiche".
-  const areas = [...CATEGORIES, { name: "Verwaltung, Sicherheit, Erholung" }]
+  /** @type {{ name: string, pattern?: RegExp, className?: string }[]} */
+  const categories = [
+    ...CATEGORIES,
+    { name: "Verwaltung, Sicherheit, Erholung" }
+  ];
+  const areas = categories
     .map((category) => {
       const projects = planned.filter((project) =>
         category.pattern
@@ -699,7 +707,7 @@ function renderCharts(planned, years) {
     .filter(({ value }) => value > 0)
     .sort((first, second) => second.value - first.value);
   const total = sumExpenses(planned);
-  const isLarge = ({ value, pattern }) => pattern && value / total >= 0.03;
+  const isLarge = (area) => area.pattern && area.value / total >= 0.03;
   const small = areas.filter((area) => !isLarge(area));
   const slices = areas.filter(isLarge).map(({ name, className, projects, value }) => ({
     name,

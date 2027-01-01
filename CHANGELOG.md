@@ -10,6 +10,7 @@ Die Versionsnummern folgen [Semantic Versioning](https://semver.org/lang/de/).
 ### Added
 
 - Stadtrat: weitere Aufgaben der Mitglieder in Verbänden, im Aufsichtsrat der Stadtwerke, in Pflegschaften und Beiräten, je Person und je Aufgabe, mit Link zum Beschluss
+- `npm run lint` prüft auch die Typen in den Skripten der Website (`npm run lint:types`, TypeScript nur als Prüfung, ohne Build-Schritt)
 - Sitzungen: Laden einzelne Daten nicht, nennt ein Hinweis die Bereiche, in denen Angaben fehlen; bisher verschwanden Suche, Themen oder vergangene Sitzungen ohne Erklärung
 - Stadtrat: Stand der Angaben und ein Link, um Fehler zu melden
 - Seite „Stadtrat“: Stadtspitze, Fraktionen mit allen Mitgliedern und Ausschüsse mit Besetzung, Vertretungen, nächster Sitzung und Beschluss, dazu die Sitzverteilung als Fächer; sie ersetzt den Sitzplan in der Navigation, der weiter unter `sitzplan.html` erreichbar ist

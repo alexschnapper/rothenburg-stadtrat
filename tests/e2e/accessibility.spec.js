@@ -125,10 +125,12 @@ test.describe("Automatische Prüfung auf Barrieren", () => {
   for (const year of [2019, 2021, 2025, 2027]) {
     test(`Haushalt ${year} mit geöffnetem Bereich`, async ({ page }) => {
       await page.goto(`/haushalt/${year}.html`);
-      await page.locator(".area > summary").first().click();
+      // Mit "#budgetAreas", denn weiter unten stehen gleiche Elemente schon
+      // im HTML, bevor die Daten da sind.
+      await page.locator("#budgetAreas summary").first().click();
       await page.locator("#budgetFacilities summary").first().click();
       await page.locator("#budgetInvestments summary").first().click();
-      await expect(page.locator(".area .budget-table").first()).toBeVisible();
+      await expect(page.locator("#budgetAreas .budget-table").first()).toBeVisible();
       await expectNoViolations(page);
     });
   }

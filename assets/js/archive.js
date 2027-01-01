@@ -61,6 +61,7 @@ const createCommitteeTag = (committee) =>
   );
 
 // "12 Punkte · 10 mit Beschlusstext"
+/** @param {{ items?: number, resolutions?: number }} [counts] */
 function describeCounts({ items, resolutions } = {}) {
   if (!items) {
     return uiText("archive.available", "Tagesordnung eingepflegt");
@@ -90,7 +91,10 @@ function describeCounts({ items, resolutions } = {}) {
  * Link im Footer; ohne ihn gibt es auch hier keinen.
  */
 function contributeUrl({ date, agendaUrl }, label) {
-  const form = document.getElementById("contributeLink")?.href;
+  const link = /** @type {HTMLAnchorElement | null} */ (
+    document.getElementById("contributeLink")
+  );
+  const form = link?.href;
 
   if (!form) {
     return null;
@@ -328,7 +332,7 @@ function usedCommittees(meetings) {
     .map((committee) => [committee, committeeLabel(committee)])
     .sort(
       ([first, firstLabel], [second, secondLabel]) =>
-        (second === "council") - (first === "council") ||
+        Number(second === "council") - Number(first === "council") ||
         firstLabel.localeCompare(secondLabel, "de")
     );
 }
@@ -496,7 +500,9 @@ function setupArchive(history, calendar, ids, shownId, counts) {
 
   // Nach dem Neuzeichnen soll der Fokus nicht verloren gehen.
   const focusDay = (date) =>
-    element("archiveCalendar").querySelector(`[data-date="${date}"]`).focus();
+    /** @type {HTMLElement} */ (
+      element("archiveCalendar").querySelector(`[data-date="${date}"]`)
+    ).focus();
 
   const render = () => {
     const year = month.slice(0, 4);
@@ -513,7 +519,10 @@ function setupArchive(history, calendar, ids, shownId, counts) {
         : uiText("archive.empty", "Für diese Auswahl sind keine Sitzungen bekannt.");
     element("archiveMonth").textContent = formatMonth(month);
 
-    const arrows = [element("archivePrevious"), element("archiveNext")];
+    const arrows = /** @type {HTMLButtonElement[]} */ ([
+      element("archivePrevious"),
+      element("archiveNext")
+    ]);
     const focused = arrows.find((button) => button === document.activeElement);
 
     arrows[0].disabled = !neighborMonth(-1);

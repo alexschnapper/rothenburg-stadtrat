@@ -549,13 +549,16 @@ function createAreaBar(income, expenses, maximum) {
   bar.setAttribute("aria-hidden", "true");
   bar.style.width = `${(expenses / maximum) * 100}%`;
 
-  for (const [className, value] of [
+  /** @type {[string, number][]} */
+  const parts = [
     ["swatch-covered", covered],
     ["swatch-open", expenses - covered]
-  ]) {
+  ];
+
+  for (const [className, value] of parts) {
     if (value > 0) {
       const part = createElement("span", className);
-      part.style.flexGrow = value / expenses;
+      part.style.flexGrow = String(value / expenses);
       bar.append(part);
     }
   }
@@ -566,7 +569,7 @@ function createAreaBar(income, expenses, maximum) {
 // Kopf eines Bereichs oder Vorhabens. Ohne "maximum" entfällt der Balken.
 function createAreaHead({
   name,
-  examples,
+  examples = "",
   income,
   expenses,
   maximum,
@@ -680,10 +683,13 @@ function renderFacilityLists({ facilities }, entry, residents, createContent) {
     .sort((first, second) => Math.abs(second.cost) - Math.abs(first.cost));
   const maximum = Math.max(...rows.map(({ cost }) => Math.abs(cost)));
 
-  for (const [elementId, hasSurplus] of [
+  /** @type {[string, boolean][]} */
+  const sides = [
     ["budgetFacilities", false],
     ["budgetSurplus", true]
-  ]) {
+  ];
+
+  for (const [elementId, hasSurplus] of sides) {
     const list = document.getElementById(elementId);
     const matches = rows.filter(({ cost }) => cost < 0 === hasSurplus);
 

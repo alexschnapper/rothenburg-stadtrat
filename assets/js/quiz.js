@@ -96,7 +96,7 @@ function createCountdown(onEnd) {
 
     text.textContent = `Noch ${seconds} ${seconds === 1 ? "Sekunde" : "Sekunden"}`;
     // Nur bei weniger Bewegung sichtbar, sonst läuft die Animation im CSS.
-    bar.style.setProperty("--rest", seconds / QUIZ_SECONDS);
+    bar.style.setProperty("--rest", String(seconds / QUIZ_SECONDS));
 
     if (seconds <= QUIZ_WARNING && !isWarned) {
       isWarned = true;
