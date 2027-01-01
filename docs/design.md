@@ -40,8 +40,8 @@ Schriftgrößen in `rem`, feste Abstände ab 4 px und feste Farben in Schatten.
 - **Zeichnungen:** Saalplan, Monitor und Karte haben eigene Farben, die nur dort
   vorkommen. Ihre Schriftgrößen in `px` beziehen sich auf die Zeichnung und
   nicht auf den Bildschirm.
-- **Symbole:** `assets/images/icon-*.svg` stammen aus dem Vorschaubild
-  (`docs/share-card.html`), nur `icon-quiz.svg` ist später im selben Stil mit
+- **Symbole:** `assets/images/icon-*.svg` stammen aus dem ersten Vorschaubild
+  (`share-card-1.png`, bleibt für schon geteilte Links liegen), nur `icon-quiz.svg` ist später im selben Stil mit
   Claude Opus 5.6 erzeugt und frei nach CC0. Sie sind Schmuck neben dem Text und haben ein leeres
   `alt`. `favicon.svg` ist eine vereinfachte, gefüllte Fassung, damit sie im
   Browser-Tab erkennbar bleibt; bei Änderungen auch die beiden PNG erneuern.

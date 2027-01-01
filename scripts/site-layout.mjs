@@ -23,9 +23,9 @@ export const SITE_URL = municipality.siteUrl;
  * Vorschaubild beim Teilen, Vorlage in docs/share-card.html. Dienste behalten
  * Bilder lange, deshalb bekommt ein geändertes Bild einen neuen Dateinamen.
  */
-export const SHARE_IMAGE = "assets/images/share-card-1.png";
+export const SHARE_IMAGE = "assets/images/share-card-2.png";
 const SHARE_IMAGE_TEXT =
-  `Stadtrat ${municipality.name}: Sitzplan, Sitzungen, Haushalt. ` +
+  `Stadtrat ${municipality.name}: fünf aufgefächerte Karten zu Karte, Sitzungen, Mitgliedern, Haushalt und Quiz. ` +
   "Freiwilliges Projekt, kein offizielles Angebot der Stadt.";
 
 const SECTIONS = [

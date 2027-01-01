@@ -66,6 +66,7 @@ Die Versionsnummern folgen [Semantic Versioning](https://semver.org/lang/de/).
 
 ### Changed
 
+- Vorschaubild beim Teilen von Links: fünf aufgefächerte Karten mit Ausschnitten der Website statt der drei Symbole, auch oben im README
 - README: Bilder aller Bereiche am Desktop und auf dem Smartphone, Funktionen zum Aufklappen, aktueller Projektstand
 - Datenmodell: das leere Feld `committees` in `council-members.json` und die nie sichtbare Zeile im Sitzplan entfernt, die Ausschüsse stehen in `committee-members.json`
 - Sitzplan: `seatmap.js` ist in Plan, Details, Bedienung und Start aufgeteilt, die doppelten Funktionen für den zentralen Bildschirm sind zusammengelegt; ohne sichtbare Änderung
