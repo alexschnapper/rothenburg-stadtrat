@@ -432,7 +432,8 @@ Tagesordnungspunkte für den Zeitstrahl im Quiz, von Hand ausgewählt.
 `title` ist der Wortlaut der Tagesordnung. Nicht aufnehmen: Personennamen,
 Privatadressen, Titel mit Jahreszahl und Themen, die in mehreren Jahren auf der
 Tagesordnung standen. `validate:data` prüft Wortlaut, Jahreszahl und gleiche
-Titel, ähnliche Titel nur die Durchsicht.
+Titel, ähnliche Titel nur die Durchsicht. Nach einem Import deshalb auch die
+vorhandenen Einträge prüfen: Ihr Thema kann jetzt in einem weiteren Jahr stehen.
 
 ## budget.json
 
