@@ -29,12 +29,26 @@ test("prüft jedes Gerät vollständig", () => {
 
 // Auf "next" sammeln sich Änderungen. Online geht nur, was auf main liegt.
 test("prüft main und next, veröffentlicht aber nur main", () => {
-  const pushBranches = (file) =>
-    [...read(file).match(/\n {2}push:\n {4}branches:\n((?: {6}.*\n)+)/)[1].matchAll(/- (\S+)/g)]
+  const branches = (file, event) =>
+    [...read(file).match(new RegExp(`\\n {2}${event}:[\\s\\S]*?\\n {4}branches:\\n((?: {6}.*\\n)+)`))[1].matchAll(/- (\S+)/g)]
       .map(([, branch]) => branch);
 
-  expect(pushBranches("tests.yml")).toEqual(["main", "next"]);
-  expect(pushBranches("deploy-pages.yml")).toEqual(["main"]);
+  expect(branches("tests.yml", "push")).toEqual(["main", "next"]);
+  expect(branches("deploy-pages.yml", "workflow_run")).toEqual(["main"]);
+});
+
+// Ein fehlerhafter Stand darf weder nach einem Merge noch mit den nächsten
+// Terminen online gehen.
+test("veröffentlicht nur einen Stand, dessen Tests bestanden sind", () => {
+  const deploy = read("deploy-pages.yml");
+
+  expect(deploy).not.toMatch(/\n {2}push:/);
+  expect(workflow).toMatch(/^name: Tests\n/);
+  expect(deploy).toContain("workflows:\n      - Tests\n");
+  expect(deploy).toContain("github.event.workflow_run.conclusion == 'success' &&");
+  expect(deploy).toContain("github.event.workflow_run.event == 'push')");
+  expect(deploy).toContain("branch=main&event=push&status=success");
+  expect(deploy).toContain("ref: ${{ steps.tested.outputs.sha }}");
 });
 
 // Nur der Job "tests" ist auf GitHub Pflicht. Ein übersprungener Job gilt
