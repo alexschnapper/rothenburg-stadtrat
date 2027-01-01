@@ -5,20 +5,35 @@
       "6359": "Straße: Hindenburgstr. - Gehweg Rothenburg - Detwang",
       "6810": "Bau, Betrieb und Unterhaltung von öffentlichen Parkplätzen"
     },
+    "2024": {
+      "2130": "Mittelschule",
+      "3650": "Denkmalschutz und Denkmalpflege",
+      "4642": "Kinderbetreuung: Kinderhort",
+      "6313": "Straße: Heckenacker Nord II.Ba",
+      "6319": "Straße: Krankenhaus/Oberer Kaiserweg",
+      "6360": "Straße: Erbsengäßchen",
+      "6709": "Straßenbeleuchtung",
+      "7000": "Abwasser: übergreifend",
+      "7055": "Abwasser: Erbsengäßchen"
+    },
     "2025": {
       "1300": "Brandschutz",
       "2110": "Grundschule",
       "3650": "Denkmalschutz und Denkmalpflege",
       "6151": "Städtebauliche Sanierungs- und Entwicklungsmaßnahme",
       "6304": "Straße: Brücke Nördlinger Straße",
+      "6321": "Straße: Feuerkessel",
       "6324": "Straße: Topplerweg",
       "6340": "Straße: Wohnbaugebiet Am Himmelweiher",
       "6352": "Straße: Georgengasse/Markt/Kirchplatz",
       "6709": "Straßenbeleuchtung",
       "6800": "Parkeinrichtungen",
+      "6900": "Wasserläufe: Gewässerentwicklungskonzept",
       "7004": "Abwasser: Erweiterung Toppler-Grundschule",
       "7007": "Abwasser: Kanal Spitalgasse",
+      "7009": "Abwasser: Feuerkessel",
       "7040": "Abwasser: Am Himmelweiher",
+      "7621": "Reichsstadthalle",
       "8801": "Städtische Gebäude"
     },
     "2026": {
@@ -61,6 +76,99 @@
       "2": {
         "2021": [
           "6351"
+        ]
+      }
+    },
+    "2024-01-18": {
+      "2": {
+        "2024": [
+          "6360",
+          "6709",
+          "7055"
+        ]
+      }
+    },
+    "2024-02-08": {
+      "5.2": {
+        "2024": [
+          "6709"
+        ]
+      }
+    },
+    "2024-02-29": {
+      "5": {
+        "2024": [
+          "6313"
+        ]
+      }
+    },
+    "2024-05-16": {
+      "6": {
+        "2024": [
+          "3650"
+        ]
+      },
+      "7": {
+        "2024": [
+          "3650"
+        ]
+      }
+    },
+    "2024-06-27": {
+      "9": {
+        "2024": [
+          "6319"
+        ]
+      },
+      "20.1": {
+        "2024": [
+          "6313"
+        ]
+      }
+    },
+    "2024-07-25": {
+      "15.1": {
+        "2024": [
+          "7000"
+        ]
+      },
+      "15.2": {
+        "2024": [
+          "7000"
+        ]
+      }
+    },
+    "2024-09-26": {
+      "3": {
+        "2025": [
+          "6321",
+          "7009"
+        ]
+      }
+    },
+    "2024-10-24": {
+      "10": {
+        "2024": [
+          "4642"
+        ]
+      }
+    },
+    "2024-11-28": {
+      "3": {
+        "2025": [
+          "7621"
+        ]
+      },
+      "6": {
+        "2025": [
+          "6900"
+        ]
+      }
+    },
+    "2024-12-19": {
+      "2": {
+        "2024": [
+          "2130"
         ]
       }
     },

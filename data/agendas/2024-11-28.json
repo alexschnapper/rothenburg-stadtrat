@@ -1,0 +1,284 @@
+{
+  "meeting": {
+    "committee": "council",
+    "date": "2024-11-28",
+    "time": "19:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2024-11-28",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 24.10.2024",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Teilfortschreibung Windenergie des Regionalplans Heilbronn-Franken 2020 im Zuge der Regionalen Planungsoffensive Erneuerbare Energien „Teilfortschreibung Windenergie II“ – Beteiligungsverfahren",
+      "reference": "VL-262/2024",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Der Regionale Planungsverband Westmittelfranken hat die Stadt Rothenburg ob der Tauber über eine Beteiligung (Teilkapitel Windenergie des Regionalplans Heilbronn-Franken 2020) des benachbarten Planungsverbandes Heilbronn-Franken informiert.",
+          "Hintergrund ist die Teilfortschreibung Windenergie des Regionalplans Heilbronn-Franken 2020 im Zuge der Regionalen Planungsoffensive Erneuerbare Energien „Teilfortschreibung Windenergie II“.",
+          "Die Stadt Rothenburg ob der Tauber wird bei diesem Verfahren Beteiligte, da das geplante Vorranggebiet für regionalbedeutsame Windkraftanlagen SHA_01_II „Nördlich Rot am See-Kleinansbach“ an der Regionsgrenze zur Region Westmittelfranken (Regionaler Planungsverband Westmittelfranken) liegt. Ebenfalls ist die Stadt Rothenburg ob der Tauber an diesem Verfahren Beteiligte, da die Waldfläche Hardt-Bügelforst (Gemarkung Rothenburg ob der Tauber) nach Ansicht der Stadtverwaltung sowie der ESB SolarWind GmbH und Juwi, als Potentialfläche ursprünglich als Vorranggebiet für Windenergie in der Teilfortschreibung Berücksichtigung finden sollte. Diese Fläche wurde in dem derzeitigen Entwurfsstand der „Teilfortschreibung Windenergie II“ nicht als Vorranggebiet für Windenergie vorgesehen. Der Regionale Planungsverband Heilbronn hat diese Fläche in seiner Eignungsprüfung der Potentialflächen mitberücksichtigt. Sie begründen das Herausnehmen der Fläche damit, dass Hausen am Bach und vor allem Kleinansbach dann mit Windkraftanlagen umfasst wären. Die detaillierte Prüfung kann dem Standortdatenblatt (vorrangig Seite 5 und 9) entnommen werden.",
+          "Die ESB SolarWind GmbH hat in Zusammenarbeit mit der Stadtverwaltung und Juwi ein Gutachten erstellen lassen, welches darlegt, dass die Waldfläche der Stadt Rothenburg ob der Tauber Berücksichtigung in der Teilfortschreibung finden sollte.",
+          "Inhaltlich belegt dieses Gutachten, dass durch eine Bebauung der südwestlichen Fläche keine erhebliche Wirkung auf die Ortschaft Hausen am Bach zu erwarten ist. Gleichzeitig könnte ein größerer Teil des Flächenziels für Windenergie erreicht werden.",
+          "Dieses Gutachten ist der Anlage zu entnehmen."
+        ],
+        "costs": [],
+        "decision": [
+          "Die Stadt Rothenburg ob der Tauber spricht sich dafür aus, dass die Waldfläche Hardt-Bügelforst als Vorranggebiet für Windenergie in die „Teilfortschreibung Windenergie II“ aufgenommen wird und gibt im Beteiligungsverfahren der Regionalen Planungsoffensive Erneuerbare Energien „Teilfortschreibung Windenergie II“, in Zusammenarbeit mit ESB SolarWind GmbH und Juwi eine entsprechende Stellungnahme ab."
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "title": "Energetische Sanierung der Reichsstadthalle in Rothenburg ob der Tauber – europaweite Ausschreibung der Architektenleistungen Objektplanung, Technische Gebäudeausrüstung und Tragwerksplanung – Festlegung der Zuschlagskriterien und deren Gewichtung",
+      "reference": "VL-265/2024",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Zentrale Vergabestelle",
+        "background": [
+          "Am 29.06.2023 (VL-157/2023) hat der Stadtrat den Grundsatzbeschluss über die Durchführung der Maßnahme „energetische Sanierung der Reichsstadthalle“ im Rahmen der EFRE-Förderung (Europäischer Fonds für regionale Entwicklung) gefasst und die Verwaltung wurde beauftragt, die weiteren Verfahrensschritte in die Wege zu leiten.",
+          "In der Anlage befindet sich die Projektbeschreibung mit Angaben zu den geschätzten Gesamtkosten, der geplante zeitliche Ablauf sowie die Beschreibung der geplanten Baumaßnahmen. Die vorläufigen Honorare wurden anhand der Kostenschätzung berechnet und liegen über dem maßgeblichen Schwellenwert, so dass ein europaweites Vergabeverfahren mit Teilnahmewettbewerb gemäß § 74 i.V. m. § 17 VgV durchgeführt werden muss.",
+          "Schwerpunkt der Eignung der Bewerber soll neben allgemeinen Anforderungen die Erfahrung bei der Sanierung von denkmalgeschützten Gebäuden bei geförderten Maßnahmen sein. Die Auswahl der Bewerber (Teilnahmewettbewerb) erfolgt dann aufgrund der einzureichenden Referenzen.",
+          "Das Verfahren sieht in der zweiten Stufe (Angebotseinreichung) vor, neben dem Preis weitere Kriterien für den Zuschlag festzulegen. Es wird vorgeschlagen, deren Gewichtung wie folgt aufzuteilen:",
+          "Honorarangebot/Preis 40%",
+          "Konzept Herangehensweise Planung/Termineinhaltung 30% Personaleinsatzkonzept 30%"
+        ],
+        "costs": [
+          "Mittel sind bei den HhSt. 1.7621.9490 und 1.7621.9491 eingeplant."
+        ],
+        "decision": [
+          "1. Den dargestellten Zuschlagskriterien und deren Gewichtung wird zugestimmt.",
+          "2. Die Mittel werden im Vorgriff auf den Haushalt 2025 freigegeben."
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Haushaltsvorlage 2025 der Stadt Rothenburg ob der Tauber und der von ihr verwalteten rechtsfähigen Stiftungen",
+      "reference": "MI-116/2024",
+      "proposal": {
+        "kind": "Mitteilungsvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Hinweise:",
+          "Mit der heutigen Vorlage werden die Haushalte 2025 der Stadt und der von der Stadt verwalteten Stiftungen zur Beratung in den Stadtrat eingebracht.",
+          "Die Haushalte sind als pdf-Datei im Ratsinfo-System ab 29.11.2024 hinterlegt. Diese enthält die Haushaltspläne für die Stadt und die von der Stadt verwalteten rechtsfähigen Stiftungen (jeweils Gesamtplan, Haushaltsquerschnitt, Einzelpläne, Finanzplan usw. lt. vorangestelltem Inhaltsverzeichnis).",
+          "In den Anlagen zu den Haushaltsplanentwürfen befinden sich u.a. die Erläuterungen zum Investitionsprogramm und der Bauhaushalt (siehe im Einzelnen das Inhaltsverzeichnis zum Anlagenband).",
+          "Soweit die Haushaltspläne als gedruckte Version benötigt werden, bitte bei der Stadtkämmerei melden.",
+          "Die weiteren Beratungen der Haushalte 2025 erfolgen am 16.01.25 und 13.02.2025. Die Verabschiedung der Haushalte ist für den 27.02.2025 terminiert."
+        ],
+        "costs": [],
+        "decision": []
+      }
+    },
+    {
+      "number": "5",
+      "title": "Städtebauförderung; Jahresanmeldung 2025",
+      "reference": "VL-275/2024",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Im Rahmen des Bund-Länder-Städtebauförderungsprogramms muss bis zum 01.12.2024 gegenüber der Regierung von Mittelfranken die Jahresanmeldung für die Jahre 2025 bis 2028 fortgeschrieben werden.",
+          "Die von der Verwaltung vorgesehenen Maßnahmen können der Anlage entnommen werden. Änderungen sollen vorbehalten bleiben."
+        ],
+        "costs": [
+          "Die auf die Stadt Rothenburg ob der Tauber entfallenden Kostenanteile sind in den Haushalt 2025 mit Finanzplanung bis 2028 einzuplanen."
+        ],
+        "decision": [
+          "Die Stadt Rothenburg ob der Tauber meldet zum Bund-Länder-Städtebauförderungsprogramm für die Jahre 2025 bis 2028 die in der Anlage zur Verwaltungsvorlage aufgeführten Vorhaben an. Änderungen bleiben vorbehalten."
+        ]
+      }
+    },
+    {
+      "number": "6",
+      "title": "Sanierung Großer Lindleinsee, Förderverfahren RZWas2021",
+      "reference": "VL-278/2024",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Es wird auf die Beschlussvorlage VL-242/2020 verwiesen. Hier wurde dargestellt, warum die Sicherungsmaßnahmen sowie Folgemaßnahmen am Lindleinsee notwendig sind. Die Sicherheitsprüfung fand in den Jahren 2021/2022 statt und wurde durch das Wasserwirtschaftsamt bereits mit 31.413,77 € gefördert.",
+          "Der notwendige Wasserrechtsbescheid für die Dammsanierung ging am 21.06.2023 bei der Stadtverwaltung ein. Die notwendigen Unterlagen der Fachplaner für das Förderverfahren gingen am 10.09.2024 bei der Stadtverwaltung ein.",
+          "Nun soll die Umsetzung zur Herstellung der Anlagensicherung am Lindleinsee erfolgen. Um den Förderantrag nach RZWas 2021 beim Wasserwirtschaftsamt stellen zu können, wird ein Beschluss des Stadtrates zur Durchführung der Maßnahme benötigt. Ferner soll ein vorzeitiger Maßnahmenbeginn beantragt werden, um das Vergabeverfahren schnellstmöglich beginnen zu können."
+        ],
+        "costs": [
+          "Gesamtkosten laut Fördermaßnahmenbeschreibung 685.000 €; Fördersatz 50%; Eigenmittel 342.000 €; eingeplant unter Haushaltstelle 1.6900.9520 HHPL 2025 400.000 € plus Reste aus 2024 in Höhe von 300.000 €"
+        ],
+        "decision": [
+          "Der Stadtrat stimmt der Durchführung der Baumaßnahme zur Herstellung der Anlagensicherung am Großen Lindleinsee zu. Die notwendigen Mittel werden im Vorgriff auf den Haushalt 2025 bereitgestellt. Der Fördersatz beträgt 50%. Die Verwaltung wird beauftragt, den vorzeitigen Maßnahmenbeginn zu beantragen."
+        ]
+      }
+    },
+    {
+      "number": "7",
+      "title": "Abwasserbauliche Sanierungsmaßnahmen: Bedarf und Fördermöglichkeit",
+      "reference": "VL-257/2024",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Fördermittelmanagement",
+        "background": [
+          "In den kommenden Jahren sind abwasserbauliche Sanierungsmaßnahmen vorgesehen, die laut Wasserwirtschaftsamt Ansbach für den ordnungsgemäßen Weiterbetrieb der Abwasseranlagen bzw. für die Erlangung einer wasserrechtlichen Genehmigung erforderlich sind:",
+          "– Sanierung des Regenüberlaufbeckens 6 – Kosten, geschätzt: 344 Tsd. Euro,",
+          "– Sanierung des Taubersammlers – Kosten, geschätzt: 338 Tsd. Euro,",
+          "– Austausch des Regenwasserkanals am Igelsbach – Kosten, geschätzt: 720 Tsd. Euro.",
+          "Da die Pro-Kopf-Belastung der Investitionen in die Abwasserentsorgung für Rothenburg im Berechnungszeitraum 1997-2024 über der vorgegebenen Härtefallschwelle für einen Raum mit besonderem Handlungsbedarf liegt, sind die geplanten Sanierungsmaßnahmen gemäß den aktuell geltenden Richtlinien für Zuwendungen zu wasserwirtschaftlichen Vorhaben (RZWas) förderfähig, wie das Wasserwirtschaftsamt Ansbach bestätigt hat. Die zu erwartende Zuwendung durch das Bayerische Staatsministerium für Umwelt und Verbraucherschutz beträgt 50% der zuwendungsfähigen Kosten, in Summe ca. 700 Tsd. Euro.",
+          "2025 wird eine Neufassung der RZWas erwartet. Die Konditionen der neuen Richtlinien sind noch nicht bekannt; es wird aber erwartet, dass die Härtefallschwellen angehoben werden, womit eine Förderung abwasserbaulicher Maßnahmen in Rothenburg nach den neuen RZWas unwahrscheinlicher wird. Förderanträge auf Basis der aktuellen RZWas müssen bis Ende 2024 beim Wasserwirtschaftsamt Ansbach eingereicht werden, Anträge auf Basis der für 2025 erwarteten neuen RZWas ab deren Veröffentlichung. Als Anlage zu den Anträgen ist stets ein Stadtratsbeschluss beizufügen, die Vorhaben durchführen zu wollen. Der Bewilligungszeitraum für eine Förderung beträgt in der Regel vier Jahre ab dem Erlass des Zuwendungsbescheids."
+        ],
+        "costs": [
+          "Die geschätzten und auf einen zukünftigen Ausführungszeitraum hochgerechneten Kosten für die benannten Maßnahmen summieren sich auf ca. 1,4 Millionen Euro. Abzüglich der zu erwartenden Zuwendung in Höhe von ca. 700 Tsd. € verbleiben Kosten von ca. 700 Tsd. Euro, verteilt auf die Haushaltsjahre, in denen die Maßnahmen dann an- und umgesetzt werden."
+        ],
+        "decision": [
+          "Der Stadtrat befürwortet die Durchführung der benannten abwasserbaulichen Sanierungsmaßnahmen – die Sanierung des Regenüberlaufbeckens 6, die Sanierung des Taubersammlers und den Austausch des Regenwasserkanals am Igelsbach – und beauftragt die Verwaltung mit der Umsetzung. Die dafür nötigen Mittel sind in der mittelfristigen Finanzplanung vorzusehen und in den betreffenden Haushaltsjahren bereitzustellen. Die Verwaltung wird gleichfalls beauftragt, Förderanträge gemäß RZWas fristgerecht beim Wasserwirtschaftsamt Ansbach einzureichen."
+        ]
+      }
+    },
+    {
+      "number": "8",
+      "title": "Städtischer Bauhof, Rothenburg ob der Tauber – Beschaffung von Fahrzeugen",
+      "reference": "VL-294/2024",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Tiefbau Technik",
+        "background": [
+          "Verschiedene Fahrzeuge des städtischen Bauhofes müssen dringend ausgetauscht werden. Aufgrund des Alters und der hohen Beanspruchung verursachen diese Fahrzeuge zum Teil erhebliche Reparaturkosten.",
+          "Vom Stadtbauamt wurde eine priorisierte Liste erstellt. Die in der Liste gelb gekennzeichneten Fahrzeuge sollen im kommenden Jahr beschafft werden, weitere Fahrzeuge Zug um Zug in den darauffolgenden Jahren (siehe Tabelle)."
+        ],
+        "costs": [
+          "Die geschätzten Gesamtkosten für die Neuanschaffung der Fahrzeuge 2025 belaufen sich auf 900.000,00 €. Für einige Fahrzeuge stehen noch Haushaltsreste zur Verfügung (insgesamt: 609.000,00 €), weitere Mittel sind einzuplanen (340.000,00 €). In der Planung wurde die zu erwartende Preissteigerung berücksichtigt."
+        ],
+        "decision": [
+          "Die Liste zur Beschaffung der Fahrzeuge für den städtischen Bauhof wird grundsätzlich anerkannt. Die Mittel sind im jeweiligen Haushaltsjahr mit einzuplanen."
+        ]
+      }
+    },
+    {
+      "number": "9",
+      "title": "Satzung der Stadt Rothenburg ob der Tauber über die Erhebung von Gebühren für die Märkte und die Volksfeste",
+      "reference": "VL-282/2024",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Gewerbeamt",
+        "background": [
+          "Der Stadtrat hat in der Vergangenheit angeregt die Gebühren der Satzung über die Erhebung von Gebühren für die Märkte und die Volksfeste zu erhöhen.",
+          "Die letzte Gebührenanpassung war im Mai 2018 (Senkung der Gebühren im Bereich Weihnachtsmarkt und Einarbeitung der Gebühren für das Weindorf). Die letzte Gebührenerhöhung war im April 2008 im Bereich Weihnachtsmarkt."
+        ],
+        "costs": [
+          "Erhöhung der Einnahmen"
+        ],
+        "decision": [
+          "Die beigefügte Satzung der Stadt Rothenburg ob der Tauber über die Erhebung von Gebühren für die Märkte und die Volksfeste wird beschlossen."
+        ]
+      }
+    },
+    {
+      "number": "10",
+      "title": "Bundestagswahl 2025 Erfrischungsgeld für Wahlhelfer",
+      "reference": "VL-291/2024",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Einwohnermeldeamt",
+        "background": [
+          "Für die Durchführung der Bundestagswahl werden für die Besetzung der Wahlvorstände 114 Wahlhelfer benötigt. Die Mitglieder der Wahlvorstände üben diese Tätigkeit ehrenamtlich aus, mit der Folge, dass für diese Tätigkeit kein Entgelt geleistet wird.",
+          "Gemäß § 10 Abs. 2 der Bundeswahlordnung (BWO) kann den Vorsitzenden der Wahlvorstände ein Erfrischungsgeld in Höhe von 35 Euro gewährt werden. Für die übrigen Mitglieder des Wahlvorstandes kann das Erfrischungsgeld 25 Euro betragen. Diese Aufwendungen für das Erfrischungsgeld werden der Stadt Rothenburg ob der Tauber gemäß § 50 Abs. 2 Bundeswahlgesetz (BWG) in dieser Höhe erstattet.",
+          "Im Rahmen der Gewinnung von Wahlhelfern und der Gleichbehandlung innerhalb des Wahlvorstandes wird seitens der Verwaltung ein Erfrischungsgeld pro Wahlhelfer in Höhe von 50 Euro vorgeschlagen. Die entsprechenden höheren Aufwendungen von 2.640 Euro sind nicht erstattungsfähig und müssen durch die Stadt Rothenburg ob der Tauber getragen werden."
+        ],
+        "costs": [
+          "Mittel stehen im Haushalt zur Verfügung"
+        ],
+        "decision": [
+          "Bei der Bundestagswahl 2025 wird den Mitgliedern der Wahlvorstände ein Erfrischungsgeld in Höhe von 50 Euro gewährt."
+        ]
+      }
+    },
+    {
+      "number": "11",
+      "title": "Beteiligungsbericht der Stadt Rothenburg für das Jahr 2024",
+      "reference": "MI-113/2024",
+      "proposal": {
+        "kind": "Mitteilungsvorlage",
+        "department": "OB/RD Vorzimmer OB und RD",
+        "background": [
+          "Gem. Art. 94 Abs. 3 GO hat die Stadt jährlich einen Bericht über die Beteiligungen an Unternehmen in einer Rechtsform des Privatrechts zu erstellen, an denen sie mit mindestens 5 v.H. der Gesellschaftsanteile beteiligt ist.",
+          "Erfasst von der Verpflichtung einen Beteiligungsbericht zu erstellen sind dabei unmittelbare und mittelbare Beteiligungen im vorgenannten Umfang.",
+          "Auf den beiliegenden Beteiligungsbericht wird verwiesen."
+        ],
+        "costs": [],
+        "decision": []
+      }
+    },
+    {
+      "number": "12",
+      "title": "Christbaumsammlung – kostenloser Abholservice",
+      "reference": "VL-299/2024",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Tiefbau Verwaltung",
+        "background": [
+          "Durch die Rückdelegation der Aufgabe der Abfallentsorgung zum 01.10.2023 auf den Landkreis Ansbach ist der Stadt Rothenburg ob der Tauber die Aufgabe der Entsorgung von pflanzlichen Abfällen und inerten Bauabfällen verblieben.",
+          "Für die Christbaumentsorgung verbleibt somit nur noch die Entsorgung über die Eigenkompostierung, über die Biotonne und die gebührenpflichtige Abgabe bei der zentralen Grüngutsammelstelle bei der städtischen Bauschuttdeponie.",
+          "Nachdem in den vergangenen Jahrzehnten die Weihnachtsbäume traditionell von der Stadt Rothenburg ob der Tauber eingesammelt wurden, wird vorgeschlagen, dass die Stadt Rothenburg auch in diesem Jahr eine kostenlose Verwertung der ausgedienten Christbäume anbietet. Die ausgedienten Christbäume könnten durch den Städtischen Bauhof, wie bisher, im Stadtgebiet eingesammelt werden. Nachdem die Müllsammelfahrzeuge abgemeldet und bis dahin wahrscheinlich auch verkauft sind, müssen für die Sammlung ein Ladekran-LKW und zwei Pritschenwagen eingesetzt werden. Der Bauhofleiter schätzt den Aufwand für die Sammlung auf vier Tage mit sechs Mitarbeitern täglich."
+        ],
+        "costs": [
+          "Für die Christbaumsammlung fallen Kosten in Höhe von 52,15 Euro je Person / Stunde, Fahrzeugkosten für den Ladekran-LKW in Höhe von 50,50 Euro je Stunde und für die zwei Pritschenwagen je 16,50 Euro / Stunde an. Bei den vier Tagen mit sechs Beschäftigten, die vom Bauhofleiter für die Christbaumsammlung veranschlagt wurden, betragen die Personalkosten (204 Stunden x 52,15 Euro) 10.638,60, -- Euro. Die Fahrzeugkosten betragen für den Ladekran-LKW (34 Stunden x 50,50 Euro) 1.717, -- Euro und für die zwei Pritschenwägen (68 Stunden x 16,50 Euro) 1.122, -- Euro, so dass voraussichtlich Opportunitätskosten in Höhe von insgesamt 13.477,60 Euro anfallen werden. Hinzu kommen noch die Verwertungskosten, die derzeit je Tonne netto 48,48 Euro betragen. Für die Grüngutverwertung läuft derzeit ein Vergabeverfahren."
+        ],
+        "decision": [
+          "Der Stadtrat beschließt, eine kostenlose Sonderaktion als freiwillige Serviceleistung für die Christbaumsammlung im Januar 2025 im Stadtgebiet Rothenburg ob der Tauber durchzuführen."
+        ]
+      }
+    },
+    {
+      "number": "13",
+      "title": "Fortführung der Ferienbetreuung an der Toppler-Grundschule Rothenburg 2025",
+      "reference": "VL-274/2024",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Schul- und Sportverwaltung",
+        "background": [
+          "Seit 2016 wird an der Toppler-Grundschule eine Ferienbetreuung angeboten. Die Betreuung findet in der Regel in den Oster-, Pfingst- und Sommerferien statt. Die Osterferienbetreuung fand heuer vom 25.03. bis 28.03. statt. Im Durchschnitt nahmen werktäglich 27 Kinder dieses Angebot in Anspruch. Die Ferienbetreuung an Pfingsten fand vom 21.05. bis 24.05. statt. Hier nahmen im Durchschnitt 28 Kinder die Betreuung in Anspruch. In der Sommerferienbetreuung, vom 29.07. bis 23.08. nahmen im Schnitt 16 Kinder teil.",
+          "Damit Eltern frühzeitig ihre Urlaubsplanung für das Jahr 2025 vorbereiten können, soll bereits jetzt eine Entscheidung herbeigeführt werden, ob die Stadt dieses Angebot auch im nächsten Jahr weiterführt. Die Festlegung der Termine erfolgt durch die Verwaltung in Absprache mit der Schulleitung der Toppler-Grundschule und der Jugendhilfe Creglingen e.V., die sich bereit erklärt hat, auch im nächsten Jahr die Durchführung der Ferienbetreuung zu übernehmen."
+        ],
+        "costs": [
+          "Haushaltsansatz 2024: 20.000 € Kosten Oster- und Pfingstferien 2024: 8.127,19 € Kosten Sommerferien 2024: 15.827,35 €",
+          "Einnahmen aus Elternbeiträgen Osterferien 2024: 1.423,50 € (Pfingst- und Sommerferien aufgrund fehlender Rechnungen noch nicht abgerechnet) Von der Stadt zu tragen 2024: ca. 18.500 €",
+          "Von Stadt zu tragen 2025 voraussichtlich: ca. 23.000 €"
+        ],
+        "decision": [
+          "Der Stadtrat stimmt einer Fortführung der Ferienbetreuung im Kalenderjahr 2025 zu.",
+          "Mit der Durchführung der Ferienbetreuung durch die Jugendhilfe Creglingen e.V. besteht Einverständnis. Die genauen Termine stimmt die Verwaltung mit der Jugendhilfe Creglingen e.V. und der Schulleitung der Toppler-Grundschule noch ab."
+        ]
+      }
+    },
+    {
+      "number": "14",
+      "title": "Vergaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "14.1",
+      "title": "Kanal Spitalgasse – Schachtbauwerk",
+      "reference": "VL-280/2024",
+      "proposal": null
+    },
+    {
+      "number": "15",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "16",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

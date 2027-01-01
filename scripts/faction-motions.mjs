@@ -179,9 +179,9 @@ ${details ? `            <p class="person-note">${escapeHtml(details)}</p>\n` : 
 const listYears = (years) =>
   years.length === 0
     ? ""
-    : years.length > 1 && years.at(-1) - years[0] === years.length - 1
+    : years.length > 2 && years.at(-1) - years[0] === years.length - 1
       ? `${years[0]} bis ${years.at(-1)}`
-      : years.join(", ");
+      : years.join(years.length === 2 ? " und " : ", ");
 
 export function createMotionSection(data) {
   const { factions, agendaIds, committeeNames } = data;

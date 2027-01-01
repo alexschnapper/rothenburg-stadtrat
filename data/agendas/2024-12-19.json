@@ -1,0 +1,84 @@
+{
+  "meeting": {
+    "committee": "council",
+    "date": "2024-12-19",
+    "time": "19:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2024-12-12",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 28.11.2024",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Überplanmäßige Ausgaben bei HhSt. 1.2130.9831 Investitionszuweisung an Zweckverband, Investitionsumlage Schulverband Valentin-Ickelsamer-Mittelschule",
+      "reference": "VL-309/2024",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Siehe Anlage."
+        ],
+        "costs": [
+          "Siehe Anlage."
+        ],
+        "decision": [
+          "Die überplanmäßige Ausgabe in Höhe von 73.063,52 € bei HhSt. 1.2130.9831 wird genehmigt."
+        ]
+      }
+    },
+    {
+      "number": "2.1",
+      "title": "Überplanmäßige Ausgaben bei HhSt. 0.2130.7130 Zuweisungen für laufende Zweckverbände und dergleichen, Verwaltungsumlage Schulverband Valentin-Ickelsamer-Mittelschule",
+      "reference": "VL-310/2024",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Siehe Anlage."
+        ],
+        "costs": [
+          "Siehe Anlage."
+        ],
+        "decision": [
+          "Die überplanmäßige Ausgabe in Höhe von 123.190,75 € bei HhSt. 0.2130.7130 wird genehmigt."
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "title": "Vergaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "3.1",
+      "title": "Erweiterung Toppler-Grundschule – Erschließung",
+      "reference": "VL-276/2024",
+      "proposal": null
+    },
+    {
+      "number": "3.2",
+      "title": "Sanierung Feuerkessel – Tiefbauarbeiten",
+      "reference": "VL-279/2024",
+      "proposal": null
+    },
+    {
+      "number": "4",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "5",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}
