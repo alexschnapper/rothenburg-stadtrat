@@ -1,5 +1,12 @@
 [
   {
+    "date": "2027-01-01",
+    "area": "council",
+    "title": "Welche Aufgaben die Ratsmitglieder noch haben",
+    "text": "Bei jedem Mitglied stehen jetzt auch die Aufgaben außerhalb der Ausschüsse: in Verbänden, im Aufsichtsrat der Stadtwerke, in Pflegschaften und Beiräten. Jede Angabe führt zum Beschluss.",
+    "href": "stadtrat.html#aufgaben"
+  },
+  {
     "date": "2026-12-31",
     "area": "council",
     "title": "Neue Seite: Wer im Stadtrat und in den Ausschüssen sitzt",

@@ -65,6 +65,7 @@ Kommunen die Bausteine nutzen können.
 - alle Mitglieder mit Fraktion, Amt, Ausschüssen und Vertretungen, ohne Auswahl sichtbar
 - Sitzverteilung als Fächer, dazu die Zahl der Frauen und Männer
 - Ausschüsse mit Besetzung, nächster Sitzung, Tagesordnungen und Link zum Beschluss
+- weitere Aufgaben in Verbänden, Aufsichtsrat, Pflegschaften und Beiräten mit Link zum Beschluss
 - auch ohne JavaScript lesbar, nur die nächsten Termine fehlen dann
 
 ### Sitzplan
@@ -270,6 +271,7 @@ data/
 ├── council-members.json    Zuordnung von Personen und Fraktionen
 ├── officials.json          Stadtspitze, Verwaltung und Gäste
 ├── committee-members.json  Besetzung der Ausschüsse mit Quelle
+├── council-duties.json     Weitere Aufgaben der Ratsmitglieder mit Quelle
 ├── agendas/                Tagesordnungen je Sitzung, aus den Sitzungspaketen erzeugt
 ├── resolutions/            Beschlüsse und Abstimmungsergebnisse je Sitzung
 ├── agenda-tags.json        Schlagwörter der Tagesordnungspunkte, von Hand vergeben

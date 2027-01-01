@@ -17,6 +17,7 @@ Die Architekturentscheidung dazu steht in
 | `people.json` | Stammdaten der Personen |
 | `council-members.json` | Zuordnung Person ↔ Fraktion, Funktion und Reihenfolge |
 | `committee-members.json` | Besetzung der Ausschüsse mit Beschluss als Quelle |
+| `council-duties.json` | weitere Aufgaben der Ratsmitglieder mit Beschluss als Quelle |
 | `officials.json` | Stadtspitze, Verwaltung und Gäste einschließlich Position |
 | `ui-texts.json` | Texte und Beschriftungen der Benutzeroberfläche |
 
@@ -225,6 +226,23 @@ Besetzung der Ausschüsse in einer Wahlperiode, von Hand aus einem Beschluss.
 | `committees[].members` | Personen in der Reihenfolge des Beschlusses |
 | `committees[].deputies` | je Fraktion erste und zweite Vertretung |
 | `committees[].chair`, `deputyChair` | nur, wenn ein Beschluss den Vorsitz nennt |
+
+## council-duties.json
+
+Aufgaben außerhalb der Ausschüsse, von Hand aus den Beschlüssen: Verbände,
+Aufsichtsrat, Pflegschaften, Beiräte und Stellvertretung. Nur Ratsmitglieder,
+keine anderen genannten Personen.
+
+| Feld | Bedeutung |
+|---|---|
+| `duties[].id`, `name` | Kennung (auch Sprungziel `#aufgabe-<id>`) und Name |
+| `duties[].meeting`, `item` | Sitzung und Punkt des Beschlusses |
+| `duties[].ordered` | `true`, wenn der Beschluss eine Reihenfolge festlegt |
+| `duties[].withLordMayor` | `true`, wenn der Beschluss auch den Oberbürgermeister nennt |
+| `duties[].entryPrefix` | Wort vor `label` in der Karte der Person, sonst `""` |
+| `duties[].note` | Hinweis zur Aufgabe, sonst `""` |
+| `duties[].entries[]` | `label` (Bereich oder Beirat, sonst `""`), `personId` und `deputies` |
+| `missing[]` | Bestellungen, deren Beschlusstext noch fehlt: `name`, `meeting`, `item` |
 
 ## officials.json
 

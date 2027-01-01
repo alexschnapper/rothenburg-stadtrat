@@ -57,6 +57,7 @@ const fileNames = {
   councilMembers: "council-members.json",
   officials: "officials.json",
   committeeMembers: "committee-members.json",
+  councilDuties: "council-duties.json",
   municipality: "municipality.json",
   room: "room.json",
   agendaIndex: "agendas/index.json",
@@ -229,6 +230,54 @@ function validateAgendaTags(tags, agendas) {
         );
       }
     }
+  }
+
+  return errors;
+}
+
+/*
+ * Weitere Aufgaben: Beschluss vorhanden, nur Ratsmitglieder, niemand doppelt
+ * je Eintrag. Unter "missing" darf kein Beschluss stehen, den es schon gibt.
+ */
+function validateCouncilDuties(
+  { duties, missing },
+  { councilMembers, resolutions }
+) {
+  const errors = [];
+  const check = (valid, message) => {
+    if (!valid) {
+      errors.push(`council-duties.json: ${message}`);
+    }
+  };
+  const members = new Set(councilMembers.map(({ personId }) => personId));
+  const ids = duties.map(({ id }) => id);
+
+  check(new Set(ids).size === ids.length, "Kennung ist doppelt");
+
+  for (const { id, name, meeting, item, entries } of duties) {
+    check(isText(name), `${id}: Name fehlt`);
+    check(
+      resolutions[meeting]?.[item],
+      `${id}: Beschluss zu Punkt ${item} vom ${meeting} gibt es nicht`
+    );
+    check(entries.length > 0, `${id}: niemand eingetragen`);
+
+    for (const { personId, deputies } of entries) {
+      const all = [personId, ...deputies];
+
+      check(new Set(all).size === all.length, `${id}: Person ist doppelt`);
+
+      for (const person of all) {
+        check(members.has(person), `${id}: "${person}" ist nicht im Stadtrat`);
+      }
+    }
+  }
+
+  for (const { name, meeting, item } of missing) {
+    check(
+      !resolutions[meeting]?.[item],
+      `${name}: Beschluss vom ${meeting} ist da, bitte die Namen eintragen`
+    );
   }
 
   return errors;
@@ -1091,6 +1140,7 @@ export function validateData(data) {
 
   errors.push(...validateFactionOrder(data.factions, data.councilMembers));
   errors.push(...validateCommitteeMembers(data.committeeMembers, data));
+  errors.push(...validateCouncilDuties(data.councilDuties, data));
 
   for (const faction of data.factions) {
     const members = data.councilMembers.filter(

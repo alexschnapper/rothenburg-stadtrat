@@ -9,7 +9,7 @@ import {
 } from "../../scripts/generate-council-page.mjs";
 
 const data = readCouncilData();
-const { committeeData, people, councilMembers, factions } = data;
+const { committeeData, dutyData, people, councilMembers, factions } = data;
 const wording = JSON.parse(
   readFileSync(`data/resolutions/${committeeData.meeting}.json`, "utf8")
 )[committeeData.item].flatMap(({ text }) => text);
@@ -85,6 +85,64 @@ describe("Besetzung der Ausschüsse", () => {
       women,
       men: terms.size - women
     });
+  });
+});
+
+describe("Weitere Aufgaben", () => {
+  const read = (path) => JSON.parse(readFileSync(path, "utf8"));
+  const findItem = (items, number) =>
+    items
+      .flatMap((item) => [item, ...(item.items ?? [])])
+      .find((item) => item.number === number);
+  const memberNames = councilMembers.map(({ personId }) => nameOf(personId));
+  // Namen der Ratsmitglieder in der Reihenfolge des Wortlauts
+  const namesIn = (text) =>
+    memberNames
+      .flatMap((name) =>
+        [...text.matchAll(new RegExp(name, "g"))].map(({ index }) => [index, name])
+      )
+      .sort(([first], [second]) => first - second)
+      .map(([, name]) => name);
+
+  test.each(dutyData.duties.map((duty) => [duty.id, duty]))(
+    "%s nennt die Personen wie im Wortlaut",
+    (id, { meeting, item, entries }) => {
+      const resolution = read(`data/resolutions/${meeting}.json`)[item].flatMap(
+        ({ text }) => text
+      );
+      // Der Beschluss zu den Beiräten verweist auf den Sachverhalt der Vorlage.
+      const lines =
+        id === "beiraete"
+          ? findItem(read(`data/agendas/${meeting}.json`).items, item).proposal
+              .background
+          : resolution;
+
+      expect(
+        entries.flatMap(({ personId, deputies }) =>
+          [personId, ...deputies].map(nameOf)
+        )
+      ).toEqual(namesIn(lines.join("\n")));
+
+      for (const { label, personId, deputies } of entries.filter(
+        (entry) => entry.label
+      )) {
+        const line = lines.find(
+          (text) => text.includes(label) && text.includes(nameOf(personId))
+        );
+
+        expect(namesIn(line)).toEqual([personId, ...deputies].map(nameOf));
+      }
+    }
+  );
+
+  test("nennt den Oberbürgermeister nur, wo der Beschluss ihn nennt", () => {
+    for (const { meeting, item, withLordMayor } of dutyData.duties) {
+      const text = JSON.stringify(
+        read(`data/resolutions/${meeting}.json`)[item]
+      );
+
+      expect(text.includes("Rösch")).toBe(withLordMayor);
+    }
   });
 });
 

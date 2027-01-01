@@ -6,8 +6,16 @@
     <link>https://alexschnapper.github.io/rothenburg-stadtrat/neuigkeiten.html</link>
     <description>Was auf der Website zum Stadtrat Rothenburg ob der Tauber dazugekommen ist. Freiwilliges Projekt, kein offizielles Angebot der Stadt.</description>
     <language>de</language>
-    <lastBuildDate>Thu, 31 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 12:00:00 GMT</lastBuildDate>
     <atom:link href="https://alexschnapper.github.io/rothenburg-stadtrat/neuigkeiten.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Welche Aufgaben die Ratsmitglieder noch haben</title>
+      <link>https://alexschnapper.github.io/rothenburg-stadtrat/stadtrat.html#aufgaben</link>
+      <guid isPermaLink="false">2027-01-01: Welche Aufgaben die Ratsmitglieder noch haben</guid>
+      <pubDate>Fri, 01 Jan 2027 12:00:00 GMT</pubDate>
+      <category>Stadtrat</category>
+      <description>Bei jedem Mitglied stehen jetzt auch die Aufgaben außerhalb der Ausschüsse: in Verbänden, im Aufsichtsrat der Stadtwerke, in Pflegschaften und Beiräten. Jede Angabe führt zum Beschluss.</description>
+    </item>
     <item>
       <title>Neue Seite: Wer im Stadtrat und in den Ausschüssen sitzt</title>
       <link>https://alexschnapper.github.io/rothenburg-stadtrat/stadtrat.html</link>
@@ -239,14 +247,6 @@
       <pubDate>Tue, 04 Aug 2026 12:00:00 GMT</pubDate>
       <category>Sitzplan</category>
       <description>Der Plan zeigt die Bereiche der Fraktionen statt einzelner Sitze.</description>
-    </item>
-    <item>
-      <title>Start des Projekts</title>
-      <link>https://alexschnapper.github.io/rothenburg-stadtrat/sitzplan.html</link>
-      <guid isPermaLink="false">2026-08-01: Start des Projekts</guid>
-      <pubDate>Sat, 01 Aug 2026 12:00:00 GMT</pubDate>
-      <category>Website</category>
-      <description>Die erste Fassung war ein Sitzplan des Stadtrats.</description>
     </item>
   </channel>
 </rss>
