@@ -1,0 +1,56 @@
+{
+  "meeting": {
+    "committee": "ferien",
+    "date": "2022-08-25",
+    "time": "19:00",
+    "location": "Reichsstadthalle, Großer Saal"
+  },
+  "exportedAt": "2022-08-18",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Vergaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "1.1",
+      "title": "Fertigstellung Heckenacker Nord – Teil 1, Rothenburg ob der Tauber – Straßenbauarbeiten",
+      "reference": "VL-152/2022",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Zentrale Vergabestelle",
+        "background": [
+          "Es ist beabsichtigt, die Erschließungsstraßen An der Landhege und Reichardsrother Weg im Neubaugebiet Heckenacker Nord fertigzustellen. Die Arbeiten umfassen die Herstellung von Zufahrten, Parkplätzen und Fahrbahneinengungen. Mit der Bauausführung soll nach Angaben des Stadtbauamtes bereits Ende August begonnen werden, damit die Leistungen witterungsbedingt Mitte November 2022 vollendet werden können. Deshalb ist die Verschiebung in die Sitzung des Bauausschusses am 19.09.2022 nicht möglich.",
+          "1. Verfahren:",
+          "Dier öffentliche Bauauftrag wurde auf Grundlage der Vergabe- und Vertragsordnung für Bauleistungen (VOB/A) in Verbindung mit der Bekanntmachung des Bayerischen Staatsministeriums des Innern und für Integration über die Vergabe von Aufträgen im kommunalen Bereich vom 31.07.2018, die zuletzt durch Bekanntmachung vom 29.03.2022 geändert worden ist, beschränkt ausgeschrieben.",
+          "2. Anzahl der Bieter:",
+          "Es wurden insgesamt acht geeignete Unternehmen zur Angebotsabgabe aufgefordert. Bis zum Ablauf der Angebotsfrist reichten drei Bieter form- und fristgerecht ein Angebot ein.",
+          "3. Beteiligte:",
+          "Die Prüfung und Wertung der eingereichten Angebote erfolgte durch das Stadtbauamt in Zusammenarbeit mit der Zentralen Vergabestelle.",
+          "4. Vergabevorschlag der Zentralen Vergabestelle:",
+          "Die eingereichten Angebote wurden auf Einhaltung der gestellten Anforderungen, insbesondere in rechnerischer, technischer und wirtschaftlicher Hinsicht geprüft. Alle drei eingegangenen Angebote erfüllen die Voraussetzrungen und kommen für die Auftragserteilung in Betracht. Einziges Zuschlagskriterium ist der Preis. Die Zentrale Vergabestelle schlägt vor, der bestbietenden Fa. HBG Pflasterbau GmbH, Daimlerstr. 3, 91555 Feuchtwangen den Auftrag auf Grundlage des Angebots vom 04.08.2022 zu erteilen. Die Angebotssumme beträgt brutto 123.181,92 €. Das Unternehmen ist präqualifiziert und hat die Eignung zur Auftragsausführung nachgewiesen. Es ist eine einwandfreie Bauausführung zu erwarten."
+        ],
+        "costs": [
+          "Bei der Hhst. 1.6313.9510 stehen ausreichende Mittel zur Verfügung. Kostenberechnung: brutto 160.543,27 €; Auftragssumme: brutto 123.181,92 €; Minderkosten: brutto 37.361,35 €. Die Angebotssumme der Fa. HBG Pflasterbau GmbH liegt damit knapp 23,3 % unter den Ansätzen der Kostenberechnung. Die Preise wurden überprüft. Es wurden keine Auffälligkeiten festgestellt. Das Angebot erscheint günstig kalkuliert, ist aber als marktgerecht und angemessen anzusehen."
+        ],
+        "decision": [
+          "Der Auftrag für die Straßenbauarbeiten zur Fertigstellung Heckenacker Nord - Teil 1, Rothenburg ob der Tauber wird der Fa. HBG Pflasterbau GmbH, Daimlerstr. 3, 91555 Feuchtwangen erteilt. Auftragsgrundlage ist das Angebot vom 04.08.2022. Die Auftragssumme beträgt brutto 123.181,92 €."
+        ]
+      }
+    },
+    {
+      "number": "2",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "3",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

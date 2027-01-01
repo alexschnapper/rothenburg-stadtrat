@@ -1,0 +1,126 @@
+{
+  "meeting": {
+    "committee": "council",
+    "date": "2022-01-27",
+    "time": "19:00",
+    "location": "Reichsstadthalle, Großer Saal"
+  },
+  "exportedAt": "2022-01-21",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 16.12.21",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Vorstellung des Feuerwehrbedarfsplanes",
+      "reference": "MI-97/2021",
+      "proposal": {
+        "kind": "Mitteilungsvorlage",
+        "department": "Einwohnermeldeamt",
+        "background": [
+          "Vorstellung des Feuerwehrbedarfsplanes für die Feuerwehren Rothenburg ob der Tauber, Leuzenbronn und Bettenfeld durch das Büro Dittlmann, Herrn Rang, Fachbüro für Feuerwehrbedarfsplanung und Ausschreibungen in Passau."
+        ],
+        "costs": [],
+        "decision": []
+      }
+    },
+    {
+      "number": "3",
+      "title": "Aufstellung eines Riesenrads am P1 in den Sommerferien 2022",
+      "reference": "VL-299/2021",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Gewerbeamt",
+        "background": [
+          "Der Stadt Rothenburg ob der Tauber liegt eine Bewerbung eines Schaustellerbetriebes mit einem Riesenrad als Einzelanlage für den Sommer 2022 vor. Es handelt sich hier um ein hochmodernes und neu angefertigtes Riesenrad (Baujahr 2021) mit einer Höhe von 38 m. Das Fahrgeschäft wäre eine weitere Touristenattraktion und würde auch Einheimischen eine neue und einmalige Perspektive auf die Stadt bieten. Die Aufstellung könnte auf dem Verkehrsübungsplatz am P1 während der Sommerferien erfolgen, da während dieser Zeit der Platz nicht benötigt wird, und die notwendigen Anschlüsse vorhanden sind."
+        ],
+        "costs": [
+          "Es wird vorgeschlagen, eine Standgebühr von 1.000 Euro zu erheben, dies entspricht einer Gebühr von ca. 46,70 €/m². Die Kosten für Strom und Wasser werden separat nach Verbrauch in Rechnung gestellt, ebenso die Gebühren für einen Standplatz eines Wohnwagens."
+        ],
+        "decision": [
+          "Die Aufstellung des Riesenrads auf dem P1 in den Sommerferien 2022 wird befürwortet."
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Weihnachtsstadt; Gebühren für die Weihnachtsstände",
+      "reference": "VL-15/2022",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Gewerbeamt",
+        "background": [
+          "Die Bayerische Staatsregierung hat am 19. November 2021 das Verbot aller Weihnachtsmärkte verfügt. Daher wurde beschlossen, den Reiterlesmarkt in die Weihnachtsstadt Rothenburg ob der Tauber zu überführen. Hierfür blieben auch ein paar Stände stehen. Es nahmen 4 Händler und die Ehrenamtsbude teil. Außerdem stand am Kirchplatz das Nostalgie-Karussell. Bisher wurden hierfür noch keine Gebühren festgelegt.",
+          "In der Sitzung am 26.11.2020 wurden vom Stadtrat für die Weihnachtsstadt 2020 die Mietgebühren, die Sondernutzungsgebühren und die Gebühren für den Auf- / Abbau der Stände durch den Bauhof festgelegt (VL 299/2020). In der Sitzung vom 28.01.2021 wurde beschlossen, die Mietgebühren von 50 Euro / Woche / Stand und die Auf- / Abbaugebühren für die städtischen Buden in Höhe von ca. 540 Euro pro Stand zu erlassen (VL-1/2021).",
+          "Um die Kosten für die Beschicker aufgrund der fehlenden Einnahmen möglichst gering zu halten, schlägt die Verwaltung die Festlegung der Gebühren analog der Weihnachtsstadt 2020 wie folgt vor:",
+          "1. Städtische Buden",
+          "1.1 Leihgebühr 50 Euro / Woche / Stand - wird erlassen",
+          "MwSt. muss vom Beschicker entrichtet werden",
+          "1.2 Auf- / Abbau durch Bauhof 540 Euro - wird erlassen",
+          "MwSt. muss vom Beschicker entrichtet werden",
+          "2. Städtische Buden und Privatbuden",
+          "2.1 Sondernutzungsgebühren lt. SoNu Gebührenverzeichnis Tarifstelle 06 bis 10 m² 1 Euro täglich (Mindestgebühr) bis 20 m² 2 Euro täglich (Mindestgebühr) über 20 m² 3 Euro täglich (Mindestgebühr)"
+        ],
+        "costs": [
+          "Einnahmeausfall ca. 1.400 Euro"
+        ],
+        "decision": [
+          "Die Mietgebühren von 50 Euro /Woche /Stand werden erlassen. Die anfallende Umsatzsteuer ist von den Standbetreibern zu entrichten.",
+          "Die Auf- / Abbaugebühren für die städtischen Buden in Höhe von 540 Euro pro Stand werden erlassen. Die anfallende Umsatzsteuer ist von den Standbetreibern zu entrichten.",
+          "Die Sondernutzungsgebühr beträgt für Stände bis zu 10 m² 1 Euro täglich, für Stände bis zu 20 m² 2 Euro täglich und für Stände über 20 m² 3 Euro täglich."
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "title": "Änderung der Gebührensatzung für die Märkte und Volksfeste",
+      "reference": "VL-10/2022",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Gewerbeamt",
+        "background": [
+          "Die Satzung der Stadt Rothenburg ob der Tauber über die Erhebung von Gebühren für die Märkte und die Volksfeste wurde zuletzt im Jahr 2018 ausgefertigt. Seitdem sind die Gebühren konstant geblieben. Aufgrund der Corona Pandemie und der daraus resultierenden schwierigen Situation für Schausteller und Händler sollten im Moment keine Gebührenerhöhungen erfolgen. Allerdings sind die Kosten für den Auf- und Abbau der städtischen Buden (Löhne, Fahrzeugkosten und Mehraufwand, weil Buden in einem schlechten baulichen Zustand sind) sehr gestiegen. Hier ist eine Gebührenanpassung unumgänglich.",
+          "Für eine Leihbude beim Volksfest, bei der Herbstmesse und beim Weindorf wurden bisher 300 Euro in Rechnung gestellt. Zur Kostendeckung ist hier eine Erhöhung auf 500 Euro erforderlich. Für den Weihnachtsmarkt waren bisher 490 Euro festgesetzt. Hier ist eine Anpassung auf 650 Euro erforderlich. Bei den Angaben handelt es sich um Nettopreise."
+        ],
+        "costs": [
+          "Kostendeckung für Verleih, Auf- und Abbau der städtischen Buden"
+        ],
+        "decision": [
+          "Die beigefügte Satzung der Stadt Rothenburg ob der Tauber über die Erhebung von Gebühren für die Märkte und die Volksfeste wird beschlossen."
+        ]
+      }
+    },
+    {
+      "number": "6",
+      "title": "Änderung der Vergaberichtlinien zum Rothenburger Reiterlesmarkt",
+      "reference": "VL-300/2021",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Gewerbeamt",
+        "background": [
+          "Die Vergabe der Stände auf dem Weihnachtsmarkt erfolgt nach den Vergaberichtlinien und Zulassungskriterien zum Rothenburger Reiterlesmarktes vom 01.01.2019. Zukünftig sollen keine städtischen 6 - Meter - Stände mehr vergeben werden. Zukünftig soll es nur noch städtische Leihstände mit 3 m und 4 m Länge geben. Dadurch wird die Planung einschließlich Auf- und Abbau deutlich erleichtert. Außerdem wurden kleinere redaktionelle Anpassungen vorgenommen. Hierzu ist die Änderung der Vergaberichtlinien und Zulassungskriterien zum Rothenburger Reiterlesmarkt erforderlich."
+        ],
+        "costs": [],
+        "decision": [
+          "Die beigefügten Vergaberichtlinien und Zulassungskriterien zum Rothenburger Reiterlesmarkt (Weihnachtsmarkt) Stand 01.02.2022 werden beschlossen."
+        ]
+      }
+    },
+    {
+      "number": "7",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "8",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

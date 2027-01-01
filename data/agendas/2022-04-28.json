@@ -1,0 +1,332 @@
+{
+  "meeting": {
+    "committee": "council",
+    "date": "2022-04-28",
+    "time": "19:00",
+    "location": "Reichsstadthalle, Großer Saal"
+  },
+  "exportedAt": "2022-04-21",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 31.03.2022",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 07.04.2022",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "3",
+      "title": "Antrag der Stadträtin Frau Brigitte Klingler auf Niederlegung des Stadtratsamtes",
+      "reference": "VL-71/2022",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "OB/RD Vorzimmer OB und RD",
+        "background": [
+          "Frau Stadträtin Brigitte Klingler hat mit Schreiben vom 15.03.2022 beantragt, das Stadtratsamt niederzulegen.",
+          "Gemäß Art. 48 Abs. 1 Satz 2 GLKrWG ist die Niederlegung seit der Rechtsänderung im Jahr 2012 ohne Angabe von Gründen zulässig.",
+          "Für das Wirksamwerden der Amtsniederlegung ist ein zustimmender Beschluss des Stadtrates erforderlich."
+        ],
+        "costs": [],
+        "decision": [
+          "Auf Antrag stellt der Stadtrat die Amtsniederlegung von Frau Stadträtin Brigitte Klingler und die Entbindung von ihrer Stadtratstätigkeit fest."
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Nachrücken des Listennachfolgers und ggf. weiterer Listennachfolger",
+      "reference": "VL-72/2022",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "OB/RD Vorzimmer OB und RD",
+        "background": [
+          "Sollte das Stadtratsgremium den unter VL-71/2022 vorgelegten Beschluss fassen, scheidet Frau Stadträtin Brigitte Klingler aus dem Stadtrat aus.",
+          "Gemäß des Art. 48 Abs. 3 Satz 2 GLKrWG hat der Stadtrat zudem über das Nachrücken des Listennachfolgers zu entscheiden. Es rückt dabei immer der Listennachfolger aus der Liste nach, auf welche das ausgeschiedene Stadtratsmitglied gewählt worden war. Das Nachrücken erfolgt dabei entsprechend der Reihenfolge der Listennachfolger nach dem Wahlergebnis der Stadtratswahl vom 25.03.2020. Demgemäß ergibt sich für die Liste der FRV - Freie Rothenburger Vereinigung - Freie Wähler die in der Anlage beigefügte Listennachfolge.",
+          "Demgemäß ist zunächst Herr Kurt Emmert als Nachrücker zu berufen. Sollte Herr Kurt Emmert, wie von ihm im Vorfeld bereits angekündigt, die Berufung nicht annehmen, wäre weiterer Listennachfolger Herr Andreas Baur, der im Falle der Ablehnung durch Herrn Emmert dann zu berufen wäre.",
+          "Der jeweils zum Nachrücker berufene Listennachfolger, der das Stadtratsamt auch annimmt, ist in der Sitzung nach der Beschlussfassung vom Oberbürgermeister zu vereidigen."
+        ],
+        "costs": [],
+        "decision": [
+          "Der Stadtrat stellt fest:",
+          "Herr Kurt Emmert wird Nachrücker im Stadtrat für die ausgeschiedene Stadträtin Frau Brigitte Klingler.",
+          "Hinderungsgründe im Sinne der Gemeindeordnung liegen nicht vor. (Hinweis: Für den Fall der Ablehnung der Berufung ist dies vom Stadtrat beschlussmäßig festzustellen und dann der weitere Listennachfolger zum Nachrücker zu berufen)."
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "title": "Vereidigung des Listennachfolgers",
+      "reference": "MI-20/2022",
+      "proposal": {
+        "kind": "Mitteilungsvorlage",
+        "department": "OB/RD Vorzimmer OB und RD",
+        "background": [
+          "Gem. Art. 31 Abs. 4 GO sind die neu gewählten Stadträtinnen und Stadträte zu vereidigen.",
+          "Die Eidesformel lautet:",
+          "„Ich schwöre Treue dem Grundgesetz für die Bundesrepublik Deutschland und der Verfassung des Freistaates Bayern.",
+          "Ich schwöre, den Gesetzen gehorsam zu sein und meine Amtspflichten gewissenhaft zu erfüllen. Ich schwöre, die Rechte der Selbstverwaltung zu wahren und ihren Pflichten nachzukommen, so wahr mir Gott helfe.“",
+          "Der Eid kann auch ohne die Worte „so wahr mir Gott helfe“ geleistet werden. Möglich ist auch anstelle der Worte „ich schwöre“ die Worte „ich gelobe“ zu sprechen oder das Gelöbnis mit einer dem Bekenntnis einer Religionsgemeinschaft oder der Überzeugung einer Weltanschauungsgemeinschaft entsprechenden, gleichwertigen Beteuerungsformel einzuleiten."
+        ],
+        "costs": [],
+        "decision": []
+      }
+    },
+    {
+      "number": "6",
+      "title": "Neubesetzung der Ausschüsse",
+      "reference": "VL-73/2022",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "OB/RD Vorzimmer OB und RD",
+        "background": [
+          "Von der FRV-Fraktion wird aufgrund des Ausscheidens von Frau Stadträtin Klingler und der Bestellung eines Nachfolgers beantragt, die Ausschüsse neu zu besetzen.",
+          "Seitens der FRV-Fraktion wurde die Neubesetzung der Ausschüsse folgendermaßen vorgeschlagen:",
+          "– Ausschuss für Finanz-, Wirtschafts-, Personalangelegenheiten und soziale Angelegenheiten",
+          "Andreas Baur anstelle von Brigitte Klingler",
+          "– Bau-, Umwelt-, Liegenschafts- und Stadtentwicklungsausschuss",
+          "1. Vertreterin Karin Bierstedt, 2. Vertreter Andreas Baur",
+          "– Ausschuss für Kultur und Tourismus",
+          "1. Vertreter Andreas Baur",
+          "– Rechnungsprüfungsausschuss",
+          "2. Vertreter Andreas Baur",
+          "– Zweckverband Industrie-/Gewerbepark Rothenburg und Umland",
+          "1. Vertreter Andreas Baur"
+        ],
+        "costs": [],
+        "decision": [
+          "Der Neubesetzung der Ausschüsse durch die Mitglieder der FRV-Fraktion entsprechend der Auflistung wird zugestimmt.",
+          "– Ausschuss für Finanz-, Wirtschafts-, Personalangelegenheiten und soziale Angelegenheiten",
+          "Andreas Baur anstelle von Brigitte Klingler",
+          "– Bau-, Umwelt-, Liegenschafts- und Stadtentwicklungsausschuss",
+          "1. Vertreterin Karin Bierstedt, 2. Vertreter Andreas Baur",
+          "– Ausschuss für Kultur und Tourismus",
+          "1. Vertreter Andreas Baur",
+          "– Rechnungsprüfungsausschuss",
+          "2. Vertreter Andreas Baur",
+          "– Zweckverband Industrie-/Gewerbepark Rothenburg und Umland",
+          "1. Vertreter Andreas Baur"
+        ]
+      }
+    },
+    {
+      "number": "7",
+      "title": "Neubesetzung des Beirats des Vereins für Städtepartnerschaften und internationale Begegnungen Rothenburg ob der Tauber e.V.",
+      "reference": "VL-74/2022",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "OB/RD Vorzimmer OB und RD",
+        "background": [
+          "Frau Brigitte Klingler wurde mit Beschluss des Stadtrates vom 16.07.2020 (VL-117/2020) entsprechend der Satzung als Beirätin des Vereins bestellt.",
+          "Mit ihrem Ausscheiden aus dem Stadtrat ist die Beiratsposition neu zu besetzen.",
+          "Seitens der FRV-Fraktion wurde Andreas Baur für die Wahrnehmung der Beiratstätigkeit vorgeschlagen."
+        ],
+        "costs": [],
+        "decision": [
+          "Vom Stadtrat wird anstelle von Frau Brigitte Klingler Herr Stadtrat Andreas Baur als Beirat des Vereins für Städtepartnerschaften und internationale Begegnungen Rothenburg ob der Tauber e.V. bestellt."
+        ]
+      }
+    },
+    {
+      "number": "8",
+      "title": "Bebauungsplan Nr. XXX \"Am Himmelweiher\" Neufassung des Aufstellungsbeschlusses vom 26.07.2018 Billigungs- und Auslegungsbeschluss für die frühzeitige Beteiligung der Öffentlichkeit, der Behörden und sonstigen Träger öffentlicher Belange, sowie der Nachbargemeinden",
+      "reference": "VL-264/2021 2. Ergänzung",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Im vergangenen halben Jahr haben sich der Stadtrat und die Stadtverwaltung intensiv mit der Aufstellung des Bebauungsplans Nr. XXX „Am Himmelweiher“ befasst. In den Sitzungen am 30.09.2021 und am 25.11.2021 wurde über eine Entwurfsplanung der Stadtverwaltung diskutiert und die Fraktionen um Stellungnahme gebeten, siehe MI-56/2021 und VL-264/2021. Deren Inhalte wurden dann in der Sitzung am 20.01.2022 ausführlich diskutiert und mehrere Beschlüsse zu verschiedensten Grundsatz- und Detailfragen der Planung gefasst, siehe 1. Ergänzung zur VL-264/2021. Die Inhalte dieser Stellungnahmen und die Ergebnisse des folgenden Abwägungs- und Entscheidungsprozesses sind allesamt in den jetzt vorliegenden Entwurf vom 28.04.2022 eingeflossen.",
+          "Zu beraten ist noch über die Frage, welche Arten von Einfriedungen zulässig sein sollen. Dazu hat die Verwaltung die verschiedenen Formulierungen aus den Bebauungsplänen der letzten Jahre gegenübergestellt und unter Berücksichtigung der bisherigen Beratungen einen Vorschlag erstellt, über den heute noch zu entscheiden ist.",
+          "Außerdem liegen bereits zwei Stellungnahmen der Unteren Naturschutzbehörde zu den Inhalten der sog. speziellen artenschutzrechtlichen Prüfung (saP) und zu nötigen grünordnerischen Festsetzungen, sowie zwei Stellungnahmen der Öffentlichkeit ebenfalls zur saP, zum Ausgleichsbedarf und zur Grünordnung, sowie zu einem Blühstreifen und der Gestaltung und Pflege des Weihers vor. Diese Stellungnahmen enthalten selbst naturschutzfachliche Informationen und sind deshalb im Rahmen des Abwägungsprozesses zu behandeln. Deswegen werden auch diese Stellungnahmen mit ausgelegt.",
+          "Der Aufstellungsbeschluss wurde bereits am 26.07.2018 (VL-199/2018) unter Verweis auf einen groben Lageplan zur Gliederung des Gebiets gefasst. Jedoch konnte zwischenzeitlich durch einen weiteren Grundstückserwerb der Geltungsbereich wesentlich nach Osten vergrößert werden. Er umfasst jetzt ganz oder teilweise die Grundstücke mit den Fl.Nr. 2619/2, 2620, 2621, 2622, 2623, 2624, 2625, 2625/1, 2734, 2751, 2752, 2753, 2754, 2755, 2756, 2757, 2758, 3241/54, 3241/55, 3241/56, 3241/57, 3241/58, 3241/59. Die genauen Abgrenzungen können den beiliegenden Planzeichnungen entnommen werden. Zudem soll das damals vorgesehene Blockheizkraftwerk entfallen, weil bei Einfamilienhausbebauung nach den heutigen energetischen Vorgaben eine zentrale Energieversorgung nicht sinnvoll ist. Deswegen empfiehlt die Verwaltung, diesen Aufstellungsbeschluss aufzuheben und auf den geänderten Grundlagen und Planungszielen neu zu fassen.",
+          "Hinsichtlich der Wohnbebauung sieht das Planungskonzept größtenteils eine kleinteilige Bebauung mit Ein- und Zweifamilienhäusern vor. Dabei ist eine freie Mischung unterschiedlicher Baustile und insbesondere einer freien Wahl der Dachform möglich (WA 1). In einem untergeordneten Gebiet im Südwesten wird die in der Stettiner Straße bestehende Reihenhausbebauung fortgesetzt. Als Abschluss des Baugebiets ist im Norden eine Fläche für Geschosswohnungsbau mit bis zu vier Vollgeschossen und Sattel- oder Flachdach geplant (WA 3). Im zentralen Bereich beim namensgebenden Himmelweiher sind ein kleiner Laden mit Bäckerei und Café (mit Sattel- oder Flachdach, WA 4) und eine Kinderbetreuungseinrichtung (mit Sattel-, Zelt- oder Flachdach, WA 5) geplant. In der neu erworbenen Fläche werden nördlich und östlich der Bebauung großzügige Grünanlagen und ein Bolzplatz geschaffen.",
+          "Die vorliegenden Unterlagen müssen vom Stadtrat gebilligt und zur Auslegung für die Dauer eines Monats beschlossen werden. Es werden folgende Unterlagen ausgelegt:",
+          "– Planentwurf Bebauungsplan Nr. XXX „Am Himmelweiher“ (Planfassung 28.04.2022)",
+          "– Textliche Festsetzungen zum Bebauungsplan Nr. XXX „Am Himmelweiher“ (Planfassung 28.04.2022)",
+          "– Begründung zum Bebauungsplan Nr. XXX „Am Himmelweiher“ (Planfassung 28.04.2022)",
+          "– Umweltbericht mit Ausgleichsbilanzierung vom 28.04.2022",
+          "– Spezielle artenschutzrechtliche Prüfung (saP) vom 11.10.2019",
+          "– Folgende Pläne zur Grünordnung, Planfassung jeweils 28.04.2022: ein Aufwertungsplan, ein Eingriffsplan und je ein Plan mit Piktogrammen der Wegachsen, der Grünstrukturen, sowie der Räume und Nutzungen",
+          "– Stellungnahme des sog. Klimabündnisses mit einer Alternativplanung und ökologischen Aspekten eines Neubaugebietes",
+          "– Protokoll des zweiten Treffens des Klimabeirats, bei dem der Bebauungsplan und die Alternativplanung besprochen wurden",
+          "– Stellungnahmen der Unteren Naturschutzbehörde zu den Inhalten der sap und zu nötigen grünordnerischen Festsetzungen",
+          "– Stellungnahmen der Öffentlichkeit zur saP und zur Grünordnung"
+        ],
+        "costs": [],
+        "decision": [
+          "1. Zu Einfriedungen soll folgende Festsetzung getroffen werden: Es sind sämtliche Arten von Einfriedungen, mit Ausnahme von Mauern und Gabionenwänden zulässig. Mauern sind nur als Zaunsockel bis zu einer Höhe von maximal 0,40 m zulässig. Die Höhe von Einfriedungen entlang öffentlicher Verkehrsflächen darf maximal 1,20 m betragen, im Übrigen maximal 2 m. Unzulässig sind Gabionenwände, mit (Kunst-) Stoffbahnen und ähnlichen blickdichten Materialen hinterlegte Zäune, Mauern und alle anderen Arten von geschlossenen Einfriedungen, sowie Maschendrahtzäune. Bei Doppelhäusern sind Sichtschutzzäune und Terrassentrennwände bis zu einer Höhe von 2,00 m und einer Tiefe von 4,00 m zulässig. Stabgitterzäune dürfen nicht in Metalloptik ausgeführt werden, sondern sind grün oder anthrazit zu beschichten. Bei der Anpflanzung von Hecken ist die im grünordnerischen Teil festgelegte Pflanzliste zu beachten.“",
+          "2. Der Aufstellungsbeschluss des Bebauungsplans Nr. XXX „Am Himmelweiher“ vom 26.07.2018 wird aufgehoben.",
+          "3. Der Stadtrat beschließt die Aufstellung des Bebauungsplan Nr. XXX „Am Himmelweiher“ gemäß der Sachverhaltsdarstellung dieser Vorlage, der Vorlage MI-56/2021 und den beiliegenden Unterlagen. Der Aufstellungsbeschluss ist gemäß § 2 Abs. 1 BauGB öffentlich bekannt zu machen.",
+          "4. Die vorliegenden Entwürfe zum Bebauungsplan Nr. XXX „Am Himmelweiher“ (Planfassung vom 28.04.2022) werden gebilligt.",
+          "Die frühzeitige Beteiligung der Öffentlichkeit nach § 3 Abs. 1 BauGB und der Behörden und sonstigen Träger öffentlicher Belange, sowie der Nachbargemeinden nach § 4 Abs. 1 und § 2 Abs. 2 BauGB ist auf dieser Grundlage durchzuführen."
+        ]
+      }
+    },
+    {
+      "number": "9",
+      "title": "Bebauungsplan Nr. XXXI - Gewerbegebiet Nord; 1. Abwägung der im Rahmen der Beteiligung der Behörden, Nachbargemeinden und sonstigen Träger öffentlicher Belange, sowie der Öffentlichkeit eingegangenen Stellungnahmen 2. Billigungs- und Auslegungsbeschluss zur erneuten öffentlichen Auslegung und zur Beteiligung der Träger öffentlicher Belange, Behörden und Nachbargemeinden nach Änderung der Planung",
+      "reference": "VL-67/2022",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [],
+        "costs": [
+          "In der Zeit vom 11.11.2019 bis zum 13.12.2019 wurde die reguläre Beteiligung der Öffentlichkeit, sowie der Träger öffentlicher Belange und der Nachbargemeinden nach § 3 Abs. 2 und § 4 Abs. 2 BauGB durchgeführt. Seit dieser Zeit wurde die Planung erheblich geändert, weil der Geltungsbereich nach Norden ausgedehnt werden konnte. Außerdem wurde für den vorgesehenen Ausschluss von Einzelhandelsnutzung mit innenstadtrelevanten Sortimenten eine Ausnahmemöglichkeit für den Fall gutachterlich nachgewiesener Zentrenverträglichkeit aufgenommen, wobei das Einzelhandels- und Entwicklungskonzept der Stadt Rothenburg ob der Tauber (2004/2005) zu berücksichtigen ist. Deswegen muss eine erneute Auslegung sämtlicher Unterlagen durchgeführt werden.",
+          "Die vorliegenden Unterlagen müssen vom Stadtrat gebilligt und zur Auslegung für die Dauer eines Monats beschlossen werden. Es werden folgende Unterlagen ausgelegt:",
+          "– Planentwurf des Bebauungsplanes Nr. XXXI „Gewerbegebiet Nord“ (Planfassung 28.04.2022)",
+          "– Begründung mit Umweltbericht zum Bebauungsplan Nr. XXXI „Gewerbegebiet Nord“ (Planfassung 28.04.2022)",
+          "– speziell artenschutzrechtliche Prüfung (saP, April 2019)",
+          "– Tabelle mit Abwägungsvorschlägen zu den Stellungnahmen der Träger öffentlicher Belange und der Nachbargemeinden, sowie der Öffentlichkeit (Abwägungstabelle, Stand 21.04.2022)",
+          "– Lärmgutachten vom 01.07.2019 mit DIN 45691",
+          "– Stellungnahme des Landesbund für Vogelschutz – Kreisgruppe Ansbach – vom 18.07.2019 mit Aussagen zur Formulierung / Festsetzung von Ausgleichsflächen und zu der Vermeidungsmaßnahme Erhalt von Brachflächen",
+          "– Stellungnahme der unteren Naturschutzbehörde vom 03.07.2019 mit Aussagen zur Eingriffsregelung und zum Artenschutzrecht bzgl. CEF- und Vermeidungsmaßnahmen.",
+          "– Stellungnahme der Fachstelle Immissionsschutz vom 12.07.2019 mit Aussagen zu den gewählten Immissionsorten",
+          "– Stellungnahme des Landesbund für Vogelschutz – Kreisgruppe Ansbach – vom 13.12.2019 mit Aussagen zu den Festsetzungen zur Grünordnung im Gebiet, zum Pufferstreifen zu den landwirtschaftlichen Flächen, zu den CEF-Maßnahmen und zu den Minimierungsmaßnahmen."
+        ],
+        "decision": [
+          "1. Die im Rahmen der Beteiligung der Öffentlichkeit und der betroffenen Behörden und sonstigen Träger öffentlicher Belange, sowie der Nachbargemeinden eingegangenen Stellungnahmen werden im Sinne der Abwägungsvorschläge (siehe beiliegende Abwägungstabelle vom 21.04.2022) gewertet und dementsprechend berücksichtigt oder unberücksichtigt gelassen.",
+          "2. Der vorliegende Entwurf zum Bebauungsplan Nr. XXXI \"Gewerbegebiet Nord\" samt Begründung und Umweltbericht (Planfassung 28.04.2022) werden gebilligt. Die Beteiligung der Öffentlichkeit nach § 3 Abs. 2 BauGB und der Behörden und sonstigen Träger öffentlicher Belange, sowie der Nachbargemeinden nach § 4 Abs. 2 und § 2 Abs. 2 BauGB, sind auf dieser Grundlage erneut durchzuführen."
+        ]
+      }
+    },
+    {
+      "number": "10",
+      "title": "Abrechnung des Baugebietes Wolffstraße als Erschließungseinheit",
+      "reference": "VL-80/2022",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Gemäß § 3 Abs. 2 EBS (Erschließungsbeitragssatzung) wird der beitragsfähige Erschließungsaufwand für jede einzelne Erschließungsanlage ermittelt. Die Anlieger der Umgehungsstraße (BA 1-3) müssten die Kosten der gesamten Umgehungsstraße und die Anlieger der Straßen im BA 4 die Kosten der Straßen der inneren Erschließung tragen.",
+          "Abweichend hiervon kann der Vorhabensträger (die Stadt) das gesamte Baugebiet Wolffstraße (BA 1–4) als eine Erschließungseinheit abrechnen. Voraussetzung hierfür ist der Funktionszusammenhang zwischen den einzelnen Anlagen.",
+          "Die funktionale Abhängigkeit ist gegeben. Die Ringstraße (innere Erschließung BA 4) zweigt von der Umgehungsstraße ab und mündet nach ringförmigem Verlauf wieder in diese ein. Die Umgehungsstraße ist eine Sammelstraße für den BA 4 und als einzige Verbindung zum bereits vorhandenen Straßennetz notwendig.",
+          "Zur Verwirklichung der Abrechnung einer Erschließungseinheit muss für sämtliche Bauabschnitte zumindest ein einfacher Bebauungsplan nach § 30 Abs. 2 BauGB mit Festsetzungen bezüglich einer baulichen oder gewerblichen Nutzung vorliegen.",
+          "Für die Eigentümer der Grundstücke im Baugebiet Wolffstraße besteht bei der Abrechnung als Erschließungseinheit ein einheitlicher Beitragssatz (pro m²), welcher mit dem Nutzungsfaktor des jeweiligen Grundstückes vervielfacht wird.",
+          "Für die Stadt hat die Abrechnung als Erschließungseinheit keine finanziellen Auswirkungen. Es werden jeweils 90 % der Erschließungskosten umgelegt."
+        ],
+        "costs": [
+          "Keine."
+        ],
+        "decision": [
+          "Das Baugebiet Wolffstraße wird als Erschließungseinheit abgerechnet."
+        ]
+      }
+    },
+    {
+      "number": "11",
+      "title": "Fortführung der offenen Ganztagsbetreuung im Schuljahr 2022/23",
+      "reference": "VL-49/2022",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Schul- und Sportverwaltung",
+        "background": [
+          "Seit Beginn des Schuljahres 2016/17 gibt es in der Grundschule das Angebot der offenen Ganztagsbetreuung. Diese wird seit dem sehr gut angenommen. Im Schuljahr 2021/22 konnten insgesamt 10 Gruppen (davon 5 Kurzgruppen) gebildet werden. Hierfür steht im lfd. Schuljahr ein Gesamtbudget i. H. v. 242.280,00 € durch den Freistaat Bayern zur Verfügung. Hierin ist der gesetzlich vorgeschriebene Mitfinanzierungsanteil des Sachaufwandsträgers i. H. v. insgesamt 61.965,00 € enthalten.",
+          "Die Durchführung der offenen Ganztagsbetreuung erfolgt mit der Jugendhilfe Creglingen e. V. als freiem gemeinnützigem Träger. Dies soll auch im neuen Schuljahr 2022/23 so fortgesetzt werden."
+        ],
+        "costs": [
+          "Davon ausgehend, dass sich aufgrund der Anmeldungen wieder die gleiche Anzahl an Gruppen ergibt, beträgt die gesetzl. festgelegte Mitfinanzierung der Stadt als Sachaufwandsträger im Schuljahr 2022/23 voraussichtlich 63.080,00 €. Sollte sich eine andere Gruppenkonstellation (zusätzliche oder weniger Gruppen) ergeben, erhöht bzw. verringert sich dieser Betrag entsprechend."
+        ],
+        "decision": [
+          "Die Stadt Rothenburg o.d.T. als Sachaufwandsträger der Grundschule stimmt der Fortsetzung der offenen Ganztagsbetreuung im Schuljahr 2022/23 zu und trägt die gesetzlich festgelegte Mitfinanzierung."
+        ]
+      }
+    },
+    {
+      "number": "12",
+      "title": "Ermäßigung der Eintrittsgebühren des RothenburgMuseums im Rahmen von temporären Marketingmaßnahmen",
+      "reference": "VL-85/2022",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Rothenburg Tourismus Service",
+        "background": [
+          "Zur Steigerung der Besucherzahlen im RothenburgMuseum bedarf es neben PR-Maßnahmen im Marketing auch einer flexiblen, anlassbezogenen Preispolitik.",
+          "So ist für den 8. Mai 2022 (Stadtmosphäre und Muttertag) angedacht, die Frequenz durch einen freien Eintritt für Mütter und begleitende Kinder zu steigern. Stündliche ehrenamtliche Führungen des Freundeskreises RothenburgMuseum e.V. sollen die Aufmerksamkeit auf bestimmte Ausstellungsgegenstände des RothenburgMuseums lenken. Erwartet wird, dass neben den Müttern auch zahlende Väter das RothenburgMuseum besuchen.",
+          "Derartige Marketingaktionen sollen punktuell und jeweils tagesbezogen zu vergleichbaren Anlässen ermöglicht werden. Hier ist an fünf weitere Aktionstage für das Jahr 2022 mit entsprechend flexibler Preisgestaltung gedacht.",
+          "Zudem soll für einen begrenzten Zeitraum erprobt werden, ob sich ein ermäßigter Eintritt in das RothenburgMuseum sinnvoll an den Besuch des Rathausturmes koppeln lässt. Da der Rathausturm dank seiner zentralen Lage häufig von Besuchern der Stadt frequentiert wird, soll für den Erprobungszeitraum 1. Juni – 31. August 2022 geprüft werden, ob sich die Besucherfrequenz des RothenburgMuseums mit einer kleinen Rabattaktion steigern lässt. Es wird deshalb vorgeschlagen, den Besucherinnen und Besuchern des Rathausturmes mithilfe eines Vouchers einen ermäßigten Eintrittspreis (4 € statt 5 € Eintritt für Erwachsene sowie 1 € weniger für die ermäßigten Eintritte) im RothenburgMuseum zu ermöglichen. Diese Point of Sale-Aktion soll darüber hinaus ausloten, ob perspektivisch ein Kombiticket (Rathausturm/RothenburgMuseum) sinnvoll ist.",
+          "Beide Marketingmaßnahmen dienen kurz- wie mittelfristig dazu, die Besucheranzahl im RothenburgMuseum zu erhöhen."
+        ],
+        "costs": [
+          "Mehreinnahmen im RothenburgMuseum durch erhöhtes Besucheraufkommen"
+        ],
+        "decision": [
+          "Der Stadtrat stimmt zu, dass in 2022 zu sechs punktuellen Anlässen (Muttertag, Pfingsten, Weindorf, Reichsstadtfesttage, Martinitag/Märchenzauber, Nikolaustag/Reiterlesmarkt) die Preispolitik des RothenburgMuseuems aktionsbezogen flexibilisiert werden kann.",
+          "Zudem stimmt der Stadtrat für den Zeitraum 1. Juni – 31. August 2022 einer begrenzten Werbemaßnahme für das RothenburgMuseum im Verbund mit dem Rathausturm zu und genehmigt die Ermäßigung des regulären Museumseintritts um jeweils 1 € für Besucherinnen und Besucher des Rathausturmes."
+        ]
+      }
+    },
+    {
+      "number": "13",
+      "title": "Vergaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "13.1",
+      "title": "Verschiedene städtische und hospitalische Gebäude, Rothenburg ob der Tauber – Fliesen- und Plattenarbeiten",
+      "reference": "VL-75/2022",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Zentrale Vergabestelle",
+        "background": [
+          "Die Ausschreibung der Rahmenvereinbarung für regelmäßig wiederkehrende Bauunterhaltungsarbeiten in verschiedenen städtischen und hospitalischen Gebäuden erfolgte für die Zeit vom 01.05.2022 bis 30.04.2023. Der Vertrag mit der Fa. G. Budweiser GmbH, Ansbach endet mit Ablauf des 30.04.2022. Auf den Beschluss des Stadtrates in seiner Sitzung vom 31.03.2022 wird verwiesen.",
+          "1. Verfahren:",
+          "Die Arbeiten wurden als Rahmenvereinbarung für Zeitvertragsarbeiten im Angebotsverfahren im Wege einer beschränkten Ausschreibung ohne Teilnahmewettbewerb auf der Grundlage der Vergabe- und Vertragsordnung für Bauleistungen (VOB/A) und der Bekanntmachung des Bayerischen Staatsministeriums des Innern und für Integration über die Vergabe von Aufträgen im kommunalen Bereich vom 31.07.2018, die durch Bekanntmachung vom 14.12.2021 geändert worden ist, ausgeschrieben.",
+          "2. Anzahl der Bieter:",
+          "Von den neun von der Zentralen Vergabestelle zur Angebotsabgabe aufgeforderten geeigneten Unternehmen reichten zwei Bieter form- und fristgerecht Angebote ein.",
+          "3. Beteiligte:",
+          "Die Prüfung und Wertung der eingegangenen Angebote erfolgte von der Zentralen Vergabestelle in Abstimmung mit dem Immobilienmanagement.",
+          "4. Vergabevorschlag der Zentralen Vergabestelle:",
+          "Die eingereichten Angebote der Bieter wurden auf Einhaltung der gestellten Anforderungen, insbesondere in rechnerischer, technischer und wirtschaftlicher Hinsicht geprüft. Die Unternehmen haben die Eignung zur Auftragsausführung nachgewiesen. Die Zentrale Vergabestelle schlägt vor, der bestbietenden Fa. Fliesen Jörke, [Anschrift im Original] den Auftrag auf der Grundlage des Angebotes vom 29.03.2022 zu erteilen."
+        ],
+        "costs": [
+          "Mittel stehen im Haushalt zur Verfügung. Kostenschätzung: brutto 96.771,99 €; Auftragssumme: brutto 109.460,06 €; Mehrkosten: brutto 12.688,07 €. Dieses Auftragsvolumen wurde nicht festgelegt, d. h. es kann höher oder geringer ausfallen. Aufgrund der Kriegsereignisse in der Ukraine und der in der Folge verhängten weltweiten Sanktionen sind die Preise vieler Baustoffe und die Preise weiterer Produkte zum Teil extrem gestiegen. Hinzu kommt, dass die Preisentwicklung in vielen Bereichen nicht vorhersehbar ist und in Einzelfällen starken Schwankungen unterliegt. Die angebotenen Einheitspreise entsprechen deshalb der aktuellen Marktsituation und erscheinen noch angemessen."
+        ],
+        "decision": [
+          "Der Auftrag für die Fliesen- und Plattenarbeiten für verschiedene städtische und hospitalische Gebäude, Rothenburg ob der Tauber für die Zeit vom 01.05.2022 bis 30.04.2023 wird der Fa. Fliesen Jörke, [Anschrift im Original] erteilt. Auftragsgrundlage ist das Angebot vom 29.03.2022. Die Auftragssumme beträgt brutto 109.460,06 €."
+        ]
+      }
+    },
+    {
+      "number": "13.2",
+      "title": "Städt. Bauhof, Am Igelsbach 15, Rothenburg ob der Tauber – Europaweite Ausschreibung eines Geräteträgers als Ersatzbeschaffung für den Unimog U430",
+      "reference": "VL-76/2022",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Zentrale Vergabestelle",
+        "background": [
+          "Eine Leistungsbeschreibung zur Beschaffung des oben bezeichneten Nutzfahrzeugs wurde inzwischen erstellt und der Vergabestelle zugeleitet. Während der Markterkundung zur Auftragswertschätzung stellte sich heraus, dass der maßgebliche EU-Schwellenwert von derzeit 215.000,00 Euro ohne Umsatzsteuer erreicht und sogar überschritten wird. Es ist demnach ein offenes Verfahren nach § 15 VgV durchzuführen.",
+          "Es wird vorgeschlagen, neben dem Preis mit 60 %, die Länge der Garantiezeit und die Entfernung zur nächsten Servicestelle als Zuschlagskriterien der Wertung zugrunde zu legen und mit jeweils 20 % zu gewichten.",
+          "Für die Angebotswertung wird der Preis in eine Punkteskala von 0 bis 10 Punkten normiert:",
+          "– 10 Punkte erhält das wertbare Angebot mit dem niedrigsten Preis.",
+          "– 0 Punkte erhält ein fiktives Angebot mit dem 2-fachen des niedrigsten Preises.",
+          "Alle Angebote mit darüber liegenden Preisen erhalten ebenfalls 0 Punkte. Die Punktermittlung für die dazwischen liegenden Preise erfolgt über eine lineare Interpolation mit bis zu drei Stellen nach dem Komma.",
+          "Die Bewertung der von den Bietern zu den übrigen Kriterien mit dem Angebot vorzulegenden Unterlagen erfolgt über eine Punktebewertung mit 5, 7,5 bzw. 10 Punkten gemäß dem Formblatt in der Anlage."
+        ],
+        "costs": [
+          "Bei der Hhst. 1.6300.9357 stehen Haushaltsreste in Höhe von 273.600,00 € zur Verfügung."
+        ],
+        "decision": [
+          "1. Den dargestellten Zuschlagskriterien und deren Gewichtung wird zugestimmt.",
+          "2. Die Verwaltung wird beauftragt, das offene Verfahren durchzuführen und die Ergebnisse dem Stadtrat zur Entscheidung vorzulegen."
+        ]
+      }
+    },
+    {
+      "number": "14",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "15",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

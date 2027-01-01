@@ -1,0 +1,69 @@
+{
+  "meeting": {
+    "committee": "council",
+    "date": "2022-02-10",
+    "time": "19:00",
+    "location": "Reichsstadthalle, Großer Saal"
+  },
+  "exportedAt": "2022-02-03",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 20.01.2022",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Genehmigung einer Haushaltsüberschreitung bei HhSt. 0.4645.5000 Haushaltsjahr 2021",
+      "reference": "VL-21/2022",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Siehe Anlage."
+        ],
+        "costs": [
+          "Siehe Anlage."
+        ],
+        "decision": [
+          "Die außerplanmäßige Ausgabe bei HhSt. 0.4645.5000 in Höhe von 37.770,93 € wird genehmigt."
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "title": "Haushaltsberatung Teil 1",
+      "reference": "BV-1/2022",
+      "proposal": {
+        "kind": "Beratungsvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Die Haushaltsplanentwürfe 2022 (einschließlich der Anlagen) der Stadt und der von der Stadt verwalteten Stiftungen wurden den Stadträtinnen und Stadträten in der 51./52 KW 2021 sowohl in Papierform -soweit dies gewünscht war- wie auch digital im SD-Net zur Verfügung gestellt.",
+          "Es folgt heute die 1. Beratung:",
+          "1. Mündlicher Bericht",
+          "2. Beratungsfolge Haushaltsplanentwurf:",
+          "a) 1. Fortschreibung zum Haushaltsentwurf der Stadt vom 17.12.21.",
+          "b) Verwaltungshaushalt der Stadt (S. 78 bis 346 des AKDB-Entwurfs).",
+          "c) Bauhaushalt der Stadt (nur Verwaltungshaushalt rosa Seiten von S. 35 bis 53).",
+          "Es werden wie im vergangenen Jahr nicht mehr die Seiten des Haushaltsplanentwurfes einzeln aufgerufen sondern nur der jeweilige Einzelplan. Der Stadtrat kann dann unter Angabe der Seitenzahl des Planentwurfes der AKDB sowie der Haushaltsstelle jeweils Anfragen einbringen."
+        ],
+        "costs": [],
+        "decision": []
+      }
+    },
+    {
+      "number": "4",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "5",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

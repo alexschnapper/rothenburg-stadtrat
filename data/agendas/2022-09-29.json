@@ -1,0 +1,324 @@
+{
+  "meeting": {
+    "committee": "council",
+    "date": "2022-09-29",
+    "time": "19:00",
+    "location": "Reichsstadthalle, Großer Saal"
+  },
+  "exportedAt": "2022-09-23",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 28.07.2022",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils des Ferienausschusses vom 25.08.2022",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "3",
+      "title": "Freiwillige Feuerwehr Bettenfeld; Bestätigung des Feuerwehrkommandanten und dessen Stellvertreter",
+      "reference": "VL-213/2022",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Einwohnermeldeamt",
+        "background": [
+          "Der Kommandant und dessen Stellvertreter der Freiwilligen Feuerwehr Bettenfeld bedarf gem. Art 8 Abs. 4 und 5 des Bayerischen Feuerwehrgesetzes (BayFwG) der Bestätigung der Gemeinde im Benehmen mit dem Kreisbrandrat. Die Bestätigung ist zu versagen, wenn fachliche, gesundheitliche oder sonstige wichtige Gründe dagegensprechen.",
+          "Die Wahl des Kommandanten der FFW Bettenfeld und seines Stellvertreters fand am 11.05.2022 statt. Gewählt wurde Herr Daniel Belleth als Kommandant und Herr Daniel Düring als Stellvertreter. Die fachliche Eignung wurde durch das Benehmen des Kreisbrandrates festgestellt. Als Auflagen für Herrn Düring wurden durch den Kreisbrandrat festgelegt, dass innerhalb von zwei Jahren der Lehrgang „Leiter einer Feuerwehr“ und innerhalb eines Jahres der Lehrgang „Gruppenführer“ nachzuweisen sind."
+        ],
+        "costs": [
+          "keine finanziellen Auswirkungen"
+        ],
+        "decision": [
+          "Für die Freiwillige Feuerwehr Bettenfeld wird als Kommandant Herr Daniel Belleth und als Stellvertreter Herr Daniel Düring bestätigt."
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Freiwillige Feuerwehr Leuzenbronn; Bestätigung des Feuerwehrkommandanten und dessen Stellvertreter",
+      "reference": "VL-214/2022",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Einwohnermeldeamt",
+        "background": [
+          "Der Kommandant und dessen Stellvertreter der Freiwilligen Feuerwehr Leuzenbronn bedarf gem. Art 8 Abs. 4 und 5 des Bayerischen Feuerwehrgesetzes (BayFwG) der Bestätigung der Gemeinde im Benehmen mit dem Kreisbrandrat. Die Bestätigung ist zu versagen, wenn fachliche, gesundheitliche oder sonstige wichtige Gründe dagegensprechen.",
+          "Die Wahl des Kommandanten der FFW Leuzenbronn und seines Stellvertreters fand am 20.05.2022 statt. Gewählt wurde Herr Georg Hanft als Kommandant und Herr Volker Hufnagel als Stellvertreter. Die fachliche Eignung wurde durch das Benehmen des Kreisbrandrates festgestellt."
+        ],
+        "costs": [],
+        "decision": [
+          "Für die Freiwillige Feuerwehr Leuzenbronn wird als Kommandant Herr Georg Hanft und als Stellvertreter Herr Volker Hufnagel bestätigt."
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "title": "Weindorf 2023 - Konzept und Vergaberichtlinien",
+      "reference": "VL-194/2022",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Gewerbeamt",
+        "background": [
+          "Das bisherige Weindorf wurde von der Stadt Rothenburg ob der Tauber in Zusammenarbeit mit den Rothenburger Weindorfwirten durchgeführt. Die Organisation von Strom, Wasser, Versicherungen, GEMA, Beleuchtung, Bewachung, Plakatierung, Toiletten und vieles mehr wurde vom Amt für Messen und Märkte, Werbung und Marketing vom Rothenburg Tourismus Service (RTS) organisiert. Gläser, Teller, Besteck, Bestuhlung, Sonnenschirme, Dekoration, Spüllogistik, Musik, Pagoden und anderes wurde von den Rothenburger Weindorfwirten geregelt.",
+          "Zur Optimierung der Planung, der Abläufe und der Durchführung des Weindorfes soll ab dem Jahr 2023 die gesamte Organisation bei der Stadt Rothenburg ob der Tauber liegen. In den vergangenen Wochen wurde an einem neuen Konzept gearbeitet. Folgendes ist vorgesehen:",
+          "– die Stadt Rothenburg ob der Tauber schreibt das Weindorf in Zeitungen und Fachzeitschriften aus. Zusätzlich sollen Betriebe angeschrieben werden.",
+          "– es sollen 12 Bewerber für Imbiss und Ausschank zugelassen werden. Zusätzlich soll ein Gastweingut seinen Wein anbieten dürfen.",
+          "– der Verkauf soll in eigenen, privaten Ständen erfolgen, in Ausnahmefällen kann auch eine Leihstand der Stadt Rothenburg ob der Tauber mit 4 m beantragt werden.",
+          "– ein ausgewogenes, für die Veranstaltung typisches Wein- und Speisenangebot soll gewahrt werden. Angeboten werden dürfen nur Weine aus der geschützten geographischen fränkischen Region (ausgenommen der Wein des Gaststandes) und Mischgetränke auf Basis von fränkischen Weinen und Sekten. Bier darf nicht ausgeschenkt werden. Das Niveau der Speisen soll wie bei dem bisherigen Weindorf erhalten bleiben. Es dürfen keine Grill- und Bratwürste, Schweinesteaks, Putensteaks, Pommes oder ähnliche Produkte angeboten werden.",
+          "– es soll eine räumliche Ausdehnung auf die Herrngasse (vom Feuerkessel bis zum Rathaus) und auf den gesamten Kirchplatz erfolgen.",
+          "– die Gläser für das Weindorf sollen von der Stadt Rothenburg ob der Tauber angeschafft werden.",
+          "– Teller, Besteck, Bestuhlung, Sonnenschirme, Dekoration, Spüllogistik, Musik und Pagoden sollen in Abstimmung mit dem Amt für Messen und Märkte durch einen Vertragspartner organisiert werden. Ein zusätzliches Spülgeld (wie beim Weihnachtsmarkt) soll nicht erhoben werden.",
+          "– sämtliche Bewerber, die am Auswahlverfahren teilnehmen, werden durch eine Kommission bewertet, die aus fünf Mitarbeitern der Stadtverwaltung besteht. Diese werden durch den Oberbürgermeister benannt.",
+          "– das Weindorf soll vom 16.08.2023 bis zum 20.08.2023 stattfinden.",
+          "– die Öffnungszeiten sollen Mittwoch und Donnerstag von 17 Uhr – 23 Uhr, Freitag von 17 Uhr – 24 Uhr, Samstag von 11 Uhr – 24 Uhr und Sonntag von 11 Uhr – 22 Uhr sein.",
+          "– alle Vergabe- und Zulassungskriterien werden in den „Vergaberichtlinien und Zulassungskriterien zum Rothenburger Weindorf“ geregelt."
+        ],
+        "costs": [
+          "Geschätzte Einnahmen: ca. 80 m² zu je 400,00 Euro/m² (Stände Ausschank / Ausschank und Imbiss) 32.000,00 Euro ca. 40 m² zu je 250,00 Euro/m² (Stände Imbiss) 10.000,00 Euro ca. 8 x Gestattung Alkoholausschank á 300,00 € 2.400,00 Euro Anteil Wasser / Abwasser / Strom / Müll 1.000,00 Euro Gesamteinnahmen (netto) 45.400,00 Euro",
+          "Die Ausgaben (netto) belaufen sich auf ca. 45.000,00 €.",
+          "Haushaltsmittel werden für 2023 eingeplant."
+        ],
+        "decision": [
+          "1. Die Verwaltung wird beauftragt, das oben beschriebene Konzept zum Rothenburger Weindorf durchzuführen.",
+          "2. Die anliegenden „Vergaberichtlinien und Zulassungskriterien zum Rothenburger Weindorf (Stand 29.09.2022)“ werden beschlossen."
+        ]
+      }
+    },
+    {
+      "number": "6",
+      "title": "Veranstaltung Winterglühen - Alternativer Weihnachtsmarkt vom 15.12. - 23.12.2022 im Burggarten",
+      "reference": "VL-217/2022",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Gewerbeamt",
+        "background": [
+          "Der Veranstalter formatF möchte in der Vorweihnachtszeit vom 15.12. – 23.12.2022 im Burggarten die Veranstaltung „Winterglühen – Alternativer Weihnachtsmarkt“ durchführen. Die Veranstaltung war bereits im letzten Jahr geplant, konnte aber wegen der Coronapandemie nicht stattfinden. Die Konzeption wurde bereits dem Stadtrat am 28.10.2021 (VL 233/2021) vorgestellt und soll beibehalten werden. Es handelt sich um eine Kulturveranstaltung mit „alternativem Charakter“. Ein tägliches Kulturangebot ist wesentlicher Bestandteil, wie auch eine alternative Produktauswahl im kulinarischen Bereich. Die Leitsätze sind: Lokal. Nachhaltig. Vegetarisch. Fair. Das Veranstaltungsgelände wird wie in der Vergangenheit bei anderen formatF-Veranstaltungen mit Lichttechnik in Szene gesetzt.",
+          "Der Veranstalter beantragt abweichend zum Vorjahr folgende Öffnungszeiten: Veranstaltungsbeginn soll unter der Woche um 16.00 Uhr und am Wochenende um 14.00 Uhr sein. Veranstaltungsende soll unter der Woche um 22.00 Uhr und am Wochenende um 23.00 Uhr sein. Um keine Konkurrenzsituation mit dem Rothenburger Reiterlesmarkt zu schaffen, sollten die Öffnungszeiten wie die beantragten Zeiten vom Vorjahr von 17.00 Uhr bis 22.00 Uhr sein."
+        ],
+        "costs": [
+          "ohne"
+        ],
+        "decision": [
+          "Der Veranstaltung „Winterglühen – Alternativer Weihnachtsmarkt“ vom 15.12. - 23.12.2022 im Burggarten wird zugestimmt. Der Veranstaltungsbeginn wird auf 17.00 Uhr und das Veranstaltungsende auf 22.00 Uhr festgesetzt."
+        ]
+      }
+    },
+    {
+      "number": "7",
+      "title": "Veranstaltung Silvesterfunkeln am 31.12.2022 auf dem Marktplatz",
+      "reference": "VL-219/2022",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Gewerbeamt",
+        "background": [
+          "Der Veranstalter formatF möchte am 31.12.2022 von 20.00 Uhr bis 03.00 Uhr die Veranstaltung „Silvesterfunkeln“ auf dem Marktplatz durchführen. Die Veranstaltung hat das primäre Ziel, den Marktplatz als Anlaufpunkt für sämtliche Menschen zu bieten, um gemeinsam in das neue Jahr zu starten. Die Erfahrung aus dem Jahr 2019/2020 hat gezeigt, dass dieses Veranstaltungsformat eine breite positive Resonanz hervorgerufen hat. Ebenfalls hat sich gezeigt, dass sowohl seitens der lokalen Gastronomie als auch der Hotellerie eine entsprechende zentrale Veranstaltung auf dem Marktplatz gern gesehen wird. Neben der positiven Resonanz der Besucher hatte gleichfalls die Polizeiinspektion Rothenburg ob der Tauber nichts zu beanstanden. Vielmehr kam hier die positive Rückmeldung, dass der Marktplatz durch die Verantwortung des Veranstalters formatF und den eingesetzten Sicherheitsdienst besser kontrollierbar wurde.",
+          "Die Veranstaltung zeichnet sich ferner durch den hohen Anspruch an eine ökologische und soziale Nachhaltigkeit aus. Das Feuerwerk wird durch eine Lichtinszenierung ersetzt und damit werden sämtliche negative Emissionen, die mit konventioneller Pyrotechnik verbunden sind, vermieden. Das gastronomische Angebot zeichnet sich durch eine faire, ökologische Produktauswahl aus. Dies geht mit einem rein vegetarischen / veganen Angebot einher.",
+          "Die Veranstaltung wurde für das Jahr 2021 vom Stadtrat genehmigt (vgl. VL 234/2021). Sie konnte jedoch wegen der Coronapandemie nicht stattfinden. Die Veranstaltung 2022 soll im gleichen Umfang durchgeführt werden."
+        ],
+        "costs": [],
+        "decision": [
+          "Die Veranstaltung „Silvesterfunkeln“ auf dem Marktplatz in Rothenburg ob der Tauber vom 31.12.2022, 20.00 Uhr bis zum 01.01.2023, 03.00 Uhr wird genehmigt."
+        ]
+      }
+    },
+    {
+      "number": "8",
+      "title": "Interne Richtlinien für die Ausschüttung von Stiftungsmitteln der Dorndorff- und von Winterbachstiftung",
+      "reference": "VL-190/2022",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Die von der Stadt Rothenburg verwaltete Dorndorff- und von Winterbachstiftung (nachfolgend Stiftung genannt), ist eine rechtsfähige öffentliche Stiftung des Bürgerlichen Rechts.",
+          "Stiftungszweck ist, Rothenburger Schülern (lt. Regierung von Mittelfranken als zuständige Stiftungsaufsichtsbehörde sind hierunter alle Schüler zu sehen, die in Rothenburg zur Schule gehen, unabhängig ob sie in Rothenburg geboren sind oder ihren Wohnsitz hier haben) durch finanzielle Zuwendungen zu unterstützen.",
+          "Der Stiftungszweck hierfür lautet gem. § 2 der Satzung:",
+          "1. Die Stiftung verfolgt ausschließlich und unmittelbar gemeinnützige und mildtätige Zwecke.",
+          "2. Die Stiftung hilft Rothenburger Schülern, ihr Ausbildungsziel zu erreichen. Sie gewährt finanzielle Hilfe zu ausbildungs- und erziehungsfördernden Maßnahmen. Die Förderung geschieht im Benehmen mit dem Lehrer und wird durch das Stiftungsorgan bestimmt.",
+          "3. Die Stiftung darf keine Erwerbsabsichten verfolgen. Sie darf keine Personen durch Ausgaben, die dem Zwecke der Stiftung fremd sind oder durch unverhältnismäßig hohe Unterstützungen, Zuwendungen oder Vergütungen begünstigen.",
+          "4. Ein Rechtsanspruch, aus der Stiftung bedacht zu werden, besteht nicht.",
+          "In Bezug auf die o.a. Nr. 2 gab es in der Vergangenheit Diskussionsbedarf, ob die gestellten Anträge unter den Stiftungszweck fallen. Seitens des Stadtrates, als dem zuständigen Stiftungsorgan, wurde der Wunsch geäußert, hierzu eine interne Richtlinie aufzustellen.",
+          "Seitens der Verwaltung wird vorgeschlagen, folgende Aktivitäten zu fördern:",
+          "– Schullandheimaufenthalte",
+          "– Schüleraustausche, bevorzugt mit Partnerstädten der Stadt Rothenburg",
+          "– Schulische Projekte (z.B. Musik AG’s)",
+          "– Sprachförderung für Schüler",
+          "– Konfi-Camp",
+          "– Schülerbeförderung in besonderen Einzelfällen",
+          "– Sonstige förderfähige Projekte im Wege der Einzelfallentscheidung."
+        ],
+        "costs": [
+          "Für Ausschüttungen stehen bei der Stiftung mit Stand 31.12.2021 Geldmittel i.H.v. 27.675 € zur Verfügung."
+        ],
+        "decision": [
+          "Der von der Verwaltung erstellten internen Zuschussrichtlinie für Ausschüttungen der Dorndorff- und von Winterbachstiftung wird zugestimmt. Die Verwaltung darf in eigener Zuständigkeit über eingehende Anträge entscheiden. Die Verwaltung soll einmal im Jahr über eingegangene Anträge im Stadtrat berichten."
+        ]
+      }
+    },
+    {
+      "number": "9",
+      "title": "Baugebiet Wolffstraße – Geothermie - Antrag der SPD vom 01.07.2022",
+      "reference": "VL-222/2022",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Die Verwaltung wurde beauftragt, den Antrag der SPD auf Machbarkeit hin zu prüfen. Einen Netzbetreiber für ein „Kaltwärmenetz“ zur Versorgung des Baugebietes Wolffstraße zu finden, ist dabei das Ziel. Hierfür sollte laut Antrag eine Kooperation mit den Rothenburger Stadtwerken angestrebt werden.",
+          "Das Stadtbauamt hatte vor einigen Wochen dieses Thema bei den Stadtwerken Rothenburg vorgetragen, jedoch keine positive Rückmeldung erhalten.",
+          "Auch die Stadtwerke haben mit diesem Thema bislang keine Erfahrungen und es müsste hier zunächst ein Untersuchungsauftrag an ein Fachbüro vergeben werden. Es stellt sich dann auch die Frage, wer Auftraggeber und Kostenträger einer solchen Untersuchung sein soll. Das Stadtbauamt hat nun bei zwei erfahrenen Ingenieurbüros (Planer bei der Firma Neuberger und bei der Montessorischule) eine Anfrage gestellt, wie hoch die Kosten einer Machbarkeitsstudie für das Gebiet sein würden. Die Antwort steht derzeit noch aus, da die Büros momentan stark überlastet sind.",
+          "Ebenso ist auf den zeitlichen Faktor zu verweisen, da eine Planung und Realisierung eines Wärmenetzes sehr umfangreich ist. Sollte eine Betreiberlösung beschlossen werden, so müsste diese noch ausgeschrieben werden und hätte auch weitere Verwaltungskosten für die Nutzer zur Folge. Eine deutliche Zeitverzögerung mit mindestens 6 Monaten würde voraussichtlich dadurch entstehen. Zumindest ein Investor, welcher bereits ein Grundstück erworben hat und „Betreutes Wohnen“ realisieren möchte, muss ab 2023 bauen können und die Frage der Energieversorgung ist bis dahin zu klären.",
+          "Es ist ein Anschluss- und Benutzungszwang aus wirtschaftlichen Gründen zwingend notwendig. Da die Stadt Rothenburg nicht Eigentümerin aller Flächen im Plangebiet ist, müssten auch die weiteren Eigentümer der Flächen einem solchen Vorgehen zustimmen. Hier läuft derzeit eine Anfrage, ob die Eigentümer grundsätzlich mit einer Geothermielösung einverstanden sind. Die Rückmeldungen stehen noch aus.",
+          "Falls keine Erschließung mit Geothermie beschlossen wird, ist es natürlich dennoch möglich, dass jeder Privatinvestor oder auch die Stadt eine individuelle Geothermielösung auf ihrem Grundstück realisiert."
+        ],
+        "costs": [],
+        "decision": [
+          "Es wird daher vorgeschlagen, die Nennung der Kosten für eine Machbarkeitsstudie abzuwarten."
+        ]
+      }
+    },
+    {
+      "number": "10",
+      "title": "Bauleitplanung der Stadt Rothenburg ob der Tauber; Aufstellungsbeschluss des Bebauungsplans Nr. XXXIX \"Bau- und Gartenmarkt südlich der Wolffstraße\" und 18. Tektur des Flächennutzungsplanes - Einleitung des Satzungsverfahrens",
+      "reference": "VL-218/2022",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Der Antragsteller beabsichtigt auf den Grundstücken mit den Fl.Nrn. 2676/3 und 2684 und einer Teilfläche der Fl.Nr. 2674/4 der Gemarkung Rothenburg ob der Tauber einen neuen Bau- und Gartenmarkt zu errichten.",
+          "Auf den Grundstücken befinden sich zurzeit mehrere leerstehende Hallen, eine Tankstelle und ein großes Silogebäude.",
+          "Der vorhandene Gebäudebestand soll vollständig beseitigt werden. Insoweit wird auf die Erläuterungen im beiliegenden Antrag auf Einleitung des Satzungsverfahrens verwiesen.",
+          "Bereits jetzt schon sollte darauf hingewirkt werden, dass eine Dachbegrünung vorgesehen wird. Zusätzlich soll auf dem Dach eine Photovoltaikanlage eingeplant werden.",
+          "Die Stellplätze sollten in einem wasserdurchlässigen Belag ausgeführt werden, damit das Oberflächenwasser versickern kann. Nach Möglichkeit sind die Stellplätze mit einer Überdachung zu versehen, auf der dann wiederum eine Photovoltaikanlage aufgebracht werden kann.",
+          "Die Möglichkeit eines Radweges parallel zur Bahntrasse ist zu prüfen.",
+          "Der Bebauungsplan ist im regulären Verfahren nach § 1 ff. BauGB aufzustellen und erhält die Bezeichnung Nr. XXXIX „Bau- und Gartenmarkt südlich der Wolffstraße“. Gleichzeitig handelt es sich um einen vorhabenbezogenen Bebauungsplan, dem ein Durchführungsvertrag mit Vorhaben- und Erschließungsplan zugrunde gelegt wird. Der Bereich soll als sonstiges Sondergebiet mit der Zweckbestimmung „Sondergebiet für großflächigen Einzelhandel“ ausgewiesen werden.",
+          "Parallel zum Bebauungsplanverfahren wird für den o. g. Bereich der Flächennutzungsplan analog geändert. Hinsichtlich der Art der baulichen Nutzung wird ein Sondergebiet für großflächigen Einzelhandel festgesetzt.",
+          "Der Geltungsbereich erstreckt sich auf die Fläche der Fl.Nrn. 2684, 2676/3 und eine Teilfläche der Fl.-Nr. 2676/4 der Gemarkung Rothenburg ob der Tauber (siehe beiliegenden Lageplan) und befindet sich südlich der Wolffstraße bzw. nördlich des Bahngeländes. Im Südwesten schließt sich das Einkaufszentrum an der Bahnhofstraße an."
+        ],
+        "costs": [],
+        "decision": [
+          "Der Stadtrat beschließt die Einleitung des Satzungsverfahrens sowie den Aufstellungsbeschluss für den Bebauungsplan XXXIX - \"Bau- und Gartenmarkt südlich der Wolffstraße\" sowie die Änderung des Flächennutzungsplans in Form der 18. Tektur gemäß der Sachverhaltsdarstellung, den Antragsunterlagen vom 30.08.2022 und dem Städtebaulichen Konzept vom 29.08.2022.",
+          "Dieser Beschluss ist gemäß § 2 Abs. 1 BauGB ortsüblich bekannt zu machen."
+        ]
+      }
+    },
+    {
+      "number": "11",
+      "title": "Bevollmächtigung des Vertreters der Stadt zur Beschlussfassung in der Gesellschafterversammlung der Stadtwerke Rothenburg o.d.T. GmbH: 1. Feststellung des Jahresabschlusses 2021 2. Verwendung des Jahresüberschusses 2021",
+      "reference": "VL-208/2022",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "OB/RD Vorzimmer OB und RD",
+        "background": [
+          "Der Aufsichtsrat der Stadtwerke Rothenburg o.d.T. GmbH hat den durch die Wirtschaftsprüfungsgesellschaft Göken, Pollak und Partner Treuhandgesellschaft mbH, Würzburg, geprüften Jahresabschluss und den Prüfbericht für das Geschäftsjahr 2021 geprüft. Der uneingeschränkte Bestätigungsvermerk wurde durch den Wirtschaftsprüfer am 17.06.2022 erteilt.",
+          "Der Aufsichtsrat hat beschlossen, der Gesellschafterversammlung der Stadtwerke Rothenburg o.d.T. GmbH zu empfehlen, den vorgelegten und geprüften Jahresabschluss 2021 festzustellen, sowie die Gewinnverwendung wie untenstehend zu beschließen.",
+          "Der Jahresüberschuss liegt bei 704.444,99 €.",
+          "Vom bisherigen Verfahren, 25 % des Jahresüberschusses an die Stadt als Gesellschafterin auszuschütten, soll in diesem Jahr abgewichen werden. Gemäß einstimmigen Beschluss des Aufsichtsrates soll vom festgestellten Jahresüberschuss nach vollständiger Verlustabdeckung des RothenburgBades die wieder in die Rücklage der ESB GmbH einzulegende Gewinnausschüttung der ESB GmbH in Höhe von 350.700 € abgezogen werden. Vom verbleibenden Betrag ca. 354.000,- € sollen dann 25 % ausgeschüttet werden.",
+          "Der Stadtrat hat mit Beschluss vom 25.07.2013 (VL-239/2013; Anlage 1) unter Ziff. 2 folgendes beschlossen:",
+          "„Vom Jahresüberschuss 2012 sind 25 v.H., das ergibt aufgerundet auf volle Tausend EUR einen Betrag von 240.000 €, an die Gesellschafterin Stadt Rothenburg ob der Tauber abzuführen. Der restliche Teil des Jahresüberschusses soll in die Gewinnrücklage eingestellt werden. Für die Folgejahre wird ebenfalls eine Ausschüttung von 25 % des jeweiligen Jahresüberschusses, aufgerundet auf volle Tausend EUR, festgelegt. Dies gilt bis auf Widerruf.“",
+          "Danach sollte bis auf Widerruf eine Ausschüttung von 25 % des Jahresüberschusses erfolgen.",
+          "Diese Festlegung soll nun für die Ausschüttung betreffend den Jahresüberschuss 2021 widerrufen werden und die Höhe der Ausschüttung auf 89.000 € festgelegt werden. Der restliche Teil des Jahresüberschusses in Höhe von 615.444,99 € soll in die Gewinnrücklage eingestellt werden. Diese Vorgehensweise soll auch für künftige Ausschüttungen der ESB GmbH an die Stadtwerke Rothenburg o.d.T. GmbH angewendet werden."
+        ],
+        "costs": [
+          "Gewinnabführung an die Stadt Rothenburg ob der Tauber in Höhe von 89.000 €."
+        ],
+        "decision": [
+          "Der Vertreter der Stadt wird beauftragt und bevollmächtigt, in einer einzuberufenden Gesellschafterversammlung der Stadtwerke Rothenburg o.d.T. GmbH nachfolgende Beschlüsse zu fassen:",
+          "1. Den geprüften Jahresabschluss der Stadtwerke Rothenburg o.d.T. GmbH zum 31.12.2021 wie folgend festzustellen:",
+          "a) Bilanzsumme 47.605.082,94 €",
+          "b) Jahresüberschuss 704.444,99 €",
+          "2. Die Festlegung zur Gewinnausschüttung unter Ziff. 2 Satz 3 des Beschlusses vom 25.07.2013 (VL-239/2013) wird für die Ausschüttung des Jahresüberschusses 2021 und die zukünftigen Ausschüttungen der Jahresüberschüsse widerrufen und für die Ausschüttung des Jahresüberschusses 2021 wie folgt festgelegt:",
+          "Aus dem Jahresüberschuss in Höhe von 704.444,99 € werden nach Abzug der wieder in die Rücklage der ESB GmbH einzulegenden Gewinnausschüttung in Höhe von 350.700,- €, 25 %, d. h. ein Betrag von 89.000,- € an die Gesellschafterin Stadt Rothenburg ob der Tauber ausgeschüttet. Der restliche Teil des Jahresüberschusses in Höhe von 615.444,99 € wird in die Gewinnrücklage eingestellt.",
+          "3. Für die Folgejahre wird ebenfalls eine Ausschüttung von 25 % des jeweiligen Jahresüberschusses abzüglich der wieder in die Rücklage der ESB GmbH einzulegenden Gewinnausschüttung, aufgerundet auf volle Tausend Euro, festgelegt."
+        ]
+      }
+    },
+    {
+      "number": "12",
+      "title": "Bevollmächtigung des Vertreters der Stadt zur Beschlussfassung in der Gesellschafterversammlung der Stadtwerke Rothenburg o.d.T. GmbH: Entlastung des Aufsichtsrates",
+      "reference": "VL-209/2022",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "OB/RD Vorzimmer OB und RD",
+        "background": [
+          "Es wird inhaltlich Bezug genommen auf die Vorlage VL-208/2022.",
+          "Durch den Wirtschaftsprüfer wurde am 17.06.2022 der uneingeschränkte Bestätigungsvermerk erteilt."
+        ],
+        "costs": [],
+        "decision": [
+          "Der Vertreter der Stadt wird beauftragt und bevollmächtigt, in einer einzuberufenden Gesellschafterversammlung der Stadtwerke Rothenburg o.d.T. GmbH nachfolgenden Beschluss zu fassen:",
+          "Dem Aufsichtsrat wird für das Geschäftsjahr 2021 die Entlastung erteilt."
+        ]
+      }
+    },
+    {
+      "number": "13",
+      "title": "Statische Sanierung Rathaus, Marktplatz 1, Rothenburg ob der Tauber - Sachstandsbericht über Kostensteigerungen",
+      "reference": "MI-68/2022",
+      "proposal": {
+        "kind": "Mitteilungsvorlage",
+        "department": "Hochbau Technik",
+        "background": [
+          "Der Sachstandsbericht, sowie die Präsentation wird in der Sitzung von Herrn Schwarz, Büro Liebberger & Schwarz, vorgestellt."
+        ],
+        "costs": [],
+        "decision": []
+      }
+    },
+    {
+      "number": "14",
+      "title": "Statische Sanierung Rathaus, Marktplatz 1, Rothenburg ob der Tauber - Ingenieurleistungen / Tragwerksplanung / Statik - Nachtrag 1",
+      "reference": "VL-221/2022",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Technik",
+        "background": [
+          "Das Ingenieurbüro Liebberger & Schwarz, Bad Windsheim, erhielt am 20.01.2022 den Auftrag über obengenannte Leistung mit einer Auftragssumme von EUR 31.249,25.",
+          "Vom Ingenieurbüro Liebberger & Schwarz, Bad Windsheim, wurde am 14.09.2022 ein Nachtragsangebot Nr. 1 in Höhe von EUR 45.081,66 vorgelegt. Hierbei handelt es sich um eine Fortschreibung der anrechenbaren Kosten wegen der vertraglichen Änderungen des Leistungsumfangs. Die Honorarparameter und Stundensätze stimmen mit dem Ursprungsangebot vom 20.01.2022 überein. Der Leistungsumfang erhöht sich, da statt einer Teilsanierung, eine Komplettsanierung notwendig ist."
+        ],
+        "costs": [
+          "Mittel für den Nachtrag 1 für die Ingenieurleistungen / Tragwerksplanung / Statik stehen im Haushaltsjahr 2022 zur Verfügung."
+        ],
+        "decision": [
+          "Die Verwaltung stimmt der Fortschreibung der Kostenberechnung des Ingenieurbüros Liebberger & Schwarz, Bad Windsheim, vom 20.01.2022 in Höhe von EUR 45.081,66 zu. Die Anerkennung der Höhe nach bleibt der Prüfung der Schlussrechnung vorbehalten"
+        ]
+      }
+    },
+    {
+      "number": "15",
+      "title": "Statische Sanierung Rathaus, Marktplatz 1, Rothenburg ob der Tauber - Dachdecker- und Zimmererarbeiten – Nachtrag 1",
+      "reference": "VL-216/2022",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Die Fa. Lederer Zimmerei GmbH, Flachslanden, erhielt am 20.05.2022 den Auftrag über obengenannte Arbeiten mit einer Auftragssumme von EUR 173.774,51",
+          "Von der Fa. Lederer Zimmerei GmbH, Flachslanden, wurde am 06.09.2022 ein Nachtragsangebot Nr. 1 in Höhe von EUR 143.581,62 vorgelegt.",
+          "Im Wesentlichen setzt sich der Nachtrag 1 aus erheblichen Massenmehrungen zusammen. Diese sind darauf begründet, dass statt einer Teilsanierung, eine Komplettsanierung notwendig ist.",
+          "Die Zentrale Vergabestelle hat den Nachtrag 1 geprüft und den Anspruch der Firma Lederer Zimmerei GmbH, Flachslanden, als begründet beurteilt. Sie empfiehlt den Nachtrag 1 zu genehmigen. Das Stadtbauamt schließt sich dem Vorschlag der Zentralen Vergabestelle an."
+        ],
+        "costs": [
+          "Mittel für den Nachtrag 1 für die Dachdecker- und Zimmererarbeiten stehen im Haushaltsjahr 2022 zur Verfügung."
+        ],
+        "decision": [
+          "Dem Stadtbauamt wird die Genehmigung für die Beauftragung des Nachtrags 1 der Firma Lederer Zimmerei GmbH, Flachslanden, in Höhe von EUR 143.358,62 auf Grundlage des Angebotes vom 06.09.2022 erteilt."
+        ]
+      }
+    },
+    {
+      "number": "16",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "17",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

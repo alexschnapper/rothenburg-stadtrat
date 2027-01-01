@@ -9,6 +9,14 @@
     <lastBuildDate>Fri, 01 Jan 2027 12:00:00 GMT</lastBuildDate>
     <atom:link href="https://alexschnapper.github.io/rothenburg-stadtrat/neuigkeiten.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>16 Sitzungen aus dem Jahr 2022</title>
+      <link>https://alexschnapper.github.io/rothenburg-stadtrat/sitzungen.html?sitzung=2022-04-28#agenda</link>
+      <guid isPermaLink="false">2027-01-01: 16 Sitzungen aus dem Jahr 2022</guid>
+      <pubDate>Fri, 01 Jan 2027 12:00:00 GMT</pubDate>
+      <category>Sitzungen</category>
+      <description>Die Tagesordnungen des Stadtrats von Januar bis Dezember 2022 und eine des Ferienausschusses sind eingepflegt, zu einem Teil der Punkte auch die Beschlüsse. Es geht zum Beispiel um das Baugebiet „Am Himmelweiher“, die Kita in Containern und die Außenbestuhlung auf dem Marktplatz. Damit gibt es für jedes Jahr seit 2011 Tagesordnungen.</description>
+    </item>
+    <item>
       <title>13 Stadtratssitzungen aus dem Jahr 2023</title>
       <link>https://alexschnapper.github.io/rothenburg-stadtrat/sitzungen.html?sitzung=2023-04-27#agenda</link>
       <guid isPermaLink="false">2027-01-01: 13 Stadtratssitzungen aus dem Jahr 2023</guid>
@@ -30,7 +38,7 @@
       <guid isPermaLink="false">2027-01-01: Anträge der Fraktionen auf einem Zeitstrahl</guid>
       <pubDate>Fri, 01 Jan 2027 12:00:00 GMT</pubDate>
       <category>Stadtrat</category>
-      <description>47 Tagesordnungspunkte seit 2011, bei denen die Unterlagen einen Antrag einer Fraktion nennen, sortiert nach Fraktion und Jahr. Wo der Beschlusstext vorliegt, steht dabei, wie es ausging. Das Jahr 2022 fehlt noch.</description>
+      <description>52 Tagesordnungspunkte seit 2011, bei denen die Unterlagen einen Antrag einer Fraktion nennen, sortiert nach Fraktion und Jahr. Wo der Beschlusstext vorliegt, steht dabei, wie es ausging.</description>
     </item>
     <item>
       <title>Welche Aufgaben die Ratsmitglieder noch haben</title>
@@ -239,14 +247,6 @@
       <pubDate>Mon, 28 Dec 2026 12:00:00 GMT</pubDate>
       <category>Sitzungen</category>
       <description>Termin der nächsten Stadtratssitzung und die erste lesbare Tagesordnung, vom 26.11.2026.</description>
-    </item>
-    <item>
-      <title>Haushalte 2021 bis 2027</title>
-      <link>https://alexschnapper.github.io/rothenburg-stadtrat/haushalt.html</link>
-      <guid isPermaLink="false">2026-12-28: Haushalte 2021 bis 2027</guid>
-      <pubDate>Mon, 28 Dec 2026 12:00:00 GMT</pubDate>
-      <category>Haushalt</category>
-      <description>Ein Überblick und eine Seite für jedes Jahr mit Aufgabenbereichen, Einrichtungen und den größten Investitionen.</description>
     </item>
   </channel>
 </rss>

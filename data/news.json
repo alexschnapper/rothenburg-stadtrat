@@ -2,6 +2,13 @@
   {
     "date": "2027-01-01",
     "area": "sessions",
+    "title": "16 Sitzungen aus dem Jahr 2022",
+    "text": "Die Tagesordnungen des Stadtrats von Januar bis Dezember 2022 und eine des Ferienausschusses sind eingepflegt, zu einem Teil der Punkte auch die Beschlüsse. Es geht zum Beispiel um das Baugebiet „Am Himmelweiher“, die Kita in Containern und die Außenbestuhlung auf dem Marktplatz. Damit gibt es für jedes Jahr seit 2011 Tagesordnungen.",
+    "href": "sitzungen.html?sitzung=2022-04-28#agenda"
+  },
+  {
+    "date": "2027-01-01",
+    "area": "sessions",
     "title": "13 Stadtratssitzungen aus dem Jahr 2023",
     "text": "Die Tagesordnungen von Januar bis Dezember 2023 sind eingepflegt, zu einem Teil der Punkte auch die Beschlüsse. Es geht zum Beispiel um das Parkraumkonzept, die Pläne für das ehemalige Brauhaus und die Erweiterung der Toppler-Grundschule.",
     "href": "sitzungen.html?sitzung=2023-04-27#agenda"
@@ -17,7 +24,7 @@
     "date": "2027-01-01",
     "area": "council",
     "title": "Anträge der Fraktionen auf einem Zeitstrahl",
-    "text": "47 Tagesordnungspunkte seit 2011, bei denen die Unterlagen einen Antrag einer Fraktion nennen, sortiert nach Fraktion und Jahr. Wo der Beschlusstext vorliegt, steht dabei, wie es ausging. Das Jahr 2022 fehlt noch.",
+    "text": "52 Tagesordnungspunkte seit 2011, bei denen die Unterlagen einen Antrag einer Fraktion nennen, sortiert nach Fraktion und Jahr. Wo der Beschlusstext vorliegt, steht dabei, wie es ausging.",
     "href": "stadtrat.html#antraege"
   },
   {
