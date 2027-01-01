@@ -9,6 +9,7 @@ Die Versionsnummern folgen [Semantic Versioning](https://semver.org/lang/de/).
 
 ### Added
 
+- Stadtrat: Anträge der Fraktionen auf einem Zeitstrahl und als Liste, mit Auswahl nach Fraktion, Jahr und Ausgang und Links zu den Tagesordnungspunkten; der Ausgang ist von Hand aus dem Beschlusstext zugeordnet
 - README: Abschnitt „Mensch und KI“ mit den verbrauchten Tokens und den ungefähren Kosten ohne Abo, in Kurzform auch in der Fußzeile jeder Seite; `npm run count:tokens` zählt weiter
 - Stadtrat: weitere Aufgaben der Mitglieder in Verbänden, im Aufsichtsrat der Stadtwerke, in Pflegschaften und Beiräten, je Person und je Aufgabe, mit Link zum Beschluss
 - `npm run lint` prüft auch die Typen in den Skripten der Website (`npm run lint:types`, TypeScript nur als Prüfung, ohne Build-Schritt)

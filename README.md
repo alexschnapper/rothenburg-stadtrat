@@ -105,8 +105,8 @@ Gezählt vom 28.12.2026 bis 01.01.2027:
 | Monat | Geschrieben | Neu gelesen | Erneut gelesen | Kosten ohne Abo, etwa |
 |-------|------------:|------------:|---------------:|----------------------:|
 | 12/2026 | 3,04 Mio. | 14,07 Mio. | 415,86 Mio. | 241 $ |
-| 01/2027 | 0,19 Mio. | 1,04 Mio. | 27,63 Mio. | 17 $ |
-| **Gesamt** | 3,23 Mio. | 15,11 Mio. | 443,49 Mio. | 258 $ |
+| 01/2027 | 0,23 Mio. | 1,18 Mio. | 31,42 Mio. | 20 $ |
+| **Gesamt** | 3,27 Mio. | 15,25 Mio. | 447,28 Mio. | 261 $ |
 <!-- token-usage:end -->
 
 - **Geschrieben** ist alles, was die KI ausgibt: Code, Texte und Zwischenschritte.
@@ -358,6 +358,7 @@ data/
 ├── resolutions/            Beschlüsse und Abstimmungsergebnisse je Sitzung
 ├── agenda-tags.json        Schlagwörter der Tagesordnungspunkte, von Hand vergeben
 ├── faction-motions.json    Punkte mit Anträgen der Fraktionen, von Hand erfasst
+├── motion-outcomes.json    Ausgang dieser Anträge, von Hand zugeordnet
 ├── project-links.json      Tagesordnungspunkte zu Vorhaben im Haushalt, von Hand geprüft
 ├── meeting-counts.json     Zahl der Punkte und Beschlusstexte je Sitzung, erzeugt
 ├── past-meetings.json      Vergangene Sitzungen von Stadtrat und Ausschüssen aus dem Kalender der Stadt
@@ -501,7 +502,8 @@ prüfen, ob die Nummern noch passen.
 **Fraktionsanträge:** Nennt der Titel oder die Vorlage ausdrücklich einen Antrag
 einer Fraktion, um den es in dem Punkt geht, kommt die Fraktion in
 `data/faction-motions.json`. Bitten, Personalvorschläge und Anträge einzelner
-Ratsmitglieder zählen nicht dazu.
+Ratsmitglieder zählen nicht dazu. Liegt der Beschlusstext vor, kommt der Ausgang in
+`data/motion-outcomes.json`, siehe [Datenmodell](docs/data-model.md#motion-outcomesjson).
 
 **Vorhaben im Haushalt:** Nennt ein Punkt eine Haushaltsstelle wie `1.2110.9400`,
 kommt das Vorhaben (`2110`) mit dem Haushaltsjahr in `data/project-links.json`.

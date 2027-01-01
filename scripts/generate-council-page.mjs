@@ -1,11 +1,12 @@
 import { readFileSync } from "node:fs";
 import { readFile, writeFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
+import { createMotionSection } from "./faction-motions.mjs";
 import { municipality } from "./municipality.mjs";
 
 /*
  * Inhalt der Seite "Stadtrat": Übersicht, Fraktionen mit Mitgliedern,
- * Ausschüsse und weitere Aufgaben. Er steht fertig im HTML und ist damit ohne
+ * Anträge, Ausschüsse und weitere Aufgaben. Er steht fertig im HTML und ist damit ohne
  * JavaScript lesbar. Die Besetzung der Ausschüsse stammt aus
  * data/committee-members.json, die Aufgaben aus data/council-duties.json.
  */
@@ -128,7 +129,8 @@ export function createCouncilPage({
   officials,
   committeeData,
   dutyData,
-  agendaIds
+  agendaIds,
+  motionData
 }) {
   const { committees, composition, meeting, item, chairItem, term } =
     committeeData;
@@ -396,6 +398,8 @@ ${duty.withLordMayor ? `            <li>${personLink(lordMayor.personId)} (${esc
 
 ${factionList}
 
+${createMotionSection({ ...motionData, factions, agendaIds })}
+
     <section aria-labelledby="ausschuesse">
       <h2 id="ausschuesse">Ausschüsse</h2>
       <p>Besetzung für die Wahlperiode ${term}, wie der Stadtrat sie am ${germanDate(meeting)} beschlossen hat. Spätere Änderungen erscheinen hier, sobald sie eingepflegt sind.</p>
@@ -443,6 +447,12 @@ export function insertCouncil(html, content) {
 export function readCouncilData() {
   const read = (path) =>
     JSON.parse(readFileSync(new URL(`data/${path}`, root), "utf8"));
+  const readMeetings = (folder, ids) =>
+    Object.fromEntries(ids.map((id) => [id, read(`${folder}/${id}.json`)]));
+  const agendaIds = read("agendas/index.json");
+  const resolutionIds = read("resolutions/index.json");
+  const motions = read("faction-motions.json");
+  const meetings = Object.keys(motions);
 
   return {
     people: read("people.json"),
@@ -451,7 +461,17 @@ export function readCouncilData() {
     officials: read("officials.json"),
     committeeData: read("committee-members.json"),
     dutyData: read("council-duties.json"),
-    agendaIds: read("agendas/index.json")
+    agendaIds,
+    motionData: {
+      motions,
+      outcomes: read("motion-outcomes.json"),
+      agendas: readMeetings("agendas", meetings),
+      resolutions: readMeetings(
+        "resolutions",
+        meetings.filter((id) => resolutionIds.includes(id))
+      ),
+      committeeNames: read("ui-texts.json").committees
+    }
   };
 }
 
