@@ -1,0 +1,362 @@
+{
+  "meeting": {
+    "committee": "council",
+    "date": "2024-07-25",
+    "time": "19:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2024-07-18",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 27.06.2024",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Vorstellung des ersten Entwurfs des Radverkehrswegekonzeptes",
+      "reference": "MI-52/2024",
+      "proposal": {
+        "kind": "Mitteilungsvorlage",
+        "department": "Straßenverkehrsamt / Verkehrsüberwachung",
+        "background": [
+          "Frau Dartenne, Fa. Stadt- und Verkehrsplanungsbüro Kaulen, stellt den ersten Entwurf des Radwegeverkehrskonzeptes vor. Danach soll der Entwurf zur Beratung in die Fraktionen verwiesen werden."
+        ],
+        "costs": [],
+        "decision": []
+      }
+    },
+    {
+      "number": "3",
+      "title": "Zuschussantrag „Freunde und Förderer des Campus Rothenburg e.V.“",
+      "reference": "VL-198/2024",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Die Stadt Rothenburg ob der Tauber ist Eigentümerin des Anwesens Luitpoldschule, Hornburgweg 26 in Rothenburg ob der Tauber. Dort wird seit 01.10.2018 eine Außenstelle der Hochschule Ansbach als Campus betrieben. Die Stadt Rothenburg ob der Tauber hat seinerzeit die Räumlichkeiten umfassend saniert, instandgesetzt und damit die bauliche Grundlage für den Betrieb eines Campus geschaffen. Des Weiteren hatte die Stadt der Übernahme der entstehenden Betriebskosten für die Dauer von fünf Jahren zugestimmt. Die Räumlichkeiten wurden zur Nutzung als Campus am 01.10.2018 der Hochschule Ansbach übergeben.",
+          "Seit dem 01.10.2023 wurde das Nutzungsverhältnis in ein ordentliches Mietverhältnis übergeleitet. Seither erhält die Stadt Rothenburg ob der Tauber hierfür einen marktüblichen Zins. Eine weitere finanzielle Beteiligung der Stadt am Campus erfolgt nicht mehr.",
+          "Um den Campus zu einem zukunftsfähigen Transferzentrum umzubauen, sind weitere Mittel notwendig (siehe Antrag). Daher bittet der 2019 gegründete Verein „Freunde und Förderer des Campus Rothenburg e.V.“ um einen jährlichen Zuschuss in Höhe von 50.000 €. Die Vorsitzende des Vereins, Skadi Bosse, wird den Antrag in der Sitzung begründen."
+        ],
+        "costs": [
+          "Haushaltsmittel sind nicht eingeplant. HHSt 0.3100.7180 Deckung erfolgt im Rahmen der Inanspruchnahme zu gegebener Zeit durch die Stadtkämmerei. Jeweilige jährliche Neubeantragung sowie Einplanung im Rahmen der Haushaltsplanungen notwendig."
+        ],
+        "decision": [
+          "Der Stadtrat stimmt den Zuschussantrag des Vereines „Freunde und Förderer des Campus Rothenburg e.V.“ vom 12.07.2024 für das Haushaltsjahr 2024 zu."
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Erweiterung Toppler-Grundschule – Fortführung der Baumaßnahme und Abruf der weiteren Leistungsstufe bis zur Genehmigungsplanung gemäß Architekten-/Ingenieurvertrag",
+      "reference": "VL-162/2024",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Technik",
+        "background": [
+          "Auf Grundlage des Stadtratsbeschlusses vom 08.02.2024 wurden die Planungen durch die beauftragten Planungsbüros fortgeführt und die Kostenberechnung erstellt.",
+          "Mit den Planungsbüros (Objektplanung, Technische Ausrüstung, Tragwerksplanung und Freianlagenplanung) wurden Verträge mit stufenweisem Leistungsabruf abgeschlossen.",
+          "Für die Fortführung des Projektes sind nun weitere Leistungen zunächst bis zur Genehmigungsplanung durch den Stadtrat zu genehmigen und abzurufen."
+        ],
+        "costs": [
+          "Der Stadtrat wurde in seiner Sitzung am 08.02.2024 über die Grobkosten in Höhe von ca. 8,5 Mio. € brutto informiert.",
+          "Die vom beauftragten Architekturbüro Grellmann, Kriebel, Teichmann und Partner ermittelte Kostenschätzung (Leistungsphase II gem. HOAI) mit Stand 19.03.2024 beläuft sich auf 8.528.827,15 € brutto.",
+          "Zwischenzeitlich wurde die Kostenberechnung (Leistungsphase III gem. HOAI) durch das Architekturbüro erarbeitet und vorgelegt. Die Kostenberechnung Stand 10.06.2024 beläuft sich auf 8.647.571,70 € brutto.",
+          "Aufgrund der noch ausstehenden Ergebnisse der erforderlichen archäologischen Untersuchungen können sich unter Umständen noch kostenrelevante Auflagen ergeben."
+        ],
+        "decision": [
+          "Die Baumaßnahme soll bis zur Genehmigungsplanung fortgeführt werden. Die Verwaltung wird ermächtigt die weiteren vertraglichen Leistungsstufen (Ausführungsplanung; Vorbereitung und Mitwirkung bei der Vergabe; Bauüberwachung und Objektbetreuung) entsprechend dem Projektfortschritt abzurufen. Der Stadtrat wird über wesentliche Kostenänderungen informiert."
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "title": "Bauleitplanung der Stadt Rothenburg ob der Tauber; Bebauungsplan Nr. XLII „Sondergebiet Biogasanlage“ und 21. Änderung des Flächennutzungsplans – Aufstellungsbeschluss",
+      "reference": "VL-194/2024",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Der Antragsteller „Bioenergie Rothenburg GmbH, Weißenburger Straße 2, 91541 Rothenburg ob der Tauber“, beabsichtigt eine Biogasanlage mit Erdgas- und CO2-Aufbereitung sowie Betriebsgebäuden, nördlich des Stadtgebietes, in der Nähe des Stäffeleinsbrunnens, zu errichten.",
+          "Die Zufahrt über die St2419 soll aus Süden über eine Linksabbiegespur erfolgen und ist Teil des Bebauungsplans.",
+          "Der Geltungsbereich umfasst die Fl.Nr. 2904 und Teilbereiche der Fl.Nrn. 2809, 2819, 2831, 2876, 2922/1, 2926 und 2933 der Gemarkung Rothenburg ob der Tauber. Der Geltungsbereich liegt westlich der Staatsstraße St2419, östlich von Am Gattenhöfer Weg und südlich von Im Saubach. Er hat eine Größe von ca. 76.000 m².",
+          "Durch die Biogasanlage soll erneuerbares Biomethan und Strom in das Erdgas- und Stromnetz eingespeist werden. Es sollen rund 50.000 Tonnen pro Jahr Zwischenfrüchte, Mähgut und Ernteabfälle von Biobetrieben aus der Region in der Anlage vergoren werden. Ziel ist es, einen Nährstoffkreislauf zu bilden, in dem die Biobetriebe die Nährstoffe in Form eines hochwertigen Biodüngers zurückbekommen. Dadurch sollen die Erträge von biologisch wirtschaftenden Betrieben gestärkt und konventionelle Betriebe zur Umstellung auf ökologischen Landbau angeregt werden.",
+          "Der Bebauungsplan ist im regulären Verfahren nach § 1 ff. BauGB aufzustellen und erhält die Bezeichnung Nr. XLII „Sondergebiet Biogasanlage“. Da es sich um ein konkretes Vorhaben eines Investors handelt, soll ein vorhabenbezogener Bebauungsplan nach § 12 BauGB mit Vorhaben- und Erschließungsplan aufgestellt und ein Durchführungsvertrag abgeschlossen werden.",
+          "Der Bereich soll als sonstiges Sondergebiet mit der Zweckbestimmung „Biogasanlage“ (§ 11 Abs. 2 BauNVO) ausgewiesen werden. Der Geltungsbereich ist in dem beiliegenden Plan dargestellt. Der Flächennutzungsplan sieht für den betroffenen Bereich eine Fläche für die Landwirtschaft vor. Der Flächennutzungsplan muss daher im sog. Parallelverfahren gem. § 8 Abs. 3 BauGB geändert werden. Der zu ändernde Bereich ist in beiliegendem Plan dargestellt. Es soll eine Sonderbaufläche ausgewiesen werden."
+        ],
+        "costs": [
+          "Mit dem Investor wird ein Kostenübernahmevertrag geschlossen."
+        ],
+        "decision": [
+          "Der Stadtrat beschließt für die Errichtung einer Biogasanlage auf der der Fl.Nr. 2904 Teilbereiche der Fl.Nrn. 2809, 2819, 2831, 2876, 2922/1, 2926 und 2933 Gemarkung Rothenburg ob der Tauber, die Einleitung des Satzungsverfahrens sowie den Aufstellungsbeschluss für den Bebauungsplan Nr. XLII „Sondergebiet Biogasanlage“ und die 21. Änderung des Flächennutzungsplans gemäß der Sachverhaltsdarstellung und den Antragsunterlagen vom 16.07.2024.",
+          "Dieser Beschluss ist gemäß § 2 Abs. 1 BauGB ortsüblich bekannt zu machen."
+        ]
+      }
+    },
+    {
+      "number": "6",
+      "title": "Bebauungsplan Nr. 18 „Rothenburger Straße in Schweinsdorf“; Beteiligung der Träger öffentlicher Belange - Stellungnahme",
+      "reference": "VL-182/2024",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Die Gemeinde Neusitz hat in ihrer Gemeinderatssitzung am 17. Juni 2024 die Aufstellung des Bebauungsplanes Nr. 18 „Rothenburgerstraße Schweinsdorf“ im beschleunigten Verfahren nach §13a BauGB beschlossen.",
+          "Im Zuge der Beteiligung der Träger öffentlicher Belange sowie der Nachbargemeinden nach § 4 Abs. 2 und § 2 Abs. 2 BauGB wurde die Stadt Rothenburg ob der Tauber am Verfahren beteiligt.",
+          "Gegenstand der Planung ist die Ausweisung eines Mischgebietes. Folgende Nutzungen werden aus dieser Festsetzung ausgenommen:",
+          "– Gartenbaubetriebe",
+          "– Tankstellen",
+          "– Vergnügungsstätten im Sinne des § 4a Abs. 3 Nr. 2 in den Teilen des Gebiets, die überwiegend durch gewerbliche Nutzungen geprägt sind.",
+          "Geplant sind sechs Baugrundstücke, als Hausformen sind Einzel- oder Doppelhäuser vorgesehen.",
+          "Die Stadt Rothenburg ob der Tauber ist von den Planungen nicht betroffen."
+        ],
+        "costs": [],
+        "decision": [
+          "Die Stadt Rothenburg ob der Tauber äußert keine Einwände im Bauleitplanverfahren der Gemeinde Neusitz Nr. 18 „Rothenburger Straße in Schweinsdorf“."
+        ]
+      }
+    },
+    {
+      "number": "7",
+      "title": "St 2268, Tauberzell – Rothenburg, Abschnitt 300, Station Mitte 900 Ergänzung der Vereinbarung über die Baulast und den Unterhalt des Geländers an der Stützmauer des Gehwegs „Lange Steige\"",
+      "reference": "VL-184/2024",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Der Gehweg „Lange Steige“ an der Hindenburgstraße wurde inklusive der Stützmauer und des Geländers saniert. Baulast und Kostenteilung sind in einer Vereinbarung mit dem Staatlichen Bauamt vom 31.07.1984 geregelt.",
+          "Entsprechend der technischen Regelwerke für Ingenieurbauwerke (die Stützmauer ist ein solches) wurden seitens des Staatlichen Bauamts sieben Varianten aus Stahl oder anderen Metallen ausgearbeitet. Wegen der Lage innerhalb des denkmalrechtlich geschützten Ensemblebereichs war seitens der Stadt in Abstimmung mit dem Bayerischen Landesamt für Denkmalpflege jedoch wieder die Anbringung eines Holzgeländers gewünscht. Den sieben vorgeschlagenen Varianten konnte aus gestalterischen Gründen nicht zugestimmt werden. Durch verschiedene Nachweise und Einzelfallprüfungen konnte schließlich auch für ein Holzgeländer, ausgeführt als Holmgeländer mit in der Stützwand verankerten Pfosten, die Konformität mit den technischen Regelwerken, insbesondere der ZTV-ING, bestätigt werden.",
+          "Das Staatliche Bauamt hat diesem Vorgehen außerhalb der technischen Regelwerke nur unter der Bedingung zugestimmt, dass künftig die Stadt die Baulast (Kontrollprüfungen, Unterhalt, Erneuerung) für das Holzgeländer voll übernimmt. Dazu muss die beiliegende „Ergänzung zur Vereinbarung vom 31.07.1984 – Geländervereinbarung“ abgeschlossen werden. Hinsichtlich des Gehwegs und der Stützmauer bleibt es bei der Kostenteilung 78 % Staatliches Bauamt zu 22 % Stadt Rothenburg gemäß der ursprünglichen Vereinbarung."
+        ],
+        "costs": [],
+        "decision": [
+          "Der beiliegenden Geländervereinbarung in der Fassung vom 12.04.2024 über die Baulast für das Holzgeländer entlang des Gehwegs Lange Steige im Zuge der St 2268 wird als Ergänzung der Vereinbarung vom 31.07.1984 zugestimmt."
+        ]
+      }
+    },
+    {
+      "number": "8",
+      "title": "Verabschiedung des integrierten Klimaschutzkonzepts und Aufbau eines Klimaschutzcontrollings",
+      "reference": "VL-161/2024",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Klimaschutzmanagement Stadt Rothenburg",
+        "background": [
+          "Die Änderungswünsche aus der Stadtratssitzung vom 27.06.2024 wurden in das integrierte Klimaschutzkonzept eingearbeitet. Das Konzept wurde außerdem bereits dem Projektträger „ZUG“ zur Kontrolle vorgelegt: dessen geforderte Änderungen wurden ebenfalls integriert. Alle Änderungen können in dem Dokument „iKSK_Unterschiede zur alten Version“ nachvollzogen werden.",
+          "1. Verabschiedung des Konzepts und Umsetzung der 16 vorgeschlagenen Maßnahmen:",
+          "Für einen positiven Förderbescheid der „Anschlussförderung Klimaschutzmanagement (4.1.8 b)“, setzt die ZUG die Verabschiedung des integrierten Klimaschutzkonzepts voraus. In dem Konzept wurden aus den Vorschlägen der Verwaltung, des Stadtrats und der Bürger 19 Maßnahmen ausgewählt, welche im Projektzeitraum des Anschlussvorhabens (36 Monate) umgesetzt bzw. zumindest begonnen werden sollen.",
+          "Nach Durchsicht der Maßnahmen durch den Projektträger hat sich ergeben, dass die folgenden Maßnahmen nicht förderfähig sind:",
+          "– Maßnahme 1: „Verlängerung des Klimaschutzmanagements“",
+          "– Maßnahme 14: „Modernisierung des BHKWs der Kläranlage“",
+          "– Maßnahme 18: „Erstellung eines Radverkehrskonzepts“",
+          "Sie wurden deshalb aus der Liste der durchzuführenden Maßnahmen gestrichen. Die dafür eingeplanten Arbeitstage wurden auf die restlichen Maßnahmen verteilt. Die neue Maßnahmenliste wurde angehängt.",
+          "2. Aufbau eines Klimaschutzcontrollings",
+          "Des Weiteren müssen für die Anschlussförderung Controlling- und Managementsysteme eingeführt werden, um den Fortschritt der Klimaschutzmaßnahmen messbar zu machen und den Klimaschutz in der Verwaltung zu integrieren. Das genaue Vorgehen kann dem Konzept entnommen werden."
+        ],
+        "costs": [],
+        "decision": [
+          "1. Der Stadtrat verabschiedet das Klimaschutzkonzept und die Umsetzung der 16 vorgeschlagenen Maßnahmen.",
+          "2. Der Stadtrat beschließt den Aufbau eines Klimaschutzcontrollings."
+        ]
+      }
+    },
+    {
+      "number": "9",
+      "title": "Energetische Sanierung der Reichsstadthalle: Förderzusage und weiteres Verfahren",
+      "reference": "VL-191/2024",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Fördermittelmanagement",
+        "background": [
+          "Mit Beschluss vom 12.07.2023 hat der Stadtrat der Durchführung der Maßnahme „energetische Sanierung der Reichsstadthalle im Rahmen des EFRE-Förderprogramms 2021-2027“ zugestimmt (vgl.: „EFRE“ bezeichnet den Europäischen Fonds für regionale Entwicklung).",
+          "Mit Schreiben vom 01.07.2024 hat die Regierung von Mittelfranken nun mitgeteilt, dass die Maßnahme mit Finanzhilfen in Höhe von 2,466 Millionen Euro gefördert wird. Bei einem Kostenansatz von 2,74 Millionen Euro (für die rein energetischen Sanierungsmaßnahmen) entspricht dies einem Fördersatz von 90%. Hinzu kommt eine Förderung durch das Gebäudeenergiegesetz in Höhe von ca. 560 Tausend Euro, die vom Projektträger BAFA bereits zugesagt wurden.",
+          "Im Zuge der energetischen Sanierung könnten auch andere Maßnahmen an der Reichsstadthalle ausgeführt werden, etwa die Sanierung der Sanitäranlagen, der Küche und der elektrischen Anlage oder auch Maßnahmen zur Verbesserung der Barrierefreiheit. Für diese „nicht EFRE-fähigen“ Maßnahmen hat die Regierung von Mittelfranken Mittel der Städtebauförderung in Aussicht gestellt.",
+          "2023 waren die Kosten für alle Sanierungsmaßnahmen auf ca. 3,7 Millionen Euro geschätzt worden; in Anbetracht der Kostensteigerungen im Baugewerbe ist davon auszugehen, dass sich diese Summe bis zur Umsetzung und Abrechnung der Maßnahmen auf ca. 5,0 Millionen Euro hochrechnet.",
+          "Zu den einzelnen Maßnahmen, die über die energetische Sanierung hinausgehen, werden dem Gremium Beschlussvorschläge zur Entscheidung vorgelegt werden.",
+          "Da der Bewilligungszeitraum des EFRE-Programms auf den 30.06.2028 terminiert ist, müssen die weiteren Verfahrensschritte schnellstmöglich in die Wege geleitet werden. Hierfür ist es notwendig, entsprechende Mittel im städtischen Haushalt einzuplanen."
+        ],
+        "costs": [
+          "Bei geschätzten Gesamtkosten in Höhe von ca. 5,0 Millionen Euro und den zu erwartenden Förderungen in Höhe von ca. 4 Millionen Euro (BAFA: 560 Tsd. €, EFRE: ca. 2,5 Mio. €, Städtebauförderung: ca. 1,0 Mio. €) verbliebe bei der Stadt ein Eigenanteil von ca. einer Million Euro, verteilt über die Haushaltsjahre 2025 bis 2028."
+        ],
+        "decision": [
+          "Die Verwaltung wird beauftragt, die weiteren Verfahrensschritte in die Wege zu leiten und die erforderlichen Mittel im Haushalt anzusetzen."
+        ]
+      }
+    },
+    {
+      "number": "10",
+      "title": "Umrüstung der Flutlichtanlage am Stadion auf LED vorbehaltlich Förderungen",
+      "reference": "VL-192/2024",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Fördermittelmanagement",
+        "background": [
+          "Das Städtische Stadion ist mit einer Flutlichtanlage für Training und Spielbetrieb ausgestattet. Die Anlage (vier Masten mit je zwei Beleuchtungseinheiten) wird noch mit herkömmlichen Leuchtmitteln betrieben.",
+          "Mit einer Umrüstung der Anlage auf LED-Technik könnten erhebliche Einsparungen an Energie, und an Treibhausgasemissionen realisiert werden (vgl.: Auf Basis der jetzigen Nutzung der Anlage ergäbe sich eine Reduktion des CO2-Ausstoßes von über 5 Tonnen pro Jahr). Die Kosten für die Umrüstung belaufen sich auf ca. 50-55 Tausend Euro.",
+          "Im Januar hatte der TSV 2000, unterstützt vom Fördermittelmanagement der Stadt, einen Antrag auf Förderung der Maßnahme durch den UEFA-Klimafonds (Fördersatz: 90%) gestellt, doch leider wurde das Vorhaben von der UEFA nicht berücksichtigt.",
+          "Analog zur bereits erörterten Umrüstung der Straßenbeleuchtung auf LED besteht die Möglichkeit, Förderanträge für das Bundesprogramm „Kommunalrichtlinie“ und das bayerische Landesprogramm „KommKlimaFöR 2023“ zu stellen. Die Programme sind kumulierbar, so dass eine Gesamtförderung im Umfang von ca. 60-70% der Kosten möglich erscheint."
+        ],
+        "costs": [
+          "Der städtische Eigenanteil an der Maßnahme beträgt ca. 15-20 Tausend Euro, entsprechend der Höhe der Förderungen."
+        ],
+        "decision": [
+          "Die Verwaltung wird beauftragt, Förderanträge für die Maßnahme zu stellen. Sofern die Förderungen mehr als 50% der Kosten decken, soll die Verwaltung die Umsetzung der Maßnahme in die Wege leiten und die dafür erforderlichen Mittel im Haushalt bereitstellen."
+        ]
+      }
+    },
+    {
+      "number": "11",
+      "title": "Erlass einer Verordnung über das Anbringen von öffentlichen Anschlägen und Plakaten und über die Darstellung durch Bildwerfer in der Öffentlichkeit (Plakatierverordnung)",
+      "reference": "VL-174/2024",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Straßenverkehrsamt / Verkehrsüberwachung",
+        "background": [
+          "Diese Verordnung schließt Regelungslücken zu den vorrangigen Vorschriften des Baurechts und der Sondernutzungssatzung der Stadt Rothenburg ob der Tauber. Ortsfeste Anlagen der Wirtschaftswerbung (Werbeanlagen) werden von der Bayerischen Bauordnung (BayBO) erfasst. Die Plakatierverordnung, die ihre Rechtsgrundlage in Artikel 28 des Gesetzes über das Landesstrafrecht und das Verordnungsrecht auf dem Gebiet der öffentlichen Sicherheit und Ordnung (Landesstraf- und Verordnungsgesetz – LStVG) hat, steht ergänzend zu den Regelungen des Denkmalschutzes, des Naturschutzes und des Straßenverkehrsrechts.",
+          "Die Plakatierverordnung erfasst Anschläge, die nicht dauerhaft und die nicht ortsfest angebracht werden sollen. Mit einer bewehrten Verordnung ist ein sicherheitsbehördliches Einschreiten aufgrund ordnungswidrigen Verhaltens möglich. Bei einer Anwendung nur des Art. 28 LStVG selbst müsste auch eine tatsächlich vorliegende Beeinträchtigung eines Schutzguts nachgewiesen werden.",
+          "Die Plakatierverordnung schließt eine Regelungslücke und bietet eine Eingriffsmöglichkeit, um das unerwünschte Plakatieren und das Anbringen von störenden Anschlägen auf dem Gemeindegebiet zu unterbinden.",
+          "In der Vergangenheit kam es bereits zu mehreren Vorkommnissen, v.a. in Kreuzungsbereichen des Stadtgebietes."
+        ],
+        "costs": [
+          "keine"
+        ],
+        "decision": [
+          "Die in der Anlage beigefügte Verordnung über das Anbringen von öffentlichen Anschlägen und Plakaten und über die Darstellung durch Bildwerfer in der Öffentlichkeit (Plakatierverordnung) wird beschlossen."
+        ]
+      }
+    },
+    {
+      "number": "12",
+      "title": "Freiwillige Feuerwehr Rothenburg ob der Tauber und Bettenfeld; Bestätigung Feuerwehrkommandanten und Stellvertreter",
+      "reference": "VL-188/2024",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Einwohnermeldeamt",
+        "background": [
+          "Der Kommandant und dessen Stellvertreter der Freiwilligen Feuerwehr Rothenburg ob der Tauber und Bettenfeld bedürfen gem. Art. 8 Abs. 4 und 5 des Bayerischen Feuerwehrgesetzes (BayFwG) der Bestätigung der Gemeinde im Benehmen mit dem Kreisbrandrat. Die Bestätigung ist zu versagen, wenn fachliche, gesundheitliche oder sonstige wichtige Gründe dagegensprechen.",
+          "Die Wahl des Kommandanten der Freiwilligen Feuerwehr Rothenburg ob der Tauber und seiner Stellvertreter fand am 26.04.2024 statt. Gewählt wurden Herr Manuel Gerich als Kommandant und Herr Torsten Haack sowie Herr Axel Schober als weitere stellvertretende Kommandanten. Die fachliche Eignung wurde durch das Benehmen des Kreisbrandrates festgestellt. Als Auflagen für Herrn Schober wurden durch den Kreisbrandrat festgelegt, dass innerhalb von einem Jahr der Lehrgang „Zugführer“ und innerhalb von zwei Jahren der Lehrgang „Verbandsführer“ nachzuweisen ist.",
+          "Die Wahl des stellvertretenden Kommandanten der Freiwilligen Feuerwehr Bettenfeld fand am 13.03.2024 statt. Gewählt wurde Herr Frank Spörner als stellvertretender Kommandant. Die fachliche Eignung wurde durch das Benehmen des Kreisbrandrates festgestellt."
+        ],
+        "costs": [
+          "keine finanziellen Auswirkungen"
+        ],
+        "decision": [
+          "Für die Freiwillige Feuerwehr Rothenburg ob der Tauber werden als Kommandant Herr Manuel Gerich und als Stellvertreter Herr Torsten Haack und Herr Axel Schober bestätigt.",
+          "Für die Freiwillige Feuerwehr Bettenfeld wird als stellvertretender Kommandant Herr Frank Spörner bestätigt."
+        ]
+      }
+    },
+    {
+      "number": "13",
+      "title": "Wertstoffinsel am Parkplatz P 5",
+      "reference": "MI-62/2024",
+      "proposal": {
+        "kind": "Mitteilungsvorlage",
+        "department": "Tiefbau Verwaltung",
+        "background": [
+          "Die Verwaltung wurde beauftragt zu prüfen, ob an der Wertstoffinsel des Parkplatzes P5 ein weiterer vierter Blechdosen-Container aufgestellt und ob der Turnus zur Leerung der Container verkürzt werden kann.",
+          "Die Firma Edelhäuser hatte bisher einen 4-wöchigen Turnus zur Leerung der Dosen-Container eingeplant. Ab sofort wird die Leerung 14-tägig erfolgen.",
+          "Zur Idee, einen vierten Container aufzustellen, wird mitgeteilt, dass es nicht möglich ist, die freien Flächen zu belegen bzw. den Platz zu verkleinern, da der vorhandene Platz beim Entleerungsvorgang zum Rangieren der Glas-Großraum-Container von der Firma Herz, Feuchtwangen benötigt wird."
+        ],
+        "costs": [
+          "Keine."
+        ],
+        "decision": []
+      }
+    },
+    {
+      "number": "14",
+      "title": "Vereinbarung über eine Städtefreundschaft zwischen Rothenburg ob der Tauber und Arlington/Texas, USA",
+      "reference": "VL-190/2024",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Rothenburg Tourismus Service",
+        "background": [
+          "Bereits seit 2014 befinden sich Arlington, Texas und Rothenburg ob der Tauber in einem zunehmend enger gewordenen freundschaftlichen Austausch. Über Jahre hinweg war Rothenburg ob der Tauber Tutor für den „Most German Texas Christkindl Market in the southern states of the USA“. Im Gegenzug unterstützte die City of Arlington Rothenburg ob der Tauber im Bereich Bildung. So wurde Oberbürgermeister Walter Hartl bereits 2014 von dem Präsidenten der University of Texas at Arlington empfangen, um Möglichkeiten eines studentischen Austauschs mit der Hochschule Ansbach am Standort Rothenburg ob der Tauber zu besprechen. Am 22. November 2023 konnte Oberbürgermeister Dr. Markus Naser mit der University of Texas at Arlington eine Vereinbarung unterzeichnen, die vorsieht, dass Studenten des Fachbereichs Architektur, Stadtplanung und Denkmalpflege sich in Rothenburg ob der Tauber fortbilden. Beide Stränge, die Kooperation in Bildungsfragen aber auch in gegenseitiger Unterstützung der jeweiligen Weihnachtsmärkte werden fortlaufend intensiviert. Für den Reiterlesmarkt 2024 steht eine Auswahl an Arlington-Artikeln für eine Ehrenamtsbude in Aussicht, Arlington will hier sogar einen deutschsprachigen Citizen für die Zeit des Reiterlesmarktes nach Rothenburg entsenden. Für Rothenburg ob der Tauber stellt Arlington/Texas inzwischen einen wertvollen „Brückenkopf“ in den US-amerikanischen Markt dar: Die Greater Arlington Chamber of Commerce unter dem CEO Michael Jacobson kann wichtige Investorenkontakte vermitteln. Die University of Texas ist über den exklusiven Kontakt zu Rothenburg ob der Tauber stark an einer tiefergehenden Kooperation mit der RWTH Aachen interessiert. Im Ballungsraum Dallas / Arlington / Fort Worth leben ca. 3,5 Mio. Menschen, d.h. diese wirtschaftlich sehr wohlhabende Region ist auch als touristischer Quellmarkt für Rothenburg ob der Tauber sehr interessant.",
+          "Mit einem Freundschaftsabkommen (siehe Anlage) werden die über zehn Jahre nachhaltig gewachsenen Beziehungen zwischen Arlington und Rothenburg ob der Tauber auf eine neue Basis gehoben – eine Basis, bei der es im Kern um ideelle Werte geht und etwaige finanzielle Auswirkungen stets neu und mit Augenmaß bewertet werden können. Eine Städtepartnerschaft samt den anhängigen Verpflichtungen wird von beiden Seiten dezidiert nicht angestrebt. Vor dem Hintergrund der Wirtschaftskraft der City of Arlington und der Ausstrahlung in den Ballungsraum Dallas kann Rothenburg ob der Tauber in mehreren Bereichen (Bildung, Sport, Finanzwesen, Tourismus) nur profitieren. Allein der alljährliche Weihnachtsmarkt in Arlington/Texas stellt eine exzellente Werbeplattform für Rothenburg ob der Tauber dar. Die City of Arlington umfasst 258 qkm, hat ca. 400.000 Einwohner und besitzt mit dem AT & T Stadium, dem Globe Life und dem Freizeitpark Six Flags Over Texas drei große Sport- und Freizeitanlagen. In unmittelbarer Nähe liegt der Dallas Fort Worth International Airport, zweitgrößter Flughafen der USA.",
+          "Der Städtefreundschaftsvertrag wird es der Stadt Arlington zudem ermöglichen, amerikanische Bundesfördermittel abzurufen."
+        ],
+        "costs": [
+          "Keine"
+        ],
+        "decision": [
+          "Der Stadtrat beschließt, die Vereinbarung über eine Städtefreundschaft zwischen Rothenburg ob der Tauber und Arlington/Texas anzunehmen und autorisiert Oberbürgermeister Dr. Naser, diese zu unterzeichnen."
+        ]
+      }
+    },
+    {
+      "number": "15",
+      "title": "Vergaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "15.1",
+      "title": "Kläranlage – Austausch Blockheizkraftwerk (Maschinentechnik)",
+      "reference": "VL-175/2024",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Zentrale Vergabestelle",
+        "background": [
+          "Das bestehende Blockheizkraftwerk ist 24 Jahre alt und soll ausgetauscht werden. In der Kläranlage Rothenburg fällt Faulgas an, welches zur Eigenstromverwertung genutzt werden soll. Das Leistungsverzeichnis umfasst die Investitionskosten und einen Wartungsvertrag für vier Jahre mit jeweils 6.000 Betriebsstunden.",
+          "1. Verfahren:",
+          "Die Ausschreibung der Maschinentechnikerfolgte auf Grundlage der Vergabe- und Vertragsordnung für Bauleistungen VOB/A in Verbindung mit der Bekanntmachung des Bayerischen Staatsministeriums des Innern, für Sport und Integration über die Vergabe von Aufträgen im kommunalen Bereich vom 31.07.2018, die zuletzt durch Bekanntmachung vom 09.09.2023 geändert worden ist, im Wege einer beschränkten Ausschreibung ohne Teilnahmewettbewerb.",
+          "2. Anzahl der Bieter:",
+          "Es wurden fünf geeignete Fachfirmen zur Angebotsabgabe eingeladen. Bis zum Ablauf der Angebotsfrist reichten zwei Bieter form- und fristgerecht ein Angebot ein. Eine entsprechende Übersicht ist der Vorlage angehängt.",
+          "3. Beteiligte:",
+          "Die Ausschreibungsunterlagen wurden durch die b-a-u Ingenieurgesellschaft erstellt und durch die Vergabestellt auf der Vergabeplattform dtvp den Bietern zur Verfügung gestellt. Die Prüfung und Wertung der Angebote erfolgte durch das beauftragte Büro b-a-u Ingenieurgesellschaft mbH Florian Lezius, Ansbach.",
+          "4. Vergabevorschlag:",
+          "Die eingereichten Angebote wurden auf Einhaltung der gestellten Anforderungen, insbesondere in rechnerischer, technischer und wirtschaftlicher Hinsicht geprüft. Alle zwei eingegangenen Angebote erfüllen die Voraussetzungen und kommen für die Auftragserteilung in Betracht. Einziges Zuschlagskriterium ist der Preis.",
+          "Die Firma edel Energietechnik GmbH, Friedrich-List-Str. 24, 88353 Kißlegg-Zaisenhofen erfüllt die Vorgaben in der Leistungsbeschreibung und bietet zum niedrigsten Preis an. Die b-a-u Ingenieurgesellschaft mbH Florian Lezius, Ansbach schlägt deshalb vor, den Auftrag in Höhe von 349.427,67 € brutto auf der Grundlage des Angebotes vom 25.06.2024 zu erteilen. Die Firma edel Energietechnik GmbH ist bekannt und auf die zu vergebenden Leistungen eingestellt. Aus allgemein zugänglichen Veröffentlichungen bestehen keine Hinweise, welche an der wirtschaftlichen und technischen Leistungsfähigkeit der edel Energietechnik GmbH zweifeln lassen. Das Stadtbauamt und die Zentrale Vergabestelle schließen sich der Empfehlung an."
+        ],
+        "costs": [
+          "Mittel stehen bei der HhSt. 1.7000.9620 zur Verfügung. Im Rahmen der Ausführungsplanung und der Leistungsverzeichniserstellung wurden die Kosten mit brutto 339.944,44 € ermittelt. Das Angebot des Erstbietenden liegt mit brutto 349.427,67 € insgesamt um 2,7 % über der Kostenberechnung. Dabei liegen die Investitionskosten ohne Wartungsvertrag unter dem Ansatz der Wirtschaftlichkeitsstudie und unter der Fortschreibung der Kostenberechnung im Leistungsverzeichnis. Das Angebot ist wirtschaftlich und angemessen. Mehrkosten in Höhe von brutto 9.483,23 € sind gegeben."
+        ],
+        "decision": [
+          "Der Auftrag für den Austausch des Blockheizkraftwerks der Kläranlage wird der Firma edel Energietechnik GmbH, Friedrich-List-Str. 24, 88353 Kißlegg-Zaisenhofen erteilt. Auftragsgrundlage ist das Angebot vom 25.06.2024. Die Auftragssumme beträgt brutto 349.427,67 €."
+        ]
+      }
+    },
+    {
+      "number": "15.2",
+      "title": "Kläranlage – Blockheizkraftwerk (Gasanlagen)",
+      "reference": "VL-176/2024",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Zentrale Vergabestelle",
+        "background": [
+          "In der Kläranlage Rothenburg fällt Faulgas an. Die Aggregate zur Gasverdichtung und die Gasfackel sind älter als 24 Jahre. Ersatzteile sind nicht mehr verfügbar. Da es sich um Anlagen mit erhöhter Sicherheitsanforderung handelt, ist ein Austausch erforderlich.",
+          "1. Verfahren:",
+          "Die Ausschreibung der Gasanlagen erfolgte auf Grundlage der Vergabe- und Vertragsordnung für Bauleistungen VOB/A in Verbindung mit der Bekanntmachung des Bayerischen Staatsministeriums des Innern, für Sport und Integration über die Vergabe von Aufträgen im kommunalen Bereich vom 31.07.2018, die zuletzt durch Bekanntmachung vom 09.09.2023 geändert worden ist, im Wege einer beschränkten Ausschreibung ohne Teilnahmewettbewerb.",
+          "2. Anzahl der Bieter:",
+          "Es wurden acht geeignete Fachfirmen zur Angebotsabgabe aufgefordert. Bis zum Ablauf der Angebotsfrist gingen vier Angebote fristgerecht ein. Eine entsprechende Zusammenstellung ist der Vorlage angehängt. Ein Angebot erfüllte nicht die formellen Voraussetzungen und konnte nicht gewertet werden.",
+          "3. Beteiligte:",
+          "Die Ausschreibungsunterlagen wurden durch die b-a-u Ingenieurgesellschaft erstellt und durch die Vergabestelle der Stadt Rothenburg auf der Vergabeplattform dtvp den Bietern zur Verfügung gestellt. Die Prüfung und Wertung der Angebote erfolgte durch das beauftrage Büro b-a-u Ingenieurgesellschaft mbH Florian Lezius, Ansbach.",
+          "4. Vergabevorschlag:",
+          "Die eingereichten Angebote wurden auf Einhaltung der gestellten Anforderungen, insbesondere in rechnerischer, technischer und wirtschaftlicher Hinsicht geprüft. Einziges Zuschlagskriterium ist der Preis. Die Firma ScharrTec GmbH & Co.KG, Otto-F. Scharr-Straße 2, 94336 Hunderdorf erfüllt die Vorgaben in der Leistungsbeschreibung und bietet zum niedrigsten Preis an.",
+          "Die b-a-u Ingenieurgesellschaft mbH Florian Lezius, Ansbach schlägt deshalb vor, den Auftrag in Höhe von 75.905,34 € brutto auf der Grundlage des Angebotes vom 25.06.2024 zu erteilen. Die Firma ScharrTec GmbH & Co.KG ist präqualifiziert und auf die zu vergebenden Leistungen eingestellt. Aus allgemein zugänglichen Veröffentlichungen bestehen keine Hinweise, welche an der wirtschaftlichen und technischen Leistungsfähigkeit der Firma ScharrTec GmbH & Co.KG zweifeln lassen. Das Stadtbauamt und die Zentrale Vergabestelle schließen sich der Empfehlung an."
+        ],
+        "costs": [
+          "Mittel stehen bei der HhSt. 1.7000.9620 zur Verfügung. Im Rahmen der Ausführungsplanung und der Leistungsverzeichniserstellung wurden die Kosten mit brutto 55.157,98 € ermittelt. Das Angebot des Bestbietenden liegt mit brutto 75.905,34 € insgesamt um 27,3 % über der Kostenschätzung der Ausführungsplanung. Die Mehrkosten entstehen vor allem für Demontagearbeiten, Baustelleneinrichtung, Werkplanung und Dokumentation. Die übrigen Positionen liegen im Bereich der Kostenberechnung. Insgesamt ist das Angebot, in einem noch angemessenen Rahmen, höher als erwartet. Es ist nicht zu erwarten, dass durch Aufhebung und erneute Ausschreibung ein besseres Ergebnis erzielt werden kann. Mehrkosten in Höhe von brutto 20.747,36 € sind gegeben."
+        ],
+        "decision": [
+          "Der Auftrag für den Austausch der Gasanlage im Blockheizkraftwerk der Kläranlage wird der Firma ScharrTec GmbH & Co.KG, Otto-F. Scharr-Straße 2, 94336 Hunderdorf erteilt. Auftragsgrundlage ist das Angebot vom 25.06.2024 Die Auftragssumme beträgt brutto 75.905,34 €."
+        ]
+      }
+    },
+    {
+      "number": "16",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "17",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

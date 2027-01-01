@@ -1,0 +1,153 @@
+{
+  "meeting": {
+    "committee": "council",
+    "date": "2024-03-07",
+    "time": "19:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2024-02-29",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 08.02.2024",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Bauleitplanung der Stadt Rothenburg ob der Tauber; Aufstellungsbeschluss für den Bebauungsplan Nr. XXX \"Am Himmelweiher\"",
+      "reference": "VL-36/2024",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "In der Stadtratssitzung am 27.07.2023 haben Vertreter der Firma Schultheiß Projektentwicklung AG ihr Konzept des sozialgeförderten Wohnungsbaus mit der BayernHeim AG, welcher im nördlichen Bereich des Plangebiets „Am Himmelweiher“ entstehen soll, vorgestellt. Zusätzlicher Bestandteil der Vorplanungen war ein im Erdgeschoss eines Wohnblocks zu errichtender Kindergarten.",
+          "Der Stadtrat stimmte einer Umplanung des Bebauungsplangebietes „Am Himmelweiher“ unter Einbeziehung des sozialgeförderten Wohnungsbaus mit der Firma Schultheiß Projektentwicklung AG und der BayernHeim AG einstimmig zu und die Verwaltung wurde mit der Ausarbeitung weiterer Schritte beauftragt.",
+          "Seither wurde ein von der Regierung von Mittelfranken geforderter Wohnbaulandbedarfsnachweis in Zusammenarbeit mit dem Planungsbüro TB Markert erstellt, welcher Voraussetzung für den Bebauungsplan „Am Himmelweiher“ war. Ende des Jahres 2023 wurde diesem Bedarfsnachweis seitens der Regierung zugestimmt. Die Planungen mit der Firma Schultheiß Projektentwicklung AG konnten beginnen.",
+          "Geplant ist im nördlichen Teil des Bebauungsplans (in der Anlage blau markiert) ein Allgemeines Wohngebiet nach § 4 BauNVO mit der Festsetzung, dass auf diesen Flächen nur Wohngebäude, die mit Mitteln der sozialen Wohnraumförderung gefördert werden könnten, errichtet werden dürfen (§ 9 Abs. 1 Nr. 7 BauGB). Diese Festsetzung soll die Fl.Nr. 2624 und Teilflächen 2623, 2752, 2751 der Gemarkung Rothenburg ob der Tauber umfassen.",
+          "Im südlichen Teil ist ebenfalls ein Allgemeines Wohngebiet nach § 4 BauNVO (in der Anlage rot markiert) vorgesehen. Hier soll eine Überplanung mit Wohnbauflächen für Einfamilien- und Doppelhäuser erfolgen. Dieser Bebauungsplanbereich soll die Fl.Nrn. 2619/2, 2620 und Teilflächen von 2623, 2754, 2751, 2752 umfassen. Diese Planungen vom Stadtbauamt wurden bereits mehrfach im Stadtrat vorgestellt und es erfolgte Zustimmung.",
+          "Der Gesamtbereich soll durch einen großzügigen Grünstreifen mittig im Baugebiet unterteilt werden. Diese Grünfläche dient dem Kaltluftabfluss von Ost nach West und soll als hochwertiges Naherholungsgebiet das Baugebiet aufwerten, aber auch der Gesamtbevölkerung dienen. Da das Gelände zu dieser Grünfläche hin abfällt, bietet sich die Anlage eines Sees an. Dieser „Himmelweiher“ wird lediglich durch Regenwasser aus dem gesamten Baugebiet gespeist und wird kein Badesee. Er dient auch als Retentionsbecken und ist somit ökologisch sinnvoll. Der neue See wird nicht trocken fallen und ist somit eine große Bereicherung für das gesamte Gebiet. Im Osten schließt sich dann ein weiterer Grünzug an, der ebenfalls als Naherholungsbereich gestaltet werden soll. Hier setzt sich auch der Wasserlauf fort und wird nochmals über ein Retentionsbecken geführt.",
+          "Der Bebauungsplan soll im regulären Verfahren nach § 1 ff. BauGB aufgestellt werden und erhält die Bezeichnung Nr. XXX „Am Himmelweiher“. Mit dem Investor wird ein städtebaulicher Vertrag nach § 11 BauGB geschlossen, welcher unter anderem die auf den Investor umzulegenden Kosten als Gegenstand hat. Der Geltungsbereich des Bebauungsplanes „Am Himmelweiher“ befindet sich westlich des Flurweges „Am breiten Weg“, nördlich der Schweinsdorfer Straße, östlich der Wohnbebauung Wiesenstraße/Ulmenweg und südlich des Sondergebietes für Einzelhandel (Norma/Rewe) und ergibt sich im Übrigen aus dem beiliegenden Lageplan. Er umfasst folgende Fl.Nrn. der Gemarkung Rothenburg ob der Tauber:",
+          "2620, 2621, 2622, 2623, 2751, 2752, 2754, 2619/2, 3241/54, 3241/55, 3241/56, 3241/57, 3241/58, 3241/59 sowie Teilbereiche der Flurstücke 2617, 2624, 2625, 2644, 2734, 2753, 2755, 2756, 2757, 2759, 2758, 2768, 2617/1, 2625/1, 2750/2, 2759/1.",
+          "Eine Änderung des Flächennutzungsplans ist nicht erforderlich, da dieser im obengenannten Geltungsbereich bereits Wohnbaufläche vorsieht."
+        ],
+        "costs": [],
+        "decision": [
+          "1. Der Aufstellungsbeschluss vom 26.07.2018 wird aufgehoben.",
+          "2. Der Stadtrat beschließt die Aufstellung des Bebauungsplans XXX „Am Himmelweiher“ gemäß der Sachverhaltsdarstellung und des beiliegenden Lageplans. Der Aufstellungsbeschluss ist gemäß § 2 Abs. 1 BauGB öffentlich bekannt zu geben."
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "title": "Haushaltsberatung Teil 2",
+      "reference": "VL-35/2024",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Beratungsfolge:",
+          "a) 2. Fortschreibung zum Haushaltsentwurf vom 21.12.2023;",
+          "b) Anträge zum Haushalt der Stadt;",
+          "c) Vermögenshaushalt der Stadt (ab S. 362) und Bauhaushalt (rosa Seiten ab S. 44);",
+          "d) Haushaltsentwürfe der Hosp.Stiftung z.Hl. Geist;",
+          "e) Haushaltsentwürfe der sonstigen Stiftungen;",
+          "f) Stellenplan der Stadt (siehe VL-046/2024).",
+          "Zu c) Einzelanträge zum Haushalt 2024:",
+          "Es sind nur solche Anträge gelistet, für die verwaltungsseitig noch kein Ansatz im Entwurf enthalten ist bzw. Erhöhungen beantragt sind.",
+          "1. Stadtratsfraktion der CSU:",
+          "1. Einstellung von 30.000 € für die weitere Begrünung der Altstadt.",
+          "2. Förderung von Hauseigentümern bei der Pflanzung von Spalierobst.",
+          "2. Stadtratsfraktion der SPD:",
+          "Kein schriftlicher Antrag eingegangen.",
+          "3. Stadtratsfraktion der FRV:",
+          "Einstellen von Mitteln zu Erstellung eines Straßensanierungskonzeptes.",
+          "4. Stadtratsfraktion der Grünen:",
+          "Kein Antrag eingegangen.",
+          "5. Stadtratsfraktion der UR:",
+          "Erweiterung des Angebotes an Vergünstigungen für Inhaber einer Ehrenamtskarte.",
+          "6. Arche gGmbH (vormals EJSA Rothenburg):",
+          "Die Arche gGmbH, Würzburg, führt die bisherige Arbeit der EJSA gGmbH Rothenburg fort. Schwerpunkte der Arbeit in Rothenburg liegen weiterhin beim Jugendmigrationsdienst und im Ausbildungscoaching. Es wird beantragt, den bisher der EJSA bewilligten Zuschuss in Höhe von 14.000 €, auch der Arche gGmbH zukommen zu lassen. Beschlussvorschlag der Verwaltung:",
+          "Dem Zuschuss in Höhe von 14.000 € an die Arche gGmbH wird zugestimmt.",
+          "7. Stadtmarketing Rothenburg e.V.:",
+          "Es werden folgende Zuschüsse beantragt.",
+          "a) Erhöhung der Vereinspauschale von 20.000 € auf 30.000 €;",
+          "b) Erhöhung des Zuschusses für die „Stadtmosphäre“ von 5.000 € auf 6.000 €;",
+          "c) Projektzuschuss für Einzelmaßnahmen von 6.200 € (wie bisher)",
+          "d) Erhöhung der Kostenerstattung für freies W-Lan von 600 € auf 637,39 €",
+          "e) 50%iger Zuschuss zu den Kosten für die systemische Umstellung der Rothenburg-Card in Höhe von 8.151,50 € sowie eine laufende 50% pauschale Beteiligung bei den Betriebskosten in Höhe von 4.248,30 €.",
+          "Beschlussvorschlag der Verwaltung:",
+          "Zu a): einer Erhöhung der Vereinspauschale auf 25.000 € wird zugestimmt.",
+          "Zu b) der Erhöhung des Zuschusses für die „Stadtmosphäre“ auf 6.000 € wird zugestimmt.",
+          "Zu c) der Projektzuschuss wird wie bisher gewährt.",
+          "Zu d) der Erhöhung der Kostenerstattung für freies W-Lan auf 637,39 € wird zugestimmt. Zu e) die Stadt beteiligt sich an den Kosten für die Umstellung der RothenburgCard mit einem 50%igen Zuschuss, eine Beteiligung an den laufenden Betriebskosten wird abgelehnt.",
+          "8. Hist. Festspiel „Der Meistertrunk“ e.V.:",
+          "Neben dem jährlichen Zuschuss von 500 € wird eine Erhöhung der Zuschüsse von 35.000 € auf 36.000 € für die Pfingstfestspiele und von 12.500 € auf 13.000 € für den Heereszug beantragt.",
+          "Anmerkung der Verwaltung: bei HhSt. 0.3000.7090 ist ein Vereinszuschuss von 500 € eingeplant. Dazu kommen Mietwertverrechnung für die kostenlose Überlassung verschiedener Räumlichkeiten (siehe Anlage blauer Seiten).",
+          "Beschlussvorschlag der Verwaltung:",
+          "Den beantragten Erhöhungen der Zuschüsse zur Durchführung der Pfingstfestspiele auf 36.000 € und des Heereszuges auf 13.000 € wird zugestimmt.",
+          "9. Hospizverein Rothenburg o.d.T. e.V.:",
+          "Beantragt wird -wie in den vergangenen Jahren- für die Vereinsarbeit ein Zuschuss in Höhe von 2.500 €. Darüber hinaus wird ein Zuschuss beantragt zur Durchführung des mittelfränkischen Hospiztages im Juni 2024 (auf die BV-8/2023 vom 04.12.23) wird verwiesen.",
+          "Anmerkung der Verwaltung: der Zuschuss von 2.500 € ist bereits eingeplant. Beschlussvorschlag der Verwaltung:",
+          "Für die Durchführung des mittelfränkischen Hospiztages ist ein Betrag von 6.000 € in den Haushalt einzustellen, mit dem Vermerk, dass dieser nur zum Ausgleich nicht gedeckter Kosten verwendet werden darf.",
+          "10. Diakonisches Werk Ansbach e.V.:",
+          "Beantragt wird die Erhöhung des bisher gewährten Zuschusses von 4.500 € auf 5.500 €. Beschlussvorschlag der Verwaltung:",
+          "Der Erhöhung des Zuschusses auf 5.500 € wird zugestimmt.",
+          "11. AWO Kreisverband Nürnberg e.V.:",
+          "Beantragt wird ein Zuschuss für die Migrationsberatung in Rothenburg in Höhe von 3.000 €.",
+          "Beschlussvorschlag der Verwaltung:",
+          "Dem Zuschuss an den AWO Kreisverband Nürnberg e.V. in Höhe von 3.000 € wird zugestimmt.",
+          "12. Blaue Seiten S. 5-16 des Haushaltsentwurfes:",
+          "In den blauen Seiten sind weitere Zuschüsse, Verrechnungen und Mitgliedsbeiträge genannt, die im Haushalt bereits mit Ansätzen hinterlegt sind. Davon Zuschüsse i.H.v. 276.110 €, Mietwertverrechnung i.H.v. 109.072 € und Beiträge i.H.v. 50.891 €."
+        ],
+        "costs": [
+          "Soweit Änderungen in den Planansätzen des Entwurfes (einschl. der beiden Fortschreibungen) durch die heutige Beschlussfassung notwendig werden, müssen diese noch in den endgültigen Haushalt eingearbeitet werden."
+        ],
+        "decision": [
+          "1. Den Einzelanträgen der Ziffern 1-11 der Vorlage wird wie folgt zugestimmt: …….",
+          "2. Den sonstigen Zuschüssen, Beiträgen und Verrechnungen in den blauen Seiten (Ziffer 12 der Vorlage) wird zugestimmt."
+        ]
+      }
+    },
+    {
+      "number": "3.1",
+      "title": "Änderungen im Stellenplan 2024",
+      "reference": "VL-46/2024",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Personalamt",
+        "background": [
+          "Für den Stellenplan 2024 werden folgende Änderungen vorgeschlagen:",
+          "A) Beamte / Beschäftigte – Umwandlung von Stellen:",
+          "Nr. UA von nach Bemerkungen",
+          "1 1100 A 10 EG 9 c Gleichwertige Umwandlung einer Beamten- in Öffentliche 1 VK 1 VK eine TVöD-Tarifbeschäftigtenstelle Ordnung",
+          "B) Beschäftigte / Beamte – Umwandlung von Stellen:",
+          "Nr. UA von nach Bemerkungen",
+          "2 6000 EG 9 c A 10 Gleichwertige Umwandlung einer TVöD-Bauverwaltung 1 VK 1 VK Tarifbeschäftigten- in eine Beamtenstelle",
+          "C) Beschäftigte – Anhebung der Arbeitszeit von bereits vorhandenen TVöD-Stellen:",
+          "[Tabelle im Original]"
+        ],
+        "costs": [
+          "1 + 2: Im Wesentlichen kostenneutral",
+          "3: Erhöhung brutto jährlich ca. 3.400 €, AG-Mehraufwand ca. 4.400 € 4: Erhöhung brutto jährlich ca. 13.000 €, AG-Mehraufwand ca. 17.000 € 5: Erhöhung brutto jährlich ca. 34.000 €, AG-Mehraufwand ca. 44.000 € 6: Erhöhung brutto jährlich ca. 3.000 €, AG-Mehraufwand ca. 4.000 € 7 Erhöhung brutto jährlich ca. 1.500 €, AG-Mehraufwand ca. 2.000 €"
+        ],
+        "decision": [
+          "In den Stellenplan 2024 werden die in der Verwaltungsvorlage unter Nummer 1 bis 7 genannten Änderungen aufgenommen."
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "5",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

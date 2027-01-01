@@ -1,0 +1,253 @@
+{
+  "meeting": {
+    "committee": "council",
+    "date": "2024-02-29",
+    "time": "19:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2024-02-22",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 18.01.2024",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Neubau Feuerwehrgerätehaus Bettenfeld - Vorstellung von Planungsvarianten mit Kostenschätzung",
+      "reference": "VL-20/2024",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Technik",
+        "background": [
+          "Bezugnehmend auf den Grundsatzbeschluss des Stadtrates zur Einleitung eines Vergabeverfahrens für den Neubau eines Feuerwehrgerätehauses in Bettenfeld vom 30.03.2023 in Verbindung mit dem Beschluss zur Vergabe der Planungsleistungen durch den Bauausschuss vom 19.06.2023 wurden von den beauftragten Planern zwei Varianten erarbeitet.",
+          "Die beiden Varianten mit entsprechenden Kostenschätzungen werden dem Stadtrat durch das beauftragte Architekturbüro Domscheit und Siegordner in der Sitzung vorgestellt.",
+          "Vorgesehene Lage des neuen Feuerwehrgerätehauses auf dem Grundstück:",
+          "Ursprünglich war das Grundstück mit der Flurnummer 306 als Standort für ein neues Feuerwehrgerätehaus vorgesehen. Intensive Untersuchungen des beauftragten Planungsbüros Domscheit und Siegordner ergaben, dass das Nachbargrundstück mit der Flurnummer 305 besser geeignet ist. Einer der Hauptgründe ist die sehr geringe Breite und Ausrichtung des Flurstücks 306. Hinzu kommt der massive Eingriff in die vorhandene Vegetation. Der bisher vorgesehene Standort ist als ökologisch wertvoller Lebensraum eingestuft.",
+          "Der zuständige Kreisbrandrat teilte mit, dass der Standort auf dem Grundstück mit der Flurnummer 305 neben den oben genannten Gründen auch aus seiner Sicht eindeutig zu bevorzugen sei.",
+          "Als Gründe nannte Herr Müller die Arbeitssicherheit und die Einsatztaktik, da u.a. Begegnungsverkehr weitestgehend vermieden werden kann. Auch die Freiwillige Feuerwehr Bettenfeld favorisiert nach Rücksprache den Standort des neuen Feuerwehrgerätehauses auf dem Grundstück mit der Flurnummer 305.",
+          "Variante 1:",
+          "Die Variante 1 stellt eine „Minimalvariante“ mit einem Stellplatz dar. Der Entwurf sieht eine kostengünstige Hallenkonstruktion mit Pultdach vor. Auf Schulungs- und Jugendraum, Lager und Werkstätten wird verzichtet. Die Planung erfolgt in Anlehnung an die DIN 14092 für Feuerwehrgerätehäuser. Anforderungen an Arbeitsstättenrichtlinien (ASR) und Unfallverhütungsvorschriften (DGUV) werden eingehalten.",
+          "Die Entwurfsvariante, ist so konzipiert, dass die Fahrzeughalle in Richtung Norden um einen Stellplatz erweitert werden könnte. Nach erster Rücksprache mit der Regierung von Mittelfranken wird hier voraussichtlich nur der halbe Fördersatz in Höhe von derzeit 63.500,00 Euro in Aussicht gestellt. Darüber hinaus hat die Regierung in diesem Zusammenhang mitgeteilt, dass für die Bewilligung eines Förderbescheids ein Neubau eine funktionale Einheit bilden muss, was bei einer Aufgliederung in zwei Gebäude (Neubau und altes Bestandsgebäude) nicht gegeben ist.",
+          "Auch Fördermittel für ein neues genormtes Feuerwehrfahrzeug sind bei dieser Variante nicht sicher.",
+          "Variante 2:",
+          "Die Variante 2 umfasst zwei Stellplätze und erfolgt wie Variante 1 als kostengünstige Hallenkonstruktion mit Pultdach. Die Planung orientiert sich an die DIN 14092 für Feuerwehrgerätehäuser, die Anforderungen an Arbeitsstättenrichtlinien (ASR) und Unfallverhütungsvorschriften (DGUV) werden eingehalten.",
+          "Auf einen Schulungs- und Jugendraum wird verzichtet. Auch diese Entwurfsvariante ist so konzipiert, dass die Fahrzeughalle in Richtung Norden um einen Stellplatz erweitert werden könnte. Für diese Planungsvariante wurden seitens der Regierung von Mittelfranken Fördermittel für zwei Stellplätze in voller Höhe von derzeit 2x 127.000,00 Euro in Aussicht gestellt."
+        ],
+        "costs": [
+          "Variante 1: Die Kostenschätzung Büro Domscheit und Siegordner, Stand 08.02.2024 beläuft sich auf etwa 1 Mio. Euro brutto. (ohne Berücksichtigung etwaiger Fördermittel)",
+          "Variante 2: Die Kostenschätzung Büro Domscheit und Siegordner, Stand 08.02.2024 beläuft sich auf 1,2 Mio. Euro brutto. (ohne Berücksichtigung etwaiger Fördermittel)"
+        ],
+        "decision": [
+          "Die Planungen sollen",
+          "A) mit der Variante 1 oder",
+          "B) mit der Variante 2",
+          "fortgeführt werden."
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "title": "Präsentation des Entwurfs des integrierten Klimaschutzkonzeptes",
+      "reference": "MI-12/2024",
+      "proposal": {
+        "kind": "Mitteilungsvorlage",
+        "department": "Klimaschutzmanagement Stadt Rothenburg",
+        "background": [
+          "In den letzten zwei Jahren wurde intensiv am integrierten Klimaschutzkonzept gearbeitet und nun soll der Entwurf vorgestellt werden. Dabei wird die Energieagentur Nordbayern in Zusammenarbeit mit dem Klimaschutzmanager die Ergebnisse der CO2-Bilanz, der Potentialanalyse sowie der entwickelten Szenarien und Maßnahmen präsentieren. Diese umfassende Präsentation wird Einblicke in die aktuelle Klimasituation der Region bieten und gleichzeitig konkrete Schritte aufzeigen, die zur Reduzierung des CO2-Ausstoßes und zur Förderung nachhaltiger Praktiken beitragen können.",
+          "Die CO2-Bilanz wird dabei Einblicke in die aktuellen Emissionsquellen der Stadt gewähren und als Ausgangspunkt für gezielte Klimaschutzmaßnahmen dienen. Durch die Potentialanalyse sollen Möglichkeiten in der Energieerzeugung und -einsparung identifiziert werden. Die vorgestellten Szenarien werden verschiedene Zukunftsperspektiven skizzieren, basierend auf den politischen Forderungen des Bundes und Landes. Neben der Analyse werden auch konkrete Maßnahmenvorschläge präsentiert, die darauf abzielen, die regionale Klimabilanz zu verbessern. Diese umfassen verschiedenste Maßnahmen, angefangen beim Bau von Anlagen zur Erzeugung erneuerbarer Energien über die Steigerung der Energieeffizienz in Gebäuden bis hin zum Ausbau der Ladeinfrastruktur und Kompensation von Kohlendioxid."
+        ],
+        "costs": [
+          "Keine"
+        ],
+        "decision": []
+      }
+    },
+    {
+      "number": "4",
+      "title": "Bauleitplanung der Stadt Rothenburg ob der Tauber; Änderung des „Bebauungsplans III A – Tektur 3 – Erweiterung Topplergrundschule“ 1. Aufstellungsbeschluss 2. Billigungs- und Auslegungsbeschluss für die Beteiligung der Öffentlichkeit, der Behörden und sonstigen Träger öffentlicher Belange, sowie der Nachbargemeinden (§ 3 Abs. 2 und § 4 Abs. 2 BauGB)",
+      "reference": "VL-38/2024",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Der Stadtrat hat in seiner Sitzung am 16.02.2023 den städtebaulichen Grundsatzbeschluss zur Änderung des Bebauungsplans III A beschlossen. Gegenstand dieses Beschlusses war der damals vorgelegte Konzeptentwurf zur Erweiterung der Topplergrundschule vom Architekturbüro Grellman Kriebel Teichmann & Partner aus Würzburg. Auf Grundlage dieses Konzeptentwurfes wurde ein Entwurf zur Änderung des Bebauungsplans vom Ingenieurbüro Christofori und Partner, Heilsbronn, erarbeitet.",
+          "Die Erweiterung der Topplergrundschule ist notwendig, da diese die benötigte Kapazität nicht erfüllen kann.",
+          "Die Änderung des bestehenden Bebauungsplans Nr. III A ist für die Schulerweiterung erforderlich. Der bisherige Bebauungsplan sieht in dem zu überplanenden Bereich Grünfläche vor. Der Bebauungsplan erhält die Bezeichnung „Bebauungsplans III A – Tektur 3 – Erweiterung Topplergrundschule“. Das Plangebiet umfasst die Grundstücke mit der Fl.Nr. 1293, 1300, Teilfläche 1292, 1335/2 und 1338/1. Beim Vermessungsamt ist eine Grundstücksverschmelzung beantragt. Der Geltungsbereich liegt südöstlich des Topplerwegs, direkt angrenzend an die bereits bestehende Topplergrundschule Rothenburg ob der Tauber. Die genaue Abgrenzung ergibt sich aus dem Planteil (Maßstab 1:1000).",
+          "Das Plangebiet wird als Gemeinbedarfsfläche (§ 9 Abs. 1 Nr. 5 BauGB) mit der Zweckbestimmung Schule ausgewiesen. Die Änderung erfolgt im beschleunigten Verfahren gemäß § 13 a BauGB ohne Durchführung einer Umweltprüfung gemäß § 2 Abs. 4 BauGB, da es sich um eine Maßnahme der Innenentwicklung handelt. Dazu gehört auch die gezielte Schaffung von Baurecht an einem bestimmten Standort. Der Flächennutzungsplan wird nach Durchführung des Änderungsverfahrens im Wege der Berichtigung angepasst.",
+          "Folgende Unterlagen werden Bestandteil der Beteiligung der Öffentlichkeit, der Behörden und sonstigen Träger öffentlicher Belange, sowie der Nachbargemeinden (§ 3 Abs. 2 und § 4 Abs. 2 BauGB) sein:",
+          "– Planentwurf Änderung des „Bebauungsplans III A – Tektur 3 – Erweiterung Topplergrundschule“ (Planfassung 14.02.2024)",
+          "– Textliche Festsetzungen Änderung des „Bebauungsplans III A – Tektur 3 – Erweiterung Topplergrundschule“ (Stand 14.02.2024)",
+          "– Begründung zur Änderung des „Bebauungsplans III A – Tektur 3 – Erweiterung Topplergrundschule“ (Stand 14.02.2024)",
+          "– Spezielle artenschutzrechtliche Prüfung – saP (Stand 08/2022)",
+          "In der Begründung zur Änderung des „Bebauungsplans III A – Tektur 3 – Erweiterung Topplergrundschule“ sind folgende Arten von Umweltinformationen verfügbar:",
+          "Zu den Schutzgütern Mensch/Gesundheit, Tiere/Pflanzen, Boden, Wasser, Luft/Klima, Landschaft/Landschaftsbild, sowie Kultur- und sonstige Sachgüter sind jeweils eine Bestandsbeschreibung, eine Beschreibung der Auswirkung der Planung auf das Schutzgut, sowie geplante Maßnahmen zur Vermeidung, Verringerung und zum Ausgleich enthalten. Außerdem werden eine Prognose bei Nichtdurchführung der Planung behandelt.",
+          "Darüber hinaus wird die durchgeführte spezielle artenschutzrechtliche (saP) als Teil der Begründung mit ausgelegt, welche detailliert auf die Auswirkungen auf die artenschutzrechtlichen Aspekte sowie Ausgleichsmaßnahmen hierfür eingeht."
+        ],
+        "costs": [],
+        "decision": [
+          "1. Der Stadtrat beschließt die Aufstellung des „Bebauungsplans III A – Tektur 3 – Erweiterung Topplergrundschule“ zur Änderung des Bebauungsplans III A gemäß obiger Sachverhaltsdarstellung und der Plangrundlage vom 14.02.2024 im beschleunigten Verfahren gemäß § 13 a BauGB.",
+          "2. Die vorliegenden Entwürfe samt Begründung zur Änderung des „Bebauungsplans III A – Tektur 3 – Erweiterung Topplergrundschule“ (jeweils Planfassung vom 14.02.2024) werden gebilligt.",
+          "Die Beteiligung der Öffentlichkeit nach § 3 Abs. 2 BauGB und der Behörden und sonstigen Träger öffentlicher Belange, sowie der Nachbargemeinden nach § 4 Abs. 2 bzw. § 2 Abs. 2 BauGB sind auf dieser Grundlage durchzuführen."
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "title": "Bereitstellung von Haushaltsmitteln im Vermögenshaushalt zur Fertigstellung des Baugebietes Heckenacker Nord BA II",
+      "reference": "VL-26/2024",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Tiefbau Technik",
+        "background": [
+          "Das Tiefbauamt plant für 2024 die Erschließungsstraßen (siehe Anlage) im Neubaugebiet Heckenacker Nord fertigzustellen. Die Ausschreibung, die im März 2024 erfolgen soll, umfasst die Arbeiten zur Ausbesserung der Asphalttragschicht mit der anschließenden Herstellung der Asphaltdeckschicht.",
+          "Da die Stadtwerke dort aktuell noch Bauarbeiten ausführen, können die Baumaßnahmen erst im Juni 2024 begonnen werden. Um die Baumaßnahmen vor Wintereinbruch fertigzustellen, ist es notwendig, das Vergabeverfahren zeitnah auf den Weg zu bringen, da beim Asphaltieren entsprechende Temperaturen notwendig sind."
+        ],
+        "costs": [
+          "Die Kostenschätzung liegt bei 380.031,50 €. Haushaltsreste stehen auf der HHSt. 1.6313.9510 in Höhe von 144.763,02 € zur Verfügung. Zusätzlich sind im Haushalt 2024 für die HHSt. 1.6313.9510 Baugebiet Heckenacker Nord BA II -Fertigstellung 240.000,00 € eingeplant. Diese Baumaßnahme ist nicht förderfähig."
+        ],
+        "decision": [
+          "Die Vergabestelle wird im Vorgriff auf den Haushaltsbeschluss 2024 ermächtigt, das Vergabeverfahren für die Fertigstellung im Heckenacker Nord BA II einzuleiten."
+        ]
+      }
+    },
+    {
+      "number": "6",
+      "title": "Überplanmäßige Ausgabe Deckungsring 55 Fremdreinigung",
+      "reference": "VL-39/2024",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Siehe Anlage."
+        ],
+        "costs": [
+          "Deckung durch Ausgabeneinsparung beim Deckungsring 40 Personalkosten."
+        ],
+        "decision": [
+          "Die überplanmäßige Ausgabe beim Deckungsring 55 Fremdreinigung in Höhe von 60.500,72 € wird genehmigt."
+        ]
+      }
+    },
+    {
+      "number": "7",
+      "title": "Bericht über Ausschüttung von Stiftungsmitteln der Dorndorff- und von Winterbachstiftung 2022/2023",
+      "reference": "MI-6/2024",
+      "proposal": {
+        "kind": "Mitteilungsvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "In der Stadtratssitzung vom 22.09.2022 wurden interne Zuschussrichtlinien für die Ausschüttung der Dorndorff- und von Winterbachstiftung beschlossen. Über die Ausschüttungen soll einmal im Jahr im Stadtrat berichtet werden.",
+          "Seit der Beschlussfassung wurden in den Jahren 2022 und 2023 folgende Ausschüttungen vorgenommen:",
+          "– Evangelisches Jugendwerk, Zuschuss KonfiCamp 2022: 2.100,00 €",
+          "– Reichsstadt-Gymnasium, Zuschuss Oberstufe Projekt Netzgänger: 427,50 €",
+          "– Mittelschule Rbg., Zuschuss Seminar Bewerbungstraining 8. Klasse: 3.015,00 €",
+          "– Montessori-Förderkreis, Zuschuss Schullandheim 3. + 4. Klasse: 2.200,00 €",
+          "– Montessori-Förderkreis, Zuschuss Schullandheim 5. + 6. Klasse: 2.520,00 €",
+          "– Montessori-Förderkreis, Zuschuss Schullandheim 7. + 8. Klasse: 1.950,00 €",
+          "– Reichsstadt-Gymnasium, Zuschuss Schüleraustausch Fermo/Italien: 1.050,00 €",
+          "– Evangelisches Jugendwerk, Zuschuss KonfiCamp 2023: 3.360,00 €"
+        ],
+        "costs": [
+          "Ausschüttungen in Höhe von 16.622,50 €, entsprechende Mittel waren in der Verwendungsrücklage der Stiftung bzw. durch Erwirtschaftung von Stiftungserträgen vorhanden."
+        ],
+        "decision": []
+      }
+    },
+    {
+      "number": "8",
+      "title": "Marktplatz-Open-Air Event vom 02.08.-04.08.2024",
+      "reference": "VL-7/2024",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Straßenverkehrsamt / Verkehrsüberwachung",
+        "background": [
+          "Der Veranstalter ArtCon Kulturereignisse und Events plant auch 2024 wieder eine Open-Air Veranstaltung auf dem Marktplatz. Am Freitag, den 02.08.2024 wird ab 20:30 Uhr bis 22.30 Uhr die Stadtgeschichte als unterhaltsame Liveperformance mit dem bekannten Schauspieler und Autor historischer Romane Markus Grimm anlässlich des Festjahres „750 Jahre Reichsstadt Rothenburg ob der Tauber“ gezeigt. Das Konzerterlebnis „One Night with ABBA“ wird am Samstag, den 03.08.2024 von 20.30 Uhr bis 22.30 Uhr und am Sonntag, den 04.08.2024 von 19 Uhr bis 21.00 Uhr stattfinden.",
+          "Der Aufbau soll ab Donnerstag, den 01.08.2024, 12.00 Uhr erfolgen. Der Abbau ist am 04.08.2024 bis 23.00 Uhr und am Montag, den 05.08.2024 ab 06.00 Uhr geplant."
+        ],
+        "costs": [
+          "Einnahmen aus Sondernutzungsgebühren"
+        ],
+        "decision": [
+          "Der Marktplatz wird für das Open-Air Event vom 02.08.2024-04.08.2024 zur Verfügung gestellt. Das Veranstaltungsende wird jeweils auf 22.30 Uhr festgesetzt."
+        ]
+      }
+    },
+    {
+      "number": "9",
+      "title": "Vollzug § 14 Ladenschlussgesetz (LadSchlG); Erlass einer Verordnung, die die Öffnung von Verkaufsstellen an Sonn- und Feiertagen anlässlich von Märkten, Messen oder ähnlichen Veranstaltungen im Jahr 2024 regelt",
+      "reference": "VL-32/2024",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Gewerbeamt",
+        "background": [
+          "Um allen Rothenburger Geschäften an jährlich 4 Sonn- und Feiertagen die Möglichkeit zu geben, zu öffnen, ist es erforderlich eine Verordnung nach § 14 Abs. 1 LadSchlG zu erlassen. Beansprucht wird diese Regelung an den Sonn- und Feiertagen der Stadtmosphäre, des Handwerkermarktes „HandmadeART“, der Reichsstadttage und der Herbstmesse.",
+          "Nach Punkt 5 der Bekanntmachung des StMAS vom 10. November 2004 zu Rechtsverordnungen nach § 14 LadSchlG (Az. I2/3693/1/04) wurden mit Schreiben vom 17.01.2024 die örtlichen Evang. und Kath. Kirchen, die Industrie- und Handelskammer Nürnberg für Mittelfranken, die Handwerkskammer für Mittelfranken, der Handelsverband Bayern e.V. Bezirk Mittelfranken, die Vereinte Dienstleistungs-Gewerkschaft Bezirk Mittelfranken, der Deutsche Gewerkschaftsbund Region Mittelfranken, die Gewerkschaft Nahrung-Genuss-Gaststätten, das IHK-Gremium Rothenburg o.d.T., das Amt für Messen und Märkte, das RTS sowie das Landratsamt Ansbach angehört. Der Handelsverband Bayern e. V., das IHK Gremium Rothenburg, der RTS und das Amt für Messen und Märkte befürworten die 4 verkaufsoffenen Sonntage. Eine Stellungnahme des Deutschen Gewerkschaftsbundes DGB Region Mittelfranken ist beigefügt. Von den Kirchen gingen keine Stellungnahmen ein.",
+          "Die räumlichen Bereiche sollen auf das unmittelbare Umfeld der Anlässe beschränkt werden. Die Bereiche sollen deshalb wie folgt angepasst werden. Am verkaufsoffenen HandmadeART-Sonntag dürfen alle Geschäfte innerhalb der Stadtmauer öffnen. An der Stadtmosphäre, an den Reichsstadttagen und an der Herbstmesse wird der Geltungsbereich auf den Umgriff des Galgentores erweitert. Der Stadtmarketing Rothenburg ob der Tauber e. V. führt während der Stadtmosphäre und der Herbstmesse einen Flohmarkt vor dem Galgentor durch. Während der Reichsstadttag findet ein Lagerleben in diesem Bereich statt."
+        ],
+        "costs": [
+          "keine"
+        ],
+        "decision": [
+          "Die beiliegende Verordnung in Vollzug des § 14 Ladenschlussgesetzes wird beschlossen."
+        ]
+      }
+    },
+    {
+      "number": "10",
+      "title": "Europawahl am 09.06.2024 Erfrischungsgeld für Wahlhelfer",
+      "reference": "VL-29/2024",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Einwohnermeldeamt",
+        "background": [
+          "Für die Durchführung der Europawahl am 09.06.2024 werden für die Besetzung der Wahlvorstände 114 Wahlhelfer benötigt. Die Mitglieder der Wahlvorstände üben diese Tätigkeit ehrenamtlich aus, mit der Folge, dass für diese Tätigkeit kein Entgelt geleistet wird.",
+          "Gemäß § 10 Abs. 2 der Europawahlordnung (EuWO) kann den Vorsitzenden der Wahlvorstände ein Erfrischungsgeld in Höhe von 35 Euro gewährt werden. Für die übrigen Mitglieder des Wahlvorstandes kann das Erfrischungsgeld 25 Euro betragen. Diese Aufwendungen für das Erfrischungsgeld werden der Stadt Rothenburg ob der Tauber gemäß § 25 Abs. 1 Europawahlgesetz (EuWG) i. V. m. § 50 Abs. 2 Bundeswahlgesetz (BWG) in dieser Höhe erstattet.",
+          "Im Rahmen der Gewinnung von Wahlhelfern und der Gleichbehandlung innerhalb des Wahlvorstandes wird seitens der Verwaltung ein Erfrischungsgeld pro Wahlhelfer in Höhe von 50 Euro vorgeschlagen. Die entsprechenden höheren Aufwendungen von 2.640 Euro sind nicht erstattungsfähig und müssen durch die Stadt Rothenburg ob der Tauber getragen werden."
+        ],
+        "costs": [
+          "Mittel stehen im Haushalt zur Verfügung"
+        ],
+        "decision": [
+          "Bei der Europawahl am 09.06.2024 wird den Mitgliedern der Wahlvorstände ein Erfrischungsgeld in Höhe von 50 Euro gewährt."
+        ]
+      }
+    },
+    {
+      "number": "11",
+      "title": "Antrag des Toppler Theaters Rothenburg ob der Tauber auf Teilerlass der noch nicht erstatteten Personalkosten und des städtischen Personal- und Sachaufwandes für die Spielsaison 2023",
+      "reference": "VL-41/2024",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Personalamt",
+        "background": [
+          "In der Sitzung des Kultur- und Tourismusausschusses am 27.11.2023 hat die Theaterleitung über den Verlauf der Spielsaison 2023 des Toppler Theaters berichtet.",
+          "Die Stadt hat hierfür Personal- und Sachkosten sowie vorfinanzierte Personalausgaben (v. a. Gehälter an Schauspieler) von insgesamt 112.934,- € verauslagt. Vom Toppler Theater wurden bisher 40.000 € erstattet.",
+          "Im Rahmen der Haushaltsberatungen zum Haushalt 2023 hat der Stadtrat der Einplanung eines Zuschusses für das Toppler Theater in Höhe von 40.000 € zugestimmt.",
+          "Das Toppler Theater Rothenburg hat für die Spielsaison 2023 einen städtischen Defizitausgleich in Höhe von 40.000 € beantragt, welcher mit den verauslagten o. g. Kosten zu verrechnen ist. Zudem hat das Toppler Theater (wie in den Vorjahren) darum gebeten, den Restbetrag erst im Laufe des Jahres 2024 begleichen zu dürfen.",
+          "Im Hinblick auf die hohe kulturelle Bedeutung des Toppler Theaters und der damit verbundenen positiven Auswirkungen für die Stadt wird die Genehmigung des Antrages vorgeschlagen."
+        ],
+        "costs": [
+          "Haushaltsmittel (aus 2023) stehen unter HHst. 0.3310.7090 in Höhe von 40.000 € zur Verfügung."
+        ],
+        "decision": [
+          "Die für das Toppler Theater in der Spielsaison 2023 erbrachten städt. Personal- und Sachkosten und die noch nicht erstatteten (von der Stadt vorfinanzierten) Personalkosten werden dem Toppler Theater Rothenburg in Höhe von 40.000,- € erlassen. Der verbleibende Restbetrag ist dem Toppler Theater in Rechnung zu stellen. Diese Summe ist im Laufe des Jahres 2024 zu begleichen."
+        ]
+      }
+    },
+    {
+      "number": "12",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "13",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

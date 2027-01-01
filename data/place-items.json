@@ -1,7 +1,7 @@
 {
   "himmelweiher": {
     "search": "Himmelweiher",
-    "matches": 14,
+    "matches": 16,
     "items": [
       {
         "meeting": "2025-02-27",
@@ -39,7 +39,7 @@
   },
   "reichsstadthalle": {
     "search": "Reichsstadthalle",
-    "matches": 36,
+    "matches": 39,
     "items": [
       {
         "meeting": "2026-12-17",
@@ -77,8 +77,16 @@
   },
   "mittelschule": {
     "search": "Mittelschule",
-    "matches": 39,
+    "matches": 42,
     "items": [
+      {
+        "meeting": "2024-12-19",
+        "date": "2024-12-19",
+        "committee": "Stadtrat",
+        "number": "2",
+        "title": "Überplanmäßige Ausgaben bei HhSt. 1.2130.9831 Investitionszuweisung an Zweckverband, Investitionsumlage Schulverband Valentin-Ickelsamer-Mittelschule",
+        "isLinked": true
+      },
       {
         "meeting": "2026-07-13-finanz",
         "date": "2026-07-13",
@@ -102,14 +110,6 @@
         "number": "2",
         "title": "Entstehung eines Bikeparks auf dem landwirtschaftlichen Grundstück, Flst.Nr. 2219, Leonhardshöh, in der Nähe des Schulzentrums Valentin-Ickelsamer-Mittelschule, Reichsstadtgymnasium und Montessorischule",
         "isLinked": false
-      },
-      {
-        "meeting": "2025-05-22",
-        "date": "2025-05-22",
-        "committee": "Stadtrat",
-        "number": "5",
-        "title": "Bestellung eines zusätzlichen Verbandsrates für den Schulverband Valentin-Ickelsamer-Mittelschule",
-        "isLinked": false
       }
     ]
   },
@@ -120,7 +120,7 @@
   },
   "grundschule": {
     "search": "Grundschule",
-    "matches": 137,
+    "matches": 145,
     "items": [
       {
         "meeting": "2026-10-19-bau",
@@ -226,8 +226,16 @@
   },
   "bauhof": {
     "search": "Bauhof",
-    "matches": 32,
+    "matches": 35,
     "items": [
+      {
+        "meeting": "2024-11-28",
+        "date": "2024-11-28",
+        "committee": "Stadtrat",
+        "number": "8",
+        "title": "Städtischer Bauhof, Rothenburg ob der Tauber – Beschaffung von Fahrzeugen",
+        "isLinked": false
+      },
       {
         "meeting": "2020-01-30",
         "date": "2020-01-30",
@@ -256,7 +264,7 @@
   },
   "wolffstrasse": {
     "search": "Wolffstraße",
-    "matches": 11,
+    "matches": 12,
     "items": [
       {
         "meeting": "2026-06-25",
@@ -294,7 +302,7 @@
   },
   "rothenburgmuseum": {
     "search": "RothenburgMuseum",
-    "matches": 16,
+    "matches": 19,
     "items": [
       {
         "meeting": "2026-07-06-kultur",
@@ -332,7 +340,7 @@
   },
   "georgengasse-markt-kirchplatz": {
     "search": "Georgengasse",
-    "matches": 12,
+    "matches": 14,
     "items": [
       {
         "meeting": "2026-02-26",
@@ -349,6 +357,14 @@
         "number": "13",
         "title": "Sanierung Georgengasse – Oberflächengestaltung",
         "isLinked": true
+      },
+      {
+        "meeting": "2024-04-25",
+        "date": "2024-04-25",
+        "committee": "Stadtrat",
+        "number": "5",
+        "title": "Einbau eines Pollers in der Georgengasse; Verbesserung der Sicherheit bei Veranstaltungen und Einhaltung des Nachtfahrverbotes im inneren Altstadtkern",
+        "isLinked": false
       },
       {
         "meeting": "2017-02-13-bau",
@@ -460,7 +476,7 @@
   },
   "spitalgasse": {
     "search": "Spitalgasse",
-    "matches": 66,
+    "matches": 67,
     "items": [
       {
         "meeting": "2026-02-26",
@@ -650,7 +666,7 @@
   },
   "stadtbuecherei": {
     "search": "Stadtbücherei",
-    "matches": 14,
+    "matches": 15,
     "items": [
       {
         "meeting": "2014-10-23",
@@ -718,7 +734,7 @@
   },
   "campus": {
     "search": "Campus",
-    "matches": 17,
+    "matches": 19,
     "items": [
       {
         "meeting": "2025-09-25",
@@ -737,26 +753,26 @@
         "isLinked": false
       },
       {
+        "meeting": "2024-07-25",
+        "date": "2024-07-25",
+        "committee": "Stadtrat",
+        "number": "3",
+        "title": "Zuschussantrag „Freunde und Förderer des Campus Rothenburg e.V.“",
+        "isLinked": false
+      },
+      {
         "meeting": "2018-07-09-bau",
         "date": "2018-07-09",
         "committee": "Bauausschuss",
         "number": "4.1",
         "title": "Außenanlagen Campusparkplatz, Hornburgweg 26, Rothenburg ob der Tauber - Pflasterarbeiten",
         "isLinked": false
-      },
-      {
-        "meeting": "2015-12-17",
-        "date": "2015-12-17",
-        "committee": "Stadtrat",
-        "number": "3",
-        "title": "Campus Rothenburg der Hochschule Ansbach Übernahme der Betriebskosten",
-        "isLinked": false
       }
     ]
   },
   "musikschule": {
     "search": "Musikschule",
-    "matches": 16,
+    "matches": 17,
     "items": [
       {
         "meeting": "2025-09-25",
@@ -775,19 +791,19 @@
         "isLinked": false
       },
       {
+        "meeting": "2024-04-25",
+        "date": "2024-04-25",
+        "committee": "Stadtrat",
+        "number": "7",
+        "title": "Gebührenanpassung der Unterrichtsgebühren der Städtischen Musikschule zum 1.10.2024 (neues Schuljahr) und die damit verbundene Änderung der Gebührenordnung",
+        "isLinked": false
+      },
+      {
         "meeting": "2015-07-30",
         "date": "2015-07-30",
         "committee": "Stadtrat",
         "number": "6",
         "title": "Änderung der Gebührensatzung der städtischen Musikschule",
-        "isLinked": false
-      },
-      {
-        "meeting": "2015-07-23-finanz",
-        "date": "2015-07-23",
-        "committee": "Finanzausschuss",
-        "number": "4",
-        "title": "Vertrag zum Kopieren von Noten in Musikschulen",
         "isLinked": false
       }
     ]
@@ -832,7 +848,7 @@
   },
   "klingentor": {
     "search": "Klingentor",
-    "matches": 6,
+    "matches": 7,
     "items": [
       {
         "meeting": "2026-02-26",

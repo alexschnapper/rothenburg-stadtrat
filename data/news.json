@@ -1,9 +1,16 @@
 [
   {
     "date": "2027-01-01",
+    "area": "sessions",
+    "title": "13 Stadtratssitzungen aus dem Jahr 2024",
+    "text": "Die Tagesordnungen von Januar bis Dezember 2024 sind eingepflegt, zu einem Teil der Punkte auch die Beschlüsse. Es geht zum Beispiel um den früheren Beginn des Reiterlesmarkts, die Landesausstellung 2028 und das Baugebiet „Am Himmelweiher“.",
+    "href": "sitzungen.html?sitzung=2024-04-25#agenda"
+  },
+  {
+    "date": "2027-01-01",
     "area": "council",
     "title": "Anträge der Fraktionen auf einem Zeitstrahl",
-    "text": "44 Tagesordnungspunkte seit 2011, bei denen die Unterlagen einen Antrag einer Fraktion nennen, sortiert nach Fraktion und Jahr. Wo der Beschlusstext vorliegt, steht dabei, wie es ausging. Die Jahre 2022 bis 2024 fehlen noch.",
+    "text": "45 Tagesordnungspunkte seit 2011, bei denen die Unterlagen einen Antrag einer Fraktion nennen, sortiert nach Fraktion und Jahr. Wo der Beschlusstext vorliegt, steht dabei, wie es ausging. Die Jahre 2022 und 2023 fehlen noch.",
     "href": "stadtrat.html#antraege"
   },
   {

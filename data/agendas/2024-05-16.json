@@ -1,0 +1,225 @@
+{
+  "meeting": {
+    "committee": "council",
+    "date": "2024-05-16",
+    "time": "19:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2024-05-08",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 25.04.2024",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Präsentation Stadtwerke",
+      "reference": "MI-45/2024",
+      "proposal": {
+        "kind": "Mitteilungsvorlage",
+        "department": "OB/RD Vorzimmer OB und RD",
+        "background": [
+          "Die Stadtwerke Rothenburg informieren in der Sitzung über das Rothenburger Stromnetz."
+        ],
+        "costs": [],
+        "decision": []
+      }
+    },
+    {
+      "number": "3",
+      "title": "Bauleitplanung der Stadt Rothenburg ob der Tauber; Aufstellung des Bebauungsplans XXXVII \"Solarpark am Bahngleis\" und Änderung des Flächennutzungsplans Tektur 17 \"Solarpark am Bahngleis\" - Durchführungsvertrag",
+      "reference": "VL-116/2024",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Zum vorhabenbezogenen Bebauungsplan Nr. XXXVII „Solarpark am Bahngleis“ und Änderung des Flächennutzungsplans Tektur 17 „Solarpark am Bahngleis“ muss ein Durchführungsvertrag mit Vorhaben- und Erschließungsplan abgeschlossen werden.",
+          "Der Durchführungsvertrag (siehe Anlage) regelt u.a. die Verpflichtung zur Durchführung des beantragten Vorhabens durch den Vorhabenträger innerhalb einer vereinbarten Frist sowie die Kostenverteilung bei Planung und Ausführung.",
+          "Der Abschluss des Durchführungsvertrags mit Vorhaben- und Erschließungsplan ist Voraussetzung für den Satzungsbeschluss."
+        ],
+        "costs": [],
+        "decision": [
+          "Der Stadtrat stimmt dem Durchführungsvertrag samt seinen Anlagen in vorliegender Form zu. Der Oberbürgermeister wird beauftragt, den Durchführungsvertrag mit ESB SolarWind GmbH zu schließen."
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Bauleitplanung der Stadt Rothenburg ob der Tauber; Aufstellung des Bebauungsplans XXXVII \"Solarpark am Bahngleis\" und Änderung des Flächennutzungsplans Tektur 17 \"Solarpark am Bahngleis\"; - Abwägung der eingegangenen Stellungnahmen der Behörden, Nachbargemeinden und sonstiger Träger öffentlicher Belange, sowie der Öffentlichkeit - Feststellungsbeschluss der 17. Tektur des Flächennutzungsplans - Satzungsbeschluss",
+      "reference": "VL-114/2024",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Im vorhabenbezogenen Bauleitplanverfahren XXXVII „Solarpark am Bahngleis“ wurde die Beteiligung der betroffenen Behörden und sonstiger Träger öffentlicher Belange und der Nachbargemeinden, sowie die Beteiligung der Öffentlichkeit durch öffentliche Auslegung der Planunterlagen im Zeitraum vom 08.11.2023 bis 12.12.2023 durchgeführt.",
+          "Zwischenzeitlich hat der Stadtrat in seiner Sitzung am 25.04.2024 den Wechsel des Vorhabenträgers von der MFS GmbH auf die ESB SolarWind GmbH beschlossen.",
+          "Bei der Beteiligung der Behörden und sonstiger Träger öffentlicher Belange und der Nachbargemeinden, sowie der Beteiligung der Öffentlichkeit sind einige Stellungnahmen eingegangen. Neben redaktionellen Änderungen wurden auch inhaltlich kleinere Änderungen in den Entwurf eingearbeitet. Diese berühren nicht die Grundzüge der Planung, auf eine erneute Auslegung kann daher verzichtet werden.",
+          "In der Stellungnahme des Landratsamts Ansbach (Untere Naturschutzbehörde) wurden Fehler im Umweltbericht bemängelt. In enger Absprache mit der Unteren Naturschutzbehörde ist dieser angepasst worden und mit E-Mail vom 01.03.2024 das Einverständnis der Unteren Naturschutzbehörde mit den Planunterlagen des Bebauungsplans XXXVII „Solarpark am Bahngleis“ erteilt worden.",
+          "Es wurde ein Blendgutachten durch das Büro IFB Eigenschenk GmbH erstellt, demnach treten rechnerisch für die angrenzende Bahnstrecke keine durch die PV-Anlage verursachten Reflexionen auf. Die Ergebnisse des Blendgutachtens vom 03.04.2024 sind in der Begründung berücksichtigt.",
+          "Auf Anmerkung des Landesamtes für Denkmalpflege ist in der Begründung redaktionell die Passage „Einer Erteilung der o. g. Erlaubnis kann aus denkmalfachlicher Sicht auch nur zugestimmt werden, wenn der Vorhabenträger nachweist, dass im Rahmen einer vertraglichen Vereinbarung mit dem Grundstückseigentümer die Tiefenlockerung des Bodens im Zuge des Rückbaus der Anlage dauerhaft ausgeschlossen wird. Diese Bedingung gilt jedoch nur, wenn bei den o. g. Erdarbeiten oder zwischenzeitlich durch Oberflächenfunde jeglicher Art Bodendenkmäler im Plangebiet nachgewiesen wurden.“ eingefügt worden.",
+          "Im Entwurf der 17. Tektur des Flächennutzungsplans sowie in der Begründung zur 17. Tektur des Flächennutzungsplans haben sich keine Änderungen ergeben.",
+          "Die detaillierten Ergebnisse der Öffentlichkeits- und Behördenbeteiligung können zusammen mit den Abwägungsvorschlägen des Stadtbauamts der beiliegenden Aufstellung „Abwägungstabelle“ vom 25.04.2024 entnommen werden.",
+          "Der Feststellungsbeschluss für den Flächennutzungsplan Tektur 17 und der Satzungsbeschluss für den vorhabengezogenen Bebauungsplan XXXVII „Solarpark am Bahngleis“ können gefasst werden. Die 17. Tektur des Flächennutzungsplans ist mit Begründung der Regierung von Mittelfranken zur Genehmigung vorzulegen."
+        ],
+        "costs": [],
+        "decision": [
+          "1. Die im Rahmen der Beteiligung der Öffentlichkeit und der betroffenen Behörden und sonstigen Träger öffentlicher Belange, sowie der Nachbargemeinden eingegangenen Stellungnahmen werden im Sinne der Abwägungsvorschläge (siehe beiliegende Abwägungstabelle vom 25.04.2024) gewertet und dementsprechend berücksichtigt oder unberücksichtigt gelassen.",
+          "2. Der Feststellungsbeschluss für den Flächennutzungsplan Tektur 17, XXXVII „Solarpark am Bahngleis“ wird auf Grundlage des Entwurfes vom 18.10.2023 gefasst. Die 17. Tektur des Flächennutzungsplans ist mit Begründung der Regierung von Mittelfranken zur Genehmigung vorzulegen.",
+          "3. Der Bebauungsplan XXXVII „Solarpark am Bahngleis“ wird auf Grundlage der Entwurfsfassung vom 16.05.2024 inklusive des Vorhaben- und Erschließungsplans (Fassung vom 08.03.2024) und der Begründung gemäß § 10 BauGB als Satzung beschlossen. Er ist durch den Oberbürgermeister auszufertigen und im Anschluss ortsüblich bekannt zu machen."
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "title": "Verlängerung der Gültigkeit der Satzung über die förmliche Festlegung des Sanierungsgebiets Altstadt mit Umgriff vom 30.03.2009",
+      "reference": "VL-101/2024",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "In der Sitzung am 26.03.2009 (VL-72/2009) hat der Stadtrat auf der Grundlage des Integrierten Handlungskonzeptes des Büros Meyer-Schwab-Heckelsmüller die Satzung über die förmliche Festlegung des Sanierungsgebietes Altstadt mit Umgriff beschlossen.",
+          "Von der Regierung von Mittelfranken wurde uns nun mitgeteilt, dass die Satzung im März dieses Jahres die gesetzlich auf maximal 15 Jahre begrenzte Durchführungsfrist überschritten hat, welche seit einer Gesetzesänderung im Jahr 2007 im § 142 Abs. 3 Baugesetzbuch verankert ist. Die Stadt wird darum gebeten, einen Beschluss zur Verlängerung der Sanierungssatzung sowie einen Beschluss zur Festsetzung einer Durchführungsfrist für die städtebaulichen Sanierungsmaßnahmen von höchstens 15 Jahren zu fassen."
+        ],
+        "costs": [
+          "Keine."
+        ],
+        "decision": [
+          "1. Die Satzung über die förmliche Festlegung des Sanierungsgebietes Altstadt mit Umgriff vom 30.03.2009 wird bis 30.03.2039 verlängert.",
+          "2. Die Durchführungsfrist für die darin vorgesehenen städtebaulichen Sanierungsmaßnahmen wird auf 15 Jahre, das ist bis 30.03.2039, festgesetzt."
+        ]
+      }
+    },
+    {
+      "number": "6",
+      "title": "Städtebauförderung für Klingengasse 23; Anpassung des Kostenerstattungsbetrages",
+      "reference": "VL-113/2024",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Mit Beschluss des Stadtrates vom 24.11.22 (VL-247/2022) wurde dem Eigentümer des Anwesens Klingengasse 23 zum ersten Bauabschnitt der Sanierung (Vorderhaus und Laubengang) ein Kostenerstattungsbetrag von rd. 1.100.000 € gewährt. Hierzu konnten Städtebaufördermittel in Höhe von 60% in Anspruch genommen werden, so dass der Eigenanteil der Stadt 440.000 € betragen hätte.",
+          "Die Regierung von Mittelfranken hat nun mitgeteilt, dass dieser Kostenerstattungsbetrag mit einem Fördersatz von 80% gefördert werden könnte, so dass sich der Eigenanteil der Stadt auf 220.000 € reduzieren würden.",
+          "Gleichzeitig teilte die Regierung mit, dass eine zusätzliche Förderung im Rahmen der Städtebauförderung möglich wäre, die einen Umfang von 400.000 € hätte. Allerdings käme hier ein Fördersatz von 60 % zu tragen. Der Eigenanteil der Stadt läge somit bei 160.000 €.",
+          "Insgesamt könnte die Förderung auf 1.500.000 € aufgestockt werden, wovon 1.120.000 € von der Städtebauförderung getragen würden und der Eigenanteil der Stadt bei 380.000 € liegen würde.",
+          "Die Regierung von Mittelfranken sieht in dieser „maßgeschneiderten Kombiförderung sowohl für die Stadt als auch für den Bauherrn finanzielle und formelle Vorteile, da der Bauabschnitt I höchstmöglich gefördert wird und der Bauabschnitt II von der Städtebauförderung unberücksichtigt bliebe“.",
+          "Die Verwaltung schließt sich dieser Aussage an und schlägt vor, den Kostenerstattungsbetrag wie von der Regierung vorgeschlagen zu gewähren."
+        ],
+        "costs": [
+          "Der von der Stadt zu tragende Anteil beträgt lt. Beschluss vom 24.11.22 EUR 440.000. Dem Vorschlag der Regierung folgend würde sich dieser Betrag auf 380.000 € vermindern. Haushaltsmittel stehen als Haushaltsreste aus Vorjahren und in Form eines neuen Planansatzes für 2024 bei der HhSt. 1.3650.9880 zur Verfügung."
+        ],
+        "decision": [
+          "In Abänderung des Beschlusses vom 24.11.2022 (VL-247/2022) wird das Sanierungsvorhaben Klingengasse 23 mit einem maximalen Kostenerstattungsbetrag von 1.500.000 € mit Mitteln der Städtebauförderung gefördert. Der Eigenanteil der Stadt darf dabei nicht mehr als 380.000 € betragen. Mit dem Eigentümer ist eine entsprechende Modernisierungsvereinbarung abzuschließen."
+        ]
+      }
+    },
+    {
+      "number": "7",
+      "title": "Denkmalpflegezuschuss Klingengasse 23 BA II (Scheune)",
+      "reference": "VL-109/2024",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Der erste Bauabschnitt der Sanierung Klingengase 23 (Vorderhaus und Laubengang) wurde im Rahmen der Städtebauförderung bezuschusst. In einem zweiten Bauabschnitt will der Eigentümer des Anwesens Klingengasse 23 nun noch die Scheune sanieren. Geplant ist die Umnutzung zu Gastronomie und Wohnen. Hierzu möchte der Eigentümer Mittel aus dem Entschädigungsfonds in Anspruch nehmen und beantragt bei der Stadt einen Zuschuss zur Denkmalpflege.",
+          "Lt. Aussage des Bayer. Landesamts für Denkmalpflege (BLfD) beträgt der denkmalpflegerische Mehraufwand (DMA) rd. 620.000 € bei Gesamtkosten von rd. 1.627.000 €. Von den Gesamtkosten fallen auf den gewerblichen Teil der Sanierung rd. 746.000 € (netto) und auf den Wohnraum rd. 881.000 € (brutto).",
+          "Lt. den städtischen Zuschussrichtlinien für Denkmalpflege entscheidet der Stadtrat bei einem DMA größer 50.000 € im Einzelfall.",
+          "Der Eigentümer beabsichtigt auch einen entsprechenden Denkmalpflegezuschuss beim Landkreis Ansbach zu beantragen.",
+          "Der Landkreis Ansbach gewährt bei einem DMA über 500.000 € einen Zuschuss von 2%, mindestens 12.500 €. Voraussetzung der Gewährung eines Landkreiszuschusses ist, dass die betreffende Gemeinde einen gleich hohen Zuschuss wie der Landkreis gewährt.",
+          "Seitens der Verwaltung wird im vorliegenden Fall (gewerbliche und private Nutzung) vorgeschlagen, einen städt. Denkmalpflegezuschuss in Höhe des vom Landkreis Ansbach festgelegten Kreiszuschusses zu gewähren."
+        ],
+        "costs": [
+          "Endgültige Zuschusshöhe noch nicht bekannt, mindestens aber 12.500 €. Derzeit stehen bei der HhSt. 1.3650.9881 noch Haushaltsmittel in Höhe von 15.100 € zur Verfügung."
+        ],
+        "decision": [
+          "Für den zweiten Bauabschnitt der Sanierung Klingengasse 23 (Scheune) wird dem Eigentümer bzw. Bauherrn ein städt. Denkmalpflegezuschuss in gleicher Höhe gewährt, wie ihn der Landkreis Ansbach gewährt."
+        ]
+      }
+    },
+    {
+      "number": "8",
+      "title": "Zuschuss der Stadt für Brandschutzmaßnahmen im Kindergarten Alter Stadtgraben",
+      "reference": "VL-115/2024",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Im Kindergarten Alter Stadtgraben, betrieben von der Evang.-Luth. Kirchengemeinde St. Jakob, wurden brandschutztechnische Mängel festgestellt und ein Brandschutzgutachten in Auftrag gegeben. Das Gutachten liegt zwischenzeitlich vor.",
+          "Die Ertüchtigung des Brandschutzes ist in drei Maßnahmenblöcke unterteilt, welche abgestuft (sofort, kurzfristig, mittelfristig) durchgeführt werden sollen. Für die Priorisierungen 1 und 2 wird mit Kosten von rd. 150.000 € gerechnet. Die Kirchengemeinde sieht sich nicht in der Lage, diese Summe aufzubringen und beantragt hierfür einen Zuschuss.",
+          "Um den weiteren Betrieb sicherzustellen und vor dem Hintergrund der besonderen Situation des Kindergartens (einziger Kindergarten in der Altstadt, Denkmalschutz) schlägt die Verwaltung vor, zu den priorisierten Maßnahmen 1 und 2 einen Zuschuss von maximal 150.000 € zu gewähren."
+        ],
+        "costs": [
+          "Haushaltsmittel sind nicht eingeplant. Deckung erfolgt im Rahmen der Inanspruchnahme zu gegebener Zeit durch die Stadtkämmerei."
+        ],
+        "decision": [
+          "Zu den notwendigen Sofortmaßnahmen (Priorisierungen 1 und 2) zur Ertüchtigung des Brandschutzes im Kindergarten Alter Stadtgraben gewährt die Stadt der Evang.-Luth. Kirchengemeinde St. Jakob einen Zuschuss von maximal 150.000 €. Die hierfür notwendige außerplanmäßige Ausgabe wird genehmigt."
+        ]
+      }
+    },
+    {
+      "number": "9",
+      "title": "Anpassung der Eintrittsgebühren für den Rathausturm",
+      "reference": "VL-110/2024",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Nachdem der Rathausturm auf Grund der Corona-Pandemie temporär immer wieder geschlossen werden musste, steigen seit 2022 langsam wieder die Besucherzahlen. Im vergangenen Jahr besuchten den Turm 5.128 Kinder unter 14 Jahren, 40.902 Erwachsene, 372 Besucher mit Schwerbehinderung, 721 Personen im Gruppentarif und 43 Besucher mit Ehrenamtskarte. Insgesamt wurden 109.622,75 € an Eintrittsgebühren vereinnahmt.",
+          "Die letzte Anpassung der Eintrittsgebühren erfolgte im Jahr 2017. Auf Grund baulicher Investitionen u.a. in den Brandschutz sowie der Verteuerung im Allgemeinen (Löhne, Strom etc.), schlägt die Verwaltung eine Anpassung der Eintrittsgebühren ab dem 01.06.24 wie folgt vor:",
+          "– Erwachsene von 2,50 € auf 4,00 €",
+          "– Kinder U14 Jahren von 1,00 € auf 2,00 €",
+          "– Gruppen ab 10 Personen von 2,00 € auf 3,00 €",
+          "– Schwerbehinderte Personen 2,00 € bleibt gleich.",
+          "Neu:",
+          "– Familientarif (2 Erw. + 2 oder mehr Kinder) 10,00 €.",
+          "Inhaber der bayer. Ehrenamtskarte erhalten nach wie vor eine Vergünstigung von 50% auf den regulären Eintrittspreis."
+        ],
+        "costs": [
+          "Erwartete Mehreinnahmen von rd. 65.000 €."
+        ],
+        "decision": [
+          "Für den Rathausturm gelten ab 01. Juni 2024 folgende Eintrittspreise:",
+          "– Erwachsene 4,00 €",
+          "– Kinder unter 14 Jahren 2,00 €",
+          "– Gruppen ab 10 Personen 3,00 €",
+          "– Schwerbehinderte Personen 2,00 €.",
+          "– Familien (2 Erw. + 2 oder mehr Kinder) 10,00 €."
+        ]
+      }
+    },
+    {
+      "number": "10",
+      "title": "Veranstaltung \"Kunst an der Mauer\" am 08.06.2024 in der Klosterweth",
+      "reference": "VL-108/2024",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Straßenverkehrsamt / Verkehrsüberwachung",
+        "background": [
+          "Der Kunstkreis Rothenburg ob der Tauber möchte am Samstag, den 08.06.2024 von 10 Uhr bis 19 Uhr in der Klosterweth, zwischen dem Klingentor und dem Strafturm, und am äußeren Weg oberhalb des Wässerle seine Kunstveranstaltung „Kunst an der Mauer“ durchführen. Die Veranstaltung soll ohne Musik, ohne Bewirtung und auch ohne Biergarten stattfinden. Lediglich die teilnehmenden Aussteller werden ihre Stände entlang der Mauer aufbauen.",
+          "Ebenso wird um Genehmigung für ein Hinweisschild gebeten, das wie in den Jahren zuvor am holzverkleideten Treppengeländer des Aufgangs zur Stadtmauer innen am Klingentorturm angebracht wird.",
+          "Die Veranstaltung soll ebenfalls durch Plakate außerhalb der Altstadt beworben werden. Die Plakate mit den genauen Örtlichkeiten wurden direkt beim Straßenverkehrsamt beantragt."
+        ],
+        "costs": [
+          "Einnahmen durch die Sondernutzungserlaubnis für die Plakate."
+        ],
+        "decision": [
+          "Dem Kunstkreis Rothenburg ob der Tauber wird die Veranstaltung „Kunst an der Mauer“ am 08.06.2024 von 10 Uhr bis 19 Uhr genehmigt. Das Hinweisschild am holzverkleideten Treppengeländer des Aufgangs zur Stadtmauer und die Plakate werden ebenfalls genehmigt."
+        ]
+      }
+    },
+    {
+      "number": "11",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "12",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

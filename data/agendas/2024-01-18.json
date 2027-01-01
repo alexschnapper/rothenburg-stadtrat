@@ -1,0 +1,119 @@
+{
+  "meeting": {
+    "committee": "council",
+    "date": "2024-01-18",
+    "time": "19:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2024-01-11",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 21.12.2023",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Bereitstellung von Haushaltsmitteln im Vermögenshaushalt zur Sanierung des Erbsengäßchens",
+      "reference": "VL-324/2023",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Tiefbau Technik",
+        "background": [
+          "Die Stadtwerke Rothenburg ob der Tauber GmbH planen für 2024 im Erbsengäßchen ihre Versorgungsleitungen, wie Gas-, Wasser- und Stromleitungen, zu erneuern.",
+          "Der städtische Kanal muss im Zuge dieser Baumaßnahmen ebenfalls erneuert werden. Eine spätere Sanierung der Kanalleitung ist aufgrund der engen Platzverhältnisse nicht möglich bzw. wäre mit enormen Kosten verbunden.",
+          "Um die Baumaßnahme vor Wintereinbruch fertigzustellen ist es notwendig das Vergabeverfahren zeitnah auf den Weg zu bringen."
+        ],
+        "costs": [
+          "Die Kostenschätzung für den städtischen Anteil liegt bei 495.000,00 €. Im Haushalt 2024 sind für die HHSt. 1.6360.9510 Straßenbau 220.000,00 €, für die HHSt. 1.6709.9600 Straßenbeleuchtung 20.000,00 €, für die HHSt. 1.7055.9535 Erbsengäßchen Hauptkanal 175.000,00 € und für die HHSt. 1.7055.9536 Erbsengäßchen Hausanschlüsse 80.000,00 € eingeplant."
+        ],
+        "decision": [
+          "Die Vergabestelle wird im Vorgriff auf den Haushaltsbeschluss 2024 ermächtigt, das Vergabeverfahren für die Sanierung des Erbsengäßchens einzuleiten."
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "title": "Umsetzung des Parkraumkonzepts; Parkgebührenverordnung",
+      "reference": "VL-3/2024",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Straßenverkehrsamt / Verkehrsüberwachung",
+        "background": [
+          "In der Stadtratssitzung am 27.04.2023 wurde die Umsetzung des Parkraumkonzeptes beschlossen. Darin vorgesehen sind u.a. folgende Maßnahmen:",
+          "– Erhöhung der Parkgebühren",
+          "– Parkdauerbegrenzung innerhalb der Altstadt auf max. 2 Stunden",
+          "– Erhöhung der Bewirtschaftungszeiten innerhalb der Altstadt auf 8-20 Uhr",
+          "– Erhöhung der Gebühren für Tagesbesucherkarten innerhalb der Altstadt auf 20,00 €",
+          "– Erhöhung der Gebühren für Parkdauerkarten",
+          "– Einführung der Gebührenpflicht auf den Abschnitten Friedrich-Hörner-Weg, Parkplatz am Hotel Mittermeier, kleiner Parkplatz am Friedrich-Hörner-Weg und an der Rhodos-Gaststätte in der Nördlinger Straße",
+          "– Ausweitung der Bewohnerparkzonen in den Topplerweg, Leydigstraße und Bezoldweg",
+          "– Aufnahme von Motorrädern in die Beschilderung",
+          "– Austausch von 27 Parkscheinautomaten",
+          "– Freiparkfunktion der Rothenburg-Pluskarte bleibt digital bestehen",
+          "Um die genannten Maßnahmen durchführen zu können, ist es erforderlich, die Parkgebührenverordnung zum 01.05.2024 zu ändern."
+        ],
+        "costs": [
+          "Mehreinnahmen bei Parkgebühren von ca. 10 %"
+        ],
+        "decision": [
+          "Die in der Anlage beigefügte Verordnung über die Erhebung von Parkgebühren in der Stadt Rothenburg ob der Tauber (Parkgebührenverordnung) wird beschlossen."
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Anmeldung der Jugendfeuerwehr Rothenburg ob der Tauber beim Verein Deutsche Jugendfeuerwehr im Deutschen Feuerwehrverband e.V.",
+      "reference": "VL-1/2024",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Straßenverkehrsamt / Verkehrsüberwachung",
+        "background": [
+          "Seit Oktober 2006 besteht bei der Freiwilligen Feuerwehr Rothenburg ob der Tauber auch eine Jugendfeuerwehr. Diese soll nun im Verein Deutsche Jugendfeuerwehr im Deutschen Feuerwehrverband e.V. angemeldet werden. Die Deutsche Jugendfeuerwehr ist die Gemeinschaft der Jugend innerhalb des Deutschen Feuerwehrverbandes. Sie wird durch die Bundesjugendleitung ehrenamtlich geleitet. Die Sicherung des Nachwuchses für den aktiven Feuerwehrdienst ist nicht der einzige Auftrag der Jugendfeuerwehr. Die Bildung verschiedener Kompetenzen und das Vorleben von Werten sind ein mindestens genauso bedeutender Aufgabenbestandteil. Die Anmeldung der Jugendfeuerwehr ist kostenlos."
+        ],
+        "costs": [
+          "keine finanziellen Auswirkungen"
+        ],
+        "decision": [
+          "Die Rothenburger Jugendfeuerwehr wird beim Verein Deutsche Jugendfeuerwehr im Deutschen Feuerwehrverband e.V. angemeldet."
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "title": "Freiwillige Feuerwehr; Förderung für Fahrerlaubnisse der Klasse C (vgl. VL 330/2013)",
+      "reference": "VL-2/2024",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Straßenverkehrsamt / Verkehrsüberwachung",
+        "background": [
+          "In der Stadtratssitzung am 24.10.2013 wurden die Förderrichtlinien zum Erwerb der Fahrerlaubnis Klasse C für das Führen von Feuerwehr-Einsatzfahrzeugen beschlossen. Die maximale Förderhöhe beträgt seitdem 2.000 Euro und pro Haushaltsjahr wird maximal 1 Mitglied der Feuerwehr gefördert.",
+          "Durch die Förderrichtlinie wurden seit 2013 mindestens 4 Feuerwehrmitglieder gefördert und auch die Ausgaben konnten durch den Fördersatz von 2.000 Euro in den meisten Fällen komplett abgedeckt werden.",
+          "Aufgrund der Preissteigerung der letzten Jahre erhöhen sich auch die Preise für die Führerscheine und die Förderrichtlinien müssen angepasst werden. Die Förderrichtlinie sollte wie folgt unter II.) angepasst werden:",
+          "1. Die Stadt beteiligt sich mit 100 %, maximal bis zu einem Betrag von 2.500,00 € an den Kosten – ggf. Mehrkosten, die den Feuerwehrangehörigen für den Erwerb der Fahrerlaubnis der Klasse C entstehen.",
+          "Der Abschnitt III.) – Rückerstattung der Kostenbeteiligung wird ersatzlos gestrichen. Die Rückerstattung ist rechtlich nicht haltbar und kann nach einschlägiger Rechtsprechung nicht von den Mitgliedern verlangt werden."
+        ],
+        "costs": [
+          "eingeplante Mehrausgaben bei Haushaltsstelle 0.1300.5620"
+        ],
+        "decision": [
+          "Der Stadtrat beschließt die beiliegende Änderung der Förderrichtlinien zum Erwerb der Fahrerlaubnis Klasse C für das Führen von Feuerwehr-Einsatzfahrzeugen."
+        ]
+      }
+    },
+    {
+      "number": "6",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "7",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}
