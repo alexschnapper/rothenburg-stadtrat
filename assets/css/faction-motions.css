@@ -33,6 +33,44 @@
   border-radius: var(--radius-lg);
 }
 
+/* Ansicht umschalten und nach Wahlperiode blättern */
+.motion-controls,
+.motion-switch,
+.motion-pager {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  align-items: center;
+}
+
+.motion-controls {
+  gap: var(--space-4) var(--space-8);
+  margin-bottom: var(--space-4);
+}
+
+.motion-control-label {
+  margin-right: var(--space-1);
+  font-weight: 750;
+}
+
+/* Schmal steht die Bezeichnung über den drei Bedienelementen. */
+.motion-pager .motion-control-label {
+  flex: 1 0 100%;
+}
+
+.motion-pager .search-field {
+  flex: 1 1 8rem;
+  min-width: 0;
+  margin: 0;
+}
+
+.motion-pager button:disabled {
+  color: var(--text-soft);
+  cursor: default;
+  background: var(--surface-soft);
+  border-style: dashed;
+}
+
 /*
  * Schmal: eine Zeile je Jahr, das neueste oben, eine Spalte je Fraktion.
  * Die echten Werte stehen im HTML.
@@ -67,6 +105,12 @@
   grid-column: 1;
   padding-right: var(--space-2);
   font-variant-numeric: tabular-nums;
+}
+
+.motion-year small {
+  display: block;
+  font-size: var(--text-xs);
+  color: var(--text-soft);
 }
 
 .motion-chart .motion-faction {
@@ -120,15 +164,19 @@
   font-size: var(--text-xs);
   font-weight: 750;
   line-height: 1;
-  color: var(--on-faction, var(--on-dark));
-  background: var(--faction, var(--ink));
-  border: 2px solid var(--faction, var(--ink));
+  color: var(--on-dark);
+  background: var(--ink);
+  border: 2px solid var(--ink);
   border-radius: var(--radius-pill);
 }
 
-.motion-marker.is-budget {
+/* Nicht gefüllt: Der Ausgang ist nicht bekannt. */
+.motion-marker.is-open {
   color: var(--ink);
   background: var(--surface);
+}
+
+.motion-marker.is-budget {
   border-radius: 4px;
 }
 
@@ -142,10 +190,78 @@
   stroke-linejoin: round;
 }
 
+/* Zeilen je Ausgang, Schilder mit Fraktion und Jahr */
+.outcome-row {
+  padding: var(--space-3) 0;
+  border-top: 1px solid var(--line);
+}
+
+.outcome-chart .outcome-label {
+  display: flex;
+  gap: var(--space-2);
+  align-items: center;
+  min-height: 32px;
+  padding: 0 var(--space-1);
+  font: inherit;
+  font-weight: 750;
+  color: var(--ink);
+  text-align: left;
+  cursor: pointer;
+  background: transparent;
+  border: 0;
+  border-radius: 6px;
+}
+
+.outcome-chart .outcome-label:hover {
+  background: var(--surface-wood);
+}
+
+.outcome-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin-top: var(--space-1);
+}
+
+.outcome-chart .faction-tag {
+  min-height: 28px;
+  font-family: inherit;
+  font-variant-numeric: tabular-nums;
+  cursor: pointer;
+  border: 0;
+}
+
+.outcome-chart .faction-tag:hover,
+.outcome-chart .is-selected {
+  outline: 3px solid var(--wood);
+  outline-offset: 1px;
+}
+
 /* Breit: ein Zeitstrahl von links nach rechts, eine Zeile je Fraktion */
 @container (min-width: 50rem) {
   .motion-chart {
-    grid-template-columns: max-content repeat(var(--years), minmax(0, 1fr));
+    grid-template-columns: max-content repeat(
+        var(--years),
+        minmax(0, 11rem)
+      );
+  }
+
+  .motion-pager .motion-control-label,
+  .motion-pager .search-field {
+    flex: none;
+  }
+
+  .outcome-row {
+    display: grid;
+    grid-template-columns: 21rem minmax(0, 1fr);
+    gap: var(--space-4);
+    align-items: start;
+  }
+
+  .outcome-tags {
+    align-items: center;
+    min-height: 32px;
+    margin-top: 0;
   }
 
   .motion-chart .motion-year {

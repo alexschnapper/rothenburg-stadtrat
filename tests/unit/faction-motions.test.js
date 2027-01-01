@@ -2,7 +2,8 @@ import { describe, expect, test } from "vitest";
 import {
   collectMotions,
   createMotionSection,
-  isBudgetMotion
+  isBudgetMotion,
+  termStart
 } from "../../scripts/faction-motions.mjs";
 import { readCouncilData } from "../../scripts/generate-council-page.mjs";
 
@@ -19,11 +20,36 @@ describe("Anträge der Fraktionen", () => {
   });
 
   test("zeigt im Zeitstrahl ein Zeichen je Eintrag und Fraktion", () => {
-    const chart = html.match(/<div class="motion-chart"[\s\S]*?\n {8}<\/div>/)[0];
+    const [all, ...terms] = html.match(
+      /<div class="motion-chart"[\s\S]*?\n {8}<\/div>/g
+    );
+    const count = (chart) => chart.match(/class="motion-marker/g)?.length ?? 0;
+    const expected = entries.flatMap(({ factionIds }) => factionIds).length;
 
-    expect(chart.match(/class="motion-marker/g)).toHaveLength(
+    expect(count(all)).toBe(expected);
+    // Die Wahlperioden zusammen zeigen dasselbe, auch in geteilten Jahren.
+    expect(terms.map(count).reduce((sum, value) => sum + value)).toBe(expected);
+  });
+
+  test("zeigt beim Ausgang ein Schild je Eintrag und Fraktion", () => {
+    const chart = html.match(/<div class="outcome-chart"[\s\S]*?\n {8}<\/div>/)[0];
+
+    expect(chart.match(/class="faction-tag"/g)).toHaveLength(
       entries.flatMap(({ factionIds }) => factionIds).length
     );
+  });
+
+  test("zeigt den Ausgang für alle Fraktionen in derselben Farbe", () => {
+    for (const [cell] of html.matchAll(/<button[^>]*class="motion-cell"[^>]*>/g)) {
+      expect(cell).not.toContain("--faction:");
+    }
+  });
+
+  test("beginnt eine Wahlperiode am 1. Mai", () => {
+    expect(termStart("2026-04-30")).toBe(2020);
+    expect(termStart("2026-05-01")).toBe(2026);
+    expect(termStart("2011-01-27")).toBe(2008);
+    expect(termStart("2032-05-01")).toBe(2032);
   });
 
   test("trennt Haushaltsberatungen von einzelnen Themen", () => {

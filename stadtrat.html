@@ -451,7 +451,29 @@
         <p>Viele Sitzungen der Ausschüsse fehlen noch. Manche Anträge stehen nur in Anlagen oder werden mündlich gestellt. Ein Thema kann mehrmals auf der Tagesordnung stehen, und gemeinsame Anträge erscheinen bei jeder beteiligten Fraktion. Die Zahl sagt deshalb wenig darüber, wie aktiv oder erfolgreich eine Fraktion ist. Der Ausgang ist von Hand aus dem Beschlusstext zugeordnet, maßgeblich ist der verlinkte Wortlaut.</p>
       </details>
       <div class="motion-panel" id="motionPanel" hidden>
-        <div class="motion-chart" aria-hidden="true" style="--years: 16; --factions: 5">
+        <div class="motion-controls">
+          <div class="motion-switch" role="group" aria-label="Ansicht der Anträge">
+            <span class="motion-control-label" aria-hidden="true">Ansicht</span>
+            <button type="button" class="archive-chip" data-view="motionYearView" aria-pressed="true">Nach Jahr</button>
+            <button type="button" class="archive-chip" data-view="motionOutcomeView" aria-pressed="false">Nach Ausgang</button>
+          </div>
+          <div class="motion-pager">
+            <label class="motion-control-label" for="motionTerm">Wahlperiode</label>
+            <button type="button" class="archive-chip" id="motionEarlier" aria-label="Frühere Wahlperiode"><span aria-hidden="true">‹</span> Frühere</button>
+            <span class="search-field">
+            <select id="motionTerm" autocomplete="off">
+              <option value="">Alle Jahre</option>
+              <option value="2026">2026–2032</option>
+              <option value="2020">2020–2026</option>
+              <option value="2014">2014–2020</option>
+              <option value="2008">2008–2014</option>
+            </select>
+            </span>
+            <button type="button" class="archive-chip" id="motionLater" aria-label="Spätere Wahlperiode">Spätere <span aria-hidden="true">›</span></button>
+          </div>
+        </div>
+        <div id="motionYearView">
+        <div class="motion-chart" data-term="" aria-hidden="true" style="--years: 16; --factions: 5">
           <button type="button" tabindex="-1" class="motion-year" data-year="2011" style="--year: 0">2011</button>
           <button type="button" tabindex="-1" class="motion-year" data-year="2012" style="--year: 1">2012</button>
           <button type="button" tabindex="-1" class="motion-year" data-year="2013" style="--year: 2">2013</button>
@@ -469,106 +491,375 @@
           <button type="button" tabindex="-1" class="motion-year" data-year="2025" style="--year: 14">2025</button>
           <button type="button" tabindex="-1" class="motion-year" data-year="2026" style="--year: 15">2026</button>
           <button type="button" tabindex="-1" class="motion-faction" data-faction="csu" style="--row: 0; --faction: #202326; --on-faction: #ffffff"><span class="faction-tag">CSU</span></button>
-          <button type="button" tabindex="-1" class="motion-cell" data-faction="csu" data-year="2011" title="CSU 2011: 2 Einträge" style="--row: 0; --year: 0; --faction: #202326; --on-faction: #ffffff"><span class="motion-marker is-budget">€</span><span class="motion-marker"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"></svg></span></button>
-          <button type="button" tabindex="-1" class="motion-cell" data-faction="csu" data-year="2012" title="CSU 2012: 2 Einträge" style="--row: 0; --year: 1; --faction: #202326; --on-faction: #ffffff"><span class="motion-marker is-budget">€</span><span class="motion-marker is-budget">€</span></button>
-          <button type="button" tabindex="-1" class="motion-cell" data-faction="csu" data-year="2013" title="CSU 2013: 2 Einträge" style="--row: 0; --year: 2; --faction: #202326; --on-faction: #ffffff"><span class="motion-marker is-budget">€</span><span class="motion-marker"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"></svg></span></button>
-          <button type="button" tabindex="-1" class="motion-cell" data-faction="csu" data-year="2014" title="CSU 2014: 3 Einträge" style="--row: 0; --year: 3; --faction: #202326; --on-faction: #ffffff"><span class="motion-marker is-budget">€</span><span class="motion-marker"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"></svg></span><span class="motion-marker"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"></svg></span></button>
-          <button type="button" tabindex="-1" class="motion-cell" data-faction="csu" data-year="2015" title="CSU 2015: 1 Eintrag" style="--row: 0; --year: 4; --faction: #202326; --on-faction: #ffffff"><span class="motion-marker is-budget">€</span></button>
-          <button type="button" tabindex="-1" class="motion-cell" data-faction="csu" data-year="2016" title="CSU 2016: 2 Einträge" style="--row: 0; --year: 5; --faction: #202326; --on-faction: #ffffff"><span class="motion-marker is-budget">€</span><span class="motion-marker"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"></svg></span></button>
-          <button type="button" tabindex="-1" class="motion-cell" data-faction="csu" data-year="2017" title="CSU 2017: 2 Einträge" style="--row: 0; --year: 6; --faction: #202326; --on-faction: #ffffff"><span class="motion-marker is-budget">€</span><span class="motion-marker"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M13 8H3.5M7 4 3 8l4 4"/></svg></span></button>
-          <button type="button" tabindex="-1" class="motion-cell" data-faction="csu" data-year="2018" title="CSU 2018: 1 Eintrag" style="--row: 0; --year: 7; --faction: #202326; --on-faction: #ffffff"><span class="motion-marker is-budget">€</span></button>
-          <button type="button" tabindex="-1" class="motion-cell" data-faction="csu" data-year="2019" title="CSU 2019: 1 Eintrag" style="--row: 0; --year: 8; --faction: #202326; --on-faction: #ffffff"><span class="motion-marker is-budget">€</span></button>
-          <button type="button" tabindex="-1" class="motion-cell" data-faction="csu" data-year="2020" title="CSU 2020: 3 Einträge" style="--row: 0; --year: 9; --faction: #202326; --on-faction: #ffffff"><span class="motion-marker is-budget">€</span><span class="motion-marker"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 6c1.7-2 3.3-2 5 0s3.3 2 5 0M3 11c1.7-2 3.3-2 5 0s3.3 2 5 0"/></svg></span><span class="motion-marker"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 6c1.7-2 3.3-2 5 0s3.3 2 5 0M3 11c1.7-2 3.3-2 5 0s3.3 2 5 0"/></svg></span></button>
-          <button type="button" tabindex="-1" class="motion-cell" data-faction="csu" data-year="2021" title="CSU 2021: 1 Eintrag" style="--row: 0; --year: 10; --faction: #202326; --on-faction: #ffffff"><span class="motion-marker"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"></svg></span></button>
-          <button type="button" tabindex="-1" class="motion-cell" data-faction="csu" data-year="2022" title="CSU 2022: 3 Einträge" style="--row: 0; --year: 11; --faction: #202326; --on-faction: #ffffff"><span class="motion-marker is-budget">€</span><span class="motion-marker is-budget">€</span><span class="motion-marker"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"></svg></span></button>
-          <button type="button" tabindex="-1" class="motion-cell" data-faction="csu" data-year="2023" title="CSU 2023: 1 Eintrag" style="--row: 0; --year: 12; --faction: #202326; --on-faction: #ffffff"><span class="motion-marker is-budget">€</span></button>
-          <button type="button" tabindex="-1" class="motion-cell" data-faction="csu" data-year="2024" title="CSU 2024: 1 Eintrag" style="--row: 0; --year: 13; --faction: #202326; --on-faction: #ffffff"><span class="motion-marker is-budget">€</span></button>
-          <button type="button" tabindex="-1" class="motion-cell" data-faction="csu" data-year="2025" title="CSU 2025: 2 Einträge" style="--row: 0; --year: 14; --faction: #202326; --on-faction: #ffffff"><span class="motion-marker is-budget">€</span><span class="motion-marker"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="3.5"/><path d="m9.7 9.7 3.3 3.3"/></svg></span></button>
-          <button type="button" tabindex="-1" class="motion-cell" data-faction="csu" data-year="2026" title="CSU 2026: 2 Einträge" style="--row: 0; --year: 15; --faction: #202326; --on-faction: #ffffff"><span class="motion-marker"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 6c1.7-2 3.3-2 5 0s3.3 2 5 0M3 11c1.7-2 3.3-2 5 0s3.3 2 5 0"/></svg></span><span class="motion-marker"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 6c1.7-2 3.3-2 5 0s3.3 2 5 0M3 11c1.7-2 3.3-2 5 0s3.3 2 5 0"/></svg></span></button>
+          <button type="button" tabindex="-1" class="motion-cell" data-faction="csu" data-year="2011" title="CSU 2011: 2 Einträge" style="--row: 0; --year: 0"><span class="motion-marker is-open is-budget">€</span><span class="motion-marker is-open"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M5.7 6.1a2.3 2.3 0 1 1 3.4 2C8.3 8.5 8 8.9 8 9.6M8 12.3v.01"/></svg></span></button>
+          <button type="button" tabindex="-1" class="motion-cell" data-faction="csu" data-year="2012" title="CSU 2012: 2 Einträge" style="--row: 0; --year: 1"><span class="motion-marker is-open is-budget">€</span><span class="motion-marker is-open is-budget">€</span></button>
+          <button type="button" tabindex="-1" class="motion-cell" data-faction="csu" data-year="2013" title="CSU 2013: 2 Einträge" style="--row: 0; --year: 2"><span class="motion-marker is-open is-budget">€</span><span class="motion-marker is-open"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M5.7 6.1a2.3 2.3 0 1 1 3.4 2C8.3 8.5 8 8.9 8 9.6M8 12.3v.01"/></svg></span></button>
+          <button type="button" tabindex="-1" class="motion-cell" data-faction="csu" data-year="2014" title="CSU 2014: 3 Einträge" style="--row: 0; --year: 3"><span class="motion-marker is-open is-budget">€</span><span class="motion-marker is-open"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M5.7 6.1a2.3 2.3 0 1 1 3.4 2C8.3 8.5 8 8.9 8 9.6M8 12.3v.01"/></svg></span><span class="motion-marker is-open"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M5.7 6.1a2.3 2.3 0 1 1 3.4 2C8.3 8.5 8 8.9 8 9.6M8 12.3v.01"/></svg></span></button>
+          <button type="button" tabindex="-1" class="motion-cell" data-faction="csu" data-year="2015" title="CSU 2015: 1 Eintrag" style="--row: 0; --year: 4"><span class="motion-marker is-open is-budget">€</span></button>
+          <button type="button" tabindex="-1" class="motion-cell" data-faction="csu" data-year="2016" title="CSU 2016: 2 Einträge" style="--row: 0; --year: 5"><span class="motion-marker is-open is-budget">€</span><span class="motion-marker is-open"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M5.7 6.1a2.3 2.3 0 1 1 3.4 2C8.3 8.5 8 8.9 8 9.6M8 12.3v.01"/></svg></span></button>
+          <button type="button" tabindex="-1" class="motion-cell" data-faction="csu" data-year="2017" title="CSU 2017: 2 Einträge" style="--row: 0; --year: 6"><span class="motion-marker is-open is-budget">€</span><span class="motion-marker"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M13 8H3.5M7 4 3 8l4 4"/></svg></span></button>
+          <button type="button" tabindex="-1" class="motion-cell" data-faction="csu" data-year="2018" title="CSU 2018: 1 Eintrag" style="--row: 0; --year: 7"><span class="motion-marker is-open is-budget">€</span></button>
+          <button type="button" tabindex="-1" class="motion-cell" data-faction="csu" data-year="2019" title="CSU 2019: 1 Eintrag" style="--row: 0; --year: 8"><span class="motion-marker is-open is-budget">€</span></button>
+          <button type="button" tabindex="-1" class="motion-cell" data-faction="csu" data-year="2020" title="CSU 2020: 3 Einträge" style="--row: 0; --year: 9"><span class="motion-marker is-open is-budget">€</span><span class="motion-marker"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 6c1.7-2 3.3-2 5 0s3.3 2 5 0M3 11c1.7-2 3.3-2 5 0s3.3 2 5 0"/></svg></span><span class="motion-marker"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 6c1.7-2 3.3-2 5 0s3.3 2 5 0M3 11c1.7-2 3.3-2 5 0s3.3 2 5 0"/></svg></span></button>
+          <button type="button" tabindex="-1" class="motion-cell" data-faction="csu" data-year="2021" title="CSU 2021: 1 Eintrag" style="--row: 0; --year: 10"><span class="motion-marker is-open"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M5.7 6.1a2.3 2.3 0 1 1 3.4 2C8.3 8.5 8 8.9 8 9.6M8 12.3v.01"/></svg></span></button>
+          <button type="button" tabindex="-1" class="motion-cell" data-faction="csu" data-year="2022" title="CSU 2022: 3 Einträge" style="--row: 0; --year: 11"><span class="motion-marker is-open is-budget">€</span><span class="motion-marker is-open is-budget">€</span><span class="motion-marker is-open"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M5.7 6.1a2.3 2.3 0 1 1 3.4 2C8.3 8.5 8 8.9 8 9.6M8 12.3v.01"/></svg></span></button>
+          <button type="button" tabindex="-1" class="motion-cell" data-faction="csu" data-year="2023" title="CSU 2023: 1 Eintrag" style="--row: 0; --year: 12"><span class="motion-marker is-open is-budget">€</span></button>
+          <button type="button" tabindex="-1" class="motion-cell" data-faction="csu" data-year="2024" title="CSU 2024: 1 Eintrag" style="--row: 0; --year: 13"><span class="motion-marker is-open is-budget">€</span></button>
+          <button type="button" tabindex="-1" class="motion-cell" data-faction="csu" data-year="2025" title="CSU 2025: 2 Einträge" style="--row: 0; --year: 14"><span class="motion-marker is-open is-budget">€</span><span class="motion-marker"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="3.5"/><path d="m9.7 9.7 3.3 3.3"/></svg></span></button>
+          <button type="button" tabindex="-1" class="motion-cell" data-faction="csu" data-year="2026" title="CSU 2026: 2 Einträge" style="--row: 0; --year: 15"><span class="motion-marker"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 6c1.7-2 3.3-2 5 0s3.3 2 5 0M3 11c1.7-2 3.3-2 5 0s3.3 2 5 0"/></svg></span><span class="motion-marker"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 6c1.7-2 3.3-2 5 0s3.3 2 5 0M3 11c1.7-2 3.3-2 5 0s3.3 2 5 0"/></svg></span></button>
           <button type="button" tabindex="-1" class="motion-faction" data-faction="spd" style="--row: 1; --faction: #e3000f; --on-faction: #ffffff"><span class="faction-tag">SPD</span></button>
-          <button type="button" tabindex="-1" class="motion-cell" data-faction="spd" data-year="2011" title="SPD 2011: 2 Einträge" style="--row: 1; --year: 0; --faction: #e3000f; --on-faction: #ffffff"><span class="motion-marker"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"></svg></span><span class="motion-marker"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"></svg></span></button>
-          <button type="button" tabindex="-1" class="motion-cell" data-faction="spd" data-year="2012" title="SPD 2012: 1 Eintrag" style="--row: 1; --year: 1; --faction: #e3000f; --on-faction: #ffffff"><span class="motion-marker"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"></svg></span></button>
-          <span class="motion-cell" style="--row: 1; --year: 2; --faction: #e3000f; --on-faction: #ffffff"></span>
-          <button type="button" tabindex="-1" class="motion-cell" data-faction="spd" data-year="2014" title="SPD 2014: 2 Einträge" style="--row: 1; --year: 3; --faction: #e3000f; --on-faction: #ffffff"><span class="motion-marker"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"></svg></span><span class="motion-marker"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"></svg></span></button>
-          <span class="motion-cell" style="--row: 1; --year: 4; --faction: #e3000f; --on-faction: #ffffff"></span>
-          <span class="motion-cell" style="--row: 1; --year: 5; --faction: #e3000f; --on-faction: #ffffff"></span>
-          <span class="motion-cell" style="--row: 1; --year: 6; --faction: #e3000f; --on-faction: #ffffff"></span>
-          <button type="button" tabindex="-1" class="motion-cell" data-faction="spd" data-year="2018" title="SPD 2018: 1 Eintrag" style="--row: 1; --year: 7; --faction: #e3000f; --on-faction: #ffffff"><span class="motion-marker is-budget">€</span></button>
-          <span class="motion-cell" style="--row: 1; --year: 8; --faction: #e3000f; --on-faction: #ffffff"></span>
-          <button type="button" tabindex="-1" class="motion-cell" data-faction="spd" data-year="2020" title="SPD 2020: 2 Einträge" style="--row: 1; --year: 9; --faction: #e3000f; --on-faction: #ffffff"><span class="motion-marker is-budget">€</span><span class="motion-marker"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M5.5 3.5v9M10.5 3.5v9"/></svg></span></button>
-          <button type="button" tabindex="-1" class="motion-cell" data-faction="spd" data-year="2021" title="SPD 2021: 2 Einträge" style="--row: 1; --year: 10; --faction: #e3000f; --on-faction: #ffffff"><span class="motion-marker is-budget">€</span><span class="motion-marker"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="3.5"/><path d="m9.7 9.7 3.3 3.3"/></svg></span></button>
-          <button type="button" tabindex="-1" class="motion-cell" data-faction="spd" data-year="2022" title="SPD 2022: 1 Eintrag" style="--row: 1; --year: 11; --faction: #e3000f; --on-faction: #ffffff"><span class="motion-marker"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M5.5 3.5v9M10.5 3.5v9"/></svg></span></button>
-          <span class="motion-cell" style="--row: 1; --year: 12; --faction: #e3000f; --on-faction: #ffffff"></span>
-          <span class="motion-cell" style="--row: 1; --year: 13; --faction: #e3000f; --on-faction: #ffffff"></span>
-          <span class="motion-cell" style="--row: 1; --year: 14; --faction: #e3000f; --on-faction: #ffffff"></span>
-          <span class="motion-cell" style="--row: 1; --year: 15; --faction: #e3000f; --on-faction: #ffffff"></span>
+          <button type="button" tabindex="-1" class="motion-cell" data-faction="spd" data-year="2011" title="SPD 2011: 2 Einträge" style="--row: 1; --year: 0"><span class="motion-marker is-open"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M5.7 6.1a2.3 2.3 0 1 1 3.4 2C8.3 8.5 8 8.9 8 9.6M8 12.3v.01"/></svg></span><span class="motion-marker is-open"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M5.7 6.1a2.3 2.3 0 1 1 3.4 2C8.3 8.5 8 8.9 8 9.6M8 12.3v.01"/></svg></span></button>
+          <button type="button" tabindex="-1" class="motion-cell" data-faction="spd" data-year="2012" title="SPD 2012: 1 Eintrag" style="--row: 1; --year: 1"><span class="motion-marker is-open"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 7.5V12M8 4.3v.01"/></svg></span></button>
+          <span class="motion-cell" style="--row: 1; --year: 2"></span>
+          <button type="button" tabindex="-1" class="motion-cell" data-faction="spd" data-year="2014" title="SPD 2014: 2 Einträge" style="--row: 1; --year: 3"><span class="motion-marker is-open"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M5.7 6.1a2.3 2.3 0 1 1 3.4 2C8.3 8.5 8 8.9 8 9.6M8 12.3v.01"/></svg></span><span class="motion-marker is-open"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M5.7 6.1a2.3 2.3 0 1 1 3.4 2C8.3 8.5 8 8.9 8 9.6M8 12.3v.01"/></svg></span></button>
+          <span class="motion-cell" style="--row: 1; --year: 4"></span>
+          <span class="motion-cell" style="--row: 1; --year: 5"></span>
+          <span class="motion-cell" style="--row: 1; --year: 6"></span>
+          <button type="button" tabindex="-1" class="motion-cell" data-faction="spd" data-year="2018" title="SPD 2018: 1 Eintrag" style="--row: 1; --year: 7"><span class="motion-marker is-open is-budget">€</span></button>
+          <span class="motion-cell" style="--row: 1; --year: 8"></span>
+          <button type="button" tabindex="-1" class="motion-cell" data-faction="spd" data-year="2020" title="SPD 2020: 2 Einträge" style="--row: 1; --year: 9"><span class="motion-marker is-open is-budget">€</span><span class="motion-marker"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M5.5 3.5v9M10.5 3.5v9"/></svg></span></button>
+          <button type="button" tabindex="-1" class="motion-cell" data-faction="spd" data-year="2021" title="SPD 2021: 2 Einträge" style="--row: 1; --year: 10"><span class="motion-marker is-open is-budget">€</span><span class="motion-marker"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="3.5"/><path d="m9.7 9.7 3.3 3.3"/></svg></span></button>
+          <button type="button" tabindex="-1" class="motion-cell" data-faction="spd" data-year="2022" title="SPD 2022: 1 Eintrag" style="--row: 1; --year: 11"><span class="motion-marker"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M5.5 3.5v9M10.5 3.5v9"/></svg></span></button>
+          <span class="motion-cell" style="--row: 1; --year: 12"></span>
+          <span class="motion-cell" style="--row: 1; --year: 13"></span>
+          <span class="motion-cell" style="--row: 1; --year: 14"></span>
+          <span class="motion-cell" style="--row: 1; --year: 15"></span>
           <button type="button" tabindex="-1" class="motion-faction" data-faction="frv" style="--row: 2; --faction: #b78b2e; --on-faction: #1c1608"><span class="faction-tag">FRV</span></button>
-          <button type="button" tabindex="-1" class="motion-cell" data-faction="frv" data-year="2011" title="FRV 2011: 1 Eintrag" style="--row: 2; --year: 0; --faction: #b78b2e; --on-faction: #1c1608"><span class="motion-marker"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"></svg></span></button>
-          <button type="button" tabindex="-1" class="motion-cell" data-faction="frv" data-year="2012" title="FRV 2012: 2 Einträge" style="--row: 2; --year: 1; --faction: #b78b2e; --on-faction: #1c1608"><span class="motion-marker is-budget">€</span><span class="motion-marker"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"></svg></span></button>
-          <button type="button" tabindex="-1" class="motion-cell" data-faction="frv" data-year="2013" title="FRV 2013: 1 Eintrag" style="--row: 2; --year: 2; --faction: #b78b2e; --on-faction: #1c1608"><span class="motion-marker"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"></svg></span></button>
-          <button type="button" tabindex="-1" class="motion-cell" data-faction="frv" data-year="2014" title="FRV 2014: 2 Einträge" style="--row: 2; --year: 3; --faction: #b78b2e; --on-faction: #1c1608"><span class="motion-marker is-budget">€</span><span class="motion-marker"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"></svg></span></button>
-          <span class="motion-cell" style="--row: 2; --year: 4; --faction: #b78b2e; --on-faction: #1c1608"></span>
-          <button type="button" tabindex="-1" class="motion-cell" data-faction="frv" data-year="2016" title="FRV 2016: 1 Eintrag" style="--row: 2; --year: 5; --faction: #b78b2e; --on-faction: #1c1608"><span class="motion-marker"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"></svg></span></button>
-          <span class="motion-cell" style="--row: 2; --year: 6; --faction: #b78b2e; --on-faction: #1c1608"></span>
-          <button type="button" tabindex="-1" class="motion-cell" data-faction="frv" data-year="2018" title="FRV 2018: 2 Einträge" style="--row: 2; --year: 7; --faction: #b78b2e; --on-faction: #1c1608"><span class="motion-marker"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M13 8H3.5M7 4 3 8l4 4"/></svg></span><span class="motion-marker"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M5.5 3.5v9M10.5 3.5v9"/></svg></span></button>
-          <button type="button" tabindex="-1" class="motion-cell" data-faction="frv" data-year="2019" title="FRV 2019: 2 Einträge" style="--row: 2; --year: 8; --faction: #b78b2e; --on-faction: #1c1608"><span class="motion-marker is-budget">€</span><span class="motion-marker"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="m4 4 8 8M12 4l-8 8"/></svg></span></button>
-          <span class="motion-cell" style="--row: 2; --year: 9; --faction: #b78b2e; --on-faction: #1c1608"></span>
-          <span class="motion-cell" style="--row: 2; --year: 10; --faction: #b78b2e; --on-faction: #1c1608"></span>
-          <button type="button" tabindex="-1" class="motion-cell" data-faction="frv" data-year="2022" title="FRV 2022: 1 Eintrag" style="--row: 2; --year: 11; --faction: #b78b2e; --on-faction: #1c1608"><span class="motion-marker"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"></svg></span></button>
-          <span class="motion-cell" style="--row: 2; --year: 12; --faction: #b78b2e; --on-faction: #1c1608"></span>
-          <button type="button" tabindex="-1" class="motion-cell" data-faction="frv" data-year="2024" title="FRV 2024: 1 Eintrag" style="--row: 2; --year: 13; --faction: #b78b2e; --on-faction: #1c1608"><span class="motion-marker is-budget">€</span></button>
-          <button type="button" tabindex="-1" class="motion-cell" data-faction="frv" data-year="2025" title="FRV 2025: 2 Einträge" style="--row: 2; --year: 14; --faction: #b78b2e; --on-faction: #1c1608"><span class="motion-marker"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"></svg></span><span class="motion-marker is-budget">€</span></button>
-          <span class="motion-cell" style="--row: 2; --year: 15; --faction: #b78b2e; --on-faction: #1c1608"></span>
+          <button type="button" tabindex="-1" class="motion-cell" data-faction="frv" data-year="2011" title="FRV 2011: 1 Eintrag" style="--row: 2; --year: 0"><span class="motion-marker is-open"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M5.7 6.1a2.3 2.3 0 1 1 3.4 2C8.3 8.5 8 8.9 8 9.6M8 12.3v.01"/></svg></span></button>
+          <button type="button" tabindex="-1" class="motion-cell" data-faction="frv" data-year="2012" title="FRV 2012: 2 Einträge" style="--row: 2; --year: 1"><span class="motion-marker is-open is-budget">€</span><span class="motion-marker is-open"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M5.7 6.1a2.3 2.3 0 1 1 3.4 2C8.3 8.5 8 8.9 8 9.6M8 12.3v.01"/></svg></span></button>
+          <button type="button" tabindex="-1" class="motion-cell" data-faction="frv" data-year="2013" title="FRV 2013: 1 Eintrag" style="--row: 2; --year: 2"><span class="motion-marker is-open"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M5.7 6.1a2.3 2.3 0 1 1 3.4 2C8.3 8.5 8 8.9 8 9.6M8 12.3v.01"/></svg></span></button>
+          <button type="button" tabindex="-1" class="motion-cell" data-faction="frv" data-year="2014" title="FRV 2014: 2 Einträge" style="--row: 2; --year: 3"><span class="motion-marker is-open is-budget">€</span><span class="motion-marker is-open"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M5.7 6.1a2.3 2.3 0 1 1 3.4 2C8.3 8.5 8 8.9 8 9.6M8 12.3v.01"/></svg></span></button>
+          <span class="motion-cell" style="--row: 2; --year: 4"></span>
+          <button type="button" tabindex="-1" class="motion-cell" data-faction="frv" data-year="2016" title="FRV 2016: 1 Eintrag" style="--row: 2; --year: 5"><span class="motion-marker is-open"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M5.7 6.1a2.3 2.3 0 1 1 3.4 2C8.3 8.5 8 8.9 8 9.6M8 12.3v.01"/></svg></span></button>
+          <span class="motion-cell" style="--row: 2; --year: 6"></span>
+          <button type="button" tabindex="-1" class="motion-cell" data-faction="frv" data-year="2018" title="FRV 2018: 2 Einträge" style="--row: 2; --year: 7"><span class="motion-marker"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M13 8H3.5M7 4 3 8l4 4"/></svg></span><span class="motion-marker"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M5.5 3.5v9M10.5 3.5v9"/></svg></span></button>
+          <button type="button" tabindex="-1" class="motion-cell" data-faction="frv" data-year="2019" title="FRV 2019: 2 Einträge" style="--row: 2; --year: 8"><span class="motion-marker is-open is-budget">€</span><span class="motion-marker"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="m4 4 8 8M12 4l-8 8"/></svg></span></button>
+          <span class="motion-cell" style="--row: 2; --year: 9"></span>
+          <span class="motion-cell" style="--row: 2; --year: 10"></span>
+          <button type="button" tabindex="-1" class="motion-cell" data-faction="frv" data-year="2022" title="FRV 2022: 1 Eintrag" style="--row: 2; --year: 11"><span class="motion-marker is-open"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M5.7 6.1a2.3 2.3 0 1 1 3.4 2C8.3 8.5 8 8.9 8 9.6M8 12.3v.01"/></svg></span></button>
+          <span class="motion-cell" style="--row: 2; --year: 12"></span>
+          <button type="button" tabindex="-1" class="motion-cell" data-faction="frv" data-year="2024" title="FRV 2024: 1 Eintrag" style="--row: 2; --year: 13"><span class="motion-marker is-open is-budget">€</span></button>
+          <button type="button" tabindex="-1" class="motion-cell" data-faction="frv" data-year="2025" title="FRV 2025: 2 Einträge" style="--row: 2; --year: 14"><span class="motion-marker is-open"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 7.5V12M8 4.3v.01"/></svg></span><span class="motion-marker is-open is-budget">€</span></button>
+          <span class="motion-cell" style="--row: 2; --year: 15"></span>
           <button type="button" tabindex="-1" class="motion-faction" data-faction="gruene" style="--row: 3; --faction: #3b7f24; --on-faction: #ffffff"><span class="faction-tag">Grüne</span></button>
-          <span class="motion-cell" style="--row: 3; --year: 0; --faction: #3b7f24; --on-faction: #ffffff"></span>
-          <button type="button" tabindex="-1" class="motion-cell" data-faction="gruene" data-year="2012" title="Grüne 2012: 1 Eintrag" style="--row: 3; --year: 1; --faction: #3b7f24; --on-faction: #ffffff"><span class="motion-marker is-budget">€</span></button>
-          <button type="button" tabindex="-1" class="motion-cell" data-faction="gruene" data-year="2013" title="Grüne 2013: 1 Eintrag" style="--row: 3; --year: 2; --faction: #3b7f24; --on-faction: #ffffff"><span class="motion-marker is-budget">€</span></button>
-          <span class="motion-cell" style="--row: 3; --year: 3; --faction: #3b7f24; --on-faction: #ffffff"></span>
-          <button type="button" tabindex="-1" class="motion-cell" data-faction="gruene" data-year="2015" title="Grüne 2015: 3 Einträge" style="--row: 3; --year: 4; --faction: #3b7f24; --on-faction: #ffffff"><span class="motion-marker is-budget">€</span><span class="motion-marker"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"></svg></span><span class="motion-marker"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"></svg></span></button>
-          <button type="button" tabindex="-1" class="motion-cell" data-faction="gruene" data-year="2016" title="Grüne 2016: 2 Einträge" style="--row: 3; --year: 5; --faction: #3b7f24; --on-faction: #ffffff"><span class="motion-marker is-budget">€</span><span class="motion-marker"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"></svg></span></button>
-          <button type="button" tabindex="-1" class="motion-cell" data-faction="gruene" data-year="2017" title="Grüne 2017: 1 Eintrag" style="--row: 3; --year: 6; --faction: #3b7f24; --on-faction: #ffffff"><span class="motion-marker is-budget">€</span></button>
-          <button type="button" tabindex="-1" class="motion-cell" data-faction="gruene" data-year="2018" title="Grüne 2018: 1 Eintrag" style="--row: 3; --year: 7; --faction: #3b7f24; --on-faction: #ffffff"><span class="motion-marker is-budget">€</span></button>
-          <span class="motion-cell" style="--row: 3; --year: 8; --faction: #3b7f24; --on-faction: #ffffff"></span>
-          <span class="motion-cell" style="--row: 3; --year: 9; --faction: #3b7f24; --on-faction: #ffffff"></span>
-          <button type="button" tabindex="-1" class="motion-cell" data-faction="gruene" data-year="2021" title="Grüne 2021: 1 Eintrag" style="--row: 3; --year: 10; --faction: #3b7f24; --on-faction: #ffffff"><span class="motion-marker"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="m3.5 8.5 3 3 6-7"/></svg></span></button>
-          <button type="button" tabindex="-1" class="motion-cell" data-faction="gruene" data-year="2022" title="Grüne 2022: 1 Eintrag" style="--row: 3; --year: 11; --faction: #3b7f24; --on-faction: #ffffff"><span class="motion-marker"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 6c1.7-2 3.3-2 5 0s3.3 2 5 0M3 11c1.7-2 3.3-2 5 0s3.3 2 5 0"/></svg></span></button>
-          <button type="button" tabindex="-1" class="motion-cell" data-faction="gruene" data-year="2023" title="Grüne 2023: 1 Eintrag" style="--row: 3; --year: 12; --faction: #3b7f24; --on-faction: #ffffff"><span class="motion-marker"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8h9"/></svg></span></button>
-          <span class="motion-cell" style="--row: 3; --year: 13; --faction: #3b7f24; --on-faction: #ffffff"></span>
-          <span class="motion-cell" style="--row: 3; --year: 14; --faction: #3b7f24; --on-faction: #ffffff"></span>
-          <button type="button" tabindex="-1" class="motion-cell" data-faction="gruene" data-year="2026" title="Grüne 2026: 1 Eintrag" style="--row: 3; --year: 15; --faction: #3b7f24; --on-faction: #ffffff"><span class="motion-marker"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"></svg></span></button>
+          <span class="motion-cell" style="--row: 3; --year: 0"></span>
+          <button type="button" tabindex="-1" class="motion-cell" data-faction="gruene" data-year="2012" title="Grüne 2012: 1 Eintrag" style="--row: 3; --year: 1"><span class="motion-marker is-open is-budget">€</span></button>
+          <button type="button" tabindex="-1" class="motion-cell" data-faction="gruene" data-year="2013" title="Grüne 2013: 1 Eintrag" style="--row: 3; --year: 2"><span class="motion-marker is-open is-budget">€</span></button>
+          <span class="motion-cell" style="--row: 3; --year: 3"></span>
+          <button type="button" tabindex="-1" class="motion-cell" data-faction="gruene" data-year="2015" title="Grüne 2015: 3 Einträge" style="--row: 3; --year: 4"><span class="motion-marker is-open is-budget">€</span><span class="motion-marker is-open"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M5.7 6.1a2.3 2.3 0 1 1 3.4 2C8.3 8.5 8 8.9 8 9.6M8 12.3v.01"/></svg></span><span class="motion-marker is-open"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M5.7 6.1a2.3 2.3 0 1 1 3.4 2C8.3 8.5 8 8.9 8 9.6M8 12.3v.01"/></svg></span></button>
+          <button type="button" tabindex="-1" class="motion-cell" data-faction="gruene" data-year="2016" title="Grüne 2016: 2 Einträge" style="--row: 3; --year: 5"><span class="motion-marker is-open is-budget">€</span><span class="motion-marker is-open"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M5.7 6.1a2.3 2.3 0 1 1 3.4 2C8.3 8.5 8 8.9 8 9.6M8 12.3v.01"/></svg></span></button>
+          <button type="button" tabindex="-1" class="motion-cell" data-faction="gruene" data-year="2017" title="Grüne 2017: 1 Eintrag" style="--row: 3; --year: 6"><span class="motion-marker is-open is-budget">€</span></button>
+          <button type="button" tabindex="-1" class="motion-cell" data-faction="gruene" data-year="2018" title="Grüne 2018: 1 Eintrag" style="--row: 3; --year: 7"><span class="motion-marker is-open is-budget">€</span></button>
+          <span class="motion-cell" style="--row: 3; --year: 8"></span>
+          <span class="motion-cell" style="--row: 3; --year: 9"></span>
+          <button type="button" tabindex="-1" class="motion-cell" data-faction="gruene" data-year="2021" title="Grüne 2021: 1 Eintrag" style="--row: 3; --year: 10"><span class="motion-marker"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="m3.5 8.5 3 3 6-7"/></svg></span></button>
+          <button type="button" tabindex="-1" class="motion-cell" data-faction="gruene" data-year="2022" title="Grüne 2022: 1 Eintrag" style="--row: 3; --year: 11"><span class="motion-marker"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 6c1.7-2 3.3-2 5 0s3.3 2 5 0M3 11c1.7-2 3.3-2 5 0s3.3 2 5 0"/></svg></span></button>
+          <button type="button" tabindex="-1" class="motion-cell" data-faction="gruene" data-year="2023" title="Grüne 2023: 1 Eintrag" style="--row: 3; --year: 12"><span class="motion-marker"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8h9"/></svg></span></button>
+          <span class="motion-cell" style="--row: 3; --year: 13"></span>
+          <span class="motion-cell" style="--row: 3; --year: 14"></span>
+          <button type="button" tabindex="-1" class="motion-cell" data-faction="gruene" data-year="2026" title="Grüne 2026: 1 Eintrag" style="--row: 3; --year: 15"><span class="motion-marker is-open"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M5.7 6.1a2.3 2.3 0 1 1 3.4 2C8.3 8.5 8 8.9 8 9.6M8 12.3v.01"/></svg></span></button>
           <button type="button" tabindex="-1" class="motion-faction" data-faction="ur" style="--row: 4; --faction: #55717f; --on-faction: #ffffff"><span class="faction-tag">UR</span></button>
-          <span class="motion-cell" style="--row: 4; --year: 0; --faction: #55717f; --on-faction: #ffffff"></span>
-          <span class="motion-cell" style="--row: 4; --year: 1; --faction: #55717f; --on-faction: #ffffff"></span>
-          <button type="button" tabindex="-1" class="motion-cell" data-faction="ur" data-year="2013" title="UR 2013: 1 Eintrag" style="--row: 4; --year: 2; --faction: #55717f; --on-faction: #ffffff"><span class="motion-marker is-budget">€</span></button>
-          <span class="motion-cell" style="--row: 4; --year: 3; --faction: #55717f; --on-faction: #ffffff"></span>
-          <button type="button" tabindex="-1" class="motion-cell" data-faction="ur" data-year="2015" title="UR 2015: 2 Einträge" style="--row: 4; --year: 4; --faction: #55717f; --on-faction: #ffffff"><span class="motion-marker is-budget">€</span><span class="motion-marker"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"></svg></span></button>
-          <span class="motion-cell" style="--row: 4; --year: 5; --faction: #55717f; --on-faction: #ffffff"></span>
-          <span class="motion-cell" style="--row: 4; --year: 6; --faction: #55717f; --on-faction: #ffffff"></span>
-          <span class="motion-cell" style="--row: 4; --year: 7; --faction: #55717f; --on-faction: #ffffff"></span>
-          <span class="motion-cell" style="--row: 4; --year: 8; --faction: #55717f; --on-faction: #ffffff"></span>
-          <span class="motion-cell" style="--row: 4; --year: 9; --faction: #55717f; --on-faction: #ffffff"></span>
-          <span class="motion-cell" style="--row: 4; --year: 10; --faction: #55717f; --on-faction: #ffffff"></span>
-          <span class="motion-cell" style="--row: 4; --year: 11; --faction: #55717f; --on-faction: #ffffff"></span>
-          <span class="motion-cell" style="--row: 4; --year: 12; --faction: #55717f; --on-faction: #ffffff"></span>
-          <button type="button" tabindex="-1" class="motion-cell" data-faction="ur" data-year="2024" title="UR 2024: 1 Eintrag" style="--row: 4; --year: 13; --faction: #55717f; --on-faction: #ffffff"><span class="motion-marker is-budget">€</span></button>
-          <span class="motion-cell" style="--row: 4; --year: 14; --faction: #55717f; --on-faction: #ffffff"></span>
-          <button type="button" tabindex="-1" class="motion-cell" data-faction="ur" data-year="2026" title="UR 2026: 1 Eintrag" style="--row: 4; --year: 15; --faction: #55717f; --on-faction: #ffffff"><span class="motion-marker"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 6c1.7-2 3.3-2 5 0s3.3 2 5 0M3 11c1.7-2 3.3-2 5 0s3.3 2 5 0"/></svg></span></button>
+          <span class="motion-cell" style="--row: 4; --year: 0"></span>
+          <span class="motion-cell" style="--row: 4; --year: 1"></span>
+          <button type="button" tabindex="-1" class="motion-cell" data-faction="ur" data-year="2013" title="UR 2013: 1 Eintrag" style="--row: 4; --year: 2"><span class="motion-marker is-open is-budget">€</span></button>
+          <span class="motion-cell" style="--row: 4; --year: 3"></span>
+          <button type="button" tabindex="-1" class="motion-cell" data-faction="ur" data-year="2015" title="UR 2015: 2 Einträge" style="--row: 4; --year: 4"><span class="motion-marker is-open is-budget">€</span><span class="motion-marker is-open"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M5.7 6.1a2.3 2.3 0 1 1 3.4 2C8.3 8.5 8 8.9 8 9.6M8 12.3v.01"/></svg></span></button>
+          <span class="motion-cell" style="--row: 4; --year: 5"></span>
+          <span class="motion-cell" style="--row: 4; --year: 6"></span>
+          <span class="motion-cell" style="--row: 4; --year: 7"></span>
+          <span class="motion-cell" style="--row: 4; --year: 8"></span>
+          <span class="motion-cell" style="--row: 4; --year: 9"></span>
+          <span class="motion-cell" style="--row: 4; --year: 10"></span>
+          <span class="motion-cell" style="--row: 4; --year: 11"></span>
+          <span class="motion-cell" style="--row: 4; --year: 12"></span>
+          <button type="button" tabindex="-1" class="motion-cell" data-faction="ur" data-year="2024" title="UR 2024: 1 Eintrag" style="--row: 4; --year: 13"><span class="motion-marker is-open is-budget">€</span></button>
+          <span class="motion-cell" style="--row: 4; --year: 14"></span>
+          <button type="button" tabindex="-1" class="motion-cell" data-faction="ur" data-year="2026" title="UR 2026: 1 Eintrag" style="--row: 4; --year: 15"><span class="motion-marker"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 6c1.7-2 3.3-2 5 0s3.3 2 5 0M3 11c1.7-2 3.3-2 5 0s3.3 2 5 0"/></svg></span></button>
+        </div>
+        <div class="motion-chart" data-term="2026" aria-hidden="true" hidden style="--years: 1; --factions: 5">
+          <button type="button" tabindex="-1" class="motion-year" data-year="2026" style="--year: 0">2026<small>ab Mai</small></button>
+          <button type="button" tabindex="-1" class="motion-faction" data-faction="csu" style="--row: 0; --faction: #202326; --on-faction: #ffffff"><span class="faction-tag">CSU</span></button>
+          <button type="button" tabindex="-1" class="motion-cell" data-faction="csu" data-year="2026" title="CSU 2026: 1 Eintrag" style="--row: 0; --year: 0"><span class="motion-marker"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 6c1.7-2 3.3-2 5 0s3.3 2 5 0M3 11c1.7-2 3.3-2 5 0s3.3 2 5 0"/></svg></span></button>
+          <button type="button" tabindex="-1" class="motion-faction" data-faction="spd" style="--row: 1; --faction: #e3000f; --on-faction: #ffffff"><span class="faction-tag">SPD</span></button>
+          <span class="motion-cell" style="--row: 1; --year: 0"></span>
+          <button type="button" tabindex="-1" class="motion-faction" data-faction="frv" style="--row: 2; --faction: #b78b2e; --on-faction: #1c1608"><span class="faction-tag">FRV</span></button>
+          <span class="motion-cell" style="--row: 2; --year: 0"></span>
+          <button type="button" tabindex="-1" class="motion-faction" data-faction="gruene" style="--row: 3; --faction: #3b7f24; --on-faction: #ffffff"><span class="faction-tag">Grüne</span></button>
+          <button type="button" tabindex="-1" class="motion-cell" data-faction="gruene" data-year="2026" title="Grüne 2026: 1 Eintrag" style="--row: 3; --year: 0"><span class="motion-marker is-open"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M5.7 6.1a2.3 2.3 0 1 1 3.4 2C8.3 8.5 8 8.9 8 9.6M8 12.3v.01"/></svg></span></button>
+          <button type="button" tabindex="-1" class="motion-faction" data-faction="ur" style="--row: 4; --faction: #55717f; --on-faction: #ffffff"><span class="faction-tag">UR</span></button>
+          <span class="motion-cell" style="--row: 4; --year: 0"></span>
+        </div>
+        <div class="motion-chart" data-term="2020" aria-hidden="true" hidden style="--years: 7; --factions: 5">
+          <button type="button" tabindex="-1" class="motion-year" data-year="2020" style="--year: 0">2020<small>ab Mai</small></button>
+          <button type="button" tabindex="-1" class="motion-year" data-year="2021" style="--year: 1">2021</button>
+          <button type="button" tabindex="-1" class="motion-year" data-year="2022" style="--year: 2">2022</button>
+          <button type="button" tabindex="-1" class="motion-year" data-year="2023" style="--year: 3">2023</button>
+          <button type="button" tabindex="-1" class="motion-year" data-year="2024" style="--year: 4">2024</button>
+          <button type="button" tabindex="-1" class="motion-year" data-year="2025" style="--year: 5">2025</button>
+          <button type="button" tabindex="-1" class="motion-year" data-year="2026" style="--year: 6">2026<small>bis April</small></button>
+          <button type="button" tabindex="-1" class="motion-faction" data-faction="csu" style="--row: 0; --faction: #202326; --on-faction: #ffffff"><span class="faction-tag">CSU</span></button>
+          <button type="button" tabindex="-1" class="motion-cell" data-faction="csu" data-year="2020" title="CSU 2020: 2 Einträge" style="--row: 0; --year: 0"><span class="motion-marker"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 6c1.7-2 3.3-2 5 0s3.3 2 5 0M3 11c1.7-2 3.3-2 5 0s3.3 2 5 0"/></svg></span><span class="motion-marker"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 6c1.7-2 3.3-2 5 0s3.3 2 5 0M3 11c1.7-2 3.3-2 5 0s3.3 2 5 0"/></svg></span></button>
+          <button type="button" tabindex="-1" class="motion-cell" data-faction="csu" data-year="2021" title="CSU 2021: 1 Eintrag" style="--row: 0; --year: 1"><span class="motion-marker is-open"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M5.7 6.1a2.3 2.3 0 1 1 3.4 2C8.3 8.5 8 8.9 8 9.6M8 12.3v.01"/></svg></span></button>
+          <button type="button" tabindex="-1" class="motion-cell" data-faction="csu" data-year="2022" title="CSU 2022: 3 Einträge" style="--row: 0; --year: 2"><span class="motion-marker is-open is-budget">€</span><span class="motion-marker is-open is-budget">€</span><span class="motion-marker is-open"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M5.7 6.1a2.3 2.3 0 1 1 3.4 2C8.3 8.5 8 8.9 8 9.6M8 12.3v.01"/></svg></span></button>
+          <button type="button" tabindex="-1" class="motion-cell" data-faction="csu" data-year="2023" title="CSU 2023: 1 Eintrag" style="--row: 0; --year: 3"><span class="motion-marker is-open is-budget">€</span></button>
+          <button type="button" tabindex="-1" class="motion-cell" data-faction="csu" data-year="2024" title="CSU 2024: 1 Eintrag" style="--row: 0; --year: 4"><span class="motion-marker is-open is-budget">€</span></button>
+          <button type="button" tabindex="-1" class="motion-cell" data-faction="csu" data-year="2025" title="CSU 2025: 2 Einträge" style="--row: 0; --year: 5"><span class="motion-marker is-open is-budget">€</span><span class="motion-marker"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="3.5"/><path d="m9.7 9.7 3.3 3.3"/></svg></span></button>
+          <button type="button" tabindex="-1" class="motion-cell" data-faction="csu" data-year="2026" title="CSU 2026: 1 Eintrag" style="--row: 0; --year: 6"><span class="motion-marker"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 6c1.7-2 3.3-2 5 0s3.3 2 5 0M3 11c1.7-2 3.3-2 5 0s3.3 2 5 0"/></svg></span></button>
+          <button type="button" tabindex="-1" class="motion-faction" data-faction="spd" style="--row: 1; --faction: #e3000f; --on-faction: #ffffff"><span class="faction-tag">SPD</span></button>
+          <button type="button" tabindex="-1" class="motion-cell" data-faction="spd" data-year="2020" title="SPD 2020: 1 Eintrag" style="--row: 1; --year: 0"><span class="motion-marker"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M5.5 3.5v9M10.5 3.5v9"/></svg></span></button>
+          <button type="button" tabindex="-1" class="motion-cell" data-faction="spd" data-year="2021" title="SPD 2021: 2 Einträge" style="--row: 1; --year: 1"><span class="motion-marker is-open is-budget">€</span><span class="motion-marker"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="3.5"/><path d="m9.7 9.7 3.3 3.3"/></svg></span></button>
+          <button type="button" tabindex="-1" class="motion-cell" data-faction="spd" data-year="2022" title="SPD 2022: 1 Eintrag" style="--row: 1; --year: 2"><span class="motion-marker"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M5.5 3.5v9M10.5 3.5v9"/></svg></span></button>
+          <span class="motion-cell" style="--row: 1; --year: 3"></span>
+          <span class="motion-cell" style="--row: 1; --year: 4"></span>
+          <span class="motion-cell" style="--row: 1; --year: 5"></span>
+          <span class="motion-cell" style="--row: 1; --year: 6"></span>
+          <button type="button" tabindex="-1" class="motion-faction" data-faction="frv" style="--row: 2; --faction: #b78b2e; --on-faction: #1c1608"><span class="faction-tag">FRV</span></button>
+          <span class="motion-cell" style="--row: 2; --year: 0"></span>
+          <span class="motion-cell" style="--row: 2; --year: 1"></span>
+          <button type="button" tabindex="-1" class="motion-cell" data-faction="frv" data-year="2022" title="FRV 2022: 1 Eintrag" style="--row: 2; --year: 2"><span class="motion-marker is-open"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M5.7 6.1a2.3 2.3 0 1 1 3.4 2C8.3 8.5 8 8.9 8 9.6M8 12.3v.01"/></svg></span></button>
+          <span class="motion-cell" style="--row: 2; --year: 3"></span>
+          <button type="button" tabindex="-1" class="motion-cell" data-faction="frv" data-year="2024" title="FRV 2024: 1 Eintrag" style="--row: 2; --year: 4"><span class="motion-marker is-open is-budget">€</span></button>
+          <button type="button" tabindex="-1" class="motion-cell" data-faction="frv" data-year="2025" title="FRV 2025: 2 Einträge" style="--row: 2; --year: 5"><span class="motion-marker is-open"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 7.5V12M8 4.3v.01"/></svg></span><span class="motion-marker is-open is-budget">€</span></button>
+          <span class="motion-cell" style="--row: 2; --year: 6"></span>
+          <button type="button" tabindex="-1" class="motion-faction" data-faction="gruene" style="--row: 3; --faction: #3b7f24; --on-faction: #ffffff"><span class="faction-tag">Grüne</span></button>
+          <span class="motion-cell" style="--row: 3; --year: 0"></span>
+          <button type="button" tabindex="-1" class="motion-cell" data-faction="gruene" data-year="2021" title="Grüne 2021: 1 Eintrag" style="--row: 3; --year: 1"><span class="motion-marker"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="m3.5 8.5 3 3 6-7"/></svg></span></button>
+          <button type="button" tabindex="-1" class="motion-cell" data-faction="gruene" data-year="2022" title="Grüne 2022: 1 Eintrag" style="--row: 3; --year: 2"><span class="motion-marker"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 6c1.7-2 3.3-2 5 0s3.3 2 5 0M3 11c1.7-2 3.3-2 5 0s3.3 2 5 0"/></svg></span></button>
+          <button type="button" tabindex="-1" class="motion-cell" data-faction="gruene" data-year="2023" title="Grüne 2023: 1 Eintrag" style="--row: 3; --year: 3"><span class="motion-marker"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8h9"/></svg></span></button>
+          <span class="motion-cell" style="--row: 3; --year: 4"></span>
+          <span class="motion-cell" style="--row: 3; --year: 5"></span>
+          <span class="motion-cell" style="--row: 3; --year: 6"></span>
+          <button type="button" tabindex="-1" class="motion-faction" data-faction="ur" style="--row: 4; --faction: #55717f; --on-faction: #ffffff"><span class="faction-tag">UR</span></button>
+          <span class="motion-cell" style="--row: 4; --year: 0"></span>
+          <span class="motion-cell" style="--row: 4; --year: 1"></span>
+          <span class="motion-cell" style="--row: 4; --year: 2"></span>
+          <span class="motion-cell" style="--row: 4; --year: 3"></span>
+          <button type="button" tabindex="-1" class="motion-cell" data-faction="ur" data-year="2024" title="UR 2024: 1 Eintrag" style="--row: 4; --year: 4"><span class="motion-marker is-open is-budget">€</span></button>
+          <span class="motion-cell" style="--row: 4; --year: 5"></span>
+          <button type="button" tabindex="-1" class="motion-cell" data-faction="ur" data-year="2026" title="UR 2026: 1 Eintrag" style="--row: 4; --year: 6"><span class="motion-marker"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 6c1.7-2 3.3-2 5 0s3.3 2 5 0M3 11c1.7-2 3.3-2 5 0s3.3 2 5 0"/></svg></span></button>
+        </div>
+        <div class="motion-chart" data-term="2014" aria-hidden="true" hidden style="--years: 7; --factions: 5">
+          <button type="button" tabindex="-1" class="motion-year" data-year="2014" style="--year: 0">2014<small>ab Mai</small></button>
+          <button type="button" tabindex="-1" class="motion-year" data-year="2015" style="--year: 1">2015</button>
+          <button type="button" tabindex="-1" class="motion-year" data-year="2016" style="--year: 2">2016</button>
+          <button type="button" tabindex="-1" class="motion-year" data-year="2017" style="--year: 3">2017</button>
+          <button type="button" tabindex="-1" class="motion-year" data-year="2018" style="--year: 4">2018</button>
+          <button type="button" tabindex="-1" class="motion-year" data-year="2019" style="--year: 5">2019</button>
+          <button type="button" tabindex="-1" class="motion-year" data-year="2020" style="--year: 6">2020<small>bis April</small></button>
+          <button type="button" tabindex="-1" class="motion-faction" data-faction="csu" style="--row: 0; --faction: #202326; --on-faction: #ffffff"><span class="faction-tag">CSU</span></button>
+          <button type="button" tabindex="-1" class="motion-cell" data-faction="csu" data-year="2014" title="CSU 2014: 2 Einträge" style="--row: 0; --year: 0"><span class="motion-marker is-open"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M5.7 6.1a2.3 2.3 0 1 1 3.4 2C8.3 8.5 8 8.9 8 9.6M8 12.3v.01"/></svg></span><span class="motion-marker is-open"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M5.7 6.1a2.3 2.3 0 1 1 3.4 2C8.3 8.5 8 8.9 8 9.6M8 12.3v.01"/></svg></span></button>
+          <button type="button" tabindex="-1" class="motion-cell" data-faction="csu" data-year="2015" title="CSU 2015: 1 Eintrag" style="--row: 0; --year: 1"><span class="motion-marker is-open is-budget">€</span></button>
+          <button type="button" tabindex="-1" class="motion-cell" data-faction="csu" data-year="2016" title="CSU 2016: 2 Einträge" style="--row: 0; --year: 2"><span class="motion-marker is-open is-budget">€</span><span class="motion-marker is-open"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M5.7 6.1a2.3 2.3 0 1 1 3.4 2C8.3 8.5 8 8.9 8 9.6M8 12.3v.01"/></svg></span></button>
+          <button type="button" tabindex="-1" class="motion-cell" data-faction="csu" data-year="2017" title="CSU 2017: 2 Einträge" style="--row: 0; --year: 3"><span class="motion-marker is-open is-budget">€</span><span class="motion-marker"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M13 8H3.5M7 4 3 8l4 4"/></svg></span></button>
+          <button type="button" tabindex="-1" class="motion-cell" data-faction="csu" data-year="2018" title="CSU 2018: 1 Eintrag" style="--row: 0; --year: 4"><span class="motion-marker is-open is-budget">€</span></button>
+          <button type="button" tabindex="-1" class="motion-cell" data-faction="csu" data-year="2019" title="CSU 2019: 1 Eintrag" style="--row: 0; --year: 5"><span class="motion-marker is-open is-budget">€</span></button>
+          <button type="button" tabindex="-1" class="motion-cell" data-faction="csu" data-year="2020" title="CSU 2020: 1 Eintrag" style="--row: 0; --year: 6"><span class="motion-marker is-open is-budget">€</span></button>
+          <button type="button" tabindex="-1" class="motion-faction" data-faction="spd" style="--row: 1; --faction: #e3000f; --on-faction: #ffffff"><span class="faction-tag">SPD</span></button>
+          <button type="button" tabindex="-1" class="motion-cell" data-faction="spd" data-year="2014" title="SPD 2014: 2 Einträge" style="--row: 1; --year: 0"><span class="motion-marker is-open"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M5.7 6.1a2.3 2.3 0 1 1 3.4 2C8.3 8.5 8 8.9 8 9.6M8 12.3v.01"/></svg></span><span class="motion-marker is-open"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M5.7 6.1a2.3 2.3 0 1 1 3.4 2C8.3 8.5 8 8.9 8 9.6M8 12.3v.01"/></svg></span></button>
+          <span class="motion-cell" style="--row: 1; --year: 1"></span>
+          <span class="motion-cell" style="--row: 1; --year: 2"></span>
+          <span class="motion-cell" style="--row: 1; --year: 3"></span>
+          <button type="button" tabindex="-1" class="motion-cell" data-faction="spd" data-year="2018" title="SPD 2018: 1 Eintrag" style="--row: 1; --year: 4"><span class="motion-marker is-open is-budget">€</span></button>
+          <span class="motion-cell" style="--row: 1; --year: 5"></span>
+          <button type="button" tabindex="-1" class="motion-cell" data-faction="spd" data-year="2020" title="SPD 2020: 1 Eintrag" style="--row: 1; --year: 6"><span class="motion-marker is-open is-budget">€</span></button>
+          <button type="button" tabindex="-1" class="motion-faction" data-faction="frv" style="--row: 2; --faction: #b78b2e; --on-faction: #1c1608"><span class="faction-tag">FRV</span></button>
+          <button type="button" tabindex="-1" class="motion-cell" data-faction="frv" data-year="2014" title="FRV 2014: 1 Eintrag" style="--row: 2; --year: 0"><span class="motion-marker is-open"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M5.7 6.1a2.3 2.3 0 1 1 3.4 2C8.3 8.5 8 8.9 8 9.6M8 12.3v.01"/></svg></span></button>
+          <span class="motion-cell" style="--row: 2; --year: 1"></span>
+          <button type="button" tabindex="-1" class="motion-cell" data-faction="frv" data-year="2016" title="FRV 2016: 1 Eintrag" style="--row: 2; --year: 2"><span class="motion-marker is-open"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M5.7 6.1a2.3 2.3 0 1 1 3.4 2C8.3 8.5 8 8.9 8 9.6M8 12.3v.01"/></svg></span></button>
+          <span class="motion-cell" style="--row: 2; --year: 3"></span>
+          <button type="button" tabindex="-1" class="motion-cell" data-faction="frv" data-year="2018" title="FRV 2018: 2 Einträge" style="--row: 2; --year: 4"><span class="motion-marker"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M13 8H3.5M7 4 3 8l4 4"/></svg></span><span class="motion-marker"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M5.5 3.5v9M10.5 3.5v9"/></svg></span></button>
+          <button type="button" tabindex="-1" class="motion-cell" data-faction="frv" data-year="2019" title="FRV 2019: 2 Einträge" style="--row: 2; --year: 5"><span class="motion-marker is-open is-budget">€</span><span class="motion-marker"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="m4 4 8 8M12 4l-8 8"/></svg></span></button>
+          <span class="motion-cell" style="--row: 2; --year: 6"></span>
+          <button type="button" tabindex="-1" class="motion-faction" data-faction="gruene" style="--row: 3; --faction: #3b7f24; --on-faction: #ffffff"><span class="faction-tag">Grüne</span></button>
+          <span class="motion-cell" style="--row: 3; --year: 0"></span>
+          <button type="button" tabindex="-1" class="motion-cell" data-faction="gruene" data-year="2015" title="Grüne 2015: 3 Einträge" style="--row: 3; --year: 1"><span class="motion-marker is-open is-budget">€</span><span class="motion-marker is-open"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M5.7 6.1a2.3 2.3 0 1 1 3.4 2C8.3 8.5 8 8.9 8 9.6M8 12.3v.01"/></svg></span><span class="motion-marker is-open"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M5.7 6.1a2.3 2.3 0 1 1 3.4 2C8.3 8.5 8 8.9 8 9.6M8 12.3v.01"/></svg></span></button>
+          <button type="button" tabindex="-1" class="motion-cell" data-faction="gruene" data-year="2016" title="Grüne 2016: 2 Einträge" style="--row: 3; --year: 2"><span class="motion-marker is-open is-budget">€</span><span class="motion-marker is-open"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M5.7 6.1a2.3 2.3 0 1 1 3.4 2C8.3 8.5 8 8.9 8 9.6M8 12.3v.01"/></svg></span></button>
+          <button type="button" tabindex="-1" class="motion-cell" data-faction="gruene" data-year="2017" title="Grüne 2017: 1 Eintrag" style="--row: 3; --year: 3"><span class="motion-marker is-open is-budget">€</span></button>
+          <button type="button" tabindex="-1" class="motion-cell" data-faction="gruene" data-year="2018" title="Grüne 2018: 1 Eintrag" style="--row: 3; --year: 4"><span class="motion-marker is-open is-budget">€</span></button>
+          <span class="motion-cell" style="--row: 3; --year: 5"></span>
+          <span class="motion-cell" style="--row: 3; --year: 6"></span>
+          <button type="button" tabindex="-1" class="motion-faction" data-faction="ur" style="--row: 4; --faction: #55717f; --on-faction: #ffffff"><span class="faction-tag">UR</span></button>
+          <span class="motion-cell" style="--row: 4; --year: 0"></span>
+          <button type="button" tabindex="-1" class="motion-cell" data-faction="ur" data-year="2015" title="UR 2015: 2 Einträge" style="--row: 4; --year: 1"><span class="motion-marker is-open is-budget">€</span><span class="motion-marker is-open"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M5.7 6.1a2.3 2.3 0 1 1 3.4 2C8.3 8.5 8 8.9 8 9.6M8 12.3v.01"/></svg></span></button>
+          <span class="motion-cell" style="--row: 4; --year: 2"></span>
+          <span class="motion-cell" style="--row: 4; --year: 3"></span>
+          <span class="motion-cell" style="--row: 4; --year: 4"></span>
+          <span class="motion-cell" style="--row: 4; --year: 5"></span>
+          <span class="motion-cell" style="--row: 4; --year: 6"></span>
+        </div>
+        <div class="motion-chart" data-term="2008" aria-hidden="true" hidden style="--years: 4; --factions: 5">
+          <button type="button" tabindex="-1" class="motion-year" data-year="2011" style="--year: 0">2011</button>
+          <button type="button" tabindex="-1" class="motion-year" data-year="2012" style="--year: 1">2012</button>
+          <button type="button" tabindex="-1" class="motion-year" data-year="2013" style="--year: 2">2013</button>
+          <button type="button" tabindex="-1" class="motion-year" data-year="2014" style="--year: 3">2014<small>bis April</small></button>
+          <button type="button" tabindex="-1" class="motion-faction" data-faction="csu" style="--row: 0; --faction: #202326; --on-faction: #ffffff"><span class="faction-tag">CSU</span></button>
+          <button type="button" tabindex="-1" class="motion-cell" data-faction="csu" data-year="2011" title="CSU 2011: 2 Einträge" style="--row: 0; --year: 0"><span class="motion-marker is-open is-budget">€</span><span class="motion-marker is-open"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M5.7 6.1a2.3 2.3 0 1 1 3.4 2C8.3 8.5 8 8.9 8 9.6M8 12.3v.01"/></svg></span></button>
+          <button type="button" tabindex="-1" class="motion-cell" data-faction="csu" data-year="2012" title="CSU 2012: 2 Einträge" style="--row: 0; --year: 1"><span class="motion-marker is-open is-budget">€</span><span class="motion-marker is-open is-budget">€</span></button>
+          <button type="button" tabindex="-1" class="motion-cell" data-faction="csu" data-year="2013" title="CSU 2013: 2 Einträge" style="--row: 0; --year: 2"><span class="motion-marker is-open is-budget">€</span><span class="motion-marker is-open"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M5.7 6.1a2.3 2.3 0 1 1 3.4 2C8.3 8.5 8 8.9 8 9.6M8 12.3v.01"/></svg></span></button>
+          <button type="button" tabindex="-1" class="motion-cell" data-faction="csu" data-year="2014" title="CSU 2014: 1 Eintrag" style="--row: 0; --year: 3"><span class="motion-marker is-open is-budget">€</span></button>
+          <button type="button" tabindex="-1" class="motion-faction" data-faction="spd" style="--row: 1; --faction: #e3000f; --on-faction: #ffffff"><span class="faction-tag">SPD</span></button>
+          <button type="button" tabindex="-1" class="motion-cell" data-faction="spd" data-year="2011" title="SPD 2011: 2 Einträge" style="--row: 1; --year: 0"><span class="motion-marker is-open"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M5.7 6.1a2.3 2.3 0 1 1 3.4 2C8.3 8.5 8 8.9 8 9.6M8 12.3v.01"/></svg></span><span class="motion-marker is-open"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M5.7 6.1a2.3 2.3 0 1 1 3.4 2C8.3 8.5 8 8.9 8 9.6M8 12.3v.01"/></svg></span></button>
+          <button type="button" tabindex="-1" class="motion-cell" data-faction="spd" data-year="2012" title="SPD 2012: 1 Eintrag" style="--row: 1; --year: 1"><span class="motion-marker is-open"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 7.5V12M8 4.3v.01"/></svg></span></button>
+          <span class="motion-cell" style="--row: 1; --year: 2"></span>
+          <span class="motion-cell" style="--row: 1; --year: 3"></span>
+          <button type="button" tabindex="-1" class="motion-faction" data-faction="frv" style="--row: 2; --faction: #b78b2e; --on-faction: #1c1608"><span class="faction-tag">FRV</span></button>
+          <button type="button" tabindex="-1" class="motion-cell" data-faction="frv" data-year="2011" title="FRV 2011: 1 Eintrag" style="--row: 2; --year: 0"><span class="motion-marker is-open"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M5.7 6.1a2.3 2.3 0 1 1 3.4 2C8.3 8.5 8 8.9 8 9.6M8 12.3v.01"/></svg></span></button>
+          <button type="button" tabindex="-1" class="motion-cell" data-faction="frv" data-year="2012" title="FRV 2012: 2 Einträge" style="--row: 2; --year: 1"><span class="motion-marker is-open is-budget">€</span><span class="motion-marker is-open"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M5.7 6.1a2.3 2.3 0 1 1 3.4 2C8.3 8.5 8 8.9 8 9.6M8 12.3v.01"/></svg></span></button>
+          <button type="button" tabindex="-1" class="motion-cell" data-faction="frv" data-year="2013" title="FRV 2013: 1 Eintrag" style="--row: 2; --year: 2"><span class="motion-marker is-open"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M5.7 6.1a2.3 2.3 0 1 1 3.4 2C8.3 8.5 8 8.9 8 9.6M8 12.3v.01"/></svg></span></button>
+          <button type="button" tabindex="-1" class="motion-cell" data-faction="frv" data-year="2014" title="FRV 2014: 1 Eintrag" style="--row: 2; --year: 3"><span class="motion-marker is-open is-budget">€</span></button>
+          <button type="button" tabindex="-1" class="motion-faction" data-faction="gruene" style="--row: 3; --faction: #3b7f24; --on-faction: #ffffff"><span class="faction-tag">Grüne</span></button>
+          <span class="motion-cell" style="--row: 3; --year: 0"></span>
+          <button type="button" tabindex="-1" class="motion-cell" data-faction="gruene" data-year="2012" title="Grüne 2012: 1 Eintrag" style="--row: 3; --year: 1"><span class="motion-marker is-open is-budget">€</span></button>
+          <button type="button" tabindex="-1" class="motion-cell" data-faction="gruene" data-year="2013" title="Grüne 2013: 1 Eintrag" style="--row: 3; --year: 2"><span class="motion-marker is-open is-budget">€</span></button>
+          <span class="motion-cell" style="--row: 3; --year: 3"></span>
+          <button type="button" tabindex="-1" class="motion-faction" data-faction="ur" style="--row: 4; --faction: #55717f; --on-faction: #ffffff"><span class="faction-tag">UR</span></button>
+          <span class="motion-cell" style="--row: 4; --year: 0"></span>
+          <span class="motion-cell" style="--row: 4; --year: 1"></span>
+          <button type="button" tabindex="-1" class="motion-cell" data-faction="ur" data-year="2013" title="UR 2013: 1 Eintrag" style="--row: 4; --year: 2"><span class="motion-marker is-open is-budget">€</span></button>
+          <span class="motion-cell" style="--row: 4; --year: 3"></span>
         </div>
         <ul class="motion-legend" role="list" aria-label="Zeichen">
-          <li><span class="motion-marker"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="m3.5 8.5 3 3 6-7"/></svg></span>Beschlossen</li>
-          <li><span class="motion-marker"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 6c1.7-2 3.3-2 5 0s3.3 2 5 0M3 11c1.7-2 3.3-2 5 0s3.3 2 5 0"/></svg></span>Teilweise oder anders beschlossen</li>
-          <li><span class="motion-marker"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="3.5"/><path d="m9.7 9.7 3.3 3.3"/></svg></span>Prüfung oder Planung beauftragt</li>
-          <li><span class="motion-marker"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M5.5 3.5v9M10.5 3.5v9"/></svg></span>Vertagt oder abgesetzt</li>
-          <li><span class="motion-marker"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M13 8H3.5M7 4 3 8l4 4"/></svg></span>Zurückgezogen</li>
-          <li><span class="motion-marker"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="m4 4 8 8M12 4l-8 8"/></svg></span>Abgelehnt</li>
-          <li><span class="motion-marker"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8h9"/></svg></span>Mehr Gegen- als Ja-Stimmen</li>
-          <li><span class="motion-marker"></span>Ergebnis fehlt oder nur Mitteilung</li>
-          <li><span class="motion-marker is-budget" aria-hidden="true">€</span>Anträge zum Haushalt</li>
+          <li><span aria-hidden="true"><span class="motion-marker"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="m3.5 8.5 3 3 6-7"/></svg></span></span>Beschlossen</li>
+          <li><span aria-hidden="true"><span class="motion-marker"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 6c1.7-2 3.3-2 5 0s3.3 2 5 0M3 11c1.7-2 3.3-2 5 0s3.3 2 5 0"/></svg></span></span>Teilweise oder anders beschlossen</li>
+          <li><span aria-hidden="true"><span class="motion-marker"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="3.5"/><path d="m9.7 9.7 3.3 3.3"/></svg></span></span>Prüfung oder Planung beauftragt</li>
+          <li><span aria-hidden="true"><span class="motion-marker"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M5.5 3.5v9M10.5 3.5v9"/></svg></span></span>Vertagt oder abgesetzt</li>
+          <li><span aria-hidden="true"><span class="motion-marker"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M13 8H3.5M7 4 3 8l4 4"/></svg></span></span>Zurückgezogen</li>
+          <li><span aria-hidden="true"><span class="motion-marker"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="m4 4 8 8M12 4l-8 8"/></svg></span></span>Abgelehnt</li>
+          <li><span aria-hidden="true"><span class="motion-marker"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8h9"/></svg></span></span>Mehr Gegen- als Ja-Stimmen</li>
+          <li><span aria-hidden="true"><span class="motion-marker is-open is-budget">€</span></span>Anträge zum Haushalt</li>
+          <li><span aria-hidden="true"><span class="motion-marker is-open"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 7.5V12M8 4.3v.01"/></svg></span></span>Nur Mitteilung, kein Beschluss vorgesehen</li>
+          <li><span aria-hidden="true"><span class="motion-marker is-open"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M5.7 6.1a2.3 2.3 0 1 1 3.4 2C8.3 8.5 8 8.9 8 9.6M8 12.3v.01"/></svg></span></span>Ergebnis fehlt noch</li>
         </ul>
+        </div>
+        <div class="outcome-chart" id="motionOutcomeView" aria-hidden="true" hidden>
+          <div class="outcome-row">
+            <button type="button" tabindex="-1" class="outcome-label" data-outcome="beschlossen"><span class="motion-marker"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="m3.5 8.5 3 3 6-7"/></svg></span>Beschlossen</button>
+            <div class="outcome-tags">
+            <button type="button" tabindex="-1" class="faction-tag" data-faction="gruene" data-year="2021" data-outcome="beschlossen" data-term="2020" title="Förderung von jungen Familien bei der Beschaffung von Stoffwindeln; Antrag der Stadtratsfraktion Bündnis 90 / Die Grünen" style="--faction: #3b7f24; --on-faction: #ffffff">Grüne 2021</button>
+            </div>
+          </div>
+          <div class="outcome-row">
+            <button type="button" tabindex="-1" class="outcome-label" data-outcome="teilweise"><span class="motion-marker"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 6c1.7-2 3.3-2 5 0s3.3 2 5 0M3 11c1.7-2 3.3-2 5 0s3.3 2 5 0"/></svg></span>Teilweise oder anders beschlossen</button>
+            <div class="outcome-tags">
+            <button type="button" tabindex="-1" class="faction-tag" data-faction="csu" data-year="2026" data-outcome="teilweise" data-term="2026" title="Schrannenplatz, Rothenburg ob der Tauber - Begrünung" style="--faction: #202326; --on-faction: #ffffff">CSU 2026</button>
+            <button type="button" tabindex="-1" class="faction-tag" data-faction="csu" data-year="2026" data-outcome="teilweise" data-term="2020" title="Vorstellung Expose Sporthalle Erlbacher Straße" style="--faction: #202326; --on-faction: #ffffff">CSU 2026</button>
+            <button type="button" tabindex="-1" class="faction-tag" data-faction="ur" data-year="2026" data-outcome="teilweise" data-term="2020" title="Antrag der UR-Fraktion vom 29.12.2025 auf Prüfung der Absicherung der Fußgänger am Klingentor und der Verbesserung der Verkehrssituation zum Weihnachtsmarkt" style="--faction: #55717f; --on-faction: #ffffff">UR 2026</button>
+            <button type="button" tabindex="-1" class="faction-tag" data-faction="gruene" data-year="2022" data-outcome="teilweise" data-term="2020" title="Antrag der Fraktion Bündnis 90/Die Grünen vom 12.07.2022: Umbenennung und Änderung der Pflegschaft „Grundschule“" style="--faction: #3b7f24; --on-faction: #ffffff">Grüne 2022</button>
+            <button type="button" tabindex="-1" class="faction-tag" data-faction="csu" data-year="2020" data-outcome="teilweise" data-term="2020" title="Antrag der CSU-Fraktion auf Einrichtung einer Fahrrad-Einstellmöglichkeit im Schrannenhof bzw. in der Nähe des Schrannenplatzes" style="--faction: #202326; --on-faction: #ffffff">CSU 2020</button>
+            <button type="button" tabindex="-1" class="faction-tag" data-faction="csu" data-year="2020" data-outcome="teilweise" data-term="2020" title="Einrichtung einer Fußgängerzone im Bereich Markt/Marktplatz" style="--faction: #202326; --on-faction: #ffffff">CSU 2020</button>
+            </div>
+          </div>
+          <div class="outcome-row">
+            <button type="button" tabindex="-1" class="outcome-label" data-outcome="pruefung"><span class="motion-marker"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="3.5"/><path d="m9.7 9.7 3.3 3.3"/></svg></span>Prüfung oder Planung beauftragt</button>
+            <div class="outcome-tags">
+            <button type="button" tabindex="-1" class="faction-tag" data-faction="csu" data-year="2025" data-outcome="pruefung" data-term="2020" title="Begrünung der Altstadt" style="--faction: #202326; --on-faction: #ffffff">CSU 2025</button>
+            <button type="button" tabindex="-1" class="faction-tag" data-faction="spd" data-year="2021" data-outcome="pruefung" data-term="2020" title="Antrag der SPD-Fraktion zur Verbesserung der elektrischen Anlagen für die Wohnmobilstellplätze" style="--faction: #e3000f; --on-faction: #ffffff">SPD 2021</button>
+            </div>
+          </div>
+          <div class="outcome-row">
+            <button type="button" tabindex="-1" class="outcome-label" data-outcome="verschoben"><span class="motion-marker"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M5.5 3.5v9M10.5 3.5v9"/></svg></span>Vertagt oder abgesetzt</button>
+            <div class="outcome-tags">
+            <button type="button" tabindex="-1" class="faction-tag" data-faction="spd" data-year="2022" data-outcome="verschoben" data-term="2020" title="Baugebiet Wolffstraße – Geothermie - Antrag der SPD vom 01.07.2022" style="--faction: #e3000f; --on-faction: #ffffff">SPD 2022</button>
+            <button type="button" tabindex="-1" class="faction-tag" data-faction="spd" data-year="2020" data-outcome="verschoben" data-term="2020" title="Antrag der SPD-Fraktion auf unverzüglichen Verkauf der Bauplätze am Philosophenweg ohne weitere Abstimmung im Stadtrat oder Ferienausschuss" style="--faction: #e3000f; --on-faction: #ffffff">SPD 2020</button>
+            <button type="button" tabindex="-1" class="faction-tag" data-faction="frv" data-year="2018" data-outcome="verschoben" data-term="2014" title="Bebauungsplan XVII &quot;Philosophenweg&quot; - Ost Antrag der FRV Rothenburg o.d.T auf Teilaufhebung des Bebauungsplanes XVII &quot;Philosophenweg&quot; (östlicher Teil)" style="--faction: #b78b2e; --on-faction: #1c1608">FRV 2018</button>
+            </div>
+          </div>
+          <div class="outcome-row">
+            <button type="button" tabindex="-1" class="outcome-label" data-outcome="zurueckgezogen"><span class="motion-marker"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M13 8H3.5M7 4 3 8l4 4"/></svg></span>Zurückgezogen</button>
+            <div class="outcome-tags">
+            <button type="button" tabindex="-1" class="faction-tag" data-faction="frv" data-year="2018" data-outcome="zurueckgezogen" data-term="2014" title="Antrag auf Selbstverpflichtung des Stadtrats zum Haushalt" style="--faction: #b78b2e; --on-faction: #1c1608">FRV 2018</button>
+            <button type="button" tabindex="-1" class="faction-tag" data-faction="csu" data-year="2017" data-outcome="zurueckgezogen" data-term="2014" title="Antrag der CSU-Fraktion auf Einrichtung von Fahrrad-Einstellmöglichkeiten im Schrannenhof" style="--faction: #202326; --on-faction: #ffffff">CSU 2017</button>
+            </div>
+          </div>
+          <div class="outcome-row">
+            <button type="button" tabindex="-1" class="outcome-label" data-outcome="abgelehnt"><span class="motion-marker"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="m4 4 8 8M12 4l-8 8"/></svg></span>Abgelehnt</button>
+            <div class="outcome-tags">
+            <button type="button" tabindex="-1" class="faction-tag" data-faction="frv" data-year="2019" data-outcome="abgelehnt" data-term="2014" title="Antrag von Teilen der FRV-Fraktion vom 11.09.2018 zum Bebauungsplan XVII &quot;Philosophenweg“-Ost" style="--faction: #b78b2e; --on-faction: #1c1608">FRV 2019</button>
+            </div>
+          </div>
+          <div class="outcome-row">
+            <button type="button" tabindex="-1" class="outcome-label" data-outcome="gegenstimmen"><span class="motion-marker"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8h9"/></svg></span>Mehr Gegen- als Ja-Stimmen</button>
+            <div class="outcome-tags">
+            <button type="button" tabindex="-1" class="faction-tag" data-faction="gruene" data-year="2023" data-outcome="gegenstimmen" data-term="2020" title="Teilnahme an der kommunalen Initiative &quot;Lebenswerte Städte durch angemessene Geschwindigkeit&quot;; Antrag der Stadtratsfraktion Bündnis 90/Die Grünen" style="--faction: #3b7f24; --on-faction: #ffffff">Grüne 2023</button>
+            </div>
+          </div>
+          <div class="outcome-row">
+            <button type="button" tabindex="-1" class="outcome-label" data-outcome="haushalt"><span class="motion-marker is-open is-budget">€</span>Anträge zum Haushalt</button>
+            <div class="outcome-tags">
+            <button type="button" tabindex="-1" class="faction-tag" data-faction="csu" data-year="2025" data-outcome="haushalt" data-term="2020" title="Haushaltsberatung Teil 2" style="--faction: #202326; --on-faction: #ffffff">CSU 2025</button>
+            <button type="button" tabindex="-1" class="faction-tag" data-faction="frv" data-year="2025" data-outcome="haushalt" data-term="2020" title="Haushaltsberatung Teil 2" style="--faction: #b78b2e; --on-faction: #1c1608">FRV 2025</button>
+            <button type="button" tabindex="-1" class="faction-tag" data-faction="csu" data-year="2024" data-outcome="haushalt" data-term="2020" title="Haushaltsberatung Teil 2" style="--faction: #202326; --on-faction: #ffffff">CSU 2024</button>
+            <button type="button" tabindex="-1" class="faction-tag" data-faction="frv" data-year="2024" data-outcome="haushalt" data-term="2020" title="Haushaltsberatung Teil 2" style="--faction: #b78b2e; --on-faction: #1c1608">FRV 2024</button>
+            <button type="button" tabindex="-1" class="faction-tag" data-faction="ur" data-year="2024" data-outcome="haushalt" data-term="2020" title="Haushaltsberatung Teil 2" style="--faction: #55717f; --on-faction: #ffffff">UR 2024</button>
+            <button type="button" tabindex="-1" class="faction-tag" data-faction="csu" data-year="2023" data-outcome="haushalt" data-term="2020" title="Haushaltsberatung Teil 2" style="--faction: #202326; --on-faction: #ffffff">CSU 2023</button>
+            <button type="button" tabindex="-1" class="faction-tag" data-faction="csu" data-year="2022" data-outcome="haushalt" data-term="2020" title="Haushaltsberatung Teil 3" style="--faction: #202326; --on-faction: #ffffff">CSU 2022</button>
+            <button type="button" tabindex="-1" class="faction-tag" data-faction="csu" data-year="2022" data-outcome="haushalt" data-term="2020" title="Haushaltsberatung Teil 2" style="--faction: #202326; --on-faction: #ffffff">CSU 2022</button>
+            <button type="button" tabindex="-1" class="faction-tag" data-faction="spd" data-year="2021" data-outcome="haushalt" data-term="2020" title="Haushaltsberatung Teil 2" style="--faction: #e3000f; --on-faction: #ffffff">SPD 2021</button>
+            <button type="button" tabindex="-1" class="faction-tag" data-faction="csu" data-year="2020" data-outcome="haushalt" data-term="2014" title="Haushaltsberatung Teil 2" style="--faction: #202326; --on-faction: #ffffff">CSU 2020</button>
+            <button type="button" tabindex="-1" class="faction-tag" data-faction="spd" data-year="2020" data-outcome="haushalt" data-term="2014" title="Haushaltsberatung Teil 2" style="--faction: #e3000f; --on-faction: #ffffff">SPD 2020</button>
+            <button type="button" tabindex="-1" class="faction-tag" data-faction="csu" data-year="2019" data-outcome="haushalt" data-term="2014" title="Haushaltsberatung Teil 2" style="--faction: #202326; --on-faction: #ffffff">CSU 2019</button>
+            <button type="button" tabindex="-1" class="faction-tag" data-faction="frv" data-year="2019" data-outcome="haushalt" data-term="2014" title="Haushaltsberatung Teil 2" style="--faction: #b78b2e; --on-faction: #1c1608">FRV 2019</button>
+            <button type="button" tabindex="-1" class="faction-tag" data-faction="csu" data-year="2018" data-outcome="haushalt" data-term="2014" title="Haushaltsberatung Teil 1" style="--faction: #202326; --on-faction: #ffffff">CSU 2018</button>
+            <button type="button" tabindex="-1" class="faction-tag" data-faction="spd" data-year="2018" data-outcome="haushalt" data-term="2014" title="Haushaltsberatung Teil 1" style="--faction: #e3000f; --on-faction: #ffffff">SPD 2018</button>
+            <button type="button" tabindex="-1" class="faction-tag" data-faction="gruene" data-year="2018" data-outcome="haushalt" data-term="2014" title="Haushaltsberatung Teil 1" style="--faction: #3b7f24; --on-faction: #ffffff">Grüne 2018</button>
+            <button type="button" tabindex="-1" class="faction-tag" data-faction="csu" data-year="2017" data-outcome="haushalt" data-term="2014" title="Haushaltsberatung Teil 2" style="--faction: #202326; --on-faction: #ffffff">CSU 2017</button>
+            <button type="button" tabindex="-1" class="faction-tag" data-faction="gruene" data-year="2017" data-outcome="haushalt" data-term="2014" title="Haushaltsberatung Teil 2" style="--faction: #3b7f24; --on-faction: #ffffff">Grüne 2017</button>
+            <button type="button" tabindex="-1" class="faction-tag" data-faction="csu" data-year="2016" data-outcome="haushalt" data-term="2014" title="Haushaltsberatung Teil 2" style="--faction: #202326; --on-faction: #ffffff">CSU 2016</button>
+            <button type="button" tabindex="-1" class="faction-tag" data-faction="gruene" data-year="2016" data-outcome="haushalt" data-term="2014" title="Haushaltsberatung Teil 2" style="--faction: #3b7f24; --on-faction: #ffffff">Grüne 2016</button>
+            <button type="button" tabindex="-1" class="faction-tag" data-faction="csu" data-year="2015" data-outcome="haushalt" data-term="2014" title="Haushaltsberatung Teil 2" style="--faction: #202326; --on-faction: #ffffff">CSU 2015</button>
+            <button type="button" tabindex="-1" class="faction-tag" data-faction="gruene" data-year="2015" data-outcome="haushalt" data-term="2014" title="Haushaltsberatung Teil 2" style="--faction: #3b7f24; --on-faction: #ffffff">Grüne 2015</button>
+            <button type="button" tabindex="-1" class="faction-tag" data-faction="ur" data-year="2015" data-outcome="haushalt" data-term="2014" title="Haushaltsberatung Teil 2" style="--faction: #55717f; --on-faction: #ffffff">UR 2015</button>
+            <button type="button" tabindex="-1" class="faction-tag" data-faction="csu" data-year="2014" data-outcome="haushalt" data-term="2008" title="Haushaltsberatung Teil 2" style="--faction: #202326; --on-faction: #ffffff">CSU 2014</button>
+            <button type="button" tabindex="-1" class="faction-tag" data-faction="frv" data-year="2014" data-outcome="haushalt" data-term="2008" title="Haushaltsberatung Teil 2" style="--faction: #b78b2e; --on-faction: #1c1608">FRV 2014</button>
+            <button type="button" tabindex="-1" class="faction-tag" data-faction="csu" data-year="2013" data-outcome="haushalt" data-term="2008" title="Haushaltsberatung Teil 2" style="--faction: #202326; --on-faction: #ffffff">CSU 2013</button>
+            <button type="button" tabindex="-1" class="faction-tag" data-faction="gruene" data-year="2013" data-outcome="haushalt" data-term="2008" title="Haushaltsberatung Teil 2" style="--faction: #3b7f24; --on-faction: #ffffff">Grüne 2013</button>
+            <button type="button" tabindex="-1" class="faction-tag" data-faction="ur" data-year="2013" data-outcome="haushalt" data-term="2008" title="Haushaltsberatung Teil 2" style="--faction: #55717f; --on-faction: #ffffff">UR 2013</button>
+            <button type="button" tabindex="-1" class="faction-tag" data-faction="csu" data-year="2012" data-outcome="haushalt" data-term="2008" title="Anträge der CSU-Fraktion zum Haushalt 2012" style="--faction: #202326; --on-faction: #ffffff">CSU 2012</button>
+            <button type="button" tabindex="-1" class="faction-tag" data-faction="csu" data-year="2012" data-outcome="haushalt" data-term="2008" title="Haushaltsberatung 2012 Teil 2" style="--faction: #202326; --on-faction: #ffffff">CSU 2012</button>
+            <button type="button" tabindex="-1" class="faction-tag" data-faction="frv" data-year="2012" data-outcome="haushalt" data-term="2008" title="Haushaltsberatung 2012 Teil 2" style="--faction: #b78b2e; --on-faction: #1c1608">FRV 2012</button>
+            <button type="button" tabindex="-1" class="faction-tag" data-faction="gruene" data-year="2012" data-outcome="haushalt" data-term="2008" title="Haushaltsberatung 2012 Teil 2" style="--faction: #3b7f24; --on-faction: #ffffff">Grüne 2012</button>
+            <button type="button" tabindex="-1" class="faction-tag" data-faction="csu" data-year="2011" data-outcome="haushalt" data-term="2008" title="Haushaltsberatung Teil 2" style="--faction: #202326; --on-faction: #ffffff">CSU 2011</button>
+            </div>
+          </div>
+          <div class="outcome-row">
+            <button type="button" tabindex="-1" class="outcome-label" data-outcome="mitteilung"><span class="motion-marker is-open"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 7.5V12M8 4.3v.01"/></svg></span>Nur Mitteilung, kein Beschluss vorgesehen</button>
+            <div class="outcome-tags">
+            <button type="button" tabindex="-1" class="faction-tag" data-faction="frv" data-year="2025" data-outcome="mitteilung" data-term="2020" title="Stadtentwicklung – Antrag der FRV" style="--faction: #b78b2e; --on-faction: #1c1608">FRV 2025</button>
+            <button type="button" tabindex="-1" class="faction-tag" data-faction="spd" data-year="2012" data-outcome="mitteilung" data-term="2008" title="Erarbeitung und Veröffentlichung eines Leitbildes für die Stadt Rothenburg ob der Tauber" style="--faction: #e3000f; --on-faction: #ffffff">SPD 2012</button>
+            </div>
+          </div>
+          <div class="outcome-row">
+            <button type="button" tabindex="-1" class="outcome-label" data-outcome="fehlt"><span class="motion-marker is-open"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M5.7 6.1a2.3 2.3 0 1 1 3.4 2C8.3 8.5 8 8.9 8 9.6M8 12.3v.01"/></svg></span>Ergebnis fehlt noch</button>
+            <div class="outcome-tags">
+            <button type="button" tabindex="-1" class="faction-tag" data-faction="gruene" data-year="2026" data-outcome="fehlt" data-term="2026" title="Spitalgasse Rothenburg ob der Tauber - Begrünung" style="--faction: #3b7f24; --on-faction: #ffffff">Grüne 2026</button>
+            <button type="button" tabindex="-1" class="faction-tag" data-faction="csu" data-year="2022" data-outcome="fehlt" data-term="2020" title="Verlegung des Waldkindergartens am Sengelhof; Antrag der Fraktion der CSU" style="--faction: #202326; --on-faction: #ffffff">CSU 2022</button>
+            <button type="button" tabindex="-1" class="faction-tag" data-faction="frv" data-year="2022" data-outcome="fehlt" data-term="2020" title="Neubesetzung der Ausschüsse" style="--faction: #b78b2e; --on-faction: #1c1608">FRV 2022</button>
+            <button type="button" tabindex="-1" class="faction-tag" data-faction="csu" data-year="2021" data-outcome="fehlt" data-term="2020" title="Seniorenprojekte im Landkreis Ansbach Bewerbung - Prädikat &quot;Seniorenfreundliche Kommune im Landkreis Ansbach&quot;" style="--faction: #202326; --on-faction: #ffffff">CSU 2021</button>
+            <button type="button" tabindex="-1" class="faction-tag" data-faction="csu" data-year="2016" data-outcome="fehlt" data-term="2014" title="Namensfindung Mehrzweckhalle" style="--faction: #202326; --on-faction: #ffffff">CSU 2016</button>
+            <button type="button" tabindex="-1" class="faction-tag" data-faction="frv" data-year="2016" data-outcome="fehlt" data-term="2014" title="Bewohnerparkausweise – Geltungsbereich und Kriterien für die Ausstellung" style="--faction: #b78b2e; --on-faction: #1c1608">FRV 2016</button>
+            <button type="button" tabindex="-1" class="faction-tag" data-faction="gruene" data-year="2016" data-outcome="fehlt" data-term="2014" title="Bewohnerparkausweise – Geltungsbereich und Kriterien für die Ausstellung" style="--faction: #3b7f24; --on-faction: #ffffff">Grüne 2016</button>
+            <button type="button" tabindex="-1" class="faction-tag" data-faction="gruene" data-year="2015" data-outcome="fehlt" data-term="2014" title="Nachuntersuchung Parkraumkonzept - Umsetzung" style="--faction: #3b7f24; --on-faction: #ffffff">Grüne 2015</button>
+            <button type="button" tabindex="-1" class="faction-tag" data-faction="gruene" data-year="2015" data-outcome="fehlt" data-term="2014" title="Antrag der Fraktion Bündnis 90/Die Grünen und der Fraktion Unabhängige Rothenburger: Resolution zu den Freihandelsabkommen TTIP, CETA und TISA" style="--faction: #3b7f24; --on-faction: #ffffff">Grüne 2015</button>
+            <button type="button" tabindex="-1" class="faction-tag" data-faction="ur" data-year="2015" data-outcome="fehlt" data-term="2014" title="Antrag der Fraktion Bündnis 90/Die Grünen und der Fraktion Unabhängige Rothenburger: Resolution zu den Freihandelsabkommen TTIP, CETA und TISA" style="--faction: #55717f; --on-faction: #ffffff">UR 2015</button>
+            <button type="button" tabindex="-1" class="faction-tag" data-faction="spd" data-year="2014" data-outcome="fehlt" data-term="2014" title="Antrag der SPD-Fraktion auf künftigen Verzicht von 2-Jahresbefristungen bei der Neueinstellung von Mitarbeitern/innen" style="--faction: #e3000f; --on-faction: #ffffff">SPD 2014</button>
+            <button type="button" tabindex="-1" class="faction-tag" data-faction="csu" data-year="2014" data-outcome="fehlt" data-term="2014" title="Anträge zur Wiederanbringung der Autobahn-Hinweisschilder &quot;Metropolregion Nürnberg&quot; und Neugestaltung der touristischen Hinweistafeln" style="--faction: #202326; --on-faction: #ffffff">CSU 2014</button>
+            <button type="button" tabindex="-1" class="faction-tag" data-faction="spd" data-year="2014" data-outcome="fehlt" data-term="2014" title="Anträge zur Wiederanbringung der Autobahn-Hinweisschilder &quot;Metropolregion Nürnberg&quot; und Neugestaltung der touristischen Hinweistafeln" style="--faction: #e3000f; --on-faction: #ffffff">SPD 2014</button>
+            <button type="button" tabindex="-1" class="faction-tag" data-faction="frv" data-year="2014" data-outcome="fehlt" data-term="2014" title="Anträge zur Wiederanbringung der Autobahn-Hinweisschilder &quot;Metropolregion Nürnberg&quot; und Neugestaltung der touristischen Hinweistafeln" style="--faction: #b78b2e; --on-faction: #1c1608">FRV 2014</button>
+            <button type="button" tabindex="-1" class="faction-tag" data-faction="csu" data-year="2014" data-outcome="fehlt" data-term="2014" title="Antrag auf Einrichtung von Jugend-, Senioren- und Ausländer-/Integrationsbeiräten/- innen" style="--faction: #202326; --on-faction: #ffffff">CSU 2014</button>
+            <button type="button" tabindex="-1" class="faction-tag" data-faction="csu" data-year="2013" data-outcome="fehlt" data-term="2008" title="Neubesetzung Bauausschuss" style="--faction: #202326; --on-faction: #ffffff">CSU 2013</button>
+            <button type="button" tabindex="-1" class="faction-tag" data-faction="frv" data-year="2013" data-outcome="fehlt" data-term="2008" title="Bestellung eines Musikschulpflegers" style="--faction: #b78b2e; --on-faction: #1c1608">FRV 2013</button>
+            <button type="button" tabindex="-1" class="faction-tag" data-faction="frv" data-year="2012" data-outcome="fehlt" data-term="2008" title="Antrag der FRV-Fraktion wegen Anschaffung zusätzlicher Sitzplatzmöglichkeiten in der Friedhofskapelle" style="--faction: #b78b2e; --on-faction: #1c1608">FRV 2012</button>
+            <button type="button" tabindex="-1" class="faction-tag" data-faction="frv" data-year="2011" data-outcome="fehlt" data-term="2008" title="Neubesetzung der Ausschüsse" style="--faction: #b78b2e; --on-faction: #1c1608">FRV 2011</button>
+            <button type="button" tabindex="-1" class="faction-tag" data-faction="csu" data-year="2011" data-outcome="fehlt" data-term="2008" title="Antrag der Stadträtin Edith Hümmer, Stadtrat Seiferlein und der CSU-Fraktion zur Aussetzung des Stadtratsbeschlusses vom 27.01.2011 auf Entfernung der Autobahn-Hinweisschilder &quot;Metropolregion Nürnberg&quot;" style="--faction: #202326; --on-faction: #ffffff">CSU 2011</button>
+            <button type="button" tabindex="-1" class="faction-tag" data-faction="spd" data-year="2011" data-outcome="fehlt" data-term="2008" title="Änderung der Sondernutzungssatzung; Warenpräsentation" style="--faction: #e3000f; --on-faction: #ffffff">SPD 2011</button>
+            <button type="button" tabindex="-1" class="faction-tag" data-faction="spd" data-year="2011" data-outcome="fehlt" data-term="2008" title="Autobahnschilder &quot;Metropolregion Nürnberg&quot;" style="--faction: #e3000f; --on-faction: #ffffff">SPD 2011</button>
+            </div>
+          </div>
+        </div>
         <div class="motion-filter">
           <p class="search-field">
             <label for="motionFaction">Fraktion</label>
-            <select id="motionFaction">
+            <select id="motionFaction" autocomplete="off">
               <option value="">Alle Fraktionen</option>
               <option value="csu">CSU</option>
               <option value="spd">SPD</option>
@@ -579,7 +870,7 @@
           </p>
           <p class="search-field">
             <label for="motionYear">Jahr</label>
-            <select id="motionYear">
+            <select id="motionYear" autocomplete="off">
               <option value="">Alle Jahre</option>
               <option value="2026">2026</option>
               <option value="2025">2025</option>
@@ -601,7 +892,7 @@
           </p>
           <p class="search-field">
             <label for="motionOutcome">Ausgang</label>
-            <select id="motionOutcome">
+            <select id="motionOutcome" autocomplete="off">
               <option value="">Jeder Ausgang</option>
               <option value="beschlossen">Beschlossen</option>
               <option value="teilweise">Teilweise oder anders beschlossen</option>
@@ -620,286 +911,286 @@
         <p id="motionStatus" class="motion-status" role="status"></p>
       </div>
       <ul class="motion-list" id="motionList" role="list">
-          <li class="motion-entry" id="antrag-2026-10-01-4" data-factions="csu" data-year="2026" data-outcome="teilweise">
+          <li class="motion-entry" id="antrag-2026-10-01-4" data-factions="csu" data-year="2026" data-term="2026" data-outcome="teilweise">
             <p class="motion-meta"><span class="faction-tag" style="--faction: #202326; --on-faction: #ffffff">CSU</span> <span>01.10.2026, Stadtrat</span></p>
             <h3><a href="sitzungen.html?sitzung=2026-10-01#top-4">Schrannenplatz, Rothenburg ob der Tauber - Begrünung</a></h3>
             <p class="motion-outcome"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 6c1.7-2 3.3-2 5 0s3.3 2 5 0M3 11c1.7-2 3.3-2 5 0s3.3 2 5 0"/></svg><span>Teilweise oder anders beschlossen</span></p>
             <p class="person-note">Die vorhandenen Pflanzungen werden verbessert, über neue Bäume wird später entschieden. Ergebnis im Original: „Einstimmig“.</p>
           </li>
-          <li class="motion-entry" id="antrag-2026-09-28-bau-3-1" data-factions="gruene" data-year="2026" data-outcome="fehlt">
+          <li class="motion-entry" id="antrag-2026-09-28-bau-3-1" data-factions="gruene" data-year="2026" data-term="2026" data-outcome="fehlt">
             <p class="motion-meta"><span class="faction-tag" style="--faction: #3b7f24; --on-faction: #ffffff">Grüne</span> <span>28.09.2026, Bauausschuss</span></p>
             <h3><a href="sitzungen.html?sitzung=2026-09-28-bau#top-3.1">Spitalgasse Rothenburg ob der Tauber - Begrünung</a></h3>
-            <p class="motion-outcome is-open"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"></svg><span>Ergebnis fehlt noch</span></p>
+            <p class="motion-outcome is-open"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M5.7 6.1a2.3 2.3 0 1 1 3.4 2C8.3 8.5 8 8.9 8 9.6M8 12.3v.01"/></svg><span>Ergebnis fehlt noch</span></p>
           </li>
-          <li class="motion-entry" id="antrag-2026-02-26-4" data-factions="csu" data-year="2026" data-outcome="teilweise">
+          <li class="motion-entry" id="antrag-2026-02-26-4" data-factions="csu" data-year="2026" data-term="2020" data-outcome="teilweise">
             <p class="motion-meta"><span class="faction-tag" style="--faction: #202326; --on-faction: #ffffff">CSU</span> <span>26.02.2026, Stadtrat</span></p>
             <h3><a href="sitzungen.html?sitzung=2026-02-26#top-4">Vorstellung Expose Sporthalle Erlbacher Straße</a></h3>
             <p class="motion-outcome"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 6c1.7-2 3.3-2 5 0s3.3 2 5 0M3 11c1.7-2 3.3-2 5 0s3.3 2 5 0"/></svg><span>Teilweise oder anders beschlossen</span></p>
             <p class="person-note">Ein Investor wird gesucht. Umkleiden und Sanitäranlagen in seinem Gebäude, wie beantragt, hält die Verwaltung für nicht praktikabel. Ergebnis im Original: „Einstimmig“.</p>
           </li>
-          <li class="motion-entry" id="antrag-2026-02-26-6" data-factions="ur" data-year="2026" data-outcome="teilweise">
+          <li class="motion-entry" id="antrag-2026-02-26-6" data-factions="ur" data-year="2026" data-term="2020" data-outcome="teilweise">
             <p class="motion-meta"><span class="faction-tag" style="--faction: #55717f; --on-faction: #ffffff">UR</span> <span>26.02.2026, Stadtrat</span></p>
             <h3><a href="sitzungen.html?sitzung=2026-02-26#top-6">Antrag der UR-Fraktion vom 29.12.2025 auf Prüfung der Absicherung der Fußgänger am Klingentor und der Verbesserung der Verkehrssituation zum Weihnachtsmarkt</a></h3>
             <p class="motion-outcome"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 6c1.7-2 3.3-2 5 0s3.3 2 5 0M3 11c1.7-2 3.3-2 5 0s3.3 2 5 0"/></svg><span>Teilweise oder anders beschlossen</span></p>
             <p class="person-note">Die Absicherung am Klingentor bleibt wie bisher, zum Weihnachtsmarkt ändert sich die Beschilderung. Ergebnis im Original: „Einstimmig“.</p>
           </li>
-          <li class="motion-entry" id="antrag-2025-07-31-6" data-factions="csu" data-year="2025" data-outcome="pruefung">
+          <li class="motion-entry" id="antrag-2025-07-31-6" data-factions="csu" data-year="2025" data-term="2020" data-outcome="pruefung">
             <p class="motion-meta"><span class="faction-tag" style="--faction: #202326; --on-faction: #ffffff">CSU</span> <span>31.07.2025, Stadtrat</span></p>
             <h3><a href="sitzungen.html?sitzung=2025-07-31#top-6">Begrünung der Altstadt</a></h3>
             <p class="motion-outcome"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="3.5"/><path d="m9.7 9.7 3.3 3.3"/></svg><span>Prüfung oder Planung beauftragt</span></p>
             <p class="person-note">Plan und Kosten für den Schrannenplatz. Die anderen beantragten Standorte hält die Verwaltung für nicht geeignet. Ergebnis im Original: „Einstimmig“.</p>
           </li>
-          <li class="motion-entry" id="antrag-2025-02-13-3" data-factions="csu frv" data-year="2025" data-outcome="haushalt">
+          <li class="motion-entry" id="antrag-2025-02-13-3" data-factions="csu frv" data-year="2025" data-term="2020" data-outcome="haushalt">
             <p class="motion-meta"><span class="faction-tag" style="--faction: #202326; --on-faction: #ffffff">CSU</span> <span class="faction-tag" style="--faction: #b78b2e; --on-faction: #1c1608">FRV</span> <span>13.02.2025, Stadtrat</span></p>
             <h3><a href="sitzungen.html?sitzung=2025-02-13#top-3">Haushaltsberatung Teil 2</a></h3>
-            <p class="motion-outcome is-open"><span class="motion-marker is-budget" aria-hidden="true">€</span><span>Ausgang der einzelnen Anträge fehlt</span></p>
+            <p class="motion-outcome is-open"><span class="motion-marker is-open is-budget" aria-hidden="true">€</span><span>Ausgang der einzelnen Anträge fehlt</span></p>
           </li>
-          <li class="motion-entry" id="antrag-2025-01-16-3" data-factions="frv" data-year="2025" data-outcome="mitteilung">
+          <li class="motion-entry" id="antrag-2025-01-16-3" data-factions="frv" data-year="2025" data-term="2020" data-outcome="mitteilung">
             <p class="motion-meta"><span class="faction-tag" style="--faction: #b78b2e; --on-faction: #1c1608">FRV</span> <span>16.01.2025, Stadtrat</span></p>
             <h3><a href="sitzungen.html?sitzung=2025-01-16#top-3">Stadtentwicklung – Antrag der FRV</a></h3>
-            <p class="motion-outcome is-open"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"></svg><span>Nur Mitteilung, kein Beschluss vorgesehen</span></p>
+            <p class="motion-outcome is-open"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 7.5V12M8 4.3v.01"/></svg><span>Nur Mitteilung, kein Beschluss vorgesehen</span></p>
           </li>
-          <li class="motion-entry" id="antrag-2024-03-07-3" data-factions="csu frv ur" data-year="2024" data-outcome="haushalt">
+          <li class="motion-entry" id="antrag-2024-03-07-3" data-factions="csu frv ur" data-year="2024" data-term="2020" data-outcome="haushalt">
             <p class="motion-meta"><span class="faction-tag" style="--faction: #202326; --on-faction: #ffffff">CSU</span> <span class="faction-tag" style="--faction: #b78b2e; --on-faction: #1c1608">FRV</span> <span class="faction-tag" style="--faction: #55717f; --on-faction: #ffffff">UR</span> <span>07.03.2024, Stadtrat</span></p>
             <h3><a href="sitzungen.html?sitzung=2024-03-07#top-3">Haushaltsberatung Teil 2</a></h3>
-            <p class="motion-outcome is-open"><span class="motion-marker is-budget" aria-hidden="true">€</span><span>Ausgang der einzelnen Anträge fehlt</span></p>
+            <p class="motion-outcome is-open"><span class="motion-marker is-open is-budget" aria-hidden="true">€</span><span>Ausgang der einzelnen Anträge fehlt</span></p>
           </li>
-          <li class="motion-entry" id="antrag-2023-09-28-10" data-factions="gruene" data-year="2023" data-outcome="gegenstimmen">
+          <li class="motion-entry" id="antrag-2023-09-28-10" data-factions="gruene" data-year="2023" data-term="2020" data-outcome="gegenstimmen">
             <p class="motion-meta"><span class="faction-tag" style="--faction: #3b7f24; --on-faction: #ffffff">Grüne</span> <span>28.09.2023, Stadtrat</span></p>
             <h3><a href="sitzungen.html?sitzung=2023-09-28#top-10">Teilnahme an der kommunalen Initiative &quot;Lebenswerte Städte durch angemessene Geschwindigkeit&quot;; Antrag der Stadtratsfraktion Bündnis 90/Die Grünen</a></h3>
             <p class="motion-outcome"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8h9"/></svg><span>Mehr Gegen- als Ja-Stimmen</span></p>
             <p class="person-note">Abgestimmt wurde darüber, dem Antrag zuzustimmen. Ergebnis im Original: „8 Ja-Stimmen, 17 Gegenstimmen“.</p>
           </li>
-          <li class="motion-entry" id="antrag-2023-03-09-3" data-factions="csu" data-year="2023" data-outcome="haushalt">
+          <li class="motion-entry" id="antrag-2023-03-09-3" data-factions="csu" data-year="2023" data-term="2020" data-outcome="haushalt">
             <p class="motion-meta"><span class="faction-tag" style="--faction: #202326; --on-faction: #ffffff">CSU</span> <span>09.03.2023, Stadtrat</span></p>
             <h3><a href="sitzungen.html?sitzung=2023-03-09#top-3">Haushaltsberatung Teil 2</a></h3>
-            <p class="motion-outcome is-open"><span class="motion-marker is-budget" aria-hidden="true">€</span><span>Ausgang der einzelnen Anträge fehlt</span></p>
+            <p class="motion-outcome is-open"><span class="motion-marker is-open is-budget" aria-hidden="true">€</span><span>Ausgang der einzelnen Anträge fehlt</span></p>
           </li>
-          <li class="motion-entry" id="antrag-2022-09-29-9" data-factions="spd" data-year="2022" data-outcome="verschoben">
+          <li class="motion-entry" id="antrag-2022-09-29-9" data-factions="spd" data-year="2022" data-term="2020" data-outcome="verschoben">
             <p class="motion-meta"><span class="faction-tag" style="--faction: #e3000f; --on-faction: #ffffff">SPD</span> <span>29.09.2022, Stadtrat</span></p>
             <h3><a href="sitzungen.html?sitzung=2022-09-29#top-9">Baugebiet Wolffstraße – Geothermie - Antrag der SPD vom 01.07.2022</a></h3>
             <p class="motion-outcome"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M5.5 3.5v9M10.5 3.5v9"/></svg><span>Vertagt oder abgesetzt</span></p>
             <p class="person-note">Zuerst sollen die Kosten einer Machbarkeitsstudie vorliegen. Ergebnis im Original: „Einstimmig“.</p>
           </li>
-          <li class="motion-entry" id="antrag-2022-07-28-4" data-factions="gruene" data-year="2022" data-outcome="teilweise">
+          <li class="motion-entry" id="antrag-2022-07-28-4" data-factions="gruene" data-year="2022" data-term="2020" data-outcome="teilweise">
             <p class="motion-meta"><span class="faction-tag" style="--faction: #3b7f24; --on-faction: #ffffff">Grüne</span> <span>28.07.2022, Stadtrat</span></p>
             <h3><a href="sitzungen.html?sitzung=2022-07-28#top-4">Antrag der Fraktion Bündnis 90/Die Grünen vom 12.07.2022: Umbenennung und Änderung der Pflegschaft „Grundschule“</a></h3>
             <p class="motion-outcome"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 6c1.7-2 3.3-2 5 0s3.3 2 5 0M3 11c1.7-2 3.3-2 5 0s3.3 2 5 0"/></svg><span>Teilweise oder anders beschlossen</span></p>
             <p class="person-note">Die Pflegschaft umfasst wie beantragt auch die Kinderbetreuung, heißt aber „Schule und Erziehung“ statt „Bildung und Erziehung“. Ergebnis im Original: „Einstimmig“.</p>
           </li>
-          <li class="motion-entry" id="antrag-2022-06-30-3" data-factions="csu" data-year="2022" data-outcome="fehlt">
+          <li class="motion-entry" id="antrag-2022-06-30-3" data-factions="csu" data-year="2022" data-term="2020" data-outcome="fehlt">
             <p class="motion-meta"><span class="faction-tag" style="--faction: #202326; --on-faction: #ffffff">CSU</span> <span>30.06.2022, Stadtrat</span></p>
             <h3><a href="sitzungen.html?sitzung=2022-06-30#top-3">Verlegung des Waldkindergartens am Sengelhof; Antrag der Fraktion der CSU</a></h3>
-            <p class="motion-outcome is-open"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"></svg><span>Ergebnis fehlt noch</span></p>
+            <p class="motion-outcome is-open"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M5.7 6.1a2.3 2.3 0 1 1 3.4 2C8.3 8.5 8 8.9 8 9.6M8 12.3v.01"/></svg><span>Ergebnis fehlt noch</span></p>
           </li>
-          <li class="motion-entry" id="antrag-2022-04-28-6" data-factions="frv" data-year="2022" data-outcome="fehlt">
+          <li class="motion-entry" id="antrag-2022-04-28-6" data-factions="frv" data-year="2022" data-term="2020" data-outcome="fehlt">
             <p class="motion-meta"><span class="faction-tag" style="--faction: #b78b2e; --on-faction: #1c1608">FRV</span> <span>28.04.2022, Stadtrat</span></p>
             <h3><a href="sitzungen.html?sitzung=2022-04-28#top-6">Neubesetzung der Ausschüsse</a></h3>
-            <p class="motion-outcome is-open"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"></svg><span>Ergebnis fehlt noch</span></p>
+            <p class="motion-outcome is-open"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M5.7 6.1a2.3 2.3 0 1 1 3.4 2C8.3 8.5 8 8.9 8 9.6M8 12.3v.01"/></svg><span>Ergebnis fehlt noch</span></p>
           </li>
-          <li class="motion-entry" id="antrag-2022-03-31-4" data-factions="csu" data-year="2022" data-outcome="haushalt">
+          <li class="motion-entry" id="antrag-2022-03-31-4" data-factions="csu" data-year="2022" data-term="2020" data-outcome="haushalt">
             <p class="motion-meta"><span class="faction-tag" style="--faction: #202326; --on-faction: #ffffff">CSU</span> <span>31.03.2022, Stadtrat</span></p>
             <h3><a href="sitzungen.html?sitzung=2022-03-31#top-4">Haushaltsberatung Teil 3</a></h3>
-            <p class="motion-outcome is-open"><span class="motion-marker is-budget" aria-hidden="true">€</span><span>Ausgang der einzelnen Anträge fehlt</span></p>
+            <p class="motion-outcome is-open"><span class="motion-marker is-open is-budget" aria-hidden="true">€</span><span>Ausgang der einzelnen Anträge fehlt</span></p>
           </li>
-          <li class="motion-entry" id="antrag-2022-03-10-2" data-factions="csu" data-year="2022" data-outcome="haushalt">
+          <li class="motion-entry" id="antrag-2022-03-10-2" data-factions="csu" data-year="2022" data-term="2020" data-outcome="haushalt">
             <p class="motion-meta"><span class="faction-tag" style="--faction: #202326; --on-faction: #ffffff">CSU</span> <span>10.03.2022, Stadtrat</span></p>
             <h3><a href="sitzungen.html?sitzung=2022-03-10#top-2">Haushaltsberatung Teil 2</a></h3>
-            <p class="motion-outcome is-open"><span class="motion-marker is-budget" aria-hidden="true">€</span><span>Ausgang der einzelnen Anträge fehlt</span></p>
+            <p class="motion-outcome is-open"><span class="motion-marker is-open is-budget" aria-hidden="true">€</span><span>Ausgang der einzelnen Anträge fehlt</span></p>
           </li>
-          <li class="motion-entry" id="antrag-2021-11-25-9" data-factions="csu" data-year="2021" data-outcome="fehlt">
+          <li class="motion-entry" id="antrag-2021-11-25-9" data-factions="csu" data-year="2021" data-term="2020" data-outcome="fehlt">
             <p class="motion-meta"><span class="faction-tag" style="--faction: #202326; --on-faction: #ffffff">CSU</span> <span>25.11.2021, Stadtrat</span></p>
             <h3><a href="sitzungen.html?sitzung=2021-11-25#top-9">Seniorenprojekte im Landkreis Ansbach Bewerbung - Prädikat &quot;Seniorenfreundliche Kommune im Landkreis Ansbach&quot;</a></h3>
-            <p class="motion-outcome is-open"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"></svg><span>Ergebnis fehlt noch</span></p>
+            <p class="motion-outcome is-open"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M5.7 6.1a2.3 2.3 0 1 1 3.4 2C8.3 8.5 8 8.9 8 9.6M8 12.3v.01"/></svg><span>Ergebnis fehlt noch</span></p>
           </li>
-          <li class="motion-entry" id="antrag-2021-05-20-4" data-factions="spd" data-year="2021" data-outcome="pruefung">
+          <li class="motion-entry" id="antrag-2021-05-20-4" data-factions="spd" data-year="2021" data-term="2020" data-outcome="pruefung">
             <p class="motion-meta"><span class="faction-tag" style="--faction: #e3000f; --on-faction: #ffffff">SPD</span> <span>20.05.2021, Stadtrat</span></p>
             <h3><a href="sitzungen.html?sitzung=2021-05-20#top-4">Antrag der SPD-Fraktion zur Verbesserung der elektrischen Anlagen für die Wohnmobilstellplätze</a></h3>
             <p class="motion-outcome"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="3.5"/><path d="m9.7 9.7 3.3 3.3"/></svg><span>Prüfung oder Planung beauftragt</span></p>
             <p class="person-note">Die Verwaltung prüft, ob die Stadtwerke die Anlagen verbessern können. Ergebnis im Original: „Einstimmig“.</p>
           </li>
-          <li class="motion-entry" id="antrag-2021-04-29-3" data-factions="gruene" data-year="2021" data-outcome="beschlossen">
+          <li class="motion-entry" id="antrag-2021-04-29-3" data-factions="gruene" data-year="2021" data-term="2020" data-outcome="beschlossen">
             <p class="motion-meta"><span class="faction-tag" style="--faction: #3b7f24; --on-faction: #ffffff">Grüne</span> <span>29.04.2021, Stadtrat</span></p>
             <h3><a href="sitzungen.html?sitzung=2021-04-29#top-3">Förderung von jungen Familien bei der Beschaffung von Stoffwindeln; Antrag der Stadtratsfraktion Bündnis 90 / Die Grünen</a></h3>
             <p class="motion-outcome"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="m3.5 8.5 3 3 6-7"/></svg><span>Beschlossen</span></p>
             <p class="person-note">Zuschuss für Stoffwindeln bis zum Wert von zwölf Restmüllsäcken im Jahr. Ergebnis im Original: „12 Ja-Stimmen, 2 Gegenstimmen“.</p>
           </li>
-          <li class="motion-entry" id="antrag-2021-02-11-2" data-factions="spd" data-year="2021" data-outcome="haushalt">
+          <li class="motion-entry" id="antrag-2021-02-11-2" data-factions="spd" data-year="2021" data-term="2020" data-outcome="haushalt">
             <p class="motion-meta"><span class="faction-tag" style="--faction: #e3000f; --on-faction: #ffffff">SPD</span> <span>11.02.2021, Stadtrat</span></p>
             <h3><a href="sitzungen.html?sitzung=2021-02-11#top-2">Haushaltsberatung Teil 2</a></h3>
-            <p class="motion-outcome is-open"><span class="motion-marker is-budget" aria-hidden="true">€</span><span>Ausgang der einzelnen Anträge fehlt</span></p>
+            <p class="motion-outcome is-open"><span class="motion-marker is-open is-budget" aria-hidden="true">€</span><span>Ausgang der einzelnen Anträge fehlt</span></p>
           </li>
-          <li class="motion-entry" id="antrag-2020-08-27-ferien-10" data-factions="spd" data-year="2020" data-outcome="verschoben">
+          <li class="motion-entry" id="antrag-2020-08-27-ferien-10" data-factions="spd" data-year="2020" data-term="2020" data-outcome="verschoben">
             <p class="motion-meta"><span class="faction-tag" style="--faction: #e3000f; --on-faction: #ffffff">SPD</span> <span>27.08.2020, Ferienausschuss</span></p>
             <h3><a href="sitzungen.html?sitzung=2020-08-27-ferien#top-10">Antrag der SPD-Fraktion auf unverzüglichen Verkauf der Bauplätze am Philosophenweg ohne weitere Abstimmung im Stadtrat oder Ferienausschuss</a></h3>
             <p class="motion-outcome"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M5.5 3.5v9M10.5 3.5v9"/></svg><span>Vertagt oder abgesetzt</span></p>
             <p class="person-note">Vorgeschlagen war, dem Antrag nicht zu entsprechen. Ergebnis im Original: „Vertagt“.</p>
           </li>
-          <li class="motion-entry" id="antrag-2020-08-27-ferien-11" data-factions="csu" data-year="2020" data-outcome="teilweise">
+          <li class="motion-entry" id="antrag-2020-08-27-ferien-11" data-factions="csu" data-year="2020" data-term="2020" data-outcome="teilweise">
             <p class="motion-meta"><span class="faction-tag" style="--faction: #202326; --on-faction: #ffffff">CSU</span> <span>27.08.2020, Ferienausschuss</span></p>
             <h3><a href="sitzungen.html?sitzung=2020-08-27-ferien#top-11">Antrag der CSU-Fraktion auf Einrichtung einer Fahrrad-Einstellmöglichkeit im Schrannenhof bzw. in der Nähe des Schrannenplatzes</a></h3>
             <p class="motion-outcome"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 6c1.7-2 3.3-2 5 0s3.3 2 5 0M3 11c1.7-2 3.3-2 5 0s3.3 2 5 0"/></svg><span>Teilweise oder anders beschlossen</span></p>
             <p class="person-note">Einfache Fahrradständer statt abschließbarer Boxen. Ergebnis im Original: „Einstimmig“.</p>
           </li>
-          <li class="motion-entry" id="antrag-2020-06-25-finanz-9" data-factions="csu" data-year="2020" data-outcome="teilweise">
+          <li class="motion-entry" id="antrag-2020-06-25-finanz-9" data-factions="csu" data-year="2020" data-term="2020" data-outcome="teilweise">
             <p class="motion-meta"><span class="faction-tag" style="--faction: #202326; --on-faction: #ffffff">CSU</span> <span>25.06.2020, Finanzausschuss</span></p>
             <h3><a href="sitzungen.html?sitzung=2020-06-25-finanz#top-9">Einrichtung einer Fußgängerzone im Bereich Markt/Marktplatz</a></h3>
             <p class="motion-outcome"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 6c1.7-2 3.3-2 5 0s3.3 2 5 0M3 11c1.7-2 3.3-2 5 0s3.3 2 5 0"/></svg><span>Teilweise oder anders beschlossen</span></p>
             <p class="person-note">Fußgängerzone beschlossen, mit Lieferzeiten am Vormittag und zunächst auf ein Jahr befristet. Ergebnis im Original: „Einstimmig“ und „6 Ja-Stimmen, 3 Gegenstimmen“.</p>
           </li>
-          <li class="motion-entry" id="antrag-2020-01-30-4" data-factions="csu spd" data-year="2020" data-outcome="haushalt">
+          <li class="motion-entry" id="antrag-2020-01-30-4" data-factions="csu spd" data-year="2020" data-term="2014" data-outcome="haushalt">
             <p class="motion-meta"><span class="faction-tag" style="--faction: #202326; --on-faction: #ffffff">CSU</span> <span class="faction-tag" style="--faction: #e3000f; --on-faction: #ffffff">SPD</span> <span>30.01.2020, Stadtrat</span></p>
             <h3><a href="sitzungen.html?sitzung=2020-01-30#top-4">Haushaltsberatung Teil 2</a></h3>
-            <p class="motion-outcome is-open"><span class="motion-marker is-budget" aria-hidden="true">€</span><span>Ausgang der einzelnen Anträge fehlt</span></p>
+            <p class="motion-outcome is-open"><span class="motion-marker is-open is-budget" aria-hidden="true">€</span><span>Ausgang der einzelnen Anträge fehlt</span></p>
           </li>
-          <li class="motion-entry" id="antrag-2019-11-28-4" data-factions="frv" data-year="2019" data-outcome="abgelehnt">
+          <li class="motion-entry" id="antrag-2019-11-28-4" data-factions="frv" data-year="2019" data-term="2014" data-outcome="abgelehnt">
             <p class="motion-meta"><span class="faction-tag" style="--faction: #b78b2e; --on-faction: #1c1608">FRV</span> <span>28.11.2019, Stadtrat</span></p>
             <h3><a href="sitzungen.html?sitzung=2019-11-28#top-4">Antrag von Teilen der FRV-Fraktion vom 11.09.2018 zum Bebauungsplan XVII &quot;Philosophenweg“-Ost</a></h3>
             <p class="motion-outcome"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="m4 4 8 8M12 4l-8 8"/></svg><span>Abgelehnt</span></p>
             <p class="person-note">Die Ja-Stimmen galten dem Vorschlag, den Antrag abzulehnen. Ergebnis im Original: „19 Ja-Stimmen, 3 Gegenstimmen“.</p>
           </li>
-          <li class="motion-entry" id="antrag-2019-03-14-2" data-factions="csu frv" data-year="2019" data-outcome="haushalt">
+          <li class="motion-entry" id="antrag-2019-03-14-2" data-factions="csu frv" data-year="2019" data-term="2014" data-outcome="haushalt">
             <p class="motion-meta"><span class="faction-tag" style="--faction: #202326; --on-faction: #ffffff">CSU</span> <span class="faction-tag" style="--faction: #b78b2e; --on-faction: #1c1608">FRV</span> <span>14.03.2019, Stadtrat</span></p>
             <h3><a href="sitzungen.html?sitzung=2019-03-14#top-2">Haushaltsberatung Teil 2</a></h3>
-            <p class="motion-outcome is-open"><span class="motion-marker is-budget" aria-hidden="true">€</span><span>Ausgang der einzelnen Anträge fehlt</span></p>
+            <p class="motion-outcome is-open"><span class="motion-marker is-open is-budget" aria-hidden="true">€</span><span>Ausgang der einzelnen Anträge fehlt</span></p>
           </li>
-          <li class="motion-entry" id="antrag-2018-11-29-7" data-factions="frv" data-year="2018" data-outcome="verschoben">
+          <li class="motion-entry" id="antrag-2018-11-29-7" data-factions="frv" data-year="2018" data-term="2014" data-outcome="verschoben">
             <p class="motion-meta"><span class="faction-tag" style="--faction: #b78b2e; --on-faction: #1c1608">FRV</span> <span>29.11.2018, Stadtrat</span></p>
             <h3><a href="sitzungen.html?sitzung=2018-11-29#top-7">Bebauungsplan XVII &quot;Philosophenweg&quot; - Ost Antrag der FRV Rothenburg o.d.T auf Teilaufhebung des Bebauungsplanes XVII &quot;Philosophenweg&quot; (östlicher Teil)</a></h3>
             <p class="motion-outcome"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M5.5 3.5v9M10.5 3.5v9"/></svg><span>Vertagt oder abgesetzt</span></p>
             <p class="person-note">Der Stadtrat hat am 28.11.2019 darüber entschieden. Ergebnis im Original: „Abgesetzt“.</p>
           </li>
-          <li class="motion-entry" id="antrag-2018-05-17-1" data-factions="frv" data-year="2018" data-outcome="zurueckgezogen">
+          <li class="motion-entry" id="antrag-2018-05-17-1" data-factions="frv" data-year="2018" data-term="2014" data-outcome="zurueckgezogen">
             <p class="motion-meta"><span class="faction-tag" style="--faction: #b78b2e; --on-faction: #1c1608">FRV</span> <span>17.05.2018, Stadtrat</span></p>
             <h3><a href="sitzungen.html?sitzung=2018-05-17#top-1">Antrag auf Selbstverpflichtung des Stadtrats zum Haushalt</a></h3>
             <p class="motion-outcome"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M13 8H3.5M7 4 3 8l4 4"/></svg><span>Zurückgezogen</span></p>
             <p class="person-note">Die Verwaltung hatte vorgeschlagen, den Antrag abzulehnen. Ergebnis im Original: „Der Antrag wurde zurückgezogen“.</p>
           </li>
-          <li class="motion-entry" id="antrag-2018-03-12-1" data-factions="csu spd gruene" data-year="2018" data-outcome="haushalt">
+          <li class="motion-entry" id="antrag-2018-03-12-1" data-factions="csu spd gruene" data-year="2018" data-term="2014" data-outcome="haushalt">
             <p class="motion-meta"><span class="faction-tag" style="--faction: #202326; --on-faction: #ffffff">CSU</span> <span class="faction-tag" style="--faction: #e3000f; --on-faction: #ffffff">SPD</span> <span class="faction-tag" style="--faction: #3b7f24; --on-faction: #ffffff">Grüne</span> <span>12.03.2018, Stadtrat</span></p>
             <h3><a href="sitzungen.html?sitzung=2018-03-12#top-1">Haushaltsberatung Teil 1</a></h3>
-            <p class="motion-outcome is-open"><span class="motion-marker is-budget" aria-hidden="true">€</span><span>Ausgang der einzelnen Anträge fehlt</span></p>
+            <p class="motion-outcome is-open"><span class="motion-marker is-open is-budget" aria-hidden="true">€</span><span>Ausgang der einzelnen Anträge fehlt</span></p>
           </li>
-          <li class="motion-entry" id="antrag-2017-11-30-10" data-factions="csu" data-year="2017" data-outcome="zurueckgezogen">
+          <li class="motion-entry" id="antrag-2017-11-30-10" data-factions="csu" data-year="2017" data-term="2014" data-outcome="zurueckgezogen">
             <p class="motion-meta"><span class="faction-tag" style="--faction: #202326; --on-faction: #ffffff">CSU</span> <span>30.11.2017, Stadtrat</span></p>
             <h3><a href="sitzungen.html?sitzung=2017-11-30#top-10">Antrag der CSU-Fraktion auf Einrichtung von Fahrrad-Einstellmöglichkeiten im Schrannenhof</a></h3>
             <p class="motion-outcome"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M13 8H3.5M7 4 3 8l4 4"/></svg><span>Zurückgezogen</span></p>
             <p class="person-note">Vorgeschlagen waren dezentrale Abstellplätze statt einer Anlage im Schrannenhof. Ergebnis im Original: „Zurückgezogen“.</p>
           </li>
-          <li class="motion-entry" id="antrag-2017-03-16-3" data-factions="csu gruene" data-year="2017" data-outcome="haushalt">
+          <li class="motion-entry" id="antrag-2017-03-16-3" data-factions="csu gruene" data-year="2017" data-term="2014" data-outcome="haushalt">
             <p class="motion-meta"><span class="faction-tag" style="--faction: #202326; --on-faction: #ffffff">CSU</span> <span class="faction-tag" style="--faction: #3b7f24; --on-faction: #ffffff">Grüne</span> <span>16.03.2017, Stadtrat</span></p>
             <h3><a href="sitzungen.html?sitzung=2017-03-16#top-3">Haushaltsberatung Teil 2</a></h3>
-            <p class="motion-outcome is-open"><span class="motion-marker is-budget" aria-hidden="true">€</span><span>Ausgang der einzelnen Anträge fehlt</span></p>
+            <p class="motion-outcome is-open"><span class="motion-marker is-open is-budget" aria-hidden="true">€</span><span>Ausgang der einzelnen Anträge fehlt</span></p>
           </li>
-          <li class="motion-entry" id="antrag-2016-12-22-11" data-factions="csu" data-year="2016" data-outcome="fehlt">
+          <li class="motion-entry" id="antrag-2016-12-22-11" data-factions="csu" data-year="2016" data-term="2014" data-outcome="fehlt">
             <p class="motion-meta"><span class="faction-tag" style="--faction: #202326; --on-faction: #ffffff">CSU</span> <span>22.12.2016, Stadtrat</span></p>
             <h3><a href="sitzungen.html?sitzung=2016-12-22#top-11">Namensfindung Mehrzweckhalle</a></h3>
-            <p class="motion-outcome is-open"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"></svg><span>Ergebnis fehlt noch</span></p>
+            <p class="motion-outcome is-open"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M5.7 6.1a2.3 2.3 0 1 1 3.4 2C8.3 8.5 8 8.9 8 9.6M8 12.3v.01"/></svg><span>Ergebnis fehlt noch</span></p>
           </li>
-          <li class="motion-entry" id="antrag-2016-06-02-2" data-factions="frv gruene" data-year="2016" data-outcome="fehlt">
+          <li class="motion-entry" id="antrag-2016-06-02-2" data-factions="frv gruene" data-year="2016" data-term="2014" data-outcome="fehlt">
             <p class="motion-meta"><span class="faction-tag" style="--faction: #b78b2e; --on-faction: #1c1608">FRV</span> <span class="faction-tag" style="--faction: #3b7f24; --on-faction: #ffffff">Grüne</span> <span>02.06.2016, Stadtrat</span></p>
             <h3><a href="sitzungen.html?sitzung=2016-06-02#top-2">Bewohnerparkausweise – Geltungsbereich und Kriterien für die Ausstellung</a></h3>
-            <p class="motion-outcome is-open"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"></svg><span>Ergebnis fehlt noch</span></p>
+            <p class="motion-outcome is-open"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M5.7 6.1a2.3 2.3 0 1 1 3.4 2C8.3 8.5 8 8.9 8 9.6M8 12.3v.01"/></svg><span>Ergebnis fehlt noch</span></p>
           </li>
-          <li class="motion-entry" id="antrag-2016-02-18-4" data-factions="csu gruene" data-year="2016" data-outcome="haushalt">
+          <li class="motion-entry" id="antrag-2016-02-18-4" data-factions="csu gruene" data-year="2016" data-term="2014" data-outcome="haushalt">
             <p class="motion-meta"><span class="faction-tag" style="--faction: #202326; --on-faction: #ffffff">CSU</span> <span class="faction-tag" style="--faction: #3b7f24; --on-faction: #ffffff">Grüne</span> <span>18.02.2016, Stadtrat</span></p>
             <h3><a href="sitzungen.html?sitzung=2016-02-18#top-4">Haushaltsberatung Teil 2</a></h3>
-            <p class="motion-outcome is-open"><span class="motion-marker is-budget" aria-hidden="true">€</span><span>Ausgang der einzelnen Anträge fehlt</span></p>
+            <p class="motion-outcome is-open"><span class="motion-marker is-open is-budget" aria-hidden="true">€</span><span>Ausgang der einzelnen Anträge fehlt</span></p>
           </li>
-          <li class="motion-entry" id="antrag-2015-10-22-5" data-factions="gruene" data-year="2015" data-outcome="fehlt">
+          <li class="motion-entry" id="antrag-2015-10-22-5" data-factions="gruene" data-year="2015" data-term="2014" data-outcome="fehlt">
             <p class="motion-meta"><span class="faction-tag" style="--faction: #3b7f24; --on-faction: #ffffff">Grüne</span> <span>22.10.2015, Stadtrat</span></p>
             <h3><a href="sitzungen.html?sitzung=2015-10-22#top-5">Nachuntersuchung Parkraumkonzept - Umsetzung</a></h3>
-            <p class="motion-outcome is-open"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"></svg><span>Ergebnis fehlt noch</span></p>
+            <p class="motion-outcome is-open"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M5.7 6.1a2.3 2.3 0 1 1 3.4 2C8.3 8.5 8 8.9 8 9.6M8 12.3v.01"/></svg><span>Ergebnis fehlt noch</span></p>
           </li>
-          <li class="motion-entry" id="antrag-2015-06-25-3" data-factions="ur gruene" data-year="2015" data-outcome="fehlt">
+          <li class="motion-entry" id="antrag-2015-06-25-3" data-factions="ur gruene" data-year="2015" data-term="2014" data-outcome="fehlt">
             <p class="motion-meta"><span class="faction-tag" style="--faction: #3b7f24; --on-faction: #ffffff">Grüne</span> <span class="faction-tag" style="--faction: #55717f; --on-faction: #ffffff">UR</span> <span>25.06.2015, Stadtrat</span></p>
             <h3><a href="sitzungen.html?sitzung=2015-06-25#top-3">Antrag der Fraktion Bündnis 90/Die Grünen und der Fraktion Unabhängige Rothenburger: Resolution zu den Freihandelsabkommen TTIP, CETA und TISA</a></h3>
-            <p class="motion-outcome is-open"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"></svg><span>Ergebnis fehlt noch</span></p>
+            <p class="motion-outcome is-open"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M5.7 6.1a2.3 2.3 0 1 1 3.4 2C8.3 8.5 8 8.9 8 9.6M8 12.3v.01"/></svg><span>Ergebnis fehlt noch</span></p>
           </li>
-          <li class="motion-entry" id="antrag-2015-02-12-2" data-factions="csu ur gruene" data-year="2015" data-outcome="haushalt">
+          <li class="motion-entry" id="antrag-2015-02-12-2" data-factions="csu ur gruene" data-year="2015" data-term="2014" data-outcome="haushalt">
             <p class="motion-meta"><span class="faction-tag" style="--faction: #202326; --on-faction: #ffffff">CSU</span> <span class="faction-tag" style="--faction: #3b7f24; --on-faction: #ffffff">Grüne</span> <span class="faction-tag" style="--faction: #55717f; --on-faction: #ffffff">UR</span> <span>12.02.2015, Stadtrat</span></p>
             <h3><a href="sitzungen.html?sitzung=2015-02-12#top-2">Haushaltsberatung Teil 2</a></h3>
-            <p class="motion-outcome is-open"><span class="motion-marker is-budget" aria-hidden="true">€</span><span>Ausgang der einzelnen Anträge fehlt</span></p>
+            <p class="motion-outcome is-open"><span class="motion-marker is-open is-budget" aria-hidden="true">€</span><span>Ausgang der einzelnen Anträge fehlt</span></p>
           </li>
-          <li class="motion-entry" id="antrag-2014-10-23-9" data-factions="spd" data-year="2014" data-outcome="fehlt">
+          <li class="motion-entry" id="antrag-2014-10-23-9" data-factions="spd" data-year="2014" data-term="2014" data-outcome="fehlt">
             <p class="motion-meta"><span class="faction-tag" style="--faction: #e3000f; --on-faction: #ffffff">SPD</span> <span>23.10.2014, Stadtrat</span></p>
             <h3><a href="sitzungen.html?sitzung=2014-10-23#top-9">Antrag der SPD-Fraktion auf künftigen Verzicht von 2-Jahresbefristungen bei der Neueinstellung von Mitarbeitern/innen</a></h3>
-            <p class="motion-outcome is-open"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"></svg><span>Ergebnis fehlt noch</span></p>
+            <p class="motion-outcome is-open"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M5.7 6.1a2.3 2.3 0 1 1 3.4 2C8.3 8.5 8 8.9 8 9.6M8 12.3v.01"/></svg><span>Ergebnis fehlt noch</span></p>
           </li>
-          <li class="motion-entry" id="antrag-2014-07-24-14" data-factions="csu frv spd" data-year="2014" data-outcome="fehlt">
+          <li class="motion-entry" id="antrag-2014-07-24-14" data-factions="csu frv spd" data-year="2014" data-term="2014" data-outcome="fehlt">
             <p class="motion-meta"><span class="faction-tag" style="--faction: #202326; --on-faction: #ffffff">CSU</span> <span class="faction-tag" style="--faction: #e3000f; --on-faction: #ffffff">SPD</span> <span class="faction-tag" style="--faction: #b78b2e; --on-faction: #1c1608">FRV</span> <span>24.07.2014, Stadtrat</span></p>
             <h3><a href="sitzungen.html?sitzung=2014-07-24#top-14">Anträge zur Wiederanbringung der Autobahn-Hinweisschilder &quot;Metropolregion Nürnberg&quot; und Neugestaltung der touristischen Hinweistafeln</a></h3>
-            <p class="motion-outcome is-open"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"></svg><span>Ergebnis fehlt noch</span></p>
+            <p class="motion-outcome is-open"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M5.7 6.1a2.3 2.3 0 1 1 3.4 2C8.3 8.5 8 8.9 8 9.6M8 12.3v.01"/></svg><span>Ergebnis fehlt noch</span></p>
           </li>
-          <li class="motion-entry" id="antrag-2014-06-26-3" data-factions="csu" data-year="2014" data-outcome="fehlt">
+          <li class="motion-entry" id="antrag-2014-06-26-3" data-factions="csu" data-year="2014" data-term="2014" data-outcome="fehlt">
             <p class="motion-meta"><span class="faction-tag" style="--faction: #202326; --on-faction: #ffffff">CSU</span> <span>26.06.2014, Stadtrat</span></p>
             <h3><a href="sitzungen.html?sitzung=2014-06-26#top-3">Antrag auf Einrichtung von Jugend-, Senioren- und Ausländer-/Integrationsbeiräten/- innen</a></h3>
-            <p class="motion-outcome is-open"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"></svg><span>Ergebnis fehlt noch</span></p>
+            <p class="motion-outcome is-open"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M5.7 6.1a2.3 2.3 0 1 1 3.4 2C8.3 8.5 8 8.9 8 9.6M8 12.3v.01"/></svg><span>Ergebnis fehlt noch</span></p>
           </li>
-          <li class="motion-entry" id="antrag-2014-02-06-1" data-factions="csu frv" data-year="2014" data-outcome="haushalt">
+          <li class="motion-entry" id="antrag-2014-02-06-1" data-factions="csu frv" data-year="2014" data-term="2008" data-outcome="haushalt">
             <p class="motion-meta"><span class="faction-tag" style="--faction: #202326; --on-faction: #ffffff">CSU</span> <span class="faction-tag" style="--faction: #b78b2e; --on-faction: #1c1608">FRV</span> <span>06.02.2014, Stadtrat</span></p>
             <h3><a href="sitzungen.html?sitzung=2014-02-06#top-1">Haushaltsberatung Teil 2</a></h3>
-            <p class="motion-outcome is-open"><span class="motion-marker is-budget" aria-hidden="true">€</span><span>Ausgang der einzelnen Anträge fehlt</span></p>
+            <p class="motion-outcome is-open"><span class="motion-marker is-open is-budget" aria-hidden="true">€</span><span>Ausgang der einzelnen Anträge fehlt</span></p>
           </li>
-          <li class="motion-entry" id="antrag-2013-09-26-3" data-factions="csu" data-year="2013" data-outcome="fehlt">
+          <li class="motion-entry" id="antrag-2013-09-26-3" data-factions="csu" data-year="2013" data-term="2008" data-outcome="fehlt">
             <p class="motion-meta"><span class="faction-tag" style="--faction: #202326; --on-faction: #ffffff">CSU</span> <span>26.09.2013, Stadtrat</span></p>
             <h3><a href="sitzungen.html?sitzung=2013-09-26#top-3">Neubesetzung Bauausschuss</a></h3>
-            <p class="motion-outcome is-open"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"></svg><span>Ergebnis fehlt noch</span></p>
+            <p class="motion-outcome is-open"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M5.7 6.1a2.3 2.3 0 1 1 3.4 2C8.3 8.5 8 8.9 8 9.6M8 12.3v.01"/></svg><span>Ergebnis fehlt noch</span></p>
           </li>
-          <li class="motion-entry" id="antrag-2013-03-07-1" data-factions="csu ur gruene" data-year="2013" data-outcome="haushalt">
+          <li class="motion-entry" id="antrag-2013-03-07-1" data-factions="csu ur gruene" data-year="2013" data-term="2008" data-outcome="haushalt">
             <p class="motion-meta"><span class="faction-tag" style="--faction: #202326; --on-faction: #ffffff">CSU</span> <span class="faction-tag" style="--faction: #3b7f24; --on-faction: #ffffff">Grüne</span> <span class="faction-tag" style="--faction: #55717f; --on-faction: #ffffff">UR</span> <span>07.03.2013, Stadtrat</span></p>
             <h3><a href="sitzungen.html?sitzung=2013-03-07#top-1">Haushaltsberatung Teil 2</a></h3>
-            <p class="motion-outcome is-open"><span class="motion-marker is-budget" aria-hidden="true">€</span><span>Ausgang der einzelnen Anträge fehlt</span></p>
+            <p class="motion-outcome is-open"><span class="motion-marker is-open is-budget" aria-hidden="true">€</span><span>Ausgang der einzelnen Anträge fehlt</span></p>
           </li>
-          <li class="motion-entry" id="antrag-2013-03-07-4" data-factions="frv" data-year="2013" data-outcome="fehlt">
+          <li class="motion-entry" id="antrag-2013-03-07-4" data-factions="frv" data-year="2013" data-term="2008" data-outcome="fehlt">
             <p class="motion-meta"><span class="faction-tag" style="--faction: #b78b2e; --on-faction: #1c1608">FRV</span> <span>07.03.2013, Stadtrat</span></p>
             <h3><a href="sitzungen.html?sitzung=2013-03-07#top-4">Bestellung eines Musikschulpflegers</a></h3>
-            <p class="motion-outcome is-open"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"></svg><span>Ergebnis fehlt noch</span></p>
+            <p class="motion-outcome is-open"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M5.7 6.1a2.3 2.3 0 1 1 3.4 2C8.3 8.5 8 8.9 8 9.6M8 12.3v.01"/></svg><span>Ergebnis fehlt noch</span></p>
           </li>
-          <li class="motion-entry" id="antrag-2012-11-29-9" data-factions="frv" data-year="2012" data-outcome="fehlt">
+          <li class="motion-entry" id="antrag-2012-11-29-9" data-factions="frv" data-year="2012" data-term="2008" data-outcome="fehlt">
             <p class="motion-meta"><span class="faction-tag" style="--faction: #b78b2e; --on-faction: #1c1608">FRV</span> <span>29.11.2012, Stadtrat</span></p>
             <h3><a href="sitzungen.html?sitzung=2012-11-29#top-9">Antrag der FRV-Fraktion wegen Anschaffung zusätzlicher Sitzplatzmöglichkeiten in der Friedhofskapelle</a></h3>
-            <p class="motion-outcome is-open"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"></svg><span>Ergebnis fehlt noch</span></p>
+            <p class="motion-outcome is-open"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M5.7 6.1a2.3 2.3 0 1 1 3.4 2C8.3 8.5 8 8.9 8 9.6M8 12.3v.01"/></svg><span>Ergebnis fehlt noch</span></p>
           </li>
-          <li class="motion-entry" id="antrag-2012-03-29-1-3" data-factions="csu" data-year="2012" data-outcome="haushalt">
+          <li class="motion-entry" id="antrag-2012-03-29-1-3" data-factions="csu" data-year="2012" data-term="2008" data-outcome="haushalt">
             <p class="motion-meta"><span class="faction-tag" style="--faction: #202326; --on-faction: #ffffff">CSU</span> <span>29.03.2012, Stadtrat</span></p>
             <h3><a href="sitzungen.html?sitzung=2012-03-29#top-1.3">Anträge der CSU-Fraktion zum Haushalt 2012</a></h3>
-            <p class="motion-outcome is-open"><span class="motion-marker is-budget" aria-hidden="true">€</span><span>Ausgang der einzelnen Anträge fehlt</span></p>
+            <p class="motion-outcome is-open"><span class="motion-marker is-open is-budget" aria-hidden="true">€</span><span>Ausgang der einzelnen Anträge fehlt</span></p>
           </li>
-          <li class="motion-entry" id="antrag-2012-03-08-1" data-factions="csu frv gruene" data-year="2012" data-outcome="haushalt">
+          <li class="motion-entry" id="antrag-2012-03-08-1" data-factions="csu frv gruene" data-year="2012" data-term="2008" data-outcome="haushalt">
             <p class="motion-meta"><span class="faction-tag" style="--faction: #202326; --on-faction: #ffffff">CSU</span> <span class="faction-tag" style="--faction: #b78b2e; --on-faction: #1c1608">FRV</span> <span class="faction-tag" style="--faction: #3b7f24; --on-faction: #ffffff">Grüne</span> <span>08.03.2012, Stadtrat</span></p>
             <h3><a href="sitzungen.html?sitzung=2012-03-08#top-1">Haushaltsberatung 2012 Teil 2</a></h3>
-            <p class="motion-outcome is-open"><span class="motion-marker is-budget" aria-hidden="true">€</span><span>Ausgang der einzelnen Anträge fehlt</span></p>
+            <p class="motion-outcome is-open"><span class="motion-marker is-open is-budget" aria-hidden="true">€</span><span>Ausgang der einzelnen Anträge fehlt</span></p>
           </li>
-          <li class="motion-entry" id="antrag-2012-01-26-9" data-factions="spd" data-year="2012" data-outcome="mitteilung">
+          <li class="motion-entry" id="antrag-2012-01-26-9" data-factions="spd" data-year="2012" data-term="2008" data-outcome="mitteilung">
             <p class="motion-meta"><span class="faction-tag" style="--faction: #e3000f; --on-faction: #ffffff">SPD</span> <span>26.01.2012, Stadtrat</span></p>
             <h3><a href="sitzungen.html?sitzung=2012-01-26#top-9">Erarbeitung und Veröffentlichung eines Leitbildes für die Stadt Rothenburg ob der Tauber</a></h3>
-            <p class="motion-outcome is-open"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"></svg><span>Nur Mitteilung, kein Beschluss vorgesehen</span></p>
+            <p class="motion-outcome is-open"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 7.5V12M8 4.3v.01"/></svg><span>Nur Mitteilung, kein Beschluss vorgesehen</span></p>
           </li>
-          <li class="motion-entry" id="antrag-2011-05-26-3" data-factions="frv" data-year="2011" data-outcome="fehlt">
+          <li class="motion-entry" id="antrag-2011-05-26-3" data-factions="frv" data-year="2011" data-term="2008" data-outcome="fehlt">
             <p class="motion-meta"><span class="faction-tag" style="--faction: #b78b2e; --on-faction: #1c1608">FRV</span> <span>26.05.2011, Stadtrat</span></p>
             <h3><a href="sitzungen.html?sitzung=2011-05-26#top-3">Neubesetzung der Ausschüsse</a></h3>
-            <p class="motion-outcome is-open"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"></svg><span>Ergebnis fehlt noch</span></p>
+            <p class="motion-outcome is-open"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M5.7 6.1a2.3 2.3 0 1 1 3.4 2C8.3 8.5 8 8.9 8 9.6M8 12.3v.01"/></svg><span>Ergebnis fehlt noch</span></p>
           </li>
-          <li class="motion-entry" id="antrag-2011-05-26-8" data-factions="csu" data-year="2011" data-outcome="fehlt">
+          <li class="motion-entry" id="antrag-2011-05-26-8" data-factions="csu" data-year="2011" data-term="2008" data-outcome="fehlt">
             <p class="motion-meta"><span class="faction-tag" style="--faction: #202326; --on-faction: #ffffff">CSU</span> <span>26.05.2011, Stadtrat</span></p>
             <h3><a href="sitzungen.html?sitzung=2011-05-26#top-8">Antrag der Stadträtin Edith Hümmer, Stadtrat Seiferlein und der CSU-Fraktion zur Aussetzung des Stadtratsbeschlusses vom 27.01.2011 auf Entfernung der Autobahn-Hinweisschilder &quot;Metropolregion Nürnberg&quot;</a></h3>
-            <p class="motion-outcome is-open"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"></svg><span>Ergebnis fehlt noch</span></p>
+            <p class="motion-outcome is-open"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M5.7 6.1a2.3 2.3 0 1 1 3.4 2C8.3 8.5 8 8.9 8 9.6M8 12.3v.01"/></svg><span>Ergebnis fehlt noch</span></p>
           </li>
-          <li class="motion-entry" id="antrag-2011-03-31-5" data-factions="spd" data-year="2011" data-outcome="fehlt">
+          <li class="motion-entry" id="antrag-2011-03-31-5" data-factions="spd" data-year="2011" data-term="2008" data-outcome="fehlt">
             <p class="motion-meta"><span class="faction-tag" style="--faction: #e3000f; --on-faction: #ffffff">SPD</span> <span>31.03.2011, Stadtrat</span></p>
             <h3><a href="sitzungen.html?sitzung=2011-03-31#top-5">Änderung der Sondernutzungssatzung; Warenpräsentation</a></h3>
-            <p class="motion-outcome is-open"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"></svg><span>Ergebnis fehlt noch</span></p>
+            <p class="motion-outcome is-open"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M5.7 6.1a2.3 2.3 0 1 1 3.4 2C8.3 8.5 8 8.9 8 9.6M8 12.3v.01"/></svg><span>Ergebnis fehlt noch</span></p>
           </li>
-          <li class="motion-entry" id="antrag-2011-02-24-1" data-factions="csu" data-year="2011" data-outcome="haushalt">
+          <li class="motion-entry" id="antrag-2011-02-24-1" data-factions="csu" data-year="2011" data-term="2008" data-outcome="haushalt">
             <p class="motion-meta"><span class="faction-tag" style="--faction: #202326; --on-faction: #ffffff">CSU</span> <span>24.02.2011, Stadtrat</span></p>
             <h3><a href="sitzungen.html?sitzung=2011-02-24#top-1">Haushaltsberatung Teil 2</a></h3>
-            <p class="motion-outcome is-open"><span class="motion-marker is-budget" aria-hidden="true">€</span><span>Ausgang der einzelnen Anträge fehlt</span></p>
+            <p class="motion-outcome is-open"><span class="motion-marker is-open is-budget" aria-hidden="true">€</span><span>Ausgang der einzelnen Anträge fehlt</span></p>
           </li>
-          <li class="motion-entry" id="antrag-2011-01-27-7" data-factions="spd" data-year="2011" data-outcome="fehlt">
+          <li class="motion-entry" id="antrag-2011-01-27-7" data-factions="spd" data-year="2011" data-term="2008" data-outcome="fehlt">
             <p class="motion-meta"><span class="faction-tag" style="--faction: #e3000f; --on-faction: #ffffff">SPD</span> <span>27.01.2011, Stadtrat</span></p>
             <h3><a href="sitzungen.html?sitzung=2011-01-27#top-7">Autobahnschilder &quot;Metropolregion Nürnberg&quot;</a></h3>
-            <p class="motion-outcome is-open"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"></svg><span>Ergebnis fehlt noch</span></p>
+            <p class="motion-outcome is-open"><svg class="motion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M5.7 6.1a2.3 2.3 0 1 1 3.4 2C8.3 8.5 8 8.9 8 9.6M8 12.3v.01"/></svg><span>Ergebnis fehlt noch</span></p>
           </li>
       </ul>
       <button type="button" class="search-button" id="motionMore" hidden>Alle Einträge anzeigen</button>
@@ -1340,10 +1631,10 @@
           </span>
         </p>
         <details class="ai-information">
-          <summary>Idee vom Menschen, umgesetzt mit KI: rund 480 Mio. Tokens</summary>
+          <summary>Idee vom Menschen, umgesetzt mit KI: rund 490 Mio. Tokens</summary>
           <p>Idee, Konzept und Überlegungen stammen von Alexander Schnapper, einem Menschen. Claude Code schreibt einen großen Teil von Code, Tests und Texten. Was gebaut und veröffentlicht wird, entscheidet der Mensch.</p>
           <p>Tokens sind kurze Textstücke. Gezählt sind alle, die Claude Code vom 28.12.2026 bis 01.01.2027 für dieses Projekt verarbeitet hat. 96 Prozent davon sind der bisherige Verlauf, den die KI bei jedem Schritt erneut liest. Für die Zeit davor gibt es keine Zahlen.</p>
-          <p>Gebaut wurde mit einem Pro-Abo. Ohne Abo hätte das nach den Listenpreisen von Anthropic etwa 270 US-Dollar gekostet.</p>
+          <p>Gebaut wurde mit einem Pro-Abo. Ohne Abo hätte das nach den Listenpreisen von Anthropic etwa 280 US-Dollar gekostet.</p>
         </details>
       </div>
     </div>
