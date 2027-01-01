@@ -24,6 +24,9 @@ Seite lädt diese Datei vor den anderen CSS-Dateien.
   die Zahl mal 4 px. Innenabstand von Karten: `--space-6`, auf dem Smartphone
   `--space-4` an den Seiten, ebenso der Rand der Seite. `--space-4` trennt
   Absätze und Karten im Raster, `--space-6` Abschnitte.
+- **Externe Links:** Jeder Link mit `https://` bekommt von selbst den Zusatz „(externer
+  Link) ↗“ (`seatmap.css`). Interne Links deshalb immer relativ schreiben. Hat ein
+  externer Link ein `aria-label`, gehört „(externer Link)“ auch dort hinein.
 - **Schatten:** nur für Flächen, die über anderen liegen (`--shadow-popover`).
   Karten heben sich durch Fläche und Rahmen ab.
 - **Verläufe:** nur, wenn sie etwas bedeuten, wie die Schraffur für Planwerte.

@@ -9,7 +9,7 @@ unverändert.
 - Duzen, wenn die Seite jemanden direkt anspricht: „Wähle ein Thema, um die
   gezählten Punkte zu sehen.“ „Sie“ kommt nicht vor.
 - Knöpfe, Links und Überschriften bleiben kurz und ohne Anrede: „Auswahl
-  zurücksetzen“, „Original ansehen“.
+  zurücksetzen“, „Original bei der Stadt ansehen“.
 - Kurze Sätze, das Wichtigste zuerst. Keine Floskeln und keine Ausrufezeichen.
 - Sachlich bleiben: nichts bewerten, keine Fraktion hervorheben, die Stadt und
   ihre Website nicht abwerten.

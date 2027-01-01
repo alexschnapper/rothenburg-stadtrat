@@ -300,7 +300,7 @@ function sourceItems(budget, history, year) {
 
   if (document) {
     const link = document.url
-      ? `<a href="${document.url}" target="_blank" rel="noopener">Original als PDF</a>`
+      ? `<a href="${document.url}" target="_blank" rel="noopener">Original der Stadt als PDF</a>`
       : `das Original steht im
             ${archive}`;
 

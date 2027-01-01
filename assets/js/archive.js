@@ -160,7 +160,7 @@ function createArchiveItem(meeting, isAvailable, isShown, counts) {
 
   if (!isAvailable) {
     const links = [
-      [uiText("archive.original", "Original ansehen"), agendaUrl],
+      [uiText("archive.original", "Original bei der Stadt ansehen"), agendaUrl],
       [
         uiText("archive.contribute", "Unterlagen beitragen"),
         contributeUrl(meeting, label)
@@ -173,7 +173,10 @@ function createArchiveItem(meeting, isAvailable, isShown, counts) {
       link.href = href;
       link.target = "_blank";
       link.rel = "noopener";
-      link.setAttribute("aria-label", `${text}: ${longDate}, ${label}`);
+      link.setAttribute(
+        "aria-label",
+        `${text} (externer Link): ${longDate}, ${label}`
+      );
       status.append(" · ", link);
     }
   }

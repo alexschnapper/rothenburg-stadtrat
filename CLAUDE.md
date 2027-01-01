@@ -109,7 +109,7 @@ The municipality's name, addresses (site, repository, council information system
 
 ### Design
 
-`assets/css/tokens.css` holds the shared colors, font sizes, radii, spacing steps, and shadows; every page loads it before the other stylesheets. Use its variables for text, surfaces, and borders. The drawings (room, monitor, map) and charts keep their own values. Rules and exceptions are in `docs/design.md`.
+`assets/css/tokens.css` holds the shared colors, font sizes, radii, spacing steps, and shadows; every page loads it before the other stylesheets. Use its variables for text, surfaces, and borders. The drawings (room, monitor, map) and charts keep their own values. Rules and exceptions are in `docs/design.md`. Links starting with `https://` get the suffix „(externer Link) ↗“ from one CSS rule in `seatmap.css`, so keep internal links relative; an external link with an `aria-label` must repeat „(externer Link)“ there.
 
 ### UI texts
 
