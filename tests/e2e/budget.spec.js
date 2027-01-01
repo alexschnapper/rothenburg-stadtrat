@@ -693,7 +693,7 @@ test.describe("Seiten der Haushaltsjahre", () => {
   test("passen auf schmale Bildschirme", async ({ page }) => {
     await page.setViewportSize({ width: 320, height: 700 });
     await page.goto("/haushalt/2025.html");
-    await page.locator(".area > summary").first().click();
+    await page.locator("#budgetAreas summary").first().click();
 
     const { overflow, heights } = await page.evaluate(() => ({
       overflow:
