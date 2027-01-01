@@ -67,6 +67,7 @@ Die Versionsnummern folgen [Semantic Versioning](https://semver.org/lang/de/).
 
 ### Changed
 
+- Änderungen sammeln sich auf dem Branch `next` und gehen mit einem Sammel-PR gemeinsam online; die Tests laufen auch dort
 - Vorschaubild beim Teilen von Links: fünf aufgefächerte Karten mit Ausschnitten der Website statt der drei Symbole, auch oben im README
 - README: Bilder aller Bereiche am Desktop und auf dem Smartphone, Funktionen zum Aufklappen, aktueller Projektstand
 - Datenmodell: das leere Feld `committees` in `council-members.json` und die nie sichtbare Zeile im Sitzplan entfernt, die Ausschüsse stehen in `committee-members.json`

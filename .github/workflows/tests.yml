@@ -4,6 +4,8 @@ on:
   push:
     branches:
       - main
+      # Sammelbranch vor der Veröffentlichung, siehe CONTRIBUTING.md
+      - next
   pull_request:
 
 permissions:
@@ -11,7 +13,7 @@ permissions:
 
 # Neuer Stand im selben PR: alten Lauf abbrechen. Die PR-Nummer statt des
 # Branchnamens, damit gleich benannte Branches aus Forks sich nicht stören.
-# Läufe auf main haben je eine eigene Gruppe und werden nie abgebrochen.
+# Läufe auf main und next haben je eine eigene Gruppe und werden nie abgebrochen.
 concurrency:
   group: tests-${{ github.event.pull_request.number || github.run_id }}
   cancel-in-progress: true
@@ -77,7 +79,7 @@ jobs:
           name: playwright-report-${{ matrix.id }}
           path: playwright-report/
 
-  # Einzige Pflichtprüfung im Ruleset "Protect main": Name nicht ändern.
+  # Einzige Pflichtprüfung in den Rulesets "Protect main" und "Protect next": Name nicht ändern.
   # always() ist nötig, weil ein übersprungener Job als bestanden gilt.
   tests:
     name: tests
