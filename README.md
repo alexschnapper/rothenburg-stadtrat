@@ -90,6 +90,38 @@ zum Stöbern einladen, ohne Vorwissen, auch auf dem Smartphone und mit Hilfsmitt
 Rothenburg ob der Tauber ist das erste Beispiel. Langfristig sollen auch andere
 Kommunen die Bausteine nutzen können.
 
+## Mensch und KI
+
+Idee, Konzept und Überlegungen stammen von Alexander Schnapper, einem Menschen.
+Bei der Umsetzung hilft KI: [Claude Code](https://claude.com/claude-code) schreibt
+einen großen Teil von Code, Tests und Texten. Was gebaut und veröffentlicht wird,
+entscheidet der Mensch.
+
+Wie viel die KI dafür verarbeitet, misst man in Tokens, das sind kurze Textstücke.
+
+<!-- token-usage:start -->
+Gezählt vom 28.12.2026 bis 01.01.2027:
+
+| Monat | Geschrieben | Neu gelesen | Erneut gelesen | Kosten ohne Abo, etwa |
+|-------|------------:|------------:|---------------:|----------------------:|
+| 12/2026 | 3,04 Mio. | 14,07 Mio. | 415,86 Mio. | 241 $ |
+| 01/2027 | 0,08 Mio. | 0,42 Mio. | 16,54 Mio. | 8 $ |
+| **Gesamt** | 3,12 Mio. | 14,49 Mio. | 432,40 Mio. | 249 $ |
+<!-- token-usage:end -->
+
+- **Geschrieben** ist alles, was die KI ausgibt: Code, Texte und Zwischenschritte.
+- **Erneut gelesen** ist der größte Teil: Bei jedem Schritt liest die KI den
+  bisherigen Verlauf noch einmal. Das kostet je Token nur einen Bruchteil.
+- **Kosten ohne Abo** sind eine Schätzung in US-Dollar nach den
+  [Listenpreisen von Anthropic](https://platform.claude.com/docs/en/about-claude/pricing),
+  ohne Steuern. Gebaut wurde das Projekt mit einem Pro-Abo.
+- **Nicht enthalten** sind die Zeit vor dem ersten gezählten Tag (das Projekt
+  begann im August 2026), andere Computer und Gespräche außerhalb von Claude Code.
+
+Die Zahlen je Tag und Modell stehen in
+[docs/token-usage.json](docs/token-usage.json). `npm run count:tokens` zählt auf dem
+Computer des Entwicklers weiter und speichert nur Summen, keine Gespräche.
+
 ## Funktionen
 
 Ein Klick auf einen Bereich zeigt die Einzelheiten.

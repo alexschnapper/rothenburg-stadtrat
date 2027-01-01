@@ -115,6 +115,10 @@ Wording rules (informal "du" for direct address, neutral labels, terms, numbers)
 
 Static markup binds to `ui-texts.json` through `data-ui-text` / `data-ui-aria-label` / `data-ui-placeholder` attributes holding a dot path; JS uses `uiText("path", "fallback")`. The text in the HTML is a fallback, so change both. `index.html` and the budget pages keep their own texts in the HTML. Required keys are listed in `tests/unit/ui-texts.test.js`.
 
+### Token count
+
+`npm run count:tokens` reads the local Claude Code transcripts and updates `docs/token-usage.json` (totals per day and model, never conversation content) and the table between the markers in `README.md`. Run it before opening a PR: transcripts are deleted after about 30 days, and saved days are kept. It stops at a model without a price: look the price up on Anthropic's pricing page, never guess it. Costs are stored as calculated on the day of the count, so a price change does not alter earlier days once their transcripts are gone.
+
 ### Version and build info
 
 `package.json` is the source of the release version. On a version bump run `npm run generate:pages` for the footers and update the assertions in `tests/e2e/seatmap.spec.js` and `tests/e2e/navigation.spec.js`.
