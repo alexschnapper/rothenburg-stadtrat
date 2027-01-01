@@ -1,7 +1,10 @@
 # Stadtrat Rothenburg ob der Tauber
 
-Direkt durchstöbern: Sitzplan, Sitzungen und Haushalt, schneller zu finden und
-durchsuchbar.
+Wer sitzt im Stadtrat, worüber wird beraten und wo geht das Geld hin? Mitglieder,
+Sitzungen, Beschlüsse und Haushalt zum Stöbern und Durchsuchen, ohne erst
+PDF-Pakete zu öffnen.
+
+**[Zur Website](https://alexschnapper.github.io/rothenburg-stadtrat/)**
 
 [![Tests](https://github.com/alexschnapper/rothenburg-stadtrat/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/alexschnapper/rothenburg-stadtrat/actions/workflows/tests.yml)
 [![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-online-success)](https://alexschnapper.github.io/rothenburg-stadtrat/)
@@ -20,33 +23,60 @@ durchsuchbar.
 
 ## Was die Seite zeigt
 
-| Bereich | Inhalt |
-|---------|--------|
-| [Stadtrat](https://alexschnapper.github.io/rothenburg-stadtrat/stadtrat.html) | Stadtspitze, Fraktionen mit allen Mitgliedern und Ausschüsse mit Besetzung und nächster Sitzung |
-| [Sitzplan](https://alexschnapper.github.io/rothenburg-stadtrat/sitzplan.html) | Fraktionen mit Mitgliedern, Stadtspitze und Verwaltung im Sitzungssaal |
-| [Sitzungen](https://alexschnapper.github.io/rothenburg-stadtrat/sitzungen.html) | nächste Stadtratssitzung mit Countdown, dazu lesbare Tagesordnungen von Stadtrat und Ausschüssen |
-| [Haushalt](https://alexschnapper.github.io/rothenburg-stadtrat/haushalt.html) | Entwicklung über die Jahre, eigene Seiten für die Jahre 2011 bis 2027 |
-| [Karte der Vorhaben](https://alexschnapper.github.io/rothenburg-stadtrat/vorhabenkarte.html) | wo die Stadt von 2027 bis 2030 investieren will, als Karte und Liste |
-| [Quiz](https://alexschnapper.github.io/rothenburg-stadtrat/quiz.html) | drei Spiele zu Tagesordnungen, Beträgen und Orten |
-| [Neuigkeiten](https://alexschnapper.github.io/rothenburg-stadtrat/neuigkeiten.html) | was dazugekommen ist, nach Tagen |
+[![Übersicht mit Neuigkeiten, nächster Sitzung, Sitzverteilung und Haushalt](docs/images/readme-overview.png)](https://alexschnapper.github.io/rothenburg-stadtrat/)
 
-Einstieg ist die [Übersicht](https://alexschnapper.github.io/rothenburg-stadtrat/). Die Demo auf GitHub Pages zeigt den aktuellen Stand von `main`.
+Die [Übersicht](https://alexschnapper.github.io/rothenburg-stadtrat/) ist der Einstieg. Von dort geht es in die Bereiche:
 
-## Dokumentation
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://alexschnapper.github.io/rothenburg-stadtrat/stadtrat.html"><img src="docs/images/readme-council.png" alt="Seite Stadtrat: Stadtspitze, Sitzverteilung als Fächer und die fünf Ausschüsse"></a>
+      <br><strong><a href="https://alexschnapper.github.io/rothenburg-stadtrat/stadtrat.html">Stadtrat</a></strong><br>
+      Alle Mitglieder mit Fraktion, Ausschüssen und weiteren Aufgaben, mit Link zum Beschluss
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://alexschnapper.github.io/rothenburg-stadtrat/sitzungen.html"><img src="docs/images/readme-sessions.png" alt="Suche nach Spielplatz mit Filtern und 23 Treffern"></a>
+      <br><strong><a href="https://alexschnapper.github.io/rothenburg-stadtrat/sitzungen.html">Sitzungen</a></strong><br>
+      Nächste Sitzung, Tagesordnungen, Beschlüsse und eine Suche über alles
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://alexschnapper.github.io/rothenburg-stadtrat/haushalt.html"><img src="docs/images/readme-budget.png" alt="Seite Haushalt: Stand des Entwurfs 2027 und Karten für jedes Haushaltsjahr"></a>
+      <br><strong><a href="https://alexschnapper.github.io/rothenburg-stadtrat/haushalt.html">Haushalt</a></strong><br>
+      Einnahmen, Ausgaben und Schulden ab 2011, mit eigener Seite für jedes Jahr
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://alexschnapper.github.io/rothenburg-stadtrat/vorhabenkarte.html"><img src="docs/images/readme-project-map.png" alt="Karte mit Piktogrammen für die Orte, daneben Ausgaben und Vorhaben eines Orts"></a>
+      <br><strong><a href="https://alexschnapper.github.io/rothenburg-stadtrat/vorhabenkarte.html">Karte der Vorhaben</a></strong><br>
+      Wo die Stadt von 2027 bis 2030 investieren will, als Karte und Liste
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://alexschnapper.github.io/rothenburg-stadtrat/sitzplan.html"><img src="docs/images/readme-seatmap.png" alt="Plan des Sitzungssaals mit Fraktionsbereichen, daneben Angaben zum Oberbürgermeister"></a>
+      <br><strong><a href="https://alexschnapper.github.io/rothenburg-stadtrat/sitzplan.html">Sitzplan</a></strong><br>
+      Wo Fraktionen, Stadtspitze, Verwaltung und Gäste im Saal sitzen
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://alexschnapper.github.io/rothenburg-stadtrat/quiz.html"><img src="docs/images/readme-quiz.png" alt="Auswahl der Quizspiele: Wo liegt das, Zeitstrahl, Schätzrunde und gemischt"></a>
+      <br><strong><a href="https://alexschnapper.github.io/rothenburg-stadtrat/quiz.html">Quiz</a></strong><br>
+      Drei Spiele zu Orten, Tagesordnungen und Beträgen
+    </td>
+  </tr>
+</table>
 
-| Dokument | Inhalt |
-|----------|--------|
-| [README.md](README.md) | Projektüberblick |
-| [ROADMAP.md](ROADMAP.md) | Geplante Entwicklung |
-| [CHANGELOG.md](CHANGELOG.md) | Änderungen je Version |
-| [CONTRIBUTING.md](CONTRIBUTING.md) | Lokale Entwicklung |
-| [docs/data-model.md](docs/data-model.md) | Datenmodell und Architektur |
-| [docs/pdf-findings.md](docs/pdf-findings.md) | Erkenntnisse beim Auslesen der PDFs |
-| [docs/writing.md](docs/writing.md) | Regeln für Texte |
-| [docs/design.md](docs/design.md) | Regeln für die Gestaltung |
-| [docs/faction-area-concept.md](docs/faction-area-concept.md) | Konzept der Fraktionsbereiche |
-| [docs/faction-area-data-model.md](docs/faction-area-data-model.md) | Architekturentscheidung zu Fraktionsbereichen |
-| [docs/build-information.md](docs/build-information.md) | Versions- und Buildinformationen |
+Dazu kommen die [Neuigkeiten](https://alexschnapper.github.io/rothenburg-stadtrat/neuigkeiten.html), auch als RSS-Feed. Die Website
+zeigt den aktuellen Stand von `main`, die Bilder sind vom 01.01.2027.
+Kartendaten in den Bildern: © [OpenStreetMap](https://www.openstreetmap.org/copyright)-Mitwirkende, ODbL.
+
+### Auf dem Smartphone
+
+<p>
+  <img src="docs/images/readme-mobile-council.png" width="32%" alt="Sitzverteilung als Fächer und Ausschüsse auf dem Smartphone">
+  <img src="docs/images/readme-mobile-budget.png" width="32%" alt="Ausgaben nach Aufgabenbereichen als Balken auf dem Smartphone">
+  <img src="docs/images/readme-mobile-project-map.png" width="32%" alt="Karte der Vorhaben auf dem Smartphone">
+</p>
 
 ## Ziel des Projekts
 
@@ -60,7 +90,10 @@ Kommunen die Bausteine nutzen können.
 
 ## Funktionen
 
-### Stadtrat
+Ein Klick auf einen Bereich zeigt die Einzelheiten.
+
+<details>
+<summary><strong>Stadtrat</strong></summary>
 
 - alle Mitglieder mit Fraktion, Amt, Ausschüssen und Vertretungen, ohne Auswahl sichtbar
 - Sitzverteilung als Fächer, dazu die Zahl der Frauen und Männer
@@ -68,7 +101,10 @@ Kommunen die Bausteine nutzen können.
 - weitere Aufgaben in Verbänden, Aufsichtsrat, Pflegschaften und Beiräten mit Link zum Beschluss
 - auch ohne JavaScript lesbar, nur die nächsten Termine fehlen dann
 
-### Sitzplan
+</details>
+
+<details>
+<summary><strong>Sitzplan</strong></summary>
 
 - interaktiver Plan des Sitzungssaals mit fünf Fraktionsbereichen
 - Mitgliederliste je Fraktion mit Link zum Ratsinformationssystem
@@ -79,7 +115,10 @@ Kommunen die Bausteine nutzen können.
 Die Ansicht zeigt Fraktionsbereiche statt einzelner Personensitze. Die
 Mitgliederliste sagt nichts über den genauen Sitzplatz aus.
 
-### Sitzungen
+</details>
+
+<details>
+<summary><strong>Sitzungen</strong></summary>
 
 - nächste Stadtratssitzung mit Countdown, zweimal pro Woche aus dem Kalender der Stadt
 - Tagesordnung mit Beschlussvorschlägen, Kosten und Sachverhalt zum Aufklappen
@@ -92,7 +131,10 @@ Die Beschlussvorschläge stammen von der Verwaltung. Beschluss und Ergebnis der
 Abstimmung stehen daneben, soweit ein Beschlusstext vorliegt. Bei vielen Punkten
 fehlt er noch; die Seite weist dann darauf hin.
 
-### Haushalt
+</details>
+
+<details>
+<summary><strong>Haushalt</strong></summary>
 
 - Startseite mit aktuellem Stand, allen Jahren, einer Liste der Lücken und der Entwicklung über die Jahre: Steuern, Umlage, Personal, Investitionen, Schulden und Rücklage
 - Entwicklung, Schulden, Rücklage und Gewerbesteuer wahlweise ab 2011, Lücken sind gekennzeichnet
@@ -103,23 +145,24 @@ fehlt er noch; die Seite weist dann darauf hin.
 - dort Aufgabenbereiche, Einrichtungen und größte Investitionen, jeweils mit Verlauf
 - beim Haushalt 2027 Zuschüsse bis 2030 nach Geldgeber und Vorhaben
 - Investitionen 2027 im Vergleich mit der früheren Planung
-
-![Startseite zum Haushalt mit Karten für jedes Jahr und einem Liniendiagramm zur Entwicklung](docs/images/budget-overview.png)
-
 - Anteile wahlweise als Balken oder Ring, mit Einzelheiten nach einem Klick
 - jedes Diagramm auch als Tabelle
 - Karte der Vorhaben: wo die Stadt von 2027 bis 2030 investieren will, auch als Liste
 
-![Karte mit Piktogrammen für die Orte, daneben die Vorhaben eines Orts](docs/images/project-map.png)
+</details>
 
-### Quiz
+<details>
+<summary><strong>Quiz</strong></summary>
 
 - „Wo liegt das?“: Orte mit geplanten Vorhaben auf der Karte finden
 - Zeitstrahl: Tagesordnungspunkte nach Datum ordnen
 - Schätzrunde: Beträge aus dem Haushalt schätzen
 - jede Auflösung mit Link zur Quelle auf dieser Website, auch mit der Tastatur spielbar
 
-### Überall
+</details>
+
+<details>
+<summary><strong>Überall</strong></summary>
 
 - Neuigkeiten: was dazugekommen ist, nach Tagen, auch als RSS-Feed
 - Bedienung per Maus, Touch und Tastatur
@@ -127,6 +170,8 @@ fehlt er noch; die Seite weist dann darauf hin.
   [Barrierefreiheit](https://alexschnapper.github.io/rothenburg-stadtrat/barrierefreiheit.html)
 - gleiche Navigation auf allen Seiten, auch ohne JavaScript
 - automatisierte Tests für Desktop, Android und iPhone, siehe [Tests](#tests)
+
+</details>
 
 ## Datenquellen
 
@@ -230,9 +275,11 @@ automatisch laufen Prüfungen, Veröffentlichung und Abruf der Termine.
 ## Projektstatus
 
 - **v0.6.0:** Startseite, Sitzungsarchiv mit Suche, Schlagwörtern und
-  Fraktionsanträgen, aktuelle Version
-- **Als Nächstes:** feste Regeln für Gestaltung, Texte und Code
-  ([Issue 110](https://github.com/alexschnapper/rothenburg-stadtrat/issues/110))
+  Fraktionsanträgen, letzte Version
+- **Seitdem:** Seite „Stadtrat“, Karte der Vorhaben, Quiz und ältere Haushalte,
+  schon online und noch ohne eigene Versionsnummer
+- **Als Nächstes:** fehlende Unterlagen ergänzen
+  ([Issue 160](https://github.com/alexschnapper/rothenburg-stadtrat/issues/160))
 - **Zurückgestellt:** konfigurierbarer Raum
 
 Den aktuellen Stand zeigen die
@@ -305,6 +352,22 @@ Dieses Projekt folgt einigen einfachen Grundsätzen:
 - 📄 Zahlen und Texte aus öffentlichen Originalen, beim Import geprüft
 - 🧪 Automatisierte Tests mit Vitest und Playwright
 - ♿ Fokus auf Barrierefreiheit und Wiederverwendbarkeit
+
+## Dokumentation
+
+| Dokument | Inhalt |
+|----------|--------|
+| [README.md](README.md) | Projektüberblick |
+| [ROADMAP.md](ROADMAP.md) | Geplante Entwicklung |
+| [CHANGELOG.md](CHANGELOG.md) | Änderungen je Version |
+| [CONTRIBUTING.md](CONTRIBUTING.md) | Lokale Entwicklung |
+| [docs/data-model.md](docs/data-model.md) | Datenmodell und Architektur |
+| [docs/pdf-findings.md](docs/pdf-findings.md) | Erkenntnisse beim Auslesen der PDFs |
+| [docs/writing.md](docs/writing.md) | Regeln für Texte |
+| [docs/design.md](docs/design.md) | Regeln für die Gestaltung |
+| [docs/faction-area-concept.md](docs/faction-area-concept.md) | Konzept der Fraktionsbereiche |
+| [docs/faction-area-data-model.md](docs/faction-area-data-model.md) | Architekturentscheidung zu Fraktionsbereichen |
+| [docs/build-information.md](docs/build-information.md) | Versions- und Buildinformationen |
 
 ## Lokale Entwicklung
 
@@ -498,13 +561,13 @@ npx playwright test tests/e2e/touch.spec.js
 
 ### Wie viele Tests es gibt
 
-Gerundet, Stand 31.12.2026. Die Befehle zeigen die genaue Zahl:
+Gerundet, Stand 01.01.2027. Die Befehle zeigen die genaue Zahl:
 
 | Art | Anzahl | Neu ermitteln mit |
 |-----|-------:|-------------------|
-| Unit-Tests: prüfen Skripte und Daten ohne Browser | rund 340 | `npx vitest list \| wc -l` |
-| Browser-Tests: bedienen die Seiten wie ein Mensch | rund 370 | `npx playwright test --list --project=desktop-chromium` |
-| Durchläufe der Browser-Tests in drei Projekten | rund 1.110 | `npx playwright test --list` |
+| Unit-Tests: prüfen Skripte und Daten ohne Browser | rund 350 | `npx vitest list \| wc -l` |
+| Browser-Tests: bedienen die Seiten wie ein Mensch | rund 380 | `npx playwright test --list --project=desktop-chromium` |
+| Durchläufe der Browser-Tests in drei Projekten | rund 1.150 | `npx playwright test --list` |
 
 Etwa 25 Durchläufe überspringen sich selbst, weil sie auf dem Gerät nicht
 sinnvoll sind, zum Beispiel Antippen am Desktop. Manche Tests laufen mit mehreren Werten, etwa für jede Bildschirmbreite; jeder Wert zählt
@@ -513,7 +576,7 @@ einzeln.
 Dazu kommen zwei Prüfungen ohne feste Anzahl:
 
 - **Linter** (`npm run lint`) finden Fehler in HTML, JavaScript und CSS, zum
-  Beispiel einen vertippten Namen im Skript.
+  Beispiel einen vertippten Namen im Skript. TypeScript prüft dabei die Typen.
 - **Datenprüfung** (`npm run validate:data`) geht die Datendateien durch: Sind
   Pflichtfelder ausgefüllt, IDs eindeutig, Verweise gültig und Summen richtig?
 
@@ -525,7 +588,7 @@ Unit-Tests in `tests/unit/`:
 |---------|------:|--------------------------------|
 | Importe und Kalender | rund 85 | Ein nichtöffentlicher Punkt aus einem Sitzungspaket landet auf der Website (`import-agenda.test.js`) |
 | Daten und Quizfragen | rund 90 | Eine Haushaltssumme passt nicht zu ihren Aufgabenbereichen, und die Datenprüfung meldet es nicht (`validate-data.test.js`) |
-| Erzeugte Seiten und Zählungen | rund 80 | Daten sind geändert, aber die Seite eines Haushaltsjahres zeigt noch die alten Zahlen (`budget-pages.test.js`) |
+| Erzeugte Seiten und Zählungen | rund 90 | Daten sind geändert, aber die Seite eines Haushaltsjahres zeigt noch die alten Zahlen (`budget-pages.test.js`) |
 | Gestaltung, Texte und Veröffentlichung | rund 45 | Eine neue Seite fehlt nach der Veröffentlichung (`deployment.test.js`) |
 
 Browser-Tests in `tests/e2e/`:
