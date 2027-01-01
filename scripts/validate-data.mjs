@@ -1,6 +1,7 @@
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { pathToFileURL } from "node:url";
 import { COMMITTEE_IDS, meetingId } from "./committees.mjs";
+import { MOTION_OUTCOMES, isBudgetMotion } from "./faction-motions.mjs";
 import { MAX_TAGS, TAG_IDS, needsTags } from "./tags.mjs";
 
 const isString = (value) => typeof value === "string";
@@ -64,6 +65,7 @@ const fileNames = {
   agendaTags: "agenda-tags.json",
   resolutionIndex: "resolutions/index.json",
   factionMotions: "faction-motions.json",
+  motionOutcomes: "motion-outcomes.json",
   projectLinks: "project-links.json",
   pastMeetings: "past-meetings.json",
   budget: "budget.json",
@@ -437,6 +439,52 @@ function validateFactionMotions(motions, agendas, factions) {
         errors.push(
           `faction-motions.json: ${id}: Punkt ${number} nennt einen Antrag, ` +
           "aber keine Fraktion ist eingetragen"
+        );
+      }
+    }
+  }
+
+  return errors;
+}
+
+/*
+ * Ausgang der Anträge: nur mit Beschlusstext, und dann für jedes einzelne
+ * Thema. Haushaltsberatungen fassen mehrere Anträge zusammen und haben keinen.
+ */
+function validateMotionOutcomes(outcomes, motions, agendas, resolutions) {
+  const errors = [];
+  const file = "motion-outcomes.json";
+
+  for (const [id, items] of Object.entries(outcomes)) {
+    for (const [number, { outcome, note }] of Object.entries(items)) {
+      const name = `${file}: ${id}: Punkt ${number}`;
+
+      if (!motions[id]?.[number]) {
+        errors.push(`${name} steht nicht in faction-motions.json`);
+      }
+
+      if (!resolutions[id]?.[number]) {
+        errors.push(`${name} hat keinen Beschlusstext`);
+      }
+
+      if (!Object.hasOwn(MOTION_OUTCOMES, outcome) || !isText(note)) {
+        errors.push(`${name} braucht einen gültigen Ausgang und eine Erklärung`);
+      }
+    }
+  }
+
+  for (const [id, items] of Object.entries(motions)) {
+    for (const number of Object.keys(items)) {
+      const item = agendas[id]?.items.find((entry) => entry.number === number);
+
+      if (
+        item &&
+        !isBudgetMotion(item.title) &&
+        resolutions[id]?.[number] &&
+        !outcomes[id]?.[number]
+      ) {
+        errors.push(
+          `${file}: ${id}: Punkt ${number} hat einen Beschlusstext, aber keinen Ausgang`
         );
       }
     }
@@ -1040,6 +1088,12 @@ export function validateData(data) {
     ...validateAgendaTags(data.agendaTags, data.agendas),
     ...validateResolutions(data.resolutions, data.resolutionIndex, data.agendas),
     ...validateFactionMotions(data.factionMotions, data.agendas, data.factions),
+    ...validateMotionOutcomes(
+      data.motionOutcomes,
+      data.factionMotions,
+      data.agendas,
+      data.resolutions
+    ),
     ...validateBudgetHistory(data.budgetHistory, data.agendas, data.budget),
     ...validateQuizTimeline(data.quizTimeline, data.agendas),
     ...validateProjectLinks(data.projectLinks, data.agendas, data.investments),

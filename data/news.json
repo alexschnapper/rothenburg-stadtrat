@@ -2,6 +2,13 @@
   {
     "date": "2027-01-01",
     "area": "council",
+    "title": "Anträge der Fraktionen auf einem Zeitstrahl",
+    "text": "44 Tagesordnungspunkte seit 2011, bei denen die Unterlagen einen Antrag einer Fraktion nennen, sortiert nach Fraktion und Jahr. Wo der Beschlusstext vorliegt, steht dabei, wie es ausging. Die Jahre 2022 bis 2024 fehlen noch.",
+    "href": "stadtrat.html#antraege"
+  },
+  {
+    "date": "2027-01-01",
+    "area": "council",
     "title": "Welche Aufgaben die Ratsmitglieder noch haben",
     "text": "Bei jedem Mitglied stehen jetzt auch die Aufgaben außerhalb der Ausschüsse: in Verbänden, im Aufsichtsrat der Stadtwerke, in Pflegschaften und Beiräten. Jede Angabe führt zum Beschluss.",
     "href": "stadtrat.html#aufgaben"

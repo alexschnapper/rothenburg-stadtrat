@@ -1,0 +1,76 @@
+{
+  "2017-11-30": {
+    "10": {
+      "outcome": "zurueckgezogen",
+      "note": "Vorgeschlagen waren dezentrale Abstellplätze statt einer Anlage im Schrannenhof."
+    }
+  },
+  "2018-05-17": {
+    "1": {
+      "outcome": "zurueckgezogen",
+      "note": "Die Verwaltung hatte vorgeschlagen, den Antrag abzulehnen."
+    }
+  },
+  "2018-11-29": {
+    "7": {
+      "outcome": "verschoben",
+      "note": "Der Stadtrat hat am 28.11.2019 darüber entschieden."
+    }
+  },
+  "2019-11-28": {
+    "4": {
+      "outcome": "abgelehnt",
+      "note": "Die Ja-Stimmen galten dem Vorschlag, den Antrag abzulehnen."
+    }
+  },
+  "2020-06-25-finanz": {
+    "9": {
+      "outcome": "teilweise",
+      "note": "Fußgängerzone beschlossen, mit Lieferzeiten am Vormittag und zunächst auf ein Jahr befristet."
+    }
+  },
+  "2020-08-27-ferien": {
+    "10": {
+      "outcome": "verschoben",
+      "note": "Vorgeschlagen war, dem Antrag nicht zu entsprechen."
+    },
+    "11": {
+      "outcome": "teilweise",
+      "note": "Einfache Fahrradständer statt abschließbarer Boxen."
+    }
+  },
+  "2021-04-29": {
+    "3": {
+      "outcome": "beschlossen",
+      "note": "Zuschuss für Stoffwindeln bis zum Wert von zwölf Restmüllsäcken im Jahr."
+    }
+  },
+  "2021-05-20": {
+    "4": {
+      "outcome": "pruefung",
+      "note": "Die Verwaltung prüft, ob die Stadtwerke die Anlagen verbessern können."
+    }
+  },
+  "2025-07-31": {
+    "6": {
+      "outcome": "pruefung",
+      "note": "Plan und Kosten für den Schrannenplatz. Die anderen beantragten Standorte hält die Verwaltung für nicht geeignet."
+    }
+  },
+  "2026-02-26": {
+    "4": {
+      "outcome": "teilweise",
+      "note": "Ein Investor wird gesucht. Umkleiden und Sanitäranlagen in seinem Gebäude, wie beantragt, hält die Verwaltung für nicht praktikabel."
+    },
+    "6": {
+      "outcome": "teilweise",
+      "note": "Die Absicherung am Klingentor bleibt wie bisher, zum Weihnachtsmarkt ändert sich die Beschilderung."
+    }
+  },
+  "2026-10-01": {
+    "4": {
+      "outcome": "teilweise",
+      "note": "Die vorhandenen Pflanzungen werden verbessert, über neue Bäume wird später entschieden."
+    }
+  }
+}
