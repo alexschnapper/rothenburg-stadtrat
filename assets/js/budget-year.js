@@ -65,6 +65,7 @@ function renderYearFacilities(facilities, year, residents) {
     residents,
     (facility, hasSurplus) => {
       const { id, name } = facility;
+      /** @type {[string, (values: number[]) => number][]} */
       const rows = [
         ["Einnahmen", ([income]) => income],
         ["Ausgaben", ([, expenses]) => expenses],

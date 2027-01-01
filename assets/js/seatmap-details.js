@@ -75,8 +75,9 @@ function setSvgTextLines(
  */
 
 function setDetailLink(profileUrl) {
-  const detailLink =
-    document.getElementById("detailLink");
+  const detailLink = /** @type {HTMLAnchorElement} */ (
+    document.getElementById("detailLink")
+  );
 
   let validUrl = "";
 
@@ -105,7 +106,9 @@ function setDetailLink(profileUrl) {
 
 // Führt zu den Tagesordnungspunkten mit Anträgen der Fraktion.
 function setMotionsLink(factionId) {
-  const link = document.getElementById("detailMotions");
+  const link = /** @type {HTMLAnchorElement} */ (
+    document.getElementById("detailMotions")
+  );
 
   if (factionId) {
     link.href = `sitzungen.html#antrag=${encodeURIComponent(factionId)}`;
@@ -255,10 +258,13 @@ function showInMonitor({
     30
   );
 
-  for (const [id, text, maxLength] of [
+  /** @type {[string, string, number][]} */
+  const lines = [
     ["monitorPersonOffice", office, 38],
     ["monitorPersonRoles", roles.join(" · "), 46]
-  ]) {
+  ];
+
+  for (const [id, text, maxLength] of lines) {
     const element = document.getElementById(id);
 
     element.textContent = truncateText(text, maxLength);

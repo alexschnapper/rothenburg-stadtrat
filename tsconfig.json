@@ -1,0 +1,15 @@
+{
+  // Nur eine Prüfung: TypeScript liest die Skripte der Website samt ihrer
+  // JSDoc-Angaben und schreibt nichts. Es gibt keinen Build-Schritt.
+  "compilerOptions": {
+    "allowJs": true,
+    "checkJs": true,
+    "noEmit": true,
+    "strict": false,
+    "target": "es2023",
+    "lib": ["es2023", "dom", "dom.iterable"],
+    "moduleDetection": "legacy",
+    "types": []
+  },
+  "include": ["assets/js/*.js"]
+}

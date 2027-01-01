@@ -106,7 +106,7 @@ function renderLeadershipLegend(officials, people) {
     .filter((official) => official.name)
     .sort(
       (first, second) =>
-        isLordMayor(second) - isLordMayor(first) ||
+        Number(isLordMayor(second)) - Number(isLordMayor(first)) ||
         first.shortLabel.localeCompare(second.shortLabel, "de")
     )
     .map((official) => {
@@ -157,13 +157,16 @@ function renderLeadershipLegend(officials, people) {
 
 // Element im Plan und Knopf darunter zeigen denselben Zustand.
 function markSelected(dataKey, id) {
-  document
-    .querySelectorAll(".faction-area, .legend-button, .official")
-    .forEach((element) => {
-      if (element.dataset[dataKey] === id) {
-        element.setAttribute("aria-pressed", "true");
-      }
-    });
+  /** @type {NodeListOf<HTMLElement | SVGElement>} */
+  const elements = document.querySelectorAll(
+    ".faction-area, .legend-button, .official"
+  );
+
+  elements.forEach((element) => {
+    if (element.dataset[dataKey] === id) {
+      element.setAttribute("aria-pressed", "true");
+    }
+  });
 }
 
 function clearSelectedElements() {
@@ -308,9 +311,11 @@ function revealDetails(event) {
  * dafür keinen gibt, zum ausgewählten Platz im Plan.
  */
 function returnToSelection() {
+  /** @type {HTMLElement | null} */
   const button = document.querySelector(
     '.legend-button[aria-pressed="true"]'
   );
+  /** @type {HTMLElement | SVGElement | null} */
   const target =
     button ??
     document.querySelector(

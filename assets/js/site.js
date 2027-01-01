@@ -2,7 +2,10 @@
  * Gemeinsame Funktionen aller Seiten: Elemente erzeugen, Daten laden, Texte
  * einsetzen und Buildinformationen in der Fußzeile. Wird vor den anderen Skripten geladen.
  */
-const SITE_ROOT = new URL("../../", document.currentScript.src);
+const SITE_ROOT = new URL(
+  "../../",
+  /** @type {HTMLScriptElement} */ (document.currentScript).src
+);
 
 let uiTexts = null;
 
@@ -13,6 +16,13 @@ const fetchData = (path) =>
 /*
  * Erzeugt ein Element mit Klasse und Inhalt. Inhalte sind Texte oder Elemente;
  * fehlende (undefined, null, "") entfallen.
+ */
+/**
+ * @template {keyof HTMLElementTagNameMap} Name
+ * @param {Name} name
+ * @param {string} [className]
+ * @param {...any} children
+ * @returns {HTMLElementTagNameMap[Name]}
  */
 function createElement(name, className, ...children) {
   const element = document.createElement(name);
@@ -145,12 +155,15 @@ function uiText(path, fallback = "") {
 function applyUiTexts(texts) {
   uiTexts = texts;
 
-  for (const [attribute, apply] of [
+  /** @type {[string, (element: any, text: string) => void][]} */
+  const targets = [
     ["data-ui-text", (element, text) => { element.textContent = text; }],
     ["data-ui-aria-label", (element, text) => element.setAttribute("aria-label", text)],
     ["data-ui-placeholder", (element, text) => { element.placeholder = text; }],
     ["data-ui-content", (element, text) => { element.content = text; }]
-  ]) {
+  ];
+
+  for (const [attribute, apply] of targets) {
     for (const element of document.querySelectorAll(`[${attribute}]`)) {
       const text = uiText(element.getAttribute(attribute));
 

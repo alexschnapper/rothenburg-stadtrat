@@ -16,6 +16,7 @@ const grantTotal = (amounts) =>
  * Geldgeber nach dem Wortlaut des Postens, der erste Treffer gilt. Mittel,
  * die der Freistaat mit oder für den Bund auszahlt, bleiben eigens genannt.
  */
+/** @type {[string, RegExp][]} */
 const GRANT_SOURCES = [
   ["Europäische Union (EFRE)", /EFRE/],
   ["Freistaat, auch mit Geld vom Bund", /vom Land (\(Bundesmittel\)|u\. ?Bund)/],

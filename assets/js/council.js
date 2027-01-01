@@ -39,7 +39,10 @@ function showCommitteeMeetings({ updatedAt, meetings }, agendaIds) {
   const now = new Date();
   let isShown = false;
 
-  for (const element of document.querySelectorAll("[data-committee]")) {
+  /** @type {NodeListOf<HTMLElement>} */
+  const elements = document.querySelectorAll("[data-committee]");
+
+  for (const element of elements) {
     const next = meetings.find(
       ({ committee, end }) =>
         committee === element.dataset.committee && new Date(end) > now

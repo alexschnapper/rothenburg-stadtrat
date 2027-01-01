@@ -512,10 +512,12 @@ function createProjectMap(container, { city, oldTown, sites, onSelect }) {
 
     centerOn(goal, ZOOM_LEVELS[level]);
   };
-  const buttons = [
+  /** @type {[string, string, number][]} */
+  const steps = [
     ["+", "Karte vergrößern", 1],
     ["−", "Karte verkleinern", -1]
-  ].map(([symbol, name, step]) => {
+  ];
+  const buttons = steps.map(([symbol, name, step]) => {
     const button = createElement("button", "map-zoom", symbol);
 
     button.type = "button";

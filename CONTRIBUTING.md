@@ -67,7 +67,8 @@ npm run test:all
 
 Dieser Befehl führt nacheinander aus:
 
-1. Prüfung von HTML, JavaScript und CSS mit HTMLHint, ESLint und Stylelint
+1. Prüfung von HTML, JavaScript und CSS mit HTMLHint, ESLint, TypeScript (nur
+   Typprüfung) und Stylelint
 2. Validierung der Daten
 3. Unit-Tests mit Vitest
 4. Browser-Tests mit Playwright
@@ -80,7 +81,8 @@ HTML, JavaScript und CSS prüfen:
 npm run lint
 ```
 
-Einzeln geht das mit `npm run lint:html`, `npm run lint:js` und `npm run lint:css`.
+Einzeln geht das mit `npm run lint:html`, `npm run lint:js`,
+`npm run lint:types` und `npm run lint:css`.
 
 Daten validieren:
 

@@ -373,10 +373,20 @@ function readSearchHash() {
   };
 }
 
+/*
+ * Die Felder heißen wie in der Adresse: suche, schlagwort, antrag, ergebnis,
+ * gremium und jahr.
+ */
+const searchForm = () =>
+  /** @type {HTMLFormElement & { elements: Record<string, any> }} */ (
+    document.getElementById("searchForm")
+  );
+
 // Das "x" erscheint nur, wenn es etwas zu löschen gibt.
 function updateSearchClear() {
   document.getElementById("searchClear").hidden =
-    document.getElementById("searchQuery").value === "";
+    /** @type {HTMLInputElement} */ (document.getElementById("searchQuery"))
+      .value === "";
 }
 
 async function runSearch(ids) {
@@ -397,7 +407,7 @@ async function runSearch(ids) {
     return;
   }
 
-  const fields = document.getElementById("searchForm").elements;
+  const fields = searchForm().elements;
 
   fields.suche.value = search.query;
   updateSearchClear();
@@ -482,7 +492,7 @@ function setupSearch(
   searchMotions = motions;
   searchResolutionIds = resolutionIds;
 
-  const form = document.getElementById("searchForm");
+  const form = searchForm();
   const usedTags = [
     ...new Set(Object.values(tags).flatMap((items) => Object.values(items).flat()))
   ].sort((first, second) => tagLabel(first).localeCompare(tagLabel(second), "de"));
@@ -552,8 +562,10 @@ function setupSearch(
     const values = new URLSearchParams();
 
     for (const [name, value] of new FormData(form)) {
-      if (value.trim()) {
-        values.set(name, value.trim());
+      const text = String(value).trim();
+
+      if (text) {
+        values.set(name, text);
       }
     }
 

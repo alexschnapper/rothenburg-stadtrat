@@ -84,7 +84,10 @@ function setupOverviewSearch() {
     .addEventListener("submit", (event) => {
       event.preventDefault();
 
-      const query = document.getElementById("overviewQuery").value.trim();
+      const field = /** @type {HTMLInputElement} */ (
+        document.getElementById("overviewQuery")
+      );
+      const query = field.value.trim();
 
       location.href =
         "sitzungen.html#" +
