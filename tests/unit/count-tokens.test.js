@@ -3,6 +3,7 @@ import { describe, expect, it } from "vitest";
 import {
   USAGE_FILE,
   countUsage,
+  createUsageSummary,
   mergeUsage,
   responseCost,
   updateReadme
@@ -79,6 +80,19 @@ describe("Token-Zähler", () => {
         [entry("2026-12-29", 2), entry("2026-12-30", 4)]
       )
     ).toEqual([entry("2026-12-28", 9), entry("2026-12-29", 9), entry("2026-12-30", 4)]);
+  });
+
+  it("rundet die Angaben für die Fußzeile", () => {
+    const day = { input: 1e6, cacheWrite5m: 0, cacheWrite1h: 3e6, cacheRead: 90e6, output: 2e6 };
+
+    expect(
+      createUsageSummary([
+        { ...day, date: "2026-12-28", costUsd: 41 },
+        { ...day, date: "2027-01-01", costUsd: 42 }
+      ])
+    ).toEqual({
+      start: "28.12.2026", end: "01.01.2027", tokens: "190", reread: "94", cost: "80"
+    });
   });
 
   it("zeigt in der README den Stand der gespeicherten Datei", async () => {

@@ -117,7 +117,7 @@ Static markup binds to `ui-texts.json` through `data-ui-text` / `data-ui-aria-la
 
 ### Token count
 
-`npm run count:tokens` reads the local Claude Code transcripts and updates `docs/token-usage.json` (totals per day and model, never conversation content) and the table between the markers in `README.md`. Run it before opening a PR: transcripts are deleted after about 30 days, and saved days are kept. It stops at a model without a price: look the price up on Anthropic's pricing page, never guess it. Costs are stored as calculated on the day of the count, so a price change does not alter earlier days once their transcripts are gone.
+`npm run count:tokens` reads the local Claude Code transcripts and updates `docs/token-usage.json` (totals per day and model, never conversation content) the table between the markers in `README.md`, and the rounded figures in the footer of every page (texts: `footer.ai*` in `ui-texts.json`). Run it before opening a PR: transcripts are deleted after about 30 days, and saved days are kept. It stops at a model without a price: look the price up on Anthropic's pricing page, never guess it. Costs are stored as calculated on the day of the count, so a price change does not alter earlier days once their transcripts are gone.
 
 ### Version and build info
 

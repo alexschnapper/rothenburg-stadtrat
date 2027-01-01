@@ -2225,6 +2225,29 @@ dl div[hidden] {
   gap: var(--space-1);
 }
 
+/* Die Erklärung klappt unter beiden Angaben über die volle Breite auf. */
+.project-information {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: var(--space-1) var(--space-4);
+  margin-top: var(--space-2);
+}
+
+.ai-information[open] {
+  flex-basis: 100%;
+}
+
+.ai-information summary {
+  width: fit-content;
+  padding: var(--space-1) 0;
+  cursor: pointer;
+}
+
+.ai-information summary:hover {
+  color: var(--ink);
+}
+
 .footer-links {
   display: flex;
   flex-wrap: wrap;

@@ -5,7 +5,8 @@ import { fileURLToPath } from "node:url";
 
 /*
  * Zählt die Tokens, die Claude Code für dieses Projekt verbraucht hat, und
- * schreibt sie in docs/token-usage.json und in die README.
+ * schreibt sie in docs/token-usage.json und in die README. Die Fußzeile der
+ * Website übernimmt sie mit npm run generate:pages.
  *
  * Gelesen werden die Protokolle auf diesem Computer. Gespeichert werden nur
  * Summen je Tag und Modell, nie Inhalte aus Gesprächen. Claude Code löscht alte
@@ -186,6 +187,20 @@ export function updateReadme(readme, days) {
   }
 
   return `${readme.slice(0, start + START.length)}\n${createUsageTable(days)}\n${readme.slice(end)}`;
+}
+
+/** Gerundete Angaben für die Fußzeile der Website. */
+export function createUsageSummary(days) {
+  const total = (fields) => sum(days.flatMap((day) => fields.map((field) => day[field])));
+  const tokens = total(TOKEN_FIELDS);
+
+  return {
+    start: formatDate(days[0].date),
+    end: formatDate(days.at(-1).date),
+    tokens: formatNumber(Math.round(tokens / 10_000_000) * 10, 0),
+    reread: formatNumber((total(["cacheRead"]) / tokens) * 100, 0),
+    cost: formatNumber(Math.round(total(["costUsd"]) / 10) * 10, 0)
+  };
 }
 
 async function readTranscripts() {
