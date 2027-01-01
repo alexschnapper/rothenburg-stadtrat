@@ -2033,6 +2033,20 @@
     "8": ["bildung"],
     "9.1": ["bildung", "bauen"]
   },
+  "2021-05-10-finanz": {
+    "2": ["kultur", "finanzen"],
+    "3": ["bauen", "finanzen"]
+  },
+  "2021-05-17-bau": {
+    "2.1": ["bauen"],
+    "2.2": ["bauen"],
+    "2.3": ["bauen"],
+    "2.4": ["bauen"],
+    "2.5": ["bauen"],
+    "2.6": ["bauen"],
+    "2.7": ["wirtschaft"],
+    "3.1": ["bauen"]
+  },
   "2021-05-20": {
     "2": ["soziales"],
     "3": ["soziales"],
@@ -2059,6 +2073,13 @@
     "8": ["verwaltung", "kultur"],
     "9": ["kultur"],
     "10.1": ["bauen"]
+  },
+  "2021-08-26-ferien": {
+    "1": ["kultur"],
+    "2": ["bildung"],
+    "3": ["finanzen", "bildung"],
+    "4": ["finanzen", "bildung"],
+    "5.1": ["verkehr"]
   },
   "2021-09-30": {
     "4": ["umwelt"],

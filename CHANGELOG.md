@@ -9,6 +9,7 @@ Die Versionsnummern folgen [Semantic Versioning](https://semver.org/lang/de/).
 
 ### Added
 
+- Drei Tagesordnungen aus 2021 (Finanz-, Bau- und Ferienausschuss) und 16 Beschlusstexte aus 2021 und 2025
 - 16 Tagesordnungen von Januar bis Dezember 2022 (15 des Stadtrats, eine des Ferienausschusses) mit 29 Beschlusstexten, dazu Schlagwörter, Anträge der Fraktionen und Bezüge zu Haushaltsvorhaben
 - 13 Tagesordnungen des Stadtrats von Januar bis Dezember 2023 mit 34 Beschlusstexten, dazu Schlagwörter, Anträge der Fraktionen und Bezüge zu Haushaltsvorhaben
 - 13 Tagesordnungen des Stadtrats von Januar bis Dezember 2024 mit 38 Beschlusstexten, dazu Schlagwörter, Anträge der Fraktionen und Bezüge zu Haushaltsvorhaben

@@ -9,6 +9,14 @@
     <lastBuildDate>Fri, 01 Jan 2027 12:00:00 GMT</lastBuildDate>
     <atom:link href="https://alexschnapper.github.io/rothenburg-stadtrat/neuigkeiten.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Drei Ausschusssitzungen aus 2021 und weitere Beschlüsse</title>
+      <link>https://alexschnapper.github.io/rothenburg-stadtrat/sitzungen.html?sitzung=2021-06-24#agenda</link>
+      <guid isPermaLink="false">2027-01-01: Drei Ausschusssitzungen aus 2021 und weitere Beschlüsse</guid>
+      <pubDate>Fri, 01 Jan 2027 12:00:00 GMT</pubDate>
+      <category>Sitzungen</category>
+      <description>Neu sind je eine Sitzung des Finanz-, Bau- und Ferienausschusses aus dem Jahr 2021. Außerdem stehen jetzt bei 16 weiteren Punkten aus 2021 und 2025 die Beschlüsse, zum Beispiel zur Geh- und Radwegbrücke an der Nördlinger Straße.</description>
+    </item>
+    <item>
       <title>16 Sitzungen aus dem Jahr 2022</title>
       <link>https://alexschnapper.github.io/rothenburg-stadtrat/sitzungen.html?sitzung=2022-04-28#agenda</link>
       <guid isPermaLink="false">2027-01-01: 16 Sitzungen aus dem Jahr 2022</guid>
@@ -38,7 +46,7 @@
       <guid isPermaLink="false">2027-01-01: Anträge der Fraktionen auf einem Zeitstrahl</guid>
       <pubDate>Fri, 01 Jan 2027 12:00:00 GMT</pubDate>
       <category>Stadtrat</category>
-      <description>52 Tagesordnungspunkte seit 2011, bei denen die Unterlagen einen Antrag einer Fraktion nennen, sortiert nach Fraktion und Jahr. Wo der Beschlusstext vorliegt, steht dabei, wie es ausging.</description>
+      <description>53 Tagesordnungspunkte seit 2011, bei denen die Unterlagen einen Antrag einer Fraktion nennen, sortiert nach Fraktion und Jahr. Wo der Beschlusstext vorliegt, steht dabei, wie es ausging.</description>
     </item>
     <item>
       <title>Welche Aufgaben die Ratsmitglieder noch haben</title>
@@ -239,14 +247,6 @@
       <pubDate>Tue, 29 Dec 2026 12:00:00 GMT</pubDate>
       <category>Website</category>
       <description>Die Startseite zeigt Fraktionen, die nächste Sitzung und die Summe des Haushalts. Der Sitzplan hat eine eigene Seite.</description>
-    </item>
-    <item>
-      <title>Nächste Sitzung und Tagesordnung</title>
-      <link>https://alexschnapper.github.io/rothenburg-stadtrat/sitzungen.html?sitzung=2026-11-26#agenda</link>
-      <guid isPermaLink="false">2026-12-28: Nächste Sitzung und Tagesordnung</guid>
-      <pubDate>Mon, 28 Dec 2026 12:00:00 GMT</pubDate>
-      <category>Sitzungen</category>
-      <description>Termin der nächsten Stadtratssitzung und die erste lesbare Tagesordnung, vom 26.11.2026.</description>
     </item>
   </channel>
 </rss>
