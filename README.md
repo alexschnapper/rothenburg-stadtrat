@@ -1,5 +1,7 @@
 # Stadtrat Rothenburg ob der Tauber
 
+[![Fünf aufgefächerte Karten: Karte, Sitzungen, Mitglieder, Haushalt und Quiz](assets/images/share-card-2.png)](https://alexschnapper.github.io/rothenburg-stadtrat/)
+
 Wer sitzt im Stadtrat, worüber wird beraten und wo geht das Geld hin? Mitglieder,
 Sitzungen, Beschlüsse und Haushalt zum Stöbern und Durchsuchen, ohne erst
 PDF-Pakete zu öffnen.
