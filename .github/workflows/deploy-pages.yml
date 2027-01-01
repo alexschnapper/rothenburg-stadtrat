@@ -1,7 +1,12 @@
 name: Deploy GitHub Pages
 
 on:
-  push:
+  # Nach einem Merge erst, wenn die Tests auf main fertig sind
+  workflow_run:
+    workflows:
+      - Tests
+    types:
+      - completed
     branches:
       - main
   workflow_dispatch:
@@ -10,6 +15,7 @@ on:
     - cron: "17 3 * * 1,5"
 
 permissions:
+  actions: read
   contents: read
   pages: write
   id-token: write
@@ -20,6 +26,12 @@ concurrency:
 
 jobs:
   deploy:
+    # Fehlgeschlagene Tests und Testläufe von Pull Requests, auch aus Forks mit
+    # einem Branch namens main, veröffentlichen nichts.
+    if: >-
+      github.event_name != 'workflow_run' ||
+      (github.event.workflow_run.conclusion == 'success' &&
+      github.event.workflow_run.event == 'push')
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
@@ -27,9 +39,27 @@ jobs:
     timeout-minutes: 10
 
     steps:
+      # Auch die geplanten Läufe nehmen nur einen Stand, dessen Tests bestanden
+      # sind. Sonst ginge ein fehlerhafter Stand mit den nächsten Terminen online.
+      - name: Geprüften Stand bestimmen
+        id: tested
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TESTED: ${{ github.event.workflow_run.head_sha }}
+        run: |
+          if [ -z "${TESTED}" ]; then
+            TESTED="$(gh api "repos/${GITHUB_REPOSITORY}/actions/workflows/tests.yml/runs?branch=main&event=push&status=success&per_page=1" --jq '.workflow_runs[0].head_sha // empty')"
+          fi
+          if ! [[ "${TESTED}" =~ ^[0-9a-f]{40}$ ]]; then
+            echo "::error::Kein Stand von main mit bestandenen Tests gefunden."
+            exit 1
+          fi
+          echo "sha=${TESTED}" >> "${GITHUB_OUTPUT}"
+
       - name: Repository auschecken
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
+          ref: ${{ steps.tested.outputs.sha }}
           persist-credentials: false
 
       - name: Node.js einrichten
@@ -44,12 +74,12 @@ jobs:
 
       # Den Kalender der Stadt fragt nur der geplante Lauf ab, dazu ein von
       # Hand gestarteter. Schlägt der geplante Abruf fehl, bricht er ab und die
-      # bisherige Seite bleibt online. Nach einem Push werden die zuletzt
+      # bisherige Seite bleibt online. Nach einem Merge werden die zuletzt
       # veröffentlichten Termine übernommen.
       - name: Sitzungstermine abrufen
         env:
           FALLBACK: ${{ github.event_name != 'schedule' && '--use-published' || '' }}
-          REUSE: ${{ github.event_name == 'push' && '--reuse' || '' }}
+          REUSE: ${{ github.event_name == 'workflow_run' && '--reuse' || '' }}
         run: >-
           node scripts/update-meetings.mjs
           --output "_site/data/meetings.json"

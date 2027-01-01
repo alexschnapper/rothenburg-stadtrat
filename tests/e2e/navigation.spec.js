@@ -180,3 +180,45 @@ test.describe("Navigation", () => {
     });
   }
 });
+
+test("kennzeichnet Links zu anderen Websites", async ({ page }) => {
+  for (const path of [
+    "/",
+    "/stadtrat.html",
+    "/sitzplan.html",
+    "/sitzungen.html",
+    "/haushalt.html",
+    "/haushalt/2027.html",
+    "/vorhabenkarte.html",
+    "/quiz.html",
+    "/neuigkeiten.html",
+    "/barrierefreiheit.html"
+  ]) {
+    await page.goto(path);
+    const links = await page.locator("a[href]").evaluateAll((items) =>
+      items.map((link) => ({
+        href: link.getAttribute("href"),
+        label: link.getAttribute("aria-label"),
+        isExternal:
+          new URL(link.getAttribute("href"), document.baseURI).origin !==
+          location.origin,
+        isMarked: getComputedStyle(link, "::after").content.includes("externer")
+      }))
+    );
+
+    expect(links.some(({ isExternal }) => isExternal)).toBe(true);
+
+    for (const { href, label, isExternal, isMarked } of links) {
+      expect(isMarked, `${path}: ${href}`).toBe(isExternal);
+
+      if (isExternal && label) {
+        expect(label).toContain("(externer Link)");
+      }
+    }
+  }
+
+  // Der Zusatz gehört auch zum Namen, den Screenreader vorlesen.
+  await expect(
+    page.getByRole("link", { name: /^Projekt auf GitHub \(externer Link\)/ })
+  ).toBeVisible();
+});

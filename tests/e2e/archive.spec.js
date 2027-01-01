@@ -76,7 +76,7 @@ test.describe("Vergangene Sitzungen", () => {
 
     const href = await page
       .getByRole("link", {
-        name: "Unterlagen beitragen: 17. Dezember 2026, Stadtrat"
+        name: "Unterlagen beitragen (externer Link): 17. Dezember 2026, Stadtrat"
       })
       .getAttribute("href");
     const footer = await page
@@ -123,7 +123,7 @@ test.describe("Vergangene Sitzungen", () => {
     await expect(items).toContainText("Noch nicht eingepflegt");
     await expect(
       items.getByRole("link", {
-        name: "Original ansehen: 17. Dezember 2026, Stadtrat"
+        name: "Original bei der Stadt ansehen (externer Link): 17. Dezember 2026, Stadtrat"
       })
     ).toHaveAttribute("href", /2026-12-17$/);
 
