@@ -1,0 +1,143 @@
+{
+  "meeting": {
+    "committee": "council",
+    "date": "2023-12-21",
+    "time": "19:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2023-12-14",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 30.11.2023",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Haushaltsvorlage 2024 der Stadt Rothenburg ob der Tauber und der von ihr verwalteten rechtsfähigen Stiftungen",
+      "reference": "BV-11/2023",
+      "proposal": {
+        "kind": "Beratungsvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Hinweise:",
+          "Mit der heutigen Vorlage werden die Haushalte 2024 der Stadt und der von der Stadt verwalteten Stiftungen zur Beratung in den Stadtrat eingebracht.",
+          "Die Haushalte sind als pdf-Datei im Ratsinfo-System ab 22.12. hinterlegt. Diese enthält die Haushaltspläne für die Stadt und die von der Stadt verwalteten rechtsfähigen Stiftungen (jeweils Gesamtplan, Haushaltsquerschnitt, Einzelpläne, Finanzplan usw. lt. vorangestelltem Inhaltsverzeichnis).",
+          "In den Anlagen zu den Haushaltsplanentwürfen befinden sich u.a. die Erläuterungen zum Investitionsprogramm und der Bauhaushalt (siehe im Einzelnen das Inhaltsverzeichnis zum Anlagenband).",
+          "Soweit die Haushaltspläne als gedruckte Version benötigt werden, bitte bei der Stadtkämmerei melden.",
+          "Die weiteren Beratungen der Haushalte 2024 erfolgen am 08.02.24 und 07.03.2024. Die Verabschiedung der Haushalte ist für den 21.03.2024 terminiert."
+        ],
+        "costs": [],
+        "decision": []
+      }
+    },
+    {
+      "number": "3",
+      "title": "Feststellung der Jahresrechnung 2018",
+      "reference": "VL-236/2023",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Rechnungsprüfungsamt",
+        "background": [
+          "Der vom Rechnungsprüfungsamt ausgefertigte Schlussbericht über die örtliche Prüfung der Jahresrechnung 2018 der Stadt, der Hospitalstiftung zum Heiligen Geist, der Allgemeinen Unterrichtsstiftung, der Allgemeinen Wohlfahrtsstiftung und der Dorndorff- und von Winterbach Stiftung wurden vom Rechnungsprüfungsausschuss in der Sitzung vom 15.11.2023 sowie am 21.12.2023 umfassend behandelt.",
+          "Das örtliche Prüfungsverfahren für das Jahr 2018 kann damit als durchgeführt betrachtet werden.",
+          "Der Rechnungsprüfungsausschuss hat in seiner Sitzung vom 21.12.2023 dem Stadtrat vorgeschlagen folgenden Beschluss zu fassen:",
+          "„Die Jahresrechnungen der Stadt, der Hospitalstiftung zum Heiligen Geist, der Allgemeinen Unterrichtsstiftung, der Allgemeinen Wohlfahrtsstiftung und der Dorndorff- und von Winterbach-Stiftung für das Jahr 2018 wurden vom Rechnungsprüfungsamt und dem Rechnungsprüfungsausschuss nach Maßgabe des Art. 103 GO geprüft.",
+          "Soweit Beanstandungen zu treffen waren, werden die Dienststellen zur Abwicklung bzw. zur künftigen Beachtung aufgefordert.",
+          "Hindernisse für die Feststellung der Jahresrechnung und Entlastung des Oberbürgermeisters liegen nicht vor.",
+          "Der Rechnungsprüfungsausschuss empfiehlt deshalb dem Stadtrat, die Ergebnisse der Jahresrechnung 2018 der Stadt Rothenburg ob der Tauber und der von ihr verwalteten Stiftungen nach Art. 102 Abs. 3 GO festzustellen und dem Oberbürgermeister die Entlastung zu erteilen.",
+          "Feststellungs- und Entlastungsbeschlüsse bis einschließlich der Jahresrechnung 2017 liegen vor.“",
+          "Der Empfehlungsbeschluss des Rechnungsprüfungsausschusses ist daher im Stadtrat zu behandeln.",
+          "Es sind separate Beschlüsse über die Feststellung und Entlastung zu treffen. Bei der Entlastung ist der Oberbürgermeister wegen persönlicher Beteiligung an der Beratung und Beschlussfassung ausgeschlossen, sofern die Wahlperiode identisch ist."
+        ],
+        "costs": [
+          "siehe Schlussbericht über die örtliche Prüfung der Jahresrechnung 2018 der Stadt Rothenburg ob der Tauber und der von ihr verwalteten Stiftungen vom 05.10.2023"
+        ],
+        "decision": [
+          "Die Jahresrechnung 2018 der Stadt, der Hospitalstiftung zum Heiligen Geist, der Allgemeinen Unterrichtsstiftung, der Allgemeinen Wohlfahrtsstiftung und der Dorndorff- und von Winterbach Stiftung werden mit den in den Haushaltsrechnungen ausgewiesenen und mit dem im Schlussbericht des Rechnungsprüfungsamtes vom 05.10.2023 bestätigten Ergebnissen nach Art. 102 Abs. 3 GO festgestellt."
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Entlastung der Jahresrechnung 2018",
+      "reference": "VL-235/2023",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Rechnungsprüfungsamt",
+        "background": [
+          "Der vom Rechnungsprüfungsamt ausgefertigte Schlussbericht über die örtliche Prüfung der Jahresrechnung 2018 der Stadt, der Hospitalstiftung zum Heiligen Geist, der Allgemeinen Unterrichtsstiftung, der Allgemeinen Wohlfahrtsstiftung und der Dorndorff- und von Winterbach Stiftung wurden vom Rechnungsprüfungsausschuss in der Sitzung vom 15.11.2023 sowie am 21.12.2023 umfassend behandelt.",
+          "Das örtliche Prüfungsverfahren für das Jahr 2018 kann damit als durchgeführt betrachtet werden.",
+          "Der Rechnungsprüfungsausschuss hat in seiner Sitzung vom 21.12.2023 dem Stadtrat vorgeschlagen folgenden Beschluss zu fassen:",
+          "„Die Jahresrechnungen der Stadt, der Hospitalstiftung zum Heiligen Geist, der Allgemeinen Unterrichtsstiftung, der Allgemeinen Wohlfahrtsstiftung und der Dorndorff- und von Winterbach-Stiftung für das Jahr 2018 wurden vom Rechnungsprüfungsamt und dem Rechnungsprüfungsausschuss nach Maßgabe des Art. 103 GO geprüft.",
+          "Soweit Beanstandungen zu treffen waren, werden die Dienststellen zur Abwicklung bzw. zur künftigen Beachtung aufgefordert.",
+          "Hindernisse für die Feststellung der Jahresrechnung und Entlastung des Oberbürgermeisters liegen nicht vor.",
+          "Der Rechnungsprüfungsausschuss empfiehlt deshalb dem Stadtrat, die Ergebnisse der Jahresrechnung 2018 der Stadt Rothenburg ob der Tauber und der von ihr verwalteten Stiftungen nach Art. 102 Abs. 3 GO festzustellen und dem Oberbürgermeister die Entlastung zu erteilen.",
+          "Feststellungs- und Entlastungsbeschlüsse bis einschließlich der Jahresrechnung 2017 liegen vor.“",
+          "Der Empfehlungsbeschluss des Rechnungsprüfungsausschusses ist daher im Stadtrat zu behandeln.",
+          "Es sind separate Beschlüsse über die Feststellung und Entlastung zu treffen. Bei der Entlastung ist der Oberbürgermeister wegen persönlicher Beteiligung an der Beratung und Beschlussfassung ausgeschlossen, sofern die Wahlperiode identisch ist."
+        ],
+        "costs": [
+          "siehe Schlussbericht über die örtliche Prüfung der Jahresrechnung 2018 der Stadt Rothenburg ob der Tauber und der von ihr verwalteten Stiftungen vom 05.10.2023"
+        ],
+        "decision": [
+          "Dem Oberbürgermeister wird bezüglich der Jahresrechnung 2018 die Entlastung erteilt."
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "title": "Überplanmäßige Ausgaben bei Haushaltsstelle 0.7201.6770 – Verwaltungskostenbeiträge der Stadtwerke Rothenburg GmbH",
+      "reference": "MI-102/2023",
+      "proposal": {
+        "kind": "Dringlichkeitsentscheidung",
+        "department": "Kämmerei",
+        "background": [
+          "Bei der HhSt. 0.7201.6770 fielen folgende überplanmäßige Ausgaben an:",
+          "Für die Einhebung der Müllgebühren sowie für die Gebührenabrechnung der Biotonnen wurden von der Stadtwerke Rothenburg GmbH zwei Rechnungen für den Zeitraum 01.01.2023 bis 30.09.2023 in Höhe von insgesamt 33.029,08 € brutto vorgelegt. Die Rechnungen waren am 07.12.2023 zur Zahlung fällig.",
+          "Da bei der entsprechenden Haushaltsstelle bereits die Abrechnungen des Jahres 2022 verbucht wurden, reichte der Haushaltsansatz im Haushaltsjahr 2023 nicht aus.",
+          "Herr Oberbürgermeister Dr. Naser hat die Haushaltsüberschreitung am 30.11.2023 im Rahmen einer Dringlichkeitsentscheidung gem. Art. 37 Abs. 3 GO genehmigt."
+        ],
+        "costs": [
+          "Haushaltsmittel bei HHSt. 0.7201.6770 waren in Höhe von 41.770 € eingeplant. Mittel in Höhe von 9.076,45 € wurden am 12.07.2023 genehmigt und bereitgestellt (Deckung durch Mehreinnahmen bei HHSt. 0.7201.1670, Kostenerstattung DSD).",
+          "Weitere Mittelbereitstellung in Höhe von 33.029,08 € durch Dringlichkeitsentscheidung OB am 30.11.2023, Deckung ebenfalls durch Mehreinnahmen bei HHSt. 0.7201.1670, Kostenerstattung DSD."
+        ],
+        "decision": []
+      }
+    },
+    {
+      "number": "6",
+      "title": "Bewerbung um das Schulprofil \"Inklusive Schule\" der Toppler-Grundschule",
+      "reference": "VL-318/2023",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Mit Beschluss vom 24.11.2022 (VL-278/2022) hat der Stadtrat der damaligen Bewerbung der Toppler-Grundschule um das Schulprofil „Inklusive Schule“ zugestimmt.",
+          "Leider wurde die Schule bei der Vergabe des Schulprofils 2023 nicht berücksichtigt. Die Schulleitung würde aber gerne nochmals bei der Regierung einen entsprechenden Antrag stellen. Die Regierung benötigt hierzu einen erneuten Beschluss.",
+          "Das Profil würde der Schule nicht nur mehr Lehrerstunden zusprechen, sondern hätte auch eine erhöhte Förderung des Ganztages und des Neubaus zur Folge."
+        ],
+        "costs": [
+          "Keine."
+        ],
+        "decision": [
+          "Der Stadtrat unterstützt die Bewerbung der Schulleitung der Toppler-Grundschule auf den Erhalt des Schulprofils „Inklusive Schule“ und stimmt dieser zu."
+        ]
+      }
+    },
+    {
+      "number": "7",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "8",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

@@ -1,0 +1,235 @@
+{
+  "meeting": {
+    "committee": "council",
+    "date": "2023-09-28",
+    "time": "19:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2023-09-21",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 29.06.2023",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 27.07.2023",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "3",
+      "title": "Erweiterung der Toppler-Grundschule in Rothenburg ob der Tauber – Planungsvarianten mit Kostenkonzept Mehraufwendungen",
+      "reference": "VL-226/2023",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Die Erweiterung von mindestens 4 Grundschulklassen und einem Ganztagesbereich erfordert ein räumlich und funktionales Gesamtkonzept, das gegenwärtige und zukünftige Bedarfe abbildet.",
+          "Bezugnehmend auf den Beschluss aus der Stadtratssitzung vom 09.03.2023 wurden seitens des beauftragten Architekturbüros Grellmann Kriebel Teichmann & Partner neben einer Solitärlösung als weitere Planungsvariante untersucht inwieweit ein Verbindungssteg zwischen Neubau und Bestandsschulhaus realisierbar ist. Im Folgenden werden die Varianten mit Vor- und Nachteilen benannt und mit Kostenkennwerten für eine Beschlussfassung dargestellt.",
+          "Ergänzend zur Beschlussvorlage werden beide Planungsvarianten mit ihren Vor- und Nachteilen seitens der beauftragten Planer in der Sitzung vorgestellt.",
+          "A) Schulerweiterung als Variante Solitär auf dem Baugrundstück:",
+          "Konzept:",
+          "Das Gesamtkonzept sieht zwei in sich verschneidende Gebäudeteile vor. Die vorhandenen Grundstückshöhen mit leichtem Gefälle werden zu Nutze gemacht und ermöglichen innerhalb der Verschneidung einen leichten Höhenversatz von etwa 80 cm. In Folge nehmen sich dadurch die Gebäudekubaturen des Neubaus gegenüber dem letzten Erweiterungsbau in der Höhenentwicklung etwas zurück.",
+          "Im Hinblick auf den derzeitigen Stand des Raumprogramms ist von einem 2-geschossigen Bau auszugehen.",
+          "Mit Rücksicht auf die Nähe zur historischen Altstadt und denkmalgeschützten Stadtmauer wird ein großzügiger Abstand zum Friedrich-Hörner-Weg gehalten.",
+          "Zwischen Neubau und Bestand entsteht ein großzügiger Pausenbereich.",
+          "Vorteile:",
+          "– Die bestehenden 11 PKW Stellplätze bleiben erhalten",
+          "– Zusätzlich erforderliche Parkplätze der Erweiterung lassen sich auf dem Grundstück realisieren.",
+          "– Erhalt der bestehenden Feuerwehrzufahrt mit Brandschutzkonzept Schulhaus Bestand.",
+          "– Geringere Projektgesamtkosten in Bezug auf die Variante mit Verbindungssteg",
+          "– Erhalt bestehende Anlieferung Mensa",
+          "Nachteile:",
+          "– Keine interne Verbindung zwischen Erweiterungsbau und Bestandgebäude möglich.",
+          "– Obergeschoss mit 6 Klassenzimmern im Bestandsgebäude bleibt weiterhin nicht barrierefrei.",
+          "B) Schulerweiterung als Variante mit Verbindungssteg",
+          "Konzept:",
+          "Das Gesamtkonzept sieht zwei in sich verschneidende Gebäudeteile vor. Im Obergeschoss erstreckt sich ein Verbindungssteg über eine Distanz von 15m zum Obergeschoss des letzten Erweiterungsbaus und verbindet beide Häuser trockenen Fußes barrierefrei.",
+          "Mit Rücksicht auf die Nähe zur historischen Altstadt und denkmalgeschützten Stadtmauer wird ein großzügiger Abstand zum Friedrich-Hörner-Weg gehalten und gleichzeitig ein geschützter Vorplatz zum Bestandskomplex gebildet. Von einer 2-geschossigen Bauweise ist nach derzeitigem Stand des Raumprogramms auszugehen.",
+          "Im Süden des Verbindungsstegs bildet sich ein zusammenhängender und geschützter Aufenthalts-/ und Pausenbereich zwischen dem Neubau und dem Bestandskomplex.",
+          "Eine ausreichende Durchfahrtshöhe für Feuerwehr und Lieferverkehr unterhalb des neuen Verbindungssteges erscheint an vorgeschlagener Stelle möglich.",
+          "Diese Variante wird seitens der Schule favorisiert.",
+          "Vorteile:",
+          "– Barrierefreie Erschließung zwischen den Obergeschossen Neubau-Bestand",
+          "– Wegeverbindung zwischen Erweiterungsbau und Bestandsbau trockenen Fußes möglich",
+          "– Geschützter Aufenthalts-/ Pausenbereich südlich des Verbindungsbaus. Fehlende differenzierte Pausenflächen können kompensiert werden.",
+          "– Anlieferung Mensa unterhalb des Verbindungssteges weiterhin möglich.",
+          "Nachteile:",
+          "– Entfall eines Gruppenraums im Bestandsgebäude im Anschlussbereich des Verbindungsbaus. Nach Rücksprache mit der Regierung von Mittelfranken, Rückzahlung von Fördergeldern für den Entfall des Gruppenraums im Bestand in Höhe von ca. 22.000,00 € brutto (16 Jahre x 1.356,00 €)",
+          "– Verlegung der 11 vorhandenen Stellplätze sowie zusätzlich erforderlicher Stellplätze auf den benachbarten öffentlichen Parkplatz am Friedrich-Hörner-Weg.",
+          "– Höhere Gesamtprojektkosten in Bezug auf die Variante Solitärbau – siehe Kostenkonzept Mehraufwendungen."
+        ],
+        "costs": [
+          "Kostenkonzept Mehraufwendungen Variante Erweiterung mit Verbindungssteg gegenüber Variante Solitär: (Genaue Kostenaufgliederung mit Kostengruppen siehe Präsentation in der Anlage Blatt 9)",
+          "Seitens des beauftragten Architekturbüros Grellmann Kriebel Teichmann & Partner wurden auf Grundlage von statistischen Kostenkennwerten nach BKI (Baukostenindex) bzw. Erfahrungswerten des Büros Kosten ermittelt.",
+          "Die maßgeblichen Kosten werden erst im Zuge der Entwurfsplanung mit Kostenberechnung erstellt.",
+          "Für den Verbindungssteg ergeben sich danach Mehraufwendungen in Höhe von ca. 412.837,00 Euro brutto. Zuzüglich Rückzahlung von Fördermitteln in Höhe von ca. 22.000,00 Euro brutto.",
+          "Durch den Wegfall der vorhandenen 11 PKW-Stellplätze durch den Verbindungssteg sowie erforderlicher zusätzlicher Stellplätze aufgrund des Erweiterungsbaus ergibt sich ein Bedarf an neu zu schaffenden PKW-Stellplätzen.",
+          "Hier besteht die Möglichkeit zur Mitbenutzung (etwa 16 Stellplätze) von PKW-Stellplätzen auf dem vorhandenen öffentlichen Parkplatz am Friedrich-Hörner-Weg während der Betriebszeiten der Schule.",
+          "Alternativ könnten im Südwesten auf dem Baugrundstück die erforderlichen Stellplätze errichtet werden. Es ist dann mit zusätzlichen Kosten in einer Größenordnung von 225.000,00 Euro brutto zu rechnen."
+        ],
+        "decision": [
+          "Die Planungen sollen",
+          "A) mit der Variante Solitärbau",
+          "oder",
+          "B) mit der Variante Verbindungssteg (Mehraufwendungen in Bezug auf die Variante Solitär in Höhe von ca. 435.000,00 Euro brutto inklusive etwaiger Rückzahlung von Fördermitteln in Höhe von ca. 22.000,00 Euro brutto.",
+          "weitergeführt werden.",
+          "Für den Fall, dass die Variante mit Verbindungssteg beschlossen wird:",
+          "C) Für die durch den Neubau zusätzlich erforderlichen sowie durch den Verbindungssteg wegfallenden PKW-Stellplätze soll der öffentliche Parkplatz am Friedrich-Hörner-Weg zu den Betriebszeiten der Schule genutzt werden."
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Konzeptentwurf eines Bürgerbusses zusammen mit der ILE-Region",
+      "reference": "VL-223/2023",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Straßenverkehrsamt / Verkehrsüberwachung",
+        "background": [
+          "Herr Bürckmann, zuständiger Mitarbeiter der Fa. Neulandplus GmbH & Co. KG für die ILE-Region Rothenburg ob der Tauber, stellt das Konzept des Bürgerbusses für die ILE-Region Rothenburg ob der Tauber vor.",
+          "Um die weiteren Planungen für einen Bürgerbus fortführen zu können, benötigt die ILE-Region Rothenburg ob der Tauber einen Grundsatzbeschluss jeder Mitgliedsgemeinde, somit auch durch den Stadtrat der Stadt Rothenburg ob der Tauber."
+        ],
+        "costs": [
+          "Kosten für 1 Bus pro Gemeinde/Jahr ca. 3.000,00 € - 5.000,00 €"
+        ],
+        "decision": [
+          "Der Stadtrat beschließt, dass sich die Stadt Rothenburg ob der Tauber an dem Projekt „Bürgerbus“ der ILE-Region Rothenburg ob der Tauber beteiligt."
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "title": "Bundesförderprogramm Gigabitausbau",
+      "reference": "VL-225/2023",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "WiFö Wirtschaftsförderung Stadt",
+        "background": [
+          "Das neue Förderprogramm des Bundes „Gigabit-Richtlinie 2.0“ vom 31.03.2023 ermöglicht die Förderung von Adressen, die nicht mit Bandbreiten 200 Mbit/s im Upload und Download bzw. mit mindestens 500 Mbit/s im Download versorgt sind. Für eine Förderung dieser Richtlinie ist im ersten Schritt ein Markterkundungsverfahren nach § 4 der Gigabit-Rahmenregelung durchzuführen. Die Stadt Rothenburg ob der Tauber hat im Rahmen der Vorbereitung zur Antragstellung, beginnend am 07.07.2023, eine zweimonatige Markterkundung durchgeführt. Netzbetreiber konnten in diesem Zeitraum ihre aktuellen Bandbreiten sowie Planungen für einen eigenwirtschaftlichen Ausbau in Rothenburg ob der Tauber melden.",
+          "Zur Sicherung der Fördermittel ist bis zum 15.10.2023 ein vorläufiger Förderantrag zu stellen. Dies dient zur Sicherung möglicher Fördermittel und ist zunächst mit keinen Kosten verbunden. Im nächsten Jahr kann dann, nach Eingang eines positiven Bescheides, ein Auswahlverfahren gestartet werden. Dabei wird mit Unterstützung des Breitbandberaters und unter Berücksichtigung der kalkulierten Infrastrukturkosten das förderfähige Ausbaugebiet festgelegt.",
+          "Der Fördersatz des Bundes beträgt grundsätzlich 50 Prozent der zuwendungsfähigen Ausgaben. Auf Grundlage der KofGibitR 2.0 wird der Freistaat die Bundesförderung soweit aufstocken, dass der Fördersatz insgesamt 90 Prozent beträgt. Der Zuwendungsempfänger hat somit einen Eigenmittelbetrag i. H. v. 10 Prozent der zuwendungsfähigen Ausgaben zu leisten."
+        ],
+        "costs": [],
+        "decision": [
+          "Die Verwaltung wird beauftragt, bis zum 15.10.2023 einen vorläufigen Förderantrag zur Sicherung von Fördermitteln im Bundesprogramm Gigabit-Richtlinie 2.0 zu stellen."
+        ]
+      }
+    },
+    {
+      "number": "6",
+      "title": "Förmliche Aufhebung der Satzung über die Vermeidung, Wiederverwertung, Verwertung und das Einsammeln und Befördern von Abfällen in der Stadt Rothenburg ob der Tauber (Abfallwirtschaftssatzung – AWS) vom 23.12.2013 in der Fassung der Änderungssatzung vom 11.03.2019, Inkrafttreten zum 01.04.2019 sowie vom 04.12.2019, Inkrafttreten zum 01.01.2020 und der Gebührensatzung zur Abfallwirtschaftssatzung der Stadt Rothenburg ob der Tauber (GS/AWS) vom 23.12.2013 in der Fassung der 3. Änderungssatzung vom 21.12.2020, Inkrafttreten zum 01.01.2021",
+      "reference": "VL-205/2023",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Tiefbau Verwaltung",
+        "background": [
+          "Der Landkreis Ansbach hat aufgrund des Antrages der Großen Kreisstadt Rothenburg ob der Tauber die Rechtsverordnung des Landkreises Ansbach zur Übertragung einzelner Aufgaben der Abfallentsorgung auf die Große Kreisstadt Rothenburg ob der Tauber vom 26.06.2000 (Amtsblatt des Landkreises Ansbach Nr. 21 vom 05. Juli 2000) zum 01.10.2023 aufgehoben.",
+          "Mit der Aufhebung dieser Rechtsverordnung des Landkreises Ansbach zum 01.10.2023 sind die o.g. Satzungen der Stadt Rothenburg ob der Tauber nicht mehr mit höherrangigem Recht vereinbar und sind deshalb zum 30.09.2023 aufzuheben.",
+          "Nach Art. 7 Bayerischem Abfallwirtschaftsgesetz (BayAbfG) regelt die entsorgungspflichtige Körperschaft – ab dem 01.10.2023 der Landkreis Ansbach – durch Satzung die kommunale Abfallentsorgung einschließlich der Gebührenerhebung."
+        ],
+        "costs": [],
+        "decision": [
+          "Der Stadtrat beschließt die Satzung über die Aufhebung der Satzung über die Vermeidung, Wiederverwertung, Verwertung und das Einsammeln und Befördern von Abfällen in der Stadt Rothenburg ob der Tauber (Abfallwirtschaftssatzung – AWS) vom 23.12.2013 (Amtsblatt der Stadt Rothenburg ob der Tauber Nr. 38 vom 27.12.2013) und die Satzung über die Aufhebung der Gebührensatzung zur Abfallwirtschaftssatzung der Stadt Rothenburg ob der Tauber (Amtsblatt der Stadt Rothenburg ob der Tauber Nr. 38 vom 27.12.2013)."
+        ]
+      }
+    },
+    {
+      "number": "7",
+      "title": "Neuerlass der Satzung über die Benutzung der Erdaushub- und Bauschuttdeponie der Stadt Rothenburg ob der Tauber (Bauschuttsatzung), der Gebührensatzung über die Benutzung der Bauschuttdeponie der Stadt Rothenburg ob der Tauber (Bauschutt-Gebührensatzung), der Satzung über die Entsorgung von Grüngut der Stadt Rothenburg ob der Tauber (Grüngutsatzung) und der Gebührensatzung für die Entsorgung von Grüngut der Stadt Rothenburg ob der Tauber (Grüngut-Gebührensatzung)",
+      "reference": "VL-206/2023",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Tiefbau Verwaltung",
+        "background": [
+          "Mit der Rechtsverordnung vom 01.07.1977 hat der Landkreis Ansbach den kreisangehörigen Gemeinden die Beseitigung der folgenden, in ihrem Gebiet anfallenden Abfälle",
+          "– pflanzliche Abfälle mit Ausnahme solcher aus der Land- und Forstwirtschaft",
+          "– Bauschutt, Abraum, Kies und Erde übertragen.",
+          "Die Gemeinden erfüllen die Aufgaben in eigener Zuständigkeit und erlassen hierzu Abfallsatzungen und Gebührensatzungen, die mit den entsprechenden Satzungen des Landkreises abzustimmen sind.",
+          "Durch diese Rechtsverordnung vom 01.07.1977 bleibt nach der Übertragung der kommunalen Abfallwirtschaft auf den Landkreis Ansbach zum 01.10.2023 bei der Stadt Rothenburg ob der Tauber noch die Aufgabe, Grüngut und inerte Bauabfälle zu beseitigen.",
+          "Es ist daher erforderlich zum 01.10.2023 eine Bauschuttsatzung und eine Grüngutsatzung sowie jeweils dazu eine Gebührensatzung zu erlassen."
+        ],
+        "costs": [],
+        "decision": [
+          "Der Stadtrat beschließt den Neuerlass der als Anlage beigefügten Bauschuttsatzung, der Bauschutt-Gebührensatzung, der Grüngutsatzung und der Grüngut-Gebührensatzung jeweils zum 01.10.2023."
+        ]
+      }
+    },
+    {
+      "number": "8",
+      "title": "Fundrecht; Erhöhung der Fundtierpauschale für den Tierschutzverein Rothenburg und Umgebung e.V.",
+      "reference": "VL-215/2023",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Einwohnermeldeamt",
+        "background": [
+          "Die Gemeinden sind nach §§ 90a, 967 BGB i. V. m. §§ 2 und 5 Fundverordnung verpflichtet, Fundtiere entgegenzunehmen und zu verwahren. Kann die Gemeinde den Anforderungen an die Unterbringung und Betreuung nach dem Tierschutzgesetz nicht entsprechen, hat sie die Tiere einer geeigneten Person oder Stelle zu übergeben und die erforderlichen Aufwendungen zu tragen. Hierfür kann eine Pauschalvereinbarung geschlossen werden. Die Stadt Rothenburg ob der Tauber hat seit 01.01.2021 einen Vertrag mit dem Tierschutzverein Rothenburg und Umgebung e.V. über die Übernahme von Fundtieren geschlossen. Für die Übernahme wurde eine jährliche Pauschale von 0,80 € pro Einwohner vereinbart. Zusätzlich wurde vereinbart, dass durch die Stadt Rothenburg ob der Tauber regelmäßig 5 Biotonnen geleert werden. Sämtliche Erstattungspflichten der Stadt Rothenburg ob der Tauber sind damit abgegolten.",
+          "Mit Schreiben vom 06.09.2023 beantragt der Tierschutzverein Rothenburg und Umgebung e.V. ab dem 01.01.2024 die Fundtierpauschale pro Einwohner auf 1 € zu erhöhen. Diese Erhöhung ist auf den Anstieg der Fund- und Abgabetiere, die längere Aufenthaltsdauer, gestiegene Tierarztkosten und höhere Personal-, Energie- und sonstige Kosten zurückzuführen. Dies würde den zu erstatteten Betrag pro Jahr auf 11.347 Euro (11.347 Euro x 1 Euro) anheben. Seitens der Verwaltung wird vorgeschlagen, eine vertraglich vereinbarte Pauschale ab dem 01.01.2024 von 1 € pro Einwohner zu gewähren.",
+          "Bis zum 30.09.2023 werden dem Tierschutzverein Rothenburg ob der Tauber laut Vereinbarung 5 Biotonnen durch die Stadt Rothenburg ob der Tauber geleert. Nach Wegfall der Abfallbewirtschaftung durch die Stadt Rothenburg ob der Tauber ab 01.10.2023 ist dies nicht mehr möglich. Durch die Erhöhung der Pauschale von 1 Euro pro Einwohner im Jahr soll dies ebenfalls kompensiert werden."
+        ],
+        "costs": [
+          "Ab 2024 jährlich 11.347 Euro; Mittel werden bei HHSt- 0.1146.7090 eingeplant."
+        ],
+        "decision": [
+          "Die Fundtierpauschale an den Tierschutzverein Rothenburg und Umgebung e.V. wird ab 01.01.2024 in Höhe von 1 Euro pro Einwohner pro Jahr gewährt. Die Verwaltung wird beauftragt, den beiliegenden Vertrag abzuschließen."
+        ]
+      }
+    },
+    {
+      "number": "9",
+      "title": "Genehmigung Dienstreise Herr Raapke Südkorea & Japan Nov. 23",
+      "reference": "VL-198/2023",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Rothenburg Tourismus Service",
+        "background": [
+          "Vom 06.11. bis 10.11.2023 findet in Seoul, Tokyo und Osaka die 21. Deutsche Reisewoche statt. Die Messe wird veranstaltet von der DZT Tokyo und beinhaltet verschiedene Workshops und Präsentationen mit wichtigen Tourplanern und Medienvertretern.",
+          "Japan und Südkorea waren 2019 noch zweit- und drittgrößter Quellmarkt für Überseegäste in Rothenburg. Aktuell reaktivieren die Reiseveranstalter in beiden Märkten ihr Auslandsgeschäft. Das Reiseland Deutschland ist traditionell eine der beliebtesten europäischen Destinationen und soll auch in der Post-Corona-Zeit wettbewerbsstark bleiben.",
+          "Herr Raapke ist für die Städtepartnerschaftsreise nach Uchiko und Haneda in Japan vor Ort. Die genehmigte Dienstreise endet am 05.11.; der Mitarbeiter würde von Tokyo aus weiter nach Seoul reisen, rechtzeitig zum Beginn des Workshops."
+        ],
+        "costs": [
+          "Workshopkosten: 3640 €",
+          "Landarrangement: ca.1835 € Flug Tokyo-Seoul-Tokyo: ca. 500 €"
+        ],
+        "decision": [
+          "Der Stadtrat genehmigt die Verlängerung der Dienstreise und die Teilnahme an der 21. Deutschen Reisewoche."
+        ]
+      }
+    },
+    {
+      "number": "10",
+      "title": "Teilnahme an der kommunalen Initiative \"Lebenswerte Städte durch angemessene Geschwindigkeit\"; Antrag der Stadtratsfraktion Bündnis 90/Die Grünen",
+      "reference": "VL-224/2023",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Straßenverkehrsamt / Verkehrsüberwachung",
+        "background": [
+          "Die Stadtratsfraktion Bündnis 90/Die Grünen beantragt, dass die Stadt Rothenburg ob der Tauber sich der kommunalen Initiative „Lebenswerte Städte durch angemessene Geschwindigkeiten“ aus der Mitte des Deutschen Städtetags anschließt.",
+          "Im Juli 2021 wurde diese Initiative gegründet und setzt sich dafür ein, dass die Kommunen selbst darüber entscheiden dürfen, wann und wo welche Geschwindigkeiten angeordnet werden. Innerorts soll Tempo 30 als Regelgeschwindigkeit gelten. In dieser Initiative engagieren sich bereits 937 Städte, Gemeinden, Landkreise und ein Regionalverband (Stand: 20.09.2023)."
+        ],
+        "costs": [
+          "keine"
+        ],
+        "decision": [
+          "Dem Antrag wird zugestimmt / nicht zugestimmt."
+        ]
+      }
+    },
+    {
+      "number": "11",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "12",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

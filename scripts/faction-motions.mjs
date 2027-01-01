@@ -31,7 +31,12 @@ export const MOTION_OUTCOMES = {
     label: "Zurückgezogen",
     icon: '<path d="M13 8H3.5M7 4 3 8l4 4"/>'
   },
-  abgelehnt: { label: "Abgelehnt", icon: '<path d="m4 4 8 8M12 4l-8 8"/>' }
+  abgelehnt: { label: "Abgelehnt", icon: '<path d="m4 4 8 8M12 4l-8 8"/>' },
+  // Über die Zustimmung abgestimmt, im Original steht kein „abgelehnt“
+  gegenstimmen: {
+    label: "Mehr Gegen- als Ja-Stimmen",
+    icon: '<path d="M3.5 8h9"/>'
+  }
 };
 // Diese drei stehen nicht in den Daten, sie ergeben sich aus den Unterlagen.
 const OPEN_OUTCOMES = {

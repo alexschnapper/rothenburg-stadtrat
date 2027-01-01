@@ -414,6 +414,7 @@ Hand aus dem Beschlusstext zugeordnet.
 | `verschoben` | vertagt oder abgesetzt |
 | `zurueckgezogen` | im Original „zurückgezogen“ |
 | `abgelehnt` | im Original „abgelehnt“ |
+| `gegenstimmen` | über „Dem Antrag wird zugestimmt“ abgestimmt, mehr Gegen- als Ja-Stimmen, im Original ohne „abgelehnt“ |
 
 `note` erklärt in einem Satz, was beschlossen wurde. Ein Eintrag braucht einen
 Beschlusstext, und jedes einzelne Thema mit Beschlusstext braucht einen Eintrag;

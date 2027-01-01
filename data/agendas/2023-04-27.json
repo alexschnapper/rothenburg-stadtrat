@@ -1,0 +1,438 @@
+{
+  "meeting": {
+    "committee": "council",
+    "date": "2023-04-27",
+    "time": "19:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2023-04-19",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 30.03.23",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Umsetzung der Fortschreibung des Parkraumkonzeptes",
+      "reference": "VL-80/2023",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Straßenverkehrsamt / Verkehrsüberwachung",
+        "background": [
+          "Das bestehende Parkraumkonzept wurde 2012 erstellt und am 01.05.2014 eingeführt. Die Erstellung der ersten Nachuntersuchung erfolgte 2015 und wurde zum 01.05.2016 umgesetzt. 2022 wurde die Fortschreibung des bestehenden Parkraumkonzeptes erneut ausgeschrieben, um den jetzigen Sachstand neu bewerten zu lassen und Verbesserungen des bestehenden Parkraumkonzeptes zu entwickeln. Von der Fa. LK.Argus wurde eine Bestands- und Konfliktanalyse vorgenommen, sowie ein Maßnahmenkonzept erarbeitet. Am 16.02.2023 stellte Herr Kosarev anhand einer Power-Point-Präsentation den Entwurf des Parkraumkonzeptes vor und beantwortete im Anschluss offene Fragen aus dem Gremium. Für die weiteren Beratungen wurde die Präsentation den Fraktionen zur Verfügung gestellt. Die Bürgerbeteiligung fand am 07.03.2023 im städt. Musiksaal statt.",
+          "Als Anlage ist die Fortschreibung des Parkraumkonzeptes vom 03.04.2023 beigefügt. Diesbezüglich werden folgende Änderungen des bestehenden Parkraumkonzeptes vorgeschlagen:",
+          "1. Die aktuell nicht bewirtschafteten Flächen Fuchsengäßchen, Wenggasse, Sterngasse und Klingengasse werden in das Parkraumkonzept aufgenommen. Die nicht bewirtschafteten Flächen im Fuchsengäßchen, in der Wenggasse und in der Sterngasse werden in Bewohnerparkplätze umgewandelt. Die Flächen in der Klingenschütt werden zu Tagesbesucherparkplätzen mit Parkdauerbegrenzung 2 Stunden und Bewohnerparken frei umgewandelt.",
+          "Grundlage hierfür sind die Ergebnisdokumentation Seiten 27 und 50 und die Überlegungen der Verwaltung.",
+          "2. Eine Umwidmung von Tagesbesucherparkplätzen in Bewohnerparkplätze nach den Vorgaben der Ergebnisdokumentation Seiten 28 – 30 (konkret sind dies: Spitalgasse nördlicher Bereich, Goldene Ringgasse, Burggasse südöstlicher Bereich, Herrngasse, Klostergasse, Paradeisgasse, Rosengasse, Hofstatt, Klingengasse und Küblersgäßchen) soll zunächst nicht umgesetzt werden. Es wird von der Verwaltung vorgeschlagen, die Bereiche so zu belassen. Die genannten Verbesserungen (Verlagerung von Tagesbesuchern außerhalb der Altstadt, Verbesserung der Parksituation der Bewohner und Kurzparker) können durch die Maßnahmen wie unter 3., 4. und 6. beschrieben erreicht werden. Die Effekte müssen nach einem Probejahr erneut beurteilt werden. Die genannten 6 Parkscheinautomaten können dadurch jedoch nicht abgebaut werden.",
+          "Grundlagen hierfür sind die Ergebnisdokumentation Seiten 28 – 30 und 50, die Überlegungen der Verwaltung und die Anregungen des Hotel- und Gaststättenverbandes.",
+          "3. Auf allen Tagesbesucherparkplätzen in der Altstadt wird eine Parkdauerbegrenzung auf zwei Stunden eingeführt. Siehe hierzu Ergebnisdokumentation Seiten 28 und 50.",
+          "4. Die Bewirtschaftungszeiten in der Altstadt werden von 9 – 18 Uhr auf 8 - 22 Uhr geändert. Siehe hierzu Ergebnisdokumentation Seiten 31 und 50.",
+          "5. Die Gebührensätze werden moderat angepasst. Die letzte Gebührenerhöhung fand am 01.02.2018 statt. Die Parkgebühren in der Altstadt werden von 1,70€/Stunde auf 2,00 €/Stunde erhöht. Außerhalb der Altstadt werden die Gebühren von 1,10 €/Stunde auf 1,30 €/Stunde erhöht. Das Tagesticket außerhalb der Altstadt erhöht sich von 5,50 € auf 6,00 €. Siehe hierzu Ergebnisdokumentation Seiten 32, 35, 50 und 51.",
+          "6. Die Tagesbesucherkarten (Gästevignetten) innerhalb der Altstadt werden beibehalten. Um Übernachtungsgästen im Einzelfall noch die Möglichkeit zu geben, in der Altstadt länger zu parken, wird die Gebühr für die Gästevignette in der Altstadt von 10 € auf 20 € erhöht. Die Gästevignette außerhalb der Altstadt bleibt ebenfalls bestehen. Die Gebühr wird moderat von 5,00 € auf 6,00 Euro (entspricht dem Tagesticket) erhöht. Die Beschränkung der Ausgabe von Gästevignetten an Beherbergungsbetriebe ohne eigene Stellplätze und die Halbierung des bisherigen Ausgabenkontingentes sollte nicht praktiziert werden, da dies nicht oder nur unter unverhältnismäßig hohem Aufwand zu kontrollieren und durchzuführen ist.",
+          "Grundlagen hierfür sind die Ergebnisdokumentation Seite 33 Alternative und Seite 50 und die Überlegungen der Verwaltung.",
+          "7. Die Gebühren für die Bewohnerparkausweise sollten nicht angepasst werden. Die Wahrscheinlichkeit der beschriebenen Auswirkung erscheint gering. Die Gebühren für die Ausstellung der Bewohnerparkausweise von 16 Euro für 1 Jahr und von 25 Euro für 2 Jahre bleiben bestehen.",
+          "Grundlagen hierfür sind die Ergebnisdokumentation Seite 34 und die Überlegungen der Verwaltung.",
+          "8. Die Gebühren für die Parkdauerkarten für die Großparkplätze außerhalb der Altstadt werden moderat erhöht. Die letzte Gebührenerhöhung fand am 01.02.20218 statt.",
+          "Gebühren bisher: P1, P4, P5 (altstadtnah): 50,00 € (1 Jahr) 75,00 € (2 Jahre) 100,00 € (3 Jahre)",
+          "P2, P3: 35,00 € (1 Jahr) 60,00 € (2 Jahre) 75,00 € (3 Jahre)",
+          "Neue Regelung: P1, P4, P5 (altstadtnah): 60,00 € (1 Jahr) 85,00 € (2 Jahre) 110,00 € (3 Jahre)",
+          "P2, P3: 40,00 € (1 Jahr) 65,00 € (2 Jahre) 80,00 € (3 Jahre) Siehe hierzu Ergebnisdokumentation Seiten 36 und 51.",
+          "9. Die Gebührenpflicht auf den Abschnitten Friedrich-Hörner-Weg (im Bereich Mehrzweckhalle), Parkplatz am Hotel Mittermeier, kleiner Parkplatz am Friedrich-Hörner-Weg und an der Rhodos-Gaststätte in der Nördlinger Straße wird eingeführt. Die Gebühr beträgt analog zu den Großraumparkplätzen (1,30 €/Stunde). So können die Parkscheinautomaten am P 1 und am P 4 mitbenutzt werden. Entgegen der Ergebnisdokumentation wird für die Ansbacher Straße eine Parkdauerbegrenzung für 2 Stunden ohne Gebührenpflicht empfohlen. Es bleibt damit bei der bisherigen Regelung. Für die Ansbacher Straße müsste sonst extra 1 Parkscheinautomat errichtet werden, da die Bereiche Topplerweg und Leydigstraße reine Bewohnerparkbereiche werden sollen (vgl. unten 10.) Für den Bereich Vorm Würzburger Tor (Hotel Rappen) soll keine Parkgebührenpflicht eingeführt werden.",
+          "Grundlagen hierfür sind die Ergebnisdokumentation Seiten 37 und 51 und die Überlegungen der Verwaltung.",
+          "10. Die bestehenden Bewohnerparkzonen werden ausgeweitet:",
+          "Erweiterung Bewohnerparkzone A auf die Nordseite des Bezoldwegs, zwischen Langemarckplatz und Kreuzerstraße, als Bewohnerparkabschnitt (ausschließliche Nutzung durch Bewohner). Siehe hierzu Ergebnisdokumentation Seite 38.",
+          "Erweiterung Bewohnerparkzone B auf die Straßen Topplerweg und Leydigstraße, als Bewohnerabschnitte (ausschließliche Nutzung durch Bewohner). Entgegen der Ergebnisdokumentation sollen hier keine Tagesbesucherparkplätze mit 2 Stunden Parkdauerbegrenzung eingerichtet werden, um den Bedürfnissen der Anwohner gerecht zu werden. Der Parkdruck ist in diesem Bereich sehr hoch.",
+          "In der Ansbacher Straße soll keine Parkgebührenerhebung erfolgen. Die bisherige Parkscheibenregelung erscheint ausreichend. Ein weiterer neuer Parkscheinautomat kann dadurch eingespart werden.",
+          "Grundlagen hierfür sind die Ergebnisdokumentation Seite 38 und die Überlegungen der Verwaltung.",
+          "11. Die Aufnahme von Motorrädern in die Beschilderung und in das Parkscheinautomatensystem wird durchgeführt. Siehe Ergebnisdokumentation Seiten 41 und 51.",
+          "12. Austausch von 27 Parkscheinautomaten in und außerhalb der Altstadt. Neuinstallation von 1 neuen Parkscheinautomaten am kleinen Parkplatz Friedrich-Hörner-Weg (vgl. Ergebnisdokumentation Seite 43, Plan Standort 5). Versetzung des Parkscheinautomaten am P 4 Nord in den nördlichsten Teil des P 4. Dadurch kann der Parkplatz vor dem Hotel Mittermeier mit bewirtschaftet werden (Ergebnisdokumentation Seite 44). Die Anschaffung von 3 Parkscheinautomaten in der Ansbacher Straße und im Topplerweg ist nicht erforderlich, da hier keine Bewirtschaftung stattfinden soll (vgl. Ergebnisdokumentation Seite 43, Plan Standort 2, 3 und 4 und oben Nr. 10). Die Anschaffung von 1 Parkscheinautomaten vor der Rhodos-Gaststätte ist nicht erforderlich. Die Bewirtschaftung dieses Parkplatzes kann durch den Parkscheinautomaten auf dem P 1 erfolgen (vgl. Ergebnisdokumentation Seite 43, Plan Standort 6). Für die Parkscheinautomaten muss eine Ausschreibung durchgeführt werden.",
+          "Grundlagen hierfür sind die Ergebnisdokumentation Seiten 43, 44 und 51 und die Überlegungen der Verwaltung.",
+          "13. Grundsätzlich sollen die Regelungen zum gebührenfreien Parken für Nutzer der Rothenburg Pluskarte (RPK) beibehalten werden. Die Freiparkfunktion der RPK soll nur noch über die Park App „Parkster“ erfolgen. An den Parkscheinautomaten kann die RPK nicht mehr verwendet werden. Dies hat auch große Vorteile. Die bestehende RPK kann im Einzelhandel vollumfänglich weiter genutzt werden. Eine Erneuerung der RPK und eine Systemänderung sind nicht erforderlich (Kostenersparnis mindestens 20.000 Euro). Zum anderen können bei der Ausschreibung der neuen Parkscheinautomaten alle gängigen Automatenhersteller berücksichtigt werden. Hierdurch können nochmals Kosten gespart werden. Zusätzlich erhöht sich der Bedienkomfort erheblich. Die Parkscheinautomaten reagieren schneller und die Wartezeit am Automat wird deutlich kürzer. Die Störungsanfälligkeit der Automaten kann dadurch minimiert werden.",
+          "Grundlagen hierfür sind die Ergebnisdokumentation Seite 45 und die Überlegungen der Verwaltung.",
+          "14. Die vollständige Abmarkierung der Parkabschnitte in der Altstadt, um die Beparkung von Rettungsgassen und Gehwegen zu reduzieren, wird sukzessive erfolgen. Die Abmarkierung der Großparkplätze (hauptsächlich P 1) erfolgt aus Kostengründen nicht. Grundlagen hierfür sind die Ergebnisdokumentation Seiten 46 und 51 und die Überlegungen der Verwaltung."
+        ],
+        "costs": [
+          "Mittel sind im Haushalt eingeplant."
+        ],
+        "decision": [
+          "Die Verwaltung wird mit der Umsetzung der oben genannten Punkte 1 bis 14 beauftragt. Die Umsetzung soll am 01.05.2024 abgeschlossen sein."
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "title": "Fortführung der offenen Ganztagsbetreuung im Schuljahr 2023/24",
+      "reference": "VL-54/2023",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Schul- und Sportverwaltung",
+        "background": [
+          "Seit Beginn des Schuljahres 2016/17 gibt es in der Grundschule das Angebot der offenen Ganztagsbetreuung. Diese wird seitdem sehr gut angenommen. Im Schuljahr 2022/23 konnten insgesamt 10 Gruppen (davon 6 Kurzgruppen) gebildet werden. Hierfür steht im lfd. Schuljahr ein Gesamtbudget i. H. v. 223.524,00 € durch den Freistaat Bayern zur Verfügung. Hierin ist der gesetzlich vorgeschriebene Mitfinanzierungsanteil des Sachaufwandsträgers i. H. v. insgesamt 62.488,00 € enthalten.",
+          "Die Durchführung der offenen Ganztagsbetreuung erfolgt mit der Jugendhilfe Creglingen e. V. als freiem gemeinnützigem Träger. Dies soll auch im neuen Schuljahr 2023/24 so fortgesetzt werden."
+        ],
+        "costs": [
+          "Davon ausgehend, dass sich aufgrund der Anmeldungen wieder die gleiche Anzahl an Gruppen ergibt, beträgt die gesetzl. festgelegte Mitfinanzierung der Stadt als Sachaufwandsträger im Schuljahr 2023/24 voraussichtlich 63.430,00 €. Sollte sich eine andere Gruppenkonstellation (zusätzliche oder weniger Gruppen) ergeben, erhöht bzw. verringert sich dieser Betrag entsprechend."
+        ],
+        "decision": [
+          "Die Stadt Rothenburg o.d.T. als Sachaufwandsträger der Grundschule stimmt der Fortsetzung der offenen Ganztagsbetreuung im Schuljahr 2023/24 zu und trägt die gesetzlich festgelegte Mitfinanzierung."
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Änderung der Satzung der Stadt Rothenburg ob der Tauber über die Erhebung von Gebühren für die Märkte und die Volksfeste",
+      "reference": "VL-52/2023",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Gewerbeamt",
+        "background": [
+          "In der Stadtratssitzung vom 16.02.2023 (VL-25/2023) wurde die Reduzierung des Platzgeldes für das Festzelt incl. Biergarten auf der Sommermesse von 5.000,00 Euro auf 3.000,00 Euro beschlossen.",
+          "Hierfür muss § 3 Abs. 2 Nr. 8 der Satzung der Stadt Rothenburg ob der Tauber für die Erhebung von Gebühren für die Märkte und die Volkfeste (zuletzt geändert am 27.10.2022) wie folgt geändert werden:",
+          "Festzelt inkl. Biergarten 3.000,00 Euro"
+        ],
+        "costs": [
+          "Mindereinnahmen i. H. v. 2.000,00 Euro"
+        ],
+        "decision": [
+          "Die beigefügte Satzung der Stadt Rothenburg ob der Tauber für die Erhebung von Gebühren für die Märkte und die Volkfeste wird beschlossen."
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "title": "Stadt, Erlass einer Satzung über die Errichtung von Kinderspielplätzen (Kinderspielplatzsatzung – KSpS)",
+      "reference": "VL-61/2023",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Grundlage:",
+          "Auf die Präsentation im Bauausschuss am 17.10.2022 und die erneute Vorstellung des Satzungsentwurfs in der Sitzung des Bauausschusses am 13.02.2023 und am 13.03.2023 wird verwiesen.",
+          "In der Sitzung des Bauausschusses am 13.02.2023 wurde berichtet, dass der Entwurf der Satzung der Regierung von Mittelfranken vorgelegt wurde.",
+          "Als Ergebnis ist festzuhalten, dass bei der Berechnung der Ablösebeträge keine Unterhaltskosten angesetzt werden dürfen. Daher wurde der Satzungsentwurf dementsprechend angepasst.",
+          "Auch wurde in der Sitzung am 13.02.2023 zugestimmt, dass bei der Ablöse die Mindestgröße des Kinderspielplatzes von 60 m² nicht angewandt wird. Bei der Berechnung des Ablösebetrages wird dann Rückgriff auf das Ergebnis der tatsächlich errechneten Fläche des Kinderspielplatzes nach § 4 Abs. 1 Satz 1 der Satzung genommen.",
+          "In der Sitzung des Bauausschusses am 13.03.2023 wurden die Begriffe „Altenwohnheime oder geförderte Altenwohnungen“ in „Senioren- bzw. Pflegeheime oder als private Wohnform das betreute Wohnen“ abgeändert."
+        ],
+        "costs": [
+          "Zweckgebundene Einnahmen aus den jeweiligen Ablösebeträgen."
+        ],
+        "decision": [
+          "Der Stadtrat beschließt die Satzung über die Errichtung von Kinderspielplätzen (Kinderspielplatzsatzung – KSpS) als Satzung."
+        ]
+      }
+    },
+    {
+      "number": "6",
+      "title": "[Anschrift im Original], Umbau und Modernisierung des Wohnhauses",
+      "reference": "VL-42/2023",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Vorhaben:",
+          "Ein junges Ehepaar hat das Haus gekauft und möchte es umbauen und sanieren, um es als Familiensitz nutzen zu können. Dafür wird vom Antragssteller eine größere Grundfläche für Kinderzimmer und große Dachflächen für Photovoltaiknutzung mit E-Auto-Lademöglichkeit und Heizung über Wärmepumpen für notwendig erachtet.",
+          "Soweit ersichtlich wurde bei allen Grundstücken in der Hans-Sachs-Straße eine Grunddienstbarkeit eingetragen, in der die mögliche Bebauung sehr detailliert geregelt ist. Unter anderem sind die zulässigen Außenmaße, die Dachform und -neigung, der Garagenstandort und die Art der Einfriedung detailliert geregelt. Hintergrund war damals wohl, dass die Hans-Sachs-Straße zeitlich nach dem restlichen „alten Heckenacker“ entstanden ist und sie der Bereich war, der am weitesten in die Grünanlagen und den Bereich des früheren Befestigungswalls hineingebaut wurde. Das war bereits damals (wie auch heute beim Philosophenweg) umstritten, sodass die flache und geduckte Gestaltung gewählt und festgeschrieben wurde, um die Altstadt vom (höher gelegenen) alten Heckenacker aus erlebbar zu lassen.",
+          "Somit stellt sich hier nicht nur die Frage nach der bauplanungsrechtlichen Zulässigkeit, die bei dem Vorhaben laut Geschäftsordnung von der Verwaltung zu beantworten wäre, sondern primär nach dem Umgang mit der Dienstbarkeit. Dabei ist zunächst zu diskutieren, ob die vorliegende Planung mit den Schopfwalmdächern die Vorgaben der Dienstbarkeit erfüllt. Wenn ja, ist das Vorhaben genehmigungsfähig. Andernfalls muss entweder umgeplant oder die Dienstbarkeit geändert werden. In jedem Fall bindet das gewählte Vorgehen das zukünftige Verwaltungshandeln, denn die hier anstehende Entscheidung setzt den Maßstab für alle künftig zu behandelnden Vorhaben, bei denen eine ähnliche Grunddienstbarkeit besteht. Aus rechtlicher Sicht kommen die sehr konkret ausgestalteten Dienstbarkeiten in ihrer Wirkung den Festsetzungen eines Bebauungsplans sehr nahe.",
+          "Bauplanungsrecht:",
+          "Ein Bebauungsplan besteht hier nicht, das Vorhaben fügt sich in baurechtlicher Hinsicht in die Umgebung ein, sodass die Genehmigungsfähigkeit nach § 34 BauGB gegeben wäre. Allerdings ist die geschilderte Grunddienstbarkeit zu beachten, die bei abweichender Baugenehmigung entsprechend geändert oder ganz gelöscht werden müsste. Dem Bauherrn wurde bereits im Vorfeld signalisiert, dass die Beschränkungen heute nicht mehr so strikt festgesetzt werden würden und auch auf die Planungen der damaligen Bauherren abgestimmt waren, sodass geringfügige Abweichungen denkbar sind – dass aber gleichzeitig die grundsätzlichen Eckpunkte der Regelung gewahrt bleiben sollen.",
+          "Der Bauherr möchte jetzt vom Walmdach als nicht mehr zeitgemäßer Dachform abweichen und ein Schopfwalmdach ausführen, um das gewünschte Raumprogramm realisieren zu können und eine bestmögliche Belegung mit Photovoltaik zu ermöglichen.",
+          "In der Dienstbarkeit haben sich die Eigentümer zur Errichtung eines „Walmdaches“ verpflichtet, ohne dass dies näher definiert wäre. Laut der gängigen baurechtlichen Definitionen ist jedoch ein Schopfwalmdach eine eigenständige Dachform, die Elemente eines Sattel- und eines Walmdachs kombiniert. Folgt man dieser Definition, ist die Vorgabe eines Walmdachs nicht erfüllt und das Vorhaben müsste abgelehnt, oder die Dienstbarkeit dahingehend geändert werden, dass auch andere Dachformen zulässig sind. Andererseits kann ein Schopfwalmdach auch als Fallgruppe der Walmdächer angesehen werden. Wenn sich der Stadtrat auf diese Definition festlegt, dann ist die Dienstbarkeit erfüllt und das Vorhaben zulässig. Gleichzeitig müsste die Dienstbarkeit bei allen folgenden Vorhaben mit einem Schopfwalmdach ebenfalls als erfüllt angesehen werden.",
+          "Bauordnungsrecht:",
+          "Die Abstandsflächen nach Art. 6 BayBO werden eingehalten, eine städtebauliche Satzung existiert in diesem Bereich nicht und ansonsten ist Bauordnungsrecht im vereinfachten Verfahren nicht zu prüfen."
+        ],
+        "costs": [],
+        "decision": [
+          "1. Schopfwalmdächer werden als Walmdächer im Sinne der auf den Grundstücken in der Hans-Sachs-Straße lastenden Grunddienstbarkeiten angesehen.",
+          "2. Die vorliegende Planung zum Umbau des Anwesens [Anschrift im Original] erfüllt somit die Vorgaben der Grunddienstbarkeit vom 25.07.1962 (Urk.Rolle Nr. 1706/1962). Das gemeindliche Einvernehmen wird antragsgemäß erteilt."
+        ]
+      }
+    },
+    {
+      "number": "7",
+      "title": "Festabend im Rahmen der Röhrl-Klassik-Rallye am 12.05.2023 auf dem Grünen Markt, im Rathausgewölbe, im Lichthof des Rathauses, im Feuerkessel und im Rosmaringässchen",
+      "reference": "VL-78/2023",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Gewerbeamt",
+        "background": [
+          "Die Stadt Rothenburg ob der Tauber plant am 12.05.2023 einen Festabend im Rahmen der Röhrl-Klassik-Rallye (10.05. – 14.05.2023).",
+          "Es wird mit einer Teilnehmerzahl von 500 Besuchern gerechnet. Beginn der Veranstaltung ist um 17:00 Uhr und Ende um 22:30 Uhr. Gesangsdarbietungen durch verschiedene Festspielgruppen sind vorgesehen.",
+          "Für die Veranstaltung wir der Grüne Markt, das Rathausgewölbe, der Lichthof des Rathauses, sowie der Feuerkessel und das Rosmaringässchen benötigt. Ein Sicherheitsdienst ist obligatorisch.",
+          "Sollte der Festabend, aufgrund des Wetters, nicht stattfinden können, wird dieser als geschlossene Veranstaltung in den Kaisersaal verlegt."
+        ],
+        "costs": [
+          "ca. 510€"
+        ],
+        "decision": [
+          "Der Grüne Markt, das Rathausgewölbe, der Lichthof des Rathauses, sowie der Feuerkessel und das Rosmaringässchen werden für den Festabend am 12.05.2023 zur Verfügung gestellt. Das Musikende wird auf 22:00 Uhr; das Veranstaltungsende auf 22:30 Uhr festgesetzt."
+        ]
+      }
+    },
+    {
+      "number": "8",
+      "title": "Vergaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "8.1",
+      "title": "Sanierung Tosbecken RÜB 3, Brauhausklinge, Hindenburgstraße, Rothenburg ob der Tauber – Beton- und Erdarbeiten",
+      "reference": "VL-10/2023",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Zentrale Vergabestelle",
+        "background": [
+          "Die Stadt Rothenburg ob der Tauber beabsichtigt, das Energieumwandlungsbauwerk (Tosbecken) des Regenüberlaufbeckens 3 unterhalb des alten Brauhausgeländes zu sanieren. Die Schäden an diesem Bauwerk und am angrenzenden Gelände sind durch ein Unwetter aus dem Jahr 2021 entstanden. Außerdem sollen parallel zur Entlastungsrutsche des RÜB 3 im Steilhang 22 Streifenfundamente für eine spätere Treppenanlage errichtet werden.",
+          "1. Verfahren:",
+          "Die Arbeiten wurden im Zuge einer Freihändigen Vergabe auf Grundlage der Vergabe- und Vertragsordnung für Bauleistungen (VOB/A) in Verbindung mit der Bekanntmachung des Bayerischen Staatsministeriums des Innern und für Integration über die Vergabe von Aufträgen im kommunalen Bereich vom 31.07.2018, die zuletzt durch Bekanntmachung vom 06.09.2022 geändert worden ist, ausgeschrieben.",
+          "2. Anzahl der Bieter:",
+          "Es wurden insgesamt 7 geeignete Betriebe zur Angebotsabgabe aufgefordert. Bis zum Ablauf der Angebotsfrist reichten 2 Bieter Angebote ein. Ein Bieter hat zusätzlich ein Nebenangebot abgegeben.",
+          "3. Beteiligte:",
+          "Die Prüfung und Wertung der eingegangenen Angebote erfolgte von der Zentralen Vergabestelle in Abstimmung mit dem Tiefbauamt.",
+          "4. Vergabevorschlag der Zentralen Vergabestelle:",
+          "Die eingereichten 2 Hauptangebote und das Nebenangebot wurden auf Einhaltung der gestellten Anforderungen, insbesondere in rechnerischer, technischer und wirtschaftlicher Hinsicht geprüft. Die Unternehmen haben die Eignung zur Auftragsausführung nachgewiesen und alle geforderten Erklärungen und Nachweise vorgelegt. Die Zentrale Vergabestelle schlägt vor, der Fa. Wolfgang und Jochen Hepp Bauunternehmung GmbH, Ansbacher Straße 19, 91541 Rothenburg ob der Tauber den Auftrag auf der Grundlage des Nebenangebotes vom 15.02.2023 zu erteilen. Der Angebotspreis beträgt brutto 95.671,78 €."
+        ],
+        "costs": [
+          "Mittel sind bei der Haushaltsstelle 1.7000.9581 in Höhe von 75.000 € bereitgestellt. Die Kostenschätzung beträgt brutto 69.924,40 €; Auftragssumme: brutto 95.671,78 €. Die erheblichen Mehrkosten ergeben sich vor allem aus der Örtlichkeit und der damit verbundenen Erschwernisse. Aufgrund der herausfordernden Umstände (schwer zugängliche Topographie) hat das Tiefbauamt die Kostenschätzung für die Maßnahme bereits höher angesetzt. Die Summen der eingegangenen Angebote liegen nochmals unerwarteterweise ca. 20 % über den bereits großzügig eingeplanten Mitteln für diese Arbeiten.",
+          "Aufgrund zusätzlicher Arbeiten wie das erforderliche artenschutzrechtliche Gutachten und die dazugehörigen Baumfällarbeiten wird eine Haushaltsüberschreitung in Höhe von ca. 30.000 Euro entstehen. Die Mehrausgaben können durch Ausgabeeinsparungen bei HhSt. 1.7000.9591 (Sanierung Tosbecken - Planung) in Höhe von 5.000,00 € und HhSt. 1.7009.9535 (Kanalsanierung Feuerkessel) in Höhe von 25.000,00 € gedeckt werden. Die Höhe der Förderung (Hilfsmaßnahmen für die Betroffenen der Starkregen- und Hochwasserkatastrophen im Juli 2021) beträgt voraussichtlich ca. 44.000,00 €; unabweisbare und unabwendbare Mehrkosten von ca. 14.000,00 € können zusätzlich im Verwendungsnachweis geltend gemacht werden."
+        ],
+        "decision": [
+          "Der Auftrag für die Sanierung des Tosbeckens, Brauhausklinge, Hindenburgsteige wird der Fa. Wolfgang und Jochen Hepp Bauunternehmung GmbH, Ansbacher Straße 19, 91541 Rothenburg ob der Tauber erteilt. Auftragsgrundlage ist das Nebenangebot vom 15.02.2023. Die Auftragssumme beträgt brutto 95.671,78 €. Die Mehrausgaben in Höhe von 30.000,00 € werden durch Minderausgaben bei HhSt. 1.7000.9591 in Höhe von 5.000,00 € und bei HhSt. 1.7009.9535 in Höhe von 25.000,00 € gedeckt."
+        ]
+      }
+    },
+    {
+      "number": "8.2",
+      "title": "Wertstoffhof, An der Gothsteige 10, Rothenburg ob der Tauber – Neubau eines Wertstoffhofs",
+      "reference": "VL-46/2023",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Zentrale Vergabestelle",
+        "background": [
+          "Die Stadt Rothenburg ob der Tauber beabsichtigt die Einrichtung eines Wertstoffhofes, An der Gothsteige 10, auf dem Gelände der Bauschuttdeponie im Bereich der bestehenden Müllumladestation für Hausmüll und Biomüll. Die im Bereich der bestehenden Müllumladestation vorhandenen Gebäude bleiben unverändert. Das Bauvorhaben umfasst die Erneuerung und den Neubau von Verkehrsflächen in einer Größenordnung von ca. 1.600 m². Weiterhin sind Maßnahmen zur Arbeitssicherheit, Verkehrssicherheit und Absturzsicherung notwendig. Die Verkehrsflächen und die Andienung der Wertstoffcontainer sind für einen ordnungsgemäßen und sicheren Publikumsverkehr vorzubereiten bzw. umzugestalten oder neu herzustellen.",
+          "1. Verfahren:",
+          "Die Arbeiten wurden im Rahmen einer beschränkten Ausschreibung ohne Teilnahmewettbewerb auf Grundlage der Vergabe- und Vertragsordnung für Bauleistungen (VOB/A) i. V. m. der Bekanntmachung des Bayerischen Staatsministeriums des Innern und für Integration über die Vergabe von Aufträgen im kommunalen Bereich vom 31.07.2018, die zuletzt durch Bekanntmachung vom 06.09.2022 geändert worden ist, ausgeschrieben.",
+          "2. Anzahl der Bieter:",
+          "Von den zehn von der Zentralen Vergabestelle über die Vergabeplattform zur Angebotsabgabe aufgeforderten geeigneten Unternehmen beteiligten sich am Eröffnungstermin drei Bieter.",
+          "3. Beteiligte:",
+          "Die Prüfung und Wertung der eingegangenen Angebote erfolgte durch das Büro plan2o – Ingenieur-GmbH für Bauwesen aus Giebelstadt in Abstimmung mit der der Zentralen Vergabestelle.",
+          "4. Vergabevorschlag der Zentralen Vergabestelle:",
+          "Die eingereichten Angebote wurden auf Einhaltung der gestellten Anforderungen, insbesondere in rechnerischer, technischer und wirtschaftlicher Hinsicht geprüft. Die Firmen und deren Nachunternehmer haben die Eignung zur Auftragsausführung nachgewiesen. Das einzige Zuschlagskriterium war der Preis. Die Zentrale Vergabestelle deshalb schlägt vor, der bestbietenden Fa. Rossaro Bauunternehmung GmbH + Co.KG, Carl-Zeiss-Straße 79, 73431 Aalen den Auftrag auf der Grundlage des Angebotes vom 06.04.2023 zu erteilen. Die Angebotsendsumme beträgt insgesamt brutto 396.980,81 € (inkl. 1 % bedingungslosem Preisnachlass)."
+        ],
+        "costs": [
+          "Mittel sind im Haushalt 2023 bei der Hhst. 1.7280.9401 eingeplant. Kostenberechnung: brutto 484.878,59 €; Auftragssumme: brutto 396.980,81 €. Minderkosten: 87.897,78 €. Die Angebotssumme der Fa. Rossaro Bauunternehmung GmbH + Co.KG, Aalen liegt damit unter den Ansätzen der Kostenberechnung. Das wertende Ingenieurbüro stellte keinen unangemessen niedrigen Angebotspreis fest. Es ist von einer vertragsgemäßen Ausführung auszugehen."
+        ],
+        "decision": [
+          "Der Auftrag zum Neubau eines Wertstoffhofs, An der Gothsteige 10 in Rothenburg ob der Tauber wird der Fa. Rossaro Bauunternehmung GmbH + Co.KG, Carl-Zeiss-Straße 79, 73431 Aalen erteilt. Auftragsgrundlage ist das Angebot vom 06.04.2023. Die Auftragssumme beträgt brutto 396.980,81 € (inkl. 1 % bedingungslosem Preisnachlass)."
+        ]
+      }
+    },
+    {
+      "number": "8.3",
+      "title": "Verschiedene städtische und hospitalische Gebäude im Stadtgebiet Rothenburg ob der Tauber - Jahresrahmenvertrag über Bodenbelagsarbeiten",
+      "reference": "VL-81/2023",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Zentrale Vergabestelle",
+        "background": [
+          "Die Rahmenvereinbarung mit der Firma Wachtler, [Anschrift im Original] über den regelmäßig wiederkehrenden Bauunterhalt, die Renovierung und Sanierung der städtischen und hospitalischen Wohnungen einschließlich sonstiger Gebäude und öffentlicher WC-Anlagen für Bodenbelagsarbeiten endet mit Ablauf des 30.04.2023.",
+          "1. Verfahren:",
+          "Die Arbeiten wurden als Rahmenvereinbarung für Zeitvertragsarbeiten im Angebotsverfahren im Wege einer beschränkten Ausschreibung ohne Teilnahmewettbewerb auf Grundlage der Vergabe- und Vertragsordnung für Bauleistungen (VOB/A) und der Bekanntmachung des Bayerischen Staatsministeriums des Innern und für Integration über die Vergabe von Aufträgen im kommunalen Bereich vom 31.07.2018, die durch Bekanntmachung vom 06.09.2022 geändert worden ist, ausgeschrieben.",
+          "2. Beteiligte:",
+          "Von den 7 von der Zentralen Vergabestelle zur Angebotsaufgabe aufgeforderten geeigneten Unternehmen reichten 2 Bieter form- und fristgerecht ein Angebot ein.",
+          "3. Vergabevorschlag:",
+          "Die Prüfung und Wertung der eingegangenen Angebote erfolgte von der Zentralen Vergabstelle in Abstimmung mit dem Immobilienmanagement. Es wird vorgeschlagen, den Auftrag der Firma Wachtler, [Anschrift im Original] auf der Grundlage des Angebots vom 06.04.2023 zu erteilen. Die Angebotssumme beträgt brutto 64.019,62 €."
+        ],
+        "costs": [
+          "Mittel stehen im städtischen und hospitalischen Haushalt zur Verfügung. Kostenschätzung: brutto 71.524,95 €; Auftragssumme: brutto 64.019,62 €; Minderkosten: 7.505,33 €. Dieses Auftragsvolumen wurde nicht festgelegt, d. h. es kann höher oder geringer ausfallen. Die Preise wurden überprüft und eine vertragsgemäße Ausführung ist zu erwarten."
+        ],
+        "decision": [
+          "Der Auftrag für die Bodenbelagsarbeiten für städtische und hospitalische Wohnungen, sonstige Gebäude und öffentliche WC-Anlagen für den Zeitraum vom 01.05.2023 bis 30.04.2024 wird der Firma Wachtler, [Anschrift im Original] erteilt. Auftragsgrundlage ist das Angebot vom 06.04.2023. Die Auftragssumme beträgt brutto 64.019,62 €."
+        ]
+      }
+    },
+    {
+      "number": "8.4",
+      "title": "Verschiedene städtische und hospitalische Gebäude im Stadtgebiet Rothenburg ob der Tauber – Jahresrahmenvertrag über Schreinerarbeiten",
+      "reference": "VL-83/2023",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Zentrale Vergabestelle",
+        "background": [
+          "Die Rahmenvereinbarung mit der Firma Holzwerkstatt Johannes Göttfert, [Anschrift im Original] über den regelmäßig wiederkehrenden Bauunterhalt, die Renovierung und Sanierung der städtischen und hospitalischen Wohnungen einschließlich sonstiger Gebäude und öffentlicher WC-Anlagen für Schreinerarbeiten endet mit Ablauf des 30.04.2023.",
+          "1. Verfahren:",
+          "Die Arbeiten wurden als Rahmenvereinbarung für Zeitvertragsarbeiten im Angebotsverfahren im Wege einer beschränkten Ausschreibung ohne Teilnahmewettbewerb auf Grundlage der Vergabe- und Vertragsordnung für Bauleistungen (VOB/A) und der Bekanntmachung des Bayerischen Staatsministeriums des Innern und für Integration über die Vergabe von Aufträgen im kommunalen Bereich vom 31.07.2018, die durch Bekanntmachung vom 06.09.2022 geändert worden ist, ausgeschrieben.",
+          "2. Beteiligte:",
+          "Von den 9 von der Zentralen Vergabestelle zur Angebotsaufgabe aufgeforderten geeigneten Unternehmen reichten 4 Bieter form- und fristgerecht ein Angebot ein.",
+          "3. Vergabevorschlag:",
+          "Die Prüfung und Wertung der eingegangenen Angebote erfolgte von der Zentralen Vergabestelle in Abstimmung mit dem Immobilienmangement. Es wird vorgeschlagen, den Auftrag der bestbietenden Firma Weinhardt Fenster und Türen, [Anschrift im Original] auf der Grundlage des Angebots vom 11.04.2023 zu erteilen. Die Angebotssumme beträgt brutto 77.455,22 €."
+        ],
+        "costs": [
+          "Mittel stehen im städtischen und hospitalischen Haushalt zur Verfügung. Kostenschätzung: brutto 82.905,52 €; Auftragssumme: brutto 77.455,22 €; Minderkosten: 5.450,30 €. Dieses Auftragsvolumen wurde nicht festgelegt, d.h. es kann höher oder geringer ausfallen. Die Preise wurden überprüft und eine vertragsgemäße Ausführung ist zu erwarten."
+        ],
+        "decision": [
+          "Der Auftrag für die Schreinerarbeiten für städtische und hospitalische Wohnungen, sonstige Gebäude und öffentliche WC-Anlagen für den Zeitraum vom 01.05.2023 bis 30.04.2024 wird der Firma Weinhardt Fenster und Türen, [Anschrift im Original] erteilt. Auftragsgrundlage ist das Angebot vom 11.04.2023. Die Auftragssumme beträgt brutto 77.455,22 €."
+        ]
+      }
+    },
+    {
+      "number": "8.5",
+      "title": "Verschiedene städtische und hospitalische Gebäude im Stadtgebiet Rothenburg ob der Tauber - Jahresrahmenvertrag über Elektroinstallationsarbeiten",
+      "reference": "VL-84/2023",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Zentrale Vergabestelle",
+        "background": [
+          "Die Rahmenvereinbarung mit der Firma Gehringer Elektrotechnik GmbH, Dr.-Bühler-Str. 5, 91541 Rothenburg ob der Tauber über den regelmäßig wiederkehrenden Bauunterhalt, die Renovierung und Sanierung der städtischen und hospitalischen Wohnungen einschließlich sonstiger Gebäude und öffentlicher WC-Anlagen für Elektroinstallationsarbeiten endet mit Ablauf des 30.04.2023.",
+          "1. Verfahren:",
+          "Die Arbeiten wurden als Rahmenvereinbarung für Zeitvertragsarbeiten im Angebotsverfahren im Wege einer beschränkten Ausschreibung ohne Teilnahmewettbewerb auf Grundlage der Vergabe- und Vertragsordnung für Bauleistungen (VOB/A) und der Bekanntmachung des Bayerischen Staatsministeriums des Innern und für Integration über die Vergabe von Aufträgen im kommunalen Bereich vom 31.07.2018, die durch Bekanntmachung vom 06.09.2022 geändert worden ist, ausgeschrieben.",
+          "2. Beteiligte:",
+          "Von den 9 von der Zentralen Vergabestelle zur Angebotsaufgabe aufgeforderten geeigneten Unternehmen reichte 1 Bieter form- und fristgerecht ein Angebot ein.",
+          "3. Vergabevorschlag:",
+          "Das eingereichte Angebot des Bieters wurde auf Einhaltung der gestellten Anforderungen, insbesondere in rechnerischer, technischer und wirtschaftlicher Hinsicht geprüft. Das Unternehmen hat die Eignung zur Auftragsausführung nachgewiesen. Die Zentrale Vergabestelle schlägt vor, den Auftrag der Firma Gehringer Elektrotechnik GmbH, Dr.-Bühler-Straße 5, 91541 Rothenburg ob der Tauber auf der Grundlage des Angebots vom 12.04.2023 zu erteilen. Die Angebotssumme beträgt brutto 119.844,72 €."
+        ],
+        "costs": [
+          "Mittel stehen im städtischen und hospitalischen Haushalt zur Verfügung. Kostenschätzung: brutto 140.325,40 €; Auftragssumme: brutto 119.844,72 €; Minderkosten: 20.480,68 €. Dieses Auftragsvolumen wurde nicht festgelegt, d.h. es kann höher oder geringer ausfallen. Die Preise wurden überprüft und eine vertragsgemäße Ausführung ist zu erwarten."
+        ],
+        "decision": [
+          "Der Auftrag für die Elektroinstallationsarbeiten für städtische und hospitalische Wohnungen, sonstige Gebäude und öffentliche WC-Anlagen für den Zeitraum vom 01.05.2023 bis 30.04.2024 wird der Firma Gehringer Elektrotechnik GmbH, Dr.-Bühler-Str. 5, 91541 Rothenburg ob der Tauber erteilt. Auftragsgrundlage ist das Angebot vom 12.04.2023. Die Auftragssumme beträgt brutto 119.844,72 €."
+        ]
+      }
+    },
+    {
+      "number": "8.6",
+      "title": "Verschiedene städtische und hospitalische Gebäude im Stadtgebiet Rothenburg ob der Tauber - Jahresrahmenvertrag über Fliesen- und Plattenarbeiten",
+      "reference": "VL-85/2023",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Zentrale Vergabestelle",
+        "background": [
+          "Die Rahmenvereinbarung mit der Firma Fliesen Jörke, [Anschrift im Original] über den regelmäßig wiederkehrenden Bauunterhalt, die Renovierung und Sanierung der städtischen und hospitalischen Wohnungen einschließlich sonstiger Gebäude und öffentlicher WC-Anlagen für Fliesen- und Plattenarbeiten endet mit Ablauf des 30.04.2023.",
+          "1. Verfahren:",
+          "Die Arbeiten wurden als Rahmenvereinbarung für Zeitvertragsarbeiten im Angebotsverfahren im Wege einer beschränkten Ausschreibung ohne Teilnahmewettbewerb auf Grundlage der Vergabe- und Vertragsordnung für Bauleistungen (VOB/A) und der Bekanntmachung des Bayerischen Staatsministeriums des Innern und für Integration über die Vergabe von Aufträgen im kommunalen Bereich vom 31.07.2018, die durch Bekanntmachung vom 06.09.2022 geändert worden ist, ausgeschrieben.",
+          "2. Beteiligte:",
+          "Von den 8 von der Zentralen Vergabestelle zur Angebotsaufgabe aufgeforderten geeigneten Unternehmen reichte 1 Bieter form- und fristgerecht ein Angebot ein; ein Angebot ging nicht fristgerecht ein und wurde von der Wertung ausgeschlossen.",
+          "3. Vergabevorschlag:",
+          "Das eingereichte Angebot des Bieters wurde auf Einhaltung der gestellten Anforderungen, insbesondere in rechnerischer, technischer und wirtschaftlicher Hinsicht geprüft. Das Unternehmen hat die Eignung zur Auftragsausführung nachgewiesen. Die Zentrale Vergabestelle schlägt vor, den Auftrag der Firma Fliesen Röhlich GmbH, Zum Handwerkerhof 9, 90530 Wendelstein auf der Grundlage des Angebots vom 12.04.2023 zu erteilen. Die Angebotssumme beträgt brutto 93.445,81 €."
+        ],
+        "costs": [
+          "Mittel stehen im städtischen und hospitalischen Haushalt zur Verfügung. Kostenschätzung: brutto 122.071,39 €; Auftragssumme: brutto 93.445,81 €; Minderkosten: 28.625,58 €. Dieses Auftragsvolumen wurde nicht festgelegt, d.h. es kann höher oder geringer ausfallen. Die Preise wurden überprüft und eine vertragsgemäße Ausführung ist zu erwarten."
+        ],
+        "decision": [
+          "Der Auftrag für die Fliesen- und Plattenarbeiten für städtische und hospitalische Wohnungen, sonstige Gebäude und öffentliche WC-Anlagen für den Zeitraum vom 01.05.2023 bis 30.04.2024 wird der Firma Fliesen Röhlich GmbH, Zum Handwerkerhof 9, 90530 Wendelstein erteilt. Auftragsgrundlage ist das Angebot vom 12.04.2023. Die Auftragssumme beträgt brutto 93.445,81 €."
+        ]
+      }
+    },
+    {
+      "number": "8.7",
+      "title": "Verschiedene städtische und hospitalische Gebäude im Stadtgebiet Rothenburg ob der Tauber - Jahresrahmenvertrag über Malerarbeiten",
+      "reference": "VL-86/2023",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Zentrale Vergabestelle",
+        "background": [
+          "Die Rahmenvereinbarung mit der Firma Heinrich Schmid GmbH & Co. KG, Zur Flügelau 8, 74564 Crailsheim über den regelmäßig wiederkehrenden Bauunterhalt, die Renovierung und Sanierung der städtischen und hospitalischen Wohnungen einschließlich sonstiger Gebäude und öffentlicher WC-Anlagen für Malerarbeiten endet mit Ablauf des 30.04.2023.",
+          "1. Verfahren:",
+          "Die Arbeiten wurden als Rahmenvereinbarung für Zeitvertragsarbeiten im Angebotsverfahren im Wege einer beschränkten Ausschreibung ohne Teilnahmewettbewerb auf Grundlage der Vergabe- und Vertragsordnung für Bauleistungen (VOB/A) und der Bekanntmachung des Bayerischen Staatsministeriums des Innern und für Integration über die Vergabe von Aufträgen im kommunalen Bereich vom 31.07.2018, die durch Bekanntmachung vom 06.09.2022 geändert worden ist, ausgeschrieben.",
+          "2. Beteiligte:",
+          "Von den 12 von der Zentralen Vergabestelle zur Angebotsaufgabe aufgeforderten geeigneten Unternehmen reichten 4 Bieter form- und fristgerecht ein Angebot ein.",
+          "3. Vergabevorschlag:",
+          "Die Prüfung und Wertung der eingegangenen Angebote erfolgte von der Zentralen Vergabestelle in Abstimmung mit dem Immobilienmangement. Es wird vorgeschlagen, den Auftrag der Firma Malerfachbetrieb Jürgen Gebhart, [Anschrift im Original] auf der Grundlage des Angebots vom 08.04.2023 zu erteilen. Die Angebotssumme beträgt brutto 144.931,74 €."
+        ],
+        "costs": [
+          "Mittel stehen im städtischen und hospitalischen Haushalt zur Verfügung. Kostenschätzung: brutto 176.842,93 €; Auftragssumme: brutto 144.931,74 €; Minderkosten: 31.911,19 €. Dieses Auftragsvolumen wurde nicht festgelegt, d.h. es kann höher oder geringer ausfallen. Die Preise wurden überprüft und eine vertragsgemäße Ausführung ist zu erwarten."
+        ],
+        "decision": [
+          "Der Auftrag für die Malerarbeiten für städtische und hospitalische Wohnungen, sonstige Gebäude und öffentliche WC-Anlagen für den Zeitraum vom 01.05.2023 bis 30.04.2024 wird der Firma Malerfachbetrieb Jürgen Gebhart, [Anschrift im Original] erteilt. Auftragsgrundlage ist das Angebot vom 08.04.2023. Die Auftragssumme beträgt brutto 144.931,74 €."
+        ]
+      }
+    },
+    {
+      "number": "8.8",
+      "title": "Verschiedene städtische und hospitalische Gebäude im Stadtgebiet Rothenburg ob der Tauber - Jahresrahmenvertrag über Maurerarbeiten",
+      "reference": "VL-87/2023",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Zentrale Vergabestelle",
+        "background": [
+          "Die Rahmenvereinbarung mit der Firma Bauunternehmen Seybold, [Anschrift im Original] über den regelmäßig wiederkehrenden Bauunterhalt, die Renovierung und Sanierung der städtischen und hospitalischen Wohnungen einschließlich sonstiger Gebäude und öffentlicher WC-Anlagen für Maurerarbeiten endet mit Ablauf des 30.04.2023.",
+          "1. Verfahren:",
+          "Die Arbeiten wurden als Rahmenvereinbarung für Zeitvertragsarbeiten im Angebotsverfahren im Wege einer beschränkten Ausschreibung ohne Teilnahmewettbewerb auf Grundlage der Vergabe- und Vertragsordnung für Bauleistungen (VOB/A) und der Bekanntmachung des Bayerischen Staatsministeriums des Innern und für Integration über die Vergabe von Aufträgen im kommunalen Bereich vom 31.07.2018, die durch Bekanntmachung vom 06.09.2022 geändert worden ist, ausgeschrieben.",
+          "2. Beteiligte:",
+          "Von den 11 von der Zentralen Vergabestelle zur Angebotsaufgabe aufgeforderten geeigneten Unternehmen reichten 5 Bieter form- und fristgerecht ein Angebot ein.",
+          "3. Vergabevorschlag:",
+          "Die Prüfung und Wertung der eingegangenen Angebote erfolgte von der Zentralen Vergabestelle in Abstimmung mit dem Immobilienmangement. Es wird vorgeschlagen, den Auftrag der Firma Bauunternehmen Seybold, [Anschrift im Original] auf der Grundlage des Angebots vom 13.04.2023 zu erteilen. Die Angebotssumme beträgt brutto 73.089,80 €."
+        ],
+        "costs": [
+          "Mittel stehen im städtischen und hospitalischen Haushalt zur Verfügung. Kostenschätzung brutto: 92.478,47 €; Auftragssumme brutto: 73.089,80 €, Minderkosten: 19.388,67 €."
+        ],
+        "decision": [
+          "Der Auftrag für die Maurerarbeiten für städtische und hospitalische Wohnungen, sonstige Gebäude und öffentliche WC-Anlagen für den Zeitraum vom 01.05.2023 bis 30.04.2024 wird der Firma Bauunternehmen Seybold, [Anschrift im Original] erteilt. Auftragsgrundlage ist das Angebot vom 13.04.2023. Die Auftragssumme beträgt brutto 73.089.80 € ."
+        ]
+      }
+    },
+    {
+      "number": "8.9",
+      "title": "Verschiedene städtische und hospitalische Gebäude im Stadtgebiet Rothenburg ob der Tauber - Jahresrahmenvertrag über Spenglerarbeiten",
+      "reference": "VL-88/2023",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Zentrale Vergabestelle",
+        "background": [
+          "Die Ausschreibung der Rahmenvereinbarung für regelmäßig wiederkehrende Bauunterhaltungsarbeiten in verschiedenen städtischen und hospitalischen Gebäuden erfolgte für die Zeit vom 01.05.2023 bis 30.04.2024. Im Zuge dessen wurden die Spenglerarbeiten erstmalig ausgeschrieben.",
+          "1. Verfahren:",
+          "Die Arbeiten wurden als Rahmenvereinbarung für Zeitvertragsarbeiten im Angebotsverfahren im Wege einer beschränkten Ausschreibung ohne Teilnahmewettbewerb auf Grundlage der Vergabe- und Vertragsordnung für Bauleistungen (VOB/A) und der Bekanntmachung des Bayerischen Staatsministeriums des Innern und für Integration über die Vergabe von Aufträgen im kommunalen Bereich vom 31.07.2018, die durch Bekanntmachung vom 06.09.2022 geändert worden ist, ausgeschrieben.",
+          "2. Beteiligte:",
+          "Von den 9 von der Zentralen Vergabestelle zur Angebotsaufgabe aufgeforderten geeigneten Unternehmen reichten 2 Bieter form- und fristgerecht ein Angebot ein.",
+          "3. Vergabevorschlag:",
+          "Die eingereichten Angebote der Bieter wurden auf Einhaltung der gestellten Anforderungen, insbesondere in rechnerischer, technischer und wirtschaftlicher Hinsicht geprüft. Das Unternehmen hat die Eignung zur Auftragsausführung nachgewiesen. Die Zentrale Vergabestelle schlägt vor, den Auftrag der Firma Morgenstern Gebäudetechnik GmbH & Co. KG, Rothenburger Straße 21, 91635 Windelsbach auf der Grundlage des Angebots vom 06.04.2023 zu erteilen. Die Angebotssumme beträgt brutto 36.377,61 €."
+        ],
+        "costs": [
+          "Mittel stehen im städtischen und hospitalischen Haushalt zur Verfügung. Kostenschätzung: brutto 44.833,25 €; Auftragssumme: brutto 36.377,61 €; Minderkosten: brutto 8.455,64 €. Dieses Auftragsvolumen wurde nicht festgelegt, d. h. es kann höher oder geringer ausfallen. Die Preise wurden überprüft und eine vertragsgemäße Ausführung ist zu erwarten."
+        ],
+        "decision": [
+          "Der Auftrag für die Spenglerarbeiten für städtische und hospitalische Wohnungen, sonstige Gebäude und öffentliche WC-Anlagen für den Zeitraum vom 01.05.2023 bis 30.04.2024 wird der Firma Morgenstern Gebäudetechnik GmbH & Co. KG, Rothenburger Straße 21, 91635 Windelsbach erteilt. Auftragsgrundlage ist das Angebot vom 06.04.2023. Die Auftragssumme beträgt brutto 36.377,61 €."
+        ]
+      }
+    },
+    {
+      "number": "8.10",
+      "title": "Verschiedene städtische und hospitalische Gebäude im Stadtgebiet Rothenburg ob der Tauber - Jahresrahmenvertrag über Putz- und Trockenbauarbeiten",
+      "reference": "VL-98/2023",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Zentrale Vergabestelle",
+        "background": [
+          "Die Rahmenvereinbarung mit der Firma ho-mar GmbH, Kirnberg 43, 91607 Gebsattel über den regelmäßig wiederkehrenden Bauunterhalt, die Renovierung und Sanierung der städtischen und hospitalischen Wohnungen einschließlich sonstiger Gebäude und öffentlicher WC-Anlagen für die Putz- und Trockenbauarbeiten endet mit Ablauf des 30.04.2023.",
+          "1. Verfahren:",
+          "Die Arbeiten wurden als Rahmenvereinbarung für Zeitvertragsarbeiten im Angebotsverfahren im Wege einer beschränkten Ausschreibung ohne Teilnahmewettbewerb auf Grundlage der Vergabe- und Vertragsordnung für Bauleistungen (VOB/A) und der Bekanntmachung des Bayerischen Staatsministeriums des Innern und für Integration über die Vergabe von Aufträgen im kommunalen Bereich vom 31.07.2018, die durch Bekanntmachung vom 06.09.2022 geändert worden ist, ausgeschrieben.",
+          "2. Beteiligte:",
+          "Von den 15 von der Zentralen Vergabestelle zur Angebotsaufgabe aufgeforderten geeigneten Unternehmen reichten 4 Bieter form- und fristgerecht ein Angebot ein.",
+          "3. Vergabevorschlag:",
+          "Die Prüfung und Wertung der eingegangenen Angebote erfolgte von der Zentralen Vergabestelle in Abstimmung mit dem Immobilienmangement. Es wird vorgeschlagen, den Auftrag der Firma Malerfachbetrieb ho-mar GmbH, Kirnberg 43, 91607 Gebsattel auf der Grundlage des Angebots vom 04.04.2023 zu erteilen. Die Angebotssumme beträgt brutto 171.570,87 €"
+        ],
+        "costs": [
+          "Mittel stehen im städtischen und hospitalischen Haushalt zur Verfügung. Kostenschätzung: brutto 184.231,04 €; Auftragssumme: brutto 171.570,87 €; Minderkosten: 12.660,17 €. Dieses Auftragsvolumen wurde nicht festgelegt, d.h. es kann höher oder geringer ausfallen. Die Preise wurden überprüft und eine vertragsgemäße Ausführung ist zu erwarten."
+        ],
+        "decision": [
+          "Der Auftrag für die Putz- und Trockenbauarbeiten für städtische und hospitalische Wohnungen, sonstige Gebäude und öffentliche WC-Anlagen für den Zeitraum vom 01.05.2023 bis 30.04.2024 wird der Firma Malerfachbetrieb ho-mar GmbH, Kirnberg 43, 91607 Gebsattel erteilt. Auftragsgrundlage ist das Angebot vom 04.04.2023. Die Auftragssumme beträgt brutto 171.570,87 €"
+        ]
+      }
+    },
+    {
+      "number": "9",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "10",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

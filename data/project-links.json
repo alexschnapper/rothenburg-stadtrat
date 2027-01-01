@@ -5,6 +5,17 @@
       "6359": "Straße: Hindenburgstr. - Gehweg Rothenburg - Detwang",
       "6810": "Bau, Betrieb und Unterhaltung von öffentlichen Parkplätzen"
     },
+    "2022": {
+      "4641": "Kinderbetreuung: Kita AWO Herterichweg",
+      "7201": "Abfallbeseitigung",
+      "7624": "Herrngasse 17"
+    },
+    "2023": {
+      "6317": "Straße: Schnepfendorf/Leuzenbronn",
+      "7000": "Abwasser: übergreifend",
+      "7280": "Wertstoffhof",
+      "7919": "Sonstige Förderung der Wirtschaft"
+    },
     "2024": {
       "2130": "Mittelschule",
       "3650": "Denkmalschutz und Denkmalpflege",
@@ -76,6 +87,52 @@
       "2": {
         "2021": [
           "6351"
+        ]
+      }
+    },
+    "2023-01-19": {
+      "2": {
+        "2022": [
+          "7201"
+        ]
+      },
+      "6": {
+        "2023": [
+          "7000"
+        ]
+      }
+    },
+    "2023-03-30": {
+      "9": {
+        "2022": [
+          "4641",
+          "7624"
+        ]
+      }
+    },
+    "2023-04-27": {
+      "8.1": {
+        "2023": [
+          "7000"
+        ]
+      },
+      "8.2": {
+        "2023": [
+          "7280"
+        ]
+      }
+    },
+    "2023-05-25": {
+      "9.1": {
+        "2023": [
+          "6317"
+        ]
+      }
+    },
+    "2023-10-26": {
+      "6": {
+        "2023": [
+          "7919"
         ]
       }
     },

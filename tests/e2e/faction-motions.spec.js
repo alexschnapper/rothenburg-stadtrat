@@ -42,10 +42,10 @@ test.describe("Anträge der Fraktionen", () => {
 
   test("sagt, wenn Unterlagen eines Jahres fehlen", async ({ page }) => {
     await page.goto("/stadtrat.html");
-    await page.getByLabel("Jahr", { exact: true }).selectOption("2023");
+    await page.getByLabel("Jahr", { exact: true }).selectOption("2022");
     await expect(visible(page)).toHaveCount(0);
     await expect(page.locator("#motionStatus")).toHaveText(
-      "Die Unterlagen für 2023 sind noch nicht eingepflegt."
+      "Die Unterlagen für 2022 sind noch nicht eingepflegt."
     );
   });
 
