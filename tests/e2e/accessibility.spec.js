@@ -120,6 +120,8 @@ test.describe("Automatische Prüfung auf Barrieren", () => {
   test("Quiz mit Teams: Frage, Punktestand und Ergebnis", async ({ page }) => {
     await page.goto("/quiz.html");
     await page.getByLabel("Wer spielt?").selectOption("3 Teams");
+    await expect(page.locator(".quiz-rules")).toBeVisible();
+    await expectNoViolations(page);
     await page.getByRole("button", { name: /^Schätzrunde/ }).click();
     await expectNoViolations(page);
 

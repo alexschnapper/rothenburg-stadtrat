@@ -9,6 +9,8 @@ Die Versionsnummern folgen [Semantic Versioning](https://semver.org/lang/de/).
 
 ### Added
 
+- Quiz: Spielanleitung, sobald Teams oder Moderation gewählt sind
+- Quiz mit Moderation: Die Antworten sehen nicht mehr wie Knöpfe aus, ein Hinweis erklärt das Antworten auf Zuruf
 - Quiz mit Moderation für Beamer oder Fernseher: große Schrift, Antworten mit Buchstaben, Auflösung auf Knopfdruck, ein Punkt je Team von Hand, auch ohne Teams spielbar
 - Quiz: zwei bis sechs Teams spielen reihum an einem Gerät, mit drei eigenen Fragen je Team, Punktestand als Tabelle, einem oder mehreren Siegerteams und einem Bild mit den Punkten aller Teams
 - Quiz: 22 Tagesordnungspunkte aus 2020 bis 2024 für den Zeitstrahl; drei Punkte entfallen, weil ihr Thema inzwischen in mehreren Jahren vorkommt (Uchiko, Bürgerbus, Wärmeplanung)

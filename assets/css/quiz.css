@@ -222,6 +222,29 @@
   accent-color: var(--wood);
 }
 
+/* Spielanleitung, erscheint mit Teams oder Moderation */
+.quiz-rules {
+  padding: var(--space-4) var(--space-5);
+  margin-bottom: var(--space-4);
+  background: var(--surface-soft);
+  border-left: 6px solid var(--wood);
+  border-radius: var(--radius-sm);
+}
+
+.quiz-rules h3 {
+  margin: 0 0 var(--space-2);
+}
+
+.quiz-rules ol {
+  max-width: 75ch;
+  padding-left: 1.5em;
+  margin: 0;
+}
+
+.quiz-rules li + li {
+  margin-top: var(--space-1);
+}
+
 /* Countdown: Text und Balken zeigen dasselbe */
 
 .quiz-countdown {
@@ -706,7 +729,6 @@
 
 .quiz-letters {
   display: grid;
-  gap: var(--space-3);
   padding: 0;
   margin: 0;
   list-style: none;
@@ -717,9 +739,11 @@
   gap: 0.6em;
   align-items: center;
   padding: 0.3em 0.6em;
-  background: var(--surface-soft);
-  border: 2px solid var(--line);
-  border-radius: var(--radius-md);
+}
+
+/* Ohne Kasten, sonst sehen die Antworten wie Knöpfe aus. */
+.quiz-letters li + li {
+  border-top: 1px solid var(--line);
 }
 
 .quiz-letters li > span {
@@ -731,7 +755,12 @@
 
 .quiz-letters .is-correct {
   background: var(--highlight);
-  border-color: var(--ink);
+  border: 2px solid var(--ink);
+  border-radius: var(--radius-md);
+}
+
+.budget-page .quiz-call {
+  margin: var(--space-4) 0 0;
 }
 
 .quiz-letter {
