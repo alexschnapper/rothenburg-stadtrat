@@ -44,14 +44,14 @@ function setupFactionMotions() {
    * Merkt sich die Auswahl im Verlauf des Browsers. So ist sie noch da, wenn
    * man von einer Sitzung zurückkommt. Gespeichert wird sonst nichts.
    */
-  function remember() {
+  function remember(position = null) {
     const view = [...viewButtons].find(
       (button) => button.getAttribute("aria-pressed") === "true"
     ).dataset.view;
     const values = Object.values(fields).map(({ value }) => value);
 
     history.replaceState(
-      { ...history.state, motions: { view, values, showAll } },
+      { ...history.state, motions: { view, values, showAll, position } },
       ""
     );
   }
@@ -228,6 +228,38 @@ function setupFactionMotions() {
     update();
     // Der Knopf verschwindet, weiter geht es beim ersten neuen Eintrag.
     entries[MOTION_PREVIEW].querySelector("a").focus();
+  });
+
+  /*
+   * Safari springt beim Zurückgehen zum Anker in der Adresse, wenn die Liste
+   * erst danach ausgeklappt wird. Deshalb merkt sich ein Link, wo sein
+   * Eintrag stand.
+   */
+  for (const entry of entries) {
+    entry.addEventListener("click", ({ target }) => {
+      if (target instanceof Element && target.closest("a")) {
+        remember({ id: entry.id, top: entry.getBoundingClientRect().top });
+      }
+    });
+  }
+
+  const position = history.state?.motions?.position;
+
+  window.addEventListener("pageshow", ({ persisted }) => {
+    const entry = position && document.getElementById(position.id);
+
+    // Aus dem Zwischenspeicher kommt die Seite schon an der alten Stelle.
+    if (entry && !persisted) {
+      // Direkt nach dem Laden springt Safari noch einmal zum Anker.
+      requestAnimationFrame(() =>
+        window.scrollBy({
+          top: entry.getBoundingClientRect().top - position.top,
+          behavior: "instant"
+        })
+      );
+    }
+
+    remember();
   });
 
   document.getElementById("motionPanel").hidden = false;

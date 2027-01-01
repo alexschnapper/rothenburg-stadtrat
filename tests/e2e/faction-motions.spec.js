@@ -128,7 +128,14 @@ test.describe("Anträge der Fraktionen", () => {
 
     await link.click();
     await expect(page).toHaveURL(/sitzungen\.html/);
+
+    // Kommt das Skript spät, sprang Safari zum Anker in der Adresse.
+    await page.route("**/faction-motions.js*", async (route) => {
+      await new Promise((resolve) => setTimeout(resolve, 500));
+      await route.continue();
+    });
     await page.goBack();
+    await expect(page.locator("#motionPanel")).toBeVisible();
     await expect(link).toBeInViewport();
   });
 
