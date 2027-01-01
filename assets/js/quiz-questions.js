@@ -16,6 +16,8 @@ const CHOICE_RATIO = { minimum: 1.6, maximum: 2.2 };
 const LOCATION_LIMITS = [200, 500, 1000];
 // So weit liegen falsche Antworten mindestens vom gesuchten Ort entfernt.
 const LOCATION_SPACING = 600;
+// Falsche Antworten untereinander, sonst überdecken sich ihre Zeichen.
+const LOCATION_MARK_SPACING = 250;
 // Der Haushaltsplan nennt keinen der beiden Friedhöfe, die Lage ist unklar.
 const LOCATION_EXCLUDED = ["friedhof"];
 // OpenStreetMap, way/1341760975
@@ -230,7 +232,11 @@ function createLocationQuestions(places, count) {
         if (
           choices.length < 3 &&
           distanceBetween(place, other) >= LOCATION_SPACING &&
-          choices.every(({ location }) => location !== other.location)
+          choices.every(
+            (choice) =>
+              choice.location !== other.location &&
+              distanceBetween(choice, other) >= LOCATION_MARK_SPACING
+          )
         ) {
           choices.push(other);
         }
@@ -301,8 +307,11 @@ function findWinners(totals) {
   return totals.flatMap((total, index) => (total === best ? [index + 1] : []));
 }
 
-function describeWinners(totals) {
-  const maximum = TEAM_LENGTH * QUIZ_POINTS;
+// "1", "1 und 3" oder "1, 3 und 4"
+const joinTeams = (numbers) =>
+  [numbers.slice(0, -1).join(", "), numbers.at(-1)].filter(Boolean).join(" und ");
+
+function describeWinners(totals, maximum) {
   const winners = findWinners(totals);
   const score = `${Math.max(...totals)} von ${maximum} Punkten`;
 
@@ -312,5 +321,5 @@ function describeWinners(totals) {
 
   return winners.length === 1
     ? `Team ${winners[0]} gewinnt mit ${score}`
-    : `Gleichstand: Team ${winners.slice(0, -1).join(", ")} und ${winners.at(-1)} gewinnen mit je ${score}`;
+    : `Gleichstand: Team ${joinTeams(winners)} gewinnen mit je ${score}`;
 }

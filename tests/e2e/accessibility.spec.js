@@ -138,6 +138,30 @@ test.describe("Automatische Prüfung auf Barrieren", () => {
     await expectNoViolations(page);
   });
 
+  test("Quiz mit Moderation: Frage, Auflösung und Ergebnis", async ({ page }) => {
+    await page.goto("/quiz.html");
+    await page.getByRole("checkbox", { name: /^Mit Moderation/ }).check();
+    await page.getByLabel("Wer spielt?").selectOption("2 Teams");
+    await expectNoViolations(page);
+    await page.getByRole("button", { name: /^Gemischt/ }).click();
+
+    for (let index = 0; index < 6; index += 1) {
+      if (index < 3) {
+        await expectNoViolations(page);
+      }
+
+      await page.getByRole("button", { name: "Auflösung zeigen" }).click();
+
+      if (index < 3) {
+        await expectNoViolations(page);
+      }
+
+      await page.getByRole("button", { name: /Nächste Frage|Ergebnis ansehen/ }).click();
+    }
+
+    await expectNoViolations(page);
+  });
+
   test("Haushalt 2018 mit Eckwerten", async ({ page }) => {
     await page.goto("/haushalt/2018.html");
     await expectNoViolations(page);
