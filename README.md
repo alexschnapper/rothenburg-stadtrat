@@ -105,8 +105,8 @@ Gezählt vom 28.12.2026 bis 01.01.2027:
 | Monat | Geschrieben | Neu gelesen | Erneut gelesen | Kosten ohne Abo, etwa |
 |-------|------------:|------------:|---------------:|----------------------:|
 | 12/2026 | 3,04 Mio. | 14,07 Mio. | 415,86 Mio. | 241 $ |
-| 01/2027 | 0,34 Mio. | 2,30 Mio. | 53,48 Mio. | 35 $ |
-| **Gesamt** | 3,38 Mio. | 16,37 Mio. | 469,34 Mio. | 277 $ |
+| 01/2027 | 0,37 Mio. | 2,40 Mio. | 58,95 Mio. | 38 $ |
+| **Gesamt** | 3,41 Mio. | 16,47 Mio. | 474,81 Mio. | 279 $ |
 <!-- token-usage:end -->
 
 - **Geschrieben** ist alles, was die KI ausgibt: Code, Texte und Zwischenschritte.
@@ -602,9 +602,9 @@ Gerundet, Stand 01.01.2027. Die Befehle zeigen die genaue Zahl:
 
 | Art | Anzahl | Neu ermitteln mit |
 |-----|-------:|-------------------|
-| Unit-Tests: prüfen Skripte und Daten ohne Browser | rund 350 | `npx vitest list \| wc -l` |
-| Browser-Tests: bedienen die Seiten wie ein Mensch | rund 380 | `npx playwright test --list --project=desktop-chromium` |
-| Durchläufe der Browser-Tests in drei Projekten | rund 1.150 | `npx playwright test --list` |
+| Unit-Tests: prüfen Skripte und Daten ohne Browser | rund 370 | `npx vitest list \| wc -l` |
+| Browser-Tests: bedienen die Seiten wie ein Mensch | rund 400 | `npx playwright test --list --project=desktop-chromium` |
+| Durchläufe der Browser-Tests in drei Projekten | rund 1.190 | `npx playwright test --list` |
 
 Etwa 25 Durchläufe überspringen sich selbst, weil sie auf dem Gerät nicht
 sinnvoll sind, zum Beispiel Antippen am Desktop. Manche Tests laufen mit mehreren Werten, etwa für jede Bildschirmbreite; jeder Wert zählt
