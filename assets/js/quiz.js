@@ -12,11 +12,12 @@ const CHEER_DURATION = 2600;
 const QUIZ_SECONDS = 60;
 // Ab hier wird die Restzeit hervorgehoben und einmal angesagt.
 const QUIZ_WARNING = 10;
-const QUIZ_COMFORT = "Nichts ist verloren: Du hast an Wissen gewonnen.";
 
 const quizState = {
   data: null,
   mode: "mixed",
+  // 1: allein, sonst die Zahl der Teams
+  teams: 1,
   isTimed: true,
   // Drei Lagen zur Auswahl statt der Karte
   isMapless: false,
@@ -27,8 +28,11 @@ const quizState = {
 let cheerTimer = 0;
 let countdownTimer = 0;
 
-const sumPoints = () =>
-  quizState.points.reduce((sum, points) => sum + points, 0);
+const isTeamRound = () => quizState.teams > 1;
+const currentTeam = (index = quizState.index) => (index % quizState.teams) + 1;
+const describeComfort = () =>
+  `Nichts ist verloren: ${isTeamRound() ? "Ihr habt" : "Du hast"} an Wissen gewonnen.`;
+const describeAnswer = () => (isTeamRound() ? "Eure Antwort" : "Deine Antwort");
 
 function createQuizButton(label, onClick) {
   const button = createElement("button", "archive-chip", label);
@@ -164,8 +168,13 @@ function createPointsBadge(points) {
 function finishQuestion(points, text, ...solution) {
   const { index, questions } = quizState;
   const isLast = index + 1 === questions.length;
+  const comfort = points === 0 ? describeComfort() : "";
   const next = createQuizButton(
-    isLast ? "Ergebnis ansehen" : "Nächste Frage",
+    isLast
+      ? "Ergebnis ansehen"
+      : isTeamRound()
+        ? `Weiter mit Team ${currentTeam(index + 1)}`
+        : "Nächste Frage",
     () => {
       quizState.index += 1;
       (isLast ? showResult : showQuestion)();
@@ -181,11 +190,12 @@ function finishQuestion(points, text, ...solution) {
       createPointsBadge(points),
       createElement("span", "", text)
     ),
-    points === 0 ? createElement("p", "quiz-comfort", QUIZ_COMFORT) : "",
+    comfort ? createElement("p", "quiz-comfort", comfort) : "",
     ...solution,
-    createElement("div", "quiz-actions", next)
+    createElement("div", "quiz-actions", next),
+    isTeamRound() && !isLast ? createScoreTable() : ""
   );
-  setQuizStatus(points === 0 ? `${text} ${QUIZ_COMFORT}` : text);
+  setQuizStatus(`${text} ${comfort}`.trim());
   next.focus({ preventScroll: true });
   next.scrollIntoView({ block: "nearest" });
 
@@ -196,6 +206,69 @@ function finishQuestion(points, text, ...solution) {
 
 const describePoints = (points) =>
   `${points} von ${QUIZ_POINTS} Punkten.`;
+
+/* Teams */
+
+function createScoreTable() {
+  const { points, teams } = quizState;
+  const rounds = Array.from({ length: TEAM_LENGTH }, (_, index) => index);
+  const createHead = (scope, ...content) => {
+    const cell = createElement("th", "", ...content);
+
+    cell.scope = scope;
+
+    return cell;
+  };
+
+  return createElement(
+    "table",
+    "quiz-score",
+    createElement("caption", "", "Punktestand"),
+    createElement(
+      "thead",
+      "",
+      createElement(
+        "tr",
+        "",
+        createHead("col", "Team"),
+        ...rounds.map((round) =>
+          createHead(
+            "col",
+            createElement("span", "visually-hidden", "Frage "),
+            String(round + 1)
+          )
+        ),
+        createHead("col", "Summe")
+      )
+    ),
+    createElement(
+      "tbody",
+      "",
+      ...groupByTeam(points, teams).map((values, index) =>
+        createElement(
+          "tr",
+          "",
+          createHead("row", `Team ${index + 1}`),
+          ...rounds.map((round) =>
+            createElement(
+              "td",
+              "",
+              ...(round < values.length
+                ? [
+                    createPointsBadge(values[round]),
+                    createElement("span", "visually-hidden", String(values[round]))
+                  ]
+                : [
+                    createElement("span", "visually-hidden", "noch offen")
+                  ])
+            )
+          ),
+          createElement("td", "", createElement("strong", "", String(sumPoints(values))))
+        )
+      )
+    )
+  );
+}
 
 /* Zeitstrahl */
 
@@ -221,7 +294,7 @@ function createTimelineSolution(answer, order) {
           "",
           place === index + 1
             ? "✓ richtig eingeordnet"
-            : `bei dir auf Platz ${place}`
+            : `bei ${isTeamRound() ? "euch" : "dir"} auf Platz ${place}`
         )
       );
     })
@@ -330,7 +403,7 @@ function createEstimateSolution({ amount, source, href }, guess) {
     "ul",
     "quiz-bars",
     createBar("Tatsächlich", amount, ""),
-    guess === null ? null : createBar("Deine Antwort", guess, "is-guess")
+    guess === null ? null : createBar(describeAnswer(), guess, "is-guess")
   );
 
   bars.setAttribute("role", "list");
@@ -488,7 +561,7 @@ function createLocationSolution(question, guess, points) {
         createSvgElement("text", { y: 12 }, String(points))
       )
     );
-    labels.push(createMapLabel(guess, "Deine Antwort", !isTargetAbove));
+    labels.push(createMapLabel(guess, describeAnswer(), !isTargetAbove));
   }
 
   return [
@@ -528,7 +601,7 @@ function createLocationAnswer(question) {
         guess ? verdict : "",
         // Eine richtige Auswahl liegt genau auf dem Ort.
         guess && distance > 0
-          ? `Deine Antwort liegt rund ${formatDistance(distance)} entfernt.`
+          ? `${describeAnswer()} liegt rund ${formatDistance(distance)} entfernt.`
           : "",
         describePoints(points)
       ].filter(Boolean).join(" "),
@@ -630,6 +703,19 @@ const QUESTION_VIEWS = {
   }
 };
 
+// "Frage 2 von 6, bisher 3 von 3 Punkten", bei Teams nur deren eigene Fragen
+function describeProgress() {
+  const { index, questions, points, teams } = quizState;
+  const done = groupByTeam(points, teams)[index % teams];
+
+  return (
+    `Frage ${done.length + 1} von ${questions.length / teams}` +
+    (done.length > 0
+      ? `, bisher ${sumPoints(done)} von ${done.length * QUIZ_POINTS} Punkten`
+      : "")
+  );
+}
+
 function showQuestion() {
   const { index, questions } = quizState;
   const question = questions[index];
@@ -645,8 +731,10 @@ function showQuestion() {
       createElement(
         "small",
         "",
-        `Frage ${index + 1} von ${questions.length}` +
-          (index > 0 ? `, bisher ${sumPoints()} von ${index * QUIZ_POINTS} Punkten` : "")
+        ...(isTeamRound()
+          ? [createElement("strong", "quiz-team", `Team ${currentTeam()}`), " "]
+          : []),
+        describeProgress()
       ),
       " ",
       getTitle(question)
@@ -661,66 +749,117 @@ function showQuestion() {
   }
 }
 
-function showResult() {
+// Alle Fragen mit Link zur Quelle und Punkten
+function createReview() {
   const { questions, points } = quizState;
+
+  return createElement(
+    "ol",
+    "quiz-solution",
+    ...questions.map((question, index) =>
+      createElement(
+        "li",
+        "",
+        ...(question.type === "timeline"
+          ? question.answer.flatMap((item, position) => [
+              position > 0 ? " · " : "",
+              createItemLink(item)
+            ])
+          : [
+              createSourceLink(question.name, question.href),
+              `: ${question.location ?? formatEuro(question.amount)}`
+            ]),
+        createElement(
+          "small",
+          "",
+          createPointsBadge(points[index]),
+          (isTeamRound() ? `Team ${currentTeam(index)}: ` : "") +
+            describePoints(points[index])
+        )
+      )
+    )
+  );
+}
+
+function showResult() {
+  const { mode, questions, points, teams } = quizState;
+  const game = QUIZ_MODES.find(([id]) => id === mode)[1];
+  const total = sumPoints(points);
+  const totals = groupByTeam(points, teams).map(sumPoints);
+  const comfort =
+    total === 0 ? [createElement("p", "quiz-comfort", describeComfort())] : [];
+  const actions = createElement(
+    "div",
+    "quiz-actions",
+    createQuizButton("Neue Runde", () => startRound(mode)),
+    createQuizButton("Anderes Spiel wählen", () => showStart())
+  );
+
+  if (isTeamRound()) {
+    showQuiz(
+      createElement("h2", "", describeWinners(totals)),
+      ...comfort,
+      createScoreTable(),
+      actions,
+      // Bis zu 18 Fragen, deshalb zugeklappt
+      createElement(
+        "details",
+        "quiz-review",
+        createElement("summary", "", "Alle Fragen zum Nachlesen"),
+        createReview()
+      ),
+      createShareArea(createTeamShare(totals, game))
+    );
+    return;
+  }
 
   showQuiz(
     createElement(
       "h2",
       "",
-      `${sumPoints()} von ${questions.length * QUIZ_POINTS} Punkten`
+      `${total} von ${questions.length * QUIZ_POINTS} Punkten`
     ),
-    ...(sumPoints() === 0
-      ? [createElement("p", "quiz-comfort", QUIZ_COMFORT)]
-      : []),
+    ...comfort,
     createElement("p", "", "Zum Nachlesen:"),
-    createElement(
-      "ol",
-      "quiz-solution",
-      ...questions.map((question, index) =>
-        createElement(
-          "li",
-          "",
-          ...(question.type === "timeline"
-            ? question.answer.flatMap((item, position) => [
-                position > 0 ? " · " : "",
-                createItemLink(item)
-              ])
-            : [
-                createSourceLink(question.name, question.href),
-                `: ${question.location ?? formatEuro(question.amount)}`
-              ]),
-          createElement(
-            "small",
-            "",
-            createPointsBadge(points[index]),
-            describePoints(points[index])
-          )
-        )
-      )
-    ),
-    createElement(
-      "div",
-      "quiz-actions",
-      createQuizButton("Neue Runde", () => startRound(quizState.mode)),
-      createQuizButton("Anderes Spiel wählen", () => showStart())
-    ),
-    createShareArea(
-      sumPoints(),
-      points,
-      QUIZ_MODES.find(([mode]) => mode === quizState.mode)[1]
-    )
+    createReview(),
+    actions,
+    createShareArea(createSoloShare(points, game))
   );
 }
 
 function startRound(mode) {
+  const { data, teams } = quizState;
+
   Object.assign(quizState, {
     mode,
-    questions: createRound(mode, quizState.data),
+    questions: isTeamRound()
+      ? createTeamRound(mode, data, teams)
+      : createRound(mode, data),
     index: 0,
     points: []
   });
   showQuestion();
+}
+
+function createTeamSelect() {
+  const select = createElement("select");
+
+  for (let teams = 1; teams <= TEAM_MAXIMUM; teams += 1) {
+    select.append(
+      new Option(
+        teams === 1 ? "Allein" : `${teams} Teams`,
+        String(teams),
+        false,
+        teams === quizState.teams
+      )
+    );
+  }
+
+  select.addEventListener("change", () => {
+    quizState.teams = Number(select.value);
+  });
+
+  return createElement("label", "quiz-teams", "Wer spielt?", select);
 }
 
 function showStart(isFirst = false) {
@@ -751,6 +890,7 @@ function showStart(isFirst = false) {
   );
 
   const checkbox = createElement("input");
+  const options = createElement("div", "quiz-options", createTeamSelect());
   const timing = createElement(
     "label",
     "quiz-timing",
@@ -763,12 +903,13 @@ function showStart(isFirst = false) {
   checkbox.addEventListener("change", () => {
     quizState.isTimed = checkbox.checked;
   });
+  options.append(timing);
   modes.setAttribute("role", "list");
 
   if (isFirst) {
-    document.getElementById("quiz").replaceChildren(heading, timing, modes);
+    document.getElementById("quiz").replaceChildren(heading, options, modes);
   } else {
-    showQuiz(heading, timing, modes);
+    showQuiz(heading, options, modes);
   }
 }
 
