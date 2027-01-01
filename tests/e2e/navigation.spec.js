@@ -83,6 +83,25 @@ test.describe("Navigation", () => {
     await expect(footer).toContainText("Build 42 · Stand 04.08.2026");
   });
 
+  test("erklärt in der Fußzeile den Anteil von Mensch und KI", async ({ page }) => {
+    for (const path of ["/", "/haushalt/2025.html"]) {
+      await page.goto(path);
+
+      const details = page.getByRole("contentinfo").locator("details");
+      const explanation = details.getByText("stammen von Alexander Schnapper");
+      await expect(explanation).toBeHidden();
+
+      await details.locator("summary").press("Enter");
+      await expect(explanation).toBeVisible();
+      await expect(details).toContainText(/etwa [\d.]+ US-Dollar/);
+      expect(
+        await page.evaluate(
+          () => document.documentElement.scrollWidth <= window.innerWidth
+        )
+      ).toBe(true);
+    }
+  });
+
   test("bietet auf jeder Seite an, Unterlagen beizutragen", async ({ page }) => {
     for (const path of [...PAGES, "/haushalt/2018.html"]) {
       await page.goto(path);

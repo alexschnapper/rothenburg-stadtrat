@@ -1,6 +1,7 @@
 import { readFileSync } from "node:fs";
 import { readFile, writeFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
+import { USAGE_FILE, createUsageSummary } from "./count-tokens.mjs";
 import { municipality } from "./municipality.mjs";
 
 /*
@@ -13,6 +14,8 @@ const readRootJson = (path) =>
   JSON.parse(readFileSync(new URL(path, root), "utf8"));
 const { site, footer } = readRootJson("data/ui-texts.json");
 const { version } = readRootJson("package.json");
+const usage = createUsageSummary(readRootJson(USAGE_FILE));
+const withUsage = (text) => text.replace(/\{(\w+)\}/g, (_, key) => usage[key]);
 // Öffnet .github/ISSUE_TEMPLATE/missing_documents.yml
 const CONTRIBUTE_URL = `${municipality.repositoryUrl}/issues/new?template=missing_documents.yml`;
 
@@ -172,24 +175,32 @@ export function createFooter({ page = null, prefix = "" }) {
         ${footer.contributeText}
         <a id="contributeLink" href="${CONTRIBUTE_URL}" target="_blank" rel="noopener noreferrer">${footer.contributeLink}</a>
       </p>
-      <p class="build-information">
-        <span>${footer.versionLabel}</span>
-        <span id="appVersion">v${version}</span>
+      <div class="project-information">
+        <p class="build-information">
+          <span>${footer.versionLabel}</span>
+          <span id="appVersion">v${version}</span>
 
-        <span id="buildDetails" hidden>
-          <span aria-hidden="true">·</span>
-          <span>${footer.buildLabel}</span>
-          <span id="appBuildNumber"></span>
-          <span aria-hidden="true">·</span>
-          <span>${footer.buildDateLabel}</span>
-          <span id="appBuildDate"></span>
-        </span>
+          <span id="buildDetails" hidden>
+            <span aria-hidden="true">·</span>
+            <span>${footer.buildLabel}</span>
+            <span id="appBuildNumber"></span>
+            <span aria-hidden="true">·</span>
+            <span>${footer.buildDateLabel}</span>
+            <span id="appBuildDate"></span>
+          </span>
 
-        <span id="localBuildHint">
-          <span aria-hidden="true">·</span>
-          <span>${footer.localBuildHint}</span>
-        </span>
-      </p>
+          <span id="localBuildHint">
+            <span aria-hidden="true">·</span>
+            <span>${footer.localBuildHint}</span>
+          </span>
+        </p>
+        <details class="ai-information">
+          <summary>${withUsage(footer.aiSummary)}</summary>
+          <p>${withUsage(footer.aiOrigin)}</p>
+          <p>${withUsage(footer.aiUsage)}</p>
+          <p>${withUsage(footer.aiCost)}</p>
+        </details>
+      </div>
     </div>
 
     <div class="footer-links">
