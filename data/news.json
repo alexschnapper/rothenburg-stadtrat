@@ -2,6 +2,13 @@
   {
     "date": "2027-01-01",
     "area": "sessions",
+    "title": "Drei Ausschusssitzungen aus 2021 und weitere Beschlüsse",
+    "text": "Neu sind je eine Sitzung des Finanz-, Bau- und Ferienausschusses aus dem Jahr 2021. Außerdem stehen jetzt bei 16 weiteren Punkten aus 2021 und 2025 die Beschlüsse, zum Beispiel zur Geh- und Radwegbrücke an der Nördlinger Straße.",
+    "href": "sitzungen.html?sitzung=2021-06-24#agenda"
+  },
+  {
+    "date": "2027-01-01",
+    "area": "sessions",
     "title": "16 Sitzungen aus dem Jahr 2022",
     "text": "Die Tagesordnungen des Stadtrats von Januar bis Dezember 2022 und eine des Ferienausschusses sind eingepflegt, zu einem Teil der Punkte auch die Beschlüsse. Es geht zum Beispiel um das Baugebiet „Am Himmelweiher“, die Kita in Containern und die Außenbestuhlung auf dem Marktplatz. Damit gibt es für jedes Jahr seit 2011 Tagesordnungen.",
     "href": "sitzungen.html?sitzung=2022-04-28#agenda"
@@ -24,7 +31,7 @@
     "date": "2027-01-01",
     "area": "council",
     "title": "Anträge der Fraktionen auf einem Zeitstrahl",
-    "text": "52 Tagesordnungspunkte seit 2011, bei denen die Unterlagen einen Antrag einer Fraktion nennen, sortiert nach Fraktion und Jahr. Wo der Beschlusstext vorliegt, steht dabei, wie es ausging.",
+    "text": "53 Tagesordnungspunkte seit 2011, bei denen die Unterlagen einen Antrag einer Fraktion nennen, sortiert nach Fraktion und Jahr. Wo der Beschlusstext vorliegt, steht dabei, wie es ausging.",
     "href": "stadtrat.html#antraege"
   },
   {

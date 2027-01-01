@@ -1,0 +1,228 @@
+{
+  "meeting": {
+    "committee": "bau",
+    "date": "2021-05-17",
+    "time": "18:00",
+    "location": "Reichsstadthalle, Großer Saal"
+  },
+  "exportedAt": "2021-05-11",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 22.04.2021",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Bauausschuss",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2.1",
+      "title": "Obere Schmiedgasse 23, Anbringen eines Firmenschildes",
+      "reference": "VL-105/2021",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Vorhaben:",
+          "Zur Bewerbung der neuen Eisdiele im Anwesen Obere Schmiedgasse 23 wird die Umbeschriftung eines bereits früher vorhandenen Firmenschildes beantragt.",
+          "Bauordnungsrecht:",
+          "Die Gestaltung des Firmenschildes entspricht den Vorgaben der Altstadtwerbeanlagensatzung. Durch Auflagen im Bescheid wird klargestellt, dass ein Holzschild zu verwenden ist und die Beschriftung aufgemalt und nicht aufgeklebt wird."
+        ],
+        "costs": [],
+        "decision": [
+          "Das gemeindliche Einvernehmen für die Umbeschriftung des Firmenschildes wird erteilt."
+        ]
+      }
+    },
+    {
+      "number": "2.2",
+      "title": "Ansbacher Straße 38, Errichtung einer Bannerwerbung",
+      "reference": "VL-106/2021",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Vorhaben:",
+          "Der Inhaber des Subway-Restaurants bei der Aral-Tankstelle hat die Errichtung von zwei Anlagen zur Bannerwerbung auf den Anwesen Ansbacher Straße 38 (Aral-Tankstelle) und Ansbacher Straße 40 (Opel Autohaus Paul) beantragt. Die Banner sollen auf 1 m hohen und 3,5 m langen Stabgitterzäunen aufgebracht werden – es handelt sich somit explizit nicht um (deutlich höhere) Bauzaunbanner.",
+          "Bauordnungsrecht:",
+          "Der Werbestandort auf dem Grundstück des Autohauses ist nicht an der Stätte der Leistung. Deswegen wurde dem Antragssteller mitgeteilt, dass diese Bannerwerbeanlage der städtischen Werbeanlagensatzung widerspricht und deswegen keine Genehmigung in Aussicht gestellt werden kann. Der Werbeanlage auf dem Grundstück der Aral-Tankstelle begegnen hingegen keine Bedenken."
+        ],
+        "costs": [],
+        "decision": [
+          "1. Das gemeindliche Einvernehmen für die Bannerwerbeanlage auf dem Grundstück Ansbacher Straße 38 wird antragsgemäß erteilt.",
+          "2. Die für die Bannerwerbeanlage auf dem Grundstück Ansbacher Straße 40 erforderliche Abweichung von § 4 Abs. 1 Nr. 4 Werbeanlagensatzung, dass Werbung nur an der Stätte der Leistung zulässig ist, wird versagt. Das gemeindliche Einvernehmen wird verweigert."
+        ]
+      }
+    },
+    {
+      "number": "2.3",
+      "title": "Stollengasse 23, Überdachung Hofraum und Errichtung eines Balkons",
+      "reference": "VL-109/2021",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Vorhaben:",
+          "Der nördlich des Anwesens gelegene Innenhof soll überdacht werden. Im Dachgeschoß soll an die nördliche Fassade ein Balkon angebaut werden.",
+          "Bauplanungsrecht:",
+          "Das Vorhaben ist nach den textlichen Festsetzungen des Bebauungsplans Nr. XII B - Äußere Altstadt – allgemein zulässig.",
+          "Bauordnungsrecht:",
+          "Nach § 3 der Baugestaltungssatzung der Stadt Rothenburg ob der Tauber ist die Ausbildung eines Flachdaches nicht zulässig. Da sich das Dach in einem von öffentlicher Verkehrsfläche aus nicht einsehbaren Bereich befindet, wäre hier eine Abweichung denkbar. Die Befreiung wird damit begründet, dass nur bei einer Dachneigung von 3° der ungehinderte Zugang zum Gartenbereich möglich ist.",
+          "Nach § 9 der Baugestaltungssatzung der Stadt Rothenburg ob der Tauber sind Balkone zur Straßenseite hin nicht zulässig. Der Balkon befindet sich an der Nordseite und damit nicht zur Straßenseite hin. Somit ist hier keine Abweichung erforderlich. Die Einsehbarkeit des Balkons von der Rosengasse ist hierbei geringfügig und kann vernachlässigt werden.",
+          "Stellungnahmen von Fachbehörden:",
+          "Die Stellungnahme des Bayer. Landesamt für Denkmalpflege liegt vor."
+        ],
+        "costs": [],
+        "decision": [
+          "Das gemeindliche Einvernehmen zur Überdachung des Hofraums und zur Errichtung eines Balkons wird mit der Abweichung von § 3 der Baugestaltungssatzung der Stadt Rothenburg ob der Tauber hinsichtlich der Ausbildung eines Flachdaches erteilt."
+        ]
+      }
+    },
+    {
+      "number": "2.4",
+      "title": "Klingengasse 8, Austausch der vorhandenen Hauseingangstüre",
+      "reference": "VL-110/2021",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Vorhaben:",
+          "Die Hauseingangstüre im Anwesen Klingengasse 8 soll ausgetauscht werden.",
+          "Bauplanungsrecht:",
+          "Das Bauplanungsrecht wird von dem Vorhaben nicht berührt.",
+          "Bauordnungsrecht:",
+          "Nach § 6 Abs. 5 – 7 der Baugestaltungssatzung der Stadt Rothenburg ob der Tauber sind vor Fertigung neuer Fenster oder Haustüren dem Stadtbauamt Detailpläne vorzulegen.",
+          "Stellungnahmen von Fachbehörden:",
+          "Das Bayer. Landesamt für Denkmalpflege hat zu der Maßnahme zwei Stellungnahmen abgegeben.",
+          "Würdigung:",
+          "Durch genehmigte Arbeiten im Kellerbereich des Anwesens Klingengasse 8 hat sich das Bodenniveau des Erdgeschosses geändert. Somit muss die vorhandene Hauseingangstüre geändert werden. Der Eigentümer möchte diese Türe ausbauen und dann an anderer Stelle wieder verwenden, da diese vorhandene Türe seines Erachtens nicht mehr die Anforderungen an die Einbruchssicherheit erfüllt.",
+          "Als Ersatz soll dann eine andere Haustüre, wie in der Präsentation dargestellt, eingebaut werden.",
+          "Das Bayer. Landesamt für Denkmalpflege vertritt die Auffassung, dass es sich bei der vorhandenen Türe um eine schöne, zum Charakter des als Einzeldenkmal geführten Hauses stimmige Türe, wohl aus dem späten 19. Jh., handelt. Daher ist ein Austausch der Türe aus Sicht der Denkmalpflege abzulehnen und stattdessen die Reparatur der Türe zu fordern.",
+          "In der näheren Umgebung finden sich Haustüren, welche dem Wunsch des Eigentümers entgegenkommen. Hierzu wurde seitens des Stadtbauamtes gegenüber dem Eigentümer ein Bezug auf die Haustüre in der Klingengasse 34 genommen.",
+          "Der Eigentümer hat daraufhin ein weiteres Türmodell Nr. „T 5 Haustüre Rusticatio“ vorgelegt.",
+          "Zu dieser Türe T 5 schreibt das Bayer. Landesamt für Denkmalpflege, dass eigentlich an der fachlichen Stellungnahme festgehalten wird. Wenn jedoch die Zustimmung zum Austausch der bestehenden Türe erteilt wird, dann passt dieses neue Modell (T5) besser als die ursprünglich beantragte Haustüre.",
+          "Aus der Sicht der Verwaltung sollte die ursprünglich beantragte Türe abgelehnt werden. Mit dem Austausch der bestehenden Hauseingangstüre am Anwesen Klingengasse 8 besteht auf der Grundlage des Vorschlages vom 20.04.2021 – T 5 Haustüre Rusticatio Einverständnis.",
+          "Die Farbgebung der Haustüre ist vor Ort mit dem Stadtbauamt abzustimmen. Hierzu ist für die neue Haustüre derselbe Farbton wie das bestehende Schaufenster-Ladenelement zu verwenden.",
+          "Vor Auftragsvergabe der Türe sind dem Stadtbauamt Detailpläne zur Freigabe vorzulegen.",
+          "Sollte der Eigentümer dem Vorschlag für die T 5 Haustüre Rusticatio zustimmen, dann bedarf es keiner weiteren Behandlung im Bauausschuss. Insofern sollte das gemeindliche Einvernehmen für dieses Türmodell gleich erteilt werden."
+        ],
+        "costs": [],
+        "decision": [
+          "Das gemeindliche Einvernehmen zum Austausch der bestehenden Hauseingangstüre gegen das beantragte Modell (bezeichnet als „Neue Türe“) wird versagt.",
+          "Das gemeindliche Einvernehmen zum Austausch der bestehenden Hauseingangstüre wird auf der Grundlage des vorgelegten Türmodells T 5 – Haustüre Rusticatio erteilt."
+        ]
+      }
+    },
+    {
+      "number": "2.5",
+      "title": "Gesnerstraße 6, Errichtung eines Mehrfamilienwohnhauses",
+      "reference": "VL-108/2021",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Vorhaben:",
+          "Geplant ist ein Mehrfamilienwohnhaus mit drei kleineren Wohneinheiten mit je 55 m² Wohnfläche (eine im Souterrain und zwei im Erdgeschoss) und einer großen Wohneinheit mit insgesamt 153 m² Wohnfläche im Ober- und Dachgeschoss.",
+          "Bauplanungsrecht:",
+          "Der Flächennutzungsplan weist in dem Gebiet gemischte Bauflächen aus, ein Bebauungsplan existiert nicht. Es dominiert die Wohnnutzung, daneben gibt es einen gastronomischen Betrieb, mehrere Einzelhandelsunternehmen und anderen, untergeordnete gewerbliche Nutzungen. Das beantragte Vorhaben ist als reines Wohnbauvorhaben hier zweifellos zulässig.",
+          "Bauordnungsrecht:",
+          "Die Abstandsflächen werden eingehalten und ein ausreichender Spielplatz hergestellt. Es sind insgesamt acht Kraftfahrzeugstellplätze erforderlich, davon werden fünf geschaffen und drei abgelöst."
+        ],
+        "costs": [],
+        "decision": [
+          "Das gemeindliche Einvernehmen wird antragsgemäß erteilt."
+        ]
+      }
+    },
+    {
+      "number": "2.6",
+      "title": "Bahnhofstraße 1, Nutzungsänderung zur Zahnarztpraxis und Anbau eines Aufzugs",
+      "reference": "VL-107/2021",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Vorhaben:",
+          "Das bestehende Versicherungshaus soll zu einer Zahnarztpraxis umgenutzt werden. Dazu wird ein Außenaufzug angebaut. Ansonsten sind nur interne Umbaumaßnahmen nötig.",
+          "Bauplanungsrecht:",
+          "Das Vorhaben liegt im unbeplanten Innenbereich, der Flächennutzungsplan weist für dieses Grundstück eine Wohnbaufläche aus. Auf Grund der tatsächlichen Nutzung in dem Gebiet ist aber von einem durch Geschäfts- und Bürogebäude geprägten Mischgebiet auszugehen, sodass diese Darstellung nicht mehr bindend sein kann. Die Zahnarztpraxis ist hinsichtlich der Art der baulichen Nutzung also ebenso zulässig wie das Versicherungshaus.",
+          "Bauordnungsrecht:",
+          "Das Vorhaben wird im vereinfachten Verfahren geprüft. Der Aufzugsanbau hält die Abstandsflächen zweifelsfrei ein. Für die neue Nutzung sind 9 Stellplätze erforderlich, die bereits früher nachgewiesen wurden."
+        ],
+        "costs": [],
+        "decision": [
+          "Das gemeindliche Einvernehmen wird antragsgemäß erteilt."
+        ]
+      }
+    },
+    {
+      "number": "2.7",
+      "title": "Außenbestuhlung mit Loungemöbeln vor dem Anwesen Herrngasse 13",
+      "reference": "VL-115/2021",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Einwohnermeldeamt",
+        "background": [
+          "Am 07.05.2021 wurde eine Anfrage auf Aufstellung von Loungemöbeln am Anwesen Herrngasse 13, 91541 Rothenburg ob der Tauber, gestellt. Gemäß den Gestaltungsrichtlinien ist die Aufstellung von Lounge- und Bistromöbeln im Einzelfall zu entscheiden.",
+          "Die Herrngasse zeichnet sich durch Patrizierhäuser und den Herrnbrunnen aus. Loungemöbel würden sich an dieser Örtlichkeit nicht in die historische Umgebung einfügen.",
+          "Die bisherige Bestuhlung fügt sich gut in die historische Umgebung ein und wird auch bei anderen Betrieben in diesem Bereich verwendet. Es wird dadurch auch ein einheitliches Gesamtbild im Hinblick auf den gesamten Bereich gewahrt.",
+          "Im Jahr 2021 soll auch wieder auf Grund der Corona-Pandemie Bestuhlung direkt am Herrnbrunnen stattfinden. In diesem Bereich wird auch die bisherige Bestuhlung genutzt."
+        ],
+        "costs": [],
+        "decision": [
+          "Loungemöbel für die Außenbestuhlung in der Herrngasse 13, 91541 Rothenburg ob der Tauber, werden nicht erlaubt."
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "title": "Vergaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "3.1",
+      "title": "Sanierung des Burgtorbogens Eselssteige, Rothenburg ob der Tauber – Natursteinarbeiten",
+      "reference": "VL-98/2021",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Zentrale Vergabestelle",
+        "background": [
+          "Die Stadt Rothenburg ob der Tauber beabsichtigt die Sanierung des oben bezeichneten Tores, südlich der Blasiuskapelle wegen vereinzelter Abplatzungen und starker Rissbildung. Ziel der Maßnahme ist eine Erhaltung des Bestandes. Die erforderlichen Natursteinarbeiten waren auszuschreiben.",
+          "1. Verfahren:",
+          "Die Arbeiten wurden im Rahmen einer freihändigen Vergabe auf Grundlage der Vergabe- und Vertragsordnung für Bauleistungen (VOB/A) i. V. m. der Bekanntmachung des Bayerischen Staatsministeriums des Innern und für Integration über die Vergabe von Aufträgen im kommunalen Bereich vom 31.07.2018, die zuletzt durch Bekanntmachung vom 08.12.2020 geändert worden ist, ausgeschrieben.",
+          "2. Anzahl der Bieter:",
+          "Insgesamt 14 geeignete Unternehmen wurden zur Angebotsabgabe aufgefordert. Am Eröffnungstermin beteiligten sich 6 Bieter.",
+          "3. Beteiligte:",
+          "Es wurde kein Ingenieurbüro beauftragt. Die Prüfung und Wertung der eingereichten Angebote erfolgte von der Zentralen Vergabestelle in Zusammenarbeit mit dem Stadtbauamt.",
+          "4. Vergabevorschlag der Zentralen Vergabestelle:",
+          "Die eingereichten Angebote wurden auf Einhaltung der gestellten Anforderungen, insbesondere in rechnerischer, technischer und wirtschaftlicher Hinsicht geprüft. Auch der Denkmalschutz und die entsprechende Sorgfaltspflicht wurde berücksichtigt. Die Zentrale Vergabestelle schlägt vor, der bestbietenden Fa. Herzig GmbH, Rot am See den Auftrag auf Grundlage des Angebots vom 01.05.2021 zu erteilen. Die Angebotssumme beträgt brutto 79.169,95 € (inkl. 11% Preisnachlass ohne Bedingung). Das Unternehmen hat die Eignung zur Auftragsausführung nachgewiesen. Es ist eine sachgerechte und qualitätsvolle Auftragsausführung zu erwarten."
+        ],
+        "costs": [
+          "Mittel stehen im Haushalt in ausreichender Höhe zur Verfügung. Kostenschätzung: brutto 88.988,20 €; Auftragssumme: brutto 79.169,95 € (inkl. 11% Preisnachlass ohne Bedingung);",
+          "Minderkosten: brutto 9.818,25 €. Die Angebotssumme der Fa. Herzig; Rot am See hat ohne Berücksichtigung des Nachlasses die Angaben der Kostenschätzung bestätigt. Das Angebot insgesamt erscheint marktgerecht und angemessen."
+        ],
+        "decision": [
+          "Der Auftrag über die Natursteinarbeiten zur Sanierung des Burgtorbogens Eselssteige, Rothenburg ob der Tauber wird der Fa. Herzig GmbH, Krämersäcker 2, 74585 Rot am See erteilt. Auftragsgrundlage ist das Angebot vom 01.05.2021. Die Auftragssumme beträgt brutto 79.169,95 € (inkl. 11% Preisnachlass ohne Bedingung)."
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "5",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

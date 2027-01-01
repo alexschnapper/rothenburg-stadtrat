@@ -1344,6 +1344,20 @@
     "manual": true
   },
   {
+    "date": "2021-05-10",
+    "committee": "finanz",
+    "title": "Finanzausschuss",
+    "agendaUrl": null,
+    "manual": true
+  },
+  {
+    "date": "2021-05-17",
+    "committee": "bau",
+    "title": "Bauausschuss",
+    "agendaUrl": null,
+    "manual": true
+  },
+  {
     "date": "2021-05-20",
     "committee": "council",
     "title": "Stadtrat",
@@ -1361,6 +1375,13 @@
     "date": "2021-07-22",
     "committee": "council",
     "title": "Stadtrat",
+    "agendaUrl": null,
+    "manual": true
+  },
+  {
+    "date": "2021-08-26",
+    "committee": "ferien",
+    "title": "Ferienausschuss",
     "agendaUrl": null,
     "manual": true
   },
