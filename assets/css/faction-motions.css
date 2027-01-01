@@ -83,7 +83,11 @@
 
   display: grid;
   grid-template-rows: auto;
-  grid-template-columns: max-content repeat(var(--factions), minmax(0, 1fr));
+
+  /* Mindestens so breit wie der Name, damit "Grüne" nicht umbricht. */
+  grid-template-columns:
+    max-content
+    repeat(var(--factions), minmax(min-content, 1fr));
   gap: 3px;
 }
 
@@ -120,8 +124,8 @@
 
 .motion-faction .faction-tag {
   min-width: 0;
-  max-width: 100%;
   padding: 2px var(--space-1);
+  white-space: nowrap;
 }
 
 .motion-chart .motion-cell {
@@ -188,6 +192,34 @@
   stroke-width: 2;
   stroke-linecap: round;
   stroke-linejoin: round;
+}
+
+/* Kleine Smartphones: Die Namen brauchen fast die ganze Breite. */
+@container (max-width: 20rem) {
+  .motion-chart {
+    gap: 2px;
+  }
+
+  .motion-chart .motion-year {
+    padding-right: var(--space-1);
+  }
+
+  .motion-faction .faction-tag {
+    padding: 2px 3px;
+    font-size: clamp(0.6875rem, 4.4cqi, var(--text-sm));
+  }
+}
+
+/* Bei stark vergrößerter Schrift ist Umbrechen besser als Abschneiden. */
+@container (max-width: 14rem) {
+  .motion-chart {
+    grid-template-columns: max-content repeat(var(--factions), minmax(0, 1fr));
+  }
+
+  .motion-faction .faction-tag {
+    max-width: 100%;
+    white-space: normal;
+  }
 }
 
 /* Zeilen je Ausgang, Schilder mit Fraktion und Jahr */

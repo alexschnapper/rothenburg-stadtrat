@@ -139,6 +139,25 @@ test.describe("Anträge der Fraktionen", () => {
     await expect(link).toBeInViewport();
   });
 
+  for (const width of [320, 375]) {
+    test(`zeigt bei ${width} Pixeln jede Fraktion in einer Zeile`, async ({
+      page
+    }) => {
+      await page.setViewportSize({ width, height: 667 });
+      await page.goto("/stadtrat.html");
+      await page.getByLabel("Wahlperiode", { exact: true }).selectOption("2020");
+      const chart = page.locator(".motion-chart:visible");
+      const heights = await chart
+        .locator(".motion-faction .faction-tag")
+        .evaluateAll((tags) => tags.map((tag) => tag.offsetHeight));
+
+      expect(new Set(heights).size).toBe(1);
+      expect(
+        await chart.evaluate((box) => box.scrollWidth - box.clientWidth)
+      ).toBeLessThanOrEqual(0);
+    });
+  }
+
   test("sagt, wenn Unterlagen eines Jahres fehlen", async ({ page }) => {
     // Zurzeit fehlt kein Jahr, deshalb trägt der Test eines ein.
     await page.goto("/stadtrat.html");
