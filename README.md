@@ -105,8 +105,8 @@ Gezählt vom 28.12.2026 bis 01.01.2027:
 | Monat | Geschrieben | Neu gelesen | Erneut gelesen | Kosten ohne Abo, etwa |
 |-------|------------:|------------:|---------------:|----------------------:|
 | 12/2026 | 3,04 Mio. | 14,07 Mio. | 415,86 Mio. | 241 $ |
-| 01/2027 | 0,08 Mio. | 0,42 Mio. | 16,54 Mio. | 8 $ |
-| **Gesamt** | 3,12 Mio. | 14,49 Mio. | 432,40 Mio. | 249 $ |
+| 01/2027 | 0,37 Mio. | 2,40 Mio. | 58,95 Mio. | 38 $ |
+| **Gesamt** | 3,41 Mio. | 16,47 Mio. | 474,81 Mio. | 279 $ |
 <!-- token-usage:end -->
 
 - **Geschrieben** ist alles, was die KI ausgibt: Code, Texte und Zwischenschritte.
@@ -282,9 +282,10 @@ Der Ablauf in Worten:
 5. **Seiten erzeugen:** `npm run generate:pages` schreibt daraus die Seiten der
    Haushaltsjahre, Kopf und Fußzeile, den RSS-Feed und einige Zählungen.
 6. **Prüfen:** GitHub prüft jede Änderung automatisch, siehe [Tests](#tests).
-   Erst wenn alles bestanden ist, lässt sie sich in den Hauptzweig `main`
-   übernehmen.
-7. **Veröffentlichen:** Danach stellt GitHub die Website bereit. Die
+   Erst wenn alles bestanden ist, kommt sie in den Sammelzweig `next`. Die
+   Website ändert sich dadurch noch nicht.
+7. **Veröffentlichen:** Gesammelte Änderungen kommen nach einer Freigabe gemeinsam
+   in den Hauptzweig `main`. Danach stellt GitHub die Website bereit. Die
    Sitzungstermine kommen erst hier dazu: Montags und freitags wird der Kalender
    der Stadt abgerufen. Klappt das nicht, bleibt die bisherige Seite online.
    Ohne GitHub stellt `npm run build:site` dieselben Dateien in `_site` zusammen.
@@ -357,6 +358,7 @@ data/
 ├── resolutions/            Beschlüsse und Abstimmungsergebnisse je Sitzung
 ├── agenda-tags.json        Schlagwörter der Tagesordnungspunkte, von Hand vergeben
 ├── faction-motions.json    Punkte mit Anträgen der Fraktionen, von Hand erfasst
+├── motion-outcomes.json    Ausgang dieser Anträge, von Hand zugeordnet
 ├── project-links.json      Tagesordnungspunkte zu Vorhaben im Haushalt, von Hand geprüft
 ├── meeting-counts.json     Zahl der Punkte und Beschlusstexte je Sitzung, erzeugt
 ├── past-meetings.json      Vergangene Sitzungen von Stadtrat und Ausschüssen aus dem Kalender der Stadt
@@ -500,7 +502,8 @@ prüfen, ob die Nummern noch passen.
 **Fraktionsanträge:** Nennt der Titel oder die Vorlage ausdrücklich einen Antrag
 einer Fraktion, um den es in dem Punkt geht, kommt die Fraktion in
 `data/faction-motions.json`. Bitten, Personalvorschläge und Anträge einzelner
-Ratsmitglieder zählen nicht dazu.
+Ratsmitglieder zählen nicht dazu. Liegt der Beschlusstext vor, kommt der Ausgang in
+`data/motion-outcomes.json`, siehe [Datenmodell](docs/data-model.md#motion-outcomesjson).
 
 **Vorhaben im Haushalt:** Nennt ein Punkt eine Haushaltsstelle wie `1.2110.9400`,
 kommt das Vorhaben (`2110`) mit dem Haushaltsjahr in `data/project-links.json`.
@@ -572,7 +575,7 @@ npm run test:report     # letzten Bericht der Browser-Tests öffnen
 ```
 
 GitHub Actions führt alle Prüfungen bei jedem Pull Request und bei jedem Push
-auf `main` aus. Die Browser-Tests laufen dort in vier Jobs gleichzeitig. Der Job
+auf `main` und `next` aus. Die Browser-Tests laufen dort in vier Jobs gleichzeitig. Der Job
 `tests` fasst alle Ergebnisse zusammen und wird nur grün, wenn alles bestanden
 ist. Die Berichte der Browser-Tests gibt es als Artefakte `playwright-report-…`.
 
@@ -599,9 +602,9 @@ Gerundet, Stand 01.01.2027. Die Befehle zeigen die genaue Zahl:
 
 | Art | Anzahl | Neu ermitteln mit |
 |-----|-------:|-------------------|
-| Unit-Tests: prüfen Skripte und Daten ohne Browser | rund 350 | `npx vitest list \| wc -l` |
-| Browser-Tests: bedienen die Seiten wie ein Mensch | rund 380 | `npx playwright test --list --project=desktop-chromium` |
-| Durchläufe der Browser-Tests in drei Projekten | rund 1.150 | `npx playwright test --list` |
+| Unit-Tests: prüfen Skripte und Daten ohne Browser | rund 370 | `npx vitest list \| wc -l` |
+| Browser-Tests: bedienen die Seiten wie ein Mensch | rund 400 | `npx playwright test --list --project=desktop-chromium` |
+| Durchläufe der Browser-Tests in drei Projekten | rund 1.190 | `npx playwright test --list` |
 
 Etwa 25 Durchläufe überspringen sich selbst, weil sie auf dem Gerät nicht
 sinnvoll sind, zum Beispiel Antippen am Desktop. Manche Tests laufen mit mehreren Werten, etwa für jede Bildschirmbreite; jeder Wert zählt

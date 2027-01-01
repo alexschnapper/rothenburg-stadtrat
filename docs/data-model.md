@@ -18,6 +18,7 @@ Die Architekturentscheidung dazu steht in
 | `council-members.json` | Zuordnung Person ↔ Fraktion, Funktion und Reihenfolge |
 | `committee-members.json` | Besetzung der Ausschüsse mit Beschluss als Quelle |
 | `council-duties.json` | weitere Aufgaben der Ratsmitglieder mit Beschluss als Quelle |
+| `motion-outcomes.json` | Ausgang der Fraktionsanträge, von Hand zugeordnet |
 | `officials.json` | Stadtspitze, Verwaltung und Gäste einschließlich Position |
 | `ui-texts.json` | Texte und Beschriftungen der Benutzeroberfläche |
 
@@ -386,8 +387,39 @@ Fraktion nennt, je Sitzung und Punktnummer. Von Hand erfasst.
 ```
 
 Die Kürzel stammen aus `factions.json`. Nennt ein Titel einen Antrag einer
-Fraktion, meldet `npm run validate:data` einen fehlenden Eintrag. Die Liste sagt
-nichts darüber, wie über den Antrag entschieden wurde.
+Fraktion, meldet `npm run validate:data` einen fehlenden Eintrag. Wie über den Antrag
+entschieden wurde, steht in `motion-outcomes.json`.
+
+## motion-outcomes.json
+
+Ausgang der Anträge aus `faction-motions.json`, je Sitzung und Punktnummer. Von
+Hand aus dem Beschlusstext zugeordnet.
+
+```json
+{
+  "2019-11-28": {
+    "4": {
+      "outcome": "abgelehnt",
+      "note": "Die Ja-Stimmen galten dem Vorschlag, den Antrag abzulehnen."
+    }
+  }
+}
+```
+
+| `outcome` | Bedeutung |
+|---|---|
+| `beschlossen` | wie beantragt beschlossen |
+| `teilweise` | nur zum Teil oder anders beschlossen |
+| `pruefung` | Verwaltung soll prüfen oder planen |
+| `verschoben` | vertagt oder abgesetzt |
+| `zurueckgezogen` | im Original „zurückgezogen“ |
+| `abgelehnt` | im Original „abgelehnt“ |
+| `gegenstimmen` | über „Dem Antrag wird zugestimmt“ abgestimmt, mehr Gegen- als Ja-Stimmen, im Original ohne „abgelehnt“ |
+
+`note` erklärt in einem Satz, was beschlossen wurde. Ein Eintrag braucht einen
+Beschlusstext, und jedes einzelne Thema mit Beschlusstext braucht einen Eintrag;
+`npm run validate:data` prüft beides. Haushaltsberatungen fassen mehrere Anträge
+zusammen und bleiben ohne Ausgang.
 
 ## quiz-timeline.json
 

@@ -1,0 +1,303 @@
+{
+  "meeting": {
+    "committee": "council",
+    "date": "2023-07-27",
+    "time": "19:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2023-07-21",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 25.05.2023",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 29.06.2023",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "3",
+      "title": "Projektunterstützung Boulderraum Rothenburg ob der Tauber",
+      "reference": "VL-181/2023",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "WiFö Wirtschaftsförderung Stadt",
+        "background": [
+          "Der Verein „Sektion Rothenburg ob der Tauber 1903 e.V. des Deutschen Alpenvereins (DAV) e.V.“ möchte in Rothenburg ob der Tauber in einer gewerblichen Immobilie „Am Fischhaus 7“ einen Boulderraum errichten. Das Projekt befindet sich in der finalen Planungsphase, die Genehmigungen zur Nutzung der Immobilie sowie ein Pachtvertrag liegen bereits vor.",
+          "Die Boulderhalle soll in Zukunft als Vereinsraum dienen und vor allem für Kinder und Jugendliche zur Verfügung stehen. Im Rahmen von Schnupperstunden sollen auch einzelne Gruppen und Schulklassen die Sportart entdecken können. Ziel ist es, die kommunikative Zusammenarbeit zu stärken sowie Koordination, Konzentration und Beweglichkeit der Mitglieder zu verbessern.",
+          "Die Gesamtkosten des Projektes belaufen sich nach einer groben Hochrechnung auf ca. 215.000 Euro brutto. Der größte Anteil der Kosten wird für die Anschaffung der Kletter- und Mattenfläche benötigt. Weitere Kosten fallen für den Umbau und die Brandschutzertüchtigung des Gebäudes an. Zur Finanzierung des Projektes kann die Sektion auf 50.000 Euro Eigenmittel zurückgreifen. Durch Eigenleistungen sollen die Kosten um ca. 15.000 Euro gesenkt werden. Weitere 24.500 Euro können durch Spenden von Privatleuten, Unternehmen und Institutionen aufgebracht werden. Zudem möchte der Verein einen Förderantrag bei der LEADER-Region an der Romantischen Straße e.V. stellen. Der Fördersatz liegt bei 40 % der zuwendungsfähigen Gesamtkosten (netto). Demnach ergibt sich eine aktuelle Finanzierungslücke von rund 53.000 Euro. Um die Finanzierungslücke weiter schließen zu können, bittet die Sektion Rothenburg o.d.T. 1903 e.V. die Stadt Rothenburg ob der Tauber und den Landkreis Ansbach um finanzielle Unterstützung i. H. v. jeweils 21.000 Euro. Über die Sportförderung des Landkreises (s. Richtlinien für die Gewährung von Kreiszuschüssen zur Förderung der Jugendarbeit in den Sportvereinen), kann der Landkreis Ansbach dem Verein einen freiwilligen Zuschuss von bis zu 10 % der Gesamtkosten (höchstens jedoch 30.000 Euro) gewähren. Freiwillige Zuschüsse des Landkreises Ansbach an Sportvereine werden laut den Allgemeinen Bestimmungen der Richtlinie (vgl. Nr. 3 f) nur dann gewährt, wenn die jeweiligen Gemeinden ebenfalls einen monetären Zuschuss mindestens in Höhe des in Betracht kommenden Landkreiszuschusses gewähren.",
+          "Alle weiteren Informationen zum Projekt, der Vereinsstruktur und der Kostenübersicht können dem beigefügten Projektdatenblatt entnommen werden. In der Sitzung wird Herr Puchinger, 1. Vorsitzender der Sektion Rothenburg ob der Tauber des Deutschen Alpenvereins (DAV), das Projekt vorstellen und für Rückfragen zur Verfügung stehen."
+        ],
+        "costs": [
+          "Außerplanmäßige Ausgabe von 21.000 Euro. Deckung erfolgt durch Mehreinnahmen beim Fremdenverkehrsbeitrag."
+        ],
+        "decision": [
+          "Zur Finanzierung des Projektes wird der Sektion Rothenburg ob der Tauber 1903 e.V. des Deutschen Alpenvereins (DAV) e.V., vorbehaltlich eines Landkreiszuschusses in gleicher Höhe, ein Zuschuss von 10% der zuwendungsfähigen Gesamtkosten (max. 21.000 Euro) gewährt. Die außerplanmäßige Ausgabe wird genehmigt."
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Jugendherberge Rothenburg - Gutachten zum bestehenden Entwurf aus dem Jahr 2016 zu einer Generalsanierung der beiden Gebäude Spitalhof 6 und Mühlacker 1, im Hinblick auf Kosteneinsparmöglichkeiten",
+      "reference": "VL-175/2023",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Anfang 2023 wurde das Rothenburger Architekturbüro Berger Architektur und Denkmalpflege GmbH seitens der Verwaltung beauftragt, die bislang vorhandenen Planungen einer Generalsanierung aus dem Jahr 2016 im Hinblick auf mögliche Kosteneinsparungen zu untersuchen. Die Gesamtkosten beliefen sich nach der Kostenschätzung aus 2016 auf rund 8,4 Mio. Euro inkl. MwSt.",
+          "Einsparmöglichkeiten sind gemäß der nun vorliegenden Betrachtung durch den Architekten Herrn Berger nur marginal vorhanden und würden bei vollständiger Berücksichtigung keine funktionelle oder qualitative Verbesserung bringen. Die geschätzten Gesamtkosten belaufen sich heute aufgrund der aktuellen Preissteigerungen auf ca. 14,3 Mio. Euro inkl. MwSt.",
+          "Ein ausführlicher Sachvortrag erfolgt in der Sitzung durch den beauftragten Architekten Herrn Hanns Berger."
+        ],
+        "costs": [],
+        "decision": [
+          "Der Stadtrat nimmt zur Kenntnis, dass auf Grundlage des vorliegenden Gutachtens des Architekturbüros Berger Architektur und Denkmalpflege GmbH der Entwurf aus dem Jahr 2016 vom Architekturbüro Fritsch, Knodt + Klug und Partner kaum Einsparmöglichkeiten bietet. Im Ergebnis würde sich eine aus Sicht des Gutachtens sinnvolle Generalsanierung heute schätzungsweise auf ca. 14,3 Mio. Euro inkl. MwSt. belaufen.",
+          "Die Verwaltung wird beauftragt, weiterhin nach Fördermöglichkeiten zu suchen."
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "title": "Vorstellung eines Planungskonzeptes der Firma Schultheiß Projektentwicklung AG und der BayernHeim GmbH für einen Abschnitt im Bebauungsplangebiet \"Am Himmelweiher\"",
+      "reference": "VL-202/2023",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Vertreter der Firmen Schultheiß Projektentwicklung AG und BayernHeim GmbH möchten auf einer Fläche im Norden des Plangebietes „Am Himmelweiher“ Geschosswohnungsbau verwirklichen. Hier soll sozial geförderter Wohnraum entstehen. Außerdem soll im Erdgeschoss eines Wohnblocks ein 6-gruppiger Kindergarten eingeplant werden."
+        ],
+        "costs": [],
+        "decision": [
+          "Der Stadtrat stimmt einer Umplanung des Gebietes grundsätzlich zu. Die erforderlichen Schritte sind von der Verwaltung auszuarbeiten."
+        ]
+      }
+    },
+    {
+      "number": "6",
+      "title": "Durchführungsvertrag zum vorhabenbezogenen Bebauungsplan Nr. XXXIX \"Sondergebiet Bau- und Gartenmarkt Laiblestraße\"",
+      "reference": "VL-200/2023",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Zum vorhabenbezogenen Bebauungsplan Nr. XXXIX „Sondergebiet Bau- und Gartenmarkt Laiblestraße“ muss ein Durchführungsvertrag mit Vorhaben- und Erschließungsplan abgeschlossen werden.",
+          "Der Durchführungsvertrag (siehe Anlage) regelt u.a. die Verpflichtung zur Durchführung des beantragten Vorhabens durch den Vorhabenträger innerhalb einer vereinbarten Frist sowie die Kostenverteilung bei Planung und Ausführung. In diesem Fall kommen als besondere Regelungen die Überfahrt für den öffentlichen Verkehr über den Mitarbeiterparkplatz, um die städtische Parkfläche auf dem südwestlich gelegenen Grundstück erreichen zu können und die Benutzung des Kundenparkplatzes an den Sonntagen der großen Veranstaltungen durch die Öffentlichkeit.",
+          "Der Abschluss des Durchführungsvertrags mit Vorhaben- und Erschließungsplan ist Voraussetzung für den Satzungsbeschluss."
+        ],
+        "costs": [],
+        "decision": [
+          "Der Stadtrat stimmt dem Durchführungsvertrag samt seinen Anlagen in vorliegender Form zu. Der Oberbürgermeister wird beauftragt, den Durchführungsvertrag mit der Hans Pehl u. Sohn – GmbH & Co. KG abzuschließen."
+        ]
+      }
+    },
+    {
+      "number": "7",
+      "title": "Bebauungsplan XXXIX \"Bau- und Gartenmarkt Laiblestraße\"; 1. Abwägung der eingegangenen Stellungnahmen der Behörden, Nachbargemeinden und sonstigen Träger öffentlicher Belange, sowie der Öffentlichkeit 2. Satzungsbeschluss",
+      "reference": "VL-165/2023",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "In der Zeit vom 14.04.2023 bis zum 15.05.2023 wurde die reguläre Beteiligung der Öffentlichkeit, sowie der Träger öffentlicher Belange und der Nachbargemeinden nach § 3 Abs. 2 und § 4 Abs. 2 BauGB durchgeführt.",
+          "Seitens der Behörden und sonstigen Träger öffentlicher Belange sind einige Stellungnahmen eingegangen, deren Inhalte zusammen mit den Abwägungsvorschlägen der Verwaltung in der beiliegenden Datei „Abwägungstabelle Beteiligung TöB vom 21.06.2023“ wiedergegeben sind. Relevante Änderungen der Planung haben sich daraus nicht ergeben, es kam lediglich zu redaktionellen Ergänzungen und genaueren Darstellungen in der Begründung. Insbesondere wurde das Kapitel zur landesplanerischen Zulässigkeit ergänzt, die Hinweise zum notwendigen Ablauf von Grabungsarbeiten geändert und weitere Hinweise zu wasserwirtschaftlichen Belangen eingefügt. Außerdem werden auf eine Empfehlung der Unteren Naturschutzbehörde hin zusätzliche Nisthilfen für Gebäudebrüter angebracht.",
+          "Seitens der Regierung von Mittelfranken als Landesplanungsbehörde liegt auch bereits eine neue Stellungnahme zu der ergänzten landesplanerischen Begründung vor. Demnach ist das Einzelhandelsgroßprojekt an diesem städtebaulich und verkehrlich gut integrierten Standort zulässig, Einwendungen werden nicht erhoben.",
+          "Die beiliegenden Entwürfe der Bebauungsplanunterlagen wurden im Sinne dieser Abwägungsvorschläge geändert, sodass der Satzungsbeschluss nach Ansicht der Verwaltung auf dieser Grundlage gefasst werden kann. Im Anschluss wird der Bebauungsplan durch den Oberbürgermeister ausgefertigt und tritt mit der amtlichen Bekanntmachung in Kraft."
+        ],
+        "costs": [],
+        "decision": [
+          "1. Die im Rahmen der Beteiligung der Öffentlichkeit und der betroffenen Behörden und sonstigen Träger öffentlicher Belange, sowie der Nachbargemeinden eingegangenen Stellungnahmen werden im Sinne der Abwägungsvorschläge (siehe beiliegende Abwägungstabelle vom 21.06.2023) gewertet und dementsprechend berücksichtigt oder unberücksichtigt gelassen.",
+          "2. Der Bebauungsplan XXXIX „Sondergebiet Bau- und Gartenmarkt Laiblestraße“ inklusive des Vorhaben- und Erschließungsplans und der Begründung wird gemäß § 10 BauGB als Satzung beschlossen. Er ist durch den Oberbürgermeister auszufertigen und im Anschluss ortsüblich bekannt zu machen."
+        ]
+      }
+    },
+    {
+      "number": "8",
+      "title": "Bauleitplanung der Stadt Rothenburg ob der Tauber; Aufstellungsbeschluss für den Bebauungsplan Nr. XL \"BayWa Baustoffhandel – westlich der Süd-Ost-Tangente\" und 19. Änderung des Flächennutzungsplanes - Einleitung des Satzungsverfahrens",
+      "reference": "VL-196/2023",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Der Antragsteller BayWa AG beabsichtigt auf einem Teilbereich des Grundstückes mit der Fl.Nr. 2443 und auf einem Teilbereich des Grundstückes mit der Fl.Nr. 2428 der Gemarkung Rothenburg ob der Tauber, welches westlich der Süd-Ost-Tangente gelegen ist, einen Baustoffhandel zu errichten (Antrag siehe Anlage).",
+          "Das Grundstück ist derzeit unbebaut, hierauf sollen ein Baustoffhandel, ein Verleih von Baumaschinen nebst Ausstellungsfläche und ein Holz-Pellets Lager entstehen.",
+          "Zusätzlich sollen eine Kreditkarten-Tankstelle mit Waschhalle und ein E-Ladepark mit ggf. einem Wartebereich (Verpflegung / Gastronomie / Sanitär) errichtet werden.",
+          "Der Bebauungsplan ist im regulären Verfahren nach § 1 ff. BauGB aufzustellen und erhält die Bezeichnung Nr. XL „BayWa Baustoffhandel – westlich der Süd-Ost-Tangente“.",
+          "Da es sich um ein konkretes Vorhaben eines Investors handelt, soll ein vorhabenbezogener Bebauungsplan nach § 12 BauGB mit Vorhaben- und Erschließungsplan aufgestellt und ein Durchführungsvertrag abgeschlossen werden.",
+          "Der Bereich soll als sonstiges Sondergebiet mit der Zweckbestimmung „Sondergebiet für sonstige großflächige Handelsbetriebe“ (§ 11 Abs. 3 Nr. 3 BauNVO) ausgewiesen werden.",
+          "Der Geltungsbereich ist in dem beiliegenden Plan dargestellt.",
+          "Der Flächennutzungsplan sieht für den betroffenen Bereich eine Fläche für die Landwirtschaft vor. Der Flächennutzungsplan muss daher im sog. Parallelverfahren gem. § 8 Abs. 3 BauGB geändert werden. Der zu ändernde Bereich ist in beiliegendem Plan dargestellt. Es soll eine Sonderbaufläche ausgewiesen werden."
+        ],
+        "costs": [],
+        "decision": [
+          "Der Stadtrat beschließt die Einleitung des Satzungsverfahrens sowie den Aufstellungsbeschluss für den Bebauungsplan XL „BayWa Baustoffhandel – westlich der Süd-Ost-Tangente“ sowie die 19. Änderung des Flächennutzungsplans gemäß der Sachverhaltsdarstellung und den Antragsunterlagen vom 13.07.2023.",
+          "Dieser Beschluss ist gemäß § 2 Abs. 1 BauGB ortsüblich bekannt zu machen."
+        ]
+      }
+    },
+    {
+      "number": "9",
+      "title": "Landtags- und Bezirkswahlen am 08.10.2023 Erfrischungsgeld für Wahlhelfer",
+      "reference": "VL-190/2023",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Einwohnermeldeamt",
+        "background": [
+          "Für die Durchführung der Landtags- und Bezirkswahlen am 08.10.2023 werden für die Besetzung der Wahlvorstände ca. 114 Wahlhelfer benötigt. Die Mitglieder der Wahlvorstände üben diese Tätigkeit ehrenamtlich aus, mit der Folge, dass für diese Tätigkeit kein Entgelt geleistet wird. Es soll deshalb ein Erfrischungsgeld in Höhe von 50 Euro gewährt werden. Dies entspricht dem erstattungsfähigen Betrag des Freistaat Bayerns gem. Art. 17 Abs. 1 und 2 LWG."
+        ],
+        "costs": [
+          "Mittel stehen bei Haushaltsstelle 0.0521.6329 zur Verfügung"
+        ],
+        "decision": [
+          "Es wird ein Erfrischungsgeld in Höhe 50 Euro gewährt."
+        ]
+      }
+    },
+    {
+      "number": "10",
+      "title": "Datenübermittlung von Adressdaten an den Oberbürgermeister zu Gratulationszwecken bei Geburt eines Kindes",
+      "reference": "VL-184/2023",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Einwohnermeldeamt",
+        "background": [
+          "Für die Weitergabe von Melderegisterdaten an den Oberbürgermeister zu Gratulationszwecken ist § 37 Abs. 1 Satz 1 Bundesmeldegesetz (BMG) maßgeblich. Danach dürfen innerhalb der Verwaltungseinheit, der die Meldebehörde angehört, unter den in §34 Abs. 1 BMG genannten Voraussetzungen sämtliche der in § 3 Abs. 1 BMG aufgeführten Daten und Hinweise weitergegeben werden. § 34 Abs. 1 BMG fordert hier, dass dies zur Erfüllung der in eigener Zuständigkeit liegenden öffentlichen Aufgaben erforderlich ist.",
+          "Im § 50 Abs. 2 Abs. 2 Satz 2 BMG sind hier nur Alters- und Ehejubiläen festgelegt und definiert.",
+          "Die Gratulation zur Geburt eines Kindes ist hiervon nicht erfasst. Die Gratulation des Oberbürgermeisters ist als eine laufende Angelegenheit des Oberbürgermeisters in eigener Zuständigkeit zu sehen. Gemäß Art. 37 Abs. 1 Satz 2 GO kann der Stadtrat hierfür Richtlinien zur Datenübermittlung aufstellen und die Grundlage zur Datenübermittlung bzw. Datennutzung schaffen.",
+          "Die Datennutzung durch den Oberbürgermeister (hier die Gratulation) richtet sich nach Art. 4 Abs. 1 Bayerisches Datenschutzgesetz. Dieser regelt die Verarbeitung von personenbezogenen Daten durch eine öffentliche Stelle zur Erfüllung einer ihr obliegenden Aufgabe.",
+          "Es soll zukünftig ein Gratulationsschreiben des Oberbürgermeisters inkl. des Wertgutscheines gemäß dem Windelkonzept des Landkreises Ansbach im Rahmen der Abfallwirtschaft übersendet werden."
+        ],
+        "costs": [],
+        "decision": [
+          "Der Datenweitergabe im Rahmen der Gratulation zur Geburt eines Kindes durch den Oberbürgermeister wird zugestimmt. Die Meldebehörde darf hierzu Name, Adresse, Geburtsdatum und Geburtsort des Kindes sowie Namen und Adressen der Eltern übermitteln."
+        ]
+      }
+    },
+    {
+      "number": "11",
+      "title": "Förderung des Revolution Train Projekts",
+      "reference": "VL-195/2023",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Straßenverkehrsamt / Verkehrsüberwachung",
+        "background": [
+          "Der Revolution Train kommt vom 03.10.2023 bis 05.10.2023 wieder nach Rothenburg ob der Tauber. Es werden Informationen zur primären Drogenprävention, sowohl an die Öffentlichkeit, als auch an Schulklassen weitergegeben.",
+          "Die Kosten für dieses Projekt belaufen sich, nach Angaben des Landratsamtes, auf insgesamt 21.300 € für zwei Tage.",
+          "Das Landratsamt wünscht eine Kostenbeteiligung der Stadt Rothenburg von 10-15 % der Gesamtkosten. Dies würde einer Preisspanne zwischen 2.200 € - 3.300 € entsprechen.",
+          "In der Vergangenheit wurden die Kosten für den Zug, für die Stationen im Landkreis Ansbach, in voller Höhe von Sponsoren übernommen. Von Seiten der Stadt Rothenburg wurde keine finanzielle Unterstützung geleistet.",
+          "Von der Verwaltung wird vorgeschlagen das Revolution Train Projekt mit einem Zuschuss in Höhe von 2.500 € zu unterstützen."
+        ],
+        "costs": [
+          "außerplanmäßige Ausgabe von 2.500 € bei HHSt. 0.4609.7120, AOD 0004"
+        ],
+        "decision": [
+          "Das Revolution Train Projekt wird von der Stadt Rothenburg ob der Tauber mit einem Zuschuss in Höhe von 2.500 € unterstützt."
+        ]
+      }
+    },
+    {
+      "number": "12",
+      "title": "Bevollmächtigung des Vertreters der Stadt zur Beschlussfassung in der Gesellschafterversammlung der Stadtwerke Rothenburg o.d.T. GmbH: 1. Feststellung des Jahresabschlusses 2022 2. Verwendung des Jahresüberschusses 2022",
+      "reference": "VL-192/2023",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "OB/RD Vorzimmer OB und RD",
+        "background": [
+          "Der Aufsichtsrat der Stadtwerke Rothenburg o.d.T. GmbH hat den durch die Wirtschaftsprüfungsgesellschaft Göken, Pollak und Partner Treuhandgesellschaft mbH, Würzburg, geprüften Jahresabschluss und den Prüfbericht für das Geschäftsjahr 2022 geprüft. Der uneingeschränkte Bestätigungsvermerk wurde durch den Wirtschaftsprüfer am 14.06.2023 erteilt.",
+          "Der Aufsichtsrat hat beschlossen, der Gesellschafterversammlung der Stadtwerke Rothenburg o.d.T. GmbH zu empfehlen, den vorgelegten und geprüften Jahresabschluss 2022 festzustellen, sowie die Gewinnverwendung wie untenstehend zu beschließen.",
+          "Der Jahresüberschuss liegt bei 821.493,59 €.",
+          "Der Stadtrat hat mit Beschluss vom 25.07.2013 (VL-239/2013) unter Ziff. 2 folgendes beschlossen:",
+          "„Vom Jahresüberschuss 2012 sind 25 v.H., das ergibt aufgerundet auf volle Tausend EUR einen Betrag von 240.000 €, an die Gesellschafterin Stadt Rothenburg ob der Tauber abzuführen. Der restliche Teil des Jahresüberschusses soll in die Gewinnrücklage eingestellt werden. Für die Folgejahre wird ebenfalls eine Ausschüttung von 25 % des jeweiligen Jahresüberschusses, aufgerundet auf volle Tausend EUR, festgelegt. Dies gilt bis auf Widerruf.“",
+          "Danach sollte bis auf Widerruf eine Ausschüttung von 25 % des Jahresüberschusses erfolgen.",
+          "Der Stadtrat hat mit Beschluss vom 29.09.2022 (VL-208/2022) die Höhe der Gewinnausschüttung modifiziert und unter Ziff. 3 folgenden Beschluss gefasst:",
+          "„Für die Folgejahre wird ebenfalls eine Ausschüttung von 25 % des jeweiligen Jahresüberschusses abzüglich der wieder in die Rücklage der ESB GmbH einzulegenden Gewinnausschüttung, aufgerundet auf volle Tausend Euro, festgelegt.“",
+          "Aus dem Jahresüberschuss in Höhe von 821.493,59 € sollen nach Abzug der wieder in die Rücklage der ESB GmbH eingelegten Gewinnausschüttung in Höhe von 450.900,00 €, 25 %, auf volle Tausend Euro aufgerundet, d.h. ein Betrag in Höhe von 93.000 € an die Stadt als Gesellschafterin ausgeschüttet werden. Der restliche Teil in Höhe von 277.593,59 € sowie der Ausschüttungsbetrag der ESB GmbH in Höhe von 450.900,00 €, insgesamt somit 728.493,59 €, sollen in die Gewinnrücklage der Stadtwerke Rothenburg o.d.T. GmbH eingestellt werden."
+        ],
+        "costs": [
+          "Gewinnabführung an die Stadt Rothenburg ob der Tauber in Höhe von 93.000 €."
+        ],
+        "decision": [
+          "Der Vertreter der Stadt wird beauftragt und bevollmächtigt, in einer einzuberufenden Gesellschafterversammlung der Stadtwerke Rothenburg o.d.T. GmbH nachfolgende Beschlüsse zu fassen:",
+          "1. Den geprüften Jahresabschluss der Stadtwerke Rothenburg o.d.T. GmbH zum 31.12.2022 wie folgend festzustellen:",
+          "a) Bilanzsumme 50.565.356,79 €",
+          "b) Jahresüberschuss 821.493,59 €",
+          "2. Aus dem Jahresüberschuss in Höhe von 821.493,59 € werden nach Abzug der wieder in die Rücklage der SWR Energie . Service . Bau GmbH eingelegten Gewinnausschüttung in Höhe von 450.900,00 €, 25 %, auf volle T€ aufgerundet, d.h. ein Betrag in Höhe von 93.000,00 € an die Gesellschafterin Stadt Rothenburg ob der Tauber ausgeschüttet. Der restliche Teil in Höhe von 277.593,59 € sowie der Ausschüttungsbetrag der SWR Energie . Service . Bau GmbH in Höhe von 450.900,00 €, insgesamt somit 728.493,59 €, werden in die Gewinnrücklage der Stadtwerke Rothenburg o.d.T. GmbH eingestellt."
+        ]
+      }
+    },
+    {
+      "number": "13",
+      "title": "Bevollmächtigung des Vertreters der Stadt zur Beschlussfassung in der Gesellschafterversammlung der Stadtwerke Rothenburg o.d.T. GmbH: Entlastung des Aufsichtsrates",
+      "reference": "VL-193/2023",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "OB/RD Vorzimmer OB und RD",
+        "background": [
+          "Es wird inhaltlich Bezug genommen auf die Vorlage VL-192/2023.",
+          "Durch den Wirtschaftsprüfer wurde am 14.06.2023 der uneingeschränkte Bestätigungsvermerk erteilt."
+        ],
+        "costs": [],
+        "decision": [
+          "Der Vertreter der Stadt wird beauftragt und bevollmächtigt, in einer einzuberufenden Gesellschafterversammlung der Stadtwerke Rothenburg o.d.T. GmbH nachfolgenden Beschluss zu fassen:",
+          "Dem Aufsichtsrat wird für das Geschäftsjahr 2022 die Entlastung erteilt."
+        ]
+      }
+    },
+    {
+      "number": "14",
+      "title": "Schlachthofstraße - Erneuerung der Straßenbeleuchtung",
+      "reference": "VL-191/2023",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Tiefbau Technik",
+        "background": [
+          "Die Stadtwerke Rothenburg ob der Tauber erneuern in der Schlachthofstraße ihre Stromleitungen. Im Zuge dieser Baumaßnahme wird auch die Straßenbeleuchtung ab der Trafostation bis zur Buttstettstraße erneuert und auf LED-Technik umgestellt.",
+          "Die Kosten hierfür belaufen sich laut Angebot der Stadtwerke auf 69.545,09 € brutto.",
+          "Die Vergabestelle wurde hierzu mit eingebunden."
+        ],
+        "costs": [
+          "Mittel stehen bei der HHSt. 0.6709.5133 – Unterhalt Straßenbeleuchtung – zur Verfügung."
+        ],
+        "decision": [
+          "Es wird vorgeschlagen, den Auftrag zur Erneuerung der Straßenbeleuchtung von der Trafostation bis zur Buttstettstraße an die Stadtwerke Rothenburg ob der Tauber, zu erteilen. Auftragsgrundlage ist das Angebot vom 08.07.2023 mit einer Summe von 69.545,09 € brutto."
+        ]
+      }
+    },
+    {
+      "number": "15",
+      "title": "Vertriebs- und Presseveranstaltung USA",
+      "reference": "VL-180/2023",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Rothenburg Tourismus Service",
+        "background": [
+          "Ein Vertreter des Rothenburg Tourismus Service soll an der Vertriebs- und Presseveranstaltung der Bayern Tourismus Marketing GmbH in New York und Denver, USA vom 10.-12.10.2023 teilnehmen (Reisezeitraum 09. – 13.10.2023).",
+          "Der US-Markt ist bereits 2022 als der stärkste internationale Quellmarkt für Rothenburg ob der Tauber zurückgekommen. Mithilfe der Vertriebs- und Presseveranstaltungen in zwei amerikanischen Städten soll die Präsenz Rothenburgs in den US-Medien und die Beziehung zu den Medienvertretern sowie zu der US-amerikanischen Reiseindustrie gestärkt werden.",
+          "Für Rothenburg ob der Tauber sind die USA der stärkste Auslandsmarkt (36.108 ÜN im Jahr 2022). Übernachtungszahlen USA bis April 2023= 5.068 Übernachtungen (+ 142 % gegenüber Vorjahreszeitraum 2022). Entscheidend ist auch die Ø-Wertschöpfung am einzelnen Gast: US-Amerikaner in Rothenburg odT geben unseren Erkenntnissen nach mindestens 83 % mehr aus als ein deutscher Gast.",
+          "Gerade für die Veranstaltungsschwerpunkte in 2024 und 2025 werden die USA ein wichtiger Quellmarkt sein."
+        ],
+        "costs": [
+          "Die Kosten belaufen sich auf 5.000 € für die Teilnahme an den Veranstaltungen, zusätzlich ca. 3.500 € für Flüge und Übernachtungen. Gesamtkosten 8.500 €"
+        ],
+        "decision": [
+          "Der Stadtrat beschließt die Teilnahme des RTS an der Vertriebs- und Presseveranstaltung USA der Bayern Tourismus Marketing GmbH."
+        ]
+      }
+    },
+    {
+      "number": "16",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "17",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

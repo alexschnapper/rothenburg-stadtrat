@@ -1,0 +1,123 @@
+{
+  "meeting": {
+    "committee": "ferien",
+    "date": "2021-08-26",
+    "time": "19:00",
+    "location": "Reichsstadthalle, Großer Saal"
+  },
+  "exportedAt": "2021-08-19",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Historisches Festspiel \"Der Meistertrunk\" e. V. Verkaufsstand in der Nähe des Historiengewölbes",
+      "reference": "VL-180/2021",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Einwohnermeldeamt",
+        "background": [
+          "Das Historische Festspiel „Der Meistertrunk“ e. V. beantragt für Samstag, den 04.09.2021 bis Sonntag, den 05.09.2021 jeweils von 10 Uhr bis 17 Uhr einen Verkaufsstand in der Herrngasse, Nähe Historiengewölbe, aufstellen zu dürfen. Der Verkaufsstand soll links vom Torbogen des Lichthofes in einer Größe von 2,5 Meter x 3,5 Meter aufgebaut werden. Durch den Verkaufsstand soll der Kassenbetrieb des im Historiengewölbe befindlichen Museums des Historischen Festspiels entlastet werden, da trotz der ausgefallenen Reichsstadttage ein erhöhtes Besucheraufkommen erwartet wird. Außerdem soll durch den Verkauf die momentane finanzielle Situation des Vereins unterstützt werden.",
+          "Die Sondernutzungssatzung der Stadt Rothenburg ob der Tauber regelt diesen Fall nicht. Es wäre sowohl möglich, den Souvenirstand zu erlauben als auch zu versagen. In der Vergangenheit ist die Verwaltung hier sehr restriktiv vorgegangen. Dies sollte auch grundsätzlich so beibehalten werden. Allerdings könnte die Verwaltung sich in diesem Fall schon vorstellen, dem historischen Festspiel diesen Stand zu genehmigen. Aufgrund der Corona Pandemie sollte auf das erhöhte Besucheraufkommen reagiert werden. Eine Entzerrung an der Museumskasse ist wünschenswert."
+        ],
+        "costs": [],
+        "decision": [
+          "Dem Historischen Festspiel „Der Meistertrunk“ e. V. wird am 04.09.2021 und am 05.09.2021 jeweils von 10 Uhr bis 17 Uhr ein Verkaufsstand in einer Größe von 2,5 Meter mal 3,5 Meter in der Herrngasse vor dem Torbogen des Lichthofes (siehe beiliegenden Plan) erlaubt."
+        ]
+      }
+    },
+    {
+      "number": "2",
+      "title": "BayKiBiG; Bedarfsanerkennung von 50 Regelplätzen und 24 Krippenplätzen",
+      "reference": "VL-167/2021",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Wie bereits mehrfach im Stadtrat berichtet, haben noch ca. 20 Regelkinder und ca. 19 Krippenkinder keinen regulären Kindergartenplatz zum 01.09.2021 erhalten.",
+          "Zusammen mit der Arbeiterwohlfahrt und der Kindergartenaufsicht des Landratsamtes Ansbach wurden die Möglichkeiten der Bildung von sog. Notgruppen geprüft. Nach derzeitiger Sachlage können wir solche Notgruppen anbieten.",
+          "Diese Notgruppen stellen aber nur eine Übergangslösung dar und sollen im nächsten Jahr in eine noch zu erstellende Containeranlage überführt werden (siehe hierzu Beschluss vom 22.07.21 VL-159/2021).",
+          "Um die Plätze schaffen zu können, ist noch eine formale Bedarfsanerkennung notwendig."
+        ],
+        "costs": [
+          "Entfällt."
+        ],
+        "decision": [
+          "Der Bedarf von zusätzlichen 50 Regelplätzen und 24 Krippenplätzen wird gem. Art. 7 BayKiBiG anerkannt."
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "title": "Haushaltsüberschreitung bei HhSt. 0.2130.7130 Schulverbandsumlage",
+      "reference": "VL-172/2021",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Siehe Anlage."
+        ],
+        "costs": [
+          "Siehe Anlage."
+        ],
+        "decision": [
+          "Die überplanmäßige Ausgabe bei der HhSt. 0.2130.7130 Betriebskostenumlage an den Schulverband Valentin-Ickelsamer-Mittelschule in Höhe von 86.831,55 € wird genehmigt."
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Haushaltsüberschreitung bei HhSt. 0.2110.5750 Offene Ganztagesbetreuung Grundschule",
+      "reference": "VL-176/2021",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Siehe Anlage."
+        ],
+        "costs": [
+          "Siehe Anlage."
+        ],
+        "decision": [
+          "Die überplanmäßige Ausgabe i.H.v. 20.157 € bei der HhSt. 0.2110.5750 Kommunaler Mitfinanzierungsanteil bei der offenen Ganztagesbetreuung wird genehmigt."
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "title": "Vergaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "5.1",
+      "title": "Erlbacher Straße - Erneuerung Straßenbeleuchtung",
+      "reference": "VL-179/2021",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Tiefbau Technik",
+        "background": [
+          "Die Stadtwerke Rothenburg ob der Tauber GmbH erneuert derzeit die Stromtrasse in der Erlbacher Straße. Dabei wird auch die Straßenbeleuchtung von der Schlachthofstraße bis zur Teuschleinstraße ausgetauscht.",
+          "Die Kosten hierfür belaufen sich laut Angebot der Stadtwerke auf 93.477,71 € brutto."
+        ],
+        "costs": [
+          "Mittel stehen bei der Haushaltsstelle 0.6709.5133 - Unterhalt Straßenbeleuchtung - zur Verfügung."
+        ],
+        "decision": [
+          "Der Auftrag für die Erneuerung der Straßenbeleuchtung in der Erlbacher Straße von der Schlachthofstraße bis zur Teuschleinstraße wird der Stadtwerke Rothenburg ob der Tauber GmbH erteilt. Auftragsgrundlage ist das Angebot vom 11.08.2021 mit einer Summe von 93.477,71 € brutto."
+        ]
+      }
+    },
+    {
+      "number": "6",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "7",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

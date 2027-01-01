@@ -1,0 +1,71 @@
+{
+  "meeting": {
+    "committee": "finanz",
+    "date": "2021-05-10",
+    "time": "18:00",
+    "location": "Reichsstadthalle, Großer Saal"
+  },
+  "exportedAt": "2021-05-03",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 12.10.2020.",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Gewährung eines Denkmalpflegezuschusses an die Evang.-Luth. Kirchengemeinde St. Jakob zur Reinigung und Überarbeitung der großen Rieger-Orgel",
+      "reference": "VL-81/2021",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Die Evang.-Luth. Kirchengemeinde St. Jakob beantragt für die Reinigung und Überarbeitung der großen Rieger-Orgel in der St. Jakobskirche einen städt. Zuschuss. Die Gesamtkosten belaufen sich auf rd. 250.000 €. Beantragt wird ein Zuschuss von 10.000 €.",
+          "Wie bereits im Rahmen der Haushaltsberatungen 2021 von der Verwaltung dargestellt, kann ein Zuschuss gem. den städt. Denkmalpflegerichtlinien bei Vorliegen eines denkmalpflegerischen Mehraufwands (kurz DMA) gewährt werden.",
+          "Lt. Aussage des Bayer. Landesamtes für Denkmalpflege vom 26.03.21 liegt dieser bei 80.000 €.",
+          "Nach der städt. Denkmalpflegeförderrichtlinie beträgt der Zuschuss bei einem DMA zwischen 10.000 € und 50.000 € 7%. Bei einem darüber hinaus gehenden DMA erfolgt eine Einzelfallentscheidung durch den Stadtrat.",
+          "Seitens der Verwaltung wird vorgeschlagen, den beantragten Zuschuss in Höhe von 10.000 € zu gewähren."
+        ],
+        "costs": [
+          "Haushaltsmittel stehen bei der HhSt. 0.3650.7180 zur Verfügung."
+        ],
+        "decision": [
+          "Der Stadtrat beschließt, der Evang.-Luth. Kirchengemeinde St. Jakob auf Grundlage der städt. Denkmalpflegerichtlinien zu den Kosten der Reinigung und Überarbeitung der Rieger-Orgel einen Zuschuss von 10.000 € zu gewähren."
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "title": "Gewährung eines Zuschusses an die Evang.-Luth, Kirchengemeinde St. Jakob zu den Brandschutzmaßnahmen im Gemeindehaus St. Jakob",
+      "reference": "VL-88/2021",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Die Evang.-Luth. Kirchengemeinde beantragt zu den Kosten zur Durchführung von notwendigen Brandschutzmaßnahmen im Gemeindehaus St. Jakob einen städt. Zuschuss. Die Gesamtkosten werden auf rd. 230.000 € beziffert.",
+          "Im Rahmen der Haushaltsberatungen wurde der Antrag zunächst zurückgestellt. Seitens der Verwaltung wurde damals vorgeschlagen, einen Zuschuss i.H.v. 5% der Kosten in Aussicht zu stellen. Im Gemeindezentrum sind das Jugendheim und die Geschäftsräume der EJSA untergebracht. Zudem wird es von vielen Gruppierungen als Treffpunkt genutzt."
+        ],
+        "costs": [
+          "Bei einem Zuschuss von 5% der Gesamtkosten würde dieser sich auf 11.500 € belaufen. Haushaltsmittel i.H.v. 12.000 € stehen bei der HhSt. 0.3700.7060 zur Verfügung."
+        ],
+        "decision": [
+          "Der Stadtrat beschließt, der Evang.-Luth. Kirchengemeinde St. Jakob zu den Brandschutzmaßnahmen im Gemeindehaus Kirchplatz 13 einen Zuschuss von 5% der Gesamtkosten, begrenzt auf 11.500 € zu gewähren."
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "5",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

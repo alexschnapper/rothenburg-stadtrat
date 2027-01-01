@@ -1,0 +1,465 @@
+{
+  "meeting": {
+    "committee": "council",
+    "date": "2024-06-27",
+    "time": "19:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2024-06-20",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 16.05.2024",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Umrüstung Straßenbeleuchtung auf LED: Ergebnisse des „LED Check-Up“",
+      "reference": "MI-54/2024",
+      "proposal": {
+        "kind": "Mitteilungsvorlage",
+        "department": "Fördermittelmanagement",
+        "background": [
+          "Nach Informationen der Stadtwerke Rothenburg GmbH sind aktuell noch ca. 1.750 Leuchten der Straßenbeleuchtung im Netzgebiet der Stadtwerke Rothenburg nicht auf LED umgestellt. Angesichts weiter steigender Strompreise sollte die Umstellung der verbliebenen Leuchten auf stromsparende LED-Technik möglichst schnell realisiert werden. Zudem gibt es aktuell zwei Förderprogramme, aus denen Zuwendungen für die Umrüstung auf LED zu erwarten sind: das Bundesprogramm „Kommunalrichtlinie“ (gültig bis Ende 2027) und das bayerische Landesprogramm „KommKlimaFöR 2023“ (gültig bis Ende 2026); die Förderung aus beiden Programmen ist kumulierbar.",
+          "Mit der Ermittlung der zu erwartenden Kosten für die LED-Umrüstung, der Höhe der möglichen Stromeinsparung und der Höhe der möglichen Förderungen wurde von der Verwaltung die Firma EVF – Energievision Franken GmbH [EVF] beauftragt: Herr Böhlein, Geschäftsführer von EVF, wird dem Stadtrat die Ergebnisse des sog. „LED Check-Up“ präsentieren und seine Empfehlungen für das weitere Vorgehen erläutern."
+        ],
+        "costs": [
+          "keine"
+        ],
+        "decision": []
+      }
+    },
+    {
+      "number": "3",
+      "title": "Neubau Feuerwehrgerätehaus Bettenfeld − Fortführung der Baumaßnahme und Abruf der weiteren Leistungsstufe bis zur Genehmigungsplanung gemäß Architekten- / Ingenieurvertrag",
+      "reference": "VL-159/2024",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Technik",
+        "background": [
+          "Der Stadtrat hat in seiner Sitzung am 29.02.2024 einstimmig beschlossen, das Projekt mit der Variante 2 weiter zu verfolgen. Die Variante 2 umfasst ein Feuerwehrgerätehaus mit zwei Stellplätzen, im Gegensatz zur Variante 1 mit nur einem Stellplatz.",
+          "Auf dieser Grundlage wurden die Planungen durch die beauftragten Planer weitergeführt und die Kostenberechnung erstellt. Mit den Planungsbüros (Objektplanung, Technische Ausrüstung und Tragwerksplanung) wurden Verträge mit stufenweisem Leistungsabruf abgeschlossen.",
+          "Für die Fortführung des Projektes sind nun weitere Leistungen zunächst bis zur Genehmigungsplanung durch den Stadtrat zu genehmigen und abzurufen."
+        ],
+        "costs": [
+          "Dem Stadtrat wurden für die beschlossene Variante 2 durch das beauftragte Büro Domscheit und Siegorder in der Stadtratssitzung am 29.02.2024 eine Kostenschätzung (Leistungsphase II gem. HOAI) in Höhe von 1,2 Mio. Euro brutto (ohne Berücksichtigung etwaiger Fördermittel) vorgestellt.",
+          "Mittlerweile liegt eine Kostenberechnung (Stand 14.06.2024, Leistungsphase III gem. HOAI) in Höhe von 1.246.427,82 Euro brutto (ohne Berücksichtigung etwaiger Fördermittel) vor.",
+          "Fördermittel wurden seitens der Regierung von Mittelfranken in Höhe von 254.000,00 Euro in Aussicht gestellt. Hinzu kommt noch eine etwaige Fördermöglichkeit aus dem BEG Förderprogramm in Höhe von ca. 22.000,00 Euro."
+        ],
+        "decision": [
+          "Die Baumaßnahme soll bis zur Genehmigungsplanung fortgeführt werden. Die Verwaltung wird ermächtigt die weiteren vertraglichen Leistungsstufen (Ausführungsplanung, Vorbereitung u. Mitwirkung bei der Vergabe, Bauüberwachung und Objektbetreuung) entsprechend dem Projektfortschritt abzurufen. Der Stadtrat wird über wesentliche Kostenänderungen informiert."
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Bauleitplanung der Stadt Rothenburg ob der Tauber; Änderung des \"Bebauungsplans III A - Tektur 3 - Erweiterung Topplergrundschule\" - Abwägung der eingegangenen Stellungnahmen der Behörden, Nachbargemeinden und sonstigen Träger öffentlicher Belange, sowie der Öffentlichkeit - Satzungsbeschluss",
+      "reference": "VL-151/2024",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Der Stadtrat hat in seiner Sitzung am 29.02.2024 den Aufstellungs- sowie den Billigungs- und Auslegungsbeschluss der Beteiligung der Öffentlichkeit sowie der Träger öffentlicher Belange und der Nachbargemeinden beschlossen.",
+          "Die Beteiligung der Öffentlichkeit sowie der Träger öffentlicher Belange und der Nachbargemeinden gemäß § 3Abs. 2 BauGB und § 4 Abs. 2 BauGB fand im Zeitraum vom 08.03.2024 bis zum 12.04.2024 statt.",
+          "Seitens der Behörden und den sonstigen Trägern öffentlicher Belange sind einige Stellungnahmen eingegangen, deren Inhalte zusammen mit den Abwägungsvorschlägen der Verwaltung in beiliegender Datei „Abwägungstabelle Beteiligung TöB vom 11.06.2024“ wiedergegeben sind.",
+          "Als relevante Stellungnahme kam vom Landesamt für Denkmalpflege die Anregung „die Festlegungen im Bebauungsplan vor allem hinsichtlich der Geschossigkeit, Höhenentwicklung, Dachaufbauten etc. genauer auf die Planung des Büros Grellmann, Kriebel, Teichmann abzustimmen und nicht darüber hinaus „auf Vorrat\" die planungsrechtlichen Voraussetzungen für weit mehr und in dieser Form dann ggf. auch nicht mehr verträglich gestaltbares Bauvolumen zu schaffen“.",
+          "Mit dem Stadtbauamt fand im Zuge des Amtstags mit dem Landesamt für Denkmalpflege ein Ortstermin am 11.04.2024 in der Topplergrundschule statt. Hier wurde dem Landesamt für Denkmalpflege vom Büro Grellmann, Kriebel, Teichmann der aktuelle Planungsstand vorgestellt. Dieser sieht zwei Vollgeschosse vor. Aufgrund dieser vorgenommenen Abstimmungen werden die Festsetzungen im Bebauungsplan nach sorgsamer Würdigung der eingebrachten Anregungen reduziert. Die max. Höhenentwicklung wird auf zwei Vollgeschosse reduziert und damit einhergehend auch die zulässige Gesamthöhe der Gebäude reduziert. An den zugelassenen Überschreitungsmöglichkeiten wird nach sorgsamer Würdigung festgehalten. Diese sind zur Umsetzung der konkreten Planungsabsichten notwendig. Da es sich hier im Regelfall um untergeordnete Bauteile handelt, sind die hieraus zu erwartenden Auswirkungen auf die Baudenkmäler als vertretbar und unkritisch einzustufen. Da die Anpassungen an den Planungen den Empfehlungen der Fachbehörde entsprechen und zudem geringere Auswirkungen als die bisherigen Planungen zur Folge haben, kann im Sinne des §4a Abs. 3 BauGB auf eine erneute Auslegung verzichtet werden. Weitere Abwägungsausführungen sind der Abwägungstabelle Beteiligung TöB vom 11.06.2024 zu entnehmen.",
+          "Ebenfalls relevant ist die Stellungnahme des Stadtheimatpflegers der Stadt Rothenburg ob der Tauber, welcher im Fazit anregt: „Der Verbindungsweg/Quartiersweg zwischen Topplerweg und P1 sollte erhalten, maßvoll erweitert und in seinem Erscheinungsbild ansprechend und freundlich gestaltet werden.“",
+          "Dieser Stellungnahme kann nicht entsprochen werden. Um die Ausführungsplanung umsetzen zu können, ist eine Überplanung des Verbindungsweges erforderlich.",
+          "Die dortigen Flächen werden für eine kompakte und angemessene Entwicklung der Erweiterung der schulischen Nutzungen der Topplergrundschule benötigt. Das Planungsgebiet ist durch die vorhandenen Gehwege am Topplerweg sowie von Süden über den Geh- und Radweg vom Großparkplatz P1 und der dortigen ÖPNV-Haltestelle aus gut angebunden. Über die Gehwege sind auch die weiteren Bereiche von Rothenburg ob der Tauber gut und verkehrssicher erreichbar. Weitere Abwägungsausführungen sind der Abwägungstabelle Beteiligung TöB vom 11.06.2024 zu entnehmen.",
+          "Die beiliegenden Entwürfe der Bebauungsplanunterlagen wurden im Sinne dieser Abwägungsvorschläge geändert, sodass der Satzungsbeschluss nach Ansicht der Verwaltung auf dieser Grundlage gefasst werden kann. Im Anschluss wird der Bebauungsplan durch den Oberbürgermeister ausgefertigt und tritt mit der amtlichen Bekanntmachung in Kraft.",
+          "Die Darstellungen des wirksamen Flächennutzungsplans entsprechen nicht mehr vollständig der für die vorgesehenen Nutzungen erforderlichen Darstellung. Es erfolgt daher gem. § 13a Abs. 2 Nr. 2 BauGB die Berichtigung des Flächennutzungsplans im Bereich der Änderung des Bebauungsplans. Für diesen Bereich wird zukünftig eine Gemeinbedarfsfläche mit der Zweckbestimmung „Schule“ im Flächennutzungsplan dargestellt."
+        ],
+        "costs": [],
+        "decision": [
+          "1. Die im Rahmen der Beteiligung der Öffentlichkeit und der betroffenen Behörden und sonstigen Träger öffentlicher Belange, sowie der Nachbargemeinden eingegangenen Stellungnahmen werden im Sinne der Abwägungsvorschläge (siehe beiliegende Abwägungstabelle Beteiligung TöB vom 11.06.2024) gewertet und dementsprechend berücksichtigt oder unberücksichtigt gelassen.",
+          "2. Der Bebauungsplan „III A - Tektur 3 - Erweiterung Topplergrundschule“ mit textlichen Festsetzungen mit dem Entwurfstand vom 16.05.2024 inklusive der Begründung wird gemäß § 10 BauGB als Satzung beschlossen. Er ist durch den Oberbürgermeister auszufertigen und im Anschluss ortsüblich bekannt zu machen.",
+          "3. Die Berichtigung des Flächennutzungsplans gemäß § 13a Abs. 2 Nr. 2 BauGB im Bereich der Änderung des Bebauungsplans ist vorzunehmen."
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "title": "Bauleitplanung der Stadt Rothenburg ob der Tauber; Bebauungsplan XLII \"Nahversorgungszentrum Am Rödlein\" und 21. Tektur des Flächennutzungsplans - Aufstellungsbeschluss",
+      "reference": "VL-127/2024",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Durch eine private Projektentwicklungsgesellschaft besteht Interesse zur Entwicklung eines Nahversorgungszentrums mit Gastronomie am östlichen Stadtrand von Rothenburg ob der Tauber. Das Vorhaben bedingt, zur Sicherung der städtebaulichen Ordnung, die Aufstellung eines qualifizierten Bebauungsplanes, inklusive der Änderung des wirksamen Flächennutzungsplanes.",
+          "Auf einem abgegrenzten Areal soll, auf derzeit landwirtschaftlich genutzten Grundstücken westlich des rechtskräftigen Bebauungsplanes für das Industriegebiet „Ansbacher Straße“, Baurecht für die Errichtung von großflächigen eingeschossigen Einzelhandelsmärkten bis zu 1.700 m² Verkaufsfläche sowie Gastronomie, einschließlich der jeweils zugehörigen Lager-, Technik- und Sozialflächen hergestellt werden. Im Außenbereich sind eine Tankstelle sowie die Fahrgassen und Parkstände für den Kunden- und Lieferverkehr vorgesehen. Die Zufahrt und Erschließung soll über die Verbindungsstraße „Am Rödlein“ bewerkstelligt werden.",
+          "Der Bebauungsplan wäre im regulären Verfahren nach § 1 ff. BauGB aufzustellen. Da es sich um ein konkretes Vorhaben eines Investors handelt, müsste ein vorhabenbezogener Bebauungsplan nach § 12 BauGB mit Vorhaben- und Erschließungsplan aufgestellt werden und ein Durchführungsvertrag zur Regelung der Übernahme der anfallenden Kosten sowie der notwendigen Erschließungsmaßnahmen geschlossen werden.",
+          "Der wirksame Flächennutzungsplan stellt das Plangebiet nicht als Baufläche dar. Aus Gründen des Entwicklungsgebotes des Bebauungsplanes aus dem Flächennutzungsplan (§ 8 Abs. 2 BauGB) müsste der Flächennutzungsplan im Parallelverfahren geändert werden.",
+          "Der vorgesehene räumliche Geltungsbereich des Bebauungsplanes umfasst gemäß dem Planvorhaben, aktuell eine Fläche von ca. 2,82 ha und beinhaltet jeweils Teilflächen der folgenden Grundstücke der Gemarkung Rothenburg ob der Tauber:",
+          "Fl.Nr. 2443, 2428, 2454, 2449 und 2447/3",
+          "Die Lage und der Umfang des Geltungsbereiches ist im Lageplan ersichtlich.",
+          "Wertung der Stadtplanung:",
+          "Aus Sicht der Verwaltung ist die Aufstellung dieses Bebauungsplans städtebaulich nicht sinnvoll. Durch die geplante Eingeschossigkeit der Einzelhandelsmärkte würde dies zu einem zu hohen Flächenverbrauch führen und langfristig für die Stadt Rothenburg ob der Tauber stadtplanerisch geringe Vorteile mit sich bringen. Das Stadtgebiet mit Umland ist auch in Hinsicht auf Einzelhandel sehr gut versorgt. Die Erforderlichkeit des Bebauungsplans ist für die Stadt Rothenburg ob der Tauber seitens der Verwaltung daher nicht gegeben."
+        ],
+        "costs": [],
+        "decision": [
+          "Der Aufstellung des vorhabenbezogenen Bebauungsplans „Nahversorgungszentrum Am Rödlein“ sowie der 21. Tektur des Flächennutzungsplans wird auf der Grundlage des vorstehenden Sachverhaltes nicht zugestimmt."
+        ]
+      }
+    },
+    {
+      "number": "6",
+      "title": "Bauleitplanung der Stadt Rothenburg ob der Tauber; Bebauungsplan XLII \"Vollsortimentmarkt Am Rödlein\" und 21. Änderung des Flächennutzungsplans - Aufstellungsbeschluss",
+      "reference": "VL-134/2024",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Durch eine private Projektentwicklungsgesellschaft besteht Interesse zur Entwicklung eines Vollsortimentsmarktes und Fachmarktes am östlichen Stadtrand von Rothenburg ob der Tauber. Das Vorhaben bedingt, zur Sicherung der städtebaulichen Ordnung, die Aufstellung eines qualifizierten Bebauungsplanes, inklusive der Änderung des wirksamen Flächennutzungsplanes.",
+          "Auf einem abgegrenzten Areal soll, auf derzeit landwirtschaftlich genutzten Grundstücken westlich des rechtskräftigen Bebauungsplanes für das Industriegebiet „Ansbacher Straße“, Baurecht für die Errichtung eines großflächigen eingeschossigen Vollsortimentmarktes und eines Fachmarktes bis zu 1.700 m² Verkaufsfläche sowie Gastronomie, einschließlich der jeweils zugehörigen Lager-, Technik- und Sozialflächen hergestellt werden. Im Außenbereich sind die Fahrgassen und Parkstände für den Kunden- und Lieferverkehr vorgesehen. Die Zufahrt und Erschließung soll über die Verbindungsstraße „Am Rödlein“ bewerkstelligt werden.",
+          "Der Bebauungsplan wäre im regulären Verfahren nach § 1 ff. BauGB aufzustellen. Da es sich um ein konkretes Vorhaben eines Investors handelt, müsste ein vorhabenbezogener Bebauungsplan nach § 12 BauGB mit Vorhaben- und Erschließungsplan aufgestellt werden und ein Durchführungsvertrag zur Regelung der Übernahme der anfallenden Kosten sowie der notwendigen Erschließungsmaßnahmen geschlossen werden.",
+          "Der wirksame Flächennutzungsplan stellt das Plangebiet nicht als Baufläche dar. Aus Gründen des Entwicklungsgebotes des Bebauungsplanes aus dem Flächennutzungsplan (§ 8 Abs. 2 BauGB) muss der städtische Flächennutzungsplan im Parallelverfahren geändert werden.",
+          "Der vorgesehene räumliche Geltungsbereich des Bebauungsplanes würde gemäß dem Planvorhaben, aktuell eine Fläche von ca. 1,53 ha haben und beinhaltet jeweils Teilflächen der folgenden Grundstücke der Gemarkung Rothenburg ob der Tauber:",
+          "Fl.Nr. 2443, 2428, 2454 und 2449.",
+          "Die Lage und der Umfang des Geltungsbereiches ist im Lageplan dargestellt.",
+          "Wertung der Stadtplanung:",
+          "Aus Sicht der Verwaltung ist die Aufstellung dieses Bebauungsplans städtebaulich nicht sinnvoll. Die Lage an der geplanten Zufahrt von der bestehenden Tangente aus wäre durchaus richtig, da von hier auch ein geplanter Baustoffhandel erschlossen werden soll. Die beantragte Nutzung der Fläche ist jedoch aus Sicht der Stadtentwicklung kein Gewinn für die Stadt Rothenburg. Außerdem würde die geplante Eingeschossigkeit des Vollsortimentmarktes zu einem unnötigen Flächenverbrauch führen. Die Erforderlichkeit des Bebauungsplans ist daher für die Stadt Rothenburg ob der Tauber seitens der Verwaltung nicht gegeben."
+        ],
+        "costs": [],
+        "decision": [
+          "Der Aufstellung des vorhabenbezogenen Bebauungsplanes „Vollsortimentmarkt Am Rödlein“ sowie der 21. Tektur des Flächennutzungsplans wird auf der Grundlage des vorstehenden Sachverhaltes nicht zugestimmt."
+        ]
+      }
+    },
+    {
+      "number": "7",
+      "title": "31. Änderung Regionalplan Region Westmittelfranken (8) - Änderungen im Kapitel 6 „Energieversorgung“ - Teilkapitel 6.2.2 „Windenergie“",
+      "reference": "VL-157/2024",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Die Stadt Rothenburg ob der Tauber wurde bei der 31. Änderung Regionalplan Region Westmittelfranken (8) Änderungen im Kapitel 6 „Energieversorgung“ - Teilkapitel 6.2.2 „Windenergie“ im Verfahren beteiligt.",
+          "Gegenstand der 31. Änderung des Regionalplans Region Westmittelfranken sind die Ausweisungen neuer Vorranggebiete für Windenergie. Das geplante Vorranggebiet WK 206 (Gemeinde Buch a.Wald/ Stadt Leutershausen) ist für die Stadt Rothenburg ob der Tauber nach bisherigem Kenntnisstand als problematisch anzusehen.",
+          "Zur Beurteilung der Erheblichkeit einer Raumwirksamkeit von Windkraftanlagen, insbesondere bei der Bewertung von Landschaftsbild aber auch des Denkmalschutzes wird in der Regel mit einem Radius von 10 km Entfernung gearbeitet. Allerdings ist bei besagtem Vorranggebiet WK 206 (Entfernung 14,60 km) nicht die Entfernung entscheidend, sondern die maßgebliche Blickachse von Westen. Von den Aussichtspunkten nordwestlich von Rothenburg (an der Reutsächser Steige) wurden in einer Visualisierung des Regionalen Planungsverbands als fiktive Darstellung drei Windkraftanlagen in diesem Vorranggebiet dargestellt. Visualisiert wurden die Auswirkungen dieser Referenzanlagen mit einer fiktiven Gesamthöhe von 250 m auf eine der letzten noch ursprünglich erhaltenen mittelalterlichen Stadtansichten im deutschsprachigen Raum.",
+          "Dieser Visualisierung ist zu entnehmen, dass spätere Windkraftanlagen im Vorranggebiet WK 206 von den beiden Aussichtspunkten der Reutsäscher Steige optisch wahrzunehmen sind.",
+          "Der Blick von Westen auf die Stadt hat sich seit Jahrhunderten nicht verändert und wird von der Stadt Rothenburg seit Jahrzehnten in seiner Ursprünglichkeit bewusst gesichert. Die Sichtbarkeit von Windkraftanlagen würde diese einzigartige Ansicht nachhaltig stören.",
+          "Nach Aussage des regionalen Planungsverbands ist die Visualisierung hierzu etwas trügerisch, da sich der Bereich der Simulation aufgrund der großen Distanz bereits außerhalb des Bereichs befindet, für den das Simulations-Tool eine maßstabsgetreue Wirkung bemisst.",
+          "Es wurde seitens der betroffenen Gemeinden eine professionelle Visualisierung zu den beiden Aussichtspunkten der Reutsächser Steige in Auftrag gegeben, welche derzeit angefertigt wird. Da die Beteiligungsfrist für die Stadt Rothenburg ob der Tauber am 05.07.2024 endet, ist auf Grundlage der bisher bekannten Erkenntnisse Stellung zu nehmen. Bei der Abwägung des Regionalen Planungsverbandes sind die Ergebnisse der professionellen Visualisierung zu berücksichtigen."
+        ],
+        "costs": [],
+        "decision": [
+          "Die Stadt Rothenburg ob der Tauber gibt folgende Stellungnahme zur 31. Änderung des Regionalplans Region Westmittelfranken (8) Änderungen im Kapitel 6 „Energieversorgung“ - Teilkapitel 6.2.2 „Windenergie“ ab:",
+          "Das geplante Vorranggebiet WK 206 (Gemeinde Buch a.Wald/ Stadt Leutershausen) ist für die Stadt Rothenburg ob der Tauber nach bisherigem Kenntnisstand als problematisch anzusehen.",
+          "Zur Beurteilung der Erheblichkeit einer Raumwirksamkeit von Windkraftanlagen, insbesondere bei der Bewertung von Landschaftsbild aber auch des Denkmalschutzes wird in der Regel mit einem Radius von 10 km Entfernung gearbeitet. Allerdings ist bei besagtem Vorranggebiet WK 206 (Entfernung 14,60 km) nicht die Entfernung entscheidend, sondern die maßgebliche Blickachse von Westen. Von den Aussichtspunkten nordwestlich von Rothenburg (an der Reutsächser Steige) wurden in einer Visualisierung des Regionalen Planungsverbands als fiktive Darstellung drei Windkraftanlagen in diesem Vorranggebiet dargestellt. Visualisiert wurden die Auswirkungen dieser Referenzanlagen mit einer fiktiven Gesamthöhe von 250 m auf eine der letzten noch ursprünglich erhaltenen mittelalterlichen Stadtansichten im deutschsprachigen Raum.",
+          "Dieser Visualisierung ist zu entnehmen, dass spätere Windkraftanlagen im Vorranggebiet WK 206 von den beiden Aussichtspunkten der Reutsäscher Steige optisch wahrzunehmen sind.",
+          "Der Blick von Westen auf die Stadt hat sich seit Jahrhunderten nicht verändert und wird von der Stadt Rothenburg seit Jahrzehnten in seiner Ursprünglichkeit bewusst gesichert. Die Sichtbarkeit von Windkraftanlagen würde diese einzigartige Ansicht nachhaltig stören.",
+          "Nach Aussage des regionalen Planungsverbands ist die Visualisierung hierzu etwas trügerisch, da sich der Bereich der Simulation aufgrund der großen Distanz bereits außerhalb des Bereichs befindet, für den das Simulations-Tool eine maßstabsgetreue Wirkung bemisst.",
+          "Es wurde seitens der betroffenen Gemeinden eine professionelle Visualisierung zu den beiden Aussichtspunkten der Reutsächser Steige in Auftrag gegeben, welches derzeit angefertigt wird. Da die Beteiligungsfrist für die Stadt Rothenburg ob der Tauber am 05.07.2024 endet, ist auf Grundlage der bisher bekannten Erkenntnisse Stellung zu nehmen. Bei der Abwägung des Regionalen Planungsverbandes sind die Ergebnisse der professionellen Visualisierung zu berücksichtigen.",
+          "Fazit:",
+          "Soweit durch die professionelle Visualisierung nicht dargelegt werden kann, dass sich durch das Vorranggebiet WK 206 keine optische Auswirkungen auf die Stadt Rothenburg ob der Tauber ergeben, kann dem Vorranggebiet WK 206 (Gemeinde Buch a.Wald/ Stadt Leutershausen) seitens der Stadt Rothenburg ob der Tauber nicht zugestimmt werden. Es wird darum gebeten, dass der regionale Planungsverband sowie die beteiligten Gemeinden die seit Jahrhunderten bestehende westliche Stadtansicht durch geeignete Maßnahmen in Ihrer Ursprünglichkeit bewahren und schützen."
+        ]
+      }
+    },
+    {
+      "number": "8",
+      "title": "Stellungnahme zur Bauleitplanung der Gemeinde Neusitz; 10. Änderung des Flächennutzungsplans sowie der 2. Änderung des Bebauungsplans Nr. 7 \"Schlossberg\"",
+      "reference": "VL-150/2024",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Im Zuge der frühzeitigen Beteiligung der Nachbargemeinden gemäß §§ 2 Abs. 2 BauGB, 4 Abs. 1 BauGB wurde die Stadt Rothenburg ob der Tauber von der Gemeinde Neusitz im Bauleitplanverfahren der 10. Änderung des Flächennutzungsplans sowie der 2. Änderung des Bebauungsplans Nr. 7 „Schlossberg“ beteiligt.",
+          "Geplant ist überwiegend die Festsetzung eines Allgemeinen Wohngebiets (WA) mit Doppel- und Reihenhäusern sowie Einfamilienhäusern. Im Norden ist ein Mischgebiet (MI) angedacht.",
+          "Die Belange der Stadt sind bei dieser Planung insofern betroffen, dass die Gemeinde Neusitz an die Abwasserentsorgung der Stadt Rothenburg ob der Tauber mit angeschlossen ist. Nach Einschätzungen der Kläranlage Rothenburg ob der Tauber sowie dem Tiefbauamt ist zu beachten, dass das entstehende Baugebiet zwingend im Trennsystem erschlossen werden muss. Eine dauerhafte Erhöhung des maximal zulässigen Drosselabflusses von 13 l/s aus dem Gemeindegebiet Neusitz ist nicht möglich. Die kurzzeitigen Spitzen, die bei den Reinigungsvorgängen der Mischwasserbehandlungsanlagen auftreten, sind tolerierbar. Ansonsten sind die Inhalte der am 01.01.2020 rechtsverbindlich in Kraft getretenen Zweckvereinbarung zwischen der Stadt Rothenburg ob der Tauber und der Gemeinde Neusitz anzuwenden."
+        ],
+        "costs": [],
+        "decision": [
+          "Die Stadt Rothenburg ob der Tauber gibt folgende Stellungnahme zur 10. Änderung des Flächennutzungsplans sowie der 2. Änderung des Bebauungsplans Nr. 7 „Schlossberg“ ab:",
+          "Das Baugebiet muss zwingend im Trennsystem erschlossen werden. Eine dauerhafte Erhöhung des maximal zulässigen Drosselabflusses von 13l/s aus dem Gemeindegebiet Neusitz ist nicht möglich. Die kurzzeitigen Spitzen, die bei den Reinigungsvorgängen der Mischwasserbehandlungsanlagen auftreten, sind tolerierbar. Ansonsten gelten die Inhalte der am 01.01.2020 rechtsverbindlich in Kraft getretenen Zweckvereinbarung zwischen der Stadt Rothenburg ob der Tauber und der Gemeinde Neusitz.",
+          "Im Hinblick auf das Abstimmungsgebot von Bebauungsplänen auf die Nachbargemeinden bittet die Stadt Rothenburg ob der Tauber um die Vorlage des Wohnbaulandbedarfsnachweises der Gemeinde Neusitz."
+        ]
+      }
+    },
+    {
+      "number": "9",
+      "title": "Staatsstraße 2250; St 2419 (Rothenburg ob der Tauber) – Colmberg Vereinbarung über den gemeinschaftlichen Ausbau der OD Rothenburg im Zuge der St 2250 von Abschnitt 90, Station 0,150 bis Station 0,720",
+      "reference": "VL-119/2024",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Tiefbau Technik",
+        "background": [
+          "Das Staatliche Bauamt erneuert die Asphaltdecke der St 2250 vom Krankenhaus bis Ansbacher Straße 69. Im Zuge dieser Arbeiten werden die zwei Bushaltestellen (auf Höhe Krankenhaus) barrierefrei umgebaut. Die Durchführung der Maßnahme erfolgt durch das Staatl. Bauamt. Die Kostenteilung ist in der Vereinbarung geregelt."
+        ],
+        "costs": [
+          "Für den Kostenanteil der Stadt stehen Mittel in Höhe von 68.000,00 € bei der HHSt. 1.6319.9510 – Sanierung Krankenhaus bis Oberer Kaiserweg – zur Verfügung."
+        ],
+        "decision": [
+          "Der beiliegenden Vereinbarung in der Fassung vom 17.04.2024 zwischen dem Freistaat Bayern, vertreten durch das Staatliche Bauamt Ansbach, und der Stadt Rothenburg ob der Tauber über den gemeinschaftlichen Ausbau der Ortsdurchfahrt Rothenburg o. d T. im Zuge der St 2250 von Abschnitt 90, Station 0,150 bis Station 0,720, wird zugestimmt."
+        ]
+      }
+    },
+    {
+      "number": "10",
+      "title": "Vorstellung aktueller Stand des integrierten Klimaschutzkonzepts",
+      "reference": "BV-5/2024",
+      "proposal": {
+        "kind": "Beratungsvorlage",
+        "department": "Klimaschutzmanagement Stadt Rothenburg",
+        "background": [
+          "Es wurden insgesamt 53 Vorschläge von der Verwaltung, dem Klimaschutzmanager, dem Stadtrat und den Bürgern eingebracht. Diese wurden hinsichtlich ihres Nutzens und des mit der Umsetzung verbundenen Aufwands bewertet. Zusätzlich wurden sie von der Verwaltung auf ihre Durchführbarkeit geprüft, wobei sich einige als schwer umsetzbar herausgestellt haben. In dieser Beratungsvorlage sollen die Ergebnisse dieser Maßnahmenbetrachtung vorgestellt werden.",
+          "Es sollen außerdem offene Fragen geklärt und Änderungswünsche diskutiert werden. Die Ergebnisse daraus werden im Anschluss eingearbeitet. Das final ausgearbeitete integrierte Klimaschutzkonzept wird in der nächsten Stadtratssitzung zur Beschlussfassung vorgelegt."
+        ],
+        "costs": [],
+        "decision": []
+      }
+    },
+    {
+      "number": "11",
+      "title": "Ausnahmegenehmigung für Besitzer der Rothenburg-Pluskarte ohne Smartphone",
+      "reference": "VL-125/2024",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Straßenverkehrsamt / Verkehrsüberwachung",
+        "background": [
+          "Seit 01.05.2024 ist das neue Parkraumkonzept umgesetzt. Die Freiparkzeit in Verbindung mit der Rothenburg-Pluskarte kann nur noch digital zusammen mit der Parkster-App genutzt werden. Dies wurde in der Stadtratssitzung am 27.04.2023 einstimmig beschlossen (VL-80/2023).",
+          "Für Inhaber der Rothenburg-Pluskarte ohne Smartphone ist es nicht mehr möglich, die Freiparkzeit zu nutzen. Die Freiparkzeit beträgt innerhalb der Altstadt eine Stunde und zwei Stunden außerhalb der Altstadt.",
+          "Um den Inhabern der Rothenburg-Pluskarte ohne Smartphone wieder die Möglichkeit zu geben, die Freiparkzeit nutzen zu können, soll unter bestimmten Voraussetzungen eine Ausnahmegenehmigung über das Straßenverkehrsamt ausgestellt werden. Für die Ausstellung dieser Ausnahmegenehmigung muss der Rothenburg-Pluskarteninhaber vorab eine Erklärung abgeben, dass er nicht im Besitz eines Smartphones ist und die Freiparkzeit nur einmal am Tag nutzt. Die Ausnahmegenehmigung muss zusammen mit einer Parkscheibe in das Fahrzeug gelegt werden. Sollte durch den Außendienst ein Missbrauch festgestellt werden, behält sich das Straßenverkehrsamt vor, die Ausnahmegenehmigung sofort einzuziehen. Diese Regelung soll zur Probe auf 2 Jahre gelten."
+        ],
+        "costs": [
+          "Eine allgemeine Ausnahmegenehmigung kostet für ein Jahr eine Gebühr in Höhe von 70,00 €, für zwei Jahre 100,00 €. Da diese Gebühren in diesem speziellen Fall nicht verlangt werden sollten, sollten die Gebühren durch den Stadtrat erlassen werden."
+        ],
+        "decision": [
+          "Die Ausnahmegenehmigung für Rothenburg-Pluskarteninhaber ohne Smartphone wird auf maximal 2 Jahre ausgestellt. Eine Erklärung wird durch das Straßenverkehrsamt von den Antragstellern eingeholt. Die Gebühren der Ausnahmegenehmigungen werden durch den Stadtrat erlassen. Diese Regelung gilt auf Probe bis zum 31.05.2026."
+        ]
+      }
+    },
+    {
+      "number": "12",
+      "title": "Reiterlesmarkt; Vergaberichtlinien und Zulassungskriterien; Zulassungen für 2024 und die weiteren Jahre",
+      "reference": "VL-118/2024",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Gewerbeamt",
+        "background": [
+          "1. Bewerbungsstichtag für den Rothenburger Reiterlesmarkt 2024 war der 01.04.2024.",
+          "Auch im Jahr 2024 gingen wieder deutlich weniger Bewerbungen von Händlern ein als in den Jahren vor Corona. Daraus ergeben sich für 2024 bei den Händlern inklusive Süßwaren und Karussell 39 Zulassungen (im Jahr 2022: 40 und im Jahr 2023: 37 Zulassungen). Im Bereich Ausschank/Imbiss ist die Bewerberzahl stabil.",
+          "Die Gesamtanzahl der Stände ist maßgebend für die Vergabe der Imbiss- und Ausschankstände. Die Stände im Bereich Imbiss und Ausschank dürfen lt. den Vergaberichtlinien und Zulassungskriterien zum Rothenburger Reiterlesmarkt maximal 25 % der gesamten Marktstände bilden.",
+          "Beim Reiterlesmarkt 2024 wären dies 15 Imbiss- und Ausschankstände. Im Jahr 2023 und in den Vorjahren konnten jeweils 17 Imbiss- und Ausschankstände zugelassen werden.",
+          "Um einer Schwächung unseres Reiterlesmarktes entgegenzuwirken, wird von Seiten der Verwaltung vorgeschlagen die Regelung der Vergaberichtlinien und Zulassungskriterien zum Rothenburger Reiterlesmarkt 2024 (Weihnachtsmarkt) in Bezug auf den prozentualen Anteil der Imbiss- und Ausschankstände zu den gesamten Marktständen für 2024 ein weiteres Mal auszusetzen und die Anzahl der Stände für Imbiss und Ausschank wie 2022 und 2023 beizubehalten.",
+          "2. Es ist nicht zu erwarten, dass sich die Zahl der Bewerbungen im Bereich Händler in den nächsten Jahren wieder steigert, um so die Quote von 25 % einhalten zu können. Aus diesem Grund wird vorgeschlagen, die Quote der Anzahl der Stände für Imbiss und Ausschank dauerhaft auf 30 % der gesamten Marktstände zu erhöhen."
+        ],
+        "costs": [
+          "Mehreinnahmen durch Gebühren für 2 Imbiss- und Ausschankstände ca. 8.000,00 €"
+        ],
+        "decision": [
+          "1. Die Anzahl der Stände im Bereich Imbiss und Ausschank darf die maximale Quote von 25 % der tatsächlichen Marktstände überschreiten, daher wird die entsprechende Regelung der Vergaberichtlinien und Zulassungskriterien zum Rothenburger Reiterlesmarkt in diesem Punkt für das Jahr 2024 aufgehoben. Es dürfen wie in den Vorjahren 17 Imbiss- und Ausschankstände zugelassen werden.",
+          "2. Die maximale Quote von 25 % für die Anzahl der Stände im Bereich Imbiss und Ausschank in den Vergaberichtlinien und Zulassungskriterien zum Rothenburger Reiterlesmarkt wird dauerhaft auf 30 % angehoben. Die Änderungen der Punkte 3.3.1.1 und 3.3.1.2 der Vergaberichtlinien und Zulassungskriterien zum Rothenburger Reiterlesmarkt werden wie in der Anlage dargestellt beschlossen."
+        ]
+      }
+    },
+    {
+      "number": "13",
+      "title": "Fortführung der offenen Ganztagsbetreuung im Schuljahr 2024/25",
+      "reference": "VL-142/2024",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Schul- und Sportverwaltung",
+        "background": [
+          "Seit Beginn des Schuljahres 2016/17 gibt es in der Grundschule das Angebot der offenen Ganztagsbetreuung. Diese wird seitdem sehr gut angenommen. Im Schuljahr 2023/24 konnten insgesamt 11 Gruppen (davon 6 Kurzgruppen) gebildet werden. Hierfür steht im lfd. Schuljahr ein Gesamtbudget i. H. v. 268.049,00 € durch den Freistaat Bayern zur Verfügung. Hierin ist der gesetzlich vorgeschriebene Mitfinanzierungsanteil des Sachaufwandsträgers i. H. v. insgesamt 70.133,00 € enthalten.",
+          "Lt. Information des bayerischen Städtetags erhöht sich zum Schuljahr 2024/25 die Förderung bei den schulischen Ganztagsangeboten um voraussichtlich 18 %. Dies bedeutet eine Erhöhung des Budgets von 268.049,00 € auf voraussichtlich 316.298,00 € und eine Erhöhung der kommunalen Mitfinanzierung von 70.133,00 € auf voraussichtlich 82.757,00 €.",
+          "Die Durchführung der offenen Ganztagsbetreuung erfolgt mit der Jugendhilfe Creglingen e. V. als freiem gemeinnützigem Träger. Dies soll auch im neuen Schuljahr 2024/25 so fortgesetzt werden."
+        ],
+        "costs": [
+          "Davon ausgehend, dass sich aufgrund der Anmeldungen wieder die gleiche Anzahl an Gruppen ergibt, beträgt die gesetzl. festgelegte Mitfinanzierung der Stadt als Sachaufwandsträger im Schuljahr 2024/25 voraussichtlich 82.757,00 €. Sollte sich eine andere Gruppenkonstellation (zusätzliche oder weniger Gruppen) ergeben, erhöht bzw. verringert sich dieser Betrag entsprechend."
+        ],
+        "decision": [
+          "Die Stadt Rothenburg o.d.T. als Sachaufwandsträger der Grundschule stimmt der Fortsetzung der offenen Ganztagsbetreuung im Schuljahr 2024/25 zu und trägt die gesetzlich festgelegte Mitfinanzierung."
+        ]
+      }
+    },
+    {
+      "number": "14",
+      "title": "Unterstützung der Entwicklungsagentur Faire Metropolregion Nürnberg",
+      "reference": "VL-135/2024",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Klimaschutzmanagement Stadt Rothenburg",
+        "background": [
+          "Die Entwicklungsagentur Faire Metropolregion Nürnberg unterstützt seit 2018 Kommunen dabei, den fairen Handel im Beschaffungswesen weiter zu verankern und auszubauen. Der Fokus liegt dabei auf dem Aufarbeiten und Bereitstellen von Erfahrungswerten und guten Beispielen, dem Angebot von Fortbildungs- und Vernetzungsveranstaltungen sowie der Beratung.",
+          "Nach einer 6-jährigen Förderung durch Bundesmittel ist die Energieagentur dazu angehalten, eine selbsttätige Verstetigung als Anlauf- und Beratungsstelle anzustreben. Sie sind deshalb ab Januar 2024 auf die Unterstützung durch Beiträge der Kommunen angewiesen."
+        ],
+        "costs": [
+          "Der jährliche Beitrag ist abhängig von der Einwohnerzahl der Kommune. Für Rothenburg ob der Tauber beträgt er aktuell 200 €."
+        ],
+        "decision": [
+          "Der Stadtrat beschließt, die Entwicklungsagentur Faire Metropolregion Nürnberg mit einem jährlichen Beitrag von 200 € zu unterstützen."
+        ]
+      }
+    },
+    {
+      "number": "15",
+      "title": "Jahresrechnung 2023 der Allgemeinen Wohlfahrtsstiftung",
+      "reference": "VL-121/2024",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "1. Jahresabschluss 2023:",
+          "Die Jahresrechnung 2022 der Allg. Wohlfahrtsstiftung schließt wie folgt ab (Anlage 1):",
+          "Haushaltsplan 2023 in € Rechnungsergebnis 2023 in € Verwaltungshaushalt E/A 760 1.177,22 Vermögenshaushalt E/A 50 330,65 Gesamthaushalt 810 1.507,87",
+          "An Zinseinnahmen wurden 1.177,22 € erzielt (Ansatz 760 €). Ausschüttungen waren in Höhe von 100 € eingeplant. Tatsächlich wurden 446,74 € an hilfsbedürftige Personen in 2023 ausgeschüttet. Für die Verwaltung (einschl. Kosten der überörtlichen Prüfung) der Stiftung fielen Kosten i.H.v. 399,83 € an. Von den nicht benötigten Mitteln wurden 330,65 € den Rücklagen zugeführt.",
+          "Das Gesamtvermögen (Kapitalvermögen) der Allg. Wohlfahrtsstiftung beträgt zum 31.12.2023 EUR 57.279,85 (siehe Anlage 3).",
+          "2. Nachweis der Mittelverwendung:",
+          "Aus dem Gebot, das Grundstockvermögen in seinem (realen) Wert zu erhalten, ergibt sich bei Kapitalvermögen die Forderung, die allgemeine Inflation auszugleichen. Unter Beachtung der steuerrechtlichen Vorgaben ist dies nur im Rahmen der Bildung einer sog. freien Rücklage möglich. Dieser darf jährlich höchstens ein Drittel des Überschusses zugeführt werden (§ 62 Abs. 1 Nr. 3 AO). Der Kommunale Prüfungsverband empfiehlt, diese Vorgabe -soweit möglichin voller Höhe auszuschöpfen. Dies dient als Nachweis zum Erhalt des Grundstockvermögens.",
+          "Im Rechnungsjahr 2023 wurde diese Vorgabe erreicht (siehe Anlage 2)."
+        ],
+        "costs": [
+          "Siehe Anlagen."
+        ],
+        "decision": [
+          "1. Die Vermögensübersicht der Allgemeinen Wohlfahrtsstiftung zum Stand 31.12.2023 wird zur Kenntnis genommen.",
+          "2. Der in der Vermögensübersicht der Allgemeinen Wohlfahrtsstiftung zum Stand 31.12.2023 aufgeführten Rücklagenbildung wird zugestimmt.",
+          "3. Das Ergebnis der Jahresrechnung 2023 der Allgemeinen Wohlfahrtsstiftung wird zur Kenntnis genommen. Die Jahresrechnung 2023 wird dem Rechnungsprüfungsamt der Stadt zur örtlichen Prüfung zugeleitet (Art. 103 Abs. 1 GO)."
+        ]
+      }
+    },
+    {
+      "number": "16",
+      "title": "Jahresrechnung 2023 der Allgemeinen Unterrichtsstiftung",
+      "reference": "VL-122/2024",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "1. Jahresabschluss 2023:",
+          "Die Jahresrechnung 2023 der Allg. Unterrichtsstiftung schließt wie folgt ab (Anlage 1):",
+          "Haushaltsplan 2023 in € Rechnungsergebnis 2023 in € Verwaltungshaushalt E/A 620 834,76 Vermögenshaushalt E/A 20 6,57 Gesamthaushalt 640 841,33",
+          "Die Zinseinnahmen 2023 betrugen 828,19 € (Ansatz 620 €). Ausschüttungen waren in Höhe von 40 € eingeplant. Ausschüttungen wurden keine vorgenommen mangels entsprechender Anträge. Für die Verwaltung der Stiftung (einschl. Kosten für die überörtliche Prüfung der Stiftung) fielen Kosten i.H.v. 834,76 € an. Zur Deckung der Mehrausgaben wurden aus den Stiftungsrücklagen 6,57 € entnommen.",
+          "Das Gesamtvermögen (Kapitalvermögen) der Allg. Unterrichtstiftung beträgt zum 31.12.2023 40.882,07 EUR (siehe Anlage 3).",
+          "2. Nachweis der Mittelverwendung:",
+          "Aus dem Gebot, das Grundstockvermögen in seinem (realen) Wert zu erhalten, ergibt sich bei Kapitalvermögen die Forderung, die allgemeine Inflation auszugleichen. Unter Beachtung der steuerrechtlichen Vorgaben ist dies nur im Rahmen der Bildung einer sog. freien Rücklage möglich. Dieser darf jährlich höchstens ein Drittel des Überschusses zugeführt werden (§ 62 Abs. 1 Nr. 3 AO). Der Kommunale Prüfungsverband empfiehlt, diese Vorgabe -soweit möglichin voller Höhe auszuschöpfen. Dies dient als Nachweis zum Erhalt des Grundstockvermögens.",
+          "Im Rechnungsjahr 2023 wird diese Vorgabe nicht erreicht (siehe Anlage 2)."
+        ],
+        "costs": [
+          "Siehe Anlagen."
+        ],
+        "decision": [
+          "1. Die Vermögensübersicht der Allgemeinen Unterrichtsstiftung zum Stand 31.12.2023 wird zur Kenntnis genommen.",
+          "2. Der in der Vermögensübersicht der Allgemeinen Unterrichtsstiftung zum Stand 31.12.2023 aufgeführten Rücklagenbildung wird zugestimmt.",
+          "3. Das Ergebnis der Jahresrechnung 2023 der Allgemeinen Unterrichtstiftung wird zur Kenntnis genommen. Die Jahresrechnung 2023 wird dem Rechnungsprüfungsamt der Stadt zur örtlichen Prüfung zugeleitet (Art. 103 Abs. 1 GO)."
+        ]
+      }
+    },
+    {
+      "number": "17",
+      "title": "Jahresrechnung 2023 der Dorndorff- und von Winterbachstiftung",
+      "reference": "VL-123/2024",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "1. Jahresabschluss 2023:",
+          "Die Jahresrechnung 2023 der Dorndorff- und von Winterbachstiftung schließt wie folgt ab (Anlage 1):",
+          "Haushaltsplan 2023 in € Rechnungsergebnis 2023 in € Verwaltungshaushalt E/A 5.600 19.430,70 Vermögenshaushalt E/A 1.200 21.339,36 Gesamthaushalt 6.800 40.770,06",
+          "Die Zinseinnahmen betrugen 2023 EUR 5.522,48 (Ansatz 3.000 €). An Pachteinnahmen gingen 5.246 € (Ansatz 2.600 €) ein.",
+          "Die Haus- und Grundstückslasten sowie sonstige Betriebs- u. Verwaltungskosten (einschl. Kosten für die überörtliche Prüfung der Stiftung) beliefen sich auf 1.975,06 €.",
+          "An Ausschüttungen waren 2.330 € eingeplant. Ausschüttungen an Rothenburger Schüler zu ausbildungs- und erziehungsfördernden Maßnahmen wurden i.H.v. 14.522,50 € vorgenommen. Hierfür wurden 8.656,22 € aus der Verwendungsrücklage entnommen.",
+          "Der Überschuss des Verwaltungshaushaltes betrug zum Jahresende 2.933,14 € (Ansatz 1.200 €) und wurde über den Vermögenshaushalt den Rücklagen zugeführt.",
+          "Das Kapitalvermögen der Allg. Unterrichtstiftung beträgt zum 31.12.2023 EUR 415.310,72 (Anlage 2). Der Grundstücksbestand ist aus der Anlage 4 ersichtlich.",
+          "2. Nachweis der Mittelverwendung:",
+          "Aus dem Gebot, das Grundstockvermögen in seinem (realen) Wert zu erhalten, ergibt sich bei Kapitalvermögen die Forderung, die allgemeine Inflation auszugleichen. Unter Beachtung der steuerrechtlichen Vorgaben ist dies nur im Rahmen der Bildung einer sog. freien Rücklage möglich. Dieser darf jährlich höchstens ein Drittel des Überschusses zugeführt werden (§ 62 Abs. 1 Nr. 3 AO). Der BKPV empfiehlt, diese Vorgabe -soweit möglich- in voller Höhe auszuschöpfen. Dies dient als Nachweis zum Erhalt des Grundstockvermögens.",
+          "Im Rechnungsjahr 2023 wird diese Vorgabe erreicht (siehe Anlage 3). Die Zuführung in die freie Rücklage beträgt 2.933,14 €. Aus der Verwendungsrücklage wurden 8.656,22 € für Ausschüttungen entnommen. In der Verwendungsrücklage sind zum Stand 31.12.23 noch 16.468,55 € für Ausschüttungen vorhanden."
+        ],
+        "costs": [
+          "Siehe Anlagen."
+        ],
+        "decision": [
+          "1. Die Rücklagenübersicht und die Übersicht Grundstücksbestand der Dorndorff- und von Winterbachstiftung zum Stand 31.12.2023 wird zur Kenntnis genommen.",
+          "2. Der in der Rücklagenübersicht der Dorndorff- und von Winterbachstiftung zum Stand 31.12.2023 aufgeführten Rücklagenbildung wird zugestimmt.",
+          "3. Das Ergebnis der Jahresrechnung 2023 der Dorndorff- und von Winterbachstiftung wird zur Kenntnis genommen. Die Jahresrechnung 2023 wird dem Rechnungsprüfungsamt der Stadt zur örtlichen Prüfung zugeleitet (Art. 103 Abs. 1 GO)"
+        ]
+      }
+    },
+    {
+      "number": "18",
+      "title": "Jahresrechnung 2023 der Hospitalstiftung z.Hl. Geist",
+      "reference": "VL-124/2024",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Siehe Anlagen."
+        ],
+        "costs": [
+          "Siehe Anlagen."
+        ],
+        "decision": [
+          "Das Ergebnis der Jahresrechnung 2023 der Hospitalstiftung z.Hl. Geist Rothenburg o.d.T. wird zur Kenntnis genommen. Die Jahresrechnung 2023 wird dem Rechnungsprüfungsausschuss der Stadt zur örtlichen Prüfung zugeleitet (Art. 103 Abs. 1 GO)."
+        ]
+      }
+    },
+    {
+      "number": "19",
+      "title": "Bau-, Umwelt-, Liegenschafts- und Stadtentwicklungsausschuss – Abberufung von Herrn Klaus-Jürgen Edelhäuser als Baubeirat und Werbebeirat und Neubestellung von Herrn Lothar Schmidt",
+      "reference": "VL-158/2024",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "OB/RD Vorzimmer OB und RD",
+        "background": [
+          "Der Stadtrat hat in der Sitzung am 29.10.2020 die Schaffung von Beiräten für den Bauausschuss für die Stadtratsperiode 2020-2026 beschlossen.",
+          "Mit Beschluss VL-272/2020 1. Ergänzung vom 26.11.2020 wurde Herr Klaus-Jürgen Edelhäuser auf Vorschlag des Vereins Alt-Rothenburg e.V. zum Baubeirat und Werbebeirat im Bauausschuss bestellt.",
+          "Herr Edelhäuser hat mitgeteilt, dass er seiner Tätigkeit als Bau- und Werbebeirat aus zeitlichen Gründen nicht mehr nachkommen kann. Der Verein Alt-Rothenburg e.V. hat nun darum gebeten, Herrn Edelhäuser von seinem Amt zu entbinden. Seitens des Vereins wurde Herr Lothar Schmidt als Nachrücker benannt.",
+          "Stellvertreter soll wie bisher bereits Herr Andreas Konopatzki bleiben."
+        ],
+        "costs": [],
+        "decision": [
+          "1. Herr Klaus-Jürgen Edelhäuser wird von seinem Amt als Baubeirat und Werbebeirat im Bau-, Umwelt-, Liegenschafts- und Stadtentwicklungsausschuss abberufen.",
+          "2. Herr Lothar Schmidt wird in den Baubeirat und in den Werbebeirat des Bau-, Umwelt-, Liegenschafts- und Stadtentwicklungsausschusses berufen."
+        ]
+      }
+    },
+    {
+      "number": "20",
+      "title": "Vergaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "20.1",
+      "title": "Fertigstellung Heckenacker Nord – Teil 2, Rothenburg ob der Tauber – Straßenbauarbeiten",
+      "reference": "VL-153/2024",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Zentrale Vergabestelle",
+        "background": [
+          "Die Stadt Rothenburg ob der Tauber beabsichtigt die Erschließungsstraßen im Neubaugebiet Heckenacker Nord fertigzustellen. Die Ausschreibung „Teil 2“ umfasst Arbeiten zur Ausbesserung der Asphalttragschicht mit der späteren Herstellung der Asphaltdeckschicht. Mit der Bauausführung soll nach Angaben des Stadtbauamtes frühestens ab der KW 27/2027 begonnen werden und die Arbeiten sind spätestens bis zum 11. Oktober 2024 fertig zu stellen.",
+          "1. Verfahren:",
+          "Der öffentliche Bauauftrag wurde auf Grundlage der Vergabe- und Vertragsordnung für Bauleistungen (VOB/A) in Verbindung mit der Bekanntmachung des Bayerischen Staatsministeriums des Innern und für Integration über die Vergabe von Aufträgen im kommunalen Bereich vom 31.07.2018, die zuletzt durch Bekanntmachung vom 09.09.2023 geändert worden ist, beschränkt ausgeschrieben.",
+          "2. Anzahl der Bieter:",
+          "Es wurden insgesamt sieben geeignete Unternehmen zur Angebotsabgabe aufgefordert. Bis zum Ablauf der Angebotsfrist reichten drei Bieter form- und fristgerecht ein Angebot ein. Eine entsprechende Übersicht ist der Vorlage angehängt.",
+          "3. Beteiligte:",
+          "Die Prüfung und Wertung der eingereichten Angebote erfolgte durch das Stadtbauamt in Zusammenarbeit mit der Zentralen Vergabestelle.",
+          "4. Vergabevorschlag der Zentralen Vergabestelle:",
+          "Die eingereichten Angebote wurden auf Einhaltung der gestellten Anforderungen, insbesondere in rechnerischer, technischer und wirtschaftlicher Hinsicht geprüft. Alle drei eingegangenen Angebote erfüllen die Voraussetzungen und kommen für die Auftragserteilung in Betracht. Einziges Zuschlagskriterium ist der Preis.",
+          "Die Zentrale Vergabestelle schlägt vor, der bestbietenden Fa. Ernst Hähnlein Bau-GmbH, Daimlerstr. 3, 91555 Feuchtwangen den Auftrag auf Grundlage des Angebots vom 06.06.2024 zu erteilen. Die Angebotssumme beträgt brutto 287.775,28 €. Das Unternehmen ist präqualifiziert und hat die Eignung zur Auftragsausausführung nachgewiesen. Es ist eine einwandfreie Bauausführung zu erwarten."
+        ],
+        "costs": [
+          "Bei der HhSt. 1.6313.9510 stehen ausreichend Mittel zur Verfügung. Kostenberechnung: brutto 334.274,21 €; Auftragssumme: brutto 287.775,28 €; Minderkosten: brutto 47.498,93 €. Die Preise wurden geprüft. Er wurden keine Auffälligkeiten festgestellt. Das Angebot ist als marktgerecht und angemessen anzusehen."
+        ],
+        "decision": [
+          "Der Auftrag für die Straßenbauarbeiten zur Fertigstellung Heckenacker Nord – Teil 2, Rothenburg ob der Tauber wird der Fa. Ernst Hähnlein Bau-GmbH, Daimlerstr. 3, 91555 Feuchtwangen erteilt. Auftragsgrundlage ist das Angebot vom 06.06.2024. Die Auftragssumme beträgt brutto 287.775,28 €."
+        ]
+      }
+    },
+    {
+      "number": "21",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "22",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

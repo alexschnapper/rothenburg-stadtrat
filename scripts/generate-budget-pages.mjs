@@ -53,6 +53,12 @@ const COUNCIL_NOTES = {
       dieser Seite enthalten den Nachtrag.`,
   2021: `Der Stadtrat hat den Haushalt am
       ${agendaLink("2021-03-25", "3", "25.03.2021")} beschlossen.`,
+  2022: `Der Stadtrat hat den Haushalt am
+      ${agendaLink("2022-04-07", "1", "07.04.2022")} beschlossen.`,
+  2023: `Der Stadtrat hat den Haushalt am
+      ${agendaLink("2023-03-30", "3", "30.03.2023")} beschlossen.`,
+  2024: `Der Stadtrat hat den Haushalt am
+      ${agendaLink("2024-03-21", "3", "21.03.2024")} beschlossen.`,
   2025: `Der Stadtrat hat den Haushalt am
       ${agendaLink("2025-02-27", "2", "27.02.2025")} beschlossen und nach
       Einwänden der Rechtsaufsicht überarbeitet am

@@ -5,20 +5,55 @@
       "6359": "Straße: Hindenburgstr. - Gehweg Rothenburg - Detwang",
       "6810": "Bau, Betrieb und Unterhaltung von öffentlichen Parkplätzen"
     },
+    "2022": {
+      "3210": "RothenburgMuseum",
+      "4641": "Kinderbetreuung: Kita AWO Herterichweg",
+      "4646": "Kinderbetreuung: Container Gewerbegebiet Nord",
+      "6300": "Straßen: übergreifend",
+      "6304": "Straße: Brücke Nördlinger Straße",
+      "6313": "Straße: Heckenacker Nord II.Ba",
+      "7039": "Abwasser: Gewerbegebiet Nord",
+      "7201": "Abfallbeseitigung",
+      "7624": "Herrngasse 17",
+      "7711": "Bauhof"
+    },
+    "2023": {
+      "3650": "Denkmalschutz und Denkmalpflege",
+      "6302": "Straße: Barrierefreiheit innerhalb Altstadt",
+      "6317": "Straße: Schnepfendorf/Leuzenbronn",
+      "7000": "Abwasser: übergreifend",
+      "7280": "Wertstoffhof",
+      "7919": "Sonstige Förderung der Wirtschaft"
+    },
+    "2024": {
+      "2130": "Mittelschule",
+      "3650": "Denkmalschutz und Denkmalpflege",
+      "4642": "Kinderbetreuung: Kinderhort",
+      "6313": "Straße: Heckenacker Nord II.Ba",
+      "6319": "Straße: Krankenhaus/Oberer Kaiserweg",
+      "6360": "Straße: Erbsengäßchen",
+      "6709": "Straßenbeleuchtung",
+      "7000": "Abwasser: übergreifend",
+      "7055": "Abwasser: Erbsengäßchen"
+    },
     "2025": {
       "1300": "Brandschutz",
       "2110": "Grundschule",
       "3650": "Denkmalschutz und Denkmalpflege",
       "6151": "Städtebauliche Sanierungs- und Entwicklungsmaßnahme",
       "6304": "Straße: Brücke Nördlinger Straße",
+      "6321": "Straße: Feuerkessel",
       "6324": "Straße: Topplerweg",
       "6340": "Straße: Wohnbaugebiet Am Himmelweiher",
       "6352": "Straße: Georgengasse/Markt/Kirchplatz",
       "6709": "Straßenbeleuchtung",
       "6800": "Parkeinrichtungen",
+      "6900": "Wasserläufe: Gewässerentwicklungskonzept",
       "7004": "Abwasser: Erweiterung Toppler-Grundschule",
       "7007": "Abwasser: Kanal Spitalgasse",
+      "7009": "Abwasser: Feuerkessel",
       "7040": "Abwasser: Am Himmelweiher",
+      "7621": "Reichsstadthalle",
       "8801": "Städtische Gebäude"
     },
     "2026": {
@@ -61,6 +96,228 @@
       "2": {
         "2021": [
           "6351"
+        ]
+      }
+    },
+    "2022-02-24": {
+      "5.1": {
+        "2022": [
+          "7039"
+        ]
+      },
+      "5.2": {
+        "2022": [
+          "4646"
+        ]
+      }
+    },
+    "2022-03-31": {
+      "4": {
+        "2022": [
+          "3210",
+          "6304",
+          "7711"
+        ]
+      },
+      "9.1": {
+        "2022": [
+          "7201"
+        ]
+      }
+    },
+    "2022-04-28": {
+      "13.2": {
+        "2022": [
+          "6300"
+        ]
+      }
+    },
+    "2022-06-30": {
+      "7": {
+        "2022": [
+          "4646"
+        ]
+      },
+      "8": {
+        "2022": [
+          "4646"
+        ]
+      },
+      "9.1": {
+        "2022": [
+          "4646"
+        ]
+      }
+    },
+    "2022-08-25-ferien": {
+      "1.1": {
+        "2022": [
+          "6313"
+        ]
+      }
+    },
+    "2022-10-27": {
+      "1": {
+        "2023": [
+          "3650"
+        ]
+      }
+    },
+    "2022-11-24": {
+      "6": {
+        "2023": [
+          "3650"
+        ]
+      }
+    },
+    "2022-12-22": {
+      "6": {
+        "2022": [
+          "7201"
+        ]
+      },
+      "7": {
+        "2023": [
+          "6302"
+        ]
+      }
+    },
+    "2023-01-19": {
+      "2": {
+        "2022": [
+          "7201"
+        ]
+      },
+      "6": {
+        "2023": [
+          "7000"
+        ]
+      }
+    },
+    "2023-03-30": {
+      "9": {
+        "2022": [
+          "4641",
+          "7624"
+        ]
+      }
+    },
+    "2023-04-27": {
+      "8.1": {
+        "2023": [
+          "7000"
+        ]
+      },
+      "8.2": {
+        "2023": [
+          "7280"
+        ]
+      }
+    },
+    "2023-05-25": {
+      "9.1": {
+        "2023": [
+          "6317"
+        ]
+      }
+    },
+    "2023-10-26": {
+      "6": {
+        "2023": [
+          "7919"
+        ]
+      }
+    },
+    "2024-01-18": {
+      "2": {
+        "2024": [
+          "6360",
+          "6709",
+          "7055"
+        ]
+      }
+    },
+    "2024-02-08": {
+      "5.2": {
+        "2024": [
+          "6709"
+        ]
+      }
+    },
+    "2024-02-29": {
+      "5": {
+        "2024": [
+          "6313"
+        ]
+      }
+    },
+    "2024-05-16": {
+      "6": {
+        "2024": [
+          "3650"
+        ]
+      },
+      "7": {
+        "2024": [
+          "3650"
+        ]
+      }
+    },
+    "2024-06-27": {
+      "9": {
+        "2024": [
+          "6319"
+        ]
+      },
+      "20.1": {
+        "2024": [
+          "6313"
+        ]
+      }
+    },
+    "2024-07-25": {
+      "15.1": {
+        "2024": [
+          "7000"
+        ]
+      },
+      "15.2": {
+        "2024": [
+          "7000"
+        ]
+      }
+    },
+    "2024-09-26": {
+      "3": {
+        "2025": [
+          "6321",
+          "7009"
+        ]
+      }
+    },
+    "2024-10-24": {
+      "10": {
+        "2024": [
+          "4642"
+        ]
+      }
+    },
+    "2024-11-28": {
+      "3": {
+        "2025": [
+          "7621"
+        ]
+      },
+      "6": {
+        "2025": [
+          "6900"
+        ]
+      }
+    },
+    "2024-12-19": {
+      "2": {
+        "2024": [
+          "2130"
         ]
       }
     },

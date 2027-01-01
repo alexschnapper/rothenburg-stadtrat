@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "text": [
+        "Die Niederschrift der Sitzung des öffentlichen Teils vom 27.04.2023 wird genehmigt."
+      ],
+      "result": [
+        "Einstimmig"
+      ]
+    }
+  ],
+  "6": [
+    {
+      "text": [
+        "Der Stadtrat beschließt zum 30.09.2023 die förmliche Aufhebung des Beschlusses des Stadtrates vom 29.04.2021 (VL-75/2021)."
+      ],
+      "result": [
+        "Einstimmig"
+      ]
+    }
+  ],
+  "7": [
+    {
+      "text": [
+        "Der Stadtrat beschließt die 11 Grüngut-Sammelplätze in den Monaten Oktober und November 2023 noch geöffnet zu lassen."
+      ],
+      "result": [
+        "Einstimmig"
+      ]
+    }
+  ]
+}

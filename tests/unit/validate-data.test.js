@@ -154,6 +154,16 @@ describe("Datenprüfung", () => {
       "2026-02-26: Punkt 99 gibt es nicht"
     ],
     [
+      "Anträge mit Beschlusstext, aber ohne Ausgang",
+      (data) => delete data.motionOutcomes["2026-02-26"]["6"],
+      "2026-02-26: Punkt 6 hat einen Beschlusstext, aber keinen Ausgang"
+    ],
+    [
+      "einen unbekannten Ausgang",
+      (data) => { data.motionOutcomes["2026-02-26"]["6"].outcome = "gewonnen"; },
+      "2026-02-26: Punkt 6 braucht einen gültigen Ausgang"
+    ],
+    [
       "fehlende Zuordnung zum Haushalt",
       (data) => delete data.projectLinks.items["2026-01-29"]["9.1"],
       "2026-01-29: Punkt 9.1 nennt die Haushaltsstelle"

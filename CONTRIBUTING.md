@@ -5,10 +5,13 @@ Vielen Dank für dein Interesse an diesem Projekt.
 ## Entwicklungsablauf
 
 1. Repository forken oder lokal klonen.
-2. Einen thematisch passenden Branch erstellen.
+2. Einen thematisch passenden Branch von `next` erstellen.
 3. Änderungen lokal umsetzen und prüfen.
-4. Pull Request nach `main` erstellen.
+4. Pull Request nach `next` erstellen. GitHub schlägt `main` vor, das Ziel also umstellen.
 5. Änderungen erst nach erfolgreichen automatisierten Checks mergen.
+
+Auf `next` sammeln sich Änderungen, ohne dass sich die Website ändert.
+Veröffentlicht wird nur `main`, siehe [Veröffentlichen](#veröffentlichen).
 
 ## Branch-Namen
 
@@ -156,7 +159,28 @@ Ein Pull Request sollte:
 - keine Dateien enthalten, die unter [Generierte Dateien](#generierte-dateien) ausgeschlossen sind,
 - erfolgreiche automatisierte Checks besitzen.
 
-Für Feature- und Fix-Branches wird derzeit bevorzugt `Squash and merge` verwendet.
+Pull Requests nach `next` werden mit `Squash and merge` übernommen.
+
+## Veröffentlichen
+
+1. Den Stand von `next` lokal ansehen: `git switch next`, `git pull`, `npm run serve`.
+2. Datumsangaben in `data/news.json` und im Changelog prüfen.
+3. Einen Sammel-PR von `next` nach `main` öffnen. Er listet die enthaltenen Pull
+   Requests auf und nennt mit `Closes #…` die Issues, die er erledigt: GitHub
+   schließt sie erst beim Merge nach `main`.
+4. Nach Freigabe durch den Maintainer mit `Create a merge commit` übernehmen, nicht
+   mit Squash. Sonst kennt `next` den neuen Stand von `main` nicht, und der nächste
+   Sammel-PR bekommt Konflikte.
+5. Wenn die Tests auf `main` bestanden sind, `next` auf denselben Stand bringen:
+
+   ```bash
+   git fetch origin
+   git push origin origin/main:next
+   ```
+
+Eine dringende Korrektur kann direkt von `main` abzweigen und dorthin zurück. Danach
+`main` über einen Pull Request mit `Create a merge commit` in `next` übernehmen; ist
+`next` leer, genügt Schritt 5.
 
 ## Datenänderungen
 

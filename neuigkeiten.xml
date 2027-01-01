@@ -9,6 +9,46 @@
     <lastBuildDate>Fri, 01 Jan 2027 12:00:00 GMT</lastBuildDate>
     <atom:link href="https://alexschnapper.github.io/rothenburg-stadtrat/neuigkeiten.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Drei Ausschusssitzungen aus 2021 und weitere Beschlüsse</title>
+      <link>https://alexschnapper.github.io/rothenburg-stadtrat/sitzungen.html?sitzung=2021-06-24#agenda</link>
+      <guid isPermaLink="false">2027-01-01: Drei Ausschusssitzungen aus 2021 und weitere Beschlüsse</guid>
+      <pubDate>Fri, 01 Jan 2027 12:00:00 GMT</pubDate>
+      <category>Sitzungen</category>
+      <description>Neu sind je eine Sitzung des Finanz-, Bau- und Ferienausschusses aus dem Jahr 2021. Außerdem stehen jetzt bei 16 weiteren Punkten aus 2021 und 2025 die Beschlüsse, zum Beispiel zur Geh- und Radwegbrücke an der Nördlinger Straße.</description>
+    </item>
+    <item>
+      <title>16 Sitzungen aus dem Jahr 2022</title>
+      <link>https://alexschnapper.github.io/rothenburg-stadtrat/sitzungen.html?sitzung=2022-04-28#agenda</link>
+      <guid isPermaLink="false">2027-01-01: 16 Sitzungen aus dem Jahr 2022</guid>
+      <pubDate>Fri, 01 Jan 2027 12:00:00 GMT</pubDate>
+      <category>Sitzungen</category>
+      <description>Die Tagesordnungen des Stadtrats von Januar bis Dezember 2022 und eine des Ferienausschusses sind eingepflegt, zu einem Teil der Punkte auch die Beschlüsse. Es geht zum Beispiel um das Baugebiet „Am Himmelweiher“, die Kita in Containern und die Außenbestuhlung auf dem Marktplatz. Damit gibt es für jedes Jahr seit 2011 Tagesordnungen.</description>
+    </item>
+    <item>
+      <title>13 Stadtratssitzungen aus dem Jahr 2023</title>
+      <link>https://alexschnapper.github.io/rothenburg-stadtrat/sitzungen.html?sitzung=2023-04-27#agenda</link>
+      <guid isPermaLink="false">2027-01-01: 13 Stadtratssitzungen aus dem Jahr 2023</guid>
+      <pubDate>Fri, 01 Jan 2027 12:00:00 GMT</pubDate>
+      <category>Sitzungen</category>
+      <description>Die Tagesordnungen von Januar bis Dezember 2023 sind eingepflegt, zu einem Teil der Punkte auch die Beschlüsse. Es geht zum Beispiel um das Parkraumkonzept, die Pläne für das ehemalige Brauhaus und die Erweiterung der Toppler-Grundschule.</description>
+    </item>
+    <item>
+      <title>13 Stadtratssitzungen aus dem Jahr 2024</title>
+      <link>https://alexschnapper.github.io/rothenburg-stadtrat/sitzungen.html?sitzung=2024-04-25#agenda</link>
+      <guid isPermaLink="false">2027-01-01: 13 Stadtratssitzungen aus dem Jahr 2024</guid>
+      <pubDate>Fri, 01 Jan 2027 12:00:00 GMT</pubDate>
+      <category>Sitzungen</category>
+      <description>Die Tagesordnungen von Januar bis Dezember 2024 sind eingepflegt, zu einem Teil der Punkte auch die Beschlüsse. Es geht zum Beispiel um den früheren Beginn des Reiterlesmarkts, die Landesausstellung 2028 und das Baugebiet „Am Himmelweiher“.</description>
+    </item>
+    <item>
+      <title>Anträge der Fraktionen auf einem Zeitstrahl</title>
+      <link>https://alexschnapper.github.io/rothenburg-stadtrat/stadtrat.html#antraege</link>
+      <guid isPermaLink="false">2027-01-01: Anträge der Fraktionen auf einem Zeitstrahl</guid>
+      <pubDate>Fri, 01 Jan 2027 12:00:00 GMT</pubDate>
+      <category>Stadtrat</category>
+      <description>53 Tagesordnungspunkte seit 2011, bei denen die Unterlagen einen Antrag einer Fraktion nennen, sortiert nach Fraktion und Jahr. Wo der Beschlusstext vorliegt, steht dabei, wie es ausging. Du kannst nach Wahlperioden blättern und die Anträge auch nach Ausgang ansehen.</description>
+    </item>
+    <item>
       <title>Welche Aufgaben die Ratsmitglieder noch haben</title>
       <link>https://alexschnapper.github.io/rothenburg-stadtrat/stadtrat.html#aufgaben</link>
       <guid isPermaLink="false">2027-01-01: Welche Aufgaben die Ratsmitglieder noch haben</guid>
@@ -207,46 +247,6 @@
       <pubDate>Tue, 29 Dec 2026 12:00:00 GMT</pubDate>
       <category>Website</category>
       <description>Die Startseite zeigt Fraktionen, die nächste Sitzung und die Summe des Haushalts. Der Sitzplan hat eine eigene Seite.</description>
-    </item>
-    <item>
-      <title>Nächste Sitzung und Tagesordnung</title>
-      <link>https://alexschnapper.github.io/rothenburg-stadtrat/sitzungen.html?sitzung=2026-11-26#agenda</link>
-      <guid isPermaLink="false">2026-12-28: Nächste Sitzung und Tagesordnung</guid>
-      <pubDate>Mon, 28 Dec 2026 12:00:00 GMT</pubDate>
-      <category>Sitzungen</category>
-      <description>Termin der nächsten Stadtratssitzung und die erste lesbare Tagesordnung, vom 26.11.2026.</description>
-    </item>
-    <item>
-      <title>Haushalte 2021 bis 2027</title>
-      <link>https://alexschnapper.github.io/rothenburg-stadtrat/haushalt.html</link>
-      <guid isPermaLink="false">2026-12-28: Haushalte 2021 bis 2027</guid>
-      <pubDate>Mon, 28 Dec 2026 12:00:00 GMT</pubDate>
-      <category>Haushalt</category>
-      <description>Ein Überblick und eine Seite für jedes Jahr mit Aufgabenbereichen, Einrichtungen und den größten Investitionen.</description>
-    </item>
-    <item>
-      <title>Mitglieder der Fraktionen</title>
-      <link>https://alexschnapper.github.io/rothenburg-stadtrat/sitzplan.html</link>
-      <guid isPermaLink="false">2026-12-28: Mitglieder der Fraktionen</guid>
-      <pubDate>Mon, 28 Dec 2026 12:00:00 GMT</pubDate>
-      <category>Sitzplan</category>
-      <description>Der Sitzplan nennt zu jeder Fraktion alle Mitglieder und lässt sich über große Knöpfe bedienen.</description>
-    </item>
-    <item>
-      <title>Informationen zur Barrierefreiheit</title>
-      <link>https://alexschnapper.github.io/rothenburg-stadtrat/barrierefreiheit.html</link>
-      <guid isPermaLink="false">2026-12-28: Informationen zur Barrierefreiheit</guid>
-      <pubDate>Mon, 28 Dec 2026 12:00:00 GMT</pubDate>
-      <category>Website</category>
-      <description>Wie du die Seiten mit Tastatur und Screenreader bedienst und wo es noch Barrieren gibt.</description>
-    </item>
-    <item>
-      <title>Sitzplan mit Fraktionsbereichen</title>
-      <link>https://alexschnapper.github.io/rothenburg-stadtrat/sitzplan.html</link>
-      <guid isPermaLink="false">2026-08-04: Sitzplan mit Fraktionsbereichen</guid>
-      <pubDate>Tue, 04 Aug 2026 12:00:00 GMT</pubDate>
-      <category>Sitzplan</category>
-      <description>Der Plan zeigt die Bereiche der Fraktionen statt einzelner Sitze.</description>
     </item>
   </channel>
 </rss>

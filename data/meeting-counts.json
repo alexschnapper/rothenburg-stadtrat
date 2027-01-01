@@ -749,7 +749,7 @@
   },
   "2021-01-18": {
     "items": 5,
-    "resolutions": 0
+    "resolutions": 1
   },
   "2021-01-28": {
     "items": 12,
@@ -757,15 +757,23 @@
   },
   "2021-02-11": {
     "items": 11,
-    "resolutions": 3
+    "resolutions": 4
   },
   "2021-03-25": {
     "items": 13,
-    "resolutions": 3
+    "resolutions": 5
   },
   "2021-04-29": {
     "items": 11,
     "resolutions": 7
+  },
+  "2021-05-10-finanz": {
+    "items": 5,
+    "resolutions": 1
+  },
+  "2021-05-17-bau": {
+    "items": 11,
+    "resolutions": 1
   },
   "2021-05-20": {
     "items": 7,
@@ -773,11 +781,15 @@
   },
   "2021-06-24": {
     "items": 12,
-    "resolutions": 2
+    "resolutions": 4
   },
   "2021-07-22": {
     "items": 12,
     "resolutions": 2
+  },
+  "2021-08-26-ferien": {
+    "items": 7,
+    "resolutions": 0
   },
   "2021-09-30": {
     "items": 18,
@@ -785,15 +797,183 @@
   },
   "2021-10-28": {
     "items": 10,
-    "resolutions": 1
+    "resolutions": 4
   },
   "2021-11-25": {
     "items": 11,
-    "resolutions": 0
+    "resolutions": 1
   },
   "2021-12-16": {
     "items": 12,
+    "resolutions": 4
+  },
+  "2022-01-20": {
+    "items": 3,
+    "resolutions": 1
+  },
+  "2022-01-27": {
+    "items": 8,
     "resolutions": 2
+  },
+  "2022-02-10": {
+    "items": 5,
+    "resolutions": 1
+  },
+  "2022-02-24": {
+    "items": 8,
+    "resolutions": 2
+  },
+  "2022-03-10": {
+    "items": 5,
+    "resolutions": 2
+  },
+  "2022-03-31": {
+    "items": 11,
+    "resolutions": 2
+  },
+  "2022-04-07": {
+    "items": 4,
+    "resolutions": 1
+  },
+  "2022-04-28": {
+    "items": 16,
+    "resolutions": 5
+  },
+  "2022-05-19": {
+    "items": 11,
+    "resolutions": 1
+  },
+  "2022-06-30": {
+    "items": 11,
+    "resolutions": 1
+  },
+  "2022-07-28": {
+    "items": 14,
+    "resolutions": 2
+  },
+  "2022-08-25-ferien": {
+    "items": 3,
+    "resolutions": 0
+  },
+  "2022-09-29": {
+    "items": 17,
+    "resolutions": 3
+  },
+  "2022-10-27": {
+    "items": 11,
+    "resolutions": 2
+  },
+  "2022-11-24": {
+    "items": 14,
+    "resolutions": 2
+  },
+  "2022-12-22": {
+    "items": 10,
+    "resolutions": 2
+  },
+  "2023-01-19": {
+    "items": 12,
+    "resolutions": 3
+  },
+  "2023-02-09": {
+    "items": 3,
+    "resolutions": 0
+  },
+  "2023-02-16": {
+    "items": 8,
+    "resolutions": 1
+  },
+  "2023-03-09": {
+    "items": 8,
+    "resolutions": 3
+  },
+  "2023-03-30": {
+    "items": 14,
+    "resolutions": 3
+  },
+  "2023-04-27": {
+    "items": 19,
+    "resolutions": 3
+  },
+  "2023-05-25": {
+    "items": 12,
+    "resolutions": 3
+  },
+  "2023-06-29": {
+    "items": 10,
+    "resolutions": 2
+  },
+  "2023-07-27": {
+    "items": 17,
+    "resolutions": 2
+  },
+  "2023-09-28": {
+    "items": 12,
+    "resolutions": 4
+  },
+  "2023-10-26": {
+    "items": 9,
+    "resolutions": 5
+  },
+  "2023-11-30": {
+    "items": 16,
+    "resolutions": 3
+  },
+  "2023-12-21": {
+    "items": 8,
+    "resolutions": 2
+  },
+  "2024-01-18": {
+    "items": 7,
+    "resolutions": 2
+  },
+  "2024-02-08": {
+    "items": 8,
+    "resolutions": 2
+  },
+  "2024-02-29": {
+    "items": 13,
+    "resolutions": 2
+  },
+  "2024-03-07": {
+    "items": 6,
+    "resolutions": 2
+  },
+  "2024-03-21": {
+    "items": 7,
+    "resolutions": 3
+  },
+  "2024-04-25": {
+    "items": 15,
+    "resolutions": 4
+  },
+  "2024-05-16": {
+    "items": 12,
+    "resolutions": 4
+  },
+  "2024-06-27": {
+    "items": 22,
+    "resolutions": 3
+  },
+  "2024-07-25": {
+    "items": 18,
+    "resolutions": 5
+  },
+  "2024-09-26": {
+    "items": 16,
+    "resolutions": 6
+  },
+  "2024-10-24": {
+    "items": 16,
+    "resolutions": 3
+  },
+  "2024-11-28": {
+    "items": 16,
+    "resolutions": 1
+  },
+  "2024-12-19": {
+    "items": 7,
+    "resolutions": 1
   },
   "2025-01-16": {
     "items": 8,
@@ -809,7 +989,7 @@
   },
   "2025-02-27": {
     "items": 17,
-    "resolutions": 4
+    "resolutions": 5
   },
   "2025-03-17-bau": {
     "items": 11,
@@ -865,7 +1045,7 @@
   },
   "2025-11-27": {
     "items": 19,
-    "resolutions": 9
+    "resolutions": 10
   },
   "2025-12-01-kultur": {
     "items": 9,

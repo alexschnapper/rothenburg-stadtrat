@@ -1,0 +1,148 @@
+{
+  "meeting": {
+    "committee": "council",
+    "date": "2024-03-21",
+    "time": "19:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2024-03-15",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 29.02.2024",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 07.03.2024",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "3",
+      "title": "Haushaltsverabschiedung 2024",
+      "reference": "VL-62/2024",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Die Haushaltsplanentwürfe samt Anlagen der Stadt Rothenburg ob der Tauber, der Hospitalstiftung z.Hl. Geist und der weiteren von der Stadt verwalteten rechtsfähigen Stiftungen für das Jahr 2024 wurden in den Sitzungen am 07. Februar und 07. März 2024 vom Stadtrat beraten. Änderungen, die sich im Rahmen der Beratungen ergeben haben bzw. beschlossen wurden, sind in den nunmehr zu beschließenden endgültigen Haushaltsplan nebst Anlagen eingearbeitet.",
+          "Nachfolgend die Haushaltssatzungen der Stadt Rothenburg ob der Tauber, der Hospitalstiftung z.Hl. Geist und der weiteren rechtsfähigen Stiftungen für das Haushaltsjahr 2024:",
+          "1. Haushaltssatzung der Stadt Rothenburg ob der Tauber",
+          "Der Stadtrat erlässt folgende Haushaltssatzung der Stadt Rothenburg ob der Tauber für das Haushaltsjahr 2024:",
+          "Haushaltssatzung der Stadt Rothenburg ob der Tauber (Landkreis Ansbach) für das Haushaltsjahr 2024",
+          "Auf Grund der Art. 63 ff. der Gemeindeordnung für den Freistaat Bayern (GO) erlässt die Stadt Rothenburg ob der Tauber folgende Haushaltssatzung:",
+          "§ 1",
+          "Der als Anlage beigefügte Haushaltsplan für das Haushaltsjahr 2024 wird hiermit festgesetzt; er schließt",
+          "im Verwaltungshaushalt in den Einnahmen und Ausgaben mit 43.130.871 EUR und im Vermögenshaushalt in den Einnahmen und Ausgaben mit 15.889.409 EUR",
+          "ab.",
+          "§ 2",
+          "Eine Kreditaufnahme für Investitionen und Investitionsförderungsmaßnahmen wird nicht festgesetzt.",
+          "§ 3",
+          "Verpflichtungsermächtigungen im Vermögenshaushalt werden keine festgesetzt.",
+          "§ 4",
+          "Die Steuersätze (Hebesätze) für nachstehende Gemeindesteuern werden wie folgt festgesetzt:",
+          "1. Grundsteuern",
+          "a) für die land- und forstwirtschaftlichen Betriebe (A) 340 v.H.",
+          "b) für die übrigen Grundstücke (B) 350 v.H.",
+          "2. Gewerbesteuer 380 v.H.",
+          "§ 5",
+          "Der Höchstbetrag der Kassenkredite zur rechtzeitigen Leistung von Ausgaben nach dem Haushaltsplan wird auf 1.000.000 EUR festgesetzt.",
+          "§ 6",
+          "Diese Haushaltssatzung tritt am 01. Januar 2024 in Kraft.",
+          "Rothenburg ob der Tauber,",
+          "Stadt Rothenburg ob der Tauber",
+          "Dr. Naser",
+          "Oberbürgermeister",
+          "2. Finanzplan der Stadt Rothenburg ob der Tauber (Art. 70 GO, § 24 KommHV)",
+          "Der Finanzplan der Stadt Rothenburg ob der Tauber und der diesem zu Grunde liegende Investitionsplan für die Jahre 2023 bis 2027 werden mit folgenden Abschlusssummen genehmigt:",
+          "2023 10.868.476 EUR",
+          "2024 15.889.409 EUR",
+          "2025 16.025.092 EUR",
+          "2026 19.422.423 EUR",
+          "2027 13.077.665 EUR.",
+          "3. Haushaltssatzung der Hospitalstiftung z.Hl. Geist Rothenburg ob der Tauber und der weiteren von der Stadt verwalteten rechtsfähigen Stiftungen:",
+          "Haushaltssatzung für die von der Stadt Rothenburg ob der Tauber verwalteten rechtsfähigen Stiftungen für das Haushaltsjahr 2024",
+          "Auf Grund des Art. 20 Abs. 3 des Bayer. Stiftungsgesetzes (BayStG) in Verbindung mit Art. 63 ff. der Bayer. Gemeindeordnung (GO) erlässt die Stadt Rothenburg ob der Tauber folgende Haushaltssatzung:",
+          "§ 1",
+          "Die als Anlage beigefügten Haushaltspläne für das Haushaltsjahr 2024 werden hiermit festgesetzt; sie schließen",
+          "in den Einnahmen und Ausgaben",
+          "im Verwaltungshaushalt für die Hospitalstiftung zum Hl. Geist 1.044.103 EUR Allgemeine Unterrichtsstiftung 800 EUR Allgemeine Wohlfahrtsstiftung 1.200 EUR Dorndorff- und von Winterbachstiftung 7.600 EUR",
+          "und im Vermögenshaushalt für die Hospitalstiftung zum Hl. Geist 361.646 EUR Allgemeine Unterrichtsstiftung 200 EUR Allgemeine Wohlfahrtsstiftung 350 EUR Dorndorff- und von Winterbachstiftung 2.160 EUR.",
+          "§ 2",
+          "Kreditaufnahmen für Investitionen und Investitionsförderungsmaßnahmen werden nicht festgesetzt.",
+          "§ 3",
+          "Verpflichtungsermächtigungen im Vermögenshaushalt werden nicht festgesetzt.",
+          "§ 4",
+          "Der Höchstbetrag der Kassenkredite zur rechtzeigen Leistung von Ausgaben nach dem Haushaltsplan der Hospitalstiftung zum Hl. Geist wird auf 75.000 EUR festgesetzt.",
+          "§ 5",
+          "Für den Vollzug der Haushaltspläne der Stiftungen gelten die Geschäftsordnung des Stadtrates und die Vollzugsvorschriften zum Haushalt der Stadt Rothenburg ob der Tauber sinngemäß.",
+          "§ 6",
+          "Diese Haushaltssatzung tritt am 01. Januar 2024 in Kraft.",
+          "Rothenburg ob der Tauber,",
+          "Stadt Rothenburg ob der Tauber",
+          "Dr. Naser",
+          "Oberbürgermeister",
+          "4. Finanzplan der Hospitalstiftung zum Hl. Geist Rothenburg ob der Tauber (Art. 70 GO, § 24 KommHV)",
+          "Der Finanzplan der Hospitalstiftung und der diesem zu Grunde liegende Investitionsplan für die Jahre 2023 bis 2027 werden mit folgenden Abschlusssummen genehmigt:",
+          "2023 379.568 EUR",
+          "2024 361.646 EUR",
+          "2025 2.000.000 EUR",
+          "2026 385.000 EUR",
+          "2027 230.000 EUR."
+        ],
+        "costs": [
+          "Entfällt."
+        ],
+        "decision": [
+          "Zu 1: Der Stadtrat stimmt der Haushaltssatzung, dem Haushaltsplan und den Haushaltsvollzugsvorschriften der Stadt Rothenburg ob der Tauber für das Haushaltsjahr 2024 zu.",
+          "Zu 2: Der Stadtrat stimmt dem Finanz- und Investitionsplan der Stadt Rothenburg ob der Tauber für die Finanzplanungsjahre 2023 bis 2027 zu.",
+          "Zu 3: Der Stadtrat stimmt der Haushaltssatzung und den Haushaltsplänen für die Hospitalstiftung zum Hl. Geist Rothenburg ob der Tauber und der übrigen von der Stadt Rothenburg ob der Tauber verwalteten rechtsfähigen Stiftungen für das Haushaltsjahr 2024 zu.",
+          "Zu 4: Der Stadtrat stimmt dem Finanz- und Investitionsplan der Hospitalstiftung zum Hl. Geist Rothenburg ob der Tauber für die Finanzplanungsjahre 2023 bis 2027 zu."
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Klimaschutzkonzept – Vorstellung der eingegangenen Maßnahmenvorschläge aus dem Stadtrat und aus der Bürgerschaft",
+      "reference": "MI-24/2024",
+      "proposal": {
+        "kind": "Mitteilungsvorlage",
+        "department": "Klimaschutzmanagement Stadt Rothenburg",
+        "background": [
+          "In der Stadtratssitzung vom 29.02.2024 (MI-12/2024) wurde der Entwurf des integrierten Klimaschutzkonzeptes vorgestellt. Danach wurde er am 04.03.2024 den Bürgern vorgestellt. Sowohl der Stadtrat als auch die Bürger hatten die Möglichkeit, Anmerkungen und Vorschläge zu machen. Diese sollen vorgestellt werden."
+        ],
+        "costs": [
+          "Keine"
+        ],
+        "decision": []
+      }
+    },
+    {
+      "number": "5",
+      "title": "Vergaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "5.1",
+      "title": "Stadtgebiet Rothenburg ob der Tauber – Sanierung Erbsengäßchen",
+      "reference": "VL-27/2024",
+      "proposal": null
+    },
+    {
+      "number": "6",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "7",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

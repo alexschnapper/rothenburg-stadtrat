@@ -1,0 +1,24 @@
+{
+  "1": [
+    {
+      "text": [
+        "Die Niederschrift der Sitzung des öffentlichen Teils vom 08.02.2024 wird genehmigt."
+      ],
+      "result": [
+        "Einstimmig"
+      ]
+    }
+  ],
+  "3": [
+    {
+      "text": [
+        "1. Den Einzelanträgen der Ziffern 1-11 der Vorlage wird wie folgt zugestimmt: …….",
+        "2. Den sonstigen Zuschüssen, Beiträgen und Verrechnungen in den blauen Seiten (Ziffer 12 der Vorlage) wird zugestimmt."
+      ],
+      "result": [
+        "zu 1.: siehe einzelne Diskussionspunkte",
+        "zu 2.: einstimmig"
+      ]
+    }
+  ]
+}

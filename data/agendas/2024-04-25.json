@@ -1,0 +1,411 @@
+{
+  "meeting": {
+    "committee": "council",
+    "date": "2024-04-25",
+    "time": "19:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2024-04-18",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 21.03.2024",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Bauleitplanung der Stadt Rothenburg ob der Tauber; Bebauungsplan XXX \"Am Himmelweiher\"; Billigungs- und Auslegungsbeschluss für die frühzeitige Beteiligung der Öffentlichkeit, der Behörden und sonstigen Träger öffentlicher Belange, sowie der Nachbargemeinden (§ 3 Abs. 1 BauGB und § 4 Abs. 1 BauGB)",
+      "reference": "VL-90/2024",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Der Stadtrat hat in seiner Sitzung am 07.03.2024 den Aufstellungsbeschluss zur Durchführung des Verfahrens zur Aufstellung des Bebauungsplans Nr. XXX „Am Himmelweiher“ gefasst.",
+          "Die Planungen des Stadtbauamtes für das südliche Plangebiet wurden weitestgehend von der bereits früher behandelten Fassung übernommen.",
+          "Die im Osten ehemals geplante Wohnbaufläche wurde komplett aus dieser früheren Planung herausgenommen, da ein durchgeführter Wohnbaulandbedarfsnachweis diese weiteren Wohnbaulandflächen nicht nachweisen konnte. Dieses Gebiet kann aber zu einem späteren Zeitpunkt problemlos an die neue Infrastruktur angeschlossen werden, wenn sich der Wohnbaulandbedarf ändert.",
+          "Geplant ist weiterhin im nördlichen Teil des Bebauungsplans ein Allgemeines Wohngebiet nach § 4 BauNVO mit der Festsetzung, dass auf diesen Flächen nur Wohngebäude, die mit Mitteln der sozialen Wohnraumförderung gefördert werden könnten, errichtet werden dürfen (§ 9 Abs. 1 Nr. 7 BauGB).",
+          "Es wurde in enger Absprache mit der Firma Schultheiß Projektentwicklung AG ein Bebauungsplanentwurf für dieses nördliche Gebiet erstellt.",
+          "Die Begründung mit Umweltbericht für das Gesamtgebiet wurde in Zusammenarbeit mit dem Stadtbauamt durch das Planungsbüro TB Markert und das Planungsbüro WLG Wollborn Landschaftsarchitekten PartGmbB erstellt.",
+          "Die frühzeitige Beteiligung der Öffentlichkeit gemäß § 3 Abs. 1 BauGB wird als öffentliche Auslegung durchgeführt, parallel dazu erfolgt die frühzeitige Beteiligung der betroffenen Behörden und sonstigen Träger öffentlicher Belange, sowie der Nachbargemeinden gemäß § 4 Abs. 1 BauGB und § 2 Abs. 2 BauGB. Beide Verfahren werden auf Grundlage der vorgestellten Entwürfe durchgeführt und mit folgenden Unterlagen ausgelegt:",
+          "– Planentwurf mit textlichen Festsetzungen Bebauungsplan XXX „Am Himmelweiher“ (Planstand 17.04.2024 )",
+          "– Begründung (Stand 17.04.2024)",
+          "– Umweltbericht mit Ausgleichsbilanzierung zum Bebauungsplan XXX „Am Himmelweiher“ mit Bestands- Eingriffs- und Aufwertungsplan (Stand 16.04.2024)",
+          "– Spezielle artenschutzrechtliche Prüfung (saP) vom 11.10.2019",
+          "– Bodengutachten vom 13.01.2020",
+          "– Wohnbaulandbedarfsnachweis Stand 20.12.2023"
+        ],
+        "costs": [],
+        "decision": [
+          "Die vorliegenden Entwürfe samt Begründung und Umweltbericht mit Ausgleichsbilanzierung des Bebauungsplans Nr. XXX „Am Himmelweiher“ (jeweils Planstand) werden gebilligt.",
+          "Die frühzeitige Beteiligung der Öffentlichkeit nach § 3 Abs. 1 BauGB und der Behörden und sonstigen Träger öffentlicher Belange, sowie der Nachbargemeinden nach § 4 Abs. 1 BauGB, bzw. § 2 Abs. 2 BauGB sind auf dieser Grundlage durchzuführen."
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "title": "Aufstellung des Bebauungsplan XXXVII \"Solarpark am Bahngleis\" und Änderung des Flächennutzungsplans Tektur 17 \"Solarpark am Bahngleis\"; — Wechsel des Vorhabenträgers auf die ESB SolarWind GmbH",
+      "reference": "VL-88/2024",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "In der Stadtratssitzung am 24.06.2021 wurde auf Antrag der MFS GmbH, Tiergartenstraße 4c, 97209 Veitshöchheim, das vorhabenbezogene Bauleitplanverfahren für den Bebauungsplan XXXVII – „Solarpark am Bahngleis“ eingeleitet. In dem Verfahren sind bisher die frühzeitige Beteiligung der Behörden und der Öffentlichkeit (§ 3 Abs. 1, § 4 Abs. 1 BauGB) und die Beteiligung der Behörden und der Öffentlichkeit (§ 3 Abs. 2, § 4 Abs. 2 BauGB) erfolgt.",
+          "Am 06.03.2024 sowie am 10.04.2024 wurde der Stadt Rothenburg ob der Tauber schriftlich mitgeteilt, dass die Vorhabenträgerschaft in diesem Bauleitplanverfahren mit Wirkung zum 18.11.2022 auf die ESB SolarWind GmbH, Steinweg 25, 91541 Rothenburg ob der Tauber, übergegangen ist.",
+          "Ein Wechsel des Vorhabenträgers bedarf nach § 12 Abs. 5 BauGB der Zustimmung der Stadt Rothenburg ob der Tauber. Die Zustimmung darf nur verweigert werden, wenn Tatsachen die Annahme rechtfertigen, dass die Durchführung des Vorhaben- und Erschließungsplans gefährdet ist. Solche Tatsachen liegen der Stadt Rothenburg ob der Tauber nicht vor."
+        ],
+        "costs": [],
+        "decision": [
+          "Dem Wechsel des Vorhabenträgers im Bauleitplanverfahren des vorhabenbezogenen Bebauungsplans Nr. XXXVII – „Solarpark am Blinkbach“ von der MFS GmbH, Tiergartenstraße 4c, 97209 Veitshöchheim auf die ESB SolarWind GmbH, Steinweg 25, 91541 Rothenburg ob der Tauber, wird gemäß § 12 Abs. 5 BauGB zugestimmt."
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Bestellung der Mitglieder der Einzelbeiräte und des Gemeinschaftsbeirates",
+      "reference": "VL-78/2024",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Amt für soziale Angelegenheiten",
+        "background": [
+          "1) Familienbeirat",
+          "Am 20.03.2024 fand die Wahlversammlung des Familienbeirates statt. Folgende stimmberechtige Mitglieder wurden in den Beirat gewählt:",
+          "1. Boreé Susanne",
+          "2. Gundel Sabine",
+          "3. Held Florian",
+          "4. Langenmayr Robert",
+          "5. Kräll Madeleine",
+          "6. Mägerlein Christine",
+          "7. Maltz Heike",
+          "8. Pfänder Michaela",
+          "9. Rudolph Uta",
+          "10. Dr. Wurmthaler Lena",
+          "1.Vorsitzende: Rudolph Uta",
+          "Stellvertreterin: Maltz Heike",
+          "Weitere Vertreterinnen für den Gemeinschaftsbeirat:",
+          "Boreé Susanne, Dr. Wurmthaler Lena",
+          "Aus den Reihen des Stadtrates wurde als nicht stimmberechtigtes Mitglied Silke Sagmeister-Eberlein und als Stellvertretung Peter Wack für den Familienbeirat bestimmt.",
+          "2) Inklusionsbeirat",
+          "Am 19.03.2024 fand die Wahlversammlung des Inklusionsbeirates statt. Folgende stimmberechtigte Mitglieder wurden in den Beirat gewählt:",
+          "1. Bartelmes Manuela",
+          "2. Baumann-Mayer Ilse",
+          "3. Dürr Ralph",
+          "4. Hahn Heidi",
+          "5. Hümmer Edith",
+          "6. Kauhausen Gerti",
+          "7. Kohler Thomas",
+          "8. Körber Walter",
+          "9. Krauß Kathrin",
+          "10. Malitz Irmgard",
+          "11. Oberndörfer Brigitte",
+          "12. Scholz Ingrid",
+          "13. Steckhan Patricia",
+          "1. Vorsitzender: Dürr Ralph",
+          "Stellvertreterin: Hahn Heidi",
+          "Weitere Vertreter / Vertreterin für den Gemeinschaftsbeirat:",
+          "Kohler Thomas, Oberndörfer Brigitte",
+          "Aus den Reihen des Stadtrates wurden als nicht stimmberechtigtes Mitglied Oliver Körber und als Stellvertretung Gabriele Müllender für den Inklusionsbeirat bestimmt.",
+          "3) Jugendbeirat",
+          "Am 22.03.2024 fand die Wahlversammlung des Jugendbeirates statt. Folgende stimmberechtigte Mitglieder wurden in den Beirat gewählt:",
+          "1. [Name im Original]",
+          "2. [Name im Original]",
+          "3. [Name im Original]",
+          "4. [Name im Original]",
+          "5. [Name im Original]",
+          "6. [Name im Original]",
+          "7. [Name im Original]",
+          "1.Vorsitzender: [Name im Original]",
+          "Stellvertreterin: [Name im Original]",
+          "Weitere Vertreter für den Gemeinschaftsbeirat:",
+          "[Name im Original], [Name im Original]",
+          "Aus den Reihen des Stadtrates wurde als nicht stimmberechtigtes Mitglied Peter Holstein und als Stellvertretung Karin Bierstedt für den Jugendbeirat bestimmt.",
+          "4) Migrationsbeirat",
+          "Am 22.03.2024 fand die Wahlversammlung des Migrationsbeirates statt. Folgende stimmberechtige Mitglieder wurden in den Beirat gewählt:",
+          "1. Albashiri Rajaa",
+          "2. Ali Sousan",
+          "3. Braun Stella",
+          "4. Danci Euzebiu",
+          "5. Ghiuzan Fabrizio",
+          "6. Herrscher Secil",
+          "7. Klenk Terhas",
+          "8. Langenbuch Isabel",
+          "9. Rehbogen Michael",
+          "1. Vorsitzende: Herrscher Secil",
+          "Stellvertreter: Danci Euzebiu",
+          "Weitere Vertreter / Vertreterin für den Gemeinschaftsbeirat:",
+          "Klenk Terhas, Rehbogen Michael",
+          "Aus den Reihen des Stadtrates wurde als nicht stimmberechtigtes Mitglied Simone Ehnes und als Stellvertretung Stefan Reihs für den Migrationsbeirat bestimmt.",
+          "5) Seniorenbeirat",
+          "Am 13.03.2024 fand die Wahlversammlung des Seniorenbeirates statt. Folgende stimmberechtigte Mitglieder wurden in den Beirat gewählt:",
+          "1. Arnold Wilhelm",
+          "2. Beuschel Beate",
+          "3. Daehne Andreas",
+          "4. Domke Astrid",
+          "5. Ehrenfels- Ostertag Petra",
+          "6. Greis Joachim",
+          "7. Hahn Lisa",
+          "8. Moczko Evi",
+          "9. Middendorf Maria",
+          "10. Pevak Daniel",
+          "11. Soldner Ingrid",
+          "1. Vorsitzender: Arnold Wilhelm",
+          "Stellvertreterin: Ehrenfels- Ostertag Petra",
+          "Weitere Vertreter / Vertreterin für den Gemeinschaftsbeirat:",
+          "Greis Joachim, Soldner Ingrid",
+          "Aus den Reihen des Stadtrates wurde als nicht stimmberechtigtes Mitglied Susanne Landgraf und als Stellvertretung Fritz Simmer für den Seniorenbeirat bestimmt.",
+          "6) Gemeinschaftsbeirat",
+          "Die konstituierende Sitzung des Gemeinschaftsbeirates findet voraussichtlich am 05.06.2024 statt. Die stimmberechtigten Mitglieder des Gemeinschaftsbeirates sind gemäß Satzung die Vorsitzenden und die stellvertretenden Vorsitzenden des Familien-, Inklusions-, Migrations- und Seniorenbeirates und die beiden Vertreter / Vertreterinnen des Jugendbeirates.",
+          "Dadurch ergeben sich folgende 10 stimmberechtigte Mitglieder:",
+          "1. Rudolph Uta - Familienbeirat",
+          "2. Maltz Heike- Familienbeirat",
+          "3. Dürr Ralph - Inklusionsbeirat",
+          "4. Hahn Heidi - Inklusionsbeirat",
+          "5. [Name im Original] - Jugendbeirat",
+          "6. [Name im Original] - Jugendbeirat",
+          "7. Herrscher Secil - Migrationsbeirat",
+          "8. Danci Euzebiu - Migrationsbeirat",
+          "9. Arnold Wilhelm - Seniorenbeirat",
+          "10. Ehrenfels- Ostertag Petra - Seniorenbeirat",
+          "Für jeden Beirat sind jeweils zwei Stellvertreter / Stellvertreterinnen benannt:",
+          "1. Boreé Susanne - Familienbeirat",
+          "2. Dr. Wurmthaler Lena - Familienbeirat",
+          "3. Oberndörfer Brigitte - Inklusionsbeirat",
+          "4. Kohler Thomas - Inklusionsbeirat",
+          "5. [Name im Original] - Jugendbeirat",
+          "6. [Name im Original] - Jugendbeirat",
+          "7. Klenk Terhas - Migrationsbeirat",
+          "8. Rehbogen Michael - Migrationsbeirat",
+          "9. Soldner Ingrid - Seniorenbeirat",
+          "10. Greis Joachim – Seniorenbeirat",
+          "Gemäß Satzung sind weitere 9 nicht stimmberechtigte Mitglieder zu besetzen:",
+          "1. Oberbürgermeister Dr. Markus Naser oder Stellvertreter",
+          "2. Je ein Stadtratsbeauftragter / eine Stadtratsbeauftragte und ein Stellvertreter / eine Stellvertreterin pro Einzelbeirat. Diese sind unter 1) bis 5) genannt.",
+          "3. Drei Vertreter / Vertreterinnen aus der Stadtverwaltung:",
+          "Die Festlegung erfolgt durch den Oberbürgermeister je nach Themenschwerpunkt zur jeweiligen Sitzung."
+        ],
+        "costs": [],
+        "decision": [
+          "1. Die im Sachverhalt unter 1) Familienbeirat genannten stimmberechtigten und nicht stimmberechtigten Mitglieder werden bestellt.",
+          "2. Die im Sachverhalt unter 2) Inklusionsbeirat genannten stimmberechtigten und nicht stimmberechtigten Mitglieder werden bestellt.",
+          "3. Die im Sachverhalt unter 3) Jugendbeirat genannten stimmberechtigten und nicht stimmberechtigten Mitglieder werden bestellt.",
+          "4. Die im Sachverhalt unter 4) Migrationsbeirat genannten stimmberechtigten und nicht stimmberechtigten Mitglieder werden bestellt.",
+          "5. Die im Sachverhalt unter 5) Seniorenbeirat genannten stimmberechtigten und nicht stimmberechtigten Mitglieder werden bestellt.",
+          "6. Die im Sachverhalt unter 6) Gemeinschaftsbeirat genannten stimmberechtigten und nicht stimmberechtigten Mitglieder werden bestellt.",
+          "7. Die Bestellung der Mitglieder unter Ziffer 1-6 erfolgt bis zum 24.04.2026."
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "title": "Einbau eines Pollers in der Georgengasse; Verbesserung der Sicherheit bei Veranstaltungen und Einhaltung des Nachtfahrverbotes im inneren Altstadtkern",
+      "reference": "VL-92/2024",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Straßenverkehrsamt / Verkehrsüberwachung",
+        "background": [
+          "Für mehr Sicherheit bei Veranstaltungen und zur Durchsetzung des Nachtfahrverbotes soll zusätzlich zu dem bestehenden Poller am Markt ein Poller in der Georgengasse eingebaut werden. Mit BV-7/2017 wurde die Problematik bereits dem Stadtrat vorgestellt. Der Einbau von weiteren Pollern soll sukzessive erfolgen.",
+          "Für die Sicherheit der Veranstaltungen am Marktplatz, am Grünen Markt und am Kirchplatz ist ein weiterer Poller von Vorteil. Die Veranstaltungen werden von Jahr zu Jahr mehr und auch größer, so dass eine weitere Sicherung der Veranstaltungen notwendig wird. Physikalische Barrieren sind hierzu erforderlich, da alleine die Verkehrszeichen nicht mehr ausreichend sind.",
+          "Momentan werden die Veranstaltungen noch durch Fahrzeuge der Stadtverwaltung bzw. der Polizei in der Georgengasse bzw. der Oberen Schmiedgasse abgesichert. Am Kirchplatz werden bei Veranstaltungen, wie z.B. dem Weihnachtsmarkt zusätzlich Verschwenkungen aufgebaut, die die Sicherheit erhöhen. Mit Einbau eines Pollers in der Georgengasse können die Verschwenkungen auf Höhe des Reichsküchenmeisters entfallen.",
+          "Das Nachtfahrverbot für den inneren Altstadtkern besteht bereits seit vielen Jahren. 2014 wurde im Rahmen des Parkraumkonzeptes das Nachtfahrverbot für die Zeit zwischen 19 – 6 Uhr für den Fahrzeugverkehr abgeändert und besteht seither. Anwohner bzw. Fahrzeugführer, die in dieser Zeit einfahren müssen, können sich hierzu im Straßenverkehrsamt eine Ausnahmegenehmigung ausstellen lassen. Jedoch wird das Verbot durch viele unberechtigte Fahrzeugführer missachtet und der Verkehr nimmt immer weiter zu.",
+          "Der Poller würde nach der Einmündung Milchmarkt eingebaut werden, so dass der Kapellenplatz weiterhin zu jederzeit angefahren werden kann."
+        ],
+        "costs": [
+          "Kosten für den Poller mit Einbau ca. 35.000,00 Euro. Haushaltsmittel sind in Form von Haushaltsresten vorhanden. Die Mittel werden im Städtebauförderprogramm (Projektfonds zur Innenstadtentwicklung) mit bis zu 90% gefördert. Die Maßnahme muss bis Ende September abgerechnet sein."
+        ],
+        "decision": [
+          "Der Einbau eines Pollers in der Georgengasse nach der Einmündung Milchmarkt wird genehmigt."
+        ]
+      }
+    },
+    {
+      "number": "6",
+      "title": "Beantragung einer Anschlussförderung Klimaschutzmanagement",
+      "reference": "VL-91/2024",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Klimaschutzmanagement Stadt Rothenburg",
+        "background": [
+          "Die Erstellung des integrierten Klimaschutzkonzepts wird derzeit über das Förderprogramm 4.1.8 A) des NKI über einen Zeitraum von zwei Jahren zu 100 % gefördert. Es gibt eine Anschlussförderung 4.1.8 B), welche die Stelle des Klimaschutzmanagements zur Umsetzung der Maßnahmen aus diesem Konzept zu 40 % (oder 60 % bei Finanzschwäche) bezuschusst. Zusätzlich wird eine Akteursbeteiligung, begleitende Öffentlichkeitsarbeit und eine Prozessunterstützung durch externe Dienstleister von 15 Tagen über den gesamten Bewilligungszeitraum gefördert. Der Projektträger verlangt, dass die Förderung spätestens 6 Monate vor Ende des Förderprogramms 4.1.8 A) beantragt werden muss.",
+          "Der Förderzeitraum beträgt drei Jahre (01.11.2024-30.10.2027) und setzt voraus, dass 16-20 Klimaschutzmaßnahmen umgesetzt oder zumindest gestartet werden. Die Verwaltung hat in dem anhängenden Dokument 19 Maßnahmen ausgewählt, welche sie durchzuführen vorschlägt."
+        ],
+        "costs": [
+          "Beim Projektträger werden insgesamt 300.203,03 € beantragt. Bei einer Förderquote von 40 % fallen für die Kommune Kosten in Höhe von 180.121,82 € an. Wenn die Finanzschwäche festgestellt wird, erhält die Stadt eine Förderquote von 60 %, wodurch sich die Kosten auf 120.081,21 € reduzieren würden."
+        ],
+        "decision": [
+          "Der Stadtrat beschließt, dass der Förderantrag für die Anschlussförderung gestellt wird."
+        ]
+      }
+    },
+    {
+      "number": "7",
+      "title": "Gebührenanpassung der Unterrichtsgebühren der Städtischen Musikschule zum 1.10.2024 (neues Schuljahr) und die damit verbundene Änderung der Gebührenordnung",
+      "reference": "VL-56/2024",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Rothenburg Tourismus Service",
+        "background": [
+          "Die Städtische Musikschule zählt zu den maßgeblichen Bildungseinrichtungen Rothenburgs und trägt mit ihrem Lehrangebot in den Bereichen Streich-, Blech -und Holzblasinstrumente, Schlagzeug, Gitarre, Klavier, Musikalische Früherziehung und musikalische Grundausbildung wesentlich zur Profilierung Rothenburgs als moderner Bildungsstandort bei.",
+          "Die Gebühren sind das letzte Mal zum Schuljahr 2005/2006 erhöht worden. 2015 kam eine Gebühr für Urheberrechte (Gegenfinanzierung unseres Kopiervertrages) dazu. Auf Grund der lange zurückliegenden letzten Gebührenerhöhung ist es notwendig, über eine Erhöhung der Unterrichtsgebühren nachzudenken. Wir sind bei der als Anlage beigefügten Neuberechnung der Gebührenordnung von unserer am meisten nachgefragten Unterrichtsform (30 Min. Einzelunterricht) mit einer Erhöhung um monatlich 7 Euro von 43 Euro auf nun 50 Euro ausgegangen. Da Erhöhungen erst einmal eine unpopuläre Maßnahme darstellen, kann über die Auswirkungen hinsichtlich von Abmeldungen/Anmeldungen für das Schuljahr 2024/2025 keine Aussage getroffen werden. Erfahrungen anderer vergleichbarer Musikschulen, die ebenfalls ihre Gebühren in diesem Rahmen erhöht haben, zeigen aber, dass natürlich die Gefahr besteht, Schülerinnen und Schüler zu verlieren bzw. weniger Anmeldungen zu haben. Deshalb ist jede Gebührenerhöhung, auch wenn es angebracht ist, für eine Musikschule immer ein höchst sensibles Thema."
+        ],
+        "costs": [
+          "Eine Erhöhung der Unterrichtsgebühren, wie vorgeschlagen, würde eine geschätzte Mehreinnahme von ca. 26.365 Euro ergeben. Diese Hochrechnung basiert auf den Gebühreneinnahmen und der Unterrichtsstruktur des Haushaltsjahres 2023, kann aber auch niedriger oder höher ausfallen, da die Unterrichtsstruktur für das neue Schuljahr 2024/2025 nicht vorhersehbar ist."
+        ],
+        "decision": [
+          "Der Stadtrat beschließt die Neufassung der Gebührensatzung für die Städt. Musikschule Rothenburg ob der Tauber (Anlage 2) ab dem 01.10.2024."
+        ]
+      }
+    },
+    {
+      "number": "8",
+      "title": "Langfristige Erhöhung der Eintrittspreise des RothenburgMuseums",
+      "reference": "VL-49/2024",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Rothenburg Tourismus Service",
+        "background": [
+          "Die Eintrittspreise des RothenburgMuseums sind seit dem Jahr 2018 nicht mehr erhöht worden. Im Vergleich mit anderen Museen in der Region liegen die Preise des RothenburgMuseums eher im Mittelfeld. Mit den neuen Ausstellungen ab der zweiten Jahreshälfte 2024 wird sich das Haus moderner präsentieren. Damit ist eine Erhöhung der Eintrittspreise um einen Euro ab Juni 2024 gerechtfertigt. Dadurch liegt das RothenburgMuseum dann preislich auf einer Ebene mit Stadtmuseen ähnlicher Größe, und es werden die neuen Formate und Produkte preislich berücksichtigt."
+        ],
+        "costs": [
+          "Ab Juni 2024 werden die Einnahmen durch Eintrittspreise steigen."
+        ],
+        "decision": [
+          "Der Stadtrat beschließt, dass die Eintrittspreise des RothenburgMuseums ab dem 1. Juni 2024 lt. Anlage erhöht werden."
+        ]
+      }
+    },
+    {
+      "number": "9",
+      "title": "Benutzungs- und Entgeltordnung des RothenburgMuseums",
+      "reference": "VL-86/2024",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Rothenburg Tourismus Service",
+        "background": [
+          "Museen sind nicht nur interessante und lehrreiche Orte, sondern sie verfügen auch oft über attraktive, historisch bedeutsame Räumlichkeiten, so auch das RothenburgMuseum. Deutschlandweit haben das viele Städte erkannt und stellen ihre Ausstellungsräume auch als Mieträume für private oder gewerbliche Veranstaltungen zur Verfügung. Zum Beispiel ist die Durchführung von Trauungen in vielen Museen ein attraktives und nachgefragtes Angebot (bspw. GRIMMWELT Kassel).",
+          "Das RothenburgMuseum bietet nicht nur ein historisches Ambiente, sondern ist mit seinen Räumlichkeiten und dem Innenhof ein malerischer Ort für Veranstaltungen mannigfachen Zuschnitts. Darüber hinaus wird das RothenburgMuseum durch die erweiterte Nutzung des Hauses eine Stärkung als kulturelles und stadtgesellschaftliches Zentrum für Rothenburg erfahren. Und nicht zuletzt können durch die vorgeschlagene Benutzungs- und Entgeltordnung weitere Einnahmen generiert werden."
+        ],
+        "costs": [
+          "Weitere Einnahmen durch Veranstaltungen."
+        ],
+        "decision": [
+          "Der Stadtrat beschließt, dass die neue Benutzungs- und Entgeltverordnung des Rothenburg-Museums ab dem 26. April 2024 in Kraft tritt."
+        ]
+      }
+    },
+    {
+      "number": "10",
+      "title": "Ausschuss für Kultur und Tourismus – Abberufung von Herrn Uwe Weinhardt als Beirat und Neubestellung von Herrn Martin Wegele",
+      "reference": "VL-89/2024",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "OB/RD Vorzimmer OB und RD",
+        "background": [
+          "Der Stadtrat hat in der Sitzung am 29.10.2020 die Schaffung von Beiräten für den Bauausschuss und den Ausschuss für Kultur und Tourismus für die Stadtratsperiode 2020-2026 beschlossen.",
+          "Mit Beschluss VL-272/2020 1. Ergänzung vom 26.11.2020 wurde Herr Uwe Weinhardt auf Vorschlag für den Bereich Historische Vereine als Beirat im Ausschuss für Kultur und Tourismus bestellt.",
+          "Nach Mitteilung des Vereins Historisches Festspiel hat es nun eine Vorstandsänderung gegeben. Demnach wird gebeten, Herrn Weinhardt auch von seinem Amt als Beirat zu entbinden. Seitens des Vereins wird der 1. Vorsitzende Herr Martin Wegele als Nachrücker benannt. Als seine Stellvertreterin soll Frau Laura Roeder Gonzalez fungieren."
+        ],
+        "costs": [],
+        "decision": [
+          "1. Herr Uwe Weinhardt wird von seinem Amt als Beirat im Ausschuss für Kultur und Tourismus abberufen.",
+          "2. Herr Martin Wegele wird in den Beirat des Ausschusses für Kultur und Tourismus berufen. Als seine Stellvertreterin wird Frau Laura Roeder Gonzalez berufen."
+        ]
+      }
+    },
+    {
+      "number": "11",
+      "title": "Trade- und Presseveranstaltung USA",
+      "reference": "VL-83/2024",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Rothenburg Tourismus Service",
+        "background": [
+          "Ein Vertreter des Rothenburg Tourismus Service soll an der Trade- und Presseveranstaltung (Germany Marketplace und Travel Advisors Receptions) der Deutschen Zentrale für Tourismus in Montreal (Kanada) sowie Houston (Texas) und Teaneck (New Jersey), USA vom 16.- 19.09.2024 teilnehmen (Reisezeitraum 14. – 22.09.2024).",
+          "Der US-Markt war 2023 erneut der stärkste internationale Quellmarkt für Rothenburg ob der Tauber. Mithilfe des Trade- und Presseevents in einer kanadischen Stadt und zwei amerikanischen Städten soll die Präsenz Rothenburgs in den kanadischen und US-Medien und die Beziehung zu den Medienvertretern sowie zu der Reiseindustrie gestärkt werden.",
+          "Für Rothenburg ob der Tauber sind die USA der stärkste Auslandsmarkt (47.606 ÜN im Jahr 2023). Entscheidend ist auch die Ø-Wertschöpfung am einzelnen Gast: Kanadier und US-Amerikaner in Rothenburg ob der Tauber geben unseren Erkenntnissen nach mindestens 83 % mehr aus als ein deutscher Gast.",
+          "Gerade für die Veranstaltungsschwerpunkte in 2025 und 2026 werden die USA ein wichtiger Quellmarkt sein."
+        ],
+        "costs": [
+          "Die Kosten belaufen sich auf 5.200 € für die Teilnahme an den Veranstaltungen, zusätzlich ca. 3.500 € für Flüge und Übernachtungen. Gesamtkosten 8.700 €"
+        ],
+        "decision": [
+          "Der Stadtrat beschließt die Teilnahme des Rothenburg Tourismus Service an der Trade- und Presseveranstaltung USA der Deutschen Zentrale für Tourismus."
+        ]
+      }
+    },
+    {
+      "number": "12",
+      "title": "Verlängerung des Weihnachtsmarktes 2025",
+      "reference": "VL-82/2024",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Gewerbeamt",
+        "background": [
+          "1. Der Rothenburger Reiterlesmarkt eröffnet traditionell immer am Freitag vor dem 1. Advent und endet am 23.12.",
+          "Bei Weihnachtsmärkten gibt es inzwischen einen harten Konkurrenzkampf. Gab es vor 40 Jahren nur ca. 450 Märkte, sind es inzwischen mehr als 3.000 geworden. Weihnachtsmärkte sind für ihre Standorte zentrale Umsatzbringer. Die Wertschöpfung liegt nicht allein bei den Beschickern des Weihnachtsmarktes sondern auch bei der Hotellerie und Gastronomie, beim Einzelhandel und bei Handwerksbetrieben.",
+          "Für Rothenburg ob der Tauber liegt der Anteil an Übernachtungen in der Weihnachtsmarktzeit bei ca. 15 % des Gesamtjahres. Die ausrichtenden Städte stehen vermehrt in hartem Wettbewerb um nationale und internationale Gäste. Mit inzwischen mehrheitlich Mitte November beginnenden Märkten begeben sich die \"späten Märkte\" wie Nürnberg, Würzburg und Rothenburg ob der Tauber zunehmend ins Abseits von Weihnachtsmarkt-Reiserouten. Um Rothenburg und unseren Weihnachtsmarkt wieder mehr in den Fokus zu rücken, sollten verschiedene Lösungsansätze diskutiert werden.",
+          "Die Stellungnahmen des Stadtmarketings Rothenburg, des Bayerischen Hotel- und Gaststättenverbands Rothenburg und der örtlichen Vereine liegen vor.",
+          "Es ergeben sich 4 Lösungsansätze für den Rothenburger Weihnachtsmarkt ab 2025:",
+          "a) Die Dauer des Weihnachtsmarktes wird nicht verlängert. Der Markt beginnt weiterhin am Freitag vor dem 1. Advent. Der Märchenwald im Märchenzauber wird weiterhin wie bisher im November durchgeführt und soll durch mehr Aktionen gestärkt werden.",
+          "b) Wie a), jedoch wird zusätzlich zum Märchenwald im Märchenzauber versucht, einen Märchenmarkt mit verschiedensten Verkaufsständen und Imbiss und Ausschank zu etablieren.",
+          "c) Die Dauer des Weihnachtsmarktes wird um eine Woche verlängert. Der Markt beginnt eine Woche früher als bisher. Am Totensonntag bleibt der Weihnachtsmarkt geschlossen. Der Märchenwald im Märchenzauber beginnt ebenfalls eine Woche früher.",
+          "d) Der Weihnachtsmarkt beginnt 2 Wochen früher als bisher geplant. Am Totensonntag bleibt der Markt geschlossen. Am Volkstrauertag soll der Weihnachtsmarkt erst um 13 Uhr geöffnet werden. Der Märchenwald im Märchenzauber beginnt ebenfalls 2 Wochen früher.",
+          "2. Bei der Nachbesprechung zum Weihnachtsmarkt 2023 wurde von den Beschickern angeregt, die Öffnungszeiten am Sonntag um eine Stunde zu verkürzen, sprich von 20:00 Uhr auf 19.00 Uhr. In dieser Zeit sind auf dem Weihnachtsmarkt nur noch wenige Besucher und die Kaufkraft nimmt deutlich ab.",
+          "Es wird vorgeschlagen, ab dem Jahr 2025 die Öffnungszeiten an Sonntagen um eine Stunde zu verkürzen und den Markt um 19.00 Uhr zu schließen."
+        ],
+        "costs": [
+          "Keine – allgemeine Gebührenerhöhung für 2025 vorgesehen"
+        ],
+        "decision": [
+          "Zu 1. Es soll der Lösungsansatz ……. weiterverfolgt werden.",
+          "Zu 2. Die Öffnungszeiten des Reiterlesmarktes werden ab dem Jahr 2025 an Sonntagen um eine Stunde verkürzt. Der Markt schließt demnach an Sonntagen um 19.00 Uhr."
+        ]
+      }
+    },
+    {
+      "number": "13",
+      "title": "Vergaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "13.1",
+      "title": "Rathaus – Sanierung Nordgiebel, Vergabe der Natursteinarbeiten",
+      "reference": "VL-72/2024",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Zentrale Vergabestelle",
+        "background": [
+          "Am Nordgiebel des Rathauses sind Sanierungsarbeiten erforderlich. Es ist vorgesehen, die Fassade des gesamten Nordgiebels inklusive Strebepfeiler sowie die Rückseite des Giebels zu bearbeiten. Zusätzlich sollen Fenstergewände im Innenraum der Dachgeschosse gesichert werden. An den Fassaden müssen dringende Maßnahmen hinsichtlich Verkehrssicherheit und Wasserführung erledigt werden.",
+          "1. Verfahren:",
+          "Die Arbeiten wurden auf Grundlage der Vergabe- und Vertragsordnung für Bauleistungen (VOB/A) in Verbindung mit der Bekanntmachung des Bayerischen Staatsministeriums des Innern und für Integration über die Vergabe von Aufträgen im kommunalen Bereich vom 31.07.2018, die zuletzt durch Bekanntmachung vom 09.09.2023 geändert worden ist, im Wege einer beschränkten Ausschreibung ohne Teilnahmewettbewerb ausgeschrieben.",
+          "2. Anzahl der Bieter:",
+          "11 geeignete Fachbetriebe wurden zur Angebotsabgabe aufgefordert. Bis zum Ablauf der Angebotsfrist gingen 3 Angebote form- und fristgerecht ein.",
+          "3. Beteiligte:",
+          "Die Prüfung und Wertung erfolgte durch das beauftragte Architekturbüro BERGER Architektur und Denkmalpflege GmbH, Rothenburg ob der Tauber. Diese schlagen vor, die Arbeiten an die Firma Herzig GmbH zu vergeben.",
+          "4. Vergabevorschlag:",
+          "Die eingereichten Angebote wurden auf Einhaltung der gestellten Anforderungen, insbesondere in rechnerischer, technischer und wirtschaftlicher Hinsicht geprüft. Die Bieter haben die Eignung zur Auftragsausführung nachgewiesen und alle erforderlichen Nachweise eingereicht. Zuschlagskriterium ist der Preis. Das Angebot vom 08.04.2024 der Firma Herzig GmbH Steinatelier, Grimmschwinderstraße 16, 91625 Schnelldorf mit brutto 154.173,92 € inklusive eines bedingungslosen Preisnachlasses in Höhe von 4% enthält die niedrigste Angebotssumme. Es wird daher vorgeschlagen, der Firma Herzig GmbH, Schnelldorf den Auftrag zu erteilen."
+        ],
+        "costs": [
+          "Haushaltsmittel stehen bei den HhSt. 0.0689.5000 aus dem laufenden Bauunterhalt zur Verfügung. Kostenschätzung: brutto 188.847,05 €; Auftragssumme: brutto 154.173,92 €.",
+          "Minderkosten: 34.673,12 €"
+        ],
+        "decision": [
+          "Der Auftrag über die Natursteinarbeiten zur Sanierung des Nordgiebels am Rathaus wird der Fa. Herzig GmbH - Steinatelier, Grimmschwinderstraße 16, 91625 Schnelldorf erteilt. Auftragsgrundlage ist das Angebot vom 08.04.2024 Die Auftragssumme beträgt brutto 154.173,92 € inklusive eines bedingungslosen Preisnachlasses in Höhe von 4%."
+        ]
+      }
+    },
+    {
+      "number": "14",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "15",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

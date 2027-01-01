@@ -1,7 +1,7 @@
 {
   "himmelweiher": {
     "search": "Himmelweiher",
-    "matches": 14,
+    "matches": 20,
     "items": [
       {
         "meeting": "2025-02-27",
@@ -39,7 +39,7 @@
   },
   "reichsstadthalle": {
     "search": "Reichsstadthalle",
-    "matches": 36,
+    "matches": 41,
     "items": [
       {
         "meeting": "2026-12-17",
@@ -77,8 +77,16 @@
   },
   "mittelschule": {
     "search": "Mittelschule",
-    "matches": 39,
+    "matches": 49,
     "items": [
+      {
+        "meeting": "2024-12-19",
+        "date": "2024-12-19",
+        "committee": "Stadtrat",
+        "number": "2",
+        "title": "Überplanmäßige Ausgaben bei HhSt. 1.2130.9831 Investitionszuweisung an Zweckverband, Investitionsumlage Schulverband Valentin-Ickelsamer-Mittelschule",
+        "isLinked": true
+      },
       {
         "meeting": "2026-07-13-finanz",
         "date": "2026-07-13",
@@ -102,14 +110,6 @@
         "number": "2",
         "title": "Entstehung eines Bikeparks auf dem landwirtschaftlichen Grundstück, Flst.Nr. 2219, Leonhardshöh, in der Nähe des Schulzentrums Valentin-Ickelsamer-Mittelschule, Reichsstadtgymnasium und Montessorischule",
         "isLinked": false
-      },
-      {
-        "meeting": "2025-05-22",
-        "date": "2025-05-22",
-        "committee": "Stadtrat",
-        "number": "5",
-        "title": "Bestellung eines zusätzlichen Verbandsrates für den Schulverband Valentin-Ickelsamer-Mittelschule",
-        "isLinked": false
       }
     ]
   },
@@ -120,7 +120,7 @@
   },
   "grundschule": {
     "search": "Grundschule",
-    "matches": 137,
+    "matches": 157,
     "items": [
       {
         "meeting": "2026-10-19-bau",
@@ -158,39 +158,39 @@
   },
   "gewerbegebiet-nord": {
     "search": "Gewerbegebiet Nord",
-    "matches": 19,
+    "matches": 27,
     "items": [
       {
-        "meeting": "2021-12-16",
-        "date": "2021-12-16",
+        "meeting": "2022-06-30",
+        "date": "2022-06-30",
+        "committee": "Stadtrat",
+        "number": "7",
+        "title": "Erschließung Gewerbegebiet Nord, Rothenburg ob der Tauber - Tiefbauarbeiten – Nachtrag 1",
+        "isLinked": true
+      },
+      {
+        "meeting": "2022-06-30",
+        "date": "2022-06-30",
         "committee": "Stadtrat",
         "number": "8",
-        "title": "Gewerbegebiet Nord - Viergruppiger Kindergarten in Containerbauweise",
-        "isLinked": false
+        "title": "Haushaltsüberschreitung bei HhSt. 1.4646.9400 Containerkita an der Würzburger Straße",
+        "isLinked": true
       },
       {
-        "meeting": "2019-10-24",
-        "date": "2019-10-24",
+        "meeting": "2022-06-30",
+        "date": "2022-06-30",
         "committee": "Stadtrat",
-        "number": "4",
-        "title": "Bebauungsplan Nr. XXXI \"Gewerbegebiet Nord\"; 1. Abwägung der eingegangen Stellungnahmen der Träger öffentlicher Belange, Behörden und der Öffentlichkeit im Rahmen der frühzeitigen Beteiligung 2. Billigungs- und Auslegungsbeschluss zur öffentlichen Auslegung und zur Beteiligung der Träger öffentlicher Belange, Behörden und Nachbargemeinden",
-        "isLinked": false
+        "number": "9.1",
+        "title": "4-gruppige Interimskindertagesstätte in Containerbauweise – Außenanlagen",
+        "isLinked": true
       },
       {
-        "meeting": "2019-09-26",
-        "date": "2019-09-26",
+        "meeting": "2022-02-24",
+        "date": "2022-02-24",
         "committee": "Stadtrat",
-        "number": "9.5",
-        "title": "Gewerbegebiet Nord, Rothenburg ob der Tauber – Kanalbauarbeiten",
-        "isLinked": false
-      },
-      {
-        "meeting": "2019-05-23",
-        "date": "2019-05-23",
-        "committee": "Stadtrat",
-        "number": "4",
-        "title": "Bebauungsplan Nr. XXXI \"Gewerbegebiet Nord\"; Billigungs- und Auslegungsbeschluss für die frühzeitige Beteiligung der Öffentlichkeit, der Behörden, der Träger öffentlicher Belange sowie der Nachbargemeinden",
-        "isLinked": false
+        "number": "5.1",
+        "title": "Erschließung Gewerbegebiet Nord, Rothenburg ob der Tauber – Tiefbauarbeiten",
+        "isLinked": true
       }
     ]
   },
@@ -226,8 +226,32 @@
   },
   "bauhof": {
     "search": "Bauhof",
-    "matches": 32,
+    "matches": 40,
     "items": [
+      {
+        "meeting": "2022-03-31",
+        "date": "2022-03-31",
+        "committee": "Stadtrat",
+        "number": "4",
+        "title": "Haushaltsberatung Teil 3",
+        "isLinked": true
+      },
+      {
+        "meeting": "2024-11-28",
+        "date": "2024-11-28",
+        "committee": "Stadtrat",
+        "number": "8",
+        "title": "Städtischer Bauhof, Rothenburg ob der Tauber – Beschaffung von Fahrzeugen",
+        "isLinked": false
+      },
+      {
+        "meeting": "2022-04-28",
+        "date": "2022-04-28",
+        "committee": "Stadtrat",
+        "number": "13.2",
+        "title": "Städt. Bauhof, Am Igelsbach 15, Rothenburg ob der Tauber – Europaweite Ausschreibung eines Geräteträgers als Ersatzbeschaffung für den Unimog U430",
+        "isLinked": false
+      },
       {
         "meeting": "2020-01-30",
         "date": "2020-01-30",
@@ -235,28 +259,12 @@
         "number": "10",
         "title": "Verrechnung Bauhofleistungen – Verrechnung von Zusatzzeichen zu Verkehrszeichen",
         "isLinked": false
-      },
-      {
-        "meeting": "2017-09-28",
-        "date": "2017-09-28",
-        "committee": "Stadtrat",
-        "number": "11",
-        "title": "Planung und Bau einer Kalthalle am städt. Bauhof, Am Igelsbach 15, Rothenburg ob der Tauber - Architektenleistungen",
-        "isLinked": false
-      },
-      {
-        "meeting": "2017-03-13-bau",
-        "date": "2017-03-13",
-        "committee": "Bauausschuss",
-        "number": "4.2",
-        "title": "Städt. Bauhof Rothenburg ob der Tauber, Am Igelsbach 15; Erweiterungsbau - Waschplatzüberdachung",
-        "isLinked": false
       }
     ]
   },
   "wolffstrasse": {
     "search": "Wolffstraße",
-    "matches": 11,
+    "matches": 20,
     "items": [
       {
         "meeting": "2026-06-25",
@@ -294,8 +302,16 @@
   },
   "rothenburgmuseum": {
     "search": "RothenburgMuseum",
-    "matches": 16,
+    "matches": 23,
     "items": [
+      {
+        "meeting": "2022-03-31",
+        "date": "2022-03-31",
+        "committee": "Stadtrat",
+        "number": "4",
+        "title": "Haushaltsberatung Teil 3",
+        "isLinked": true
+      },
       {
         "meeting": "2026-07-06-kultur",
         "date": "2026-07-06",
@@ -319,20 +335,12 @@
         "number": "5",
         "title": "Bilanz und Ausblick RothenburgMuseum, inklusive Bilanz \"Kultur im Klosterhof\"",
         "isLinked": false
-      },
-      {
-        "meeting": "2025-03-31-kultur",
-        "date": "2025-03-31",
-        "committee": "Kulturausschuss",
-        "number": "4",
-        "title": "Bilanz und Ausblick RothenburgMuseum, inklusive Vorschau \"Kultur im Klosterhof\"",
-        "isLinked": false
       }
     ]
   },
   "georgengasse-markt-kirchplatz": {
     "search": "Georgengasse",
-    "matches": 12,
+    "matches": 14,
     "items": [
       {
         "meeting": "2026-02-26",
@@ -351,6 +359,14 @@
         "isLinked": true
       },
       {
+        "meeting": "2024-04-25",
+        "date": "2024-04-25",
+        "committee": "Stadtrat",
+        "number": "5",
+        "title": "Einbau eines Pollers in der Georgengasse; Verbesserung der Sicherheit bei Veranstaltungen und Einhaltung des Nachtfahrverbotes im inneren Altstadtkern",
+        "isLinked": false
+      },
+      {
         "meeting": "2017-02-13-bau",
         "date": "2017-02-13",
         "committee": "Bauausschuss",
@@ -362,7 +378,7 @@
   },
   "bruecke-noerdlinger-strasse": {
     "search": "Brücke Nördlinger",
-    "matches": 5,
+    "matches": 9,
     "items": [
       {
         "meeting": "2026-05-21",
@@ -389,12 +405,12 @@
         "isLinked": true
       },
       {
-        "meeting": "2021-06-24",
-        "date": "2021-06-24",
+        "meeting": "2022-03-31",
+        "date": "2022-03-31",
         "committee": "Stadtrat",
-        "number": "8",
-        "title": "Geh- und Radwegbrücke Nördlinger Straße",
-        "isLinked": false
+        "number": "4",
+        "title": "Haushaltsberatung Teil 3",
+        "isLinked": true
       }
     ]
   },
@@ -430,7 +446,7 @@
   },
   "nuschweg": {
     "search": "Nuschweg",
-    "matches": 5,
+    "matches": 7,
     "items": [
       {
         "meeting": "2025-03-27",
@@ -441,26 +457,34 @@
         "isLinked": false
       },
       {
+        "meeting": "2023-11-30",
+        "date": "2023-11-30",
+        "committee": "Stadtrat",
+        "number": "2",
+        "title": "Ehem. Brauhaus, Nuschweg 2, Rothenburg ob der Tauber - Auswahl einer Planungsvariante und Aufstellungsbeschluss des Bebauungsplanes Nr. XXVI \"Brauhausareal\" sowie die 15. Tektur des Flächennutzungsplans",
+        "isLinked": false
+      },
+      {
+        "meeting": "2023-05-25",
+        "date": "2023-05-25",
+        "committee": "Stadtrat",
+        "number": "10",
+        "title": "Ehem. Brauhaus, Nuschweg 2, Rothenburg ob der Tauber - Grundsatzbeschluss",
+        "isLinked": false
+      },
+      {
         "meeting": "2019-07-25",
         "date": "2019-07-25",
         "committee": "Stadtrat",
         "number": "5.2",
         "title": "Verkauf des ehem. Brauhauses, Nuschweg 2, Rothenburg ob der Tauber - Investorenangebotsverfahren - Feststellung des Bewertungsergebnisses",
         "isLinked": false
-      },
-      {
-        "meeting": "2018-11-29",
-        "date": "2018-11-29",
-        "committee": "Stadtrat",
-        "number": "9",
-        "title": "Ehem. Brauhaus, Nuschweg 2, Rothenburg ob der Tauber - Grundsatzentscheidung über zukünftige Nutzung",
-        "isLinked": false
       }
     ]
   },
   "spitalgasse": {
     "search": "Spitalgasse",
-    "matches": 66,
+    "matches": 68,
     "items": [
       {
         "meeting": "2026-02-26",
@@ -536,7 +560,7 @@
   },
   "jugendzentrum": {
     "search": "Jugendzentrum",
-    "matches": 12,
+    "matches": 13,
     "items": [
       {
         "meeting": "2021-05-20",
@@ -574,7 +598,7 @@
   },
   "friedhof": {
     "search": "Friedhof",
-    "matches": 25,
+    "matches": 29,
     "items": [
       {
         "meeting": "2026-11-26",
@@ -612,7 +636,7 @@
   },
   "kreuzung-bettenfeld-schnepfendorf": {
     "search": "Schnepfendorf",
-    "matches": 9,
+    "matches": 10,
     "items": [
       {
         "meeting": "2026-10-01",
@@ -639,18 +663,18 @@
         "isLinked": false
       },
       {
-        "meeting": "2017-09-18-bau",
-        "date": "2017-09-18",
-        "committee": "Bauausschuss",
-        "number": "2.5",
-        "title": "Bauvoranfrage - Neubau eines Einfamilienhauses, Schnepfendorf 7 (Flur-Nr. 838)",
+        "meeting": "2023-05-25",
+        "date": "2023-05-25",
+        "committee": "Stadtrat",
+        "number": "9.1",
+        "title": "Ortsverbindungsstraße Leuzenbronn-Schnepfendorf - Straßenbauarbeiten",
         "isLinked": false
       }
     ]
   },
   "stadtbuecherei": {
     "search": "Stadtbücherei",
-    "matches": 14,
+    "matches": 16,
     "items": [
       {
         "meeting": "2014-10-23",
@@ -688,7 +712,7 @@
   },
   "stadtarchiv": {
     "search": "Stadtarchiv",
-    "matches": 18,
+    "matches": 19,
     "items": [
       {
         "meeting": "2015-10-01-finanz",
@@ -718,7 +742,7 @@
   },
   "campus": {
     "search": "Campus",
-    "matches": 17,
+    "matches": 21,
     "items": [
       {
         "meeting": "2025-09-25",
@@ -737,26 +761,26 @@
         "isLinked": false
       },
       {
+        "meeting": "2024-07-25",
+        "date": "2024-07-25",
+        "committee": "Stadtrat",
+        "number": "3",
+        "title": "Zuschussantrag „Freunde und Förderer des Campus Rothenburg e.V.“",
+        "isLinked": false
+      },
+      {
         "meeting": "2018-07-09-bau",
         "date": "2018-07-09",
         "committee": "Bauausschuss",
         "number": "4.1",
         "title": "Außenanlagen Campusparkplatz, Hornburgweg 26, Rothenburg ob der Tauber - Pflasterarbeiten",
         "isLinked": false
-      },
-      {
-        "meeting": "2015-12-17",
-        "date": "2015-12-17",
-        "committee": "Stadtrat",
-        "number": "3",
-        "title": "Campus Rothenburg der Hochschule Ansbach Übernahme der Betriebskosten",
-        "isLinked": false
       }
     ]
   },
   "musikschule": {
     "search": "Musikschule",
-    "matches": 16,
+    "matches": 18,
     "items": [
       {
         "meeting": "2025-09-25",
@@ -775,27 +799,35 @@
         "isLinked": false
       },
       {
+        "meeting": "2024-04-25",
+        "date": "2024-04-25",
+        "committee": "Stadtrat",
+        "number": "7",
+        "title": "Gebührenanpassung der Unterrichtsgebühren der Städtischen Musikschule zum 1.10.2024 (neues Schuljahr) und die damit verbundene Änderung der Gebührenordnung",
+        "isLinked": false
+      },
+      {
         "meeting": "2015-07-30",
         "date": "2015-07-30",
         "committee": "Stadtrat",
         "number": "6",
         "title": "Änderung der Gebührensatzung der städtischen Musikschule",
         "isLinked": false
-      },
-      {
-        "meeting": "2015-07-23-finanz",
-        "date": "2015-07-23",
-        "committee": "Finanzausschuss",
-        "number": "4",
-        "title": "Vertrag zum Kopieren von Noten in Musikschulen",
-        "isLinked": false
       }
     ]
   },
   "mehrzweckhalle": {
     "search": "Mehrzweckhalle",
-    "matches": 81,
+    "matches": 84,
     "items": [
+      {
+        "meeting": "2022-10-27",
+        "date": "2022-10-27",
+        "committee": "Stadtrat",
+        "number": "9.1",
+        "title": "Mehrzweckhalle, Friedrich-Hörner-Weg 11, Rothenburg ob der Tauber - Generalüberholung der Sonnenschutzanlagen",
+        "isLinked": false
+      },
       {
         "meeting": "2021-02-11",
         "date": "2021-02-11",
@@ -819,20 +851,12 @@
         "number": "5",
         "title": "Kostenaufstellung Errichtung und Betrieb Mehrzweckhalle",
         "isLinked": false
-      },
-      {
-        "meeting": "2018-07-26",
-        "date": "2018-07-26",
-        "committee": "Stadtrat",
-        "number": "5",
-        "title": "Mehrzweckhalle, Friedrich-Hörner-Weg 11, Strom- und Wasserkosten - Haushaltsüberschreitung",
-        "isLinked": false
       }
     ]
   },
   "klingentor": {
     "search": "Klingentor",
-    "matches": 6,
+    "matches": 7,
     "items": [
       {
         "meeting": "2026-02-26",
@@ -862,7 +886,7 @@
   },
   "bauschuttdeponie": {
     "search": "Gothsteige",
-    "matches": 8,
+    "matches": 11,
     "items": [
       {
         "meeting": "2026-11-26",
@@ -873,27 +897,27 @@
         "isLinked": false
       },
       {
+        "meeting": "2023-04-27",
+        "date": "2023-04-27",
+        "committee": "Stadtrat",
+        "number": "8.2",
+        "title": "Wertstoffhof, An der Gothsteige 10, Rothenburg ob der Tauber – Neubau eines Wertstoffhofs",
+        "isLinked": false
+      },
+      {
+        "meeting": "2023-01-19",
+        "date": "2023-01-19",
+        "committee": "Stadtrat",
+        "number": "2",
+        "title": "Neubau eines Wertstoffhofes an der Gothsteige 10, Rothenburg ob der Tauber Weiterführung der Baumaßnahme - Beauftragung weiterer Stufen des Ingenieurvertrages",
+        "isLinked": false
+      },
+      {
         "meeting": "2018-07-26",
         "date": "2018-07-26",
         "committee": "Stadtrat",
         "number": "8.3",
         "title": "Müllumladestation, An der Gothsteige 10, Rothenburg ob der Tauber - Baumeisterarbeiten",
-        "isLinked": false
-      },
-      {
-        "meeting": "2017-05-08-bau",
-        "date": "2017-05-08",
-        "committee": "Bauausschuss",
-        "number": "5.2",
-        "title": "Errichtung von Grundwassermessstellen im Bereich der Inertabfalldeponie An der Gothsteige 10",
-        "isLinked": false
-      },
-      {
-        "meeting": "2013-04-25",
-        "date": "2013-04-25",
-        "committee": "Stadtrat",
-        "number": "8.4",
-        "title": "Neubau einer Lager- und Gerätehalle, An der Gothsteige, Rothenburg ob der Tauber - Zimmererarbeiten",
         "isLinked": false
       }
     ]

@@ -1,0 +1,236 @@
+{
+  "meeting": {
+    "committee": "council",
+    "date": "2022-06-30",
+    "time": "19:00",
+    "location": "Reichsstadthalle, Großer Saal"
+  },
+  "exportedAt": "2022-06-23",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 19.05.2022",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Nachbestellung von Mitgliedern des Migrationsbeirates",
+      "reference": "VL-147/2022",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Amt für soziale Angelegenheiten",
+        "background": [
+          "In der Stadtratssitzung am 19.05.2022 (VL – 113/2022) wurden die Mitglieder der Beiräte bestellt. Durch einen Übertragungsfehler wurden zwei Mitglieder des Migrationsbeirates, Frau Monica Baudracco-Kastner und Frau Terhas Klenk nicht aufgeführt."
+        ],
+        "costs": [],
+        "decision": [
+          "Frau Monica Baudracco-Kastner und Frau Terhas Klenk werden als stimmberechtigte Mitglieder in den Migrationsbeirat bestellt. Die Bestellung erfolgt bis zum 18.05.2024."
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "title": "Verlegung des Waldkindergartens am Sengelhof; Antrag der Fraktion der CSU",
+      "reference": "VL-117/2022",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Am 28.01.21 (VL-20/2021) hat sich der Stadtrat nach eingehender Diskussion mehrheitlich für den Standort des Waldkindergartens am „Sengelhof“ entschieden. In der damaligen Vorlage wurden insgesamt drei in Frage kommende Flächen vorgestellt. Neben dem Sengelhof waren dies eine Waldfläche am Schwimmbad an der Nördlinger Straße und eine Waldfläche am Hammerberg bei Herrnwinden. Ein konkreter Vorschlag wurde seitens der Verwaltung nicht unterbreitet, jedoch ein Kriterienkatalog für die Entscheidung mitvorgelegt.",
+          "Die Fläche am Waldschwimmbad erfüllte die wenigsten Kriterien, insbesondere sprach sich die AWO als Träger gegen diesen Standort aus.",
+          "Beim Standort am Hammerberg fielen insbesondere die eingeschränkte Zustimmung der AWO als Träger, die fehlende Zustimmung des Jagdpächters, die relativ kleine Waldfläche sowie die noch erforderliche Rodung der benötigten Flächen negativ ins Gewicht.",
+          "Frau Koch von der AWO hat sich Anfang Mai 2022 die Waldfläche am Hammerberg nochmals angesehen. Die Örtlichkeit hat weiterhin alle, im Entscheidungsprozess bereits ausgiebig dargestellten Nachteile. Die Rodungsarbeiten wären zudem noch aufwändiger, da der Wald seit dem vergangenen Jahr noch mehr zugewachsen ist. Außerdem liegt zwischenzeitlich auch eine Aussage der Kindergartenaufsicht vor, die einen Zaun zur Staatsstraße für notwendig hält.",
+          "Die AWO ist weiterhin bereit, den Standort am Sengelhof zu betreiben, nicht jedoch einen Waldkindergarten am Hammerberg.",
+          "Die Verwaltung hat den Antrag der CSU-Fraktion auf Verlegung des Waldkindergartens vom Standort am Sengelhof in Stadtnähe nochmals zum Anlass genommen, weitere Flächen für einen möglichen Standort zu prüfen.",
+          "A) Amerikanerwäldchen (südl. des Kletterwaldes):",
+          "Es handelt sich um einen fast reinen Eschenbestand mit einzelnen Bergahornbäumen und Eichen. Fast alle Bergahornbäume sind von der Rußrindenkrankheit befallen. Die Sporen des Rußrindenpilzes sind gesundheitsschädlich!",
+          "Grundsätzlich können alle Eschen vom Eschentriebsterben befallen werden. Einzelne sind bereits abgestorben. Das Eschentriebsterben führt zur Schwächung des Baumes (absterbende Triebe, Äste und Kronenteile) und kann bis zum vollständigen Absterben führen. Plötzlicher Windbruch inbegriffen. Es wäre eine permanente Überwachung des gesamten Bestandes auf Eschentriebsterben erforderlich.",
+          "B) Wald um das Bismarck-Denkmal:",
+          "Extrem totholzreicher Laubmischwald mit zahlreichen Biotopbäumen in einem ausgewiesenen FFH-Lebensraumtyp (Waldmeister-Buchenwald). Scheidet aufgrund des Totholzreichtums aus. Außerdem wäre vermutlich eine artenschutzrechtliche Prüfung gemäß FFH-Schutzgebietsverordnung notwendig.",
+          "C) Wiese/Wald am Essigkrug",
+          "Keine Möglichkeit den Wagen zu stellen. Bestand sehr eschenreich (Eschentriebsterben).",
+          "D) Schützenberg/Heiligenberg (Wald westl. Kläranlage)",
+          "Relativ steile Hanglage. Eschenanteil zwischen 30% am Oberhang bis 70% am Unterhang. Scheidet aufgrund der Topographie und des hohen Eschenanteils aus.",
+          "Zu bedenken ist auch, dass bei einer Verlegung zusätzliche Kosten anfallen würden u.a. für den Rückbau der bereits hergerichteten Infrastrukturflächen beim Sengelhof, erneute Baugenehmigung mit Planungskosten, Herrichten der erforderlichen Infrastruktur an neuer Fläche.",
+          "Aus all den genannten Punkten schlägt die Verwaltung daher vor, den Antrag der CSU-Fraktion abzulehnen."
+        ],
+        "costs": [
+          "Bei einer Verlegung können die Kosten wegen der derzeitigen Entwicklung im Bausektor nur sehr grob geschätzt werden, würden aber sicherlich mehrere 10 Tsd. € betragen."
+        ],
+        "decision": [
+          "Der Antrag der CSU-Fraktion auf Verlegung des Waldkindergartens vom Standort am Sengelhof in Stadtnähe wird abgelehnt."
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "USA Presse-Event, USA Marketplace & Roadshow und Kanada Media & Travel Advisor Reception",
+      "reference": "VL-124/2022",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Rothenburg Tourismus Service",
+        "background": [
+          "Ein Vertreter des Rothenburg Tourismus Service soll am USA-Presse Event, Marketplace und Roadshow und Media & Travel Advisor Reception in Kanada vom 12.-24.10.2022 teilnehmen (Reisezeitraum 11. – 25.10.2022).",
+          "Die Veranstaltungen bieten Möglichkeiten zur Kontaktaufnahme zu bestehenden, in den letzten zwei Jahren aber zu kurz gekommenen Partnern sowie neuen Partnern der Reisebranche und der Presse. Es dient insbesondere zur Vertiefung bestehender Kontakte in den Märkten. Die USA sind traditionell der wichtigste Quellmarkt aus Übersee für Rothenburg ob der Tauber. Nach zwei Jahren Corona Zwangspause ist es jetzt wichtig, im Markt wieder Präsenz zu zeigen.",
+          "Ablauf / Programm",
+          "Presse-Event, USA",
+          "12.10.2022: Washington DC, Presseveranstaltung",
+          "13.10.2022: New York City, Presseveranstaltung",
+          "14.10.2022: Transfer nach Detroit",
+          "Marketplace & Roadshow, USA",
+          "16.10.2022: Briefing Dinner für deutsche Partner in Detroit",
+          "17.10.2022: Reception mit Travel Advisors in Detroit",
+          "18.10.2022: Flug von Detroit nach Minneapolis & Reception mit Travel Advisors in Minneapolis 19.10.2022: Flug von Minneapolis nach Chicago, IL & Welcome Dinner mit US-Reiseveranstaltern",
+          "20.10.2022: Marketplace mit US- Reiseveranstaltern in Chicago",
+          "Media & Travel Advisor Reception, Kanada",
+          "24.10.2022: Presseveranstaltung und Reception mit Travel Advisors in Toronto",
+          "Für Rothenburg ob der Tauber sind die USA und Kanada zusammengenommen der stärkste Auslandsmarkt (58.775 ÜN im Jahr 2019)."
+        ],
+        "costs": [
+          "Die Kosten belaufen sich auf insgesamt 11.250 € für die Teilnahme an den Veranstaltungen:",
+          "– 5.500 € Presse-Event, USA",
+          "– 4.350 € Marketplace & Roadshow, USA",
+          "– 1.400 € Media & Travel Advisor Reception, Kanada",
+          "Zusätzlich ca. 5.500 € für Flüge und Übernachtungen.",
+          "Die Gesamtkosten liegen bei ca. 16.750 €."
+        ],
+        "decision": [
+          "Der Stadtrat beschließt die Teilnahme des RTS am USA Presse-Event, USA Marketplace & Roadshow und Kanada Media & Travel Advisor Reception."
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "title": "Genehmigung einer Auslandsdienstreise für Herrn Oberbürgermeister Dr. Naser",
+      "reference": "VL-149/2022",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "OB/RD Vorzimmer OB und RD",
+        "background": [
+          "Die Hochschule Ansbach möchte die Bekanntheit Rothenburgs im Ausland und insbesondere in den USA nutzen, um am Campus Rothenburg Angebote für internationale Studentinnen und Studenten zu etablieren. Angedacht sind Austauschprogramme und sog. Summer Schools, also Bildungsangebote während der Zeit der amerikanischen Semesterferien. Oberbürgermeister Dr. Naser hat deshalb Kontakt zum Flagler College in Saint Augustine, Florida, aufgenommen, dem College, an dem er in der Vergangenheit als Gastprofessor tätig war. Auch das Flagler College möchte sein internationales Angebot ausbauen und ist sehr daran interessiert, eine dauerhafte Verbindung nach Rothenburg aufzubauen. Ziel der Auslandsdienstreise ist, die Möglichkeiten einer Kooperation zwischen der Hochschule Ansbach und Flagler College auszuloten. Von Seiten der Hochschule Ansbach werden drei bis vier Vertreter an der Reise teilnehmen, darunter der Präsident und die Vize-Präsidentin. Die Dienstreise ist für den Zeitraum vom 20. September bis zum 25. September 2022 geplant.",
+          "Von amerikanischer Seite wurde außerdem angeregt, eine Kooperation nicht nur auf akademischer, sondern auch auf touristischer und unternehmerischer Ebene anzustreben. Bei einem ersten Ideenaustausch wurde das Thema Weihnachten als verbindendes Element zwischen Rothenburg und Saint Augustine identifiziert. In Saint Augustine werden zur Weihnachtszeit die sogenannten \"Nights of Lights\" veranstaltet, die jedes Jahr mehrere Zehntausend Besucher anziehen. Die \"Nights of Lights\" könnten um einen Weihnachtsmarkt nach deutschem Vorbild erweitert werden, so die erste Idee. Von amerikanischer Seite ist man daher sehr erfreut, dass sich ein Vertreter der Firma Käthe Wohlfahrt bereiterklärt hat, während des Aufenthalts der Delegation in Saint Augustine ebenfalls anwesend zu sein."
+        ],
+        "costs": [
+          "Ca. 2.500 Euro für die Reisekosten (Flug, Mietwagen, Kraftstoff, Übernachtung) des Oberbürgermeisters.",
+          "Die Reisekosten der Vertreter der Hochschule Ansbach und von Käthe Wohlfahrt gehen nicht zu Lasten der Stadt."
+        ],
+        "decision": [
+          "Die oben angeführte Dienstreise für Herrn Oberbürgermeister Dr. Naser im Zeitraum vom 20. - 25.09.2022 wird genehmigt."
+        ]
+      }
+    },
+    {
+      "number": "6",
+      "title": "Ausstellung zum „Rothenburger Weg“ im RothenburgMuseum",
+      "reference": "VL-135/2022",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Rothenburg Tourismus Service",
+        "background": [
+          "Auf der Grundlage des Stadtratsbeschlusses vom 16. Dezember 2021 hat im Frühjahr 2022 der Steuerkreis der LEADER Region an der Romantischen Straße e.V. per Umlaufbeschlussverfahren das Ausstellungsprojekt zum Rothenburger Weg mehrheitlich befürwortet. Seitens der LEADER Geschäftsstelle sind am 24. Mai 2022 die Unterlagen zum offiziellen Förderantrag eingegangen. Bei kommunalen Projekten ist für einen LEADER Antrag grundsätzlich immer ein formalen Bedingungen gerecht werdender Beschluss des jeweiligen Stadtrats erforderlich, da ja u.a. die Nachhaltigkeit und Dauerhaftigkeit des Projektes sichergestellt werden muss. Für den nunmehr finalen Antrag wird ein unterzeichneter und gestempelter Beschlussbuchauszug benötigt.",
+          "Rothenburgs Besonderheit in Stadtbild und Architektur ist erst durch die beiden wissenschaftlichen Tagungen „Pittoresk – Rothenburg als Landschaftsgarten“ (April 2019) und „Der Rothenburger Weg“ (Juni 2021) zusammenhängend erschlossen worden. Im Kern haben beide Tagungen die architektonische und stadtplanerische Alleinstellung Rothenburg ob der Taubers erschlossen. Die Alleinstellung des Rothenburger Stadtbildes ist seit Ende des 19. Jh. zugleich Basis für den touristischen Erfolg der Stadt.",
+          "Die geplante Ausstellung soll nun die übergreifenden Zusammenhänge von architektonischer Substanz, Stadtbild und Rezeption schlüssig aufbereiten und sowohl Gästen wie Einheimischen sinnfällig vor Augen führen. Es geht hier um ein Stück Rothenburger Identität, weshalb der Ausstellungsort RothenburgMuseum zutreffend gewählt ist. Die Ausstellung wird als Dauerausstellung konzipiert werden und soll im Kreuzgang oder auf der Galerie (1. OG) prominent ihren Ort finden.",
+          "Die drei Teilbereiche der vor allem auf visuelle Wirksamkeit abstellenden Ausstellung werden sein:",
+          "a. Wiederaufbau: Wieso kam es zum „Rothenburger Weg“? Wieso war den Rothenburgern die Wahrung des stimmigen Stadtbildes so wichtig? Worin liegt gar der „Outstanding Universal Value“?",
+          "b. Besonderheiten der Rothenburger Stadtbildentwicklung und der Rothenburger Architektur in Mittelalter und Früher Neuzeit",
+          "c. Rezeption Rothenburgs als Musterbeispiel des „malerischen (pittoresken) Architekturstils“ (hierin wird auch die Sonderausstellung „Rothenburg in London“ aufgehen)",
+          "Die Konzeption und die Durchführung der Ausstellung soll bei dem Team Hanns Berger, Dr. Nils Schinker und Edith von Weitzel-Mudersbach liegen. Ein entsprechendes Angebot liegt der Dienststelle V vor.",
+          "Die Ausstellung soll zum Oktober 2023 fertiggestellt sein. Das Ausstellungsprojekt reiht sich nahtlos in die bislang LEADER geförderten Tagungen 2019 und 2021 ein."
+        ],
+        "costs": [
+          "Siehe Kontenstelle 0.3000.6320 im Haushaltsansatz für 2022: Einkauf der Ausstellung inkl. Konzeption, Grafik und Material für 70.000 EUR.",
+          "LEADER-Förderung: 60% vom Netto, dies bedeutet einen Rückfluss von 35.000 EUR"
+        ],
+        "decision": [
+          "Der Stadtrat befürwortet das Ausstellungsprojekt zum Rothenburger Weg gemäß dem erstellten Grobkonzept und der vorliegenden Kostenberechnung vom 25.05.2022 mit Gesamtnettokosten in Höhe von 58.700,00 € zuzüglich der Umsatzsteuer von 19 %. Die Finanzierung und der laufende Betrieb mit den damit verbundenen Unterhaltskosten für das gesamte Projekt werden von der Stadt Rothenburg ob der Tauber für die geltende Zweckbindungsfrist getragen. Dem Förderantrag wird das Einvernehmen erteilt und eine LEADER Förderung über die LAG Region an der Romantischen Straße e. V. beantragt."
+        ]
+      }
+    },
+    {
+      "number": "7",
+      "title": "Erschließung Gewerbegebiet Nord, Rothenburg ob der Tauber - Tiefbauarbeiten – Nachtrag 1",
+      "reference": "VL-137/2022",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Die Fa. Rossaro Bauunternehmung GmbH & Co. KG, Aalen, erhielt am 25.02.2022 den Auftrag über obengenannte Arbeiten mit einer Auftragssumme von EUR 373.464,28 (inkl. 1,5 % Preisnachlass ohne Bedingung)",
+          "Von der Fa. Rossaro wurde am 17.05.2022 ein Nachtragsangebot Nr. 1 in Höhe von EUR 32.732,40 vorgelegt. Im Wesentlichen setzt sich der Nachtrag 1 aus zusätzlich für den Frostschutz erforderliches, anzuschaffendes Vorsiebmaterial, einer Sickerleitung und einem Leerrohr für die Telekom, zusammen.",
+          "Ebenso wurde eine Kostenverfolgung vom Ingenieurbüro Planungsschmiede Braun, Würzburg, vorgelegt, aus welcher sich zusätzliche Mehrkosten in Höhe von EUR 18.489,10, ergeben. Die detaillierte Zusammensetzung der Mehrkosten ist in der beigefügten Anlage ersichtlich."
+        ],
+        "costs": [
+          "Die Mittel sind in der Vorlage VL-148/2022 als außerplanmäßige Ausgabe in der Stadtratssitzung vom 30.06.2022 auf der Haushaltsstelle 1.4646.9400 zu genehmigen."
+        ],
+        "decision": [
+          "Der Nachtrag in Höhe von EUR 32.732,40 der Fa. Rossaro Bauunternehmung GmbH & Co. KG, Aalen, auf Grundlage des Angebotes vom 17.05.2022, wird genehmigt.",
+          "Die Mehrkosten in Höhe von EUR 18.489,10 auf Grundlage der Kostenverfolgung des Ingenieurbüros Planungsschmiede Braun, Würzburg, werden genehmigt."
+        ]
+      }
+    },
+    {
+      "number": "8",
+      "title": "Haushaltsüberschreitung bei HhSt. 1.4646.9400 Containerkita an der Würzburger Straße",
+      "reference": "VL-148/2022",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Siehe Anlage."
+        ],
+        "costs": [
+          "Siehe Anlage."
+        ],
+        "decision": [
+          "Die überplanmäßigen Ausgaben i.H.v. 100.000 € bei der Haushaltsstelle 1.4646.9400 Aufstellung einer Container-Kita an der Würzburger Straße wird genehmigt."
+        ]
+      }
+    },
+    {
+      "number": "9",
+      "title": "Vergaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "9.1",
+      "title": "4-gruppige Interimskindertagesstätte in Containerbauweise – Außenanlagen",
+      "reference": "VL-138/2022",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Zentrale Vergabestelle",
+        "background": [
+          "Die Leistungsbeschreibung umfasst Arbeiten im Gewerbegebiet Nord der Stadt Rothenburg ob der Tauber. Es handelt sich dabei um die Außenanlagen der Interimskindertagesstätte. Der Betrieb soll Ende August 2022 aufgenommen werden.",
+          "1. Verfahren:",
+          "Die Vergabe der Bauleistungen erfolgt aufgrund der Vergabe- und Vertragsordnung (VOB/A) nach öffentlicher Ausschreibung.",
+          "2. Anzahl der Bieter",
+          "Bei dieser öffentlichen Ausschreibung forderte die Vergabestelle eine unbeschränkte Anzahl von Unternehmen öffentlich zur Abgabe von Angeboten auf. Acht interessierte Firmen haben sich mit den Vergabeunterlagen beschäftigt. Bis zum Ablauf der Angebotsfrist gingen drei wertbare Angebote form- und fristgerecht ein.",
+          "3. Beteiligte:",
+          "Die eingereichten Angebote wurden auf Einhaltung der gestellten Anforderungen, insbesondere in rechnerischer, technischer und wirtschaftlicher Hinsicht geprüft. Die Anbieter und deren Nachunternehmer haben die Eignung zur Auftragsausführung nachgewiesen. Das beauftragte Büro Planungsschmiede Braun, Würzburg schlägt vor, der bestbietenden Fa. FNB Pflaster- und Gartenbau GmbH, Unterheßbach 24, 91611 Lehrberg den Auftrag auf Grundlage des Angebotes vom 01.06.2022 zu erteilen. Die Angebotssumme beträgt brutto 210.692,15 €.",
+          "4. Vergabevorschlag der Zentralen Vergabestelle:",
+          "Die Zentrale Vergabestelle war in sämtliche Prozesse eingebunden und schließt sich dem Vergabevorschlag des freiberuflichen Tätigen an."
+        ],
+        "costs": [
+          "Haushaltsmittel stehen im Haushalt 2022 bei der Hhst. 1.4646.9400 vorbehaltlich der Genehmigung einer überplanmäßigen Ausgabe zur Verfügung. Kostenberechnung: brutto 174.038,75 €;",
+          "Auftragssumme: brutto 210.692,15 €; Mehrkosten: brutto 36.653,40 €. Die Angebotsendsumme liegt damit ca. 21 % über dem Ansatz der Kostenberechnung. Der Preise erscheinen insgesamt noch marktgerecht und angemessen. Eine vertragsgemäße und termingerechte Auftragserfüllung ist zu erwarten."
+        ],
+        "decision": [
+          "Der Auftrag für die Außenanlagen im Gewerbegebiet Nord der Stadt Rothenburg ob der Tauber für die 4-gruppige Interimskindertagesstätte in Containerbauweise wird der Fa. FNB Pflaster- und Gartenbau GmbH, Unterheßbach 24, 91611 Lehrberg erteilt. Auftragsgrundlage ist das Angebot vom 01.06.2022. Die Auftragssumme beträgt brutto 210.692,15 €."
+        ]
+      }
+    },
+    {
+      "number": "10",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "11",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

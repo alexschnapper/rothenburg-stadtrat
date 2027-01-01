@@ -1344,6 +1344,20 @@
     "manual": true
   },
   {
+    "date": "2021-05-10",
+    "committee": "finanz",
+    "title": "Finanzausschuss",
+    "agendaUrl": null,
+    "manual": true
+  },
+  {
+    "date": "2021-05-17",
+    "committee": "bau",
+    "title": "Bauausschuss",
+    "agendaUrl": null,
+    "manual": true
+  },
+  {
     "date": "2021-05-20",
     "committee": "council",
     "title": "Stadtrat",
@@ -1361,6 +1375,13 @@
     "date": "2021-07-22",
     "committee": "council",
     "title": "Stadtrat",
+    "agendaUrl": null,
+    "manual": true
+  },
+  {
+    "date": "2021-08-26",
+    "committee": "ferien",
+    "title": "Ferienausschuss",
     "agendaUrl": null,
     "manual": true
   },
@@ -1387,6 +1408,300 @@
   },
   {
     "date": "2021-12-16",
+    "committee": "council",
+    "title": "Stadtrat",
+    "agendaUrl": null,
+    "manual": true
+  },
+  {
+    "date": "2022-01-20",
+    "committee": "council",
+    "title": "Stadtrat",
+    "agendaUrl": null,
+    "manual": true
+  },
+  {
+    "date": "2022-01-27",
+    "committee": "council",
+    "title": "Stadtrat",
+    "agendaUrl": null,
+    "manual": true
+  },
+  {
+    "date": "2022-02-10",
+    "committee": "council",
+    "title": "Stadtrat",
+    "agendaUrl": null,
+    "manual": true
+  },
+  {
+    "date": "2022-02-24",
+    "committee": "council",
+    "title": "Stadtrat",
+    "agendaUrl": null,
+    "manual": true
+  },
+  {
+    "date": "2022-03-10",
+    "committee": "council",
+    "title": "Stadtrat",
+    "agendaUrl": null,
+    "manual": true
+  },
+  {
+    "date": "2022-03-31",
+    "committee": "council",
+    "title": "Stadtrat",
+    "agendaUrl": null,
+    "manual": true
+  },
+  {
+    "date": "2022-04-07",
+    "committee": "council",
+    "title": "Stadtrat",
+    "agendaUrl": null,
+    "manual": true
+  },
+  {
+    "date": "2022-04-28",
+    "committee": "council",
+    "title": "Stadtrat",
+    "agendaUrl": null,
+    "manual": true
+  },
+  {
+    "date": "2022-05-19",
+    "committee": "council",
+    "title": "Stadtrat",
+    "agendaUrl": null,
+    "manual": true
+  },
+  {
+    "date": "2022-06-30",
+    "committee": "council",
+    "title": "Stadtrat",
+    "agendaUrl": null,
+    "manual": true
+  },
+  {
+    "date": "2022-07-28",
+    "committee": "council",
+    "title": "Stadtrat",
+    "agendaUrl": null,
+    "manual": true
+  },
+  {
+    "date": "2022-08-25",
+    "committee": "ferien",
+    "title": "Ferienausschuss",
+    "agendaUrl": null,
+    "manual": true
+  },
+  {
+    "date": "2022-09-29",
+    "committee": "council",
+    "title": "Stadtrat",
+    "agendaUrl": null,
+    "manual": true
+  },
+  {
+    "date": "2022-10-27",
+    "committee": "council",
+    "title": "Stadtrat",
+    "agendaUrl": null,
+    "manual": true
+  },
+  {
+    "date": "2022-11-24",
+    "committee": "council",
+    "title": "Stadtrat",
+    "agendaUrl": null,
+    "manual": true
+  },
+  {
+    "date": "2022-12-22",
+    "committee": "council",
+    "title": "Stadtrat",
+    "agendaUrl": null,
+    "manual": true
+  },
+  {
+    "date": "2023-01-19",
+    "committee": "council",
+    "title": "Stadtrat",
+    "agendaUrl": null,
+    "manual": true
+  },
+  {
+    "date": "2023-02-09",
+    "committee": "council",
+    "title": "Stadtrat",
+    "agendaUrl": null,
+    "manual": true
+  },
+  {
+    "date": "2023-02-16",
+    "committee": "council",
+    "title": "Stadtrat",
+    "agendaUrl": null,
+    "manual": true
+  },
+  {
+    "date": "2023-03-09",
+    "committee": "council",
+    "title": "Stadtrat",
+    "agendaUrl": null,
+    "manual": true
+  },
+  {
+    "date": "2023-03-30",
+    "committee": "council",
+    "title": "Stadtrat",
+    "agendaUrl": null,
+    "manual": true
+  },
+  {
+    "date": "2023-04-27",
+    "committee": "council",
+    "title": "Stadtrat",
+    "agendaUrl": null,
+    "manual": true
+  },
+  {
+    "date": "2023-05-25",
+    "committee": "council",
+    "title": "Stadtrat",
+    "agendaUrl": null,
+    "manual": true
+  },
+  {
+    "date": "2023-06-29",
+    "committee": "council",
+    "title": "Stadtrat",
+    "agendaUrl": null,
+    "manual": true
+  },
+  {
+    "date": "2023-07-27",
+    "committee": "council",
+    "title": "Stadtrat",
+    "agendaUrl": null,
+    "manual": true
+  },
+  {
+    "date": "2023-09-28",
+    "committee": "council",
+    "title": "Stadtrat",
+    "agendaUrl": null,
+    "manual": true
+  },
+  {
+    "date": "2023-10-26",
+    "committee": "council",
+    "title": "Stadtrat",
+    "agendaUrl": null,
+    "manual": true
+  },
+  {
+    "date": "2023-11-30",
+    "committee": "council",
+    "title": "Stadtrat",
+    "agendaUrl": null,
+    "manual": true
+  },
+  {
+    "date": "2023-12-21",
+    "committee": "council",
+    "title": "Stadtrat",
+    "agendaUrl": null,
+    "manual": true
+  },
+  {
+    "date": "2024-01-18",
+    "committee": "council",
+    "title": "Stadtrat",
+    "agendaUrl": null,
+    "manual": true
+  },
+  {
+    "date": "2024-02-08",
+    "committee": "council",
+    "title": "Stadtrat",
+    "agendaUrl": null,
+    "manual": true
+  },
+  {
+    "date": "2024-02-29",
+    "committee": "council",
+    "title": "Stadtrat",
+    "agendaUrl": null,
+    "manual": true
+  },
+  {
+    "date": "2024-03-07",
+    "committee": "council",
+    "title": "Stadtrat",
+    "agendaUrl": null,
+    "manual": true
+  },
+  {
+    "date": "2024-03-21",
+    "committee": "council",
+    "title": "Stadtrat",
+    "agendaUrl": null,
+    "manual": true
+  },
+  {
+    "date": "2024-04-25",
+    "committee": "council",
+    "title": "Stadtrat",
+    "agendaUrl": null,
+    "manual": true
+  },
+  {
+    "date": "2024-05-16",
+    "committee": "council",
+    "title": "Stadtrat",
+    "agendaUrl": null,
+    "manual": true
+  },
+  {
+    "date": "2024-06-27",
+    "committee": "council",
+    "title": "Stadtrat",
+    "agendaUrl": null,
+    "manual": true
+  },
+  {
+    "date": "2024-07-25",
+    "committee": "council",
+    "title": "Stadtrat",
+    "agendaUrl": null,
+    "manual": true
+  },
+  {
+    "date": "2024-09-26",
+    "committee": "council",
+    "title": "Stadtrat",
+    "agendaUrl": null,
+    "manual": true
+  },
+  {
+    "date": "2024-10-24",
+    "committee": "council",
+    "title": "Stadtrat",
+    "agendaUrl": null,
+    "manual": true
+  },
+  {
+    "date": "2024-11-28",
+    "committee": "council",
+    "title": "Stadtrat",
+    "agendaUrl": null,
+    "manual": true
+  },
+  {
+    "date": "2024-12-19",
     "committee": "council",
     "title": "Stadtrat",
     "agendaUrl": null,

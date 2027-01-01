@@ -1,0 +1,42 @@
+{
+  "1": [
+    {
+      "text": [
+        "Die Niederschrift der Sitzung des öffentlichen Teils vom 29.06.2023 wird genehmigt."
+      ],
+      "result": [
+        "Einstimmig"
+      ]
+    }
+  ],
+  "2": [
+    {
+      "text": [
+        "Die Niederschrift der Sitzung des öffentlichen Teils vom 27.07.2023 wird genehmigt."
+      ],
+      "result": [
+        "Einstimmig"
+      ]
+    }
+  ],
+  "4": [
+    {
+      "text": [
+        "Der Stadtrat beschließt, dass sich die Stadt Rothenburg ob der Tauber an dem Projekt „Bürgerbus“ der ILE-Region Rothenburg ob der Tauber beteiligt."
+      ],
+      "result": [
+        "Einstimmig"
+      ]
+    }
+  ],
+  "10": [
+    {
+      "text": [
+        "Dem Antrag wird zugestimmt."
+      ],
+      "result": [
+        "8 Ja-Stimmen, 17 Gegenstimmen"
+      ]
+    }
+  ]
+}

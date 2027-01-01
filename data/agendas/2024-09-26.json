@@ -1,0 +1,344 @@
+{
+  "meeting": {
+    "committee": "council",
+    "date": "2024-09-26",
+    "time": "19:00",
+    "location": "Rathaus, Sitzungssaal"
+  },
+  "exportedAt": "2024-09-19",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 25.07.2024",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Baustellenplanung 2025 und 2026",
+      "reference": "MI-66/2024",
+      "proposal": {
+        "kind": "Mitteilungsvorlage",
+        "department": "Einwohnermeldeamt",
+        "background": [
+          "– Erläuterungen zu Marktplatz 2025",
+          "– welche Maßnahmen werden durchgeführt",
+          "– Einschränkungen Veranstaltungen, Außenbewirtschaftung, Verkehr usw.",
+          "– Erläuterungen zu Feuerkessel 2025",
+          "– welche Maßnahmen werden durchgeführt",
+          "– Einschränkungen Verkehr und Veranstaltungen",
+          "– Erläuterungen zu Georgengasse und Markt 2026",
+          "– welche Maßnahmen werden durchgeführt",
+          "– Einschränkungen für Verkehr und Betriebe"
+        ],
+        "costs": [
+          "Marktplatz: finanzielle Beteiligung beim Pflaster",
+          "Feuerkessel: Gesamtkosten ca. 535.000,00 Euro",
+          "Georgengasse: Kosten für Kanal und Pflaster"
+        ],
+        "decision": []
+      }
+    },
+    {
+      "number": "3",
+      "title": "Sanierung Feuerkessel",
+      "reference": "VL-237/2024",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Tiefbau Technik",
+        "background": [
+          "Für die Sanierung der Straße und des Kanals im Feuerkessel sind im Haushalt 2024 Mittel bereitgestellt. Die Maßnahme konnte in diesem Jahr nicht durchgeführt werden. Es ist nun beabsichtigt, die Arbeiten im kommenden Jahr 2025 auszuführen.",
+          "Erforderlich ist die Maßnahme, da der bestehende Kanal in einem schadhaften Zustand ist und außerdem durch die Baumaßnahme ein gehfreundlicher Belag vom Rathaus zum Grünen Markt und auch um das Rathaus zur Herrengasse verlegt werden kann.",
+          "Die Aufstellung der Weihnachtsbuden im Feuerkessel wurde bei der Planung berücksichtigt. Durch eine Ausschreibung noch im Jahr 2024 soll gewährleistet werden, dass mit der Baumaßnahme im März 2025 (wetterabhängig) begonnen werden kann, um zum Weindorf 2025 fertig zu werden. Über die Pfingstferien kann durchgearbeitet werden.",
+          "Die Maßnahme ist mit der Unteren Verkehrsbehörde abgestimmt."
+        ],
+        "costs": [
+          "Unter der Haushaltsstelle 1.6321.9510 „Sanierung Feuerkessel“ stehen aktuell 245.650,00 € zur Verfügung. Zusätzlich benötigt werden 85.000,00 €.",
+          "Unter der Haushaltsstelle 1.7009.9535 „Kanalsanierung Feuerkessel“ stehen 80.000,00 € zur Verfügung. Zusätzlich benötigt werden 70.000,00 €.",
+          "Die Maßnahme ist grundsätzlich durch Mittel aus der Städtebauförderung mit 60 % der förderfähigen Kosten zuschussfähig."
+        ],
+        "decision": [
+          "Die Maßnahme wird im Jahr 2025 gemäß beiliegender Planung vom 18.09.2024 durchgeführt. Die noch erforderlichen Mittel in Höhe von 85.000 € bei der Haushaltsstelle 1.6321.9510 und in Höhe von 70.000,00 € bei der Haushaltsstelle 1.7009.9535 werden im Vorgriff auf den Haushalt 2025 freigegeben."
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Winterbeleuchtung",
+      "reference": "VL-203/2024",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "WiFö Wirtschaftsförderung Stadt",
+        "background": [
+          "Der Stadtrat hat im Rahmen der Haushaltsberatungen für das Jahr 2024 beschlossen, zur Finanzierung neuer Weihnachtsbeleuchtung insgesamt 11.000 € bereitzustellen.",
+          "Zwei Anbieter für Weihnachtsbeleuchtung in öffentlichen Bereichen haben hierzu, nach einem persönlichen Besuch in der Rothenburger Innenstadt, konkrete Vorschläge für eine ergänzende Beleuchtung in der Winterzeit erarbeitet. Ziel der Maßnahmen ist es, eine einladende Atmosphäre zu schaffen und den Rothenburger Reiterlesmarkt gleichzeitig optisch aufzuwerten. Sowohl die Altstadt allgemein als auch der Weihnachtsmarkt erfahren durch ergänzende Beleuchtungselemente eine gestalterische Aufwertung. Dies führt wiederum zu einer deutlichen Steigerung der Aufenthaltsqualität für Bürgerinnen und Bürger sowie Gäste.",
+          "Stefanie Mälzer (Wirtschaftsförderin) wird in der Sitzung die verschiedenen Varianten sowie den erarbeiteten Vorschlag der Verwaltung mithilfe von Visualisierungen vorstellen. In einem ersten Schritt sollen das Rathaus, der Lichthof sowie der Georgsbrunnen am Marktplatz mit Lichtelementen ausgestattet werden. In einem weiteren Schritt sind auch Maßnahmen im Bereich Grüner Markt/ Feuerkessel denkbar."
+        ],
+        "costs": [
+          "Mittel sind im Haushalt 2024 eingeplant"
+        ],
+        "decision": [
+          "Die Verwaltung wird beauftragt, das Rathaus, den Lichthof und den Georgsbrunnen mit neuen Lichtelementen auszustatten."
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "title": "Städtische Beteiligung am Projekt \"Aufleben statt Leerstehen\"",
+      "reference": "VL-225/2024",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "WiFö Wirtschaftsförderung Stadt",
+        "background": [
+          "Die Verringerung von Leerständen und die Verhinderung neuer Leerstände ist das gemeinsame Ziel von Stadtmarketing Rothenburg ob der Tauber e.V. und Wirtschaftsförderung der Stadt. In enger Abstimmung und konstruktiver Zusammenarbeit wurden hierzu schon einige Schritte unternommen.",
+          "Damit die Zahl der Leerstände in der Rothenburger Altstadt nachhaltig verringert werden kann, sollten leerstehende Liegenschaften fachgerecht umgestaltet und bestehende Ladengeschäfte attraktiv ausgestaltet werden. Funktional gestaltete Ladenflächen und attraktiv ausgestattete Geschäfte versprechen eine höhere Wertschöpfung auf der Fläche selbst und steigern zudem die Attraktivität des Einzelhandelsstandorts Rothenburg, was die Akquise neuer Anbieter erheblich erleichtern würde. Der Stadtmarketing Rothenburg ob der Tauber e.V. hat sich daher in einem ersten Schritt (zweistufiges Verfahren) im Rahmen des Förderaufrufs „Starkes Stadtmarketing für lebendige Innenstädte“ um Fördermittel beworben. Durch das multifokale Projekt sollen – proaktiv – die Attraktivität der aktiven Ladengeschäfte erhöht und die Ansiedlung neuer Anbieter gefördert, mithin Leerstände nachhaltig reduziert werden.",
+          "Die Maßnahmen:",
+          "Unter dem Motto „Aufleben statt Leerstehen – neue Ideen für Rothenburgs Altstadtläden“ sind im Einzelnen diese Maßnahmen vorgesehen:",
+          "1. Impulsberatung „Infrastruktur & Sales“ durch Experten für Architektur, Technische Gebäudeausstattung, Ladengestaltung und Warenpräsentation: Dokumentation des Ist-Zustandes in ausgewählten Einkaufsstraßen",
+          "2. Generieren von Pop-Up-Nutzungen in ausgewählten Leerständen zur Forcierung innovativer Nutzungsideen",
+          "3. Ideenwettbewerb „Digitales Marketing“ durch den Campus Rothenburg der Hochschule Ansbach inklusive Ansiedlung einer innovativen Pop-Up-Nutzung in der Altstadt",
+          "Nachdem im ersten Bewerbungsverfahren gute Erfolgsaussichten für einen entsprechenden Förderantrag prognostiziert wurden, möchte der Stadtmarketingverein nun einen offiziellen Förderantrag stellen. Das Projekt soll in Kooperation mit der Stadt Rothenburg ob der Tauber und dem Campus Rothenburg der Hochschule Ansbach umgesetzt werden.",
+          "Die Förderung beträgt 50 % der zuwendungsfähigen Gesamtkosten, die insgesamt mindestens 50.000 Euro und maximal 200.000 Euro betragen müssen. Die Gesamtkosten des Projekts in Rothenburg belaufen sich auf 64.800 Euro."
+        ],
+        "costs": [
+          "Städtischer Zuschuss: ca. 20.200 Euro (wird in der Haushaltsplanung 2025 berücksichtigt)"
+        ],
+        "decision": [
+          "Die Verwaltung wird beauftragt, den Stadtmarketing Rothenburg ob der Tauber e.V. als Kooperationspartner bei der Antragstellung und bei einem positiven Förderbescheid bei der Umsetzung der Maßnahmen zu unterstützen sowie die erforderlichen Mittel im Haushalt anzusetzen."
+        ]
+      }
+    },
+    {
+      "number": "6",
+      "title": "Beschlussfassung über die Satzung der Grundsteuerhebesätze (Hebesatzsatzung)",
+      "reference": "VL-207/2024",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Im Hauptausschuss am 10.06.2024 sowie in der Stadtratssitzung am 25.06.2024 erhielten die Mitglieder erste Informationen zur Grundsteuer 2025 durch Herrn Fisch und Frau Gackstatter. Mit E-Mail vom 26.06.2024 erhielten alle Stadträte weitergehende Informationen zum aktuellen Stand der Grundsteuerreform seitens des Städtetages.",
+          "Die bisherigen Hebesätze verlieren mit dem aktuellen Hauptveranlagungszeitraum (31.12.2024 vgl. § 25 Abs. 2 GrStG) automatisch ihre Geltung. Daher sind die neuen Hebesätze in einer Satzung noch in 2024 für 2025 festzulegen.",
+          "Die Anlage 1 enthält die aktuelle Hochrechnung, wie sich die neuen Hebesätze bei der Stadt Rothenburg entwickeln. Das Szenario 3 ist bei beiden Hebesätzen die realistischste Hochrechnung.",
+          "Anhand dieser Hochrechnungen schlägt die Verwaltung folgende Hebesätze vor:",
+          "Grundsteuer A: Beibehaltung des aktuellen Hebesatzes 340% = 52.253,51 € (Mindereinnahmen von rund 13.500 € zum bisherigen Aufkommen)",
+          "Grundsteuer B: Beibehaltung des bisherigen Hebesatzes von 350 % = 2.127,583,99 € (ca. 200.000 € Mehreinnahmen zum bisherigen Aufkommen)",
+          "Mit den bisherigen Hebesätzen lag die Stadt Rothenburg o.d.T. im bayerischen Landesdurchschnitt. Eine Aussage zur Entwicklung der landesweiten Änderungen kann nicht getroffen werden. Es ist abzusehen, dass es zu deutlichen Verschiebungen kommen wird. Ein Vergleich wird, wenn überhaupt, nur eingeschränkt möglich sein.",
+          "Auf Grund der bisherigen Informationen hält die Verwaltung weiter daran fest, die Option der ermäßigten Hebesätze nach Art. 5 Abs. 1 i.V.m. Art. 4 Abs. 2, 3 und 4 BayGrStG nicht in Anspruch zu nehmen."
+        ],
+        "costs": [
+          "Grundsteuer A: Mindereinnahmen ca. 13.500 € Grundsteuer B: Mehreinnahmen ca. 200.000 €"
+        ],
+        "decision": [
+          "Der Stadtrat beschließt die Satzung über die Festsetzung der Grundsteuerhebesätze der Stadt Rothenburg ob der Tauber (Hebesatzsatzung) vom 26.09.2024."
+        ]
+      }
+    },
+    {
+      "number": "7",
+      "title": "Überplanmäßige Ausgaben bei HhSt. 0.0331.8412 Verzinsung von Steuererstattungen",
+      "reference": "VL-227/2024",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Siehe Anlage."
+        ],
+        "costs": [
+          "Siehe Anlage."
+        ],
+        "decision": [
+          "Die überplanmäßige Ausgabe in Höhe von 181.024 € bei HhSt. 0.0331.8412 wird genehmigt."
+        ]
+      }
+    },
+    {
+      "number": "8",
+      "title": "Jahresrechnung 2023 der Stadt Rothenburg ob der Tauber",
+      "reference": "VL-224/2024",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Siehe Anlagen."
+        ],
+        "costs": [
+          "Siehe Anlagen."
+        ],
+        "decision": [
+          "Das Ergebnis der Jahresrechnung 2023 der Stadt Rothenburg ob der Tauber wird zur Kenntnis genommen. Die Jahresrechnung 2023 wird dem Rechnungsprüfungsamt der Stadt zur örtlichen Prüfung weitergeleitet (Art. 103 Abs. 1 GO)."
+        ]
+      }
+    },
+    {
+      "number": "9",
+      "title": "Bayerische Landesausstellung 2028 in Rothenburg ob der Tauber: „Kinder in Mittelalter und Früher Neuzeit“",
+      "reference": "VL-230/2024",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Rothenburg Tourismus Service",
+        "background": [
+          "Bereits 2020 hatte der RTS den Kontakt zum Haus der Bayerischen Geschichte (HdBG) gesucht, um Chancen für eine Bayerische Landesausstellung auszuloten.",
+          "Nach mehreren Ortsbegehungen und verschiedenen thematischen Zugriffen besteht jetzt die Möglichkeit, für 2028 eine Bayerische Landesausstellung nach Rothenburg zu holen. Das zuständige Staatsministerium für Wissenschaft und Kunst hat dem Direktor des Hauses der Bayerischen Geschichte das Mandat für den Abschluss des Vertrages gegeben. Nach der Mitteilung im Hauptausschuss am 10.",
+          "Juni 2024, bei der das Thema von allen Fraktionen positiv aufgenommen wurde, ist die Vertragsfassung am 24. Juli 2024 im Haus der Bayerischen Geschichte wie in der Anlage dokumentiert finalisiert worden.",
+          "Der mit der Bayerischen Staatsregierung abgestimmte Arbeitstitel für eine",
+          "Bayerische Landesausstellung in Rothenburg ob der Tauber lautet „Kinder im Mittelalter und Frühen Neuzeit“. Die Themensetzungen des Hauses der Bayerischen Geschichte sind gleichermaßen geschichtspolitisch („Typisch Franken“, 2022 in Ansbach) wie marktgängig konzipiert. Das Thema „Kinder im Mittelalter und Früher Neuzeit“ ist sehr marktgängig angelegt und soll sich an ein breites, auch internationales Publikum wenden. Die zentralen Passagen der Bewerbung Rothenburgs lauteten:",
+          "„Für das Thema „Kindheit um 1500“ ist Rothenburg ob der Tauber geradezu prädestiniert. Große Teile der Stadtstruktur und des Stadtbilds entstammen der Wende vom Mittelalter zur Frühen Neuzeit: Besucher der Stadt empfinden den Gang durch eines der Altstadttore als Zeitreise, sie tauchen ein in ein geschlossenes Architekturbild mittelalterlicher und Renaissance-Architekturen: „Die Stadt als",
+          "Ganzes ist Denkmal“ sagte bereits der Doyen der deutschen Kunstgeschichte und Denkmalpflege Georg Dehio 1908. Wo anders als in Rothenburg ob der Tauber können Familien mit Kindern vergangene Lebenswelten anschaulich werden lassen.",
+          "Neben den vorbildlich erhaltenen Baudenkmälern sind dies unsere Rothenburger",
+          "Museen (Mittelalterliches Kriminalmuseum, RothenburgMuseum) und unser reichhaltiger Kalender an historischen Festen. Gerade bei unseren historischen",
+          "Festen wie den Pfingstfestspielen oder den Reichsstadt-Festtagen spielen Kinder Rothenburgs und des Umlands in historischen Gewandungen mit. Im „Meistertrunk“ spielen die sogenannten „Gnadenblägerle“ an der Seite der Bürgerfrauen sogar eine Schlüsselrolle – allein 60 Kinder füllen hier mit Ihrem begeisterten Theaterspiel die Bühne. Im Rahmen des Begleitprogramms einer Landesausstellung zu „Kindheit um",
+          "1500“ können die jüngsten Mitglieder unserer historischen Gruppen und Vereine sicherlich einen wertvollen Beitrag leisten.“",
+          "Bayerische Landesausstellungen sind ein international anerkanntes Qualitätssiegel. Wissenschaftliche Ansprüche und Qualität treffen auf Publikumsnähe, anschauliche Vermittlung und hohe Besucherfrequenz. Für den avisierten Ausstellungszeitraum vom Anfang Mai bis Anfang November 2028 ist die Zielmarke > 100.000 Besucher.",
+          "Für Rothenburg ob der Tauber wird eine Besucheranzahl angestrebt, die bei mindestens 120.000 Besuchern liegt (vergleichbar „Barock in Bayern und Böhmen“",
+          "2023 in Regensburg und Prag). Regelmäßige Umfragen des Hauses der Bayerischen Geschichte ergeben je Besucher durchschnittliche Tagesausgaben von 180 €.",
+          "Bayerische Landesausstellungen sind für die austragende Kommune stets nicht nur ein Imagegewinn, sondern auch Treiber der Bruttowertschöpfung. Bei einer Anzahl von 120.000 Besuchern und einem durchgesetzten Ticketpreis (inkl. Ermäßigungen) von 8 EUR würde allein der anteilige Eintrittskartenerlös für die Stadt Rothenburg ob der Tauber bei ca. 384.000 EUR liegen (40 % Rothenburg ob der Tauber, 60 %",
+          "HdBG). Die Gesamtwertschöpfung (Parkeinnahmen etc.) wird ungleich höher ausfallen.",
+          "Als Räumlichkeit kommt für das HdBG realistisch nur die Reichsstadthalle infrage.",
+          "Auch hier ist die verfügbare Gesamtfläche mit gerade einmal 750 qm immer noch zu gering, es fehlen für die Logistik und Dramaturgie einer Landesausstellung ca. 165 bis 200 qm. Diese fehlende Fläche lässt sich nur durch einen Vorbau im Eingangsbereich kompensieren. Für diesen Anbau sind zwei Varianten denkbar: eine dauerhafte (VAR 2) und eine temporäre (VAR 1): Siehe auch das pdf in Anlage „240911_Rothenburg_final“).",
+          "Aus Kostengründen wird seitens der Verwaltung die Variante 1 eines temporären Zeltanbaus befürwortet (siehe pdf „240911_Rothenburg_final“, Seite 9-",
+          "15). Für diesen Zeltanbau als temporäres Foyer zu der Reichsstadthalle sind ca. 150.000 EUR netto (wetterfester Zeltbau, Boden, technische Ausstattung, Möbel) zu veranschlagen. Die Planungs- und Steuerungskosten für den Zeltanbau können durch das Stadtbauamt oder andere Anbieter kompensiert werden.",
+          "Weitere relevante Kostenfaktoren ergeben sich aus dem Personalbedarf an Kasse, Garderobe, Aufsichten, Audioguide-Verleih, Shop, Reinigung und Sicherheit. Unter Einbeziehung von Stammpersonal aus dem RothenburgMuseum und der Tourist Information verbleiben hier für 185 Betriebstage Kosten von:",
+          "300.00 EUR für zusätzliches Personal (Kasse/Audio Guide/Aufsicht/Shop/Garderobe) 40.000 EUR für Reinigung",
+          "93.000 EUR für Sicherheitsdienst",
+          "Des weiteren ist ein Begleitprogramm anteilig mit 50.000 € zu veranschlagen.",
+          "Diese Kostenstruktur ist nur zu bewerkstelligen, indem 2028 das RothenburgMuseum ganzjährig geschlossen wird, und die Tourist Information vom Marktplatz 2 temporär an die Reichsstadthalle umzieht. Das RothenburgMuseum wird 2028 in die Revision gehen, die Tourist Information im EG der Ratstrinkstube kann 2028 renoviert werden. Ein Vorteil der Tourist Information an der Reichsstadthalle liegt darin, dass hier noch mehr Besucher für die Bayerische Landesausstellung gewonnen werden können. Der RTS wird ab 2025/2026 das Thema in die relevanten Auslandsmärkte mitvermarkten. Perspektivisch wird Rothenburg ob der Tauber über das Thema „Kindheit“ noch mehr zu einem nachhaltigen Familienreiseziel ausgebaut werden."
+        ],
+        "costs": [
+          "Kosten:",
+          "321.300 EUR temporärer Zeltanbau inkl. Installationen und Steuerungskosten Jangled Nerves 300.000 EUR zusätzlicher Personalbedarf",
+          "40.000 EUR Reinigungskosten",
+          "93.000 EUR Sicherheitsdienst",
+          "50.000 EUR Begleitprogramm",
+          "Gesamtkosten: 804.300 EUR",
+          "In der Gegenrechnung von realistisch veranschlagten Einnahmen von 384.000 EUR (120.000 Besucher) ergibt sich rein rechnerisch mit den genannten Parametern ein Defizit von ca. 420.300 EUR."
+        ],
+        "decision": [
+          "Der Stadtrat beschließt, dass der Vertrag über die Ausrichtung einer Bayerischen Landesausstellung in 2028 mit dem Haus der Bayerischen Geschichte in der vorliegenden Form geschlossen wird."
+        ]
+      }
+    },
+    {
+      "number": "10",
+      "title": "Kündigung der Mitgliedschaft im Bibliotheksverband Mittel- und Oberfranken e.V.",
+      "reference": "VL-205/2024",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Rothenburg Tourismus Service",
+        "background": [
+          "Seit vielen Jahren ist die Stadt Rothenburg für die Stadtbücherei Mitglied im Bibliotheksverband Mittel- und Oberfranken, der Serviceleistungen vor allem für kleinere Bibliotheken anbietet. Die Stadtbücherei Rothenburg benötigt und nutzt diese Serviceleistungen allerdings seit etlichen Jahren nicht mehr. Die Mitgliedschaft mit dem relativ geringen Beitrag (zuletzt 88,00 Euro) wurde weiter aufrecht erhalten vornehmlich aus Solidarität mit kleinen, nebenamtlich geführten Bibliotheken. Nun hat der Verband für das laufende Jahr eine Erhöhung des Mitgliedsbeitrags auf 110,00 Euro beschlossen, außerdem eine Einmalzahlung in Höhe von 500,00 Euro. Deshalb sollte die Mitgliedschaft nun gekündigt werden. Die Mitgliedschaft im Deutschen Bibliotheksverband, der bundesweit die Interessen der Bibliotheken vertritt, möchte die Stadtbücherei aufrechterhalten. Zur Kündigung der Mitgliedschaft ist in der Satzung folgendes vermerkt: „Jedes Mitglied kann zum Schluss des Kalenderjahres und unter Einhaltung einer einjährigen Kündigungsfrist aus dem Verband ausscheiden. Die Kündigungserklärung bedarf der Schriftform“. Deshalb schlägt die Stadtbücherei vor, die Mitgliedschaft fristgerecht zum Jahresende zu kündigen."
+        ],
+        "costs": [
+          "Ersparnis des Mitgliedsbeitrags in Höhe von derzeit 110,00 Euro sowie etwaige weitere Sonderzahlungen (zuletzt 500,00 Euro)"
+        ],
+        "decision": [
+          "Der Stadtrat beschließt, die Mitgliedschaft im Bibliotheksverband Mittel- und Oberfranken e.V. zu kündigen."
+        ]
+      }
+    },
+    {
+      "number": "11",
+      "title": "Veranstaltung am 28. Juni 2025 im Rahmen von „Uffrur!... on the road“",
+      "reference": "VL-231/2024",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Rothenburg Tourismus Service",
+        "background": [
+          "Der sogenannte „Bauernkrieg“ war 1525 ein Geschehen von immenser Tragweite und umfasste geografisch Gebiete vom heutigen Österreich, von der Schweiz, von ganz Oberschwaben, von Teilen Frankens und Mitteldeutschlands. Rothenburg ob der Tauber zählte zu den fränkischen Zentren der Erhebung des „Gemeinen Mannes“ und spielte vom 28. Juni 1525 bis 1. Juli 1525 eine Schlüsselrolle in der Strafaktion des Markgrafen Casimir von Brandenburg-Kulmbach (Hinrichtung von 25 Aufständigen). Bis auf den heutigen Tag bemerkenswert sind die in der Reichsstadt Memmingen (Allgäu) im März 1525 proklamierten 12 Artikel der oberschwäbischen Bauern: Neben der englischen Magna Charta von 1215 zählen die Memminger Artikel zu den ersten schriftlich ausformulierten Forderungen nach Menschen- und Freiheitsrechten. Hier kommt die Wirkungsgeschichte des „Bauernkrieges“ bis auf den heutigen Tag ins Spiel.",
+          "Über die Ereignisse des Jahres 1525 hinaus ist die bäuerliche Bewegung als „großartigster Revolutionsversuch des deutschen Volkes“ (Friedrich Engels 1850) gedeutet und sogar in die Nähe der französischen Revolution von 1789 gerückt worden. Im Vorfeld der Revolution von 1848 wurden die Erhebungen von 1525 aktiv erinnert, so beispielsweise von dem radikalen Demokraten Wilhelm Zimmermann, der 1841 – 1843 eine „Allgemeine Geschichte des großen Bauernkriegs“ verfasste. Über die Revolution von 1848 und die verfassungsgebende Paulskirchenversammlung 1849 schließt der Bauernkrieg dann auch an Grundprinzipien unserer heutigen freiheitlich demokratischen Grundordnung an. Unter der Frage der Freiheits- und Menschenrechte betrachtet haben die fernen Ereignisse von 1525 auch uns Heutigen noch viel zu sagen – nur in einer völlig anderen Sprache.",
+          "Im Auftrag des Ministeriums für Wissenschaft, Forschung und Kunst Baden-Württemberg richtet das Landesmuseum Stuttgart in Erinnerung an die Ereignisse von 1524/1525 eine Große Landesausstellung aus. Neben den beiden Ausstellungsorten Stuttgart und Bad Schussenried wird es 2025 auch ein mobiles Veranstaltungsformat geben namens „Uffrur!... on the road“. Dieses mobile Format wird in 17 Orten gastieren, auf Beschluss des Ministeriums für Wissenschaft, Forschung und Kunst Baden-Württemberg kann „Uffrur!... on the road“ auch in Memmingen (Allgäu) und Rothenburg ob der Tauber (Franken) gastieren. Zahlreiche interessierte Gastspielorte in Württemberg und Franken sind nicht zum Zuge gekommen, neben Memmingen wird Rothenburg ob der Tauber der einzige bayerische Partnerort sein.",
+          "Das mobile Format sieht eine zeitgemäße Inszenierung der historischen Situation von 1525 vor, es wird auf ca. 4 bis 5 Stunden angelegt sein und sehr stark mit einprägsamen Bildern und variablen Schauspielelementen arbeiten (siehe dazu das Pdf „06_08_24_Uffrur Konzept“ in Anlage. Die Produzenten dieses „Großen Welttheaters“ sind allesamt erfahrene Theatermacher mit nationalem wie internationalem Hintergrund (u.a. Festspiele Bregenz). Am 28. Juni 2025, auf den Tag genau 500 Jahre nach Einzug des Markgrafen Casimir von Brandenburg-Kulmbach, soll „Uffrur!... on the road“ ab 16 Uhr auf dem Marktplatz oder einem anderen repräsentativen Ort in Rothenburg ob der Tauber gastieren. Die theatrale Inszenierung auf dem Marktplatz oder an einem anderen Ort wird auch ein würdiges Gedenken an die Opfer des Aufstands vor 500 Jahren einschließen. Im deutschlandweiten Gedenkjahr 2025 wird die Veranstaltung am 28. Juni 2025 Rothenburgs zentraler Beitrag sein.",
+          "Wie die Kooperationsvereinbarung darlegt, liegen bei der Stadt die Kosten für Gestattung, Veranstalterhaftpflicht, Verkehrssicherungspflicht (Absperrung), allgemeine Sicherheit und logistische Unterstützung. Das Gastspiel samt Schauspielern etc. kostet die Stadt nichts. Es gilt das „Prinzip des geschlossenen Geldbeutels“. Gewünscht werden gastronomische Bewirtung, ggfs. noch ein Anschlusskonzert und die allgemeine Begleitung durch PR- und Marketingmaßnahmen."
+        ],
+        "costs": [
+          "Aufwendungen für Gestattung, Veranstalterhaftpflicht, Verkehrssicherungspflicht (Absperrung), allgemeine Sicherheit und logistische Unterstützung (Bauhofleistungen) ca. 2.500 EUR"
+        ],
+        "decision": [
+          "Der Stadtrat beschließt, dass die Veranstaltung „Uffrur!... on the road“ am 28. Juni 2025 auf dem Marktplatz bzw. einem anderen Platz laut Konzeption und gemäß Kooperationsvereinbarung stattfinden darf."
+        ]
+      }
+    },
+    {
+      "number": "12",
+      "title": "Bundesförderprogramm Gigabitausbau",
+      "reference": "VL-202/2024",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "WiFö Wirtschaftsförderung Stadt",
+        "background": [
+          "Die Gigabitförderung des Bundes wird seit Ende April dieses Jahres mit Veröffentlichung der Gigabit-Richtlinie 2.0 in der Änderungsfassung vom 30.04.2024 weitergeführt.",
+          "Im vergangenen Jahr hat die Stadt Rothenburg ob der Tauber einen Förderantrag nach Nr. 3.1 / 3.2 der Gigabit-Richtlinie 2.0 vom 31.03.2023 eingereicht. Der Antrag konnte aufgrund der erreichten Punktzahl gemäß Kriterienkatalog im Jahr 2023 nicht bewilligt werden. Dies liegt unter anderem am hohen eigenwirtschaftlichen Ausbaupotenzial.",
+          "Um die Fördermittel erneut beantragen zu können, musste ein Branchendialog sowie ein neues Markterkundungsverfahren nach § 4 der Gigabit-Rahmenregelung durchgeführt werden. Die Stadt Rothenburg ob der Tauber hat daher im Rahmen der Vorbereitung zur Antragstellung, einen Branchendialog über das Amt für Digitalisierung, Breitband und Vermessung in Ansbach sowie, beginnend am 28.06.2024, eine zweimonatige Markterkundung durchgeführt. Netzbetreiber konnten in diesem Zeitraum ihre aktuellen Bandbreiten sowie Planungen für einen eigenwirtschaftlichen Ausbau in Rothenburg ob der Tauber melden. Zudem wurden Möglichkeiten einer interkommunalen Zusammenarbeit geprüft.",
+          "Zur Sicherung der Fördermittel ist bis zum 30.09.2024 ein vorläufiger Förderantrag zu stellen. Dies dient zur Sicherung möglicher Fördermittel und ist zunächst mit keinen Kosten verbunden. Nach Eingang eines positiven Bescheides, kann dann ein Auswahlverfahren gestartet werden. Dabei wird mit Unterstützung des Breitbandberaters und unter Berücksichtigung der kalkulierten Infrastrukturkosten das förderfähige Ausbaugebiet festgelegt.",
+          "Der Fördersatz des Bundes beträgt grundsätzlich 50 Prozent der zuwendungsfähigen Ausgaben. Auf Grundlage der KofGibitR 2.0 wird der Freistaat die Bundesförderung soweit aufstocken, dass der Fördersatz insgesamt 90 Prozent beträgt. Der Zuwendungsempfänger hat somit einen Eigenmittelbetrag i. H. v. 10 Prozent der zuwendungsfähigen Ausgaben zu leisten."
+        ],
+        "costs": [],
+        "decision": [
+          "Die Verwaltung wird beauftragt, bis zum 30.09.2024 einen vorläufigen Förderantrag zur Sicherung von Fördermitteln im Bundesprogramm Gigabit-Richtlinie 2.0 in der Änderungsfassung vom 30.04.2024 zu stellen. Diese Zustimmung gilt auch für alle künftigen Gigabit-Förderaufrufe, sofern für den diesjährigen Aufruf keine Bewilligung erfolgt."
+        ]
+      }
+    },
+    {
+      "number": "13",
+      "title": "Bevollmächtigung des Vertreters der Stadt zur Beschlussfassung in der Gesellschafterversammlung der Stadtwerke Rothenburg o.d.T. GmbH: 1. Feststellung des Jahresabschlusses 2023 2. Verwendung des Jahresüberschusses 2023",
+      "reference": "VL-195/2024",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "OB/RD Vorzimmer OB und RD",
+        "background": [
+          "Der Aufsichtsrat der Stadtwerke Rothenburg o.d.T. GmbH hat den durch die Wirtschaftsprüfungsgesellschaft Göken, Pollak und Partner Treuhandgesellschaft mbH, Würzburg, geprüften Jahresabschluss und den Prüfbericht für das Geschäftsjahr 2023 sowie den Konzernabschluss der Stadtwerke Rothenburg o.d.T. GmbH und ihrer Tochtergesellschaften geprüft. Der uneingeschränkte Bestätigungsvermerk wurde durch den Wirtschaftsprüfer am 12.06.2024 erteilt.",
+          "Der Aufsichtsrat hat beschlossen, der Gesellschafterversammlung der Stadtwerke Rothenburg o.d.T. GmbH zu empfehlen, den vorgelegten und geprüften Jahresabschluss 2023 festzustellen, sowie die Gewinnverwendung wie untenstehend zu beschließen.",
+          "Der Jahresüberschuss liegt bei 2.980.873,52 €.",
+          "Im Geschäftsbericht (S. 7) ist ausgeführt, dass der Jahresüberschuss maßgeblich aus den Erträgen der Beteiligungen an den Erneuerbare-Energien-Gesellschaften in Höhe von 1.018.000 € sowie der Ausschüttung der Tochtergesellschaft ESB GmbH in Höhe von 1.553.000 € – die wieder als Kapitaleinlage der ESB GmbH zugeführt wurde – und einem Sondereffekt in ähnlicher Größenordnung aus der Stromeinspeisung des eigenen Blockheizkraftwerkes resultiert.",
+          "Der Stadtrat hat mit Beschluss vom 25.07.2013 (VL-239/2013) unter Ziff. 2 folgendes beschlossen:",
+          "„Vom Jahresüberschuss 2012 sind 25 v.H., das ergibt aufgerundet auf volle Tausend EUR einen Betrag von 240.000 €, an die Gesellschafterin Stadt Rothenburg ob der Tauber abzuführen. Der restliche Teil des Jahresüberschusses soll in die Gewinnrücklage eingestellt werden. Für die Folgejahre wird ebenfalls eine Ausschüttung von 25 % des jeweiligen Jahresüberschusses, aufgerundet auf volle Tausend EUR, festgelegt. Dies gilt bis auf Widerruf.“",
+          "Danach sollte bis auf Widerruf eine Ausschüttung von 25 % des Jahresüberschusses erfolgen.",
+          "Der Stadtrat hat mit Beschluss vom 29.09.2022 (VL-208/2022) die Höhe der Gewinnausschüttung modifiziert und unter Ziff. 3 folgenden Beschluss gefasst:",
+          "„Für die Folgejahre wird ebenfalls eine Ausschüttung von 25 % des jeweiligen Jahresüberschusses abzüglich der wieder in die Rücklage der ESB GmbH einzulegenden Gewinnausschüttung, aufgerundet auf volle Tausend Euro, festgelegt.“",
+          "Vom Jahresüberschuss 2023 in Höhe von 2.980.873,52 € sollen nun wieder die in die Rücklage der ESB GmbH eingelegte Gewinnausschüttung in Höhe von 1.553.100,00 € und zudem die aus einem Sondereffekt aus der Stromerzeugung BKHW resultierenden Überschüsse in Höhe von 1.056.255,08 € abgezogen werden. Aus dem verbleibenden Überschuss in Höhe von 371.518,44 € sollen dann 25 %, auf volle Tausend Euro aufgerundet, d.h. ein Betrag in Höhe von 93.000 € an die Stadt als Gesellschafterin ausgeschüttet werden. Der restliche Teil in Höhe von 278.518,44 € zuzüglich 1.056.255,08 € aus dem Sondereffekt sowie der Ausschüttungsbetrag der SWR Energie . Service . Bau GmbH in Höhe von 1.553.100,00 €, insgesamt somit 2.887.873,52 €, sollen in die Gewinnrücklage der Stadtwerke Rothenburg o.d.T. GmbH eingestellt werden.",
+          "Auch die Stadtwerke Heidenheim Wärmeservice GmbH, die 49,9 % der Anteile an der SWR Energie . Service . Bau GmbH hält, verzichtet auf eine Ausschüttung der Erträge und stellt ihren Gewinnanteil wieder vollumfänglich in die Gewinnrücklage ein."
+        ],
+        "costs": [
+          "Gewinnabführung an die Stadt Rothenburg ob der Tauber in Höhe von 93.000 €."
+        ],
+        "decision": [
+          "Der Vertreter der Stadt wird beauftragt und bevollmächtigt, in einer einzuberufenden Gesellschafterversammlung der Stadtwerke Rothenburg o.d.T. GmbH nachfolgende Beschlüsse zu fassen:",
+          "1. Den geprüften Jahresabschluss der Stadtwerke Rothenburg o.d.T. GmbH zum 31.12.2023 wie folgend festzustellen:",
+          "a) Bilanzsumme 51.331.622,03 €",
+          "b) Jahresüberschuss 2.980.873,52 €",
+          "2. Aus dem Jahresüberschuss in Höhe von 2.980.873,52 € werden nach Abzug der wieder in die Rücklage der SWR Energie . Service . Bau GmbH eingelegten Gewinnausschüttung in Höhe von 1.553.100,00 € und des Betrages aus dem Sondereffekt aus der Stromerzeugung des eigenen BKHW in Höhe von 1.056.255,08 €, 25 %, auf volle T€ aufgerundet, d.h. ein Betrag in Höhe von 93.000,00 € an die Gesellschafterin Stadt Rothenburg ob der Tauber ausgeschüttet. Der restliche Teil in Höhe von 278.518,44 € zuzüglich 1.056.255,08 € aus dem Sondereffekt sowie der Ausschüttungsbetrag der SWR Energie . Service . Bau GmbH in Höhe von 1.553.100,00 €, insgesamt somit 2.887,873,52 €, werden in die Gewinnrücklage der Stadtwerke Rothenburg o.d.T. GmbH eingestellt."
+        ]
+      }
+    },
+    {
+      "number": "14",
+      "title": "Bevollmächtigung des Vertreters der Stadt zur Beschlussfassung in der Gesellschafterversammlung der Stadtwerke Rothenburg o.d.T. GmbH: Entlastung des Aufsichtsrates",
+      "reference": "VL-196/2024",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "OB/RD Vorzimmer OB und RD",
+        "background": [
+          "Es wird inhaltlich Bezug genommen auf die Vorlage VL-195/2024.",
+          "Durch den Wirtschaftsprüfer wurde am 12.06.2024 der uneingeschränkte Bestätigungsvermerk erteilt."
+        ],
+        "costs": [],
+        "decision": [
+          "Der Vertreter der Stadt wird beauftragt und bevollmächtigt, in einer einzuberufenden Gesellschafterversammlung der Stadtwerke Rothenburg o.d.T. GmbH nachfolgenden Beschluss zu fassen:",
+          "Dem Aufsichtsrat wird für das Geschäftsjahr 2023 die Entlastung erteilt."
+        ]
+      }
+    },
+    {
+      "number": "15",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "16",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}
