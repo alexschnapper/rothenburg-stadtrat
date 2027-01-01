@@ -1,7 +1,7 @@
 {
   "name": "rothenburg-stadtrat",
   "version": "0.6.0",
-  "description": "Sitzplan, Sitzungen und Haushalt des Stadtrats Rothenburg ob der Tauber direkt durchstöbern.",
+  "description": "Mitglieder, Sitzungen, Beschlüsse und Haushalt des Stadtrats Rothenburg ob der Tauber zum Stöbern und Durchsuchen, mit Karte und Quiz.",
   "scripts": {
     "serve": "node scripts/serve.mjs",
     "build:site": "node scripts/build-site.mjs",
