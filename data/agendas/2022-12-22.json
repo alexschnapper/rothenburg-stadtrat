@@ -1,0 +1,177 @@
+{
+  "meeting": {
+    "committee": "council",
+    "date": "2022-12-22",
+    "time": "19:00",
+    "location": "Reichsstadthalle, Großer Saal"
+  },
+  "exportedAt": "2022-12-14",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 24.11.2022",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Haushaltsvorlage 2023 der Stadt Rothenburg ob der Tauber und der von ihr verwalteten rechtsfähigen Stiftungen",
+      "reference": "BV-9/2022",
+      "proposal": {
+        "kind": "Beratungsvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Hinweise:",
+          "Mit der heutigen Vorlage werden die Haushalte 2023 der Stadt und der von der Stadt verwalteten Stiftungen zur Beratung in den Stadtrat eingebracht.",
+          "Der Ordner (als pdf-Datei im Ratsinfo-System ab 22.12. hinterlegt), enthält die Haushaltspläne für die Stadt und die von der Stadt verwalteten rechtsfähigen Stiftungen (jeweils Gesamtplan, Haushaltsquerschnitt, Einzelpläne, Finanzplan usw. lt. vorangestelltem Inhaltsverzeichnis).",
+          "In den Anlagen zu den Haushaltsplanentwürfen befinden sich u.a. die Erläuterungen zum Investitionsprogramm, die Stellenpläne und der Bauhaushalt (siehe im Einzelnen das Inhaltsverzeichnis zum Anlagenband).",
+          "Die weiteren Beratungen der Haushalte 2023 erfolgen am 09.02.23 und 09.03.2023. Die Verabschiedung der Haushalte ist für den 30.03.2023 terminiert."
+        ],
+        "costs": [],
+        "decision": []
+      }
+    },
+    {
+      "number": "3",
+      "title": "Neukalkulation der Friedhofsgebühren für den Zeitraum 2023 bis 2026",
+      "reference": "VL-276/2022",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Die Friedhofsgebühren wurden letztmals zum 01.01.2019 kalkuliert und angepasst. Mit der damaligen Anpassung der Gebühren sollte der Kostendeckungsgrad der kostenrechnenden Einrichtung Friedhof weiter verbessert werden. In den letzten Stellungnahmen zu den Haushalten der Stadt hat die Rechtsaufsichtsbehörde einen Kostendeckungsgrad zwischen 68 und 74% als zufriedenstellend angesehen.",
+          "Für den Zeitraum 2023 bis 2026 wurde auf Grund der voraussichtlichen Planansätze im UA 7500 Friedhof der Gebührenbedarf neu ermittelt (siehe Anlage).",
+          "Mit Auslaufen der Verträge über die Bestattungs- und Friedhofsdienstleistungen sowie der Grünanlagenpflege in 2022 wurden diese Leistungen europaweit neu ausgeschrieben. Die Resonanz auf diese öffentliche Ausschreibung war äußerst gering (siehe VL-101/2022 und VL-193/2022 der nichtöffentlichen Sitzungen vom 19.05.22 bzw. 29.09.2022). Im Ergebnis ergab sich bei der neuen Ausschreibung der Bestattungs- und Friedhofsdienstleistungen eine Kostensteigerung von durchschnittlich fast 30% und bei der Grünanlagenpflege von durchschnittlich rd. 107%. Hinzu kommt, dass in den nächsten Jahren höhere Kosten beim Bauunterhalt (z.B. Erneuerung der Wege) und inflationsbedingt bei den sonstigen Kosten zu erwarten sind.",
+          "Im Ergebnis ergibt die Neukalkulation für die Bestattungsdienstleistungen (Grabfertigung, Durchführung der Trauerfeiern usw.), der Grabnutzungsgebühren (sonstige Friedhofsdienste, Grünanlagenpflege usw.) und der Nutzung der Leichenhalle und der Friedhofskapelle eine mehr als deutliche Erhöhung der bisherigen Gebührensätze.",
+          "Insbesondere bei den Grabnutzungsgebühren und den Gebühren für die Nutzung der Leichenhalle und der Friedhofskapelle würden sich aus Sicht der Verwaltung nicht zumutbare Gebührensteigerungen ergeben. Deshalb schlägt die Verwaltung vor, bei den Grabnutzungsgebühren und den Gebühren für die Nutzung der Leichenhalle und der Friedhofskapelle nur eine 75%ige Kostendeckung anzustreben. Für die Beerdigungskosten und Umbettungen soll weiterhin eine 100%ige Kostendeckung erfolgen.",
+          "Im Durchschnitt erhöhen sich die Gebühren pro Beisetzung um ca. 20% und bei Urnenbeisetzungen um ca. 35%. Die Erhöhung bei den Grabnutzungsgebühren beträgt bei einem Doppelgrab ca. 17% und bei einem normalen Urnengrab ca. 20%.",
+          "Mit den vorgeschlagenen Gebührenanhebungen soll ein Ergebnis erwirtschaftet werden, das dazu beiträgt, weiterhin einen zufriedenstellenden Kostendeckungsgrad sicherzustellen und in der Summe für den einzelnen Bürger noch zumutbar ist."
+        ],
+        "costs": [
+          "Erwartete Mehreinnahmen ca. 80.000 €"
+        ],
+        "decision": [
+          "Der Stadtrat nimmt die Kalkulation der Friedhofsgebühren für den Zeitraum 2023 bis 2026 zur Kenntnis und stimmt den darin enthaltenen Vorschlägen zur Festsetzung der Gebührenhöhe ab 01.01.2023 zu."
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Dritte Änderung der Friedhofsgebührensatzung vom 15.02.2016",
+      "reference": "VL-301/2022",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Durch die Neukalkulation der Friedhofsgebühren für den Zeitraum 2023 bis 2026 (siehe VL-276/2022) und die dadurch ermittelten neuen Gebührensätze ist es notwendig, die Friedhofsgebührensatzung anzupassen. Auf den beigefügten Entwurf der 3. Änderungssatzung wird verwiesen."
+        ],
+        "costs": [
+          "Mehreinnahmen ca. 80.000 €."
+        ],
+        "decision": [
+          "Die als Anlage beigefügte 3. Satzung zur Änderung der Friedhofsgebührensatzung vom 15.02.2016 wird beschlossen."
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "title": "Jahresrechnung 2021 der Stadt Rothenburg ob der Tauber",
+      "reference": "VL-283/2022",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Siehe Anlagen."
+        ],
+        "costs": [
+          "Siehe Anlagen."
+        ],
+        "decision": [
+          "Das Ergebnis der Jahresrechnung 2021 der Stadt Rothenburg ob der Tauber wird zur Kenntnis genommen. Die Jahresrechnung 2021 wird dem Rechnungsprüfungsamt der Stadt zur örtlichen Prüfung weitergeleitet (Art. 103 Abs. 1 GO)."
+        ]
+      }
+    },
+    {
+      "number": "6",
+      "title": "Haushaltsüberschreitungen HhSt. 0.1401.5040 und 1.7201.9660",
+      "reference": "VL-295/2022",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Siehe Anlagen."
+        ],
+        "costs": [
+          "Deckung der Überschreitungen ist gewährleistet."
+        ],
+        "decision": [
+          "Die überplanmäßigen Ausgaben bei:",
+          "HhSt. 0.0689.5000 Notsanierung Rathaus in Höhe von 75.000 €",
+          "HhSt. 0.1401.5040 Notstromaggregat für Reichsstadthalle in Höhe von 42.000 €",
+          "HhSt. 1.7201.9660 Rekultivierung der ehem. Abfallbeseitigungsanlage an der Bossendorfer Steige in Höhe von 25.000 €",
+          "werden genehmigt."
+        ]
+      }
+    },
+    {
+      "number": "7",
+      "title": "Kauf von Granitpflastersteinen",
+      "reference": "VL-292/2022",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Tiefbau Technik",
+        "background": [
+          "Bei anstehenden Baumaßnahmen wird nach Möglichkeit eine barrierefreie Gestaltung der Oberfläche angestrebt. So erscheint es zweckmäßig, bei der Erneuerung des Pollers in der Hafengasse Steine mit einer gesägten und gestrahlten Oberfläche einzubauen.",
+          "Ferner ist vorgesehen den Seitenstreifen vor dem Gebäude Milchmarkt 10 mit gesägten Steinen zu pflastern.",
+          "Die Arbeiten sollen Ende April/Anfang Mai 2023 ausgeführt werden. Die Bestellung des Pflasters ist deshalb schnellstmöglich zu veranlassen."
+        ],
+        "costs": [
+          "Im Haushaltsentwurf 2023 sind bei der Haushaltstelle 1.6302.9510 Umbaumaßnahmen zur Barrierefreiheit von Straßen und Wegen in der Altstadt - Mittel in Höhe von 30.000,00 € vorgesehen."
+        ],
+        "decision": [
+          "Die Mittel in Höhe von 30.000,00 € bei der Haushaltsstelle 1.6302.9510 - Umbaumaßnahmen zur Barrierefreiheit von Straßen und Wegen in der Altstadt - werden im Vorgriff auf den Haushalt 2023 freigegeben."
+        ]
+      }
+    },
+    {
+      "number": "8",
+      "title": "Vergaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "8.1",
+      "title": "Umrüstung der Straßenbeleuchtung in Rothenburg ob der Tauber auf energieeffiziente LED Leuchtmittel im Bereich Heckenacker und Altstadt",
+      "reference": "MI-109/2022",
+      "proposal": {
+        "kind": "Dringlichkeitsentscheidung",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Im Bereich Heckenacker (Paul-Finkler-Straße, Dieselstraße, Jägerstraße, Fabianstraße, Wilhelm-Tell-Straße, Ohmayerstraße, Schützenstraße und Zahnleitnerstraße) und in der Altstadt (Deutschherrngasse und Küblersgäßchen) soll die Straßenbeleuchtung auf LED umgerüstet werden. Zusätzlich sollen die Scheinwerfer zur Beleuchtung der Spitalbastei mit LED ausgestattet werden. Außerdem wird am Philosophenweg die bestehende Straßenbeleuchtung in LED geändert und neue Leuchten montiert.",
+          "Für o.g. Maßnahmen wurde am 23.12.2021 ein Förderantrag beim Bundesministerium für Wirtschaft und Klimaschutz in Berlin gestellt. Der Zuwendungsbescheid wurde am 17.11.2022 erteilt.",
+          "Die Stadtwerke Rothenburg ob der Tauber GmbH legten am 07.12.2022 ein Angebot zum Rückbau, zur fachgerechten Entsorgung der bestehenden Leuchten und zur Montage der neuen Leuchtmittel vor. Die geprüfte Angebotssumme lautet: EUR 63.864,09.",
+          "Die Förderung wurde hierbei berücksichtigt.",
+          "Die Firma Trilux, Lieferant der Stadtwerke Rothenburg ob der Tauber GmbH, konnte bei einer Beauftragung bis zum 15.12.2022 die verwendeten Preise aus dem Förderantrag vom 23.12.2021 noch halten.",
+          "Da der Auftrag sofort vergeben werden musste, hat Herr Oberbürgermeister Dr. Naser am 13.12.2022 eine Dringlichkeitsentscheidung gem. Art. 37 Abs. 3 GO über die Beauftragung getroffen."
+        ],
+        "costs": [
+          "Mittel für die im laufenden Haushaltsjahr anfallenden Kosten stehen zur Verfügung. Weitere Mittel sind im Haushalt 2023 einzuplanen."
+        ],
+        "decision": []
+      }
+    },
+    {
+      "number": "9",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "10",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

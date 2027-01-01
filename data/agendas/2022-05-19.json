@@ -1,0 +1,334 @@
+{
+  "meeting": {
+    "committee": "council",
+    "date": "2022-05-19",
+    "time": "19:00",
+    "location": "Reichsstadthalle, Großer Saal"
+  },
+  "exportedAt": "2022-05-12",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 28.04.2022",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Bestellung der Mitglieder der Einzelbeiräte und des Gemeinschaftsbeirates",
+      "reference": "VL-113/2022",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Einwohnermeldeamt",
+        "background": [
+          "1) Familienbeirat",
+          "Am 06.04.2022 fand die Wahlversammlung des Familienbeirates statt. Folgende stimmberechtige Mitglieder wurden in den Beirat gewählt:",
+          "1. Boreé Susanne",
+          "2. Child Karin",
+          "3. Gundel Sabine",
+          "4. Langenmayr Robert",
+          "5. Maltz Heike",
+          "6. Pfänder Michaela",
+          "7. Rudolph Uta",
+          "1.Vorsitzende: Rudolph Uta",
+          "Stellvertreterin: Maltz Heike",
+          "Weitere Vertreterinnen für den Gemeinschaftsbeirat:",
+          "Pfänder Michaela, Gundel Sabine",
+          "Aus den Reihen des Stadtrates wurde als nicht stimmberechtigtes Mitglied Silke Sagmeister - Eberlein und als Stellvertreter Peter Wack für den Familienbeirat bestimmt.",
+          "2) Inklusionsbeirat",
+          "Am 05.04.2022 fand die Wahlversammlung des Inklusionsbeirates statt. Folgende stimmberechtigte Mitglieder wurden in den Beirat gewählt:",
+          "1. Bartelmes Manuela",
+          "2. Baumann-Mayer Ilse",
+          "3. Becker Monika",
+          "4. Döppert Helmut",
+          "5. Dürr Ralph",
+          "6. Ebert Silke",
+          "7. Hahn Heidi",
+          "8. Hümmer Edith",
+          "9. Kauhausen Gerti",
+          "10. Kohler Thomas",
+          "11. Körber Walter",
+          "12. Malitz Irmgard",
+          "13. Oberndörfer Brigitte",
+          "14. Scholz Cornelia",
+          "15. Steckhan Patricia",
+          "1. Vorsitzender: Dürr Ralph",
+          "Stellvertreterin: Hahn Heidi",
+          "Weitere Vertreter / Vertreterin für den Gemeinschaftsbeirat:",
+          "Oberndörfer Brigitte, Kohler Thomas",
+          "Aus den Reihen des Stadtrates wurden als nicht stimmberechtigtes Mitglied Oliver Körber und als Stellvertreterin Gabriele Müllender für den Inklusionsbeirat bestimmt.",
+          "3) Jugendbeirat",
+          "Am 07.04.2022 fand die Wahlversammlung des Jugendbeirates statt. Folgende stimmberechtigte Mitglieder wurden in den Beirat gewählt:",
+          "1. [Name im Original]",
+          "2. [Name im Original]",
+          "3. [Name im Original]",
+          "4. [Name im Original]",
+          "5. [Name im Original]",
+          "6. [Name im Original]",
+          "7. [Name im Original]",
+          "8. [Name im Original]",
+          "1.Vorsitzende: [Name im Original]",
+          "Stellvertreter: [Name im Original]",
+          "Weitere Vertreter für den Gemeinschaftsbeirat:",
+          "[Name im Original], [Name im Original]",
+          "Aus den Reihen des Stadtrates wurde als nicht stimmberechtigtes Mitglied Peter Holstein und als Stellvertreterin Karin Bierstedt für den Jugendbeirat bestimmt.",
+          "4) Migrationsbeirat",
+          "Am 01.04.2022 fand die Wahlversammlung des Migrationsbeirates statt. Folgende stimmberechtige Mitglieder wurden in den Beirat gewählt:",
+          "1. Ali Sousan",
+          "2. Herrscher Secil",
+          "3. Langenbuch Isabel",
+          "4. Ortolino Ildiko",
+          "5. Rehbogen Michael",
+          "6. Sipos Maria",
+          "7. Soltani Hamid",
+          "8. Zerkowski Beate",
+          "1. Vorsitzende: Herrscher Secil",
+          "Stellvertreterin: Sipos Maria",
+          "Weitere Vertreter / Vertreterin für den Gemeinschaftsbeirat:",
+          "Ortolino Ildiko, Rehbogen Michael",
+          "Aus den Reihen des Stadtrates wurde als nicht stimmberechtigtes Mitglied Simone Ehnes und als Stellvertreter Stefan Reihs für den Migrationsbeirat bestimmt.",
+          "5) Seniorenbeirat",
+          "Am 30.03.2022 fand die Wahlversammlung des Seniorenbeirates statt. Folgende stimmberechtigte Mitglieder wurden in den Beirat gewählt:",
+          "1. Beuschel Beate",
+          "2. Fischer Irmgard",
+          "3. Greis Joachim",
+          "4. Hahn Lisa",
+          "5. Dr. Kerscher Paul",
+          "6. Körber Claudia",
+          "7. Dr. Pevak Daniel",
+          "8. Schönemann Rolf",
+          "9. Soldner Ingrid",
+          "10.Weigner Inge",
+          "1. Vorsitzende: Irmgard Fischer",
+          "Stellvertreterin: Weigner Inge",
+          "Weitere Vertreter / Vertreterin für den Gemeinschaftsbeirat:",
+          "Soldner Ingrid, Dr. Pevak Daniel",
+          "Aus den Reihen des Stadtrates wurde als nicht stimmberechtigtes Mitglied Susanne Landgraf und als Stellvertreter Fritz Sommer für den Seniorenbeirat bestimmt.",
+          "6) Gemeinschaftsbeirat",
+          "Die konstituierende Sitzung des Gemeinschaftsbeirates findet voraussichtlich am 06.07.2022 statt. Die stimmberechtigten Mitglieder des Gemeinschaftsbeirates sind gemäß Satzung die Vorsitzenden und die stellvertretenden Vorsitzenden des Familien-, Inklusions-, Migrations- und Seniorenbeirates und die beiden Vertreter / Vertreterinnen des Jugendbeirates.",
+          "Dadurch ergeben sich folgende 10 stimmberechtigte Mitglieder:",
+          "1. Rudolph Uta - Familienbeirat",
+          "2. Maltz Heike - Familienbeirat",
+          "3. Dürr Ralph - Inklusionsbeirat",
+          "4. Hahn Heidi - Inklusionsbeirat",
+          "5. [Name im Original] - Jugendbeirat",
+          "6. [Name im Original] - Jugendbeirat",
+          "7. Herrscher Secil - Migrationsbeirat",
+          "8. Sipos Maria - Migrationsbeirat",
+          "9. Fischer Irmgard - Seniorenbeirat",
+          "10. Weigner Inge - Seniorenbeirat",
+          "Für jeden Beirat sind jeweils zwei Stellvertreter / Stellvertreterinnen benannt:",
+          "1. Pfänder Michaela - Familienbeirat",
+          "2. Gundel Sabine - Familienbeirat",
+          "3. Oberndörfer Brigitte - Inklusionsbeirat",
+          "4. Kohler Thomas - Inklusionsbeirat",
+          "5. [Name im Original] - Jugendbeirat",
+          "6. [Name im Original] - Jugendbeirat",
+          "7. Ortolino Ildiko - Migrationsbeirat",
+          "8. Rehbogen Michael - Migrationsbeirat",
+          "9. Soldner Ingrid - Seniorenbeirat",
+          "10. Dr. Pevak Daniel – Seniorenbeirat",
+          "Gemäß Satzung sind weitere 9 nicht stimmberechtigte Mitglieder zu besetzen:",
+          "1. Oberbürgermeister Dr. Markus Naser oder Stellvertreter",
+          "2. Je ein Stadtratsbeauftragter / eine Stadtratsbeauftragte und ein Stellvertreter / eine Stellvertreterin pro Einzelbeirat. Diese sind unter 1) bis 5) genannt.",
+          "3. Drei Vertreter / Vertreterinnen aus der Stadtverwaltung:",
+          "Die Festlegung erfolgt durch den Oberbürgermeister je nach Themenschwerpunkt zur jeweiligen Sitzung."
+        ],
+        "costs": [],
+        "decision": [
+          "1. Die im Sachverhalt unter 1) Familienbeirat genannten stimmberechtigten und nicht stimmberechtigten Mitglieder werden bestellt.",
+          "2. Die im Sachverhalt unter 2) Inklusionsbeirat genannten stimmberechtigten und nicht stimmberechtigten Mitglieder werden bestellt.",
+          "3. Die im Sachverhalt unter 3) Jugendbeirat genannten stimmberechtigten und nicht stimmberechtigten Mitglieder werden bestellt.",
+          "4. Die im Sachverhalt unter 4) Migrationsbeirat genannten stimmberechtigten und nicht stimmberechtigten Mitglieder werden bestellt.",
+          "5. Die im Sachverhalt unter 5) Seniorenbeirat genannten stimmberechtigten und nicht stimmberechtigten Mitglieder werden bestellt.",
+          "6. Die im Sachverhalt unter 6) Gemeinschaftsbeirat genannten stimmberechtigten und nicht stimmberechtigten Mitglieder werden bestellt.",
+          "7. Die Bestellung der Mitglieder unter Ziffer 1-6 erfolgt bis zum 18.05.2024."
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "title": "Reiterlesmarkt 2022; Vergaberichtlinien und Zulassungskriterien; Zulassungen für 2022",
+      "reference": "VL-106/2022",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Gewerbeamt",
+        "background": [
+          "Bewerbungsstichtag für den Rothenburger Reiterlesmarkt 2022 war der 01.04.2022. Aufgrund der Pandemie gingen weniger Bewerbungen von Händlern ein als noch in den Vorjahren. Daraus ergeben sich für 2022 bei den Händlern inklusive Süßwaren und Karussell 40 Zulassungen (im Vorjahr 2021: 51 Zulassungen). Gründe dafür sind z. B. Personalprobleme, Angst vor der Pandemie oder Aufgabe des Geschäftes. Im Bereich Ausschank /Imbiss gingen wieder zahlreiche Bewerbungen ein.",
+          "Die Gesamtanzahl der Stände ist maßgebend für die Vergabe der Imbiss- und Ausschankstände. Die Anzahl der Stände im Bereich Imbiss und Ausschank bilden lt. den Vergaberichtlinien und Zulassungskriterien zum Rothenburger Reiterlesmarkt maximal 25 % der gesamten Marktstände. Beim Reiterlesmarkt 2022 wären dies 13 Imbiss- und Ausschankstände. Im Jahr 2021 und in den Vorjahren konnten jeweils 17 Imbiss – und Ausschankstände zugelassen werden. Bei der Beibehaltung der 25 % Quote müssten 4 Imbiss- und Ausschankstände weniger zugelassen werden.",
+          "Durch den Corona-bedingten Ausfall der Veranstaltungen in den letzten beiden Jahren, wurden alle Beteiligten des Reiterlesmarktes sehr geschwächt. Auch um einer weiteren Schwächung entgegenzuwirken, wird von Seiten der Verwaltung vorgeschlagen die Regelung der Vergaberichtlinien und Zulassungskriterien zum Rothenburger Reiterlesmarkt 2022 (Weihnachtsmarkt) in Bezug auf den prozentualen Anteil der Imbiss- und Ausschankstände zu den gesamten Marktständen für 2022 ausnahmsweise aufzuheben und die Anzahl der Stände für Imbiss und Ausschank wie 2021 beizubehalten. Die Situation wird sich hoffentlich in den nächsten Jahren wieder normalisieren."
+        ],
+        "costs": [
+          "Mehreinnahmen durch Gebühren für 4 Imbiss- und Ausschankstände ca. 10.000 Euo"
+        ],
+        "decision": [
+          "Die Anzahl der Stände im Bereich Imbiss und Ausschank darf ausnahmsweise die maximale Quote von 25 % der tatsächlichen Marktstände überschreiten, daher wird die entsprechende Regelung der Vergaberichtlinien und Zulassungskriterien zum Rothenburger Reiterlesmarkt (Weihnachtsmarkt) in diesem Punkt für das Jahr 2022 aufgehoben. Es dürfen wie im Jahr 2021 17 Imbiss- und Ausschankstände zugelassen werden."
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Weindorf 2022 - Antrag der Rothenburger Weindorfwirte auf Teilerlass des Platzgeldes",
+      "reference": "VL-112/2022",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Gewerbeamt",
+        "background": [
+          "Es liegt ein Antrag der Rothenburger Weindorfwirte vom 03.05.2022 vor, das Platzgeld um 50 % zu erlassen (sh. Anlage). Das Platzgeld für das Weindorf beträgt 490,00 € / lfd. Meter zzgl. gesetzlicher Mehrwertsteuer.",
+          "Begründet wird der Antrag unter anderem mit der Coronapandemie der vergangenen zwei Jahre. Die Betriebe mussten trotz staatlicher Hilfe einen erheblichen Umsatzausfall hinnehmen. Des Weiteren ist nach Informationen der Weindorfwirte durch den Ausbruch des Krieges in der Ukraine eine Wiederbelebung des internationalen Tourismus nach Deutschland sehr unwahrscheinlich. Als weiterer Punkt wird die Teuerungswelle im Bereich der Energie und Lebensmittel genannt.",
+          "Der Erlass von 50 % bezieht sich auf das Platzgeld. Leihgebühren für Buden, Gestattung usw. werden wie bisher in Rechnung gestellt.",
+          "Im Herbst 2022 soll es Gespräche mit den Weindorfwirten über die weitere Ausrichtung des Weindorfes geben. Es soll auch eine Verlängerung auf zwei Wochenenden für das Jahr 2023 diskutiert werden."
+        ],
+        "costs": [
+          "Einnahmen Platzgeld: 31 m x 490,00 € 15.190,00 € (zzgl. MwSt.) davon 50 % 7.595,00 €",
+          "Die Mindereinnahmen betragen 7.595,00 €"
+        ],
+        "decision": [
+          "Dem Erlass des Platzgeldes um 50 % für das Weindorf 2022 wird aufgrund der besonderen Corona-Situation zugestimmt. Die Mehrwertsteuer muss komplett entrichtet werden."
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "title": "Verkehrsberuhigter Bereich Elise-Mahler-Weg",
+      "reference": "VL-116/2022",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Straßenverkehrsamt / Verkehrsüberwachung",
+        "background": [
+          "Der Elise-Mahler-Weg soll als verkehrsberuhigter Bereich festgelegt werden. Die Beschilderung und somit die Ausweisung zu einem verkehrsberuhigten Bereich steht noch aus. Die Beschilderung wurde letztes Jahr durch das Straßenverkehrsamt im Haushalt eingeplant und bestellt. Der Elise-Mahler-Weg ist baulich als verkehrsberuhigter Bereich angelegt. Die umliegenden Zufahrten zur Wilhelm-Schacht-Straße (Martin-Schwarz-Weg, Peter-Philippi-Weg, etc.) sind ebenfalls als verkehrsberuhigte Bereiche ausgewiesen worden.",
+          "Um den verkehrsberuhigten Bereich ausweisen zu können, muss das gemeindliche Einvernehmen durch den Stadtrat erteilt werden."
+        ],
+        "costs": [
+          "keine"
+        ],
+        "decision": [
+          "Das gemeindliche Einvernehmen zur Einrichtung eines verkehrsberuhigten Bereichs im Elise-Mahler-Weg wird erteilt."
+        ]
+      }
+    },
+    {
+      "number": "6",
+      "title": "Vergaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "6.1",
+      "title": "Statische Sanierung Rathaus, Marktplatz 1, Rothenburg ob der Tauber – Gerüstbauarbeiten",
+      "reference": "VL-102/2022",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Zentrale Vergabestelle",
+        "background": [
+          "Es ist beabsichtigt das Rathaus statisch zu sanieren. Für die Arbeiten wird auf der Rathausaltane, sowie auf der Marktplatzseite und im Lichthof ein Arbeitsgerüst benötigt. Zusätzlich ist auf dem Marktplatz vor dem Rathaus ein Lastenaufzug geplant. Die Leistungen umfassen die Lieferung, Montage und das Vorhalten des Gerüsts und sollen durch den funktionalen Zusammenhang mit den Zimmerer- und Dachdeckerarbeiten gemeinsam vom Stadtrat beschlossen werden.",
+          "1. Verfahren:",
+          "Die Arbeiten wurden im Zuge einer Freihändigen Vergabe auf Grundlage der Vergabe- und Vertragsordnung für Bauleistungen (VOB/A) in Verbindung mit der Bekanntmachung des Bayerischen Staatsministeriums des Innern und für Integration über die Vergabe von Aufträgen im kommunalen Bereich vom 31.07.2018, die zuletzt durch Bekanntmachung vom 29.03.2022 geändert worden ist, ausgeschrieben.",
+          "2. Anzahl der Bieter:",
+          "Insgesamt 5 geeignete Betriebe wurden zur Angebotsabgabe aufgefordert. Bis zum Ablauf der Angebotsfrist reichten 2 Bieter Angebote ein.",
+          "3. Vergabevorschlag des Ingenieurbüros:",
+          "Das Ingenieurbüro Liebberger & Schwarz, Bad Windsheim schlägt nach Prüfung und Wertung der eingereichten Angebote insbesondere in rechnerischer, wirtschaftlicher und technischer Hinsicht vor, der Fa. AU Gerüstbau GmbH, Dorfäckerstr. 7, 90427 Nürnberg den Auftrag auf der Grundlage des Angebotes vom 10.04.2022 zu erteilen.",
+          "4. Vergabevorschlag der Zentralen Vergabestelle:",
+          "Die Zentrale Vergabestelle schließt sich dem Vergabevorschlag des Ingenieurbüros an. Das Unternehmen hat die Eignung zur Auftragsausführung nachgewiesen. Einziges Zuschlagskriterium ist der Preis. Die Fa. AU Gerüstbau GmbH, Nürnberg hat das preisgünstigere Angebot abgegeben. Der Angebotspreis beträgt brutto 34.688,02 €."
+        ],
+        "costs": [
+          "Mittel für die Gesamtmaßnahme sind im Verwaltungshaushalt bei der Hhst. 0.0689.5000 in Höhe von 250.000,00 € vorgesehen. Kostenberechnung: brutto 45.082,79. €; Auftragssumme: brutto 34.688,02 €; Minderkosten: brutto 10.394,77 €. Die Einheitspreise wurden überprüft. Dabei wurden keine Auffälligkeiten entdeckt. Das Angebot erscheint auskömmlich."
+        ],
+        "decision": [
+          "Der Auftrag für die Gerüstbauarbeiten zur statischen Sanierung des Rathauses, Marktplatz 1, Rothenburg ob der Tauber wird der Fa. AU Gerüstbau GmbH, Dorfäckerstr. 7, 90427 Nürnberg erteilt. Auftragsgrundlage ist das Angebot vom 10.04.2022. Die Auftragssumme beträgt brutto 34.688,02 €."
+        ]
+      }
+    },
+    {
+      "number": "6.2",
+      "title": "Statische Sanierung Rathaus, Marktplatz 1, Rothenburg ob der Tauber – Dachdecker- und Zimmererarbeiten",
+      "reference": "VL-103/2022",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Zentrale Vergabestelle",
+        "background": [
+          "Die zu sanierende Dachkonstruktion ist Teil des Neuen Rathauses. Dieser Dachstuhl ist 1945 zerstört worden, das bestehende Tragwerk ist Teil des Wiederaufbaus der späten vierziger Jahre des letzten Jahrhunderts. An der Ost- und Westseite, im Bereich der Traufe, sind Fäulnisschäden entstanden, die zu sanieren und restaurieren sind. Der Unterzug der abgehängten Decke vom zweiten zum dritten Obergeschoss, ist an die Grenze der Belastbarkeit gebaut, dieser soll daher statisch ertüchtigt werden.",
+          "1. Verfahren:",
+          "Die Arbeiten wurden im Zuge einer Freihändigen Vergabe auf Grundlage der Vergabe- und Vertragsordnung für Bauleistungen (VOB/A) in Verbindung mit der Bekanntmachung des Bayerischen Staatsministeriums des Innern und für Integration über die Vergabe von Aufträgen im kommunalen Bereich vom 31.07.2018, die zuletzt durch Bekanntmachung vom 29.03.2022 geändert worden ist, ausgeschrieben.",
+          "2. Anzahl der Bieter:",
+          "Insgesamt 6 geeignete Betriebe wurden zur Angebotsabgabe aufgefordert. Bis zum Ablauf der Angebotsfrist reichten 2 Bieter Angebote ein.",
+          "3. Vergabevorschlag des Ingenieurbüros:",
+          "Das Ingenieurbüro Liebberger & Schwarz, Bad Windsheim schlägt nach Prüfung und Wertung der eingereichten Angebote insbesondere in rechnerischer, wirtschaftlicher und technischer Hinsicht vor, der Fa. Lederer-Zimmerei GmbH, Kellerfeld 7, 91604 Flachslanden den Auftrag auf der Grundlage des Angebotes vom 13.04.2022 zu erteilen.",
+          "4. Vergabevorschlag der Zentralen Vergabestelle:",
+          "Die Zentrale Vergabestelle schließt sich dem Vergabevorschlag des Ingenieurbüros an. Das Unternehmen hat die Eignung zur Auftragsausführung nachgewiesen. Einziges Zuschlagskriterium ist der Preis. Die Fa. Lederer-Zimmerei GmbH, Flachslanden hat das preisgünstigere Angebot abgegeben. Der Angebotspreis beträgt brutto 173.774,51 €."
+        ],
+        "costs": [
+          "Mittel für die Gesamtmaßnahme sind im Verwaltungshaushalt bei der Hhst. 0.0689.5000 in Höhe von 250.000,00 € vorgesehen. Kostenberechnung: brutto 96.928,48 €; Auftragssumme: brutto 173.774,51 €; Mehrkosten: brutto 76.846,03 €. Damit liegt der Angebotspreis rund 79,3 % über dem Ansatz der Kostenberechnung. Der Haushaltsansatz für die Gewerke Gerüstbau-, Zimmerer- und Dachdeckerarbeiten zeigt, dass die Kostenberechnung des Ingenieurbüros deutlich zu gering ausfiel. Die volatilen Marktpreise in der Baubranche wurden nicht angemessen berücksichtigt."
+        ],
+        "decision": [
+          "Der Auftrag für die Dachdecker- und Zimmererarbeiten zur statischen Sanierung des Rathauses, Marktplatz 1, Rothenburg ob der Tauber wird der Fa. Lederer-Zimmerei GmbH, Kellerfeld 7, 91604 Flachslanden erteilt. Auftragsgrundlage ist das Angebot vom 13.04.2022. Die Auftragssumme beträgt brutto 173.774,51 €."
+        ]
+      }
+    },
+    {
+      "number": "6.3",
+      "title": "Verschiedene städtische und hospitalische Gebäude, Rothenburg ob der Tauber – Heizungsinstallationsarbeiten",
+      "reference": "VL-99/2022",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Zentrale Vergabestelle",
+        "background": [
+          "Die Ausschreibung der Rahmenvereinbarung für regelmäßig wiederkehrende Bauunterhaltungsarbeiten in verschiedenen städtischen und hospitalischen Gebäuden erfolgte für die Zeit vom 01.06.2022 bis 31.05.2023. Der Vertrag mit der Fa. Hieber AG, Weikersheim endet mit Ablauf des 31.05.2022. Auf den Beschluss des Stadtrates in seiner Sitzung vom 31.03.2022 wird verwiesen.",
+          "1. Verfahren:",
+          "Die Arbeiten wurden als Rahmenvereinbarung für Zeitvertragsarbeiten im Angebotsverfahren im Wege einer beschränkten Ausschreibung ohne Teilnahmewettbewerb auf der Grundlage der Vergabe- und Vertragsordnung für Bauleistungen (VOB/A) und der Bekanntmachung des Bayerischen Staatsministeriums des Innern und für Integration über die Vergabe von Aufträgen im kommunalen Bereich vom 31.07.2018, die durch Bekanntmachung vom 29.03.2022 geändert worden ist, ausgeschrieben.",
+          "2. Anzahl der Bieter:",
+          "Von den 13 von der Zentralen Vergabestelle zur Angebotsabgabe aufgeforderten geeigneten Unternehmen reichte ein Bieter form- und fristgerecht ein Angebot ein.",
+          "3. Beteiligte:",
+          "Die Prüfung und Wertung des eingegangenen Angebots erfolgte von der Zentralen Vergabestelle in Abstimmung mit dem Immobilienmanagement.",
+          "4. Vergabevorschlag der Zentralen Vergabestelle:",
+          "Das eingereichte Angebot des Bieters wurde auf Einhaltung der gestellten Anforderungen, insbesondere in rechnerischer, technischer und wirtschaftlicher Hinsicht geprüft. Das Unternehmen ist präqualifiziert und hat damit die Eignung zur Auftragsausführung nachgewiesen. Die Zentrale Vergabestelle schlägt vor, erneut der Fa. Hieber AG, Talstr. 25, 97990 Weikersheim den Auftrag auf der Grundlage des Angebotes vom 03.05.2022 zu erteilen. Die Angebotssumme beträgt brutto 230.706,81 €."
+        ],
+        "costs": [
+          "Mittel stehen im Haushalt zur Verfügung. Kostenschätzung: brutto 226.957,89 €; Auftragssumme: brutto 230.706,81 €; Mehrkosten: brutto 3.748,92 €. Dieses Auftragsvolumen wurde nicht festgelegt, d. h. es kann höher oder geringer ausfallen. Die Preise bestätigen im Wesentlichen die Ansätze der Kostenschätzung und erscheinen angemessen."
+        ],
+        "decision": [
+          "Der Auftrag für die Heizungsinstallationsarbeiten für verschiedene städtische und hospitalische Gebäude, Rothenburg ob der Tauber für die Zeit vom 01.06.2022 bis 31.05.2023 wird der Fa. Hieber AG, Talstr. 25, 97990 Weikersheim erteilt. Auftragsgrundlage ist das Angebot vom 03.05.2022. Die Auftragssumme beträgt brutto 230.706,81 €."
+        ]
+      }
+    },
+    {
+      "number": "6.4",
+      "title": "Verschiedene städtische und hospitalische Gebäude, Rothenburg ob der Tauber – Sanitärinstallationsarbeiten",
+      "reference": "VL-100/2022",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Zentrale Vergabestelle",
+        "background": [
+          "Die Ausschreibung der Rahmenvereinbarung für regelmäßig wiederkehrende Bauunterhaltungsarbeiten in verschiedenen städtischen und hospitalischen Gebäuden erfolgte für die Zeit vom 01.06.2022 bis 31.05.2023. Der Vertrag mit der Fa. Hieber AG, Weikersheim endet mit Ablauf des 31.05.2022. Auf den Beschluss des Stadtrates in seiner Sitzung vom 31.03.2022 wird verwiesen.",
+          "1. Verfahren:",
+          "Die Arbeiten wurden als Rahmenvereinbarung für Zeitvertragsarbeiten im Angebotsverfahren im Wege einer beschränkten Ausschreibung ohne Teilnahmewettbewerb auf der Grundlage der Vergabe- und Vertragsordnung für Bauleistungen (VOB/A) und der Bekanntmachung des Bayerischen Staatsministeriums des Innern und für Integration über die Vergabe von Aufträgen im kommunalen Bereich vom 31.07.2018, die durch Bekanntmachung vom 29.03.2022 geändert worden ist, ausgeschrieben.",
+          "2. Anzahl der Bieter:",
+          "Von den 13 von der Zentralen Vergabestelle zur Angebotsabgabe aufgeforderten geeigneten Unternehmen reichte ein Bieter form- und fristgerecht ein Angebot ein.",
+          "3. Beteiligte:",
+          "Die Prüfung und Wertung des eingegangenen Angebots erfolgte von der Zentralen Vergabestelle in Abstimmung mit dem Immobilienmanagement.",
+          "4. Vergabevorschlag der Zentralen Vergabestelle:",
+          "Das eingereichte Angebot des Bieters wurde auf Einhaltung der gestellten Anforderungen, insbesondere in rechnerischer, technischer und wirtschaftlicher Hinsicht geprüft. Das Unternehmen ist präqualifiziert und hat damit die Eignung zur Auftragsausführung nachgewiesen. Die Zentrale Vergabestelle schlägt vor, erneut der Fa. Hieber AG, Talstr. 25, 97990 Weikersheim den Auftrag auf der Grundlage des Angebotes vom 03.05.2022 zu erteilen. Die Angebotssumme beträgt brutto 290.613,41 €."
+        ],
+        "costs": [
+          "Mittel stehen im Haushalt zur Verfügung. Kostenschätzung: brutto 259.562,38 €; Auftragssumme: brutto 290.613,41 €; Mehrkosten: brutto 31.051,03 €. Dieses Auftragsvolumen wurde nicht festgelegt, d. h. es kann höher oder geringer ausfallen. Aufgrund der Kriegsereignisse in der Ukraine und der in der Folge verhängten weltweiten Sanktionen sind die Preise vieler Baustoffe und die Preise weiterer Produkte zum Teil extrem gestiegen. Hinzu kommt, dass die Preisentwicklung nicht vorhersehbar ist und in Einzelfällen starken Schwankungen unterliegt. Die angebotenen Einheitspreise entsprechen deshalb der aktuellen Marktsituation und erscheinen noch angemessen."
+        ],
+        "decision": [
+          "Der Auftrag für die Sanitärinstallationsarbeiten für verschiedene städtische und hospitalische Gebäude, Rothenburg ob der Tauber für die Zeit vom 01.06.2022 bis 31.05.2023 wird der Fa. Hieber AG, Talstr. 25, 97990 Weikersheim erteilt. Auftragsgrundlage ist das Angebot vom 03.05.2022. Die Auftragssumme beträgt brutto 290.613,41 €."
+        ]
+      }
+    },
+    {
+      "number": "7",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "8",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

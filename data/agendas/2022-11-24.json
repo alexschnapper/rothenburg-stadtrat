@@ -1,0 +1,229 @@
+{
+  "meeting": {
+    "committee": "council",
+    "date": "2022-11-24",
+    "time": "19:00",
+    "location": "Reichsstadthalle, Großer Saal"
+  },
+  "exportedAt": "2022-11-18",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 29.09.2022",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 27.10.2022",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "3",
+      "title": "Mitgliederveränderung im Gemeinschaftsbeirat",
+      "reference": "VL-250/2022",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Amt für soziale Angelegenheiten",
+        "background": [
+          "Frau Maria Sipos ist vom Amt der stellvertretenden Vorsitzenden im Migrationsbeirat aus privaten Gründen zurückgetreten. Ihr Sitz als stimmberechtigtes Mitglied im Gemeinschaftsbeirat ist dadurch unbesetzt. Frau Sipos bleibt weiterhin Mitglied des Migrationsbeirates.",
+          "In der Oktobersitzung des Migrationsbeirats wurde Frau Monica Baudracco-Kastner in das Amt der stellvertretenden Vorsitzenden gewählt mit 6 Ja-Stimmen und einer Enthaltung. Frau Baudracco-Kastner soll als stimmberechtigtes Mitglied den Migrationsbeirat im Gemeinschaftsbeirat vertreten."
+        ],
+        "costs": [
+          "ohne"
+        ],
+        "decision": [
+          "Der Stadtrat beruft Frau Maria Sipos aus dem Gemeinschaftsbeirat ab.",
+          "Frau Monica Baudracco-Kastner wird als Mitglied in den Gemeinschaftsbeirat bestellt."
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Änderung des weiteren Vertreters des Migrationsbeirats im Gemeinschaftsbeirat",
+      "reference": "VL-254/2022",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Amt für soziale Angelegenheiten",
+        "background": [
+          "In der Stadtratssitzung am 19.05.2022 (VL – 113/2022) wurden die Mitglieder der Beiräte bestellt. Durch einen Übertragungsfehler wurde das Mitglied des Migrationsbeirats Michael Rehbogen als weiterer Vertreter für den Gemeinschaftsbeirat bestellt. Gewählt wurde in der Wahlversammlung des Migrationsbeirats am 01.04.2022 als weitere Vertreterin im Gemeinschaftsbeirat Frau Sousan Ali."
+        ],
+        "costs": [],
+        "decision": [
+          "Herr Michael Rehbogen wird als weiterer Vertreter für den Migrationsbeirat im Gemeinschaftsbeirat abbestellt, bleibt aber Mitglied im Migrationsbeirat.",
+          "Frau Sousan Ali wird als weitere Vertreterin des Migrationsbeirats für den Gemeinschaftsbeirat bestellt. Die Bestellung erfolgt bis zum 18.05.2024."
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "title": "Städtebauförderung; Jahresanmeldung 2023",
+      "reference": "VL-265/2022",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Im Rahmen des Bund-Länder-Städtebauförderungsprogramms muss bis zum 01.12.2022 gegenüber der Regierung von Mittelfranken die Jahresanmeldung für die Jahre 2023 bis 2026 fortgeschrieben werden.",
+          "Zur Finanzierung der privaten Maßnahme Klingengasse 23 in den Jahren 2023 und 2024 wird seitens der Verwaltung vorgeschlagen, die für 2023 und 2024 vorgesehenen städtischen Ordnungsmaßnahmen auf 2025 und 2026 zu schieben. Änderungen sollen -wie in den Vorjahrenvorbehalten bleiben."
+        ],
+        "costs": [
+          "Die auf die Stadt Rothenburg ob der Tauber entfallenden Kostenanteile sind in den Haushalt 2023 mit Finanzplanung bis 2026 einzuplanen."
+        ],
+        "decision": [
+          "Die Stadt Rothenburg ob der Tauber meldet zum Bund-Länder-Städtebauförderungsprogramm für die Jahre 2023 bis 2026 die in der Anlage zur Verwaltungsvorlage aufgeführten Vorhaben an. Dem Vorschlag der Verwaltung, die für 2023 und 2024 vorgesehenen städtischen Ordnungsmaßnahmen zwei Jahre zu verschieben, wird zugestimmt. Änderungen bleiben vorbehalten."
+        ]
+      }
+    },
+    {
+      "number": "6",
+      "title": "Städtebaufördermittel für die Sanierung des Anwesens Klingengasse 23",
+      "reference": "VL-247/2022 1. Ergänzung",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Das Anwesen Klingengasse 23 (ehem. Gasthaus Heiligenstetter) soll instandgesetzt und saniert werden. Das Anwesen liegt im Sanierungsgebiet Altstadt.",
+          "Das Projekt wurde vom Architekturbüro Staib in der Sitzung am 27.10.22 vorgestellt.",
+          "Zu den Gesamtkosten der Sanierung i.H.v. 2.653.000 € wird die Bewilligung von Fördermitteln aus dem Städtebauförderungsprogramm beantragt. Die Regierung hat im Vorfeld die eingereichten Unterlagen geprüft und schlägt in Abstimmung mit der Verwaltung einen Kostenerstattungsbetrag von 1.096.480 € vor. Die Städtebauförderung würde hiervon 60% (=657.888 €) übernehmen, der Anteil der Stadt würde 438.592 € betragen."
+        ],
+        "costs": [
+          "Entsprechende Mittel sind in den Haushalt 2023/2024 bei HHSt. 1.3650.9880 einzuplanen. Zur Finanzierung wird auf die Beschlussvorlage zur Jahresmeldung zur Städtebauförderung in dieser Sitzung verwiesen."
+        ],
+        "decision": [
+          "Das Sanierungsvorhaben Klingengasse 23 wird mit einem Kostenerstattungsbetrag in Höhe von 1.096.480 € aus Mitteln der Städtebauförderung gefördert. Mit dem Eigentümer ist eine entsprechende Modernisierungsvereinbarung abzuschließen."
+        ]
+      }
+    },
+    {
+      "number": "7",
+      "title": "Rothenburger Reiterlesmarkt 2022 - Zulassung weiterer Beschicker",
+      "reference": "VL-277/2022",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Gewerbeamt",
+        "background": [
+          "Wegen Personalmangel mussten in den letzten Tagen noch zwei zugelassene Beschicker die Teilnahme am Rothenburger Reiterlesmarkt absagen. Die Buden wurden aber bereits aufgebaut. Um keine unschönen Lücken entstehen zu lassen, würden wir die Buden gerne an andere Händler vergeben. Da in diesem Jahr weniger Bewerbungen von Händlern eingegangen sind (sh. auch VL-106/2022) als Standplätze zu vergeben waren, haben wir auf unserer Händlerliste keine Interessenten mehr, die nachrücken könnten. Im Jahr 2022 haben demnach alle geeigneten Bewerber aus dem Bereich Händler einen Standplatz auf dem Reiterlesmarkt erhalten.",
+          "Um auch für das Jahr 2022 ein geschlossenes Händlerbild zu erreichen und die kurzfristigen Absagen zu kompensieren, soll die Möglichkeit eines Nachbesetzungsverfahrens ausschließlich für den Bereich Händler geschaffen werden. Sollten geeignete Beschicker Interesse an einer Verkaufsbude haben, sollen diese im Zuge des Nachbesetzungsverfahrens zugelassen werden können. Daher wird vorgeschlagen, für den Weihnachtsmarkt 2022 Beschicker zuzulassen, die sich nicht termingerecht bis zum 01.04.2022 beworben hatten und daher nicht am Auswahlverfahren teilgenommen hatten (sh. Nr. 2 der Vergaberichtlinien und Zulassungskriterien zum Rothenburger Reiterlesmarkt)."
+        ],
+        "costs": [
+          "Mehreinnahmen durch Gebühren i. H. v. 2.600,00 €, netto."
+        ],
+        "decision": [
+          "Es dürfen in Abweichung von den Vergaberichtlinien und Zulassungskriterien zum Rothenburger Reiterlesmarkt (Weihnachtsmarkt) für das Jahr 2022 ausnahmsweise Händler im Nachbesetzungsverfahren durch die Verwaltung zugelassen werden. Dem Stadtrat ist über die Nachbesetzung zu berichten."
+        ]
+      }
+    },
+    {
+      "number": "8",
+      "title": "Richtlinien für die Vergabe des Rothenburg-Passes",
+      "reference": "VL-275/2022",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Amt für soziale Angelegenheiten",
+        "background": [
+          "Für die Leistungsempfänger von Leistungen nach SGB II und SGB XII gilt für die Anrechnung von einmaligen Einkünften (§ 11 SGB II und § 82 SGB XII) die sogenannte „Zuflusstherorie“ (Rechtsprechung der Sozialgerichte folgt einhellig BVerwG).",
+          "Familien und Alleinstehende erhalten bei Zuzug mit Erstwohnsitz in die Stadt Rothenburg ob der Tauber 250 € pro Kind, bei Zuzug in die Altstadt 300 € pro Kind. Der Zuschuss kann nach Ablauf von einem halben Jahr bei der Stadtkämmerei der Stadt Rothenburg ob der Tauber abgerufen werden.",
+          "Dies bedeutet für Bezieher von Leistungen nach SGB II und SGB XII, dass die vorgenannte Leistung nach Überweisung an die Leistungsempfänger in dem Monat in dem sie dem Girokonto gutgeschrieben wird (tatsächlicher Zufluss), ganz oder teilweise, als Einkommen, wieder in Abzug gebracht wird."
+        ],
+        "costs": [
+          "Minderausgaben"
+        ],
+        "decision": [
+          "Die in der Anlage angeführten Richtlinien für die Vergabe des Rothenburg-Passes werden bei Ziffer 2 wie folgt ergänzt:",
+          "Leistungsempfänger von Leistungen nach SGB II und SGB XII sind nicht anspruchsberechtigt, da der Zuschuss auf die erhaltenen Leistungen nach der sogenannten Zuflusstheorie ganz bzw. teilweise angerechnet wird."
+        ]
+      }
+    },
+    {
+      "number": "9",
+      "title": "Fortführung der Ferienbetreuung an der Toppler-Grundschule Rothenburg 2023",
+      "reference": "VL-199/2022",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "An der Toppler-Grundschule Rothenburg wurde erstmals 2016 in den Sommerferien eine Ferienbetreuung angeboten. Im Jahr darauf wurde die Betreuung auf die Oster- und Pfingstferien ausgeweitet. Seitdem sind die Anmeldezahlen stetig gestiegen.",
+          "Die Ferienbetreuung in den Oster- und Pfingstferien fiel 2020 Corona-bedingt vollständig aus. In den Sommer- und Herbstferien wurde die Betreuung wie geplant durchgeführt. Im Jahr 2021 konnte eine Betreuung erstmals in den Pfingstferien vom 25.05.-28.05. angeboten werden. Es nahmen insgesamt 48 Kinder daran teil. Im Durchschnitt 12 Kinder täglich.",
+          "In den Sommerferien 2021 wurde die Betreuung in der Zeit von 02.08. bis 27.08. angeboten. Im Durchschnitt nahmen hier 8,9 Kinder pro Kalendertag die Ferienbetreuung in Anspruch.",
+          "Eine vollständige Betreuung in den Oster-, Pfingst- und Sommerferien konnte erstmals wieder 2022 stattfinden. Die Osterferienbetreuung fand vom 11.04.-14.04.22 statt. Im Durchschnitt nahmen werktäglich 10 Kinder diese in Anspruch. Die Ferienbetreuung an Pfingsten fand vom 07.06.-10.06.22 statt. Hier nahmen werktäglich 10,5 Kinder die Betreuung in Anspruch. In der Sommerferienbetreuung, vom 01.08.-26.08.2022, nahmen werktäglich 7,3 Kinder teil. Anzumerken ist, dass die Zahl der betreuten Kinder in der 4. Woche auf 5 Kinder werktäglich zurück ging.",
+          "Damit Eltern frühzeitig ihre Urlaubsplanung für das Jahr 2023 vorbereiten können, soll bereits jetzt eine Entscheidung herbeigeführt werden, ob die Stadt dieses Angebot auch im nächsten Jahr weiterführt. Die Festlegung der Termine erfolgt durch die Verwaltung in Absprache mit der Schulleitung der Toppler-Grundschule und der Jugendhilfe Creglingen e.V., die sich bereit erklärt hat, auch im nächsten Jahr die Durchführung der Ferienbetreuung zu übernehmen."
+        ],
+        "costs": [
+          "Haushaltsansatz 2022: 24.000 € Kosten Oster- und Pfingstferien: 5.436,09 € Kosten Sommerferien: 12.939,05 €.",
+          "Einnahmen aus Elternbeiträgen insgesamt: 3.463,75 € Von Stadt zu tragen: 9.475,30 € Pro Kind und Betreuungstag 41,56 €."
+        ],
+        "decision": [
+          "Der Stadtrat stimmt einer Fortführung der Ferienbetreuung im Kalenderjahr 2023 zu.",
+          "Mit der Durchführung der Ferienbetreuung durch die Jugendhilfe Creglingen e.V. besteht Einverständnis. Die genauen Termine stimmt die Verwaltung mit der Jugendhilfe Creglingen e.V. und der Schulleitung der Toppler-Grundschule noch ab."
+        ]
+      }
+    },
+    {
+      "number": "10",
+      "title": "Bewerbung um das Schulprofil \"Inklusive Schule\"",
+      "reference": "VL-278/2022",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Die Schulleitung der Toppler-Grundschule möchte sich gerne um das Schulprofil „Inklusive Schule“ bewerben. Das Kollegium der Schule hat dem bereits zugestimmt. In einem nächsten Schritt müssen nun noch der Elternbeirat und der Sachaufwandsträger zustimmen."
+        ],
+        "costs": [
+          "Keine."
+        ],
+        "decision": [
+          "Der Stadtrat unterstützt die Bewerbung der Schulleitung der Toppler-Grundschule auf den Erhalt des Schulprofils „Inklusive Schule“ und stimmt dieser zu."
+        ]
+      }
+    },
+    {
+      "number": "11",
+      "title": "Marktplatz - Sommer Open Air Wochenende 28., 29. und 30. Juli 2023",
+      "reference": "VL-258/2022",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Gewerbeamt",
+        "background": [
+          "Der Veranstalter ArtCon Kulturereignisse und Events plant auch 2023 wieder eine Open Air Veranstaltung auf dem Marktplatz mit Programmpunkt „I Dolci Signori – Die große Nacht der italienischen Welthits“.",
+          "Der Aufbau soll am Freitag, 28.07.2023 ab 12:00 Uhr stattfinden. Der Veranstalter ist bezüglich des Sonntags mit einem zusätzlichen Programmpunkt noch am überlegen."
+        ],
+        "costs": [
+          "Einnahmen aus Sondernutzungsgebühren"
+        ],
+        "decision": [
+          "Der Marktplatz wird für das Sommer Open Air vom 28.07.2023 bis zum 30.07.2023 zur Verfügung gestellt. Das Veranstaltungsende wird auf 22:30 Uhr festgesetzt."
+        ]
+      }
+    },
+    {
+      "number": "12",
+      "title": "Beteiligungsbericht der Stadt Rothenburg für das Jahr 2022",
+      "reference": "MI-98/2022",
+      "proposal": {
+        "kind": "Mitteilungsvorlage",
+        "department": "OB/RD Vorzimmer OB und RD",
+        "background": [
+          "Gem. Art. 94 Abs. 3 GO hat die Stadt jährlich einen Bericht über die Beteiligungen an Unternehmen in einer Rechtsform des Privatrechts zu erstellen, an denen sie mit mindestens 5 v.H. der Gesellschaftsanteile beteiligt ist.",
+          "Erfasst von der Verpflichtung einen Beteiligungsrecht zu erstellen sind dabei unmittelbare und mittelbare Beteiligungen im vorgenannten Umfang.",
+          "Auf den beiliegenden Beteiligungsbericht wird verwiesen."
+        ],
+        "costs": [],
+        "decision": []
+      }
+    },
+    {
+      "number": "13",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "14",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

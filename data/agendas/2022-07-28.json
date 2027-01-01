@@ -1,0 +1,272 @@
+{
+  "meeting": {
+    "committee": "council",
+    "date": "2022-07-28",
+    "time": "19:00",
+    "location": "Reichsstadthalle, Großer Saal"
+  },
+  "exportedAt": "2022-07-21",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 30.06.22",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Verleihung der Verdienstmedaille an die ausgeschiedene Stadträtin Frau Brigitte Klingler",
+      "reference": "MI-56/2022",
+      "proposal": {
+        "kind": "Mitteilungsvorlage",
+        "department": "Personalamt",
+        "background": [
+          "Der ausgeschiedenen Stadträtin Frau Brigitte Klingler wird als Anerkennung ihrer großen Leistungen die Verdienstmedaille der Stadt Rothenburg ob der Tauber verliehen."
+        ],
+        "costs": [],
+        "decision": []
+      }
+    },
+    {
+      "number": "3",
+      "title": "Ehrungen für besondere Verdienste um die kommunale Selbstverwaltung",
+      "reference": "MI-57/2022",
+      "proposal": {
+        "kind": "Mitteilungsvorlage",
+        "department": "Personalamt",
+        "background": [
+          "Die Stadträte/innen Frau Susanne Landgraf, Frau Jutta Striffler, Herr Peter Schaumann sowie die ausgeschiedenen Stadträte Herr Bernhard Benz und Herr Hans-Peter Nitt erhalten für besondere Verdienste um die kommunale Selbstverwaltung die Kommunale Dankurkunde des Freistaates Bayern überreicht."
+        ],
+        "costs": [],
+        "decision": []
+      }
+    },
+    {
+      "number": "4",
+      "title": "Antrag der Fraktion Bündnis 90/Die Grünen vom 12.07.2022: Umbenennung und Änderung der Pflegschaft „Grundschule“",
+      "reference": "VL-175/2022",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "OB/RD Vorzimmer OB und RD",
+        "background": [
+          "Die Fraktion Bündnis 90/Die Grünen hat anliegenden Antrag vom 12.07.2022 zur Behandlung im Stadtrat gestellt.",
+          "Hinsichtlich der Begründung des Antrags wird auf dieses Schreiben vom 12.07.2022 Bezug genommen.",
+          "Für die aktuelle Stadtratsperiode wurde vom Stadtrat in der Sitzung vom 14.05.2020 beschlossen, Pflegschaften für folgende Bereiche zu schaffen:",
+          "1. Grundschule",
+          "2. Sportanlagen",
+          "3. Spielplätze, Grünanlagen und Friedhof",
+          "4. Bäder",
+          "5. RothenburgMuseum",
+          "6. Jugendzentrum und -beauftragte",
+          "7. Musikschule",
+          "8. Stadtarchiv",
+          "9. Schnelles Internet/Breitbandausbau",
+          "10. Stadtbücherei",
+          "Die Pflegschaften wurden bislang für städtische Einrichtungen bzw. Einrichtungen einer 100%igen Gesellschaft der Stadt geschaffen. Die Pflegschaften bestehen aktuell für Einrichtungen und nicht für einzelne Themenbereiche."
+        ],
+        "costs": [],
+        "decision": [
+          "Die bestehende Pflegschaft “Grundschule\" wird in Pflegschaft “Bildung und Erziehung\" umbenannt.",
+          "Gegenstand dieser Pflegschaft sind zudem die Kindertageseinrichtungen und die Kindertagespflege, für die eine kommunalpolitische Zuständigkeit der Stadt besteht."
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "title": "Jahresrechnung 2021 der Allgemeinen Wohlfahrtsstiftung",
+      "reference": "VL-169/2022",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "1. Jahresabschluss 2021:",
+          "Die Jahresrechnung 2021 der Allg. Wohlfahrtsstiftung schließt wie folgt ab (Anlage 1):",
+          "Haushaltsplan 2021 in € Rechnungsergebnis 2021 in € Verwaltungshaushalt E/A 350 1.058,59 Vermögenshaushalt E/A 90 591,94 Gesamthaushalt 440 1.650,53",
+          "Das Kapitalvermögen der Allg. Wohlfahrtsstiftung wurde Anfang Dezember 2020 unter dem Dach der Deka Investment nach der vom Stadtrat beschlossenen Anlagenrichtlinie in zwei Segmenten angelegt. Segment 1 betrifft Zertifikate mit Kapitalschutz, Segment 2 Aktien- und Rentenfonds. Im Rechnungsjahr 2021 konnten erstmals die erhofften höheren Zinseinnahmen verwirklicht werden.",
+          "An Zinseinnahmen wurden 1.058,59 € erzielt (Ansatz 350 €). Ausschüttungen waren in Höhe von 180 € eingeplant. Tatsächlich wurden 400 € an hilfsbedürftige Personen in 2021 ausgeschüttet. Für die Verwaltung der Stiftung fielen Kosten i.H.v. 66,65 € an (Ansatz: 80 €). Von den nicht benötigten Mitteln wurden 591,94 € den Rücklagen zugeführt.",
+          "Das Gesamtvermögen (Kapitalvermögen) der Allg. Wohlfahrtsstiftung beträgt zum 31.12.2021 EUR 56.589,54 (siehe Anlage 3).",
+          "2. Nachweis der Mittelverwendung:",
+          "Aus dem Gebot, das Grundstockvermögen in seinem (realen) Wert zu erhalten, ergibt sich bei Kapitalvermögen die Forderung, die allgemeine Inflation auszugleichen. Unter Beachtung der steuerrechtlichen Vorgaben ist dies nur im Rahmen der Bildung einer sog. freien Rücklage möglich. Dieser darf jährlich höchstens ein Drittel des Überschusses zugeführt werden (§ 62 Abs. 1 Nr. 3 AO). Der Kommunale Prüfungsverband empfiehlt, diese Vorgabe -soweit möglichin voller Höhe auszuschöpfen. Dies dient als Nachweis zum Erhalt des Grundstockvermögens.",
+          "Im Rechnungsjahr 2021 wurde diese Vorgabe erreicht (siehe Anlage 2)."
+        ],
+        "costs": [
+          "Siehe Anlagen."
+        ],
+        "decision": [
+          "1. Die Vermögensübersicht der Allgemeinen Wohlfahrtsstiftung zum Stand 31.12.2021 wird zur Kenntnis genommen.",
+          "2. Der in der Vermögensübersicht der Allgemeinen Wohlfahrtsstiftung zum Stand 31.12.2021 aufgeführten Rücklagenbildung wird zugestimmt.",
+          "3. Das Ergebnis der Jahresrechnung 2021 der Allgemeinen Wohlfahrtsstiftung wird zur Kenntnis genommen. Die Jahresrechnung 2021 wird dem Rechnungsprüfungsamt der Stadt zur örtlichen Prüfung zugeleitet (Art. 103 Abs. 1 GO)."
+        ]
+      }
+    },
+    {
+      "number": "6",
+      "title": "Jahresrechnung 2021 der Allgemeinen Unterrichtsstiftung",
+      "reference": "VL-170/2022",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "1. Jahresabschluss 2021:",
+          "Die Jahresrechnung 2021 der Allg. Unterrichtsstiftung schließt wie folgt ab (Anlage 1):",
+          "Haushaltsplan 2021 in € Rechnungsergebnis 2021 in € Verwaltungshaushalt E/A 300 762,62 Vermögenshaushalt E/A 80 705,48 Gesamthaushalt 380 1468,10",
+          "Anfang Dezember 2020 wurde das Kapitalvermögen unter dem Dach der Deka Investment nach der vom Stadtrat beschlossenen Anlagenrichtlinie in zwei Segmenten angelegt. Segment 1 betrifft Zertifikate mit Kapitalschutz, Segment 2 Aktien- und Rentenfonds. Daher konnten im Rechnungsjahr 2021 die erhofften höheren Zinseinnahmen verwirklicht werden.",
+          "Die Zinseinnahmen 2021 betrugen 762,62 € (Ansatz 300 €). Ausschüttungen waren in Höhe von 160 € eingeplant wurden jedoch mangels Anträgen nicht vorgenommen. Für die Verwaltung der Stiftung fielen Kosten i.H.v. 57,14 € an. Die somit nicht verbrauchten Mittel i.H.v. 705,48 € wurden den Stiftungsrücklagen zugeführt.",
+          "Das Gesamtvermögen (Kapitalvermögen) der Allg. Unterrichtstiftung beträgt zum 31.12.2021 40.577,43 EUR (siehe Anlage 3).",
+          "2. Nachweis der Mittelverwendung:",
+          "Aus dem Gebot, das Grundstockvermögen in seinem (realen) Wert zu erhalten, ergibt sich bei Kapitalvermögen die Forderung, die allgemeine Inflation auszugleichen. Unter Beachtung der steuerrechtlichen Vorgaben ist dies nur im Rahmen der Bildung einer sog. freien Rücklage möglich. Dieser darf jährlich höchstens ein Drittel des Überschusses zugeführt werden (§ 62 Abs. 1 Nr. 3 AO). Der Kommunale Prüfungsverband empfiehlt, diese Vorgabe -soweit möglichin voller Höhe auszuschöpfen. Dies dient als Nachweis zum Erhalt des Grundstockvermögens.",
+          "Im Rechnungsjahr 2021 wird diese Vorgabe erreicht (siehe Anlage 2)."
+        ],
+        "costs": [
+          "Siehe Anlagen."
+        ],
+        "decision": [
+          "1. Die Vermögensübersicht der Allgemeinen Unterrichtsstiftung zum Stand 31.12.2021 wird zur Kenntnis genommen.",
+          "2. Der in der Vermögensübersicht der Allgemeinen Unterrichtsstiftung zum Stand 31.12.2021 aufgeführten Rücklagenbildung wird zugestimmt.",
+          "3. Das Ergebnis der Jahresrechnung 2021 der Allgemeinen Unterrichtstiftung wird zur Kenntnis genommen. Die Jahresrechnung 2021 wird dem Rechnungsprüfungsamt der Stadt zur örtlichen Prüfung zugeleitet (Art. 103 Abs. 1 GO)."
+        ]
+      }
+    },
+    {
+      "number": "7",
+      "title": "Jahresrechnung 2021 der Dorndorff- und von Winterbachstiftung",
+      "reference": "VL-171/2022",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "1. Jahresabschluss 2021:",
+          "Die Jahresrechnung 2021 der Dorndorff- und von Winterbachstiftung schließt wie folgt ab (Anlage 1):",
+          "Haushaltsplan 2021 in € Rechnungsergebnis 2021 in € Verwaltungshaushalt E/A 3.400 7.623,13 Vermögenshaushalt E/A 95.450 148.782,14 Gesamthaushalt 98.850 156.405,27",
+          "Das Kapitalvermögen der Dorndorff- und von Winterbachstiftung wurde Anfang Dezember 2020 unter dem Dach der Deka Investment nach der vom Stadtrat beschlossenen Anlagenrichtlinie in zwei Segmenten angelegt. Segment 1 betrifft Zertifikate mit Kapitalschutz, Segment 2 Aktien- und Rentenfonds. Daher konnten im Rechnungsjahr 2020 die erhofften höheren Zinseinnahmen verwirklicht werden.",
+          "Die Zinseinnahmen betrugen 2021 € 4.999,13 (Ansatz 800 €). An Pachteinnahmen fielen 2.624 € (Ansatz 2.600 €) an.",
+          "Die Haus- und Grundstückslasten sowie sonstige Betriebskosten beliefen sich auf 178,46 €. An Ausschüttungen waren 1.300 € eingeplant. Auf Grund der Corona-Pandemie konnten keine Ausschüttungen an Rothenburger Schüler zu ausbildungs- und erziehungsfördernden Maßnahmen ausgeschüttet werden. Für die Verwaltung der Stiftung fielen Kosten i.H.v. 262,53 € an.",
+          "Der Überschuss des Verwaltungshaushaltes betrug 7.182,14 € (Ansatz 1.450 €) und wurde über den Vermögenshaushalt den Rücklagen zugeführt.",
+          "Im Vermögenshaushalt der Dorndorff- und von Winterbachstiftung war für die Veräußerung von Wohnbaugrundstücken ein Ansatz von 94.000 € eingeplant. Tatsächlich konnten drei Grundstücksteilflächen mit einem Erlös von 141.600 € veräußert werden. Dieser Betrag wird dem Grundstockvermögen zugeführt.",
+          "Durch die höhere Zuführung aus dem Verwaltungshaushalt und dem Mehrerlös bei den Grundstücksveräußerungen konnte den Rücklagen ein deutlich höherer Betrag als geplant zugeführt werden (148.782,14 € ggü. 95.450 €).",
+          "Das Kapitalvermögen der Allg. Unterrichtstiftung beträgt zum 31.12.2021 EUR 411.560,10 (Anlage 2). Der Grundstücksbestand ist aus der Anlage 3 ersichtlich. In 2021 wurde von der Fl.Nr. 3266/4 insgesamt eine Teilfläche von 944 m² an drei Bauwerber verkauft.",
+          "2. Nachweis der Mittelverwendung:",
+          "Aus dem Gebot, das Grundstockvermögen in seinem (realen) Wert zu erhalten, ergibt sich bei Kapitalvermögen die Forderung, die allgemeine Inflation auszugleichen. Unter Beachtung der steuerrechtlichen Vorgaben ist dies nur im Rahmen der Bildung einer sog. freien Rücklage möglich. Dieser darf jährlich höchstens ein Drittel des Überschusses zugeführt werden (§ 62 Abs. 1 Nr. 3 AO). Der BKPV empfiehlt, diese Vorgabe -soweit möglich- in voller Höhe auszuschöpfen. Dies dient als Nachweis zum Erhalt des Grundstockvermögens.",
+          "Im Rechnungsjahr 2021 wird diese Vorgabe erreicht (siehe Anlage 4). Die Zuführung in die freie Rücklage beträgt 2.394,05 € und in die Verwendungsrücklage 4.788,09 €."
+        ],
+        "costs": [
+          "Siehe Anlagen."
+        ],
+        "decision": [
+          "1. Die Rücklagenübersicht und die Übersicht Grundstücksbestand der Dorndorff- und von Winterbachstiftung zum Stand 31.12.2021 wird zur Kenntnis genommen.",
+          "2. Der in der Rücklagenübersicht der Dorndoff- und von Winterbachstiftung zum Stand 31.12.2021 aufgeführten Rücklagenbildung wird zugestimmt.",
+          "3. Das Ergebnis der Jahresrechnung 2021 der Dorndorff- und von Winterbachstiftung wird zur Kenntnis genommen. Die Jahresrechnung 2021 wird dem Rechnungsprüfungsamt der Stadt zur örtlichen Prüfung zugeleitet (Art. 103 Abs. 1 GO)"
+        ]
+      }
+    },
+    {
+      "number": "8",
+      "title": "Jahresrechnung 2021 der Hospitalstiftung z.Hl. Geist",
+      "reference": "VL-172/2022",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Siehe Anlagen."
+        ],
+        "costs": [
+          "Siehe Anlagen."
+        ],
+        "decision": [
+          "Das Ergebnis der Jahresrechnung 2021 der Hospitalstiftung z.Hl. Geist Rothenburg o.d.T. wird zur Kenntnis genommen. Die Jahresrechnung 2021 wird dem Rechnungsprüfungsausschuss der Stadt zur örtlichen Prüfung zugeleitet (Art. 103 Abs. 1 GO)."
+        ]
+      }
+    },
+    {
+      "number": "9",
+      "title": "Zuschuss für Studien- und Klassenfahrt der 11. Klasse der Kinderpflegeschule Rothenburg o.d.T. aus Mitteln der Dorndorff- und von Winterbach-Stiftung",
+      "reference": "VL-173/2022",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Die Schülerinnen und Schüler der 11. Klasse der Kinderpflegeschule Rothenburg fahren vom 17.07. bis 20.07 im Rahmen einer Klassenfahrt nach Wien. Dort sollen die 16 Schülerinnen und Schüler insbesondere ihr geschichtliches und kulturelles Wissen erweitern, um den Kindern in den Kindertagesstätten entsprechende Projekte anbieten und Informationen vermitteln zu können.",
+          "Die Maßnahme fällt nach unserer Beurteilung unter den Stiftungszweck der Dorndorff- und von Winterbachstiftung.",
+          "Die Verwaltung schlägt daher vor, die Maßnahme analog der vorhergegangenen Förderungen mit 40 € pro Schüler zu bezuschussen."
+        ],
+        "costs": [
+          "Zuschuss insgesamt 640 €. Haushaltsmittel stehen bei der HhSt. 05/0.8811.7180 zur Verfügung."
+        ],
+        "decision": [
+          "Der Stadtrat beschließt, die Studien- und Klassenfahrt der 11. Klasse der Kinderpflegeschule Rothenburg mit jeweils 40,00 € pro Schüler, insgesamt 640 €, aus Mitteln der Dorndorff- und von Winterbach-Stiftung zu bezuschussen."
+        ]
+      }
+    },
+    {
+      "number": "10",
+      "title": "Bebauungsplan Nr. XXXI „Gewerbegebiet Nord“; 1. Abwägung der eingegangenen Stellungnahmen der Träger öffentlicher Belange, Behörden, Nachbargemeinden und der Öffentlichkeit 2. Satzungsbeschluss",
+      "reference": "VL-179/2022",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Wegen Änderungen in der Planung musste der Entwurf des Bebauungsplans XXXI „Gewerbegebiet Nord“ zusammen mit den weiteren auszulegenden Unterlagen ein drittes Mal öffentlich ausgelegt werden, siehe VL-67/2022. Die Auslegung wurde in der Zeit vom 09.06. – 11.07.2022 durchgeführt. Daraus haben sich bis auf redaktionelle Änderungen und einen geänderten Hinweis zum Umgang mit Bodeneingriffen auf Grund der vorangegangenen Funde keine großen Änderungen ergeben.",
+          "Die detaillierten Ergebnisse der öffentlichen Auslegung können zusammen mit den Abwägungsvorschlägen der Verwaltung der beiliegenden Abwägungstabelle vom 18.07.2022 entnommen werden.",
+          "Dieser erneuten regulären Auslegung sind bisher die frühzeitige Beteiligung und die erste reguläre Beteiligung vorangegangen. Da die entsprechenden Stellungnahmen auch Gegenstand der jetzigen, finalen Abwägung der Belange sind, sind auch die Abwägungstabellen vom 24.10.2019 und vom 21.04.2022 der Beschlussvorlage beigefügt.",
+          "Die ebenfalls beiliegenden Entwürfe der Bebauungsplanunterlagen wurden im Sinne dieser Abwägungsvorschläge geändert, sodass nach Ansicht der Verwaltung auf dieser Grundlage der Satzungsbeschluss gefasst werden kann. Im Anschluss wird der Bebauungsplan durch den Oberbürgermeister ausgefertigt und tritt mit der amtlichen Bekanntmachung in Kraft."
+        ],
+        "costs": [],
+        "decision": [
+          "1. Die im Rahmen der Beteiligung der Öffentlichkeit und der betroffenen Behörden und sonstigen Träger öffentlicher Belange, sowie der Nachbargemeinden, eingegangenen Stellungnahmen werden im Sinne der Abwägungsvorschläge des Stadtbauamtes (siehe Abwägungstabelle vom 18.07.2022) gewertet und dementsprechend berücksichtigt oder unberücksichtigt gelassen. In diese Abwägung sind auch die Ergebnisse der vorangegangenen Beteiligungen eingeflossen.",
+          "2. Der Bebauungsplan Nr. XXXI „Gewerbegebiet Nord“ wird in der Planfassung vom 28.07.2022 gemäß § 10 BauGB als Satzung beschlossen. Er ist durch den Oberbürgermeister auszufertigen und ortsüblich bekannt zu machen."
+        ]
+      }
+    },
+    {
+      "number": "11",
+      "title": "Empfehlungsbeschluss der Bürgerversammlung vom 17.05.2022",
+      "reference": "VL-168/2022",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "OB/RD Vorzimmer OB und RD",
+        "background": [
+          "In der Bürgerversammlung vom 17.05.2022 in der Mehrzweckhalle wurde von einer Bürgerin ein Antrag für eine Empfehlung an den Stadtrat gestellt. Der Antrag in der Bürgerversammlung lautete: “Schaffung der Möglichkeit für Rothenburger Bürger:innen zur finanziellen Beteiligung und Nutznießung an neu entstehenden Anlagen zur Erzeugung regenerativer Energie in der Region durch die Stadtwerke Rothenburg o. d. T. GmbH (z. B. Bürgerenergiegenossenschaft).\"",
+          "Die Empfehlung wurde in der Versammlung mit 49 Stimmen angenommen.",
+          "Nachdem der Stadtrat selbst nicht unmittelbar über operative Geschäftsbereiche der Stadtwerke Rothenburg o.d.T. GmbH entscheidet, wird vorgeschlagen, die Empfehlung aus der Bürgerversammlung an die Stadtwerke Rothenburg o.d.T. GmbH zur Prüfung weiterzugeben."
+        ],
+        "costs": [],
+        "decision": [
+          "Die Stadt Rothenburg ob der Tauber setzt sich dafür ein, dass durch die Stadtwerke Rothenburg ob der Tauber GmbH Möglichkeiten zur finanziellen Beteiligung und Nutznießung durch Bürgerinnen und Bürger an neu entstehenden Anlagen zur Erzeugung regenerativer Energien in der Region geschaffen werden."
+        ]
+      }
+    },
+    {
+      "number": "12",
+      "title": "Wechsel der Vertretung und der Stellvertretung im Umweltbeirat des Bau-, Umwelt-, Liegenschaft- und Stadtentwicklungsausschusses",
+      "reference": "VL-174/2022",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "OB/RD Vorzimmer OB und RD",
+        "background": [
+          "Mit Beschluss des Stadtrates vom 29.10.2020 wurde dem Bund Naturschutz ein Vorschlagsrecht für die Mitglieder des Umweltbeirates eingeräumt, wobei die Bestellung der Mitglieder nur durch einen Beschluss des Stadtrates erfolgen kann.",
+          "Der Stadtrat hat in seiner Sitzung vom 26.11.2020 auf Vorschlag des Bundes Naturschutz Frau Beate Zerkowski als Vertreterin in den Umweltbeirat bestellt. Als ihre Stellvertreterin wurde Frau Camilla Ebert bestellt. (vgl. VL 272-2020).",
+          "Die Umweltbeirätinnen Frau Zerkowski und Frau Ebert haben nun beantragt, ihre Position als Vertreterin und Stellvertreterin zu tauschen.",
+          "Nach Hinweis auf das Vorschlagsrecht des Bundes Naturschutz hat der Bund Naturschutz, OG-Rothenburg, mit anliegender Mail ebenfalls den Wechsel der Umweltbeirätinnen beantragt.",
+          "Es wird vorgeschlagen, dem Wechsel in der Position der Vertreterin und der Stellvertreterin zuzustimmen."
+        ],
+        "costs": [],
+        "decision": [
+          "Der Stadtrat bestellt für die restliche Stadtratsperiode 2020-2026 Frau Camilla Ebert als Beirätin im Umweltbeirat für den Bau-, Umwelt-, Liegenschaft- und Stadtentwicklungssausschuss. Als Stellvertreterin von Frau Camilla Ebert wird Frau Beate Zerkowski bestellt."
+        ]
+      }
+    },
+    {
+      "number": "13",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "14",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

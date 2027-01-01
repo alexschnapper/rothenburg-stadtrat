@@ -1,7 +1,7 @@
 # Erkenntnisse beim Auslesen der Sitzungspakete
 
 Stand: 01.01.2027. Grundlage sind öffentliche Sitzungspakete des Stadtrats
-und seiner Ausschüsse aus den Jahren 2011 bis 2021 und 2023 bis 2026.
+und seiner Ausschüsse aus den Jahren 2011 bis 2026.
 
 Die Notizen helfen beim nächsten Import. Der zweite Teil enthält Tipps, wie
 solche PDFs noch leichter nutzbar wären. Sie sind als Anregung gemeint, nicht als

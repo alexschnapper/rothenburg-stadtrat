@@ -1,0 +1,234 @@
+{
+  "meeting": {
+    "committee": "council",
+    "date": "2022-10-27",
+    "time": "19:00",
+    "location": "Reichsstadthalle, Großer Saal"
+  },
+  "exportedAt": "2022-10-20",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Städtebaufördermittel für die Sanierung des Anwesens Klingengasse 23",
+      "reference": "VL-247/2022",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Das Anwesen Klingengasse 23 (ehem. Gasthaus Heiligenstetter) soll instandgesetzt und saniert werden. Das Anwesen liegt im Sanierungsgebiet Altstadt.",
+          "Das Projekt wird vom Architekturbüro Staib in der Sitzung vorgestellt.",
+          "Zu den Gesamtkosten der Sanierung i.H.v. 2.653.000 € wird die Bewilligung von Fördermitteln aus dem Städtebauförderungsprogramm beantragt. Die Regierung hat im Vorfeld die eingereichten Unterlagen geprüft und schlägt in Abstimmung mit der Verwaltung einen Kostenerstattungsbetrag von 1.096.480 € vor. Die Städtebauförderung würde hiervon 60% (=657.888 €) übernehmen, der Anteil der Stadt würde 438.592 € betragen."
+        ],
+        "costs": [
+          "Entsprechende Mittel sind in den Haushalt 2023 bei HHSt. 1.3650.9880 einzuplanen."
+        ],
+        "decision": [
+          "Das Sanierungsvorhaben Klingengasse 23 wird mit einem Kostenerstattungsbetrag in Höhe von 1.096.480 € aus Mitteln der Städtebauförderung gefördert. Mit dem Eigentümer ist eine entsprechende Modernisierungsvereinbarung abzuschließen."
+        ]
+      }
+    },
+    {
+      "number": "2",
+      "title": "Änderung der Satzung der Stadt Rothenburg ob der Tauber über die Erhebung von Gebühren für die Märkte und die Volksfeste",
+      "reference": "VL-242/2022",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Gewerbeamt",
+        "background": [
+          "In der letzten Stadtratssitzung (VL-194/2022) wurde die Verwaltung beauftragt das neue Konzept zum Rothenburger Weindorf durchzuführen. Hierfür muss § 4 Weindorf der Satzung der Stadt Rothenburg ob der Tauber über die Erhebung von Gebühren für die Märkte und die Volksfeste (zuletzt geändert am 27.01.2022) wie folgt geändert werden:",
+          "1. Ausschankstand (Ausschank mit / ohne Speisen) je m² 400,00 Euro",
+          "2. Imbissstand (nur Speisen) je m² 250,00 Euro",
+          "(vorher: Imbiss- und Verkaufsbude je lfd. Meter Front 490,00 Euro)",
+          "3. Städtische Buden",
+          "Für den Verleih, die Aufstellung und den Abbau durch den Bauhof wird eine Gebühr von 650,00 Euro erhoben.",
+          "Für den Weihnachtsmarkt wird bereits für eine Leihbude eine Gebühr von 650,00 Euro in Rechnung gestellt, um die Kosten für den Verleih, Auf- und Abbau zu decken. Beim Weindorf sollte ebenso eine Anpassung von bisher 500,00 Euro auf 650,00 Euro erfolgen, um eine Deckung der Kosten zu gewährleisten."
+        ],
+        "costs": [
+          "Kostendeckung"
+        ],
+        "decision": [
+          "Die beigefügte Satzung der Stadt Rothenburg ob der Tauber über die Erhebung von Gebühren für die Märkte und die Volksfeste wird beschlossen."
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "title": "Kommunale Abfallwirtschaft; Grüngutsammelplätze",
+      "reference": "VL-234/2022",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Tiefbau Verwaltung",
+        "background": [
+          "Die Stadt Rothenburg ob der Tauber stellt für ihre Bürgerinnen und Bürgern insgesamt 11 sog. Grüngutsammelstellen bereit. Diese werden gut genutzt. Allerdings kommt es immer häufiger zu Problemen, auch, da die Sammelstellen frei zugänglich sind und die Ablagevorgänge deswegen nicht kontrollierbar sind.",
+          "Beispielhaft seien drei genannt:",
+          "1. Keine Trennung von holzigen Abfällen und Rasenschnitt",
+          "2. Immer häufiger illegale Abfallanlagerungen",
+          "3. Es ist anzunehmen, dass auch Haushalte außerhalb Rothenburgs, also aus anderen Gemeinden, die Rothenburger Sammelstellen anfahren. Ein Indiz ist die mehr als zweimal so große Menge des Üblichen im Durchschnitt, konkret die Liefermenge von 190 KG statt der „normalen“ ca. 80 KG/ p.a.",
+          "Es werden also wertvolle Rohstoffe wie verwertbare Hölzer nicht genutzt und andererseits kompostierbare Anteile mit Müll – bis hin zu alten Computern und Druckern – verunreinigt. Der Arbeitsaufwand ist deutlich höher, s. Sortierung, Trennung, Reinigung. So entstehen zusätzliche Kosten beim Aufwand, der ohnehin 20% der Müllgebühren ausmacht und eben nicht kostenfrei ist, wie weithin angenommen (die Kosten werden über die Restmülltonnen finanziert). Alles wird auf alle umgelegt. Auch auf Haushalte ohne Garten & Bewuchs, also auf kleine Wohnungen, die Gartenabfallentsorgung der Hausbesitzer quasi mitfinanzieren.",
+          "Der Bayerische Kommunale Prüfungsverband kommt daher in seinem Gutachten (Anlage) zum Schluss, dass das Rothenburger System der offenen Sammelstellen den gesetzlichen Vorgaben (u.a. Verursachergerechtigkeit und Müllvermeidung) nicht gerecht wird und empfiehlt daher, diese 11 Grüngutsammelstellen abzuschaffen und EINE zentrale Annahmestelle zu schaffen. Zudem sollen hier kostendeckende Entgelte erhoben werden. Alleine schon der Arbeitsaufwand bei Tausch und Entleerung der Mulden ist unverhältnismäßig hoch, im kommunalen Vergleich zu kostenintensiv. Rothenburg hat hier Werte von 240 – 305 % über denen vergleichbarer Kommunen. Dies widerspricht dem Kostendeckungsprinzip. Auch das Verursacherprinzip kann hier schlicht nicht kontrolliert und somit angewendet werden. Eine Anlieferung von Grüngut an EINER Sammelstelle hilft ziemlich sicher bei der Reduzierung der generellen Mengen, verhindert „gemeindefremdes“ Anliefern und die Abgabe von nicht sortenreinen Abfällen bzw. mit nicht organischen Abfällen vermengten Ablagerungen.",
+          "All dies führt zu einer deutlichen Einsparung bei den erwähnten Kosten von Trennung, Sortierung und Personal. Zumal den Bürgerinnen und Bürgern ab dem 01.10.2023 smartere Lösungen zur Verfügung stehen werden, die auch den privaten Haushalten Zeit und Geld, beispielsweise durch nicht mehr nötige Fahrten zu den Sammelstellen, sparen werden. Grüngut kann dann problemlos über die Biotonne (80 Ltr. gratis) und, falls mehr als 80 Liter Volumen benötigt werden, über mögliche zusätzliche Biotonnen (auch saisonal für sechs Monate möglich, beispielsweise für extra 240 Ltr. für 15,13 €/p.M;, für eine zusätzliche 80 Ltr. Tonne 5,04 € p.M.) entsorgt werden. Der Weg zur Sammelstelle entfällt bei diesem Entsorgungsweg. Da die Müllgebühren beim Landkreis günstiger sind als jetzt bei der Stadt Rothenburg, werden die meisten Haushalte selbst bei Beauftragung einer zusätzlichen saisonalen Biomülltonne ab 1.10.2023 weniger bezahlen als jetzt. Das sollte gut kommuniziert werden, damit das neue Angebot auch angenommen wird (vgl. z.B. Anlage Gebührenvergleich). Oberstes Ziel sollte unbedingt weiterhin die Abfallvermeidung sein. Hier ist z.B. die Eigenkompostierung ein umweltfreundliches Verfahren, welches Aufwand minimiert und somit auch dem Klimaschutz insgesamt dient."
+        ],
+        "costs": [
+          "Laut vorliegendem Gutachten fallen jährlich ca. 246.000 € im Zusammenhang mit der Grüngutsammlung in Rothenburg an. Dazu kommen Verwaltungs- und kalkulatorische Kosten. Diese weiteren Kosten reichen von baulichen Vorschriften (z.B. Sickerwasser) bis zur Trennung der legal und illegal abgelagerten organischen und nicht organischen Materialien."
+        ],
+        "decision": [
+          "Der Stadtrat beschließt, die 11 Grüngutsammelstellen zu schließen und dafür eine zentrale Grüngutannahmestelle auf dem Gelände der Bauschuttdeponie/ des Wertstoffhofes einzurichten.",
+          "Eine Benutzungs- und Gebührensatzung wird hierfür festgelegt, die die Prinzipien der Verursachung, der Mengen und der Art des angelieferten Gutes klar bemisst.",
+          "Die nutzungsberechtigten Bürgerinnen und Bürger werden auf das neue Verfahren vorbereitet und ausführlich informiert."
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Kommunale Abfallwirtschaft; Wertstoffhof - Betriebsführung",
+      "reference": "VL-248/2022",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Tiefbau Verwaltung",
+        "background": [
+          "Wie bekannt, ist ab dem 01.10.2023 der Landkreis Ansbach der Kostenträger für den Rothenburger Wertstoffhof. Der Vertrag mit dem derzeitigen Betreiber wird zu diesem Zeitpunkt enden. Kreisangehörige Gemeinden unterstützen lt. Bayerischem Abfallwirtschaftsgesetz (§5, Abs. 2) den Landkreis bei der Durchführung von sog. Verwertungsmaßnahmen auf ihrem Gebiet. Grundstück, Einrichtung und geeignetes Personal werden resultierend (von Rothenburg ob der Tauber) gestellt und sog. stofflich verwertbare Abfälle gesammelt. Dafür gibt es einen Zuschuss/ eine Entschädigung vom Landkreis Ansbach. Der Landkreis trägt auch einen Teil der Investitionskosten, einen Teil muss aber auch die Stadt zuzahlen. 100% Kostendeckung wird lt. Landkreis nicht zu erreichen sein, nicht zuletzt wegen der Vielzahl der geöffneten, kommunalen Wertstoffhöfe, jeweils mit finanzieller Beteiligung der einzelnen Kommune.",
+          "Der Wertstoffhof der Stadt Rothenburg soll ab dem 01.10.2023 an der Gothsteige 10 eröffnet und betrieben werden. Die Planung wurde in der Sitzung des Bauausschusses am 14.02.2022 (VL-18/2022) beschlossen, da beispielsweise eine bereits vorhandene Infrastruktur und gesetzliche Vorgaben ebenda leichter zu erfüllen sind, somit letztlich Kosten gespart werden.",
+          "Der Landkreis Ansbach beziffert den Zuschuss/ die Entschädigung beim Personalaufwand mit 23.- €/h und Mitarbeiter. Gemessen an der Einwohnerzahl stehen Rothenburg 10 Stunden wöchentliche Öffnungszeit zu und werden vergütet.",
+          "Bei den Öffnungszeiten müssen jedoch Kriterien erfüllt werden. Diese sind: Serviceorientiertheit, kurze Wartezeiten, kein Begegnungsverkehr von Privatfahrzeugen, Schwerlastzügen und Container-Transportern. Zusätzlich sollen diese Öffnungszeiten außerhalb der Öffnungszeiten der Bauschuttdeponie liegen, was eine Entzerrung beim Verkehrsaufkommen bringen und die Verkehrssicherheit erhöhen soll.",
+          "Daher werden folgende Öffnungszeiten von der Verwaltung vorgeschlagen:",
+          "Dienstag: 16:30 bis 18:30 Uhr",
+          "Freitag: 14:00 bis 18:00 Uhr",
+          "Samstag: 09:00 bis 13:00 Uhr",
+          "Natürlich sind weitere Öffnungszeiten möglich, jedoch ohne Entschädigung vom Landkreis.",
+          "Auch hier ist zentrales Ziel die Vermeidung von Abfall bzw. die Verwertung und das Recyclen. Auch die Quote bei der Wiederverwendung von Abfällen soll erhöht werden. Beispielsweise Möbel, Bücher, Geschirr, Fahrräder, Kleidung uvm. soll daher gesichtet, gesammelt und über (bestehende) Gebrauchtwarenhäuser oder Second-Hand Märkte (sehr günstig) verkauft werden.",
+          "Hier bietet sich als kostengünstige Lösung eine Beauftragung, beispielsweise an die Projektschmiede Rothenburg an, die sich ohnehin für diese Leistungen beworben hat. On top werden karitative Zwecke unterstützt. Eine direkte Beauftragung geht jedoch nicht. Es muss der Weg via Ausschreibung gegangen werden. Eine entsprechende Vereinbarung (mit dem Landkreis und dem beauftragten Betreiber) ist ebenso zu treffen. Der angedachte Zeitraum soll zunächst 4 Jahre, mit der Option auf weitere 2 Jahre sein."
+        ],
+        "costs": [
+          "Die Personalstelle beziffert die lohngebundenen Personaldurchschnittskosten pro Stunde für einen Wertstoffhofmitarbeiter mit 32,32 €/ h plus einem Verwaltungsgemeinlastenzuschlag i.H.v. 15 %.",
+          "Belastbare Personalkosten sind erst dann exakt zu berechnen, wenn die Ausschreibung beendet ist und entsprechende Angebote als Grundlage zur Verfügung stehen."
+        ],
+        "decision": [
+          "Der Stadtrat beschließt, die Ausschreibung zur Findung einer Führung des Wertstoffhofes Rothenburg ob der Tauber, durchzuführen."
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "title": "Satzung der Stadt Rothenburg ob der Tauber über die Erhebung von Erschließungsbeiträgen (Erschließungsbeitragssatzung -EBS-)",
+      "reference": "VL-229/2022",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Tiefbau Verwaltung",
+        "background": [
+          "Seit dem 01.04.2016 ist das Erschließungsbeitragsrecht durch den geänderten Art. 5a KAG (Kommunales Abgabengesetz) in das Landesrecht überführt worden. Durch das Gesetz zur Änderung des KAG vom 08.03.2016 wurde nunmehr Art. 5a KAG neu gefasst.",
+          "Auf Grund der umfangreichen Änderungen in der landesrechtlichen Gesetzgebung hat der Bayerische Gemeindetag eine neue Mustersatzung für eine gemeindliche Erschließungsbeitragssatzung erlassen. Die Stadt Rothenburg ob der Tauber beabsichtigt die Bestimmungen der Erschließungsbeitrags-satzung vom 03.06.1992 dieser Mustersatzung anzupassen.",
+          "Da die Änderungen sehr umfangreich sind, wird ein Neuerlass vorgeschlagen. Die Änderungen sind in der Synopse der Erschließungsbeitragssatzung (rot) gedruckt.",
+          "Ein Neuerlass ist notwendig und hat keine finanziellen Auswirkungen."
+        ],
+        "costs": [
+          "Entfällt"
+        ],
+        "decision": [
+          "Der Stadtrat beschließt den Neuerlass der als Anlage beigefügten Satzung über die Erhebung von Erschließungsbeiträgen in der Stadt Rothenburg ob der Tauber (Erschließungsbeitragssatzung -EBS-) zum 01.10.2022."
+        ]
+      }
+    },
+    {
+      "number": "6",
+      "title": "Zweckvereinbarung zwischen der Stadt Rothenburg ob der Tauber und dem Schulverband Valentin-Ickelsamer-Mittelschule Rothenburg o.d.T. zur Übertragung der Aufgaben des Schulverbandes auf die Stadt Rothenburg",
+      "reference": "VL-252/2022",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Die Stadt Rothenburg nimmt seit Bestehen des Schulverbands Valentin-Ickelsamer-Mittelschule Rothenburg o.d.T. die Verwaltungsleistungen zur gesetzlich geforderten Aufgabenerfüllung für den Schulverband wahr. Hierfür erhält die Stadt Rothenburg Verwaltungskostenbeiträge.",
+          "Im Hinblick auf § 2b Umsatzsteuergesetz wird vom Bay. Gemeindetag empfohlen, die Übertragung der Aufgaben des Schulverbandes an die Stadt in einer Zweckvereinbarung zu regeln und somit schriftlich zu fixieren."
+        ],
+        "costs": [],
+        "decision": [
+          "Der Stadtrat beschließt die Zweckvereinbarung zwischen der Stadt Rothenburg und dem Schulverband Valentin-Ickelsamer-Mittelschule Rothenburg o.d.T. zur Übertragung der Aufgaben des Schulverbands auf die Stadt Rothenburg."
+        ]
+      }
+    },
+    {
+      "number": "7",
+      "title": "DZT Roadshow Japan „Meet Germany – off the beaten track” in Tokyo, Japan vom 07. - 10.11.2022",
+      "reference": "VL-235/2022",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Rothenburg Tourismus Service",
+        "background": [
+          "Ein Vertreter des Rothenburg Tourismus Service soll an der Roadshow Japan „Meet Germany – off the beaten track“ der Deutschen Zentrale für Tourismus in Tokyo, Japan vom 07.-10.11.2022 teilnehmen (Reisezeitraum 05. – 14.11.2022).",
+          "Die Roadshow ist die erste Präsentations- und Absatzförderungsplattform in Präsenz für die deutsche Tourismusbranche im Markt Japan seit Beginn der Corona-Pandemie. Sie bietet Möglichkeiten zur Kontaktaufnahme zu bestehenden und neuen Partnern der Reisebranche und der Presse sowie zur Vertiefung bestehender Kontakte im Markt.",
+          "Japan ist traditionell neben den USA ein sehr starker Quellmarkt für Rothenburg ob der Tauber. Nach starken Rückgängen der Gäste aus Japan aufgrund der Corona-Pandemie ist es wichtig, wieder verstärkt Präsenz im Markt zu zeigen. Die DZT Japan geht davon aus, dass mit Beginn der Wintersaison 22/23 sowie in der Sommersaison 2023 alle Reiseveranstalter im Markt ihr Geschäft für europäische Destinationen normalisiert haben werden."
+        ],
+        "costs": [
+          "Die Kosten belaufen sich insgesamt auf ca. 5.200 €. Kosten Roadshow: 3.000 €",
+          "Kosten Flug/Übernachtung: ca. 2.200 €"
+        ],
+        "decision": [
+          "Der Stadtrat beschließt die Teilnahme des Rothenburg Tourismus Service an der DZT-Roadshow in Tokyo, Japan."
+        ]
+      }
+    },
+    {
+      "number": "8",
+      "title": "Bestellung eines zusätzlichen Verbandsrates/Verbandsrätin für den Schulverband Valentin-Ickelsamer-Mittelschule",
+      "reference": "VL-256/2022",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Die Anzahl der Vertreter/-innen der Stadt Rothenburg ob der Tauber in der Schulverbandsversammlung richtet sich nach Art. 9 Abs. 3 des Bayer. Schulfinanzierungsgesetzes (BaySchFG). Danach hat die Stadt Rothenburg o.d.T. in der Schulverbandsversammlung aktuell drei Vertreter/-innen. Gesetzlich vorgesehen ist die Mitgliedschaft des Oberbürgermeisters in der Schulverbandsversammlung. Seitens der Stadt sind aus der Mitte des Stadtrates noch zwei weitere Vertreter/-innen in die Verbandsversammlung entsandt.",
+          "Die Entsendung weiterer Vertreter/-innen richtet sich nach der Schülerzahl zum 01.10. jeden Jahres. Zum Stichtag 01.10.2022 ist die Schülerzahl aus Rothenburg auf 201 angestiegen. Somit hat die Stadt einen weiteren Vertreter/-innen in die Schulverbandsversammlung zu entsenden.",
+          "Die Gesamtzahl der Vertreter-/innen, die der Schulverbandsversammlung angehören, steigt somit auf 4 Personen."
+        ],
+        "costs": [
+          "Entfällt."
+        ],
+        "decision": [
+          "Für die Schulverbandsversammlung des Schulverbandes Valentin-Ickelsamer-Mittelschule wird folgender zusätzlicher Verbandsrat/zusätzliche Verbandsrätin bestellt:",
+          "Name: 1. Stellvertreter: 2. Stellvertreter:"
+        ]
+      }
+    },
+    {
+      "number": "9",
+      "title": "Vergaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "9.1",
+      "title": "Mehrzweckhalle, Friedrich-Hörner-Weg 11, Rothenburg ob der Tauber - Generalüberholung der Sonnenschutzanlagen",
+      "reference": "VL-236/2022",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Hochbau Verwaltung",
+        "background": [
+          "Im Zuge des Neubaus der Mehrzweckhalle wurden zum Sonnenschutz Raffstores mit Zusatzantrieb und akkugestützten Notraff-System der Firma Warema verbaut. Hierbei handelt es sich um ein Produkt zur Verschattung von Fenstern und Türen an Flucht- und Rettungswegen. Im Gefahrenfall, insbesondere bei Brand- oder Rauchentwicklung im Gebäude, ermöglicht der Zusatzantrieb und das akkugestützte Notraff-Set / System, den Raffstore innerhalb weniger Sekunden nach oben zu fahren und den Flucht- bzw. Rettungsweg und in diesem Fall die Rauchableitung freizugeben. Aufgrund dieser Sicherheitsrelevanz muss die Funktionsfähigkeit des Raffstores zu jeder Zeit sichergestellt sein.",
+          "Die Anlage wurde bisher jährlich gewartet, die Notwendigkeit der Generalüberholung wurde dem Stadtbauamt nicht rechtzeitig von der Wartungsfirma mitgeteilt. Eine jährliche Wartung ersetzt die Generalüberholung nicht.",
+          "Erst auf Nachfrage ergab sich, dass zum einen eine jährliche Wartung, zum anderen eine vollständige Revision der Anlagen nach 200 Auslösezyklen oder einer Nutzungszeit von sechs Jahren notwendig wird.",
+          "Die Firma H. Harrer Metallbau GmbH, Eggenfelden, als Hauptvertragsnehmer für die Fenster und Türen der Mehrzweckhalle legte ein Angebot zur Generalüberholung der Sonnenschutzanlagen der Firma Warema vor. Dieses beinhaltet die Demontage der Raffstores, Lieferung in das Werk der Firma Warema nach Marktheidenfeld, Generalüberholung und Grundreinigung im Werk, Remontage, Inbetriebnahme und Prüfung der Anlage vor Ort. Die Generalüberholung ist ausschließlich nur vom Hersteller, Fa. Warema, durchführbar.",
+          "Die geprüfte Angebotssumme lautet EUR 21.182,00",
+          "Um eine Ausführung im Frühjahr 2023 sicherzustellen und damit die Sicherheit und Funktionsfähigkeit des Notraff-Systems zu gewährleisten, ist eine Beauftragung zur Generalüberholung noch in diesem Jahr erforderlich.",
+          "Zusätzliche Kosten fallen bei der De- und Remontage bauseits für die Bereitstellung eines Rollgerüstes und eines Hubsteigers an."
+        ],
+        "costs": [
+          "Mittel in Höhe von EUR 30.000,00 sind im Haushalt 2023 eingeplant."
+        ],
+        "decision": [
+          "Die notwendigen Haushaltsmittel für die Generalüberholung der Sonnenschutzanlage in der Mehrzweckhalle werden im Vorgriff auf den Haushalt 2023 freigegeben. Der Auftrag wird an die Fa. H. Harrer Metallbau GmbH, Eggenfelden, erteilt. Auftragsgrundlage ist das Angebot vom 20.06.2022; die Auftragssumme beträgt EUR 21.182,00."
+        ]
+      }
+    },
+    {
+      "number": "10",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "11",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}

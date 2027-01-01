@@ -6,11 +6,20 @@
       "6810": "Bau, Betrieb und Unterhaltung von öffentlichen Parkplätzen"
     },
     "2022": {
+      "3210": "RothenburgMuseum",
       "4641": "Kinderbetreuung: Kita AWO Herterichweg",
+      "4646": "Kinderbetreuung: Container Gewerbegebiet Nord",
+      "6300": "Straßen: übergreifend",
+      "6304": "Straße: Brücke Nördlinger Straße",
+      "6313": "Straße: Heckenacker Nord II.Ba",
+      "7039": "Abwasser: Gewerbegebiet Nord",
       "7201": "Abfallbeseitigung",
-      "7624": "Herrngasse 17"
+      "7624": "Herrngasse 17",
+      "7711": "Bauhof"
     },
     "2023": {
+      "3650": "Denkmalschutz und Denkmalpflege",
+      "6302": "Straße: Barrierefreiheit innerhalb Altstadt",
       "6317": "Straße: Schnepfendorf/Leuzenbronn",
       "7000": "Abwasser: übergreifend",
       "7280": "Wertstoffhof",
@@ -87,6 +96,89 @@
       "2": {
         "2021": [
           "6351"
+        ]
+      }
+    },
+    "2022-02-24": {
+      "5.1": {
+        "2022": [
+          "7039"
+        ]
+      },
+      "5.2": {
+        "2022": [
+          "4646"
+        ]
+      }
+    },
+    "2022-03-31": {
+      "4": {
+        "2022": [
+          "3210",
+          "6304",
+          "7711"
+        ]
+      },
+      "9.1": {
+        "2022": [
+          "7201"
+        ]
+      }
+    },
+    "2022-04-28": {
+      "13.2": {
+        "2022": [
+          "6300"
+        ]
+      }
+    },
+    "2022-06-30": {
+      "7": {
+        "2022": [
+          "4646"
+        ]
+      },
+      "8": {
+        "2022": [
+          "4646"
+        ]
+      },
+      "9.1": {
+        "2022": [
+          "4646"
+        ]
+      }
+    },
+    "2022-08-25-ferien": {
+      "1.1": {
+        "2022": [
+          "6313"
+        ]
+      }
+    },
+    "2022-10-27": {
+      "1": {
+        "2023": [
+          "3650"
+        ]
+      }
+    },
+    "2022-11-24": {
+      "6": {
+        "2023": [
+          "3650"
+        ]
+      }
+    },
+    "2022-12-22": {
+      "6": {
+        "2022": [
+          "7201"
+        ]
+      },
+      "7": {
+        "2023": [
+          "6302"
         ]
       }
     },

@@ -1,0 +1,160 @@
+{
+  "meeting": {
+    "committee": "council",
+    "date": "2022-02-24",
+    "time": "19:00",
+    "location": "Reichsstadthalle, Großer Saal"
+  },
+  "exportedAt": "2022-02-17",
+  "sourceUrl": null,
+  "items": [
+    {
+      "number": "1",
+      "title": "Genehmigung der Sitzungsniederschrift des öffentlichen Teils vom 27.01.2022",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "2",
+      "title": "Vollzug des § 10 des Ladenschlussgesetzes (LadSchlG); Erlass einer Verordnung für die Freigabe von 40 verkaufsoffenen Sonn- und Feiertagen",
+      "reference": "VL-36/2022",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Gewerbeamt",
+        "background": [
+          "Auf Grund der Änderung der Ladenschlussverordnung vom 02.06.2003 wurde die Zuständigkeit zum Erlass der Verordnung nach § 10 LadSchlG auf die Gemeinden übertragen. Nachfolgende Waren können an insgesamt 40 Sonn- und Feiertagen verkauft werden: Badegegenstände, Devotionalien, frische Früchte, alkoholfreie Getränke, Milch und Milcherzeugnisse i. S. d. § 4 Abs. 2 des Milch- und Fettgesetzes, Süßwaren, Tabakwaren, Blumen und Zeitungen, ferner Waren die für Rothenburg ob der Tauber kennzeichnend sind. Eine Offenhaltung ist auf diejenigen Verkaufsstellen beschränkt, in denen die genannten Waren im Verhältnis zum Gesamtumsatz in erheblichem Umfang geführt werden. Diese Waren müssen unter Berücksichtigung des Gesamtumsatzes den Charakter der Verkaufsstelle wesentlich mitbestimmen.",
+          "Gemäß dem Vorschlag von Herrn Dr. Christöphler, RTS (E-Mail vom 27.10.2016) wurden seitdem die verkaufsoffenen Tage vom 4. Advent durchgehend rückgerechnet, es soll eine durchgehende Linie von Juni bis Dezember gezogen werden.",
+          "Dem Wunsch der örtlichen Evang. und Kath. Kirchen bezüglich späterer Öffnungszeiten an einigen besonderen Feiertagen wurde entsprochen."
+        ],
+        "costs": [
+          "keine"
+        ],
+        "decision": [
+          "Die beiliegende Verordnung in Vollzug des § 10 des Ladenschlussgesetzes wird beschlossen."
+        ]
+      }
+    },
+    {
+      "number": "3",
+      "title": "Zuschuss für Seminar Bewerbungstraining der Valentin-Ickelsamer-Mittelschule aus Mitteln der Dorndorff- und von Winterbach-Stiftung",
+      "reference": "VL-28/2022",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Kämmerei",
+        "background": [
+          "Die Schülerinnen und Schüler der 8. Klassen der Valentin-Ickelsamer-Mittelschule absolvieren im Rahmen eines dreitägigen Seminars auf Burg Hoheneck ein Bewerbungstraining. Der Schullandheimaufenthalt kostet pro Kind 80,-- €.",
+          "Da die Maßnahme unter den Stiftungszweck der Dorndorff- und von Winterbach-Stiftung fällt, schlägt die Verwaltung vor, die Schülerinnen und Schüler mit 50 % der Kosten zu unterstützen."
+        ],
+        "costs": [
+          "Zuschuss insgesamt 2.480,00 €. Haushaltsmittel stehen bei der HhSt. 05/0.8811.7180 zur Verfügung."
+        ],
+        "decision": [
+          "Der Stadtrat beschließt, das Seminar Bewerbungstraining der 8. Klassen der Valentin-Ickelsamer-Mittelschule mit jeweils 40,00 € pro Schüler, insgesamt 2.480,00 € aus Mitteln der Dorndorff- und von Winterbach-Stiftung zu unterstützen."
+        ]
+      }
+    },
+    {
+      "number": "4",
+      "title": "Corona-Pandemie Sondernutzungsgebühren für Außenbestuhlungen 2022",
+      "reference": "VL-23/2022",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Einwohnermeldeamt",
+        "background": [
+          "Auf Grund der Corona Pandemie wurde für die Jahre 2020 (vgl. VL 181/2020) und 2021 (vgl. VL 12/2021) die Sondernutzungsgebühr für Außengastronomie gestaffelt erlassen.",
+          "Da die Pandemie in 2022 weiter andauern wird, sollte für das Jahr 2022 wieder eine Ermäßigung der Sondernutzungsgebühr angedacht werden.",
+          "Allerdings sollte im Jahr 2022 die Sondernutzungsgebühr für alle Bereiche (bisher genehmigte Außenbestuhlung, Erweiterung der Außenbestuhlung auf Grund der Abstandsregeln und neu genehmigte zusätzliche Außenbestuhlung nur für 2022) nur noch um 25% erlassen werden.",
+          "Die Berechnung für die Sondernutzungsgebühren waren in 2020 und 2021 wie folgt gestaffelt:",
+          "– für bisher bereits durch einen Jahresgebührenbescheid genehmigte Außenbestuhlung wird die jährlich festgesetzte Sondernutzungsgebühr zu 50% erlassen",
+          "– für die Erweiterungsfläche der Außenbestuhlung auf die jährlich genehmigten m² wird die Sondernutzungsgebühr zu 100% erlassen",
+          "– bei neu genehmigter zusätzlicher Außenbestuhlung nur für das 2021 wird die Sondernutzung zu 25% erlassen",
+          "Darstellung der Sondernutzungsgebühren für Außengastronomie im Jahr 2021 (Staffelerlass siehe oben):",
+          "Festgesetzte Sondernutzungsgebühren: 99.006,52€",
+          "Erlass: 55.455,84€",
+          "Eingenommene Sondernutzungsgebühren: 43.550,68€",
+          "Darstellung der Sondernutzungsgebühren für Außengastronomie im Jahr 2022 (bei einer Ermäßigung mit erlaubten Erweiterungen analog 2021 um 25%):",
+          "Zu erwartende Sondernutzungsgebühren: 99.006,52€",
+          "Erlass zu 25%: 24.751,63€",
+          "Eingenommene Sondernutzungsgebühren: 74.254,89€"
+        ],
+        "costs": [
+          "Mindereinnahmen von ca. 24.750,00€"
+        ],
+        "decision": [
+          "Die Sondernutzungsgebühr für die gesamte Außenbestuhlung wird im Jahr 2022 um 25% erlassen."
+        ]
+      }
+    },
+    {
+      "number": "5",
+      "title": "Vergaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "5.1",
+      "title": "Erschließung Gewerbegebiet Nord, Rothenburg ob der Tauber – Tiefbauarbeiten",
+      "reference": "VL-295/2021",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Zentrale Vergabestelle",
+        "background": [
+          "Die Arbeiten umfassen die Erschließung des Gewerbegebiet Nord. Es handelt sich dabei um die Regenwasserableitung aus dem Gewerbegebiet. Außerdem sind Vorarbeiten für die Erstellung der provisorischen Interimskindertagesstätte enthalten.",
+          "1. Verfahren:",
+          "Die Arbeiten wurden auf Grundlage der Vergabe- und Vertragsordnung für Bauleistungen (VOB/A) in Verbindung mit der Bekanntmachung des Bayerischen Staatsministeriums des Innern und für Integration über die Vergabe von Aufträgen im kommunalen Bereich vom 31.07.2018, die zuletzt durch Bekanntmachung vom 14.12.2021 geändert worden ist, beschränkt ausgeschrieben.",
+          "2. Anzahl der Bieter:",
+          "Insgesamt 9 geeignete Unternehmen wurden zur Angebotsabgabe aufgefordert. Bis zum Ablauf der Angebotsfrist reichten 4 Bieter form- und fristgerecht ein Angebot ein.",
+          "3. Vergabevorschlag des Ingenieurbüros:",
+          "Die Prüfung der eingereichten Angebote erfolgte durch das Ingenieurbüro für Bauwesen, Planungsschmiede Braun, Würzburg.",
+          "4. Vergabevorschlag der Zentralen Vergabestelle:",
+          "Die eingereichten Angebote wurden auf Einhaltung der gestellten Anforderungen, insbesondere in rechnerischer, technischer und wirtschaftlicher Hinsicht geprüft. Die Zentrale Vergabestelle schließt sich dem Vergabevorschlag des Ingenieurbüros an, der bestbietenden Fa. Rossaro Bauunternehmung GmbH & Co.KG, Carl-Zeiss-Str. 79, 73431 Aalen den Auftrag auf Grundlage des Angebots vom 04.02.2022 zu erteilen. Die Angebotssumme beträgt brutto 373.464.28 € (inkl. 1,5 % Preisnachlass ohne Bedingung). Das Unternehmen ist präqualifiziert und hat die Eignung zur Auftragsausführung nachgewiesen. Es ist eine einwandfreie Bauausführung zu erwarten."
+        ],
+        "costs": [
+          "Bei der Hhst. 1.7039.9535 (Gewerbegebiet Nord Ausführung) stehen Haushaltsreste in Höhe von 198.000,00 € zur Verfügung. Im Haushaltsentwurf 2022 sind keine Mittel vorgesehen. Deckungsvorschlag: Nach derzeitigem Kenntnisstand werden die bei der Hhst. 1.6304.9510 (Geh- und Radwegbrücke Nördlinger Straße) vorgesehenen Mittel nicht in vollen Umfang benötigt.",
+          "Kostenberechnung: brutto 321.474,41 € (Anteil Regenwasser: 225.083,13 €, Anteil Kindertagesstätte: 96.391,28 €); Auftragssumme: brutto 373.464,28 € inkl. 1,5 % Preisnachlass ohne Bedingung, (Anteil Regenwasser: 300.208,93 €, Anteil Kindertagesstätte: 73.255,35 €); Mehrkosten: brutto 51.989,87 €. Die Angebotssumme der Firma liegt damit über den Ansätzen der Kostenberechnung. Die Preise wurden überprüft. Es wurden keine Auffälligkeiten festgestellt. Das Angebot insgesamt erscheint marktgerecht und angemessen."
+        ],
+        "decision": [
+          "Der Auftrag für die Tiefbauarbeiten zur Erschließung Gewerbegebiet Nord, Rothenburg ob der Tauber wird der Fa. Rossaro Bauunternehmung GmbH & Co.KG, Carl-Zeiss-Str. 79, 73431 Aalen erteilt. Auftragsgrundlage ist das Angebot vom 04.02.2022. Die Auftragssumme beträgt brutto 373.464,28 € inkl. 1,5 % Preisnachlass ohne Bedingung. (Anteil Regenwasser: 300.208,93 €, Anteil Kindertagesstätte: 73.255,35 €)."
+        ]
+      }
+    },
+    {
+      "number": "5.2",
+      "title": "Gewerbegebiet Nord, Rothenburg ob der Tauber – Interimskindertagesstätte in Containerbauweise",
+      "reference": "VL-294/2021",
+      "proposal": {
+        "kind": "Beschlussvorlage",
+        "department": "Zentrale Vergabestelle",
+        "background": [
+          "Die Stadt Rothenburg ob der Tauber beabsichtigt den Bau eines Interimsgebäudes in Containerbauweise für eine 4-gruppige Kindertagesstätte. Die Interimskindertagesstätte soll für 2 Regelgruppen für je 25 Kinder und 2 Krippengruppen für je 12 Kinder ausgelegt werden. Die Anlage soll zum 01.09.2022 für einen Zeitraum von 3 Jahren die Nutzung aufnehmen. Auf die Beschlüsse des Stadtrats vom 22.07.2021 (VL-159/2021) und 30.09.2021 (VL-213/2021) wird verwiesen.",
+          "1. Verfahren:",
+          "Die öffentliche Bauauftrag wurde auf Grundlage der Vergabe- und Vertragsordnung für Bauleistungen (VOB/A) in Verbindung mit der Bekanntmachung des Bayerischen Staatsministeriums des Innern und für Integration über die Vergabe von Aufträgen im kommunalen Bereich vom 31.07.2018, die zuletzt durch Bekanntmachung vom 14.12.2021 geändert worden ist, beschränkt ausgeschrieben.",
+          "2. Anzahl der Bieter:",
+          "Insgesamt 19 geeignete Unternehmen wurden über die Vergabeplattform zur Angebotsabgabe aufgefordert. Bis zum Ablauf der Angebotsfrist reichten 7 Bieter form- und fristgerecht ein Angebot ein.",
+          "3. Beteiligte:",
+          "Es wurde kein Ingenieurbüro beauftragt. Die Prüfung der eingereichten Angebote erfolgte von der Zentralen Vergabestelle in Abstimmung mit dem Stadtbauamt.",
+          "4. Vergabevorschlag der Zentralen Vergabestelle:",
+          "Die eingereichten Angebote wurden auf Einhaltung der gestellten Anforderungen, insbesondere in rechnerischer, technischer und wirtschaftlicher Hinsicht geprüft. Die Unternehmen und deren Nachunternehmer haben die Eignung zur Auftragsausführung nachgewiesen. Die Zentrale Vergabestelle schlägt vor, der Fa. Fagsi Vertriebs- und Vermietungs-GmbH, Neuriesstr. 11, 85232 Bergkirchen mit der funktionsgerechtesten Lösung und dem auf 36 Monate Mietzeit wirtschaftlichsten Angebot den Auftrag auf Grundlage des Angebots vom 28.01.2022 zu erteilen. Die Angebotssumme beträgt brutto 717.533,10 € und setzt sich zusammen aus den Investitionskosten mit brutto 497.678,22 € und einer Gesamtmiete in Höhe von brutto 219.854,88 € (September 2022 bis August 2025 monatlich brutto 6.107,08 €)."
+        ],
+        "costs": [
+          "Ausgabemittel sind im Haushaltsentwurf 2022 bei der Haushaltsstelle 1.4646.9400 in ausreichender Höhe vorgesehen. Diese sind im Vorgriff auf den Haushalt 2022 freizugeben. Kostenschätzung: brutto 810.390,00 €; Auftragssumme: brutto 717.533,10 €; Minderkosten: brutto 92.856,90 €. Die Angebotssumme der Fa. Fagsi Vertriebs- und Vermietungs-GmbH, Bergkirchen liegt damit unter den Ansätzen der Kostenschätzung. Die Preise wurden geprüft. Es wurden keine Auffälligkeiten festgestellt. Das Angebot insgesamt erscheint marktgerecht und angemessen kalkuliert. Eine vertragsgemäße und termingerechte Auftragserfüllung ist zu erwarten."
+        ],
+        "decision": [
+          "Der Auftrag für die Interimskindertagesstätte in Containerbauweise im Gewerbegebiet Nord, Rothenburg ob der Tauber wird der Fa. Fagsi Vertriebs- und Vermietungs-GmbH, Neuriesstr. 11, 85232 Bergkirchen erteilt. Auftragsgrundlage ist das Angebot vom 28.01.2022. Die Auftragssumme beträgt brutto 717.533,10 € und setzt sich zusammen aus den Investitionskosten mit brutto 497.678,22 € und einer Gesamtmiete in Höhe von brutto 219.854,88 (September 2022 bis August 2025 monatlich brutto 6.107,08 €)."
+        ]
+      }
+    },
+    {
+      "number": "6",
+      "title": "Bekanntgaben",
+      "reference": null,
+      "proposal": null
+    },
+    {
+      "number": "7",
+      "title": "Anfragen",
+      "reference": null,
+      "proposal": null
+    }
+  ]
+}
