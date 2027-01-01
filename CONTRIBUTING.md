@@ -171,7 +171,9 @@ Pull Requests nach `next` werden mit `Squash and merge` übernommen.
 4. Nach Freigabe durch den Maintainer mit `Create a merge commit` übernehmen, nicht
    mit Squash. Sonst kennt `next` den neuen Stand von `main` nicht, und der nächste
    Sammel-PR bekommt Konflikte.
-5. Wenn die Tests auf `main` bestanden sind, `next` auf denselben Stand bringen:
+   Online geht der neue Stand, sobald die Tests auf `main` bestanden sind. Schlagen
+   sie fehl, bleibt die bisherige Version online.
+5. Danach `next` auf denselben Stand bringen:
 
    ```bash
    git fetch origin

@@ -60,6 +60,10 @@ npm run update:meetings -- --output "_site/data/meetings.json"
 
 ## GitHub Pages
 
+Der Deployment-Workflow startet nach einem Merge erst, wenn die Tests auf `main`
+bestanden sind. Geplante und von Hand gestartete Läufe veröffentlichen den letzten
+Stand von `main`, dessen Tests bestanden sind.
+
 Der Deployment-Workflow veröffentlicht ausschließlich die für die Website
 benötigten Dateien aus dem temporären Verzeichnis `_site`. Vor dem Upload
 wird dort bei jedem Lauf eine neue `data/build-info.json` erzeugt.
