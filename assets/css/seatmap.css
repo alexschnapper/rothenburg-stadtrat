@@ -190,6 +190,19 @@ h3 {
   font-weight: 750;
 }
 
+/*
+ * Links zu anderen Websites, auf allen Seiten: Interne Links sind relativ und
+ * bleiben ohne Zusatz. Der Pfeil ist Schmuck, vorgelesen werden nur die Worte.
+ * "\fe0e" verhindert, dass iPhones ihn als Emoji zeigen. Die erste Zeile gilt für
+ * Browser, die den Ersatztext nicht kennen.
+ */
+a[href^="https://"]::after {
+  font-size: 0.9em;
+  font-weight: 400;
+  content: " (externer\00a0Link)\00a0↗\fe0e";
+  content: " (externer\00a0Link)\00a0↗\fe0e" / " (externer Link)";
+}
+
 .next-meeting-link {
   display: inline-block;
   overflow-wrap: anywhere;
