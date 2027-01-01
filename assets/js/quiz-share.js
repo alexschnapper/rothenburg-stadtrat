@@ -99,12 +99,11 @@ function createSoloShare(questionPoints, game) {
   };
 }
 
-function createTeamShare(totals, game) {
+function createTeamShare(totals, maximum, game) {
   const winners = findWinners(totals);
   const best = Math.max(...totals);
-  const maximum = TEAM_LENGTH * QUIZ_POINTS;
   const isDraw = winners.length === totals.length;
-  const description = describeWinners(totals);
+  const description = describeWinners(totals, maximum);
 
   return {
     title: isDraw

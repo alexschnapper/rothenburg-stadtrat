@@ -19,6 +19,7 @@ const quizState = {
   // 1: allein, sonst die Zahl der Teams
   teams: 1,
   isTimed: true,
+  isModerated: false,
   // Drei Lagen zur Auswahl statt der Karte
   isMapless: false,
   questions: [],
@@ -209,9 +210,13 @@ const describePoints = (points) =>
 
 /* Teams */
 
+// Mit Moderation nur die Summe, dort gibt es je Frage höchstens einen Punkt.
 function createScoreTable() {
-  const { points, teams } = quizState;
-  const rounds = Array.from({ length: TEAM_LENGTH }, (_, index) => index);
+  const { points, teams, isModerated } = quizState;
+  const rounds = Array.from(
+    { length: isModerated ? 0 : TEAM_LENGTH },
+    (_, index) => index
+  );
   const createHead = (scope, ...content) => {
     const cell = createElement("th", "", ...content);
 
@@ -751,7 +756,7 @@ function showQuestion() {
 
 // Alle Fragen mit Link zur Quelle und Punkten
 function createReview() {
-  const { questions, points } = quizState;
+  const { questions, points, isModerated } = quizState;
 
   return createElement(
     "ol",
@@ -769,25 +774,27 @@ function createReview() {
               createSourceLink(question.name, question.href),
               `: ${question.location ?? formatEuro(question.amount)}`
             ]),
-        createElement(
-          "small",
-          "",
-          createPointsBadge(points[index]),
-          (isTeamRound() ? `Team ${currentTeam(index)}: ` : "") +
-            describePoints(points[index])
-        )
+        isModerated
+          ? createElement("small", "", describeAward(index))
+          : createElement(
+              "small",
+              "",
+              createPointsBadge(points[index]),
+              (isTeamRound() ? `Team ${currentTeam(index)}: ` : "") +
+                describePoints(points[index])
+            )
       )
     )
   );
 }
 
 function showResult() {
-  const { mode, questions, points, teams } = quizState;
+  const { mode, questions, points, teams, isModerated } = quizState;
   const game = QUIZ_MODES.find(([id]) => id === mode)[1];
   const total = sumPoints(points);
   const totals = groupByTeam(points, teams).map(sumPoints);
   const comfort =
-    total === 0 ? [createElement("p", "quiz-comfort", describeComfort())] : [];
+    total === 0 && !isModerated ? [createElement("p", "quiz-comfort", describeComfort())] : [];
   const actions = createElement(
     "div",
     "quiz-actions",
@@ -795,20 +802,34 @@ function showResult() {
     createQuizButton("Anderes Spiel wählen", () => showStart())
   );
 
+  // Bis zu 18 Fragen, deshalb zugeklappt
+  const createDetails = () =>
+    createElement(
+      "details",
+      "quiz-review",
+      createElement("summary", "", "Alle Fragen zum Nachlesen"),
+      createReview()
+    );
+
   if (isTeamRound()) {
+    const maximum = isModerated ? questions.length : TEAM_LENGTH * QUIZ_POINTS;
+
     showQuiz(
-      createElement("h2", "", describeWinners(totals)),
+      createElement("h2", "", describeWinners(totals, maximum)),
       ...comfort,
       createScoreTable(),
       actions,
-      // Bis zu 18 Fragen, deshalb zugeklappt
-      createElement(
-        "details",
-        "quiz-review",
-        createElement("summary", "", "Alle Fragen zum Nachlesen"),
-        createReview()
-      ),
-      createShareArea(createTeamShare(totals, game))
+      createDetails(),
+      createShareArea(createTeamShare(totals, maximum, game))
+    );
+    return;
+  }
+
+  if (isModerated) {
+    showQuiz(
+      createElement("h2", "", `Das waren alle ${questions.length} Fragen`),
+      actions,
+      createDetails()
     );
     return;
   }
@@ -828,18 +849,22 @@ function showResult() {
 }
 
 function startRound(mode) {
-  const { data, teams } = quizState;
+  const { data, teams, isModerated } = quizState;
 
   Object.assign(quizState, {
     mode,
-    questions: isTeamRound()
+    // Mit Moderation beantworten alle Teams dieselben Fragen.
+    questions: isTeamRound() && !isModerated
       ? createTeamRound(mode, data, teams)
       : createRound(mode, data),
     index: 0,
     points: []
   });
-  showQuestion();
+  document.getElementById("quiz").classList.toggle("is-large", isModerated);
+  (isModerated ? showModeratedQuestion : showQuestion)();
 }
+
+const describeSingle = () => (quizState.isModerated ? "Ohne Teams" : "Allein");
 
 function createTeamSelect() {
   const select = createElement("select");
@@ -847,7 +872,7 @@ function createTeamSelect() {
   for (let teams = 1; teams <= TEAM_MAXIMUM; teams += 1) {
     select.append(
       new Option(
-        teams === 1 ? "Allein" : `${teams} Teams`,
+        teams === 1 ? describeSingle() : `${teams} Teams`,
         String(teams),
         false,
         teams === quizState.teams
@@ -860,6 +885,45 @@ function createTeamSelect() {
   });
 
   return createElement("label", "quiz-teams", "Wer spielt?", select);
+}
+
+function createCheckOption(text, isChecked, onChange) {
+  const checkbox = createElement("input");
+
+  checkbox.type = "checkbox";
+  checkbox.checked = isChecked;
+  checkbox.addEventListener("change", () => onChange(checkbox.checked));
+
+  return createElement("label", "quiz-timing", checkbox, ` ${text}`);
+}
+
+// Auswahl vor dem Start: Teams, Moderation und Countdown
+function createOptions() {
+  const teams = createTeamSelect();
+  const timing = createCheckOption(
+    `Mit Countdown, ${QUIZ_SECONDS} Sekunden je Frage`,
+    quizState.isTimed,
+    (isChecked) => {
+      quizState.isTimed = isChecked;
+    }
+  );
+  // Mit Moderation bestimmt sie das Tempo.
+  const update = () => {
+    timing.hidden = quizState.isModerated;
+    teams.querySelector("option").textContent = describeSingle();
+  };
+  const moderation = createCheckOption(
+    "Mit Moderation: große Schrift, Auflösung auf Knopfdruck",
+    quizState.isModerated,
+    (isChecked) => {
+      quizState.isModerated = isChecked;
+      update();
+    }
+  );
+
+  update();
+
+  return createElement("div", "quiz-options", teams, moderation, timing);
 }
 
 function showStart(isFirst = false) {
@@ -889,21 +953,9 @@ function showStart(isFirst = false) {
     })
   );
 
-  const checkbox = createElement("input");
-  const options = createElement("div", "quiz-options", createTeamSelect());
-  const timing = createElement(
-    "label",
-    "quiz-timing",
-    checkbox,
-    ` Mit Countdown, ${QUIZ_SECONDS} Sekunden je Frage`
-  );
+  const options = createOptions();
 
-  checkbox.type = "checkbox";
-  checkbox.checked = quizState.isTimed;
-  checkbox.addEventListener("change", () => {
-    quizState.isTimed = checkbox.checked;
-  });
-  options.append(timing);
+  document.getElementById("quiz").classList.remove("is-large");
   modes.setAttribute("role", "list");
 
   if (isFirst) {
