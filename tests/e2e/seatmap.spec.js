@@ -34,7 +34,7 @@ test("zeigt lokal Version und Entwicklungshinweis im Footer", async ({
 
   const footer = page.getByRole("contentinfo");
 
-  await expect(footer.locator("#appVersion")).toHaveText("v0.6.0");
+  await expect(footer.locator("#appVersion")).toHaveText("v0.6.1");
 
   await expect(
     footer.locator("#localBuildHint")
@@ -58,7 +58,7 @@ test("zeigt automatisch erzeugte Buildinformationen", async ({
   await page.route("**/data/build-info.json", async (route) => {
     await route.fulfill({
       json: {
-        version: "0.6.0",
+        version: "0.6.1",
         buildNumber: "42",
         buildDate: "04.08.2026"
       }
@@ -69,7 +69,7 @@ test("zeigt automatisch erzeugte Buildinformationen", async ({
 
   const footer = page.getByRole("contentinfo");
 
-  await expect(footer.locator("#appVersion")).toHaveText("v0.6.0");
+  await expect(footer.locator("#appVersion")).toHaveText("v0.6.1");
   await expect(footer.locator("#appBuildNumber")).toHaveText("42");
   await expect(footer.locator("#appBuildDate")).toHaveText(
     "04.08.2026"

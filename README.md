@@ -105,8 +105,8 @@ Gezählt vom 28.12.2026 bis 02.01.2027:
 | Monat | Geschrieben | Neu gelesen | Erneut gelesen | Kosten ohne Abo, etwa |
 |-------|------------:|------------:|---------------:|----------------------:|
 | 12/2026 | 3,04 Mio. | 14,07 Mio. | 415,86 Mio. | 241 $ |
-| 01/2027 | 0,55 Mio. | 3,30 Mio. | 95,05 Mio. | 56 $ |
-| **Gesamt** | 3,59 Mio. | 17,37 Mio. | 510,91 Mio. | 297 $ |
+| 01/2027 | 0,61 Mio. | 3,43 Mio. | 105,77 Mio. | 60 $ |
+| **Gesamt** | 3,65 Mio. | 17,50 Mio. | 521,63 Mio. | 302 $ |
 <!-- token-usage:end -->
 
 - **Geschrieben** ist alles, was die KI ausgibt: Code, Texte und Zwischenschritte.
@@ -311,12 +311,12 @@ automatisch laufen Prüfungen, Veröffentlichung und Abruf der Termine.
 
 ## Projektstatus
 
+- **v0.6.1:** Seite „Stadtrat“, Karte der Vorhaben, Quiz, ältere Haushalte und
+  gefasste Beschlüsse, letzte Version
 - **v0.6.0:** Startseite, Sitzungsarchiv mit Suche, Schlagwörtern und
-  Fraktionsanträgen, letzte Version
-- **Seitdem:** Seite „Stadtrat“, Karte der Vorhaben, Quiz und ältere Haushalte,
-  schon online und noch ohne eigene Versionsnummer
+  Fraktionsanträgen
 - **Als Nächstes:** fehlende Unterlagen ergänzen
-  ([Issue 160](https://github.com/alexschnapper/rothenburg-stadtrat/issues/160))
+  ([Issue 257](https://github.com/alexschnapper/rothenburg-stadtrat/issues/257))
 - **Zurückgestellt:** konfigurierbarer Raum
 
 Den aktuellen Stand zeigen die
