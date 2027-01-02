@@ -77,6 +77,7 @@ Die Versionsnummern folgen [Semantic Versioning](https://semver.org/lang/de/).
 
 ### Changed
 
+- Das leere Feld `partyId` in `people.json` entfällt: Die Website zeigt bei den Mitgliedern die Fraktion, nicht die Partei
 - Links zu anderen Websites, zum Beispiel zum Ratsinformationssystem, tragen den Zusatz „(externer Link)“ und einen Pfeil
 - Änderungen sammeln sich auf dem Branch `next` und gehen mit einem Sammel-PR gemeinsam online; die Tests laufen auch dort
 - Die Website geht erst online, wenn die Tests auf `main` bestanden sind; auch die geplanten Aktualisierungen der Termine nehmen nur einen geprüften Stand

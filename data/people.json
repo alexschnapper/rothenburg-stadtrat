@@ -2,7 +2,6 @@
   {
     "id": "person-l01",
     "name": "Marcus Pfalzer",
-    "partyId": null,
     "photo": "",
     "profileUrl": "",
     "email": "",
@@ -11,7 +10,6 @@
   {
     "id": "person-l02",
     "name": "Silke Sagmeister-Eberlein",
-    "partyId": null,
     "photo": "",
     "profileUrl": "",
     "email": "",
@@ -20,7 +18,6 @@
   {
     "id": "person-l03",
     "name": "Felix Kölle",
-    "partyId": null,
     "photo": "",
     "profileUrl": "",
     "email": "",
@@ -29,7 +26,6 @@
   {
     "id": "person-l04",
     "name": "Florian Vogel",
-    "partyId": null,
     "photo": "",
     "profileUrl": "",
     "email": "",
@@ -38,7 +34,6 @@
   {
     "id": "person-l06",
     "name": "Gerhard Rohn",
-    "partyId": null,
     "photo": "",
     "profileUrl": "",
     "email": "",
@@ -47,7 +42,6 @@
   {
     "id": "person-l07",
     "name": "Sebastian Baumann",
-    "partyId": null,
     "photo": "",
     "profileUrl": "",
     "email": "",
@@ -56,7 +50,6 @@
   {
     "id": "person-l08",
     "name": "Fritz Sommer",
-    "partyId": null,
     "photo": "",
     "profileUrl": "",
     "email": "",
@@ -65,7 +58,6 @@
   {
     "id": "person-l09",
     "name": "Ulrich Müller",
-    "partyId": null,
     "photo": "",
     "profileUrl": "",
     "email": "",
@@ -74,7 +66,6 @@
   {
     "id": "person-l10",
     "name": "Oliver Krauthahn",
-    "partyId": null,
     "photo": "",
     "profileUrl": "",
     "email": "",
@@ -83,7 +74,6 @@
   {
     "id": "person-u01",
     "name": "Lissy Berger",
-    "partyId": null,
     "photo": "",
     "profileUrl": "",
     "email": "",
@@ -92,7 +82,6 @@
   {
     "id": "person-u02",
     "name": "Michael Hanselmann",
-    "partyId": null,
     "photo": "",
     "profileUrl": "",
     "email": "",
@@ -101,7 +90,6 @@
   {
     "id": "person-u03",
     "name": "Jutta Striffler",
-    "partyId": null,
     "photo": "",
     "profileUrl": "",
     "email": "",
@@ -110,7 +98,6 @@
   {
     "id": "person-u04",
     "name": "Jürgen Holstein",
-    "partyId": null,
     "photo": "",
     "profileUrl": "",
     "email": "",
@@ -119,7 +106,6 @@
   {
     "id": "person-u05",
     "name": "Andreas Baur",
-    "partyId": null,
     "photo": "",
     "profileUrl": "",
     "email": "",
@@ -128,7 +114,6 @@
   {
     "id": "person-r01",
     "name": "Dr. Thomas Gerlach",
-    "partyId": null,
     "photo": "",
     "profileUrl": "",
     "email": "",
@@ -137,7 +122,6 @@
   {
     "id": "person-r02",
     "name": "Beate Junkersfeld",
-    "partyId": null,
     "photo": "",
     "profileUrl": "",
     "email": "",
@@ -146,7 +130,6 @@
   {
     "id": "person-r03",
     "name": "Gabriele Müllender",
-    "partyId": null,
     "photo": "",
     "profileUrl": "",
     "email": "",
@@ -155,7 +138,6 @@
   {
     "id": "person-r04",
     "name": "Peter Staudacher",
-    "partyId": null,
     "photo": "",
     "profileUrl": "",
     "email": "",
@@ -164,7 +146,6 @@
   {
     "id": "person-r05",
     "name": "Jürgen Gerlinger",
-    "partyId": null,
     "photo": "",
     "profileUrl": "",
     "email": "",
@@ -173,7 +154,6 @@
   {
     "id": "person-r06",
     "name": "Simone Ehnes",
-    "partyId": null,
     "photo": "",
     "profileUrl": "",
     "email": "",
@@ -182,7 +162,6 @@
   {
     "id": "person-r07",
     "name": "Michael Benz",
-    "partyId": null,
     "photo": "",
     "profileUrl": "",
     "email": "",
@@ -191,7 +170,6 @@
   {
     "id": "person-r08",
     "name": "Michaela Ebner",
-    "partyId": null,
     "photo": "",
     "profileUrl": "",
     "email": "",
@@ -200,7 +178,6 @@
   {
     "id": "person-r09",
     "name": "Stefan Reihs",
-    "partyId": null,
     "photo": "",
     "profileUrl": "",
     "email": "",
@@ -209,7 +186,6 @@
   {
     "id": "person-peter-wack",
     "name": "Peter Wack",
-    "partyId": null,
     "photo": "",
     "profileUrl": "",
     "email": "",
@@ -218,7 +194,6 @@
   {
     "id": "person-christoph-roesch",
     "name": "Christoph Rösch",
-    "partyId": null,
     "photo": "",
     "profileUrl": "",
     "email": "",

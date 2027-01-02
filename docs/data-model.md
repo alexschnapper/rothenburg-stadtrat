@@ -51,7 +51,6 @@ classDiagram
     class Person {
         +String id
         +String name
-        +String|null partyId
         +String photo
         +String profileUrl
         +String email
@@ -181,7 +180,6 @@ Beschreibt Personen unabhängig von Fraktion und Raum.
 |---|---|---|
 | `id` | String | Eindeutige technische ID |
 | `name` | String | Anzeigename |
-| `partyId` | String oder null | Optionale Parteizugehörigkeit |
 | `photo` | String | Relativer Pfad zum Bild |
 | `profileUrl` | String | Öffentliche Profiladresse |
 | `email` | String | Öffentliche Kontaktadresse |
