@@ -79,12 +79,12 @@
   {
     "date": "2027-01-02",
     "model": "claude-opus-5-6",
-    "responses": 88,
-    "input": 234,
-    "cacheWrite5m": 18070,
-    "cacheWrite1h": 603996,
-    "cacheRead": 21424844,
-    "output": 97358,
-    "costUsd": 11.1554
+    "responses": 101,
+    "input": 268,
+    "cacheWrite5m": 28050,
+    "cacheWrite1h": 630661,
+    "cacheRead": 25369797,
+    "output": 119312,
+    "costUsd": 12.6468
   }
 ]
