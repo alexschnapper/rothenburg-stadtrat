@@ -4,6 +4,9 @@
  */
 const QUIZ_LENGTH = 6;
 const QUIZ_POINTS = 3;
+// Fragen je Team, zugleich die Zahl der Durchgänge
+const TEAM_LENGTH = 3;
+const TEAM_MAXIMUM = 6;
 const TIMELINE_LENGTH = 4;
 // Kleinere Beträge wären reines Raten.
 const ESTIMATE_MINIMUM = 10000;
@@ -13,6 +16,8 @@ const CHOICE_RATIO = { minimum: 1.6, maximum: 2.2 };
 const LOCATION_LIMITS = [200, 500, 1000];
 // So weit liegen falsche Antworten mindestens vom gesuchten Ort entfernt.
 const LOCATION_SPACING = 600;
+// Falsche Antworten untereinander, sonst überdecken sich ihre Zeichen.
+const LOCATION_MARK_SPACING = 250;
 // Der Haushaltsplan nennt keinen der beiden Friedhöfe, die Lage ist unklar.
 const LOCATION_EXCLUDED = ["friedhof"];
 // OpenStreetMap, way/1341760975
@@ -39,11 +44,14 @@ const yearOf = ({ meeting }) => meeting.slice(0, 4);
 
 /* Zeitstrahl */
 
-// Punkte aus verschiedenen Jahren, nie schon in der richtigen Reihenfolge
-function createTimelineQuestions(items, count) {
+/*
+ * Punkte aus verschiedenen Jahren, nie schon in der richtigen Reihenfolge. Bei
+ * vielen Fragen können am Ende nur gleiche Jahre übrig sein, dann neu mischen.
+ */
+function createTimelineQuestions(items, count, attempts = 20) {
   let rest = shuffle(items);
 
-  return Array.from({ length: count }, () => {
+  const questions = Array.from({ length: count }, () => {
     const chosen = [];
 
     for (const item of rest) {
@@ -67,6 +75,13 @@ function createTimelineQuestions(items, count) {
         : chosen
     };
   });
+  const isComplete = questions.every(
+    ({ answer }) => answer.length === TIMELINE_LENGTH
+  );
+
+  return isComplete || attempts === 0
+    ? questions
+    : createTimelineQuestions(items, count, attempts - 1);
 }
 
 // Zählt, wie viele der sechs Paare in der richtigen Reihenfolge stehen.
@@ -217,7 +232,11 @@ function createLocationQuestions(places, count) {
         if (
           choices.length < 3 &&
           distanceBetween(place, other) >= LOCATION_SPACING &&
-          choices.every(({ location }) => location !== other.location)
+          choices.every(
+            (choice) =>
+              choice.location !== other.location &&
+              distanceBetween(choice, other) >= LOCATION_MARK_SPACING
+          )
         ) {
           choices.push(other);
         }
@@ -248,4 +267,59 @@ function createRound(mode, data) {
   const groups = types.map((type) => QUESTION_CREATORS[type](data[type], count));
 
   return groups[0].flatMap((_, index) => groups.map((group) => group[index]));
+}
+
+/* Teams */
+
+/*
+ * Alle Teams spielen reihum, je Durchgang dasselbe Spiel: Bei "mixed" bekäme
+ * sonst zum Beispiel jedes von drei Teams immer die gleiche Art von Frage.
+ */
+function createTeamRound(mode, data, teams) {
+  if (mode === "mixed") {
+    return Object.entries(QUESTION_CREATORS).flatMap(([type, create]) =>
+      create(data[type], teams)
+    );
+  }
+
+  const questions = QUESTION_CREATORS[mode](data[mode], teams * TEAM_LENGTH);
+
+  // Einrichtung und Vorhaben wechseln sich ab, so auch bei gerader Teamzahl.
+  return Array.from({ length: TEAM_LENGTH }, (_, round) => {
+    const part = questions.slice(round * teams, (round + 1) * teams);
+
+    return round % 2 === 1 && teams % 2 === 0 ? part.reverse() : part;
+  }).flat();
+}
+
+// Punkte je Team und Durchgang, "points" in der Reihenfolge der Fragen
+const groupByTeam = (points, teams) =>
+  Array.from({ length: teams }, (_, team) =>
+    points.filter((_, index) => index % teams === team)
+  );
+
+const sumPoints = (points) => points.reduce((sum, value) => sum + value, 0);
+
+// Nummern der Teams mit den meisten Punkten, bei Gleichstand mehrere
+function findWinners(totals) {
+  const best = Math.max(...totals);
+
+  return totals.flatMap((total, index) => (total === best ? [index + 1] : []));
+}
+
+// "1", "1 und 3" oder "1, 3 und 4"
+const joinTeams = (numbers) =>
+  [numbers.slice(0, -1).join(", "), numbers.at(-1)].filter(Boolean).join(" und ");
+
+function describeWinners(totals, maximum) {
+  const winners = findWinners(totals);
+  const score = `${Math.max(...totals)} von ${maximum} Punkten`;
+
+  if (winners.length === totals.length) {
+    return `Unentschieden: alle Teams mit ${score}`;
+  }
+
+  return winners.length === 1
+    ? `Team ${winners[0]} gewinnt mit ${score}`
+    : `Gleichstand: Team ${joinTeams(winners)} gewinnen mit je ${score}`;
 }

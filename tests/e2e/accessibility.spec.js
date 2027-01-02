@@ -117,6 +117,53 @@ test.describe("Automatische Prüfung auf Barrieren", () => {
     await expectNoViolations(page);
   });
 
+  test("Quiz mit Teams: Frage, Punktestand und Ergebnis", async ({ page }) => {
+    await page.goto("/quiz.html");
+    await page.getByLabel("Wer spielt?").selectOption("3 Teams");
+    await expect(page.locator(".quiz-rules")).toBeVisible();
+    await expectNoViolations(page);
+    await page.getByRole("button", { name: /^Schätzrunde/ }).click();
+    await expectNoViolations(page);
+
+    for (let index = 0; index < 9; index += 1) {
+      await page.locator(".quiz-choices button").first().click();
+
+      if (index === 0) {
+        await expect(page.locator("#quizCheer")).toBeHidden({ timeout: 6000 });
+        await expectNoViolations(page);
+      }
+
+      await page.locator("#quizAnswer .quiz-actions button").click();
+    }
+
+    await page.getByText("Alle Fragen zum Nachlesen").click();
+    await expectNoViolations(page);
+  });
+
+  test("Quiz mit Moderation: Frage, Auflösung und Ergebnis", async ({ page }) => {
+    await page.goto("/quiz.html");
+    await page.getByRole("checkbox", { name: /^Mit Moderation/ }).check();
+    await page.getByLabel("Wer spielt?").selectOption("2 Teams");
+    await expectNoViolations(page);
+    await page.getByRole("button", { name: /^Gemischt/ }).click();
+
+    for (let index = 0; index < 6; index += 1) {
+      if (index < 3) {
+        await expectNoViolations(page);
+      }
+
+      await page.getByRole("button", { name: "Auflösung zeigen" }).click();
+
+      if (index < 3) {
+        await expectNoViolations(page);
+      }
+
+      await page.getByRole("button", { name: /Nächste Frage|Ergebnis ansehen/ }).click();
+    }
+
+    await expectNoViolations(page);
+  });
+
   test("Haushalt 2018 mit Eckwerten", async ({ page }) => {
     await page.goto("/haushalt/2018.html");
     await expectNoViolations(page);

@@ -277,6 +277,236 @@ test.describe("Quiz", () => {
     await expect(heading).toContainText("Frage 1 von 6");
   });
 
+  test("Spielanleitung erscheint mit Teams und Moderation", async ({ page }) => {
+    await page.goto("/quiz.html");
+    const rules = page.locator(".quiz-rules");
+    const teams = page.getByLabel("Wer spielt?");
+    const moderation = page.getByRole("checkbox", { name: /^Mit Moderation/ });
+    const timing = page.getByRole("checkbox", { name: /Mit Countdown/ });
+
+    await expect(rules).toBeHidden();
+    await teams.selectOption("4 Teams");
+    await expect(page.getByRole("region", { name: "So spielt ihr in Teams" })).toBeVisible();
+    await expect(rules).toContainText("Bildet 4 Teams");
+    await expect(rules).toContainText("60 Sekunden");
+    await expect(page.locator("#quizStatus")).toContainText("Spielanleitung");
+    await timing.uncheck();
+    await expect(rules).not.toContainText("Sekunden");
+
+    await moderation.check();
+    await expect(
+      page.getByRole("region", { name: "So läuft das Quiz mit Moderation" })
+    ).toContainText("kreuzt an");
+    await teams.selectOption("Ohne Teams");
+    await expect(rules).toContainText("Handzeichen");
+    await expect(rules).not.toContainText("Punkt");
+    await moderation.uncheck();
+    await expect(rules).toBeHidden();
+  });
+
+  test("zwei Teams spielen reihum bis zum Ergebnis", async ({ page }) => {
+    await page.goto("/quiz.html");
+    await page.getByLabel("Wer spielt?").selectOption("2 Teams");
+    await page.getByRole("button", { name: /^Schätzrunde/ }).click();
+
+    const heading = page.locator("#quiz h2");
+    const table = page.getByRole("table", { name: "Punktestand" });
+    const totals = [0, 0];
+
+    for (let index = 0; index < 6; index += 1) {
+      const team = index % 2;
+      const round = Math.floor(index / 2);
+
+      await expect(heading).toContainText(`Team ${team + 1} Frage ${round + 1} von 3`);
+      await expect(heading).toBeFocused();
+
+      if (round > 0) {
+        await expect(heading).toContainText(
+          `bisher ${totals[team]} von ${round * 3} Punkten`
+        );
+      }
+
+      await page.locator(".quiz-choices button").first().click();
+      totals[team] += Number(await page.locator(".quiz-verdict .quiz-badge").textContent());
+
+      if (index < 5) {
+        await expect(table.locator("tbody tr").nth(team).locator("td").last()).toHaveText(
+          String(totals[team])
+        );
+        await page
+          .getByRole("button", { name: `Weiter mit Team ${((index + 1) % 2) + 1}` })
+          .click();
+      }
+    }
+
+    await page.getByRole("button", { name: "Ergebnis ansehen" }).click();
+
+    const [first, second] = totals;
+    const result =
+      first === second
+        ? `Unentschieden: alle Teams mit ${first} von 9 Punkten`
+        : `Team ${first > second ? 1 : 2} gewinnt mit ${Math.max(first, second)} von 9 Punkten`;
+
+    await expect(heading).toHaveText(result);
+    await expect(table.locator("tbody td:last-child")).toHaveText(totals.map(String));
+    await expect(
+      page.getByRole("img", { name: `Bild zum Teilen: ${result}, mit QR-Code zum Quiz` })
+    ).toBeVisible();
+    await expect(page.locator(".quiz-share-text")).toContainText(`${result}. So ging`);
+    await page.getByText("Alle Fragen zum Nachlesen").click();
+    await expect(page.locator(".quiz-solution > li")).toHaveCount(6);
+    await expect(page.locator(".quiz-solution > li").nth(1)).toContainText("Team 2: ");
+
+    // Die Wahl gilt auch für die nächste Runde und lässt sich wieder ändern.
+    await page.getByRole("button", { name: "Neue Runde" }).click();
+    await expect(heading).toContainText("Team 1 Frage 1 von 3");
+    await page.reload();
+    await expect(page.getByLabel("Wer spielt?")).toHaveValue("1");
+  });
+
+  test("mit Moderation: Auflösung auf Knopfdruck, Punkte von Hand", async ({ page }) => {
+    await page.goto("/quiz.html");
+    const moderation = page.getByRole("checkbox", { name: /^Mit Moderation/ });
+    const timing = page.getByRole("checkbox", { name: /Mit Countdown/ });
+
+    await moderation.check();
+    await expect(timing).toBeHidden();
+    await expect(page.getByLabel("Wer spielt?").locator("option").first()).toHaveText("Ohne Teams");
+    await page.getByLabel("Wer spielt?").selectOption("3 Teams");
+    await page.getByRole("button", { name: /^Gemischt/ }).click();
+
+    const heading = page.locator("#quiz h2");
+    const letters = page.locator(".quiz-letter");
+
+    for (let index = 0; index < 6; index += 1) {
+      await expect(heading).toContainText(`Frage ${index + 1} von 6`);
+      await expect(heading).toBeFocused();
+      await expect(page.getByRole("timer")).toHaveCount(0);
+      await expect(letters).toHaveText(index % 3 === 0 ? ["A", "B", "C", "D"] : ["A", "B", "C"]);
+      await expect(page.locator(".quiz-call")).toContainText("Sagt den Buchstaben laut");
+      await expect(page.locator(".quiz-verdict, .is-correct, #quiz .is-target")).toHaveCount(0);
+
+      // Alles mit der Tastatur
+      await page.getByRole("button", { name: "Auflösung zeigen" }).focus();
+      await page.keyboard.press("Enter");
+
+      const verdict = page.locator(".quiz-verdict");
+      await expect(verdict).toBeFocused();
+
+      if (index % 3 === 0) {
+        // Die Buchstaben bleiben bei ihren Titeln.
+        await expect(verdict).toHaveText(
+          `Richtige Reihenfolge: ${(await letters.allTextContents()).join(", ")}`
+        );
+      } else {
+        const letter = await page.locator(".is-correct .quiz-letter").textContent();
+        await expect(verdict).toContainText(`Richtig ist ${letter}: `);
+      }
+
+      await expect(page.locator("#quiz a[href^='sitzungen'], #quiz a[href^='haushalt'], #quiz a[href^='vorhabenkarte']").first()).toBeVisible();
+      await page.getByRole("checkbox", { name: "Team 2" }).focus();
+      await page.keyboard.press("Space");
+
+      if (index === 0) {
+        await page.getByRole("checkbox", { name: "Team 3" }).check();
+      }
+
+      await page.getByRole("button", { name: /Nächste Frage|Ergebnis ansehen/ }).click();
+    }
+
+    await expect(heading).toHaveText("Team 2 gewinnt mit 6 von 6 Punkten");
+    await expect(page.locator(".quiz-score tbody td")).toHaveText(["0", "6", "1"]);
+    await page.getByText("Alle Fragen zum Nachlesen").click();
+    await expect(page.locator(".quiz-solution > li").first()).toContainText("Team 2 und 3 lagen richtig.");
+    await expect(page.locator(".quiz-solution > li").last()).toContainText("Team 2 lag richtig.");
+
+    await page.getByRole("button", { name: "Anderes Spiel wählen" }).click();
+    await expect(page.locator(".quiz.is-large")).toHaveCount(0);
+    await moderation.uncheck();
+    await expect(timing).toBeVisible();
+  });
+
+  test("mit Moderation ohne Teams gibt es keine Punkte", async ({ page }) => {
+    await page.goto("/quiz.html");
+    await page.getByRole("checkbox", { name: /^Mit Moderation/ }).check();
+    await page.getByRole("button", { name: /^Schätzrunde/ }).click();
+
+    for (let index = 0; index < 6; index += 1) {
+      await page.getByRole("button", { name: "Auflösung zeigen" }).click();
+      await expect(page.locator(".quiz-award")).toHaveCount(0);
+      await page.getByRole("button", { name: /Nächste Frage|Ergebnis ansehen/ }).click();
+    }
+
+    await expect(page.locator("#quiz h2")).toHaveText("Das waren alle 6 Fragen");
+    await expect(page.locator(".quiz-share, .quiz-score")).toHaveCount(0);
+  });
+
+  for (const [width, height] of [[320, 568], [390, 844], [1280, 720], [1920, 1080]]) {
+    test(`mit Moderation passt bei ${width} mal ${height} Pixeln`, async ({ page, isMobile }) => {
+      test.skip(isMobile && width > 1000, "Beamer nur am Desktop");
+      await page.setViewportSize({ width, height });
+      await page.goto("/quiz.html");
+      await page.getByRole("checkbox", { name: /^Mit Moderation/ }).check();
+      await page.getByLabel("Wer spielt?").selectOption("6 Teams");
+      await page.getByRole("button", { name: /^Gemischt/ }).click();
+
+      for (let index = 0; index < 3; index += 1) {
+        for (const name of ["Auflösung zeigen", "Nächste Frage"]) {
+          const button = page.getByRole("button", { name });
+
+          await expect(button).toBeVisible();
+          expect(
+            await page.evaluate(() => document.documentElement.scrollWidth)
+          ).toBeLessThanOrEqual(width);
+
+          // Auf dem Beamer ist alles ohne Scrollen zu sehen.
+          if (width > 1000) {
+            await expect(page.locator("#quiz h2")).toBeInViewport({ ratio: 1 });
+            await expect(button).toBeInViewport({ ratio: 1 });
+          }
+
+          await button.click();
+        }
+      }
+    });
+  }
+
+  for (const width of [320, 375, 768, 1280]) {
+    test(`sechs Teams passen bei ${width} Pixeln`, async ({ page }) => {
+      await page.setViewportSize({ width, height: 700 });
+      await page.goto("/quiz.html");
+      await page.getByLabel("Wer spielt?").selectOption("6 Teams");
+      await page.getByRole("button", { name: /^Schätzrunde/ }).click();
+
+      const expectFit = async () => {
+        expect(
+          await page.evaluate(() => document.documentElement.scrollWidth)
+        ).toBeLessThanOrEqual(width);
+        expect(
+          await page.locator(".quiz-score").evaluate((table) => {
+            const card = table.closest(".budget-card");
+
+            return (
+              table.getBoundingClientRect().right <=
+              card.getBoundingClientRect().right
+            );
+          })
+        ).toBe(true);
+      };
+
+      for (let index = 0; index < 18; index += 1) {
+        await page.locator(".quiz-choices button").first().click();
+        if (index === 0) {
+          await expectFit();
+        }
+        await page.locator("#quizAnswer .quiz-actions button").click();
+      }
+
+      await expect(page.locator(".quiz-score tbody tr")).toHaveCount(6);
+      await expectFit();
+    });
+  }
+
   for (const width of [320, 375, 768, 1280]) {
     test(`passt bei ${width} Pixeln`, async ({ page }) => {
       await page.setViewportSize({ width, height: 700 });

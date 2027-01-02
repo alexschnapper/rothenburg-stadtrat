@@ -10,7 +10,7 @@ const quiz = runInNewContext(
   `${["budget-common", "project-sites", "project-map-view", "quiz-questions"]
     .map((name) => read(`assets/js/${name}.js`))
     .join("\n")}
-  ({ groupProjects, createEstimates, createRound, scoreTimeline, scoreChoice, createChoices, createLocations, scoreDistance, distanceBetween, describeLocation });`,
+  ({ groupProjects, createEstimates, createRound, createTeamRound, groupByTeam, findWinners, describeWinners, scoreTimeline, scoreChoice, createChoices, createLocations, scoreDistance, distanceBetween, describeLocation, joinTeams });`,
   {}
 );
 const { sites, years } = quiz.groupProjects(
@@ -48,6 +48,13 @@ test("jede Runde hat sechs gültige, verschiedene Fragen", () => {
       for (const { name, choices } of locations) {
         expect(choices.filter((choice) => choice.name === name)).toHaveLength(1);
         expect(new Set(choices.map(({ location }) => location)).size).toBe(3);
+
+        // Auf der Karte mit Moderation dürfen sich die Zeichen nicht überdecken.
+        for (const [index, choice] of choices.entries()) {
+          for (const other of choices.slice(index + 1)) {
+            expect(quiz.distanceBetween(choice, other)).toBeGreaterThanOrEqual(250);
+          }
+        }
       }
 
       for (const { items, answer } of timelines) {
@@ -63,6 +70,63 @@ test("die gemischte Runde wechselt zwischen allen drei Spielen", () => {
   expect(quiz.createRound("mixed", data).map(({ type }) => type)).toEqual([
     "timeline", "estimate", "location", "timeline", "estimate", "location"
   ]);
+});
+
+test("jedes Team bekommt drei eigene Fragen, in jeder Runde die gleiche Art", () => {
+  const keyOf = ({ type, name, href, answer }) =>
+    type === "timeline"
+      ? answer.map(({ meeting, item }) => `${meeting} ${item}`)
+      : [`${type} ${href} ${name}`];
+
+  for (const mode of ["mixed", "timeline", "estimate", "location"]) {
+    for (let teams = 2; teams <= 6; teams += 1) {
+      for (let round = 0; round < 50; round += 1) {
+        const questions = quiz.createTeamRound(mode, data, teams);
+        const keys = questions.flatMap(keyOf);
+
+        expect(questions).toHaveLength(teams * 3);
+        expect(new Set(keys).size).toBe(keys.length);
+
+        for (const { type, answer, comparison } of questions) {
+          expect(type !== "timeline" || answer.length === 4).toBe(true);
+          // Kein Vergleichswert verrät die Antwort auf eine andere Frage.
+          expect(
+            type !== "estimate" ||
+              !keys.includes(`estimate ${comparison.href} ${comparison.name}`)
+          ).toBe(true);
+        }
+
+        for (let start = 0; start < questions.length; start += teams) {
+          const types = questions.slice(start, start + teams).map(({ type }) => type);
+
+          expect(new Set(types).size).toBe(1);
+        }
+
+        if (mode === "estimate") {
+          // Jedes Team schätzt Einrichtungen und Vorhaben.
+          for (const sources of quiz.groupByTeam(
+            questions.map(({ source }) => source),
+            teams
+          )) {
+            expect(new Set(sources).size).toBe(2);
+          }
+        }
+      }
+    }
+  }
+});
+
+test("Siegerteam, Gleichstand und Unentschieden", () => {
+  expect(quiz.groupByTeam([3, 0, 2, 1, 1], 2)).toEqual([[3, 2, 1], [0, 1]]);
+  expect(quiz.findWinners([4, 7, 7])).toEqual([2, 3]);
+  expect([[1], [1, 3], [1, 3, 4]].map(quiz.joinTeams)).toEqual(["1", "1 und 3", "1, 3 und 4"]);
+  expect(quiz.describeWinners([4, 7, 1], 9)).toBe("Team 2 gewinnt mit 7 von 9 Punkten");
+  expect(quiz.describeWinners([7, 4, 7, 7], 9)).toBe(
+    "Gleichstand: Team 1, 3 und 4 gewinnen mit je 7 von 9 Punkten"
+  );
+  expect(quiz.describeWinners([0, 0], 9)).toBe(
+    "Unentschieden: alle Teams mit 0 von 9 Punkten"
+  );
 });
 
 test("Lage und Abstand sind richtig beschrieben und bewertet", () => {
