@@ -2,7 +2,8 @@
 
 Die Versionen entsprechen den
 [GitHub-Milestones](https://github.com/alexschnapper/rothenburg-stadtrat/milestones).
-Dort stehen die zugehörigen Issues und ihr aktueller Stand.
+Dort stehen die zugehörigen Issues und ihr aktueller Stand. Bei geplanten
+Versionen können sich Nummer und Reihenfolge noch ändern.
 
 ## v0.4.0 – Darstellung und Bedienung (MVP, umgesetzt)
 
@@ -30,6 +31,21 @@ Dort stehen die zugehörigen Issues und ihr aktueller Stand.
 - Übersicht als neue Startseite, eigene Seiten für Sitzplan und Sitzungen
 - 47 Tagesordnungen von Stadtrat und Ausschüssen mit Stand je Jahr
 - Suche nach Text, Schlagwort, Fraktionsantrag, Gremium und Jahr
+
+## v0.6.1 – Zwischenupdate (umgesetzt)
+
+- Seite „Stadtrat“ mit Mitgliedern, Ausschüssen, Aufgaben und Anträgen der
+  Fraktionen
+- Karte der Vorhaben und Quiz, auch für Teams und mit Moderation
+- Haushalte ab 2011, Zuschüsse, Vergleich von Plan und Ergebnis
+- Tagesordnungen für jedes Jahr seit 2011, dazu gefasste Beschlüsse
+- Datenschutzerklärung und Link zum Impressum
+
+## v0.6.2 – Wartung
+
+- Prüfwerkzeuge und Abhängigkeiten aktuell halten
+- Links zu den Seiten der Fraktionen
+- Wiederverwendung für andere Kommunen prüfen
 
 ## Konfigurierbarer Raum (zurückgestellt, ohne feste Version)
 

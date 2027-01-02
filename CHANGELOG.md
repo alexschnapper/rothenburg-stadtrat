@@ -7,6 +7,10 @@ Die Versionsnummern folgen [Semantic Versioning](https://semver.org/lang/de/).
 
 ## [Unreleased]
 
+## [0.6.1] - 2027-01-02
+
+Zwischenupdate: Seite „Stadtrat“, Karte der Vorhaben, Quiz, Haushalte ab 2011 und Tagesordnungen für jedes Jahr seit 2011. Das meiste ist seit dem 29.12.2026 nach und nach online gegangen.
+
 ### Added
 
 - Drei Beschlusstexte aus 2020: zwei Solarparks (20.02.2020) und die Zahl der weiteren Bürgermeister (14.05.2020)
