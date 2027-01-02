@@ -51,6 +51,18 @@ test("veröffentlicht nur einen Stand, dessen Tests bestanden sind", () => {
   expect(deploy).toContain("ref: ${{ steps.tested.outputs.sha }}");
 });
 
+// Ein hängender Download hat schon einen Lauf für 20 Minuten blockiert.
+test("bricht einen hängenden Browser-Download ab und versucht es noch einmal", () => {
+  const step = job("e2e").match(
+    /- name: Browser für Playwright installieren\n([\s\S]*?)(?=\n {6}- name:)/
+  )[1];
+
+  expect(step).toMatch(/timeout-minutes: \d\n/);
+  expect(step).toContain("for attempt in 1 2; do");
+  expect(step).toMatch(/timeout --kill-after=10 180 npx playwright install/);
+  expect(step).toMatch(/exit 1$/);
+});
+
 // Nur der Job "tests" ist auf GitHub Pflicht. Ein übersprungener Job gilt
 // dort als bestanden, deshalb muss er immer laufen und jedes Ergebnis prüfen.
 test("lässt die Pflichtprüfung nur bestehen, wenn alles bestanden ist", () => {

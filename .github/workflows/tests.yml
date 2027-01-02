@@ -69,7 +69,18 @@ jobs:
       - name: Abhängigkeiten installieren
         run: npm ci
       - name: Browser für Playwright installieren
-        run: npx playwright install --with-deps ${{ matrix.browser }}
+        # Dauert sonst unter einer Minute. Hängt der Download, hilft meist ein zweiter Versuch.
+        timeout-minutes: 7
+        env:
+          BROWSER: ${{ matrix.browser }}
+        run: |
+          for attempt in 1 2; do
+            if timeout --kill-after=10 180 npx playwright install --with-deps "${BROWSER}"; then
+              exit 0
+            fi
+            echo "::warning::Versuch ${attempt}: Browser nicht installiert"
+          done
+          exit 1
       - name: Browser-Tests ausführen
         run: npm run test:e2e -- --project=${{ matrix.project }} --shard=${{ matrix.shard }}
       - name: Playwright-Bericht hochladen

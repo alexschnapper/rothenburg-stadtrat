@@ -105,8 +105,8 @@ Gezählt vom 28.12.2026 bis 02.01.2027:
 | Monat | Geschrieben | Neu gelesen | Erneut gelesen | Kosten ohne Abo, etwa |
 |-------|------------:|------------:|---------------:|----------------------:|
 | 12/2026 | 3,04 Mio. | 14,07 Mio. | 415,86 Mio. | 241 $ |
-| 01/2027 | 0,61 Mio. | 3,43 Mio. | 105,77 Mio. | 60 $ |
-| **Gesamt** | 3,65 Mio. | 17,50 Mio. | 521,63 Mio. | 302 $ |
+| 01/2027 | 0,62 Mio. | 3,46 Mio. | 109,47 Mio. | 62 $ |
+| **Gesamt** | 3,67 Mio. | 17,53 Mio. | 525,34 Mio. | 303 $ |
 <!-- token-usage:end -->
 
 - **Geschrieben** ist alles, was die KI ausgibt: Code, Texte und Zwischenschritte.
