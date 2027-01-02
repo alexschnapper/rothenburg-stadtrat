@@ -16,7 +16,6 @@ const schemas = {
   people: {
     id: isText,
     name: isText,
-    partyId: isStringOrNull,
     photo: isString,
     profileUrl: isString,
     email: isString,

@@ -13,7 +13,6 @@ const people = readJson("data/people.json");
 const requiredFields = [
   "id",
   "name",
-  "partyId",
   "photo",
   "profileUrl",
   "email",
@@ -56,16 +55,6 @@ describe("Personenstammdaten", () => {
         person.name.trim().length,
         `${person.id}: name darf nicht leer sein`
       ).toBeGreaterThan(0);
-    }
-  });
-
-  test("partyId ist String oder null", () => {
-    for (const person of people) {
-      expect(
-        person.partyId === null ||
-          typeof person.partyId === "string",
-        `${person.id}: partyId muss String oder null sein`
-      ).toBe(true);
     }
   });
 

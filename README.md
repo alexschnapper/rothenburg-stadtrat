@@ -100,13 +100,13 @@ entscheidet der Mensch.
 Wie viel die KI dafür verarbeitet, misst man in Tokens, das sind kurze Textstücke.
 
 <!-- token-usage:start -->
-Gezählt vom 28.12.2026 bis 01.01.2027:
+Gezählt vom 28.12.2026 bis 02.01.2027:
 
 | Monat | Geschrieben | Neu gelesen | Erneut gelesen | Kosten ohne Abo, etwa |
 |-------|------------:|------------:|---------------:|----------------------:|
 | 12/2026 | 3,04 Mio. | 14,07 Mio. | 415,86 Mio. | 241 $ |
-| 01/2027 | 0,49 Mio. | 2,76 Mio. | 78,36 Mio. | 47 $ |
-| **Gesamt** | 3,53 Mio. | 16,83 Mio. | 494,22 Mio. | 288 $ |
+| 01/2027 | 0,50 Mio. | 3,08 Mio. | 84,72 Mio. | 51 $ |
+| **Gesamt** | 3,54 Mio. | 17,15 Mio. | 500,58 Mio. | 292 $ |
 <!-- token-usage:end -->
 
 - **Geschrieben** ist alles, was die KI ausgibt: Code, Texte und Zwischenschritte.
