@@ -9,6 +9,7 @@ Die Versionsnummern folgen [Semantic Versioning](https://semver.org/lang/de/).
 
 ### Added
 
+- Datenschutzerklärung und Link zum Impressum in der Fußzeile jeder Seite
 - Quiz: Spielanleitung, sobald Teams oder Moderation gewählt sind
 - Quiz mit Moderation: Die Antworten sehen nicht mehr wie Knöpfe aus, ein Hinweis erklärt das Antworten auf Zuruf
 - Quiz mit Moderation für Beamer oder Fernseher: große Schrift, Antworten mit Buchstaben, Auflösung auf Knopfdruck, ein Punkt je Team von Hand, auch ohne Teams spielbar

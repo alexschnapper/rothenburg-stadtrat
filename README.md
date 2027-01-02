@@ -105,8 +105,8 @@ Gezählt vom 28.12.2026 bis 02.01.2027:
 | Monat | Geschrieben | Neu gelesen | Erneut gelesen | Kosten ohne Abo, etwa |
 |-------|------------:|------------:|---------------:|----------------------:|
 | 12/2026 | 3,04 Mio. | 14,07 Mio. | 415,86 Mio. | 241 $ |
-| 01/2027 | 0,51 Mio. | 3,10 Mio. | 88,06 Mio. | 52 $ |
-| **Gesamt** | 3,56 Mio. | 17,17 Mio. | 503,92 Mio. | 294 $ |
+| 01/2027 | 0,55 Mio. | 3,30 Mio. | 95,05 Mio. | 56 $ |
+| **Gesamt** | 3,59 Mio. | 17,37 Mio. | 510,91 Mio. | 297 $ |
 <!-- token-usage:end -->
 
 - **Geschrieben** ist alles, was die KI ausgibt: Code, Texte und Zwischenschritte.
@@ -338,6 +338,7 @@ quiz.html                   Quiz zu Tagesordnungen, Beträgen und Orten
 neuigkeiten.html            Was dazugekommen ist, nach Tagen
 neuigkeiten.xml             dasselbe als RSS-Feed, automatisch erzeugt
 barrierefreiheit.html       Informationen zur Barrierefreiheit
+datenschutz.html            Welche Daten anfallen, Rechte der Betroffenen
 assets/
 ├── images/                 Vorschaubild beim Teilen, Symbole der Bereiche und des Browser-Tabs
 ├── css/                    tokens.css (Farben, Größen), seatmap.css (gemeinsam), budget.css (Haushalt),
