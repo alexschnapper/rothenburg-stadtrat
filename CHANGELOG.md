@@ -7,6 +7,10 @@ Die Versionsnummern folgen [Semantic Versioning](https://semver.org/lang/de/).
 
 ## [Unreleased]
 
+### Fixed
+
+- Prüfungen auf GitHub: Hängt der Download eines Testbrowsers, bricht er nach drei Minuten ab und startet einmal neu, statt den Lauf bis zu 25 Minuten zu blockieren
+
 ## [0.6.1] - 2027-01-02
 
 Zwischenupdate: Seite „Stadtrat“, Karte der Vorhaben, Quiz, Haushalte ab 2011 und Tagesordnungen für jedes Jahr seit 2011. Das meiste ist seit dem 29.12.2026 nach und nach online gegangen.
