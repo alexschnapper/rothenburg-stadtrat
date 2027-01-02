@@ -97,6 +97,7 @@ Projekt übernimmt oder umzieht, ändert sie hier.
 | `officialName` | Name, wie er im Haushaltsplan auf jeder Tabelle steht |
 | `siteUrl` | Adresse der Website, mit `/` am Ende |
 | `repositoryUrl` | Adresse des Repositorys, ohne `/` am Ende |
+| `imprintUrl` | Impressum, liegt auf einer anderen Website, mit `/` am Ende |
 | `councilSystemUrl` | Ratsinformationssystem, mit `/` am Ende; andere Quellen lehnt der Import ab |
 | `calendarUrl` | öffentlicher Kalender (iCal) |
 | `budgetDocumentUrls` | direkte Adressen einzelner Haushalts-PDFs, nach Jahr |

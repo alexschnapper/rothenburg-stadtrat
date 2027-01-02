@@ -109,7 +109,7 @@ function validateMunicipality(municipality) {
     }
   }
 
-  for (const key of ["siteUrl", "councilSystemUrl"]) {
+  for (const key of ["siteUrl", "imprintUrl", "councilSystemUrl"]) {
     if (!isWebAddress(municipality[key]) || !municipality[key].endsWith("/")) {
       errors.push(
         `municipality.json: ${key} muss mit https:// beginnen und mit / enden`
