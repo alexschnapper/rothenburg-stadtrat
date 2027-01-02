@@ -9,6 +9,7 @@ Die Versionsnummern folgen [Semantic Versioning](https://semver.org/lang/de/).
 
 ### Added
 
+- Drei Beschlusstexte aus 2020: zwei Solarparks (20.02.2020) und die Zahl der weiteren Bürgermeister (14.05.2020)
 - Datenschutzerklärung und Link zum Impressum in der Fußzeile jeder Seite
 - Quiz: Spielanleitung, sobald Teams oder Moderation gewählt sind
 - Quiz mit Moderation: Die Antworten sehen nicht mehr wie Knöpfe aus, ein Hinweis erklärt das Antworten auf Zuruf
