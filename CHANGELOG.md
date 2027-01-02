@@ -119,6 +119,7 @@ Die Versionsnummern folgen [Semantic Versioning](https://semver.org/lang/de/).
 
 ### Fixed
 
+- Barrierefreiheit: Der Link zu den offenen Prüfungen führt zum richtigen Issue, bisher zu einem geschlossenen ohne diese Liste
 - README und CONTRIBUTING: veraltete Angaben berichtigt, zum Beispiel zum lokalen Server (Node.js statt Python) und zum Ergebnis 2018; Karte der Vorhaben, Quiz und Neuigkeiten ergänzt
 - Sitzungen: Beim Blättern mit der Tastatur bis zum ersten oder letzten Monat oder Jahr geht der Fokus nicht mehr verloren, auch bei den Themen und auf der Karte der Vorhaben
 - Haushalt: Links zu „Ältere Haushalte“ landen zuverlässig an der richtigen Stelle
