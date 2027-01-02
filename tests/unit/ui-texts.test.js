@@ -269,6 +269,8 @@ describe("UI-Texte", () => {
       "footer.aiCost",
       "footer.newsLink",
       "footer.accessibilityLink",
+      "footer.imprintLink",
+      "footer.privacyLink",
       "footer.repositoryLink",
       "footer.contributeText",
       "footer.contributeLink",

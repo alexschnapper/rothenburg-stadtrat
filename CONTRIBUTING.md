@@ -201,7 +201,6 @@ Ein Eintrag in `data/people.json` besitzt folgende Struktur:
 {
   "id": "person-l01",
   "name": "Vorname Nachname",
-  "partyId": null,
   "photo": "",
   "profileUrl": "",
   "email": "",

@@ -249,6 +249,11 @@ test.describe("Automatische Prüfung auf Barrieren", () => {
     await page.goto("/barrierefreiheit.html");
     await expectNoViolations(page);
   });
+
+  test("Datenschutz", async ({ page }) => {
+    await page.goto("/datenschutz.html");
+    await expectNoViolations(page);
+  });
 });
 
 test.describe("Kontrastmodus", () => {

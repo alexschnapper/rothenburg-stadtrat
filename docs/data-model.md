@@ -51,7 +51,6 @@ classDiagram
     class Person {
         +String id
         +String name
-        +String|null partyId
         +String photo
         +String profileUrl
         +String email
@@ -98,6 +97,7 @@ Projekt übernimmt oder umzieht, ändert sie hier.
 | `officialName` | Name, wie er im Haushaltsplan auf jeder Tabelle steht |
 | `siteUrl` | Adresse der Website, mit `/` am Ende |
 | `repositoryUrl` | Adresse des Repositorys, ohne `/` am Ende |
+| `imprintUrl` | Impressum, liegt auf einer anderen Website, mit `/` am Ende |
 | `councilSystemUrl` | Ratsinformationssystem, mit `/` am Ende; andere Quellen lehnt der Import ab |
 | `calendarUrl` | öffentlicher Kalender (iCal) |
 | `budgetDocumentUrls` | direkte Adressen einzelner Haushalts-PDFs, nach Jahr |
@@ -181,7 +181,6 @@ Beschreibt Personen unabhängig von Fraktion und Raum.
 |---|---|---|
 | `id` | String | Eindeutige technische ID |
 | `name` | String | Anzeigename |
-| `partyId` | String oder null | Optionale Parteizugehörigkeit |
 | `photo` | String | Relativer Pfad zum Bild |
 | `profileUrl` | String | Öffentliche Profiladresse |
 | `email` | String | Öffentliche Kontaktadresse |

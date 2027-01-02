@@ -43,6 +43,7 @@ export const PAGES = [
   ...SECTIONS.map(([page]) => page),
   "sitzplan.html",
   "barrierefreiheit.html",
+  "datenschutz.html",
   "neuigkeiten.html",
   "vorhabenkarte.html",
   "quiz.html"
@@ -206,6 +207,8 @@ export function createFooter({ page = null, prefix = "" }) {
     <div class="footer-links">
       <a href="${prefix}neuigkeiten.html"${current("neuigkeiten.html")}>${footer.newsLink}</a>
       <a href="${prefix}barrierefreiheit.html"${current("barrierefreiheit.html")}>${footer.accessibilityLink}</a>
+      <a href="${municipality.imprintUrl}" target="_blank" rel="noopener noreferrer">${footer.imprintLink}</a>
+      <a href="${prefix}datenschutz.html"${current("datenschutz.html")}>${footer.privacyLink}</a>
       <a href="${municipality.repositoryUrl}" target="_blank" rel="noopener noreferrer">${footer.repositoryLink}</a>
     </div>
   </footer>`;

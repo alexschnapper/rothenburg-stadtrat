@@ -10,7 +10,8 @@ const PAGES = [
   "/vorhabenkarte.html",
   "/quiz.html",
   "/neuigkeiten.html",
-  "/barrierefreiheit.html"
+  "/barrierefreiheit.html",
+  "/datenschutz.html"
 ];
 
 test.describe("Content Security Policy", () => {

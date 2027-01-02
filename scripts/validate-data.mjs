@@ -16,7 +16,6 @@ const schemas = {
   people: {
     id: isText,
     name: isText,
-    partyId: isStringOrNull,
     photo: isString,
     profileUrl: isString,
     email: isString,
@@ -110,7 +109,7 @@ function validateMunicipality(municipality) {
     }
   }
 
-  for (const key of ["siteUrl", "councilSystemUrl"]) {
+  for (const key of ["siteUrl", "imprintUrl", "councilSystemUrl"]) {
     if (!isWebAddress(municipality[key]) || !municipality[key].endsWith("/")) {
       errors.push(
         `municipality.json: ${key} muss mit https:// beginnen und mit / enden`

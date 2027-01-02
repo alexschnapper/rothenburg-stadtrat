@@ -16,7 +16,8 @@ const PAGES = [
   "/vorhabenkarte.html",
   "/quiz.html",
   "/neuigkeiten.html",
-  "/barrierefreiheit.html"
+  "/barrierefreiheit.html",
+  "/datenschutz.html"
 ];
 
 const navigation = (page) =>
@@ -192,7 +193,8 @@ test("kennzeichnet Links zu anderen Websites", async ({ page }) => {
     "/vorhabenkarte.html",
     "/quiz.html",
     "/neuigkeiten.html",
-    "/barrierefreiheit.html"
+    "/barrierefreiheit.html",
+    "/datenschutz.html"
   ]) {
     await page.goto(path);
     const links = await page.locator("a[href]").evaluateAll((items) =>

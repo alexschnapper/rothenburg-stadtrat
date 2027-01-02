@@ -9,6 +9,7 @@ Die Versionsnummern folgen [Semantic Versioning](https://semver.org/lang/de/).
 
 ### Added
 
+- Datenschutzerklärung und Link zum Impressum in der Fußzeile jeder Seite
 - Quiz: Spielanleitung, sobald Teams oder Moderation gewählt sind
 - Quiz mit Moderation: Die Antworten sehen nicht mehr wie Knöpfe aus, ein Hinweis erklärt das Antworten auf Zuruf
 - Quiz mit Moderation für Beamer oder Fernseher: große Schrift, Antworten mit Buchstaben, Auflösung auf Knopfdruck, ein Punkt je Team von Hand, auch ohne Teams spielbar
@@ -77,6 +78,7 @@ Die Versionsnummern folgen [Semantic Versioning](https://semver.org/lang/de/).
 
 ### Changed
 
+- Das leere Feld `partyId` in `people.json` entfällt: Die Website zeigt bei den Mitgliedern die Fraktion, nicht die Partei
 - Links zu anderen Websites, zum Beispiel zum Ratsinformationssystem, tragen den Zusatz „(externer Link)“ und einen Pfeil
 - Änderungen sammeln sich auf dem Branch `next` und gehen mit einem Sammel-PR gemeinsam online; die Tests laufen auch dort
 - Die Website geht erst online, wenn die Tests auf `main` bestanden sind; auch die geplanten Aktualisierungen der Termine nehmen nur einen geprüften Stand
@@ -118,6 +120,7 @@ Die Versionsnummern folgen [Semantic Versioning](https://semver.org/lang/de/).
 
 ### Fixed
 
+- Barrierefreiheit: Der Link zu den offenen Prüfungen führt zum richtigen Issue, bisher zu einem geschlossenen ohne diese Liste
 - README und CONTRIBUTING: veraltete Angaben berichtigt, zum Beispiel zum lokalen Server (Node.js statt Python) und zum Ergebnis 2018; Karte der Vorhaben, Quiz und Neuigkeiten ergänzt
 - Sitzungen: Beim Blättern mit der Tastatur bis zum ersten oder letzten Monat oder Jahr geht der Fokus nicht mehr verloren, auch bei den Themen und auf der Karte der Vorhaben
 - Haushalt: Links zu „Ältere Haushalte“ landen zuverlässig an der richtigen Stelle

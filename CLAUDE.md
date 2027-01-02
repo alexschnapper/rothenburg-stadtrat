@@ -140,3 +140,4 @@ The deploy workflow runs after the workflow `Tests` has passed on `main` (`workf
 - For layout or SVG changes, check 320×568, 375×667, 390×844, 768×1024, 844×390, and desktop: no horizontal overflow, no clipped text, all targets reachable. Include screenshots in the PR.
 - Information must not be conveyed by color alone.
 - Update `barrierefreiheit.html` (including its date) when operation, known limitations, or test status change.
+- Update `datenschutz.html` (including its date) when the site stores something in the browser, uses another service, or changes its host. The imprint is on the maintainer's blog (`imprintUrl` in `municipality.json`); never put the postal address into this repository.
